@@ -11,12 +11,12 @@ industry:
   l1: tech
   l1_name: 科技
   l1_name_en: Technology
-  l2: tech.components
-  l2_name: 電子零組件
-  l2_name_en: Electronic Components
-  l3: comp.other
-  l3_name: 其他電子零組件
-  l3_name_en: Other Electronic Components
+  l2: tech.hardware
+  l2_name: 電腦與硬體
+  l2_name_en: Computers & Hardware
+  l3: hw.storage
+  l3_name: 儲存裝置與記憶體模組
+  l3_name_en: Storage & Memory Modules
 chain: chain.server
 chain_stage:
   agreement: both
@@ -25,43 +25,43 @@ chain_stage:
   stage: components
   stage_name: 板卡、電源、散熱、機構件
   tier: midstream
-primary_chain_position: upstream
-summary_short: 以硬碟用音圈馬達、上蓋及其他儲存零組件製造為主要收入來源。
-summary_long: 銘異科技以硬碟機零組件製造為主，主力為伺服器等級硬碟使用的音圈馬達與上蓋。2025年音圈馬達占營收48.36%，硬碟上蓋占20.07%；其餘包含外接式儲存裝置、硬碟機零件、光學零件及其他業務。公司亦開發投影設備用光學振鏡，並提供醫療器材塑膠射出零件與藥品調配設備。儲存產品涵蓋外接式硬碟、固態硬碟及伺服器與資料中心使用的HDD／SSD抽取盒，營運核心仍集中於硬碟相關產品。
+primary_chain_position: midstream
+summary_short: 主要銷售硬碟用音圈馬達、上蓋及其他零組件，也供應外接式儲存裝置。
+summary_long: 銘異科技主要靠硬碟零組件取得營收。2025年合併營收中，音圈馬達占48.36%，硬碟上蓋占20.07%，外接式儲存裝置占8.22%。公司已量產伺服器等級硬碟用音圈馬達及上蓋，並投入熱輔助磁記錄硬碟的零組件研發。2025年合併財報所列兩組Western Digital客戶合計占營收82%。公司也提供投影用光學振鏡、醫療耗材及設備零件，並與和信治癌中心醫院等合作開發NM藥品調配系統。
 segments:
 - evidence_ids:
-  - e2
-  id: seg_vcm
+  - e01
+  id: vcm
   name: 音圈馬達
   period: '2025'
   revenue_share_pct: 48.36
 - evidence_ids:
-  - e2
-  id: seg_cover
+  - e02
+  id: cover
   name: 硬碟上蓋
   period: '2025'
   revenue_share_pct: 20.07
 - evidence_ids:
-  - e2
-  id: seg_ehd
+  - e03
+  id: external_storage
   name: 外接式儲存裝置
   period: '2025'
   revenue_share_pct: 8.22
 - evidence_ids:
-  - e2
-  id: seg_hdd_parts
-  name: 硬碟機零件
+  - e04
+  id: hdd_parts
+  name: 其他硬碟機零件
   period: '2025'
   revenue_share_pct: 5.37
 - evidence_ids:
-  - e2
-  id: seg_optics
+  - e05
+  id: optics
   name: 光學零件
   period: '2025'
   revenue_share_pct: 1.25
 - evidence_ids:
-  - e2
-  id: seg_other
+  - e06
+  id: other
   name: 其他
   period: '2025'
   revenue_share_pct: 16.73
@@ -72,13 +72,296 @@ themes:
   theme: theme.data_center
   tier: midstream
 relations:
-  subsidiaries:
-  - as_of: '2026-06-30'
+  competitors:
+  - as_of: 2026-05
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 直接子公司（MAS）
+    detail: 硬碟音圈馬達
     details:
-    - 直接子公司（MAS）
+    - 硬碟音圈馬達
+    edge: e004f1f976a30
+    evidence_level: primary
+    id: jp.6762
+    name: TDK Corp.
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2026-05
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 硬碟音圈馬達
+    details:
+    - 硬碟音圈馬達
+    edge: eba9ad2be3a95
+    evidence_level: primary
+    id: org.mmi-holdings
+    name: MMI
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2026-05
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 硬碟音圈馬達
+    details:
+    - 硬碟音圈馬達
+    edge: e46f11c18aec7
+    evidence_level: primary
+    id: org.shinnetsu
+    name: SHINNETSU
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  customers:
+  - as_of: '2025-12-31'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 硬碟零組件與儲存產品
+    details:
+    - 硬碟零組件與儲存產品
+    edge: e6e264c64852b
+    evidence_level: primary
+    id: us.WDC
+    name: Western Digital
+    ranking_basis: disclosed
+    share_basis: revenue
+    share_pct: 82
+    weight: 1
+  - as_of: '2025-12-12'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 非儲存類客戶
+    details:
+    - 非儲存類客戶
+    edge: eb9f0123047b9
+    evidence_level: primary
+    id: org.bernina
+    name: BERNINA
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2025-12-12'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 非儲存類客戶
+    details:
+    - 非儲存類客戶
+    edge: eb53ca6c46e90
+    evidence_level: primary
+    id: org.leica-microsystems
+    name: Leica Microsystems
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2025-12-12'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 非儲存類客戶
+    details:
+    - 非儲存類客戶
+    edge: e156dc0f87a30
+    evidence_level: primary
+    id: org.parker
+    name: Parker
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2025-12-12'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 非儲存類客戶
+    details:
+    - 非儲存類客戶
+    edge: e98e5b4955ffa
+    evidence_level: primary
+    id: tw.2308
+    name: 台達電
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2025-12-12'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 非儲存類客戶
+    details:
+    - 非儲存類客戶
+    edge: e0d7b7ee20c53
+    evidence_level: primary
+    id: tw.2352
+    name: 佳世達
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2025-12-12'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 非儲存類客戶
+    details:
+    - 非儲存類客戶
+    edge: e64153e21ac03
+    evidence_level: primary
+    id: tw.4968
+    name: 立積
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2025-12-12'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 儲存類客戶
+    details:
+    - 儲存類客戶
+    edge: efc6073b37134
+    evidence_level: primary
+    id: us.P
+    name: PURE STORAGE
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2025-12-12'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 儲存類客戶
+    details:
+    - 儲存類客戶
+    edge: e367b81f0b57e
+    evidence_level: primary
+    id: us.SNDK
+    name: SanDisk
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2017-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 馬來西亞子公司歷史硬碟零組件供貨
+    details:
+    - 馬來西亞子公司歷史硬碟零組件供貨
+    edge: e6b382fa2ab15
+    evidence_level: primary
+    id: us.STX
+    name: Seagate
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  partners:
+  - as_of: '2023-08-07'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 共同開發NM藥品調配系統
+    details:
+    - 共同開發NM藥品調配系統
+    edge: e827b268c4b30
+    evidence_level: primary
+    id: org.kfsyscc
+    name: 醫療財團法人辜公亮基金會和信治癌中心醫院
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2023-08-07'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 共同開發NM藥品調配系統
+    details:
+    - 共同開發NM藥品調配系統
+    edge: e7ba4796f2adc
+    evidence_level: primary
+    id: org.needleless-corporation
+    name: 尼得立斯股份有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2023-08-07'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 共同開發NM藥品調配系統
+    details:
+    - 共同開發NM藥品調配系統
+    edge: efc1bc872686c
+    evidence_level: primary
+    id: org.nycu
+    name: 陽明交通大學
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  subsidiaries:
+  - as_of: '2026-09-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 電子材料批發及零售子公司
+    details:
+    - 電子材料批發及零售子公司
+    edge: e610b44efac69
+    evidence_level: primary
+    id: org.giant-international-technology
+    name: 君洋科技股份有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-09-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 直接持股控股子公司
+    details:
+    - 直接持股控股子公司
+    edge: ec6df41f926ef
+    evidence_level: primary
+    id: org.good-master-holding
+    name: Good Master Holding Co., Ltd.
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-09-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 再生能源發電子公司
+    details:
+    - 再生能源發電子公司
+    edge: ed733004b7abb
+    evidence_level: primary
+    id: org.lufa
+    name: 綠發股份有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-09-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 馬來西亞硬碟零組件子公司
+    details:
+    - 馬來西亞硬碟零組件子公司
+    edge: e569f31b80be7
+    evidence_level: primary
+    id: org.matc-technology-malaysia
+    name: MATC Technology (M) Sdn. Bhd.
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-09-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 新加坡直接持股子公司
+    details:
+    - 新加坡直接持股子公司
     edge: e07b6ff071143
     evidence_level: primary
     id: org.min-aik-international-development
@@ -87,26 +370,40 @@ relations:
     share_basis: null
     share_pct: null
     weight: 1
-  - as_of: '2026-06-30'
+  - as_of: '2026-09-30'
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 透過MAS持有的間接子公司（MAM）
+    detail: 蘇州硬碟零件子公司
     details:
-    - 透過MAS持有的間接子公司（MAM）
-    edge: e7f7c3e852517
+    - 蘇州硬碟零件子公司
+    edge: e1959c7b5fa7e
     evidence_level: primary
-    id: org.min-aik-technology-malaysia
-    name: Min Aik Technology(M) Sdn. Bhd.
+    id: org.min-aik-suzhou-technology
+    name: 銘裕科技(蘇州)有限公司
     ranking_basis: unranked
     share_basis: null
     share_pct: null
     weight: 1
-  - as_of: '2026-06-30'
+  - as_of: '2026-09-30'
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 直接子公司（MATH）
+    detail: 馬來西亞硬碟零組件子公司
     details:
-    - 直接子公司（MATH）
+    - 馬來西亞硬碟零組件子公司
+    edge: e7f7c3e852517
+    evidence_level: primary
+    id: org.min-aik-technology-malaysia
+    name: Min Aik Technology (M) Sdn. Bhd.
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-09-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 泰國硬碟零組件子公司
+    details:
+    - 泰國硬碟零組件子公司
     edge: ee24b2b8c91af
     evidence_level: primary
     id: org.min-aik-technology-thailand
@@ -118,13 +415,27 @@ relations:
   - as_of: '2026-06-30'
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 透過Synergy持有的間接子公司
+    detail: 原直接持有子公司清算
     details:
-    - 透過Synergy持有的間接子公司
-    edge: efcd88e69ba51
+    - 原直接持有子公司清算
+    edge: ec2616835b93b
     evidence_level: primary
-    id: org.min-yu-technology-suzhou
-    name: 銘裕科技(蘇州)有限公司
+    id: org.min-aik-technology-usa
+    name: Min Aik Technology USA Inc.
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2025-09-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 原間接持有子公司清算
+    details:
+    - 原間接持有子公司清算
+    edge: ea600e5bc5408
+    evidence_level: primary
+    id: org.mu-technology-malaysia
+    name: MU Technology (M) Sdn.Bhd.
     ranking_basis: unranked
     share_basis: null
     share_pct: null
@@ -132,9 +443,37 @@ relations:
   - as_of: '2026-06-30'
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 直接子公司（Synergy）
+    detail: 原間接持有子公司清算
     details:
-    - 直接子公司（Synergy）
+    - 原間接持有子公司清算
+    edge: e9052b2f03071
+    evidence_level: primary
+    id: org.mu-technology-singapore
+    name: MU-Technology Pte. Ltd.
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-06-24'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 透過蘇州銘裕轉投資的子公司
+    details:
+    - 透過蘇州銘裕轉投資的子公司
+    edge: e16140fcc36f1
+    evidence_level: primary
+    id: org.qunde-trading-suzhou
+    name: 群得貿易(蘇州)有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-09-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 薩摩亞投資控股子公司
+    details:
+    - 薩摩亞投資控股子公司
     edge: e84d3c6a2a050
     evidence_level: primary
     id: org.synergy-technology-industrial
@@ -143,95 +482,555 @@ relations:
     share_basis: null
     share_pct: null
     weight: 1
+  suppliers:
+  - as_of: '2025-12-31'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 音圈馬達用大磁
+    details:
+    - 音圈馬達用大磁
+    edge: edbbb2e15dd0b
+    evidence_level: primary
+    id: cn.600366
+    name: NINGBO YUNSHENG
+    ranking_basis: disclosed
+    share_basis: purchases
+    share_pct: 30.29
+    weight: 1
+  - as_of: '2025-12-31'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 硬碟零件及沖壓件
+    details:
+    - 硬碟零件及沖壓件
+    edge: e421c0bcb2d11
+    evidence_level: primary
+    id: tw.4545
+    name: 銘鈺
+    ranking_basis: disclosed
+    share_basis: purchases
+    share_pct: 19.34
+    weight: 1
+  - as_of: 2026-05
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 大磁原料
+    details:
+    - 大磁原料
+    edge: efcd2dbe495fa
+    evidence_level: primary
+    id: org.tdk-sg
+    name: TDK(SG)
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  transactions:
+  - amount: 美金2,000千元
+    as_of: '2026-09-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 透過Synergy收回蘇州銘裕投資款
+    details:
+    - 透過Synergy收回蘇州銘裕投資款
+    edge: e37d011f2892b
+    event_date: null
+    events:
+    - amount: 美金2,000千元
+      detail: 透過Synergy收回蘇州銘裕投資款
+      event_date: null
+    evidence_level: primary
+    id: org.min-aik-suzhou-technology
+    name: 銘裕科技(蘇州)有限公司
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: 美金2,000,000元
+    as_of: '2026-06-26'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 全資子公司現金減資退還股款
+    details:
+    - 全資子公司現金減資退還股款
+    edge: e74ece2f7815b
+    event_date: '2026-06-26'
+    events:
+    - amount: 美金2,000,000元
+      detail: 全資子公司現金減資退還股款
+      event_date: '2026-06-26'
+    evidence_level: primary
+    id: org.synergy-technology-industrial
+    name: Synergy Technology Industrial Co., Ltd.
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: 新台幣207萬9千元
+    as_of: '2026-09-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 2024年度增持銘鈺股權
+    details:
+    - 2024年度增持銘鈺股權
+    - 2025年度增持銘鈺股權
+    - 2026年前三季取得銘鈺股權
+    - 向銘鈺購置設備
+    edge: e34d2df745b4c
+    event_date: null
+    events:
+    - amount: 新台幣207萬9千元
+      detail: 2024年度增持銘鈺股權
+      event_date: null
+    - amount: 新台幣138萬7千元
+      detail: 2025年度增持銘鈺股權
+      event_date: null
+    - amount: 新台幣17萬9千元
+      detail: 2026年前三季取得銘鈺股權
+      event_date: null
+    - amount: 新台幣279萬4千元
+      detail: 向銘鈺購置設備
+      event_date: null
+    evidence_level: primary
+    id: tw.4545
+    name: 銘鈺
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: null
+    as_of: '2026-09-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 銘鈺取得銘異普通股
+    details:
+    - 銘鈺取得銘異普通股
+    edge: e78d490c80b55
+    event_date: '2026-08-04'
+    events:
+    - amount: null
+      detail: 銘鈺取得銘異普通股
+      event_date: '2026-08-04'
+    evidence_level: primary
+    id: tw.4545
+    name: 銘鈺
+    ranking_basis: unranked
+    role: seller
+    share_basis: null
+    share_pct: null
+    weight: 1
+unresolved_mentions:
+- 年報所稱的世界級硬碟機客戶中，除具名揭露者外，其餘法人未辨識。
+- 年報主要進貨與銷貨表的其他廠商及其他客戶。
+- 法說會以Parker標誌列示的非儲存類客戶，實際簽約法人未揭露。
+- 蘇州廠區於2025年處置的部分外接式儲存設備舊機台，交易對象及金額未揭露。
 website: http://www.minaik.com.tw
 tax_id: '30897480'
 incorporated: '1979-10-03'
 listed: '2003-04-21'
-as_of: '2026-10-23'
+as_of: '2026-12-03'
 confidence: ai_cross_checked
 has_research: true
 evidence:
-  tw.3060#e10:
-    locator: 第10頁合併子公司表之Synergy全名；第32頁轉投資事業表之投資公司與被投資公司欄
-    published_date: '2026-08-07'
-    publisher: 銘異科技股份有限公司
-    quote_check: found
-    title: 銘異科技股份有限公司及子公司115年第二季合併財務報告
-    url: https://www.minaik.com.tw/investo/financial-statements/MTQ/q_2_file
-  tw.3060#e11:
-    locator: 第10頁合併子公司表之MATH全名；第32頁轉投資事業表之投資公司與被投資公司欄
-    published_date: '2026-08-07'
-    publisher: 銘異科技股份有限公司
-    quote_check: found
-    title: 銘異科技股份有限公司及子公司115年第二季合併財務報告
-    url: https://www.minaik.com.tw/investo/financial-statements/MTQ/q_2_file
-  tw.3060#e12:
-    locator: 第10頁合併子公司表之MAM全名；第33頁轉投資事業表
-    published_date: '2026-08-07'
-    publisher: 銘異科技股份有限公司
-    quote_check: found
-    title: 銘異科技股份有限公司及子公司115年第二季合併財務報告
-    url: https://www.minaik.com.tw/investo/financial-statements/MTQ/q_2_file
-  tw.3060#e13:
-    locator: 第11頁，列入合併財務報告之子公司，投資公司與子公司名稱欄
-    published_date: '2026-08-07'
-    publisher: 銘異科技股份有限公司
-    quote_check: found
-    title: 銘異科技股份有限公司及子公司115年第二季合併財務報告
-    url: https://www.minaik.com.tw/investo/financial-statements/MTQ/q_2_file
-  tw.3060#e2:
-    locator: 第54頁，營業比重，114年度銷售金額與比例
+  tw.3060#e01:
+    locator: 第54頁，營業比重，音圈馬達列
     published_date: '2026-05-07'
     publisher: 銘異科技股份有限公司
     quote_check: found
-    title: 銘異科技股份有限公司114年度年報
-    url: https://www.minaik.com.tw/zh-tw/investo/annual-report/MTU
-  tw.3060#e3:
-    locator: 第2頁，研究發展現況
+    title: 銘異科技114年度年報
+    url: https://www.minaik.com/zh-tw/investo/annual-report/MTU#page=58
+  tw.3060#e02:
+    locator: 第54頁，營業比重，硬碟上蓋列
     published_date: '2026-05-07'
     publisher: 銘異科技股份有限公司
     quote_check: found
-    title: 銘異科技股份有限公司114年度年報
-    url: https://www.minaik.com.tw/zh-tw/investo/annual-report/MTU
-  tw.3060#e4:
-    locator: 第1頁，光學零組件
+    title: 銘異科技114年度年報
+    url: https://www.minaik.com/zh-tw/investo/annual-report/MTU#page=58
+  tw.3060#e03:
+    locator: 第54頁，營業比重，外接式儲存裝置列
     published_date: '2026-05-07'
     publisher: 銘異科技股份有限公司
     quote_check: found
-    title: 銘異科技股份有限公司114年度年報
-    url: https://www.minaik.com.tw/zh-tw/investo/annual-report/MTU
-  tw.3060#e5:
-    locator: 儲存類產品
+    title: 銘異科技114年度年報
+    url: https://www.minaik.com/zh-tw/investo/annual-report/MTU#page=58
+  tw.3060#e04:
+    locator: 第54頁，營業比重，硬碟機零件列
+    published_date: '2026-05-07'
+    publisher: 銘異科技股份有限公司
+    quote_check: found
+    title: 銘異科技114年度年報
+    url: https://www.minaik.com/zh-tw/investo/annual-report/MTU#page=58
+  tw.3060#e05:
+    locator: 第54頁，營業比重，光學零件列
+    published_date: '2026-05-07'
+    publisher: 銘異科技股份有限公司
+    quote_check: found
+    title: 銘異科技114年度年報
+    url: https://www.minaik.com/zh-tw/investo/annual-report/MTU#page=58
+  tw.3060#e06:
+    locator: 第54頁，營業比重，其他列
+    published_date: '2026-05-07'
+    publisher: 銘異科技股份有限公司
+    quote_check: found
+    title: 銘異科技114年度年報
+    url: https://www.minaik.com/zh-tw/investo/annual-report/MTU#page=58
+  tw.3060#e07:
+    locator: 第2頁，致股東報告書，研究發展現況
+    published_date: '2026-05-07'
+    publisher: 銘異科技股份有限公司
+    quote_check: found
+    title: 銘異科技114年度年報
+    url: https://www.minaik.com/zh-tw/investo/annual-report/MTU#page=6
+  tw.3060#e08:
+    locator: 第7頁，114年度營業報告書，光學零組件
     published_date: null
     publisher: 銘異科技股份有限公司
     quote_check: found
-    title: 設計代工產品－消費性電子
-    url: https://www.minaik.com.tw/zh-tw/products/consumer-electronics
-  tw.3060#e6:
+    title: 銘異科技115年股東常會議事手冊
+    url: https://www.minaik.com/zh-tw/investo/shareholders-meeting/MTY/file_2#page=9
+  tw.3060#e09:
+    locator: 第1頁，生醫領域技術
+    published_date: '2026-05-07'
+    publisher: 銘異科技股份有限公司
+    quote_check: found
+    title: 銘異科技114年度年報
+    url: https://www.minaik.com/zh-tw/investo/shareholders-meeting/MTY/file_5#page=5
+  tw.3060#e10:
+    locator: 第1頁，智慧製造業務
+    published_date: '2026-05-07'
+    publisher: 銘異科技股份有限公司
+    quote_check: found
+    title: 銘異科技114年度年報
+    url: https://www.minaik.com/zh-tw/investo/shareholders-meeting/MTY/file_5#page=5
+  tw.3060#e11:
+    locator: 新聞內文首段
+    published_date: '2024-12-31'
+    publisher: 銘異科技股份有限公司
+    quote_check: found
+    title: 銘異科技榮獲第二十一屆台灣國家新創獎
+    url: https://www.minaik.com.tw/zh-tw/investo/news/MTE4
+  tw.3060#e12:
+    locator: 內文首段
+    published_date: '2023-08-07'
+    publisher: 醫療財團法人辜公亮基金會和信治癌中心醫院
+    quote_check: found
+    title: 和信治癌中心醫院領先導入NM抗癌藥品精準調配系統設備
+    url: https://www.kfsyscc.org/knowledge_media_detail/12
+  tw.3060#e13:
     locator: 多元化產品項目
     published_date: null
     publisher: 銘異科技股份有限公司
     quote_check: found
-    title: 設計代工產品－消費性電子
-    url: https://www.minaik.com.tw/zh-tw/products/consumer-electronics
-  tw.3060#e7:
-    locator: 醫療器材服務項目
+    title: 設計代工產品：消費性電子
+    url: https://www.minaik.com/zh-tw/products/consumer-electronics
+  tw.3060#e14:
+    locator: 第51頁，附註十四（五）主要客戶資訊，客戶列及合計
+    published_date: '2026-03-11'
+    publisher: 銘異科技股份有限公司
+    quote_check: found
+    title: 銘異科技114及113年度合併財務報告
+    url: https://www.minaik.com.tw/investo/financial-statements/MTM/file_1#page=54
+  tw.3060#e15:
+    locator: 第7頁，主要客戶，Storage區
+    published_date: '2025-12-12'
+    publisher: 銘異科技股份有限公司
+    quote_check: not_found
+    title: 銘異科技2025年12月12日法人說明會簡報
+    url: https://www.minaik.com/zh-tw/investo/results-call/MTA/file#page=7
+  tw.3060#e16:
+    locator: 2001年，Collaboration with Western Digital
     published_date: null
-    publisher: 銘異科技股份有限公司
+    publisher: Min Aik Technology (M) Sdn. Bhd.
     quote_check: found
-    title: 設計代工產品－醫療器材
-    url: https://www.minaik.com/zh-tw/products/medical-device
-  tw.3060#e8:
-    locator: Electrical MD
+    title: Company Milestones
+    url: https://www.minaik.com.my/milestones/
+  tw.3060#e17:
+    locator: 2017年，Collaboration with Seagate
     published_date: null
+    publisher: Min Aik Technology (M) Sdn. Bhd.
+    quote_check: found
+    title: Company Milestones
+    url: https://www.minaik.com.my/milestones/
+  tw.3060#e18:
+    locator: 第7頁，主要客戶，Storage區
+    published_date: '2025-12-12'
+    publisher: 銘異科技股份有限公司
+    quote_check: not_found
+    title: 銘異科技2025年12月12日法人說明會簡報
+    url: https://www.minaik.com/zh-tw/investo/results-call/MTA/file#page=7
+  tw.3060#e19:
+    locator: 新聞稿首段
+    published_date: '2026-04-07'
+    publisher: Everpure
+    quote_check: found
+    title: Everpure to Change Ticker Symbol to “P”
+    url: https://www.everpuredata.com/company/newsroom/press-releases/everpure-to-change-ticker-symbol.html
+  tw.3060#e20:
+    locator: 第7頁，主要客戶，Storage區
+    published_date: '2025-12-12'
+    publisher: 銘異科技股份有限公司
+    quote_check: not_found
+    title: 銘異科技2025年12月12日法人說明會簡報
+    url: https://www.minaik.com/zh-tw/investo/results-call/MTA/file#page=7
+  tw.3060#e21:
+    locator: 第7頁，主要客戶，Non-Storage區
+    published_date: '2025-12-12'
+    publisher: 銘異科技股份有限公司
+    quote_check: not_found
+    title: 銘異科技2025年12月12日法人說明會簡報
+    url: https://www.minaik.com/zh-tw/investo/results-call/MTA/file#page=7
+  tw.3060#e22:
+    locator: 第7頁，主要客戶，Non-Storage區
+    published_date: '2025-12-12'
+    publisher: 銘異科技股份有限公司
+    quote_check: not_found
+    title: 銘異科技2025年12月12日法人說明會簡報
+    url: https://www.minaik.com/zh-tw/investo/results-call/MTA/file#page=7
+  tw.3060#e23:
+    locator: 第7頁，主要客戶，Non-Storage區
+    published_date: '2025-12-12'
+    publisher: 銘異科技股份有限公司
+    quote_check: not_found
+    title: 銘異科技2025年12月12日法人說明會簡報
+    url: https://www.minaik.com/zh-tw/investo/results-call/MTA/file#page=7
+  tw.3060#e24:
+    locator: 第7頁，主要客戶，Non-Storage區
+    published_date: '2025-12-12'
+    publisher: 銘異科技股份有限公司
+    quote_check: not_found
+    title: 銘異科技2025年12月12日法人說明會簡報
+    url: https://www.minaik.com/zh-tw/investo/results-call/MTA/file#page=7
+  tw.3060#e25:
+    locator: 第7頁，主要客戶，Non-Storage區
+    published_date: '2025-12-12'
+    publisher: 銘異科技股份有限公司
+    quote_check: not_found
+    title: 銘異科技2025年12月12日法人說明會簡報
+    url: https://www.minaik.com/zh-tw/investo/results-call/MTA/file#page=7
+  tw.3060#e26:
+    locator: 第7頁，主要客戶，Non-Storage區
+    published_date: '2025-12-12'
+    publisher: 銘異科技股份有限公司
+    quote_check: not_found
+    title: 銘異科技2025年12月12日法人說明會簡報
+    url: https://www.minaik.com/zh-tw/investo/results-call/MTA/file#page=7
+  tw.3060#e27:
+    locator: 第32頁，附註十三（一）母子公司間交易
+    published_date: '2026-11-06'
     publisher: 銘異科技股份有限公司
     quote_check: found
-    title: 設計代工產品－醫療器材
-    url: https://www.minaik.com/zh-tw/products/medical-device
-  tw.3060#e9:
-    locator: 第10頁合併子公司表之MAS全名；第32頁轉投資事業表之投資公司與被投資公司欄
-    published_date: '2026-08-07'
+    title: 銘異科技115及114年第三季合併財務報告
+    url: https://www.minaik.com/investo/financial-statements/MTQ/q_3_file#page=33
+  tw.3060#e28:
+    locator: 第65頁，主要進貨廠商，2025年比率30.29%及表後說明
+    published_date: '2026-05-07'
     publisher: 銘異科技股份有限公司
     quote_check: found
-    title: 銘異科技股份有限公司及子公司115年第二季合併財務報告
-    url: https://www.minaik.com.tw/investo/financial-statements/MTQ/q_2_file
+    title: 銘異科技114年度年報
+    url: https://www.minaik.com/zh-tw/investo/annual-report/MTU#page=69
+  tw.3060#e29:
+    locator: 第98頁，2025年主要進貨廠商表
+    published_date: '2026-05-07'
+    publisher: 銘異科技股份有限公司
+    quote_check: found
+    title: Min Aik Technology 2025 Annual Report
+    url: https://www.minaik.com/uploads/annual-report/6a196548d0c86.pdf#page=102
+  tw.3060#e30:
+    locator: 第65頁，主要進貨廠商，2025年比率19.34%及表後說明
+    published_date: '2026-05-07'
+    publisher: 銘異科技股份有限公司
+    quote_check: found
+    title: 銘異科技114年度年報
+    url: https://www.minaik.com/zh-tw/investo/annual-report/MTU#page=69
+  tw.3060#e31:
+    locator: 第30頁，附註十三（一）4，銘異與MAM銷貨列
+    published_date: '2026-11-05'
+    publisher: 銘鈺精密工業股份有限公司
+    quote_check: found
+    title: 銘鈺精密115及114年第三季合併財務報告
+    url: https://www.mapi.com.tw/downloads/financial-report/6af2ba5be7160#page=31
+  tw.3060#e32:
+    locator: 第65頁，主要原料之供應狀況，大磁列
+    published_date: '2026-05-07'
+    publisher: 銘異科技股份有限公司
+    quote_check: found
+    title: 銘異科技114年度年報
+    url: https://www.minaik.com/zh-tw/investo/annual-report/MTU#page=69
+  tw.3060#e33:
+    locator: 第58頁，產品競爭情況
+    published_date: '2026-05-07'
+    publisher: 銘異科技股份有限公司
+    quote_check: found
+    title: 銘異科技114年度年報
+    url: https://www.minaik.com/zh-tw/investo/shareholders-meeting/MTY/file_5#page=62
+  tw.3060#e34:
+    locator: VCMA產品段落
+    published_date: null
+    publisher: MMI Holdings Limited
+    quote_check: found
+    title: MMI Products and Services
+    url: https://www.mmi.com.sg/
+  tw.3060#e35:
+    locator: 第58頁，產品競爭情況
+    published_date: '2026-05-07'
+    publisher: 銘異科技股份有限公司
+    quote_check: found
+    title: 銘異科技114年度年報
+    url: https://www.minaik.com/zh-tw/investo/shareholders-meeting/MTY/file_5#page=62
+  tw.3060#e36:
+    locator: 第10頁，列入合併財務報告之子公司，MAS列
+    published_date: '2026-11-06'
+    publisher: 銘異科技股份有限公司
+    quote_check: found
+    title: 銘異科技115及114年第三季合併財務報告
+    url: https://www.minaik.com/investo/financial-statements/MTQ/q_3_file#page=11
+  tw.3060#e37:
+    locator: 第33頁，轉投資事業相關資訊，Synergy、MAM及MATC列
+    published_date: '2026-11-06'
+    publisher: 銘異科技股份有限公司
+    quote_check: found
+    title: 銘異科技115及114年第三季合併財務報告
+    url: https://www.minaik.com/investo/financial-statements/MTQ/q_3_file#page=34
+  tw.3060#e38:
+    locator: 第11頁，列入合併財務報告之子公司，蘇州銘裕列
+    published_date: '2026-11-06'
+    publisher: 銘異科技股份有限公司
+    quote_check: found
+    title: 銘異科技115及114年第三季合併財務報告
+    url: https://www.minaik.com/investo/financial-statements/MTQ/q_3_file#page=12
+  tw.3060#e39:
+    locator: 第33頁，轉投資事業相關資訊，MATC列
+    published_date: '2026-11-06'
+    publisher: 銘異科技股份有限公司
+    quote_check: found
+    title: 銘異科技115及114年第三季合併財務報告
+    url: https://www.minaik.com/investo/financial-statements/MTQ/q_3_file#page=34
+  tw.3060#e40:
+    locator: 第10頁，列入合併財務報告之子公司，MATH列
+    published_date: '2026-11-06'
+    publisher: 銘異科技股份有限公司
+    quote_check: found
+    title: 銘異科技115及114年第三季合併財務報告
+    url: https://www.minaik.com/investo/financial-statements/MTQ/q_3_file#page=11
+  tw.3060#e41:
+    locator: 第10頁，列入合併財務報告之子公司，綠發列
+    published_date: '2026-11-06'
+    publisher: 銘異科技股份有限公司
+    quote_check: found
+    title: 銘異科技115及114年第三季合併財務報告
+    url: https://www.minaik.com/investo/financial-statements/MTQ/q_3_file#page=11
+  tw.3060#e42:
+    locator: 第10頁，列入合併財務報告之子公司，君洋列
+    published_date: '2026-11-06'
+    publisher: 銘異科技股份有限公司
+    quote_check: found
+    title: 銘異科技115及114年第三季合併財務報告
+    url: https://www.minaik.com/investo/financial-statements/MTQ/q_3_file#page=11
+  tw.3060#e43:
+    locator: 第11頁，列入合併財務報告之子公司，蘇州銘裕所投資的貿易公司列
+    published_date: '2025-11-07'
+    publisher: 銘異科技股份有限公司
+    quote_check: found
+    title: 銘異科技114及113年第三季合併財務報告
+    url: https://www.minaik.com.tw/investo/financial-statements/MTM/q_3_file#page=12
+  tw.3060#e44:
+    locator: 2026年6月24日重大訊息，第11項
+    published_date: '2026-06-24'
+    publisher: 銘鈺精密工業股份有限公司
+    quote_check: found
+    title: 公告本公司股東常會通過解除新任董事及其代表人競業禁止之限制案
+    url: https://www.mapi.com.tw/ja/investor/news
+  tw.3060#e45:
+    locator: 第33頁，轉投資事業相關資訊，Good Master列
+    published_date: '2026-11-06'
+    publisher: 銘異科技股份有限公司
+    quote_check: found
+    title: 銘異科技115及114年第三季合併財務報告
+    url: https://www.minaik.com/investo/financial-statements/MTQ/q_3_file#page=34
+  tw.3060#e46:
+    locator: 第11頁，列入合併財務報告之子公司，MUM列及註4
+    published_date: '2026-11-06'
+    publisher: 銘異科技股份有限公司
+    quote_check: found
+    title: 銘異科技115及114年第三季合併財務報告
+    url: https://www.minaik.com/investo/financial-statements/MTQ/q_3_file#page=12
+  tw.3060#e47:
+    locator: 第10至11頁，MAUS列及註2
+    published_date: '2026-11-06'
+    publisher: 銘異科技股份有限公司
+    quote_check: found
+    title: 銘異科技115及114年第三季合併財務報告
+    url: https://www.minaik.com/investo/financial-statements/MTQ/q_3_file#page=12
+  tw.3060#e48:
+    locator: 第11頁，MUS列及註3
+    published_date: '2026-11-06'
+    publisher: 銘異科技股份有限公司
+    quote_check: found
+    title: 銘異科技115及114年第三季合併財務報告
+    url: https://www.minaik.com/investo/financial-statements/MTQ/q_3_file#page=12
+  tw.3060#e49:
+    locator: 第24至25頁，附註六（五）採用權益法之投資，銘鈺精密及本期取得權益金額
+    published_date: '2026-03-11'
+    publisher: 銘異科技股份有限公司
+    quote_check: found
+    title: 銘異科技114及113年度合併財務報告
+    url: https://www.minaik.com/investo/financial-statements/MTM/file_1#page=28
+  tw.3060#e50:
+    locator: 第43頁，114年8月8日及11月7日董事會報告事項
+    published_date: '2026-05-07'
+    publisher: 銘異科技股份有限公司
+    quote_check: found
+    title: 銘異科技114年度年報
+    url: https://www.minaik.com/zh-tw/investo/shareholders-meeting/MTY/file_5#page=47
+  tw.3060#e51:
+    locator: 第15頁，附註六（五）採用權益法之投資，本期取得權益列
+    published_date: '2026-11-06'
+    publisher: 銘異科技股份有限公司
+    quote_check: found
+    title: 銘異科技115及114年第三季合併財務報告
+    url: https://www.minaik.com/investo/financial-statements/MTQ/q_3_file#page=16
+  tw.3060#e52:
+    locator: 第14頁，附註六（五）關聯企業持股與表決權
+    published_date: '2026-11-06'
+    publisher: 銘異科技股份有限公司
+    quote_check: found
+    title: 銘異科技115及114年第三季合併財務報告
+    url: https://www.minaik.com/investo/financial-statements/MTQ/q_3_file#page=15
+  tw.3060#e53:
+    locator: 第29頁，附註七（二）5 向關係人購置設備，114年7月至9月交易金額
+    published_date: '2026-11-06'
+    publisher: 銘異科技股份有限公司
+    quote_check: found
+    title: 銘異科技115及114年第三季合併財務報告
+    url: https://www.minaik.com/investo/financial-statements/MTQ/q_3_file#page=30
+  tw.3060#e54:
+    locator: 重大訊息，第1至6項及第11項
+    published_date: '2026-06-26'
+    publisher: 銘異科技股份有限公司
+    quote_check: found
+    title: 代子公司SYNERGY TECHNOLOGY INDUSTRIAL CO., LTD.公告辦理現金減資退還股款
+    url: https://www.minaik.com/zh-tw/investo/news/MTU0
+  tw.3060#e55:
+    locator: 第33頁，附註十三（三）中國大陸投資資訊，蘇州銘裕，本期收回投資金額
+    published_date: '2026-11-06'
+    publisher: 銘異科技股份有限公司
+    quote_check: found
+    title: 銘異科技115及114年第三季合併財務報告
+    url: https://www.minaik.com/investo/financial-statements/MTQ/q_3_file#page=34
+  tw.3060#e56:
+    locator: 2026年8月4日重大訊息，第4及第7項
+    published_date: '2026-08-04'
+    publisher: 銘鈺精密工業股份有限公司
+    quote_check: found
+    title: 本公司獨立董事對審計委員會及董事會議決事項表示反對意見
+    url: https://www.mapi.com.tw/zh-Hant/investor/news
+  tw.3060#e57:
+    locator: 第30頁，附註十三（一）3 期末持有之重大有價證券，銘異列
+    published_date: '2026-11-05'
+    publisher: 銘鈺精密工業股份有限公司
+    quote_check: found
+    title: 銘鈺精密115及114年第三季合併財務報告
+    url: https://www.mapi.com.tw/downloads/financial-report/6af2ba5be7160#page=31

@@ -8,15 +8,15 @@ industry:
   l0_code: '20'
   l0_name: 其他業
   l0_name_en: Others
-  l1: consumer
-  l1_name: 消費
-  l1_name_en: Consumer
-  l2: cons.discretionary
-  l2_name: 非必需消費
-  l2_name_en: Consumer Discretionary
-  l3: consumer.furniture
-  l3_name: 家具與居家用品
-  l3_name_en: Furniture & Home Furnishings
+  l1: materials
+  l1_name: 原物料
+  l1_name_en: Materials
+  l2: mat.metals
+  l2_name: 金屬
+  l2_name_en: Metals
+  l3: metal.fasteners
+  l3_name: 螺絲螺帽與金屬製品
+  l3_name_en: Fasteners & Metal Products
 chain: chain.steel
 chain_stage:
   agreement: both
@@ -29,47 +29,232 @@ chain_stage:
   stage_name: 金屬製品與螺絲
   tier: downstream
 primary_chain_position: downstream
-summary_short: 製造銷售金屬置物架、商用設備及倉儲收納產品。
-summary_long: 益張以金屬置物架、商用置物設備及功能架的製造加工與銷售為主。2025年營收以置物架系列44.87%為最大來源，商用置物設備占34.94%，另有伸線加工、功能架及其他產品。置物架用於展示與收納，商用設備涵蓋醫療照護、倉儲、飯店餐飲及商店展示。官網另列OGEE電控移動儲物裝置，可串接網路或WMS系統；客製化自動倉儲用棧板可搭配AGV／AMR等設備。集團子公司包括翔貿工業、新秀家居與奕天馬等。
+summary_short: 製造及銷售金屬置物架、商用置物設備與OGEE移動式倉儲系統。
+summary_long: 益張設計、製造及銷售金屬置物架、展示設備、功能架和推車。2025年置物架系列占合併營收44.87%，商用置物設備占34.94%，子公司翔貿的伸線加工買賣占11.85%。商用設備應用於商店展示、醫療照護、倉儲物流及飯店餐飲。自有品牌OGEE提供電控式移動倉儲，搭配自行開發的倉儲管理系統，並有供無人搬運車使用的客製架體及棧板。益張於2025年12月揭露，北美最大客戶ULINE與其合作經營雙品牌移動式倉儲。
 segments:
 - evidence_ids:
-  - e2
+  - e01
   id: shelving
-  name: 置物架系列製造加工買賣
-  period: 2025年度
+  name: 置物架系列
+  period: '2025'
   revenue_share_pct: 44.87
 - evidence_ids:
-  - e2
+  - e01
   id: commercial_equipment
-  name: 商用置物設備系列製造加工買賣
-  period: 2025年度
+  name: 商用置物設備系列
+  period: '2025'
   revenue_share_pct: 34.94
 - evidence_ids:
-  - e2
+  - e01
   id: functional_racks
-  name: 功能架系列製造加工買賣
-  period: 2025年度
+  name: 功能架系列
+  period: '2025'
   revenue_share_pct: 5.31
 - evidence_ids:
-  - e2
+  - e01
+  - e04
   id: wire_drawing
   name: 伸線加工買賣
-  period: 2025年度
+  period: '2025'
   revenue_share_pct: 11.85
 - evidence_ids:
-  - e2
+  - e01
   id: other
   name: 其他製造加工買賣
-  period: 2025年度
+  period: '2025'
   revenue_share_pct: 3.03
 relations:
+  customers:
+  - as_of: '2025-01-02'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 零售集團直接客戶
+    details:
+    - 零售集團直接客戶
+    edge: e6d358ce2f167
+    evidence_level: media
+    id: org.schwarz-group
+    name: Schwarz
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-08-26'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: OGEE國內導入
+    details:
+    - OGEE國內導入
+    edge: ef47276603762
+    evidence_level: primary
+    id: org.shin-kong-bank
+    name: 臺灣新光商業銀行股份有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-08-26'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: OGEE移動式倉儲及晶圓減震推車
+    details:
+    - OGEE移動式倉儲及晶圓減震推車
+    edge: e36421d0c59b0
+    evidence_level: primary
+    id: org.siliconware-precision-industries
+    name: 矽品精密
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2025-12-16'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 北美商用置物與倉儲設備客戶
+    details:
+    - 北美商用置物與倉儲設備客戶
+    edge: e4ce3d953f983
+    evidence_level: primary
+    id: org.uline
+    name: ULINE
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-08-26'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: OGEE國內導入
+    details:
+    - OGEE國內導入
+    edge: e5c7dd352de8d
+    evidence_level: primary
+    id: org.upd-taiwan
+    name: 聯合利華高端產品事業股份有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-08-26'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: OGEE國內導入
+    details:
+    - OGEE國內導入
+    edge: e867e000404e4
+    evidence_level: primary
+    id: org.美商應用材料
+    name: 美商應用材料
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-08-26'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: OGEE國內導入
+    details:
+    - OGEE國內導入
+    edge: e7d9165f15d67
+    evidence_level: primary
+    id: tw.1734
+    name: 杏輝
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-08-26'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: OGEE國內導入
+    details:
+    - OGEE國內導入
+    edge: e4ac9dce3d104
+    evidence_level: primary
+    id: tw.6209
+    name: 今國光
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  partners:
+  - as_of: 2026-11
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 智慧製造及數位轉型合作
+    details:
+    - 智慧製造及數位轉型合作
+    edge: ee2749f002d52
+    evidence_level: primary
+    id: org.i-torch
+    name: 智炬科技股份有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2025-06-20'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 自適應AI生產決策系統驗證
+    details:
+    - 自適應AI生產決策系統驗證
+    edge: ee1b8185f500b
+    evidence_level: media
+    id: org.iii
+    name: 財團法人資訊工業策進會
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2025-06-20'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 設備預診及製程檢測技術合作
+    details:
+    - 設備預診及製程檢測技術合作
+    edge: e4fe29751f669
+    evidence_level: media
+    id: org.mirdc
+    name: 財團法人金屬工業研究發展中心
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2025-12-16'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 移動式倉儲雙品牌及不鏽鋼產品開發
+    details:
+    - 移動式倉儲雙品牌及不鏽鋼產品開發
+    edge: eb90faae29e21
+    evidence_level: primary
+    id: org.uline
+    name: ULINE
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2026-11
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 集團數位轉型合作
+    details:
+    - 集團數位轉型合作
+    edge: e5039327b326b
+    evidence_level: primary
+    id: tw.6752
+    name: 叡揚
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
   subsidiaries:
   - as_of: '2026-04-06'
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 子公司
+    detail: 全資投資子公司
     details:
-    - 子公司
+    - 全資投資子公司
     edge: e21b4a386a730
     evidence_level: primary
     id: org.i-jang-global-holding
@@ -81,9 +266,23 @@ relations:
   - as_of: '2026-04-06'
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 子公司
+    detail: 美砌生活通路子公司
     details:
-    - 子公司
+    - 美砌生活通路子公司
+    edge: ea0a66737fe15
+    evidence_level: primary
+    id: org.shin-shiou-home
+    name: 新秀家居股份有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-04-06'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 金屬線材加工子公司
+    details:
+    - 金屬線材加工子公司
     edge: ef10414944c54
     evidence_level: primary
     id: org.xiang-mao-industrial
@@ -95,23 +294,9 @@ relations:
   - as_of: '2026-04-06'
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 子公司
+    detail: 家居、辦公及商用設備通路子公司
     details:
-    - 子公司
-    edge: e971293f09bae
-    evidence_level: primary
-    id: org.xin-xiu-home
-    name: 新秀家居股份有限公司
-    ranking_basis: unranked
-    share_basis: null
-    share_pct: null
-    weight: 1
-  - as_of: '2026-04-06'
-    confidence: ai_cross_checked
-    counterparty_shares: []
-    detail: 子公司
-    details:
-    - 子公司
+    - 家居、辦公及商用設備通路子公司
     edge: ea94e7bc8afaa
     evidence_level: primary
     id: org.yi-tian-ma
@@ -120,88 +305,275 @@ relations:
     share_basis: null
     share_pct: null
     weight: 1
+  suppliers:
+  - as_of: '2025-12-31'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 加工後的黑鐵絲
+    details:
+    - 加工後的黑鐵絲
+    edge: ec28adb6cc413
+    evidence_level: primary
+    id: org.xiang-mao-industrial
+    name: 翔貿工業股份有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  transactions:
+  - amount: 新台幣390萬元
+    as_of: 2024-08
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 增持關聯企業股權
+    details:
+    - 增持關聯企業股權
+    edge: ee23d092c989f
+    event_date: null
+    events:
+    - amount: 新台幣390萬元
+      detail: 增持關聯企業股權
+      event_date: null
+    evidence_level: primary
+    id: org.i-torch
+    name: 智炬科技股份有限公司
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: 新台幣203萬7,000元
+    as_of: 2024-07
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 認購子公司現金增資
+    details:
+    - 認購子公司現金增資
+    - 子公司減資後再認購現金增資
+    edge: ee0679667ac6f
+    event_date: null
+    events:
+    - amount: 新台幣203萬7,000元
+      detail: 認購子公司現金增資
+      event_date: null
+    - amount: 新台幣800萬元
+      detail: 子公司減資後再認購現金增資
+      event_date: null
+    evidence_level: primary
+    id: org.yi-tian-ma
+    name: 奕天馬股份有限公司
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+unresolved_mentions:
+- 2025年年報以A公司代稱的主要進貨供應商
+- 2025年年報以A公司及B公司代稱的主要銷貨客戶
+- 不鏽鋼原料供應商
+- 美商應用材料導入案的實際簽約法人
+- Schwarz集團實際採購的法人
 website: www.ijang.com.tw
 tax_id: '22492367'
 incorporated: '1987-05-04'
 listed: '2017-11-23'
-as_of: '2026-10-23'
+as_of: '2026-12-03'
 confidence: ai_cross_checked
 has_research: true
 evidence:
+  tw.8342#e01:
+    locator: 第74頁，所營業務之主要內容及其營業比重
+    published_date: '2026-04-30'
+    publisher: 益張實業股份有限公司
+    quote_check: found
+    title: 益張實業股份有限公司一一四年度年報
+    url: https://www.ijang.com.tw/proimages/2026/%E7%9B%8A%E5%BC%B5114%E5%B9%B4%E8%82%A1%E6%9D%B1%E6%9C%83%E5%B9%B4%E5%A0%B1.pdf#page=78
+  tw.8342#e02:
+    locator: 第74頁，產業概況
+    published_date: '2026-04-30'
+    publisher: 益張實業股份有限公司
+    quote_check: found
+    title: 益張實業股份有限公司一一四年度年報
+    url: https://www.ijang.com.tw/proimages/2026/%E7%9B%8A%E5%BC%B5114%E5%B9%B4%E8%82%A1%E6%9D%B1%E6%9C%83%E5%B9%B4%E5%A0%B1.pdf#page=78
+  tw.8342#e03:
+    locator: 第80頁，主要產品之重要用途
+    published_date: '2026-04-30'
+    publisher: 益張實業股份有限公司
+    quote_check: found
+    title: 益張實業股份有限公司一一四年度年報
+    url: https://www.ijang.com.tw/proimages/2026/%E7%9B%8A%E5%BC%B5114%E5%B9%B4%E8%82%A1%E6%9D%B1%E6%9C%83%E5%B9%B4%E5%A0%B1.pdf#page=84
+  tw.8342#e04:
+    locator: 第74頁，公司目前之商品及服務項目
+    published_date: '2026-04-30'
+    publisher: 益張實業股份有限公司
+    quote_check: found
+    title: 益張實業股份有限公司一一四年度年報
+    url: https://www.ijang.com.tw/proimages/2026/%E7%9B%8A%E5%BC%B5114%E5%B9%B4%E8%82%A1%E6%9D%B1%E6%9C%83%E5%B9%B4%E5%A0%B1.pdf#page=78
+  tw.8342#e05:
+    locator: 第80頁，主要產品之重要用途，商用置物設備系列
+    published_date: '2026-04-30'
+    publisher: 益張實業股份有限公司
+    quote_check: found
+    title: 益張實業股份有限公司一一四年度年報
+    url: https://www.ijang.com.tw/proimages/2026/%E7%9B%8A%E5%BC%B5114%E5%B9%B4%E8%82%A1%E6%9D%B1%E6%9C%83%E5%B9%B4%E5%A0%B1.pdf#page=84
+  tw.8342#e06:
+    locator: 第44頁，營運擴展規劃
+    published_date: '2025-12-16'
+    publisher: 益張實業股份有限公司
+    quote_check: found
+    title: 益張實業2025年12月16日法人說明會簡報
+    url: https://mopsov.twse.com.tw/nas/STR/834220251216M002.pdf#page=44
+  tw.8342#e07:
+    locator: 內文末段
+    published_date: '2026-03-09'
+    publisher: 中央社
+    quote_check: found
+    title: 益張2025年每股賺5.97元　擬配息每股5元
+    url: https://www.cna.com.tw/news/afe/202603090314.aspx
+  tw.8342#e08:
+    locator: 針對物流、AGV/AMR 與物料適應性，倉儲適配機制
+    published_date: '2026-09-04'
+    publisher: 益張實業股份有限公司
+    quote_check: found
+    title: 一站式倉儲解決方案提供者
+    url: https://www.ijang.com.tw/msg/msg251.html
+  tw.8342#e09:
+    locator: 第81頁，主要原料之供應狀況
+    published_date: '2026-04-30'
+    publisher: 益張實業股份有限公司
+    quote_check: found
+    title: 益張實業股份有限公司一一四年度年報
+    url: https://www.ijang.com.tw/proimages/2026/%E7%9B%8A%E5%BC%B5114%E5%B9%B4%E8%82%A1%E6%9D%B1%E6%9C%83%E5%B9%B4%E5%A0%B1.pdf#page=85
   tw.8342#e10:
-    locator: 印刷第101頁，關係企業董事、監察人與總經理資料；益張列為控制公司
-    published_date: '2026-04-30'
+    locator: 第32頁，不鏽鋼產品系列
+    published_date: '2026-08-26'
     publisher: 益張實業股份有限公司
     quote_check: found
-    title: 益張實業股份有限公司114年度年報
-    url: https://www.ijang.com.tw/proimages/2026/%E7%9B%8A%E5%BC%B5114%E5%B9%B4%E8%82%A1%E6%9D%B1%E6%9C%83%E5%B9%B4%E5%A0%B1.pdf
+    title: 益張實業2026年8月26日法人說明會簡報
+    url: https://mopsov.twse.com.tw/nas/STR/834220260826M001.pdf#page=32
   tw.8342#e11:
-    locator: 印刷第102頁，關係企業董事、監察人與總經理資料續表
-    published_date: '2026-04-30'
+    locator: 第42頁，不鏽鋼產品應用延伸
+    published_date: '2026-08-26'
     publisher: 益張實業股份有限公司
     quote_check: found
-    title: 益張實業股份有限公司114年度年報
-    url: https://www.ijang.com.tw/proimages/2026/%E7%9B%8A%E5%BC%B5114%E5%B9%B4%E8%82%A1%E6%9D%B1%E6%9C%83%E5%B9%B4%E5%A0%B1.pdf
+    title: 益張實業2026年8月26日法人說明會簡報
+    url: https://mopsov.twse.com.tw/nas/STR/834220260826M001.pdf#page=42
   tw.8342#e12:
-    locator: 印刷第102頁，關係企業董事、監察人與總經理資料續表
-    published_date: '2026-04-30'
-    publisher: 益張實業股份有限公司
-    quote_check: found
-    title: 益張實業股份有限公司114年度年報
-    url: https://www.ijang.com.tw/proimages/2026/%E7%9B%8A%E5%BC%B5114%E5%B9%B4%E8%82%A1%E6%9D%B1%E6%9C%83%E5%B9%B4%E5%A0%B1.pdf
-  tw.8342#e2:
-    locator: 印刷第74頁，所營業務之主要內容及其營業比重
-    published_date: '2026-04-30'
-    publisher: 益張實業股份有限公司
-    quote_check: found
-    title: 益張實業股份有限公司114年度年報
-    url: https://www.ijang.com.tw/proimages/2026/%E7%9B%8A%E5%BC%B5114%E5%B9%B4%E8%82%A1%E6%9D%B1%E6%9C%83%E5%B9%B4%E5%A0%B1.pdf
-  tw.8342#e3:
-    locator: 印刷第80頁，主要產品之重要用途
-    published_date: '2026-04-30'
-    publisher: 益張實業股份有限公司
-    quote_check: found
-    title: 益張實業股份有限公司114年度年報
-    url: https://www.ijang.com.tw/proimages/2026/%E7%9B%8A%E5%BC%B5114%E5%B9%B4%E8%82%A1%E6%9D%B1%E6%9C%83%E5%B9%B4%E5%A0%B1.pdf
-  tw.8342#e4:
-    locator: 印刷第77頁，產業上、中、下游之關聯性
-    published_date: '2026-04-30'
-    publisher: 益張實業股份有限公司
-    quote_check: found
-    title: 益張實業股份有限公司114年度年報
-    url: https://www.ijang.com.tw/proimages/2026/%E7%9B%8A%E5%BC%B5114%E5%B9%B4%E8%82%A1%E6%9D%B1%E6%9C%83%E5%B9%B4%E5%A0%B1.pdf
-  tw.8342#e5:
-    locator: 產品資訊分類
+    locator: 翔貿工業股份有限公司及新秀家居股份有限公司
     published_date: null
     publisher: 益張實業股份有限公司
+    quote_check: found
+    title: 關係企業
+    url: https://www.ijang.com.tw/msg/message-%E5%8F%8B%E5%96%84%E9%80%A3%E7%B5%90-20.html
+  tw.8342#e13:
+    locator: 第45頁，營運擴展規劃，外銷
+    published_date: '2025-12-16'
+    publisher: 益張實業股份有限公司
+    quote_check: found
+    title: 益張實業2025年12月16日法人說明會簡報
+    url: https://mopsov.twse.com.tw/nas/STR/834220251216M002.pdf#page=45
+  tw.8342#e14:
+    locator: 第45頁，ULINE合作內容
+    published_date: '2025-12-16'
+    publisher: 益張實業股份有限公司
+    quote_check: found
+    title: 益張實業2025年12月16日法人說明會簡報
+    url: https://mopsov.twse.com.tw/nas/STR/834220251216M002.pdf#page=45
+  tw.8342#e15:
+    locator: 客戶段落
+    published_date: '2025-01-02'
+    publisher: MoneyDJ理財網
+    quote_check: found
+    title: 益張12月營收看增，2025年將持續成長
+    url: https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=ebb9efc6-d590-4bbe-9d30-f3bf8e4b0ec0
+  tw.8342#e16:
+    locator: 第33頁，自有品牌OGEE，國內銷售
+    published_date: '2026-08-26'
+    publisher: 益張實業股份有限公司
+    quote_check: found
+    title: 益張實業2026年8月26日法人說明會簡報
+    url: https://mopsov.twse.com.tw/nas/STR/834220260826M001.pdf#page=33
+  tw.8342#e17:
+    locator: 第46頁，內銷客製化專案
+    published_date: '2025-12-16'
+    publisher: 益張實業股份有限公司
+    quote_check: found
+    title: 益張實業2025年12月16日法人說明會簡報
+    url: https://mopsov.twse.com.tw/nas/STR/834220251216M002.pdf#page=46
+  tw.8342#e18:
+    locator: 公司基本資料，變更名稱紀錄
+    published_date: null
+    publisher: 經濟部商業發展署
     quote_check: not_found
-    title: 商用置物設備
-    url: https://www.ijang.com.tw/C02.html
-  tw.8342#e6:
-    locator: Ogee系列產品清單
+    title: 聯合利華高端產品事業股份有限公司
+    url: https://findbiz.nat.gov.tw/fts/company/54995932
+  tw.8342#e19:
+    locator: 活動簡介，活動日2026年11月5日
     published_date: null
+    publisher: 叡揚資訊股份有限公司
+    quote_check: found
+    title: 走進益張 — 看製造業轉型再成長！
+    url: https://www.gsscloud.com/tw/events-seminar/2343-enterprise-visiting-yichang
+  tw.8342#e20:
+    locator: 導入AI 降低停機時間、提升毛利
+    published_date: '2025-06-20'
+    publisher: 中央社
+    quote_check: found
+    title: AI淨零／益張實業專注台灣製造 用AI打開新局
+    url: https://www.cna.com.tw/news/afe/202506200050.aspx
+  tw.8342#e21:
+    locator: 導入AI 降低停機時間、提升毛利，金屬中心段落
+    published_date: '2025-06-20'
+    publisher: 中央社
+    quote_check: found
+    title: AI淨零／益張實業專注台灣製造 用AI打開新局
+    url: https://www.cna.com.tw/news/afe/202506200050.aspx
+  tw.8342#e22:
+    locator: 第7頁，轉投資架構
+    published_date: '2026-08-26'
     publisher: 益張實業股份有限公司
     quote_check: found
-    title: Ogee系列產品
-    url: https://www.ijang.com.tw/category-OGEE-OGEE.html
-  tw.8342#e7:
-    locator: 產品描述，智能化管理
-    published_date: null
-    publisher: 益張實業股份有限公司
-    quote_check: found
-    title: 電控移動儲物裝置
-    url: https://www.ijang.com.tw/product-%E9%9B%BB%E6%8E%A7%E7%A7%BB%E5%8B%95%E5%84%B2%E7%89%A9%E8%A3%9D%E7%BD%AE-e-msr.html
-  tw.8342#e8:
-    locator: 產品描述，與自動倉儲系統整合
-    published_date: null
-    publisher: 益張實業股份有限公司
-    quote_check: found
-    title: 自動倉儲用棧板
-    url: https://www.ijang.com.tw/product-agv-customized-pallet-in1134.html
-  tw.8342#e9:
-    locator: 印刷第101頁，關係企業董事、監察人與總經理資料；益張列為控制公司
+    title: 益張實業2026年8月26日法人說明會簡報
+    url: https://mopsov.twse.com.tw/nas/STR/834220260826M001.pdf#page=7
+  tw.8342#e23:
+    locator: 第101頁，新秀家居股份有限公司的持股資料
     published_date: '2026-04-30'
     publisher: 益張實業股份有限公司
     quote_check: found
-    title: 益張實業股份有限公司114年度年報
-    url: https://www.ijang.com.tw/proimages/2026/%E7%9B%8A%E5%BC%B5114%E5%B9%B4%E8%82%A1%E6%9D%B1%E6%9C%83%E5%B9%B4%E5%A0%B1.pdf
+    title: 益張實業股份有限公司一一四年度年報
+    url: https://www.ijang.com.tw/proimages/2026/%E7%9B%8A%E5%BC%B5114%E5%B9%B4%E8%82%A1%E6%9D%B1%E6%9C%83%E5%B9%B4%E5%A0%B1.pdf#page=105
+  tw.8342#e24:
+    locator: 第102頁，益張控股及奕天馬的持股資料
+    published_date: '2026-04-30'
+    publisher: 益張實業股份有限公司
+    quote_check: found
+    title: 益張實業股份有限公司一一四年度年報
+    url: https://www.ijang.com.tw/proimages/2026/%E7%9B%8A%E5%BC%B5114%E5%B9%B4%E8%82%A1%E6%9D%B1%E6%9C%83%E5%B9%B4%E5%A0%B1.pdf#page=106
+  tw.8342#e25:
+    locator: 第102頁，奕天馬股份有限公司的持股資料；業務見第100頁
+    published_date: '2026-04-30'
+    publisher: 益張實業股份有限公司
+    quote_check: found
+    title: 益張實業股份有限公司一一四年度年報
+    url: https://www.ijang.com.tw/proimages/2026/%E7%9B%8A%E5%BC%B5114%E5%B9%B4%E8%82%A1%E6%9D%B1%E6%9C%83%E5%B9%B4%E5%A0%B1.pdf#page=106
+  tw.8342#e26:
+    locator: PDF第47頁，附註二五，與非控制權益之交易
+    published_date: '2026-03-20'
+    publisher: 益張實業股份有限公司
+    quote_check: found
+    title: 益張實業股份有限公司及子公司114年度合併財務報告
+    url: https://www.ijang.com.tw/proimages/2025/2025_Q4_%E5%90%88%E4%BD%B5%E8%B2%A1%E5%A0%B1.pdf#page=47
+  tw.8342#e27:
+    locator: PDF第34頁，附註十一，子公司
+    published_date: '2026-03-20'
+    publisher: 益張實業股份有限公司
+    quote_check: found
+    title: 益張實業股份有限公司及子公司114年度合併財務報告
+    url: https://www.ijang.com.tw/proimages/2025/2025_Q4_%E5%90%88%E4%BD%B5%E8%B2%A1%E5%A0%B1.pdf#page=34
+  tw.8342#e28:
+    locator: PDF第34頁，附註十二，採用權益法之投資
+    published_date: '2026-03-20'
+    publisher: 益張實業股份有限公司
+    quote_check: found
+    title: 益張實業股份有限公司及子公司114年度合併財務報告
+    url: https://www.ijang.com.tw/proimages/2025/2025_Q4_%E5%90%88%E4%BD%B5%E8%B2%A1%E5%A0%B1.pdf#page=34

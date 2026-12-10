@@ -8,151 +8,617 @@ industry:
   l0_code: '20'
   l0_name: 其他業
   l0_name_en: Others
-  l1: auto
-  l1_name: 汽車與運具
-  l1_name_en: Automotive & Mobility
-  l2: auto.vehicles
-  l2_name: 汽機車
-  l2_name_en: Autos & Motorcycles
-  l3: auto.oem
-  l3_name: 整車與機車
-  l3_name_en: Vehicles & Motorcycles
-chain: chain.auto
-chain_stage:
-  agreement: both
-  also:
-  - stage: parts
-    stage_name: 汽車零組件與模組
-    tier: midstream
-  reason: 沙灘車占營收44.72%為最大單項，主要製造整車，另有車輛零件業務。
-  stage: oem
-  stage_name: 整車與售後
-  tier: downstream
-primary_chain_position: midstream
-summary_short: 製造沙灘車、機車及搬運車，提供電動車代工，並透過子公司經營風電海事服務。
-summary_long: 合騏工業以自創ADLY品牌經營車輛業務，主要產品包括多功能休閒車（沙灘車）、機車與農用搬運車，並提供OEM、ODM代工。2025年營收以沙灘車占44.72%最多，其他車種及零件占33.24%、機車占11.05%，其餘10.99%為投資收入。產品亦涵蓋電動沙灘車、電動搬運車及電動高爾夫球車代工。海事業務透過子公司屹海風電科技與屹海船舶發展，服務包括船舶租賃、離岸風場海事工程及風機維運；年報載明風電維運作業船已正式投入營運。
+  l1: energy
+  l1_name: 能源
+  l1_name_en: Energy & Utilities
+  l2: energy.green
+  l2_name: 綠能
+  l2_name_en: Renewable Energy
+  l3: green.wind
+  l3_name: 風電
+  l3_name_en: Wind Power
+primary_chain_position: downstream
+summary_short: 合併營收以離岸風電船舶租賃為主，另有沙灘車製造、高爾夫球車代工及儲能業務。
+summary_long: 合騏2026年前三季合併營收以租賃部門為主，約占91.4%，運輸製造部約占8.2%，電力部門約占0.4%。全資子公司屹海風電以屹海一號支援離岸風機安裝與維運，間接子公司屹海船舶以盛裕之風提供風場維運船租賃，並於2026年公告定期租船合約。合騏以自有品牌ADLY行銷車輛，製造沙灘車與農用搬運車，也承接淳安電子的高爾夫球車代工訂單，並與亞通利大能源合資開發儲能案場。
 segments:
 - evidence_ids:
-  - e2
-  id: seg_atv
-  name: 多功能休閒車（沙灘車）
-  period: '2025'
-  revenue_share_pct: 44.72
+  - e01
+  - e02
+  id: vessel_leasing
+  name: 租賃部門（離岸風電船舶）
+  period: 2026-01至2026-09
+  revenue_share_pct: 91.4
 - evidence_ids:
-  - e2
-  id: seg_motorcycle
-  name: 機車
-  period: '2025'
-  revenue_share_pct: 11.05
+  - e01
+  - e06
+  id: vehicle_manufacturing
+  name: 運輸製造部
+  period: 2026-01至2026-09
+  revenue_share_pct: 8.2
 - evidence_ids:
-  - e2
-  id: seg_other_vehicles_parts
-  name: 其他車種及零件
-  period: '2025'
-  revenue_share_pct: 33.24
-- evidence_ids:
-  - e2
-  id: seg_investment
-  name: 其他－投資收入
-  period: '2025'
-  revenue_share_pct: 10.99
+  - e01
+  id: power
+  name: 電力部門
+  period: 2026-01至2026-09
+  revenue_share_pct: 0.4
 main_theme: theme.ev
 themes:
 - also: []
   stage: vehicle
   theme: theme.ev
   tier: downstream
+- also: []
+  stage: engineering
+  theme: theme.power_grid
+  tier: downstream
 relations:
-  subsidiaries:
-  - as_of: '2026-05-22'
+  customers:
+  - as_of: '2026-09-30'
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 風電海事船舶業務子公司
+    detail: 合併財報所列關係人銷貨
     details:
-    - 風電海事船舶業務子公司
-    edge: e171c1ee4df79
+    - 合併財報所列關係人銷貨
+    edge: eed9fecdc8fed
     evidence_level: primary
-    id: org.yihai-shipping
-    name: 屹海船舶股份有限公司
+    id: tw.6179
+    name: 亞通
     ranking_basis: unranked
     share_basis: null
     share_pct: null
     weight: 1
-  - as_of: '2026-05-22'
+  - as_of: '2025-11-20'
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 離岸風電海事工程及維運服務子公司
+    detail: L2及L4高爾夫球車OEM代工
     details:
-    - 離岸風電海事工程及維運服務子公司
-    edge: eca1bc4261bff
+    - L2及L4高爾夫球車OEM代工
+    edge: ed4cad0ca0083
     evidence_level: primary
-    id: org.yihai-wind-power-technology
+    id: tw.6283
+    name: 淳安
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  partners:
+  - as_of: '2025-11-20'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 合資開發儲能案場
+    details:
+    - 合資開發儲能案場
+    edge: ed579881038fb
+    evidence_level: primary
+    id: tw.6179
+    name: 亞通
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  subsidiaries:
+  - as_of: '2026-09-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 一般投資業全資子公司
+    details:
+    - 一般投資業全資子公司
+    edge: e3af835a0db03
+    evidence_level: primary
+    id: org.ge-lin-investment
+    name: 格林投資股份有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-09-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 案場土地開發子公司
+    details:
+    - 案場土地開發子公司
+    edge: e3b0288dd80f6
+    evidence_level: primary
+    id: org.heya-land-development
+    name: 合亞土地開發股份有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-09-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 再生能源子公司
+    details:
+    - 再生能源子公司
+    edge: ebb39490baacb
+    evidence_level: primary
+    id: org.rui-li-ya-energy
+    name: 瑞利亞能源股份有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-09-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 再生能源儲能子公司
+    details:
+    - 再生能源儲能子公司
+    edge: e59301abace41
+    evidence_level: primary
+    id: org.ya-ge-yi-energy-storage
+    name: 亞格一儲能股份有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-09-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 全資船舶租賃子公司
+    details:
+    - 全資船舶租賃子公司
+    edge: ef59d8b9c6a43
+    evidence_level: primary
+    id: org.yi-hai-offshore-technology
     name: 屹海風電科技股份有限公司
     ranking_basis: unranked
     share_basis: null
     share_pct: null
     weight: 1
+  - as_of: '2026-09-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 離岸風場維運船租賃間接子公司
+    details:
+    - 離岸風場維運船租賃間接子公司
+    edge: e5d0c9c73c7d7
+    evidence_level: primary
+    id: org.yi-hai-shipping
+    name: 屹海船舶股份有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  suppliers:
+  - as_of: '2026-09-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 風電安裝船技術服務
+    details:
+    - 風電安裝船技術服務
+    edge: efcdac03e77da
+    evidence_level: primary
+    id: org.co-asia-windpower-technology-engineering
+    name: CO-ASIA WINDPOWER TECHNOLOGY ENGINEERING PTE. LTD.
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2025-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: E-T04320 II電動搬運車用馬達與控制器
+    details:
+    - E-T04320 II電動搬運車用馬達與控制器
+    edge: e2785b300882a
+    evidence_level: primary
+    id: org.viettron-technology
+    name: 越創科技股份有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  transactions:
+  - amount: 不超過美金1.3億元
+    as_of: '2025-11-20'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 屹海風電購置自升式風機安裝船
+    details:
+    - 屹海風電購置自升式風機安裝船
+    edge: ef7990b41ec19
+    event_date: '2024-09-05'
+    events:
+    - amount: 不超過美金1.3億元
+      detail: 屹海風電購置自升式風機安裝船
+      event_date: '2024-09-05'
+    evidence_level: primary
+    id: org.co-asia-windpower-technology-pte-ltd
+    name: Co-Asia Windpower Technology Pte, Ltd.
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: null
+    as_of: 2024-11
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 投資風力發電機組運維業者
+    details:
+    - 投資風力發電機組運維業者
+    edge: ed8e0a825cc61
+    event_date: null
+    events:
+    - amount: null
+      detail: 投資風力發電機組運維業者
+      event_date: null
+    evidence_level: media
+    id: org.feng-yuan-self-energy
+    name: 風元自能科技股份有限公司
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: 新台幣75,950仟元
+    as_of: '2026-09-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 屹海風電處分屹海船舶49%股權
+    details:
+    - 屹海風電處分屹海船舶49%股權
+    edge: e0e7c18c9d2db
+    event_date: null
+    events:
+    - amount: 新台幣75,950仟元
+      detail: 屹海風電處分屹海船舶49%股權
+      event_date: null
+    evidence_level: primary
+    id: org.masafa-ventures
+    name: Masafa Ventures FZ-LLC
+    ranking_basis: unranked
+    role: seller
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: 歐元4275萬元
+    as_of: '2025-11-20'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 屹海船舶購置盛裕之風維運船
+    details:
+    - 屹海船舶購置盛裕之風維運船
+    edge: e5db415458998
+    event_date: '2025-10-03'
+    events:
+    - amount: 歐元4275萬元
+      detail: 屹海船舶購置盛裕之風維運船
+      event_date: '2025-10-03'
+    evidence_level: primary
+    id: org.norwind-breeze
+    name: Norwind Breeze AS
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: 新台幣2.2億元
+    as_of: '2025-09-08'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 2024年8月屹海風電現金增資
+    details:
+    - 2024年8月屹海風電現金增資
+    - 2025年1月屹海風電現金增資
+    - 2025年3月屹海風電現金增資
+    - 2025年9月屹海風電現金增資
+    edge: eee20ec55cd44
+    event_date: '2024-08-07'
+    events:
+    - amount: 新台幣6.5億元
+      detail: 2025年9月屹海風電現金增資
+      event_date: '2025-09-08'
+    - amount: 新台幣2.8億元
+      detail: 2025年3月屹海風電現金增資
+      event_date: '2025-03-11'
+    - amount: 新台幣10億元
+      detail: 2025年1月屹海風電現金增資
+      event_date: '2025-01-06'
+    - amount: 新台幣2.2億元
+      detail: 2024年8月屹海風電現金增資
+      event_date: '2024-08-07'
+    evidence_level: primary
+    id: org.yi-hai-offshore-technology
+    name: 屹海風電科技股份有限公司
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: 新台幣323,850仟元
+    as_of: '2026-05-06'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 屹海風電累計現金增資屹海船舶
+    details:
+    - 屹海風電累計現金增資屹海船舶
+    edge: e1df3c752f9f6
+    event_date: '2026-05-06'
+    events:
+    - amount: 新台幣323,850仟元
+      detail: 屹海風電累計現金增資屹海船舶
+      event_date: '2026-05-06'
+    evidence_level: primary
+    id: org.yi-hai-shipping
+    name: 屹海船舶股份有限公司
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: 新台幣37.9萬元
+    as_of: 2024-06
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 買入合亞通海船業少數股權
+    details:
+    - 買入合亞通海船業少數股權
+    edge: e8bbe9cb837c9
+    event_date: null
+    events:
+    - amount: 新台幣37.9萬元
+      detail: 買入合亞通海船業少數股權
+      event_date: null
+    evidence_level: primary
+    id: tw.6179
+    name: 亞通
+    ranking_basis: unranked
+    role: seller
+    share_basis: null
+    share_pct: null
+    weight: 1
+unresolved_mentions:
+- 屹海船舶2026年7月20日離岸風電維運船租約的承租方，公告稱國內某公司。
+- 屹海船舶2026年9月9日離岸風電維運船租約的承租方，公告稱國內某公司。
+- 2025年年報以甲公司、乙公司及丙公司代稱的主要銷貨客戶。
+- 2025年年報所列2026年第一季主要銷貨客戶丁公司。
+- 2025年年報以甲代稱的主要進貨供應商。
 website: www.hercheemoto.com.tw
 tax_id: '66338721'
 incorporated: '1975-10-09'
 listed: '2002-10-29'
-as_of: '2026-10-18'
+as_of: '2026-11-27'
 confidence: ai_cross_checked
 has_research: true
 evidence:
-  tw.8937#e2:
-    locator: 第34頁，營業比重表；數字依序為113年度金額、占比及114年度金額、占比
+  tw.8937#e01:
+    locator: 第63頁，十四、部門資訊，欄序為運輸製造部、電力部門、租賃部門、其他、調整及沖銷、合計
+    published_date: '2026-11-11'
+    publisher: 合騏工業股份有限公司
+    quote_check: not_found
+    title: 合騏工業股份有限公司及子公司115年第三季合併財務報告
+    url: https://doc.twse.com.tw/server-java/t57sb01?step=9&kind=A&co_id=8937&filename=202603_8937_AI1.pdf
+  tw.8937#e02:
+    locator: 第51頁，最近年度重大資本支出對財務業務之影響
     published_date: '2026-05-22'
     publisher: 合騏工業股份有限公司
     quote_check: not_found
     title: 合騏工業股份有限公司114年度年報
-    url: https://doc.twse.com.tw/server-java/t57sb01?co_id=8937&colorchg=1&kind=F&step=9&filename=2025_8937_20260622F04.pdf
-  tw.8937#e3:
-    locator: 第35頁，產業上、中、下游之關聯性
+    url: https://doc.twse.com.tw/server-java/t57sb01?step=9&kind=F&co_id=8937&filename=2025_8937_20260622F04.pdf
+  tw.8937#e03:
+    locator: 船隊擴展計劃，第一階段
+    published_date: null
+    publisher: 屹海風電科技股份有限公司
+    quote_check: found
+    title: 里程碑
+    url: https://www.yihaioffshore.com/about002
+  tw.8937#e04:
+    locator: 第12頁，屹海風電科技重大里程碑
+    published_date: '2025-11-20'
+    publisher: 合騏工業股份有限公司
+    quote_check: unreachable
+    title: 合騏工業股份有限公司2025年11月20日法人說明會
+    url: https://shop.nstock.tw/api/v2/stock-financial-report/report?type=0&url=https%3A%2F%2Fmopsov.twse.com.tw%2Fnas%2FSTR%2F893720251120M001.pdf
+  tw.8937#e05:
+    locator: 第42頁，市場分析，競爭利基
     published_date: '2026-05-22'
     publisher: 合騏工業股份有限公司
     quote_check: not_found
     title: 合騏工業股份有限公司114年度年報
-    url: https://doc.twse.com.tw/server-java/t57sb01?co_id=8937&colorchg=1&kind=F&step=9&filename=2025_8937_20260622F04.pdf
-  tw.8937#e4:
-    locator: 第34頁，目前之商品（服務）項目第1至4項
+    url: https://doc.twse.com.tw/server-java/t57sb01?step=9&kind=F&co_id=8937&filename=2025_8937_20260622F04.pdf
+  tw.8937#e06:
+    locator: 第1頁，公司簡介
+    published_date: '2025-11-20'
+    publisher: 合騏工業股份有限公司
+    quote_check: unreachable
+    title: 合騏工業股份有限公司2025年11月20日法人說明會
+    url: https://shop.nstock.tw/api/v2/stock-financial-report/report?type=0&url=https%3A%2F%2Fmopsov.twse.com.tw%2Fnas%2FSTR%2F893720251120M001.pdf
+  tw.8937#e07:
+    locator: 第3頁，主要產品
+    published_date: '2025-11-20'
+    publisher: 合騏工業股份有限公司
+    quote_check: unreachable
+    title: 合騏工業股份有限公司2025年11月20日法人說明會
+    url: https://shop.nstock.tw/api/v2/stock-financial-report/report?type=0&url=https%3A%2F%2Fmopsov.twse.com.tw%2Fnas%2FSTR%2F893720251120M001.pdf
+  tw.8937#e08:
+    locator: 第9頁，OEM及ODM專業代工服務
+    published_date: '2025-11-20'
+    publisher: 合騏工業股份有限公司
+    quote_check: unreachable
+    title: 合騏工業股份有限公司2025年11月20日法人說明會
+    url: https://shop.nstock.tw/api/v2/stock-financial-report/report?type=0&url=https%3A%2F%2Fmopsov.twse.com.tw%2Fnas%2FSTR%2F893720251120M001.pdf
+  tw.8937#e09:
+    locator: 公司簡介
+    published_date: null
+    publisher: 淳安電子股份有限公司
+    quote_check: found
+    title: 關於淳安
+    url: https://www.soe-ele.com/about/
+  tw.8937#e10:
+    locator: 第41頁，技術及研發概況，E-T04320 II電動搬運車
     published_date: '2026-05-22'
     publisher: 合騏工業股份有限公司
     quote_check: not_found
     title: 合騏工業股份有限公司114年度年報
-    url: https://doc.twse.com.tw/server-java/t57sb01?co_id=8937&colorchg=1&kind=F&step=9&filename=2025_8937_20260622F04.pdf
-  tw.8937#e5:
-    locator: 第42頁，競爭利基第1項
+    url: https://doc.twse.com.tw/server-java/t57sb01?step=9&kind=F&co_id=8937&filename=2025_8937_20260622F04.pdf
+  tw.8937#e11:
+    locator: 關於越創、輕型載具動力系統
+    published_date: null
+    publisher: 越創科技股份有限公司
+    quote_check: found
+    title: 越創科技 VIETTRON
+    url: https://www.viettron.com/tw
+  tw.8937#e12:
+    locator: 2024消息列表，5月
+    published_date: null
+    publisher: 屹海風電科技股份有限公司
+    quote_check: found
+    title: 最新消息
+    url: https://www.yihaioffshore.com/latestnews
+  tw.8937#e13:
+    locator: 第15頁，列入合併財務報告之子公司及持股
+    published_date: '2026-11-11'
+    publisher: 合騏工業股份有限公司
+    quote_check: not_found
+    title: 合騏工業股份有限公司及子公司115年第三季合併財務報告
+    url: https://doc.twse.com.tw/server-java/t57sb01?step=9&kind=A&co_id=8937&filename=202603_8937_AI1.pdf
+  tw.8937#e14:
+    locator: 第5、6及17項，交易金額、交易相對人及用途
+    published_date: '2026-05-06'
+    publisher: 合騏工業股份有限公司（MoneyDJ轉載重大訊息）
+    quote_check: found
+    title: 代子公司屹海風電科技股份有限公司公告累積增資屹海船舶股份有限公司交易金額達新台幣3億元以上
+    url: https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=e7a350ed-c25b-4ed8-842f-e1163353a1f1
+  tw.8937#e15:
+    locator: 第12頁，屹海風電科技重大里程碑
+    published_date: '2025-11-20'
+    publisher: 合騏工業股份有限公司
+    quote_check: unreachable
+    title: 合騏工業股份有限公司2025年11月20日法人說明會
+    url: https://shop.nstock.tw/api/v2/stock-financial-report/report?type=0&url=https%3A%2F%2Fmopsov.twse.com.tw%2Fnas%2FSTR%2F893720251120M001.pdf
+  tw.8937#e16:
+    locator: 第5項，主要內容
+    published_date: '2026-07-20'
+    publisher: 合騏工業股份有限公司（MoneyDJ轉載重大訊息）
+    quote_check: found
+    title: 代子公司公告與國內某公司簽訂離岸風電維運船(SOV)定期租船契約
+    url: https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=37412a33-8aa2-4e09-b560-4548d362f711
+  tw.8937#e17:
+    locator: 第2項及第5項，契約相對人及主要內容
+    published_date: '2026-09-09'
+    publisher: 合騏工業股份有限公司（PChome股市轉載重大訊息）
+    quote_check: not_found
+    title: 代子公司公告與國內某公司簽訂離岸風電維運船(SOV)定期租船契約
+    url: https://pchome.megatime.com.tw/news/cat1/20260909/9700008937202609091.html
+  tw.8937#e18:
+    locator: 第11頁，儲能市場
+    published_date: '2025-11-20'
+    publisher: 合騏工業股份有限公司
+    quote_check: unreachable
+    title: 合騏工業股份有限公司2025年11月20日法人說明會
+    url: https://shop.nstock.tw/api/v2/stock-financial-report/report?type=0&url=https%3A%2F%2Fmopsov.twse.com.tw%2Fnas%2FSTR%2F893720251120M001.pdf
+  tw.8937#e19:
+    locator: 第51頁，關係人交易，銷貨收入
+    published_date: '2026-11-11'
+    publisher: 合騏工業股份有限公司
+    quote_check: not_found
+    title: 合騏工業股份有限公司及子公司115年第三季合併財務報告
+    url: https://doc.twse.com.tw/server-java/t57sb01?step=9&kind=A&co_id=8937&filename=202603_8937_AI1.pdf
+  tw.8937#e20:
+    locator: 第57頁，重大或有事項及未認列之合約承諾
+    published_date: '2026-11-11'
+    publisher: 合騏工業股份有限公司
+    quote_check: not_found
+    title: 合騏工業股份有限公司及子公司115年第三季合併財務報告
+    url: https://doc.twse.com.tw/server-java/t57sb01?step=9&kind=A&co_id=8937&filename=202603_8937_AI1.pdf
+  tw.8937#e21:
+    locator: 第15頁，列入合併財務報告之子公司及持股
+    published_date: '2026-11-11'
+    publisher: 合騏工業股份有限公司
+    quote_check: not_found
+    title: 合騏工業股份有限公司及子公司115年第三季合併財務報告
+    url: https://doc.twse.com.tw/server-java/t57sb01?step=9&kind=A&co_id=8937&filename=202603_8937_AI1.pdf
+  tw.8937#e22:
+    locator: 第15頁，列入合併財務報告之子公司及持股
+    published_date: '2026-11-11'
+    publisher: 合騏工業股份有限公司
+    quote_check: not_found
+    title: 合騏工業股份有限公司及子公司115年第三季合併財務報告
+    url: https://doc.twse.com.tw/server-java/t57sb01?step=9&kind=A&co_id=8937&filename=202603_8937_AI1.pdf
+  tw.8937#e23:
+    locator: 第15頁，列入合併財務報告之子公司及持股
+    published_date: '2026-11-11'
+    publisher: 合騏工業股份有限公司
+    quote_check: not_found
+    title: 合騏工業股份有限公司及子公司115年第三季合併財務報告
+    url: https://doc.twse.com.tw/server-java/t57sb01?step=9&kind=A&co_id=8937&filename=202603_8937_AI1.pdf
+  tw.8937#e24:
+    locator: 第15頁，列入合併財務報告之子公司及持股
+    published_date: '2026-11-11'
+    publisher: 合騏工業股份有限公司
+    quote_check: not_found
+    title: 合騏工業股份有限公司及子公司115年第三季合併財務報告
+    url: https://doc.twse.com.tw/server-java/t57sb01?step=9&kind=A&co_id=8937&filename=202603_8937_AI1.pdf
+  tw.8937#e25:
+    locator: 第38頁，儲能產業的現況與發展
     published_date: '2026-05-22'
     publisher: 合騏工業股份有限公司
     quote_check: not_found
     title: 合騏工業股份有限公司114年度年報
-    url: https://doc.twse.com.tw/server-java/t57sb01?co_id=8937&colorchg=1&kind=F&step=9&filename=2025_8937_20260622F04.pdf
-  tw.8937#e6:
-    locator: 第2頁，114年主要研發成果表第4項
-    published_date: '2026-05-22'
+    url: https://doc.twse.com.tw/server-java/t57sb01?step=9&kind=F&co_id=8937&filename=2025_8937_20260622F04.pdf
+  tw.8937#e26:
+    locator: 公告第1至4項，交易標的、金額與相對人
+    published_date: '2024-07-15'
+    publisher: 合騏工業股份有限公司（玉山證券轉載重大訊息）
+    quote_check: found
+    title: 合騏董事會決議子公司屹海風電科技擬購置離岸風機安裝船舶，上限1.3億美元
+    url: https://m.esunsec.com.tw/news/instant-detail.aspx?id=%7BBA6E272A-0D73-4051-8955-D2201BE7F00D%7D
+  tw.8937#e27:
+    locator: 第5、6及11項，金額、交易相對人及設立屹海船舶
+    published_date: '2025-11-05'
+    publisher: 合騏工業股份有限公司（MoneyDJ轉載重大訊息）
+    quote_check: found
+    title: 代子公司屹海風電科技股份有限公司公告擬設立新公司購置風電維運船舶(補充交易對象)
+    url: https://www.moneydj.com/KMDJ/news/newsviewer.aspx?a=74120b5c-8964-495e-977d-a503e9ea8ee6
+  tw.8937#e28:
+    locator: 第15頁，合併子公司，註（1）
+    published_date: '2026-11-11'
     publisher: 合騏工業股份有限公司
     quote_check: not_found
-    title: 合騏工業股份有限公司114年度年報
-    url: https://doc.twse.com.tw/server-java/t57sb01?co_id=8937&colorchg=1&kind=F&step=9&filename=2025_8937_20260622F04.pdf
-  tw.8937#e7:
-    locator: 第51頁，最近年度重大資本支出對財務業務之影響第1項
-    published_date: '2026-05-22'
+    title: 合騏工業股份有限公司及子公司115年第三季合併財務報告
+    url: https://doc.twse.com.tw/server-java/t57sb01?step=9&kind=A&co_id=8937&filename=202603_8937_AI1.pdf
+  tw.8937#e29:
+    locator: 第41頁，與非控制權益之權益交易
+    published_date: '2026-11-11'
     publisher: 合騏工業股份有限公司
     quote_check: not_found
-    title: 合騏工業股份有限公司114年度年報
-    url: https://doc.twse.com.tw/server-java/t57sb01?co_id=8937&colorchg=1&kind=F&step=9&filename=2025_8937_20260622F04.pdf
-  tw.8937#e8:
-    locator: 第51頁，最近年度重大資本支出對財務業務之影響第1項
-    published_date: '2026-05-22'
-    publisher: 合騏工業股份有限公司
-    quote_check: not_found
-    title: 合騏工業股份有限公司114年度年報
-    url: https://doc.twse.com.tw/server-java/t57sb01?co_id=8937&colorchg=1&kind=F&step=9&filename=2025_8937_20260622F04.pdf
-  tw.8937#e9:
-    locator: 第51頁，船舶營運模式
-    published_date: '2026-05-22'
-    publisher: 合騏工業股份有限公司
-    quote_check: not_found
-    title: 合騏工業股份有限公司114年度年報
-    url: https://doc.twse.com.tw/server-java/t57sb01?co_id=8937&colorchg=1&kind=F&step=9&filename=2025_8937_20260622F04.pdf
+    title: 合騏工業股份有限公司及子公司115年第三季合併財務報告
+    url: https://doc.twse.com.tw/server-java/t57sb01?step=9&kind=A&co_id=8937&filename=202603_8937_AI1.pdf
+  tw.8937#e30:
+    locator: 報導末段，風元自能科技投資
+    published_date: '2024-11-26'
+    publisher: 時報資訊（nStock轉載）
+    quote_check: found
+    title: 《其他股》合騏重金搶攻離岸風場商機
+    url: https://www.nstock.tw/news/article_c?id=20241126-031303130000
+  tw.8937#e31:
+    locator: 公告第1至4項，增資標的及金額
+    published_date: '2024-08-07'
+    publisher: 合騏工業股份有限公司（MoneyDJ轉載重大訊息）
+    quote_check: found
+    title: 合騏董事會通過增資子公司屹海風電科技，計2.2億元
+    url: https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=d312b98b-0e2b-40ad-821a-3d82b1051789
+  tw.8937#e32:
+    locator: 公告第1至4項，增資標的及金額
+    published_date: '2025-01-06'
+    publisher: 合騏工業股份有限公司（鉅亨網轉載重大訊息）
+    quote_check: found
+    title: 合騏公告本公司董事會決議通過對子公司屹海風電科技股份有限公司增資案
+    url: https://news.cnyes.com/news/id/5827167
+  tw.8937#e33:
+    locator: 公告第3及15項，交易總金額及用途
+    published_date: '2025-03-11'
+    publisher: 合騏工業股份有限公司（MoneyDJ轉載重大訊息）
+    quote_check: found
+    title: 合騏董事會通過對子公司屹海風電科技增資案，計2.8億元
+    url: https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=9984be99-a146-47ff-99e9-86cbb04e060f
+  tw.8937#e34:
+    locator: 公告第5至6項與第17項，金額、對象及用途
+    published_date: '2025-09-08'
+    publisher: 合騏工業股份有限公司（MoneyDJ轉載重大訊息）
+    quote_check: found
+    title: 合騏董事會通過對子公司屹海風電科技增資案，計6.5億元
+    url: https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=272196db-8f6a-4df9-bcf1-3c8f6c715cc6

@@ -17,27 +17,30 @@ industry:
   l3: mach.hvac
   l3_name: 空調與冷凍設備
   l3_name_en: HVAC & Refrigeration
-primary_chain_position: downstream
-summary_short: 以空調製造與銷售為主，另經營液晶顯示器及生活家電。
-summary_long: 禾聯碩主要經營空調、液晶顯示器及生活家電，產品涵蓋洗衣機、冰箱、冷凍櫃與小家電。2025年度空調營收占68.16%，為主要收入來源；液晶顯示器占11.83%，其餘生活家電、服務維修零件與原物料等合計占20.01%。液晶顯示產品線包含MiniLED顯示技術。集團透過全資子公司聯碩電器製造冷氣及視訊盒、禾雄電器製造冰箱，另持有禾聯電器、夏禾電器販賣及山田和風家電等全資銷售子公司。
+primary_chain_position: not_applicable
+summary_short: 以自有品牌 HERAN 銷售空調為主，另銷售液晶顯示器及生活家電。
+summary_long: 禾聯碩經營自有家電品牌 HERAN，製造及銷售空調和液晶顯示器，也銷售冰箱、洗衣機與小家電。2025 年空調銷售額為新臺幣 44.09 億元，約占整體營收 68%，為最大收入來源。經銷商是主要銷售通路，另有量販、3C 門市與電商通路。空調產品包含 R32 變頻分離式機種，液晶產品包含 Mini LED 智慧顯示器。集團內由聯碩電器組裝空調，山田和風家電經營 YAMADA 品牌，夏禾電器販賣代理 SHARP 空調和冷凍櫃。
 segments:
 - evidence_ids:
-  - e1
-  id: seg_ac
+  - e02
+  - e03
+  id: air_conditioning
   name: 空調
   period: '2025'
   revenue_share_pct: 68.16
 - evidence_ids:
-  - e1
-  id: seg_display
+  - e02
+  - e04
+  id: lcd
   name: 液晶顯示器
   period: '2025'
   revenue_share_pct: 11.83
 - evidence_ids:
-  - e1
-  - e2
-  id: seg_other
-  name: 其他：生活家電、服務維修零件及原物料等
+  - e02
+  - e05
+  - e06
+  id: other
+  name: 其他，含生活家電
   period: '2025'
   revenue_share_pct: 20.01
 main_theme: theme.mini_led
@@ -46,146 +49,609 @@ themes:
   stage: display
   theme: theme.mini_led
   tier: downstream
+- also: []
+  stage: application
+  theme: theme.gan
+  tier: downstream
 relations:
+  competitors:
+  - as_of: 2026-07
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 臺灣家用空調
+    details:
+    - 臺灣家用空調
+    edge: ec5a25dbaf747
+    evidence_level: media
+    id: tw.1604
+    name: 聲寶
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2022-05
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 台灣家用空調
+    details:
+    - 台灣家用空調
+    edge: e271978a80714
+    evidence_level: primary
+    id: tw.1614
+    name: 三洋電
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  customers:
+  - as_of: 2026-11
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 原大潤發量販通路，現為大全聯
+    details:
+    - 原大潤發量販通路，現為大全聯
+    edge: e81d3eba4f1df
+    evidence_level: primary
+    id: org.px-mart
+    name: 全聯實業股份有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2026-11
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 台灣家樂福量販通路，現為萬家福
+    details:
+    - 台灣家樂福量販通路，現為萬家福
+    edge: e811cd42a410f
+    evidence_level: primary
+    id: org.uni-prosperity-lifestyle
+    name: 康達盛通生活事業股份有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2022-06
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 3C 家電零售通路
+    details:
+    - 3C 家電零售通路
+    edge: e93ce689792f8
+    evidence_level: primary
+    id: tw.2430
+    name: 燦坤
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2022-06
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 3C 家電零售通路
+    details:
+    - 3C 家電零售通路
+    edge: e4535384d9217
+    evidence_level: primary
+    id: tw.6281
+    name: 全國電
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2022-06
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: PChome 電商購物通路
+    details:
+    - PChome 電商購物通路
+    edge: e66db91198ada
+    evidence_level: primary
+    id: tw.8044
+    name: 網家
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2026-09
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: momo 電商購物通路
+    details:
+    - momo 電商購物通路
+    edge: e89c94eb72eaa
+    evidence_level: primary
+    id: tw.8454
+    name: 富邦媒
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  partners:
+  - as_of: '2022-11-17'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 家用空調與冷凍櫃銷售、通路及維修服務合作
+    details:
+    - 家用空調與冷凍櫃銷售、通路及維修服務合作
+    edge: e76e2f0fdc206
+    evidence_level: primary
+    id: org.sharp-taiwan
+    name: 台灣夏普
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
   subsidiaries:
-  - as_of: '2025-12-31'
+  - as_of: 2025-12
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 全資子公司；電子電器產品批發買賣
+    detail: 政府採購標案
     details:
-    - 全資子公司；電子電器產品批發買賣
-    edge: ebcfe530e39c4
+    - 政府採購標案
+    edge: e98372a100054
     evidence_level: primary
-    id: org.夏禾電器販賣股份有限公司
-    name: 夏禾電器販賣股份有限公司
-    ranking_basis: unranked
-    share_basis: null
-    share_pct: null
-    weight: 1
-  - as_of: '2025-12-31'
-    confidence: ai_cross_checked
-    counterparty_shares: []
-    detail: 全資子公司；電子電器產品批發買賣
-    details:
-    - 全資子公司；電子電器產品批發買賣
-    edge: e11acd3426d77
-    evidence_level: primary
-    id: org.山田和風家電股份有限公司
-    name: 山田和風家電股份有限公司
-    ranking_basis: unranked
-    share_basis: null
-    share_pct: null
-    weight: 1
-  - as_of: '2025-12-31'
-    confidence: ai_cross_checked
-    counterparty_shares: []
-    detail: 全資子公司；電子電器產品批發買賣
-    details:
-    - 全資子公司；電子電器產品批發買賣
-    edge: ec5a7e8eba6ef
-    evidence_level: primary
-    id: org.禾聯電器股份有限公司
+    id: org.heran-electric
     name: 禾聯電器股份有限公司
     ranking_basis: unranked
     share_basis: null
     share_pct: null
     weight: 1
-  - as_of: '2025-12-31'
+  - as_of: 2025-12
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 全資子公司；冰箱製造
+    detail: 冰箱與冷凍櫃製造
     details:
-    - 全資子公司；冰箱製造
-    edge: e518dabe0ad97
+    - 冰箱與冷凍櫃製造
+    edge: e24bd1ab30751
     evidence_level: primary
-    id: org.禾雄電器股份有限公司
+    id: org.hexiong-electric
     name: 禾雄電器股份有限公司
     ranking_basis: unranked
     share_basis: null
     share_pct: null
     weight: 1
-  - as_of: '2025-12-31'
+  - as_of: 2025-12
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 全資子公司；冷氣及視訊盒製造
+    detail: 空調組裝製造
     details:
-    - 全資子公司；冷氣及視訊盒製造
-    edge: ef10f3176434f
+    - 空調組裝製造
+    edge: e6159d661f258
     evidence_level: primary
-    id: org.聯碩電器股份有限公司
+    id: org.lianshuo-electric
     name: 聯碩電器股份有限公司
     ranking_basis: unranked
     share_basis: null
     share_pct: null
     weight: 1
+  - as_of: 2025-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 代理 SHARP 空調及冷凍櫃
+    details:
+    - 代理 SHARP 空調及冷凍櫃
+    edge: edc1285c33dec
+    evidence_level: primary
+    id: org.shaher-air-tech
+    name: 夏禾電器販賣股份有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2025-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 經營 YAMADA 山田品牌
+    details:
+    - 經營 YAMADA 山田品牌
+    edge: e28406dcc06b4
+    evidence_level: primary
+    id: org.yamada-home
+    name: 山田和風家電股份有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  suppliers:
+  - as_of: 2025-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 集團內進貨
+    details:
+    - 集團內進貨
+    edge: e52718e484af4
+    evidence_level: primary
+    id: org.lianshuo-electric
+    name: 聯碩電器股份有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2013-04-08'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 2013年三款4K UHD電視用面板
+    details:
+    - 2013年三款4K UHD電視用面板
+    edge: e3d188808671d
+    evidence_level: media
+    id: tw.3481
+    name: 群創
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  transactions:
+  - amount: 新臺幣8,080,927元／月（禾聯碩月租，未稅）
+    as_of: '2025-12-23'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 桃園龜山廠辦與停車場續租，取得使用權資產
+    details:
+    - 桃園龜山廠辦與停車場續租，取得使用權資產
+    edge: e1518b165f4ba
+    event_date: '2025-12-23'
+    events:
+    - amount: 新臺幣8,080,927元／月（禾聯碩月租，未稅）
+      detail: 桃園龜山廠辦與停車場續租，取得使用權資產
+      event_date: '2025-12-23'
+    evidence_level: primary
+    id: org.holian
+    name: 禾聯股份有限公司
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: 新臺幣50,000仟元
+    as_of: 2024-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 子公司現金增資
+    details:
+    - 子公司現金增資
+    edge: ee9f1808b2897
+    event_date: '2024-08-12'
+    events:
+    - amount: 新臺幣50,000仟元
+      detail: 子公司現金增資
+      event_date: '2024-08-12'
+    evidence_level: primary
+    id: org.shaher-air-tech
+    name: 夏禾電器販賣股份有限公司
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: 新臺幣30,000,000元（設立登記資本額）
+    as_of: '2025-05-23'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 投資設立全資家電子公司
+    details:
+    - 投資設立全資家電子公司
+    edge: e206bd29e18f8
+    event_date: null
+    events:
+    - amount: 新臺幣30,000,000元（設立登記資本額）
+      detail: 投資設立全資家電子公司
+      event_date: null
+    evidence_level: primary
+    id: org.yamada-home
+    name: 山田和風家電股份有限公司
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+unresolved_mentions:
+- 小家電委外代工廠，2026年4月公司主管說明未具名。
+- 液晶顯示器半成品供應商 B3，年報以代碼揭露。
+- 空調半成品供應商 B4、B6，年報以代碼揭露。
+- 主要銷貨客戶 A1、A11，年報以代碼揭露。
+- 全台經銷商，法人說明會揭露合計家數。
 website: www.heran.com.tw
 tax_id: '80333058'
 incorporated: '2002-05-06'
 listed: '2019-05-24'
-as_of: '2026-10-20'
+as_of: '2026-12-03'
 confidence: ai_cross_checked
 has_research: true
 evidence:
-  tw.5283#e1:
-    locator: 印刷頁56，主要產品之營業比重；欄序為113年度及114年度
-    published_date: '2026-06-04'
+  tw.5283#e01:
+    locator: 第3頁，基本資料，主要業務
+    published_date: '2026-04-23'
     publisher: 禾聯碩股份有限公司
     quote_check: found
-    title: 禾聯碩股份有限公司114年度年報
-    url: https://cdn.financialreports.eu/financialreports/media/filings/52469/2026/RNS/52469_rns_2026-06-04_ad1a3984-a923-4f8e-a8b1-099c74d26a1e.pdf
-  tw.5283#e2:
-    locator: 印刷頁56，主要產品之營業比重註解
-    published_date: '2026-06-04'
+    title: 禾聯碩股份有限公司2026年度第一次法人說明會
+    url: https://mopsov.twse.com.tw/nas/STR/528320260423M001.pdf#page=3
+  tw.5283#e02:
+    locator: 第11頁，空調、液晶、生活家電、其他的2025年銷售額
+    published_date: '2026-04-23'
     publisher: 禾聯碩股份有限公司
     quote_check: found
-    title: 禾聯碩股份有限公司114年度年報
-    url: https://cdn.financialreports.eu/financialreports/media/filings/52469/2026/RNS/52469_rns_2026-06-04_ad1a3984-a923-4f8e-a8b1-099c74d26a1e.pdf
-  tw.5283#e3:
-    locator: 印刷頁56，公司目前之商品及服務項目
-    published_date: '2026-06-04'
+    title: 禾聯碩股份有限公司2026年度第一次法人說明會
+    url: https://mopsov.twse.com.tw/nas/STR/528320260423M001.pdf#page=11
+  tw.5283#e03:
+    locator: 114年度年報營收分布表，空調列，年度原始文件第60頁
+    published_date: null
+    publisher: 樹懶生活
+    quote_check: not_found
+    title: 5283 禾聯碩 年報查詢
+    url: https://treelazy.com/stock/5283
+  tw.5283#e04:
+    locator: 114年度年報營收分布表，液晶顯示器列，年度原始文件第60頁
+    published_date: null
+    publisher: 樹懶生活
+    quote_check: not_found
+    title: 5283 禾聯碩 年報查詢
+    url: https://treelazy.com/stock/5283
+  tw.5283#e05:
+    locator: 114年度年報營收分布表，其他列，年度原始文件第60頁
+    published_date: null
+    publisher: 樹懶生活
+    quote_check: not_found
+    title: 5283 禾聯碩 年報查詢
+    url: https://treelazy.com/stock/5283
+  tw.5283#e06:
+    locator: 營運概況，業務範圍，營業比重表附註及現有商品
+    published_date: null
     publisher: 禾聯碩股份有限公司
+    quote_check: unreachable
+    title: HERAN Co., Ltd. 2024 Annual Report
+    url: https://www.heran.com.tw/wp-content/uploads/annual-report-114_EN.pdf
+  tw.5283#e07:
+    locator: 第1頁，序號30，AA092，獲選廠商禾聯碩股份有限公司
+    published_date: null
+    publisher: 台灣精品
     quote_check: found
-    title: 禾聯碩股份有限公司114年度年報
-    url: https://cdn.financialreports.eu/financialreports/media/filings/52469/2026/RNS/52469_rns_2026-06-04_ad1a3984-a923-4f8e-a8b1-099c74d26a1e.pdf
-  tw.5283#e4:
-    locator: 印刷頁56，液晶產品布局
-    published_date: '2026-06-04'
-    publisher: 禾聯碩股份有限公司
-    quote_check: found
-    title: 禾聯碩股份有限公司114年度年報
-    url: https://cdn.financialreports.eu/financialreports/media/filings/52469/2026/RNS/52469_rns_2026-06-04_ad1a3984-a923-4f8e-a8b1-099c74d26a1e.pdf
-  tw.5283#e5:
-    locator: 頁36，附註十二子公司；持股欄序為114年底及113年底
+    title: 第34屆台灣精品選拔獲選台灣精品獎名單
+    url: https://www.taiwanexcellence.org/upload/uploads/files/%E7%AC%AC34%E5%B1%86%E5%8F%B0%E7%81%A3%E7%B2%BE%E5%93%81%E7%8D%8E%E7%8D%B2%E7%8D%8E%E5%90%8D%E5%96%AE.pdf#page=1
+  tw.5283#e08:
+    locator: 第8頁，關於禾聯碩，公司基本資料
     published_date: null
     publisher: 禾聯碩股份有限公司
     quote_check: found
-    title: 禾聯碩股份有限公司及子公司民國114及113年度合併財務報告
-    url: https://cdn.financialreports.eu/financialreports/media/filings/52469/2026/RNS/52469_rns_2026-05-23_bac8cd25-4bea-4273-bd21-5af63b3c4c44.pdf
-  tw.5283#e6:
-    locator: 頁36，附註十二子公司；持股欄序為114年底及113年底
+    title: 禾聯碩2025永續報告書
+    url: https://www.heran.com.tw/uploads/pdfs/esg/5cdf11abed594c4a9c5f169116666469.pdf#page=8
+  tw.5283#e09:
+    locator: 影片說明，產品規格
+    published_date: '2025-07-06'
+    publisher: 禾聯HERAN
+    quote_check: not_found
+    title: 禾聯HERAN Google TV R系列｜色彩新進化
+    url: https://www.youtube.com/watch?v=BxcZzY0mD50
+  tw.5283#e10:
+    locator: 副總經理雷鎵駿說明製造與委外安排
+    published_date: '2026-04-23'
+    publisher: 中央通訊社
+    quote_check: found
+    title: 禾聯碩：反映成本新品漲價　副品牌拚平價市場
+    url: https://www.cna.com.tw/news/afe/202604230325.aspx
+  tw.5283#e11:
+    locator: 產品名稱、型號及廠商欄
+    published_date: null
+    publisher: 台灣精品
+    quote_check: found
+    title: 極光RGB-MiniLED智慧顯示器
+    url: https://www.taiwanexcellence.org/tw/award/product/1160604
+  tw.5283#e12:
+    locator: 電視新品段落
+    published_date: '2026-11-26'
+    publisher: 時報資訊
+    quote_check: found
+    title: 禾聯碩明年營運拚續成長 AI智慧家電、空調成長雙引擎
+    url: https://ww2.money-link.com.tw/RealTimeNews/NewsContent.aspx?PU=1002&SN=6372685001
+  tw.5283#e13:
+    locator: 型號 HX-85XU880F，技術創新說明
+    published_date: null
+    publisher: 台灣精品
+    quote_check: found
+    title: 極光RGB-MiniLED智慧顯示器
+    url: https://www.taiwanexcellence.org/tw/award/product/1160604
+  tw.5283#e14:
+    locator: 第8頁，銷售通路表，量販3C主要客戶
+    published_date: '2022-09-30'
+    publisher: 禾聯碩股份有限公司
+    quote_check: unreachable
+    title: 禾聯碩股份有限公司2022年度法人說明會
+    url: https://www.heran.com.tw/wp-content/uploads/2022/10/1110930_HERAN-Legal_person.pdf#page=8
+  tw.5283#e15:
+    locator: 第8頁，銷售通路表，電視及網路購物平台主要客戶
+    published_date: '2022-09-30'
+    publisher: 禾聯碩股份有限公司
+    quote_check: unreachable
+    title: 禾聯碩股份有限公司2022年度法人說明會
+    url: https://www.heran.com.tw/wp-content/uploads/2022/10/1110930_HERAN-Legal_person.pdf#page=8
+  tw.5283#e16:
+    locator: 標題及量販更名報導
+    published_date: '2026-06-30'
+    publisher: 中央通訊社
+    quote_check: found
+    title: 家樂福更名萬家福　台灣量販僅剩好市多為外商
+    url: https://www.cna.com.tw/news/afe/202606300033.aspx
+  tw.5283#e17:
+    locator: 網站頁尾，公司名稱及統編
+    published_date: null
+    publisher: 康達盛通生活事業股份有限公司
+    quote_check: not_found
+    title: 首頁大館別｜萬家福線上購物
+    url: https://online.uni-prosperity.com.tw/zh/%E9%A6%96%E9%A0%81%E5%A4%A7%E9%A4%A8%E5%88%A5
+  tw.5283#e18:
+    locator: 萬家福線上購物，商品名稱
+    published_date: null
+    publisher: 康達盛通生活事業股份有限公司
+    quote_check: not_found
+    title: 禾聯 HI/HO-SL112RH 1-1 R32變頻冷暖
+    url: https://online.uni-prosperity.com.tw/zh/heran-%E7%A6%BE%E8%81%AF/4061601200101.html
+  tw.5283#e19:
+    locator: 大全聯品牌故事及公司介紹
+    published_date: null
+    publisher: 桃園市政府
+    quote_check: found
+    title: 公司介紹
+    url: https://food-safety.tycg.gov.tw/TYFoodCompanyIntroduction.aspx?id=8828eb8c-2141-ec11-a1fd-005056b7f485&n=1069&sms=0
+  tw.5283#e20:
+    locator: 第36頁，2026年11月20日至12月3日活動，禾聯 HX-85XT770F
+    published_date: null
+    publisher: 全聯實業股份有限公司
+    quote_check: not_found
+    title: 大全聯暖心回饋季
+    url: https://www.pxmart.com.tw/mega/uploads/2026_11_2_vol_32_a1f38a3894.pdf#page=36
+  tw.5283#e21:
+    locator: 第2頁，第四項，全臺各賣場及網路平臺業者
+    published_date: null
+    publisher: 臺南市政府體育局
+    quote_check: found
+    title: 全臺各賣場及網路平臺業者名單
+    url: https://sports.tainan.gov.tw/app_tnsport/views/web/upload_file/MES-1687158995919.pdf#page=2
+  tw.5283#e22:
+    locator: 第2頁，第四項，PChome 經營公司
+    published_date: null
+    publisher: 臺南市政府體育局
+    quote_check: found
+    title: 全臺各賣場及網路平臺業者名單
+    url: https://sports.tainan.gov.tw/app_tnsport/views/web/upload_file/MES-1687158995919.pdf#page=2
+  tw.5283#e23:
+    locator: 第2頁，第四項，momo 購物網經營公司
+    published_date: null
+    publisher: 臺南市政府體育局
+    quote_check: found
+    title: 全臺各賣場及網路平臺業者名單
+    url: https://sports.tainan.gov.tw/app_tnsport/views/web/upload_file/MES-1687158995919.pdf#page=2
+  tw.5283#e24:
+    locator: momo購物網，商品名稱
+    published_date: null
+    publisher: 富邦媒體科技股份有限公司
+    quote_check: unreachable
+    title: HERAN 禾聯85型4K QD MiniLED智慧連網液晶顯示器
+    url: https://www.momoshop.com.tw/product/14901756
+  tw.5283#e25:
+    locator: UDN資訊科技產業報第2950期，董事長訪談
+    published_date: '2013-04-08'
+    publisher: 經濟日報
+    quote_check: not_found
+    title: 禾聯碩董座蔡金土：擴大市占 拚明年上市
+    url: https://paper.udn.com/udnpaper/PID0014/234725/web/
+  tw.5283#e26:
+    locator: 附表四，禾聯碩公司與聯碩電器公司之進貨，財報轉載
+    published_date: null
+    publisher: 禾聯碩股份有限公司
+    quote_check: unreachable
+    title: 禾聯碩股份有限公司及子公司民國114年度合併財務報告
+    url: https://financialfilings.com/filings/heran-5283/annual-report/2026/46888426/
+  tw.5283#e27:
+    locator: 附表五，禾聯碩持有聯碩電器100%及營業項目，財報轉載
+    published_date: null
+    publisher: 禾聯碩股份有限公司
+    quote_check: unreachable
+    title: 禾聯碩股份有限公司及子公司民國114年度合併財務報告
+    url: https://financialfilings.com/filings/heran-5283/annual-report/2026/46888426/
+  tw.5283#e28:
+    locator: 第9頁，禾聯碩集團成員與分工，聯碩電器
     published_date: null
     publisher: 禾聯碩股份有限公司
     quote_check: found
-    title: 禾聯碩股份有限公司及子公司民國114及113年度合併財務報告
-    url: https://cdn.financialreports.eu/financialreports/media/filings/52469/2026/RNS/52469_rns_2026-05-23_bac8cd25-4bea-4273-bd21-5af63b3c4c44.pdf
-  tw.5283#e7:
-    locator: 頁36，附註十二子公司；持股欄序為114年底及113年底
+    title: 禾聯碩2025永續報告書
+    url: https://www.heran.com.tw/uploads/pdfs/esg/5cdf11abed594c4a9c5f169116666469.pdf#page=9
+  tw.5283#e29:
+    locator: 第5頁，圖2，禾聯碩集團母子公司架構
     published_date: null
     publisher: 禾聯碩股份有限公司
     quote_check: found
-    title: 禾聯碩股份有限公司及子公司民國114及113年度合併財務報告
-    url: https://cdn.financialreports.eu/financialreports/media/filings/52469/2026/RNS/52469_rns_2026-05-23_bac8cd25-4bea-4273-bd21-5af63b3c4c44.pdf
-  tw.5283#e8:
-    locator: 頁36，附註十二子公司；持股欄序為114年底及113年底
+    title: 禾聯碩2025永續報告書
+    url: https://www.heran.com.tw/uploads/pdfs/esg/5cdf11abed594c4a9c5f169116666469.pdf#page=5
+  tw.5283#e30:
+    locator: 第9頁，通路與品牌服務體系，禾聯電器
     published_date: null
     publisher: 禾聯碩股份有限公司
     quote_check: found
-    title: 禾聯碩股份有限公司及子公司民國114及113年度合併財務報告
-    url: https://cdn.financialreports.eu/financialreports/media/filings/52469/2026/RNS/52469_rns_2026-05-23_bac8cd25-4bea-4273-bd21-5af63b3c4c44.pdf
-  tw.5283#e9:
-    locator: 頁36，附註十二子公司；持股欄序為114年底及113年底
+    title: 禾聯碩2025永續報告書
+    url: https://www.heran.com.tw/uploads/pdfs/esg/5cdf11abed594c4a9c5f169116666469.pdf#page=9
+  tw.5283#e31:
+    locator: 第9頁，專業製造體系，禾雄電器
     published_date: null
     publisher: 禾聯碩股份有限公司
     quote_check: found
-    title: 禾聯碩股份有限公司及子公司民國114及113年度合併財務報告
-    url: https://cdn.financialreports.eu/financialreports/media/filings/52469/2026/RNS/52469_rns_2026-05-23_bac8cd25-4bea-4273-bd21-5af63b3c4c44.pdf
+    title: 禾聯碩2025永續報告書
+    url: https://www.heran.com.tw/uploads/pdfs/esg/5cdf11abed594c4a9c5f169116666469.pdf#page=9
+  tw.5283#e32:
+    locator: 第9頁，通路與品牌服務體系，夏禾電器
+    published_date: null
+    publisher: 禾聯碩股份有限公司
+    quote_check: found
+    title: 禾聯碩2025永續報告書
+    url: https://www.heran.com.tw/uploads/pdfs/esg/5cdf11abed594c4a9c5f169116666469.pdf#page=9
+  tw.5283#e33:
+    locator: 第9頁，通路與品牌服務體系，山田和風
+    published_date: null
+    publisher: 禾聯碩股份有限公司
+    quote_check: found
+    title: 禾聯碩2025永續報告書
+    url: https://www.heran.com.tw/uploads/pdfs/esg/5cdf11abed594c4a9c5f169116666469.pdf#page=9
+  tw.5283#e34:
+    locator: 第18頁，附註十二，子公司
+    published_date: null
+    publisher: 禾聯碩股份有限公司
+    quote_check: unreachable
+    title: 禾聯碩股份有限公司及子公司民國114年第三季合併財務報告
+    url: https://www.heran.com.tw/wp-content/uploads/%E7%A6%BE%E8%81%AF%E7%A2%A9114Q3-IFRS%E5%90%88%E4%BD%B5%E8%B2%A1%E5%8B%99%E5%A0%B1%E5%91%8A-S.pdf#page=18
+  tw.5283#e35:
+    locator: 第130頁，序號3079，統一編號60781763
+    published_date: null
+    publisher: 經濟部
+    quote_check: found
+    title: 114年05月公司設立登記清冊
+    url: https://serv.gcis.nat.gov.tw/pub/cmpy/reportAction.do?fileName=11405ALS.pdf&method=report&reportClass=cmpy&subPath=11405#page=130
+  tw.5283#e36:
+    locator: 公開資訊觀測站公告轉載，第5項第5款
+    published_date: '2024-08-12'
+    publisher: 禾聯碩股份有限公司
+    quote_check: unreachable
+    title: 公告本公司董事會通過之重要決議事項
+    url: https://www.1458.com.tw/newsD400740.html
+  tw.5283#e37:
+    locator: 第78頁，轉投資資訊，夏禾電器販賣期末原始投資金額8萬仟元，上年底3萬仟元
+    published_date: null
+    publisher: 禾聯碩股份有限公司
+    quote_check: unreachable
+    title: 禾聯碩股份有限公司及子公司民國113年度合併財務報告
+    url: https://www.heran.com.tw/wp-content/uploads/merge_113_Q4.pdf#page=78
+  tw.5283#e38:
+    locator: 第13頁，個體現金流量表，取得子公司股權
+    published_date: null
+    publisher: 禾聯碩股份有限公司
+    quote_check: unreachable
+    title: 禾聯碩股份有限公司民國113年度個體財務報告
+    url: https://www.heran.com.tw/wp-content/uploads/single_113_Q4.pdf#page=13
+  tw.5283#e39:
+    locator: 公開資訊觀測站公告轉載，第6項交易相對人
+    published_date: '2025-12-23'
+    publisher: 禾聯碩股份有限公司
+    quote_check: found
+    title: 禾聯碩及重要子公司聯碩電器向關係人取得使用權資產
+    url: https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=2dcc7a29-ffa5-496f-bf59-c48e1acb80be
+  tw.5283#e40:
+    locator: 公開資訊觀測站公告轉載，第10項租金交付條款
+    published_date: '2025-12-23'
+    publisher: 禾聯碩股份有限公司
+    quote_check: found
+    title: 禾聯碩及重要子公司聯碩電器向關係人取得使用權資產
+    url: https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=2dcc7a29-ffa5-496f-bf59-c48e1acb80be
+  tw.5283#e41:
+    locator: 公開資訊觀測站公告轉載，第10項租期
+    published_date: '2025-12-23'
+    publisher: 禾聯碩股份有限公司
+    quote_check: found
+    title: 禾聯碩及重要子公司聯碩電器向關係人取得使用權資產
+    url: https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=2dcc7a29-ffa5-496f-bf59-c48e1acb80be
+  tw.5283#e43:
+    locator: 新聞稿，合作範圍及新公司安排
+    published_date: '2022-11-17'
+    publisher: 台灣夏普
+    quote_check: unreachable
+    title: 台灣夏普與禾聯碩擬合資成立夏禾電器販賣股份有限公司
+    url: https://tw.sharp/news/2022-11-17

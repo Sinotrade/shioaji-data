@@ -28,60 +28,123 @@ chain_stage:
   stage: rnd
   stage_name: 研發與原料
   tier: upstream
-primary_chain_position: upstream
-summary_short: 以原料藥製造銷售為主，並提供CDMO、ADC與針劑開發製造服務。
-summary_long: 台耀以原料藥開發、生產與銷售為主要業務，並提供委託研發代工生產服務。2025年合併營收中，膽固醇磷酸鹽結合劑占33.60%，維他命D衍生物占15.71%，CDMO占11.08%，類固醇占11.06%。其ADC服務涵蓋開發設計、偶聯分子與高效價藥物研發，以及GMP生產與針劑充填；自有Eribulin注射劑亦已取得歐洲上市核准。主要子公司包括台新藥、台昂生技及SynChem-Formosa，其中台新藥從事生技新藥研發。
+primary_chain_position: midstream
+summary_short: 以原料藥製造銷售為主，另提供抗體藥物複合體及無菌針劑代工。
+summary_long: 台耀開發、製造並銷售原料藥。2025 年合併營收中，膽固醇磷酸鹽結合劑占 33.60%，維生素 D 衍生物占 15.71%，委託研發代工占 11.08%。代工服務涵蓋抗體藥物複合體與無菌針劑，可從開發延伸到商業製造。自有學名藥艾日布林注射劑已取得美國及歐洲上市核准，台耀也為 XGen Pharmaceuticals DJB, Inc. 製造該產品。台耀於 2024 年收購美國 SynChem，並於 2026 年公告向 RIECKERMANN 集團採購無菌製劑生產設備及附屬系統。
 segments:
 - evidence_ids:
-  - e02
-  id: seg_binder
+  - e03
+  id: polymer_api
   name: 膽固醇磷酸鹽結合劑
   period: '2025'
   revenue_share_pct: 33.6
 - evidence_ids:
   - e03
-  id: seg_vitamin_d
-  name: 維他命D衍生物
+  id: vitamin_d_api
+  name: 維生素 D 衍生物
   period: '2025'
   revenue_share_pct: 15.71
 - evidence_ids:
   - e04
-  id: seg_cdmo
-  name: 委託研發代工生產（CDMO）
+  id: cdmo
+  name: 委託研發代工生產
   period: '2025'
   revenue_share_pct: 11.08
 - evidence_ids:
-  - e05
-  id: seg_steroid
+  - e04
+  id: steroid_api
   name: 類固醇
   period: '2025'
   revenue_share_pct: 11.06
 - evidence_ids:
-  - e06
-  id: seg_respiratory
+  - e05
+  id: respiratory_api
   name: 呼吸系統用藥
   period: '2025'
   revenue_share_pct: 9.78
 - evidence_ids:
-  - e07
-  id: seg_oncology
-  name: 抗癌活性成份
+  - e05
+  id: oncology_api
+  name: 抗癌活性成分
   period: '2025'
   revenue_share_pct: 6.82
 - evidence_ids:
-  - e08
-  id: seg_analgesic
+  - e05
+  id: antiinflammatory_api
   name: 消炎止痛劑
   period: '2025'
   revenue_share_pct: 4.15
 - evidence_ids:
-  - e09
-  id: seg_other
+  - e05
+  id: other
   name: 其他
   period: '2025'
   revenue_share_pct: 7.8
 relations:
+  competitors:
+  - as_of: '2025-12-31'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 原料藥製造及外銷市場
+    details:
+    - 原料藥製造及外銷市場
+    - 原料藥製造與銷售
+    edge: e05b3bdbedd58
+    evidence_level: primary
+    id: tw.1777
+    name: 生泰
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 2
+  - as_of: 2025-10
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 原料藥製造與銷售
+    details:
+    - 原料藥製造與銷售
+    edge: e0ac1c4ef1725
+    evidence_level: primary
+    id: tw.1789
+    name: 神隆
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
   customers:
+  - as_of: '2025-12-31'
+    confidence: ai_cross_checked
+    counterparty_shares:
+    - as_of: '2025-12-31'
+      basis: purchases
+      of: tw.6838
+      pct: 100
+    detail: TSY-0110 委託開發製造
+    details:
+    - TSY-0110 委託開發製造
+    - 藥品半成品及委託開發製造
+    edge: e7828da5d5d61
+    evidence_level: primary
+    id: tw.6838
+    name: 台新藥
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 2
+  - as_of: '2026-04-16'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 美國市場艾日布林注射劑製造
+    details:
+    - 美國市場艾日布林注射劑製造
+    edge: e1bf764c29d1d
+    evidence_level: primary
+    id: org.xgen-pharmaceuticals-djb
+    name: XGen Pharmaceuticals DJB, Inc.
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
   - as_of: '2025-09-30'
     confidence: ai_cross_checked
     counterparty_shares: []
@@ -111,11 +174,28 @@ relations:
     share_pct: null
     weight: 1
   partners:
-  - as_of: '2026-10-28'
+  - as_of: '2025-11-10'
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: ADC與生物偶聯藥物開發製造
+    detail: TLX-054注射針劑共同開發
     details:
+    - TLX-054注射針劑共同開發
+    - 共同開發 TLX-054 注射針劑
+    edge: edbedb9915173
+    evidence_level: primary
+    id: tw.1799
+    name: 易威
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 2
+  - as_of: 2026-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 抗體藥物複合體共同開發及製造服務
+    details:
+    - 抗體藥物複合體共同開發及製造服務
+    - 艾日布林注射劑台灣總經銷
     - ADC與生物偶聯藥物開發製造
     edge: eb3316926948d
     evidence_level: primary
@@ -124,15 +204,127 @@ relations:
     ranking_basis: unranked
     share_basis: null
     share_pct: null
-    weight: 1
-  subsidiaries:
-  - as_of: '2026-06-30'
+    weight: 2
+  - as_of: 2026-12
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 生技新藥研發子公司
+    detail: 北美學名藥銷售代理
     details:
-    - 生技新藥研發子公司
-    - 母公司
+    - 北美學名藥銷售代理
+    edge: e979e5cc0dbe4
+    evidence_level: primary
+    id: org.acic-pharmaceuticals
+    name: ACIC Pharmaceuticals
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2026-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 美國與加拿大客製化服務接洽代理
+    details:
+    - 美國與加拿大客製化服務接洽代理
+    edge: e3c3551f7c4fc
+    evidence_level: primary
+    id: org.austin-chemical-company
+    name: Austin Chemical Company
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-09-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 日本市場原料藥與製劑通路合作
+    details:
+    - 日本市場原料藥與製劑通路合作
+    edge: eb7155e57ea3c
+    evidence_level: primary
+    id: org.formosa-laboratories-japan
+    name: Formosa Laboratories Japan 株式會社
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2025-11-28'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 艾日布林注射劑指定醫院經銷服務
+    details:
+    - 艾日布林注射劑指定醫院經銷服務
+    edge: e60ffdd0d3935
+    evidence_level: primary
+    id: org.iu-an-pharma
+    name: 侑安藥品股份有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-04-20'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 神經疾病抗體藥物複合體委託開發製造合作
+    details:
+    - 神經疾病抗體藥物複合體委託開發製造合作
+    edge: ea266f3d34b09
+    evidence_level: primary
+    id: org.jiksak-bioengineering
+    name: Jiksak Bioengineering, Inc.
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2025-07-29'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 開發第二原料藥來源
+    details:
+    - 開發第二原料藥來源
+    edge: edb38b1473afd
+    evidence_level: primary
+    id: tw.4166
+    name: 友霖
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2026-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: TSY-110與TSY-120開發與製造合作
+    details:
+    - TSY-110與TSY-120開發與製造合作
+    edge: ebe4871df634f
+    evidence_level: primary
+    id: tw.6838
+    name: 台新藥
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2022-03
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 呼吸治療藥品與醫用霧化器合作備忘錄
+    details:
+    - 呼吸治療藥品與醫用霧化器合作備忘錄
+    edge: ec177df2254d6
+    evidence_level: primary
+    id: tw.6934
+    name: 心誠鎂
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  subsidiaries:
+  - as_of: '2026-09-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 受台耀控制的生技新藥研發子公司
+    details:
+    - 受台耀控制的生技新藥研發子公司
+    - 最終母公司
     edge: eda4e9bc758b4
     evidence_level: primary
     id: tw.6838
@@ -141,12 +333,54 @@ relations:
     share_basis: null
     share_pct: null
     weight: 2
-  - as_of: '2026-06-30'
+  - as_of: '2026-09-30'
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 有機合成與合約研究子公司
+    detail: 台新藥持有的日本間接子公司
     details:
-    - 有機合成與合約研究子公司
+    - 台新藥持有的日本間接子公司
+    edge: ee23929c2580d
+    evidence_level: primary
+    id: org.activus-pharma
+    name: Activus Pharma Co., Ltd.
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-09-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 全資生技新藥研發子公司
+    details:
+    - 全資生技新藥研發子公司
+    edge: e7fb8e66e05d7
+    evidence_level: primary
+    id: org.aupa-biopharma
+    name: 台昂生技股份有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-09-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 開曼群島全資投資子公司
+    details:
+    - 開曼群島全資投資子公司
+    edge: e3df5328a30c3
+    evidence_level: primary
+    id: org.epione-investment-cayman
+    name: Epione Investment Cayman Limited
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-09-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 美國全資合約研究子公司
+    details:
+    - 美國全資合約研究子公司
     edge: eb53c8c2672cc
     evidence_level: primary
     id: org.synchem-formosa
@@ -155,130 +389,361 @@ relations:
     share_basis: null
     share_pct: null
     weight: 1
-  - as_of: '2026-06-30'
+  transactions:
+  - amount: 新台幣650,557,000元（美金20,545,000）
+    as_of: '2026-05-12'
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 生技新藥研發子公司
+    detail: 取得無菌製劑生產設備及附屬系統
     details:
-    - 生技新藥研發子公司
-    edge: ee26cf4b3192d
+    - 取得無菌製劑生產設備及附屬系統
+    edge: e613aaf107ac7
+    event_date: '2026-05-12'
+    events:
+    - amount: 新台幣650,557,000元（美金20,545,000）
+      detail: 取得無菌製劑生產設備及附屬系統
+      event_date: '2026-05-12'
     evidence_level: primary
-    id: org.tai-ang-biotechnology
-    name: 台昂生技股份有限公司
+    id: org.rieckermann
+    name: RIECKERMANN 集團
     ranking_basis: unranked
+    role: buyer
     share_basis: null
     share_pct: null
     weight: 1
+  - amount: 新台幣28,898仟元
+    as_of: '2024-06-01'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 收購美國 SynChem 全部股權
+    details:
+    - 收購美國 SynChem 全部股權
+    edge: e58c901ec25e5
+    event_date: '2024-06-03'
+    events:
+    - amount: 新台幣28,898仟元
+      detail: 收購美國 SynChem 全部股權
+      event_date: '2024-06-03'
+    evidence_level: primary
+    id: org.synchem-formosa
+    name: SynChem-Formosa, Inc.
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: 新台幣3,396仟元
+    as_of: '2025-05-06'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 取得辦公室及實驗室使用權資產
+    details:
+    - 取得辦公室及實驗室使用權資產
+    edge: e2e7306d702ae
+    event_date: '2025-05-06'
+    events:
+    - amount: 新台幣3,396仟元
+      detail: 取得辦公室及實驗室使用權資產
+      event_date: '2025-05-06'
+    evidence_level: primary
+    id: tw.6838
+    name: 台新藥
+    ranking_basis: unranked
+    role: seller
+    share_basis: null
+    share_pct: null
+    weight: 1
+unresolved_mentions:
+- AC 公司，2025 年銷貨淨額占比 12.53%，年報以代碼揭露。
+- CF 公司，2025 年銷貨淨額占比 10.08%，年報以代碼揭露。
+- G 公司，化學原料供應商，2025 年進貨淨額占比 15.42%，年報以代碼揭…
+- H 公司，生產類固醇用原料供應商，2025 年進貨淨額占比 12.60%，年報…
+- 2024 年 8 月 9 日台耀出售台新藥 0.07% 股權的買方，個體財報未…
 website: www.formosalab.com
 tax_id: '96922622'
 incorporated: '1995-12-29'
 listed: '2011-03-01'
-as_of: '2026-10-20'
+as_of: '2026-12-03'
 confidence: ai_cross_checked
 has_research: true
 evidence:
   tw.4746#e01:
-    locator: 印刷頁75，業務內容／業務範圍
-    published_date: null
-    publisher: 台耀化學股份有限公司
+    locator: 第 1 頁，股票代號及公司基本資料
+    published_date: '2026-11-02'
+    publisher: 臺灣證券交易所
     quote_check: found
-    title: 台耀化學股份有限公司2025年年報
-    url: https://www.formosalab.com/storage/architecture/page~139/page~142/page~209/2026-06-05-02.pdf
-  tw.4746#e02:
-    locator: 印刷頁75，主要產品之營業比重，膽固醇磷酸鹽結合劑列，114年度營收淨額及比重
-    published_date: null
-    publisher: 台耀化學股份有限公司
-    quote_check: found
-    title: 台耀化學股份有限公司2025年年報
-    url: https://www.formosalab.com/storage/architecture/page~139/page~142/page~209/2026-06-05-02.pdf
+    title: 臺灣證券交易所個股資訊
+    url: https://www.twse.com.tw/pdf/ch/4746_ch.pdf#page=1
   tw.4746#e03:
-    locator: 印刷頁75，主要產品之營業比重，維他命D衍生物列，114年度營收淨額及比重
-    published_date: null
-    publisher: 台耀化學股份有限公司
+    locator: 第 75 頁，公司主要產品之營業比重，114 年度欄
+    published_date: '2026-06-05'
+    publisher: 台耀化學
     quote_check: found
-    title: 台耀化學股份有限公司2025年年報
-    url: https://www.formosalab.com/storage/architecture/page~139/page~142/page~209/2026-06-05-02.pdf
+    title: 台耀化學 114 年度年報
+    url: https://www.formosalab.com/storage/architecture/page~139/page~142/page~209/2026-06-05-02.pdf#page=79
   tw.4746#e04:
-    locator: 印刷頁75，主要產品之營業比重，委託研發代工生產列，114年度營收淨額及比重
-    published_date: null
-    publisher: 台耀化學股份有限公司
+    locator: 第 75 頁，公司主要產品之營業比重，114 年度欄
+    published_date: '2026-06-05'
+    publisher: 台耀化學
     quote_check: found
-    title: 台耀化學股份有限公司2025年年報
-    url: https://www.formosalab.com/storage/architecture/page~139/page~142/page~209/2026-06-05-02.pdf
+    title: 台耀化學 114 年度年報
+    url: https://www.formosalab.com/storage/architecture/page~139/page~142/page~209/2026-06-05-02.pdf#page=79
   tw.4746#e05:
-    locator: 印刷頁75，主要產品之營業比重，類固醇列，114年度營收淨額及比重
-    published_date: null
-    publisher: 台耀化學股份有限公司
+    locator: 第 75 頁，公司主要產品之營業比重，114 年度欄
+    published_date: '2026-06-05'
+    publisher: 台耀化學
     quote_check: found
-    title: 台耀化學股份有限公司2025年年報
-    url: https://www.formosalab.com/storage/architecture/page~139/page~142/page~209/2026-06-05-02.pdf
+    title: 台耀化學 114 年度年報
+    url: https://www.formosalab.com/storage/architecture/page~139/page~142/page~209/2026-06-05-02.pdf#page=79
   tw.4746#e06:
-    locator: 印刷頁75，主要產品之營業比重，呼吸系統用藥列，114年度營收淨額及比重
+    locator: 供應鏈管理
     published_date: null
-    publisher: 台耀化學股份有限公司
+    publisher: 台耀化學
     quote_check: found
-    title: 台耀化學股份有限公司2025年年報
-    url: https://www.formosalab.com/storage/architecture/page~139/page~142/page~209/2026-06-05-02.pdf
+    title: 供應商管理
+    url: https://www.formosalab.com/tw/sustainability-151-192-page447
   tw.4746#e07:
-    locator: 印刷頁75，主要產品之營業比重，抗癌活性成份列，114年度營收淨額及比重
+    locator: 抗體藥物複合體客製化服務
     published_date: null
-    publisher: 台耀化學股份有限公司
-    quote_check: found
-    title: 台耀化學股份有限公司2025年年報
-    url: https://www.formosalab.com/storage/architecture/page~139/page~142/page~209/2026-06-05-02.pdf
-  tw.4746#e08:
-    locator: 印刷頁75，主要產品之營業比重，消炎止痛劑列，114年度營收淨額及比重
-    published_date: null
-    publisher: 台耀化學股份有限公司
-    quote_check: found
-    title: 台耀化學股份有限公司2025年年報
-    url: https://www.formosalab.com/storage/architecture/page~139/page~142/page~209/2026-06-05-02.pdf
-  tw.4746#e09:
-    locator: 印刷頁75，主要產品之營業比重，其他列，114年度營收淨額及比重
-    published_date: null
-    publisher: 台耀化學股份有限公司
-    quote_check: found
-    title: 台耀化學股份有限公司2025年年報
-    url: https://www.formosalab.com/storage/architecture/page~139/page~142/page~209/2026-06-05-02.pdf
-  tw.4746#e10:
-    locator: 第16頁，CDMO服務
-    published_date: '2026-08-14'
-    publisher: 台耀化學股份有限公司
-    quote_check: found
-    title: 台耀2026年8月14日法人說明會簡報
-    url: https://www.formosalab.com/storage/architecture/page~139/page~142/page~210/20260814.pdf
-  tw.4746#e11:
-    locator: 一站式方案
-    published_date: null
-    publisher: 台耀化學股份有限公司
+    publisher: 台耀化學
     quote_check: found
     title: 抗體藥物複合體
     url: https://www.formosalab.com/tw/bioconjugation-adc
-  tw.4746#e12:
-    locator: 新聞標題；發布日依官網首頁新聞列表
+  tw.4746#e08:
+    locator: 針劑開發與製造服務
+    published_date: null
+    publisher: 台耀化學
+    quote_check: found
+    title: 針劑客製化服務
+    url: https://www.formosalab.com/tw/cdmo-injectable
+  tw.4746#e09:
+    locator: 新聞稿首段
+    published_date: '2026-03-17'
+    publisher: 台耀化學
+    quote_check: found
+    title: Eribulin 注射劑取得美國 FDA 學名藥申請核准
+    url: https://www.formosalab.com/tw/news-list-page691
+  tw.4746#e10:
+    locator: 新聞稿標題
     published_date: '2026-05-13'
-    publisher: 台耀化學股份有限公司
+    publisher: 台耀化學
     quote_check: found
-    title: 台耀化學開發之 Eribulin Injectable 學名藥已取得歐洲上市核准。
+    title: 台耀化學開發之 Eribulin Injectable 學名藥已取得歐洲上市核准
     url: https://www.formosalab.com/tw/news-list-page698
+  tw.4746#e11:
+    locator: 完整處方標籤，製造委託方與製造商
+    published_date: '2026-03-16'
+    publisher: 美國國家醫學圖書館 DailyMed
+    quote_check: found
+    title: Eribulin Mesylate Injection
+    url: https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=4d3a9ac3-10e9-cad5-e063-6394a90a461f&version=1
+  tw.4746#e12:
+    locator: 產品上市新聞
+    published_date: '2026-04-16'
+    publisher: XGen Pharmaceuticals DJB, Inc.
+    quote_check: found
+    title: Eribulin Mesylate Injection
+    url: https://xgenpharmadjb.com/2026/04/16/eribulin-mesylate-injection/
   tw.4746#e13:
-    locator: 第13頁，附註四（三）列入合併財務報告之子公司；投資公司為台耀
-    published_date: '2026-08-13'
-    publisher: 台耀化學股份有限公司
+    locator: PDF 第 85 頁，TSY-0110 開發專案
+    published_date: null
+    publisher: 台新藥
     quote_check: found
-    title: 台耀化學股份有限公司及子公司115年第二季合併財務報告
-    url: https://www.formosalab.com/storage/architecture/page~139/page~140/page~165/2026_Q2.pdf
+    title: 台新藥上市前現金增資公開說明書
+    url: https://www.formosapharma.com/wp-content/uploads/2024/06/%E5%8F%B0%E6%96%B0%E8%97%A5%E4%B8%8A%E5%B8%82%E5%89%8D%E7%8F%BE%E5%A2%9E%E5%85%AC%E8%AA%AA%E6%9B%B8%E7%A8%BF%E6%9C%AC_1130625%E7%94%B3%E5%A0%B1%E7%94%A8v4.pdf#page=85
   tw.4746#e14:
-    locator: 第13頁，附註四（三）列入合併財務報告之子公司；投資公司為台耀
-    published_date: '2026-08-13'
-    publisher: 台耀化學股份有限公司
+    locator: 台康生技與台耀化學整合服務
+    published_date: null
+    publisher: 台康生技
     quote_check: found
-    title: 台耀化學股份有限公司及子公司115年第二季合併財務報告
-    url: https://www.formosalab.com/storage/architecture/page~139/page~140/page~165/2026_Q2.pdf
+    title: 抗體藥物複合體與生物偶聯藥物
+    url: https://zh-tw.eirgenix.com/antibody-drug-conjugate
   tw.4746#e15:
-    locator: 第14頁，附註四（三）子公司表，SynChem-Formosa列；投資公司為台耀
-    published_date: '2026-08-13'
-    publisher: 台耀化學股份有限公司
+    locator: 銷售服務安排第 1 項
+    published_date: '2025-11-28'
+    publisher: 台耀化學
     quote_check: found
-    title: 台耀化學股份有限公司及子公司115年第二季合併財務報告
-    url: https://www.formosalab.com/storage/architecture/page~139/page~140/page~165/2026_Q2.pdf
+    title: 本公司艾日布林注射劑上市
+    url: https://www.formosalab.com/tw/news-list-page676
+  tw.4746#e16:
+    locator: 銷售服務安排第 2 項
+    published_date: '2025-11-28'
+    publisher: 台耀化學
+    quote_check: found
+    title: 本公司艾日布林注射劑上市
+    url: https://www.formosalab.com/tw/news-list-page676
+  tw.4746#e17:
+    locator: 公司基本資料及歷次登記資料，統編 70402317
+    published_date: null
+    publisher: 經濟部
+    quote_check: found
+    title: 侑安藥品股份有限公司商工登記公示資料
+    url: https://findbiz.nat.gov.tw/fts/company/70402317
+  tw.4746#e18:
+    locator: 新聞稿首段
+    published_date: '2026-04-20'
+    publisher: 台耀化學
+    quote_check: found
+    title: 台耀化學攜手 Jiksak Bioengineering 推進神經疾病 ADC 創新療法
+    url: https://www.formosalab.com/tw/news-list-page694
+  tw.4746#e19:
+    locator: 新聞稿首段
+    published_date: '2025-11-12'
+    publisher: 台耀化學
+    quote_check: found
+    title: 台耀化學與易威生醫策略聯盟共同開發 TLX-054 注射針劑
+    url: https://www.formosalab.com/tw/news-list-page672
+  tw.4746#e20:
+    locator: 公司更名及掛牌紀錄
+    published_date: null
+    publisher: 易威生醫
+    quote_check: found
+    title: 易威生醫公司沿革
+    url: https://www.easywellbio.com/zh-tw/about_history.php
+  tw.4746#e21:
+    locator: ACIC Pharmaceuticals
+    published_date: null
+    publisher: 台耀化學
+    quote_check: found
+    title: 合作夥伴
+    url: https://www.formosalab.com/tw/business-partner
+  tw.4746#e22:
+    locator: Austin Chemical Company
+    published_date: null
+    publisher: 台耀化學
+    quote_check: found
+    title: 合作夥伴
+    url: https://www.formosalab.com/tw/business-partner
+  tw.4746#e23:
+    locator: Formosa Laboratories Japan，日本市場業務
+    published_date: null
+    publisher: 台耀化學
+    quote_check: found
+    title: 合作夥伴
+    url: https://www.formosalab.com/tw/business-partner
+  tw.4746#e24:
+    locator: 附註七，關係人之名稱及關係
+    published_date: '2026-11-13'
+    publisher: 台耀化學
+    quote_check: found
+    title: 台耀化學 115 年第三季合併財報
+    url: https://www.formosalab.com/storage/architecture/page~139/page~140/page~165/2026_Q3.pdf#page=47
+  tw.4746#e25:
+    locator: 附表五，Formosa Laboratories Japan 株式會社列
+    published_date: '2026-11-13'
+    publisher: 台耀化學
+    quote_check: found
+    title: 台耀化學 115 年第三季合併財報
+    url: https://www.formosalab.com/storage/architecture/page~139/page~140/page~165/2026_Q3.pdf#page=69
+  tw.4746#e26:
+    locator: 公司沿革，民國 111 年 3 月
+    published_date: null
+    publisher: 心誠鎂行動醫電
+    quote_check: found
+    title: 心誠鎂行動醫電 112 年度年報
+    url: https://hcmed-inno.com/files/shareholders_meeting/1724134434515.pdf#page=10
+  tw.4746#e27:
+    locator: 報導首段
+    published_date: '2022-03-07'
+    publisher: 自由時報
+    quote_check: found
+    title: 心誠鎂結盟台耀、台新藥 搶攻全球呼吸治療藥 CDMO 商機
+    url: https://ec.ltn.com.tw/article/breakingnews/3851112
+  tw.4746#e28:
+    locator: PDF 第 55 頁，產品之競爭情形
+    published_date: null
+    publisher: 台耀化學
+    quote_check: unreachable
+    title: 台耀化學公開說明書
+    url: https://www.entrust.com.tw/upload/entrust/otherInfo/202002_4746_B12_20200317_163630.pdf#page=55
+  tw.4746#e29:
+    locator: PDF 第 108 頁，我國原料藥產業
+    published_date: null
+    publisher: 經濟部產業發展署
+    quote_check: unreachable
+    title: 2025 生技產業白皮書
+    url: https://v6.biopharm.org.tw/images/2025/2025%20Biotechnology%20Industry%20in%20Taiwan%28V1001%29.pdf#page=108
+  tw.4746#e30:
+    locator: 附表五，台新藥股份有限公司列
+    published_date: '2026-11-13'
+    publisher: 台耀化學
+    quote_check: found
+    title: 台耀化學 115 年第三季合併財報
+    url: https://www.formosalab.com/storage/architecture/page~139/page~140/page~165/2026_Q3.pdf#page=69
+  tw.4746#e31:
+    locator: 附註四，合併基礎，台新藥持股註解
+    published_date: '2026-11-13'
+    publisher: 台耀化學
+    quote_check: found
+    title: 台耀化學 115 年第三季合併財報
+    url: https://www.formosalab.com/storage/architecture/page~139/page~140/page~165/2026_Q3.pdf#page=14
+  tw.4746#e32:
+    locator: 附表五，台昂生技股份有限公司列
+    published_date: '2026-11-13'
+    publisher: 台耀化學
+    quote_check: found
+    title: 台耀化學 115 年第三季合併財報
+    url: https://www.formosalab.com/storage/architecture/page~139/page~140/page~165/2026_Q3.pdf#page=69
+  tw.4746#e33:
+    locator: 公司介紹首段
+    published_date: null
+    publisher: SynChem-Formosa
+    quote_check: found
+    title: SynChem-Formosa Company
+    url: https://www.synchem-formosa.com/about-list-102-page181
+  tw.4746#e34:
+    locator: 附表五，SynChem-Formosa, Inc. 列
+    published_date: '2026-11-13'
+    publisher: 台耀化學
+    quote_check: found
+    title: 台耀化學 115 年第三季合併財報
+    url: https://www.formosalab.com/storage/architecture/page~139/page~140/page~165/2026_Q3.pdf#page=69
+  tw.4746#e35:
+    locator: 附表五，Epione Investment Cayman Limited 列
+    published_date: '2026-11-13'
+    publisher: 台耀化學
+    quote_check: found
+    title: 台耀化學 115 年第三季合併財報
+    url: https://www.formosalab.com/storage/architecture/page~139/page~140/page~165/2026_Q3.pdf#page=69
+  tw.4746#e36:
+    locator: 附表五，Activus Pharma Co., Ltd. 列
+    published_date: '2026-11-13'
+    publisher: 台耀化學
+    quote_check: found
+    title: 台耀化學 115 年第三季合併財報
+    url: https://www.formosalab.com/storage/architecture/page~139/page~140/page~165/2026_Q3.pdf#page=69
+  tw.4746#e37:
+    locator: PDF 第 48 頁，企業合併，單位為新台幣仟元
+    published_date: null
+    publisher: 台耀化學
+    quote_check: found
+    title: 台耀化學 113 年第二季合併財報英文版
+    url: https://www.formosalab.com/storage/architecture/page~139/page~140/page~165/2024_Q2_en.pdf#page=48
+  tw.4746#e38:
+    locator: 公司新聞稿首段
+    published_date: '2024-06-03'
+    publisher: 台耀化學
+    quote_check: found
+    title: Formosa Laboratories Completes the Acquisition of Synchem to Expand North American CDMO Footprint
+    url: https://www.prnewswire.com/news-releases/formosa-laboratories-completes-the-acquisition-of-synchem-to-expand-north-american-cdmo-footprint-302160495.html
+  tw.4746#e39:
+    locator: PDF 第 46 頁，處分子公司權益，單位為新台幣仟元
+    published_date: null
+    publisher: 台耀化學
+    quote_check: found
+    title: 台耀化學 113 年度個體財務報告
+    url: https://www.formosalab.com/storage/architecture/page~139/page~140/page~165/2024_Q4_Induvidual.pdf#page=46
+  tw.4746#e40:
+    locator: 重大訊息第 1 至 2 項，標的物及事實發生日
+    published_date: '2026-05-12'
+    publisher: 台耀化學
+    quote_check: found
+    title: 本公司取得生產設備，同一對象一年內累積金額逾新台幣五億元
+    url: https://www.formosalab.com/tw/material-announcement-page697
+  tw.4746#e41:
+    locator: 重大訊息第 5 至 6 項，金額及交易相對人
+    published_date: '2026-05-12'
+    publisher: 台耀化學
+    quote_check: found
+    title: 本公司取得生產設備，同一對象一年內累積金額逾新台幣五億元
+    url: https://www.formosalab.com/tw/material-announcement-page697

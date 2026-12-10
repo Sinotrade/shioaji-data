@@ -11,12 +11,12 @@ industry:
   l1: tech
   l1_name: 科技
   l1_name_en: Technology
-  l2: tech.distribution
-  l2_name: 電子通路
-  l2_name_en: Electronics Distribution
-  l3: dist.components
-  l3_name: 電子零組件通路
-  l3_name_en: Electronic Components Distribution
+  l2: tech.semi
+  l2_name: 半導體
+  l2_name_en: Semiconductors
+  l3: semi.distribution
+  l3_name: IC 通路
+  l3_name_en: IC Distribution
 chain: chain.semiconductor
 chain_stage:
   agreement: both
@@ -26,36 +26,41 @@ chain_stage:
   stage_name: IC 通路與模組
   tier: downstream
 primary_chain_position: downstream
-summary_short: 以DRAM等記憶體產品貿易為主，兼營保健食品開發與銷售。
-summary_long: 立萬利創新經營電子產品貿易及保健食品開發、銷售，儲存裝置包括DRAM等記憶體產品。2025年儲存裝置占營收64.93%，保健食品及其他產品占35.07%；2026年上半年兩者分別為94.63%及5.37%。保健產品包括威客維DHA與維生素D3滴液、滴滴鮮滴雞精、森一接骨木莓粉包，另代理NYO3南極磷蝦油。威剛科技為最終母公司，直接子公司包括Longevity Wealth Limited、振聯投資及宏琦投資，另有深圳間接子公司。
+summary_short: 以DRAM等記憶體產品貿易為主要營收來源，兼營保健食品開發與銷售。
+summary_long: 立萬利以電子產品貿易為主要營收來源，買賣DRAM等記憶體產品，並開發與銷售保健食品。電子產品占2025年營收64.93%，2026年前三季占93.70%，同期生技產品占6.30%。保健產品包括威客維、森一、滴滴鮮及代理的NYO3南極磷蝦油，透過藥妝店、連鎖藥局與電商銷售。威剛科技是最終母公司，占立萬利2026年前三季進貨的98%，同期亦向立萬利集團購買商品或勞務。立萬利於2025年7月以新臺幣2,486萬元認購博士旺創新的私募普通股。
 segments:
 - evidence_ids:
   - e02
-  id: storage_2025
-  name: 儲存裝置
-  period: '2025'
-  revenue_share_pct: 64.93
+  - e04
+  id: electronics
+  name: 電子產品
+  period: 2026年1月至9月
+  revenue_share_pct: 93.7
 - evidence_ids:
   - e03
-  id: other_2025
-  name: 其他（保健食品及其他產品）
-  period: '2025'
-  revenue_share_pct: 35.07
-- evidence_ids:
-  - e02
-  id: storage_2026h1
-  name: 儲存裝置
-  period: 2026-01-01至2026-06-30
-  revenue_share_pct: 94.63
-- evidence_ids:
-  - e03
-  id: other_2026h1
-  name: 其他（保健食品及其他產品）
-  period: 2026-01-01至2026-06-30
-  revenue_share_pct: 5.37
+  - e04
+  id: health
+  name: 生技產品
+  period: 2026年1月至9月
+  revenue_share_pct: 6.3
 relations:
+  customers:
+  - as_of: '2026-09-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 關係人商品或勞務銷售
+    details:
+    - 關係人商品或勞務銷售
+    edge: ecbf3183a6374
+    evidence_level: primary
+    id: tw.3260
+    name: 威剛
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
   parents:
-  - as_of: '2025-12-31'
+  - as_of: '2026-09-30'
     confidence: ai_cross_checked
     counterparty_shares: []
     detail: 最終母公司
@@ -69,159 +74,548 @@ relations:
     share_basis: null
     share_pct: null
     weight: 1
-  subsidiaries:
-  - as_of: '2025-12-31'
+  partners:
+  - as_of: '2024-12-31'
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 直接全資子公司；一般投資
+    detail: 生技品牌生產與銷售授權
     details:
-    - 直接全資子公司；一般投資
-    edge: e93cefa59c1dd
+    - 生技品牌生產與銷售授權
+    - 生技品牌授權
+    edge: e1b79cd78c481
     evidence_level: primary
-    id: org.longevity-wealth-limited
-    name: Longevity Wealth Limited
+    id: tw.3555
+    name: 博士旺
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 2
+  - as_of: 2025-04
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 康是美保健食品授權銷售通路
+    details:
+    - 康是美保健食品授權銷售通路
+    edge: e0be5c28511f8
+    evidence_level: primary
+    id: org.cosmed
+    name: 統一生活事業股份有限公司
     ranking_basis: unranked
     share_basis: null
     share_pct: null
     weight: 1
-  - as_of: '2025-12-31'
+  - as_of: 2025-04
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 直接全資子公司；一般投資
+    detail: 東森購物保健食品授權電商通路
     details:
-    - 直接全資子公司；一般投資
-    edge: e510ecfae521f
+    - 東森購物保健食品授權電商通路
+    edge: e50aa64f8dab1
     evidence_level: primary
-    id: org.宏琦投資有限公司
+    id: org.etmall
+    name: 東森得易購股份有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-11-20'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 威客維保健食品聯名
+    details:
+    - 威客維保健食品聯名
+    edge: e5bfb3635f3c8
+    evidence_level: primary
+    id: org.三麗鷗
+    name: 三麗鷗
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2025-04
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 大樹藥局保健食品授權銷售通路
+    details:
+    - 大樹藥局保健食品授權銷售通路
+    edge: e642c0c5d3020
+    evidence_level: primary
+    id: tw.6469
+    name: 大樹
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2025-04
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: momo保健食品授權電商通路
+    details:
+    - momo保健食品授權電商通路
+    edge: e5ba66e343420
+    evidence_level: primary
+    id: tw.8454
+    name: 富邦媒
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  subsidiaries:
+  - as_of: '2026-09-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 一般投資業務
+    details:
+    - 一般投資業務
+    edge: ee52f7f78f1f9
+    evidence_level: primary
+    id: org.hongqi-investment
     name: 宏琦投資有限公司
     ranking_basis: unranked
     share_basis: null
     share_pct: null
     weight: 1
-  - as_of: '2025-12-31'
+  - as_of: '2026-09-30'
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 直接全資子公司；一般投資
+    detail: 深圳食品批發與零售孫公司
     details:
-    - 直接全資子公司；一般投資
-    edge: e49b5996afaf0
+    - 深圳食品批發與零售孫公司
+    edge: e5776cf9762e2
     evidence_level: primary
-    id: org.振聯投資有限公司
-    name: 振聯投資有限公司
-    ranking_basis: unranked
-    share_basis: null
-    share_pct: null
-    weight: 1
-  - as_of: '2025-12-31'
-    confidence: ai_cross_checked
-    counterparty_shares: []
-    detail: 間接子公司（孫公司）
-    details:
-    - 間接子公司（孫公司）
-    edge: ece00947e2512
-    evidence_level: primary
-    id: org.立萬利尖端生物科技-深圳-有限公司
+    id: org.liwanli-biotech-shenzhen
     name: 立萬利尖端生物科技(深圳)有限公司
     ranking_basis: unranked
     share_basis: null
     share_pct: null
     weight: 1
+  - as_of: '2026-09-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 香港投資子公司
+    details:
+    - 香港投資子公司
+    edge: e9d2f5b9b0295
+    evidence_level: primary
+    id: org.longevity-wealth
+    name: Longevity Wealth Limited
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-09-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 一般投資業務
+    details:
+    - 一般投資業務
+    edge: ed7bd1d498bec
+    evidence_level: primary
+    id: org.zhenlian-investment
+    name: 振聯投資有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  suppliers:
+  - as_of: '2026-09-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 商品進貨
+    details:
+    - 商品進貨
+    edge: ef355e96b9930
+    evidence_level: primary
+    id: tw.3260
+    name: 威剛
+    ranking_basis: disclosed
+    share_basis: purchases
+    share_pct: 98
+    weight: 1
+  - as_of: '2025-12-31'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 保健食品原料供應
+    details:
+    - 保健食品原料供應
+    edge: ec88d882f5f33
+    evidence_level: primary
+    id: org.biomed-herbal-research
+    name: 元弘草本科研股份有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2025-12-31'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 保健食品原料供應
+    details:
+    - 保健食品原料供應
+    edge: ef6b6654c14d1
+    evidence_level: primary
+    id: org.healthmate
+    name: 大自然生技素材有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2024-12-31'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 關係人商品或系統開發服務
+    details:
+    - 關係人商品或系統開發服務
+    edge: e5d12753829d9
+    evidence_level: primary
+    id: tw.3555
+    name: 博士旺
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  transactions:
+  - amount: 新台幣24,860,000元
+    as_of: '2025-07-18'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 認購私募普通股
+    details:
+    - 認購私募普通股
+    - 2025年私募普通股認購
+    edge: e361788cff67e
+    event_date: '2025-07-18'
+    events:
+    - amount: 新台幣24,860,000元
+      detail: 認購私募普通股
+      event_date: '2025-07-18'
+    evidence_level: primary
+    id: tw.3555
+    name: 博士旺
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 2
+  - amount: null
+    as_of: '2024-06-12'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 母公司間接取得額外股份
+    details:
+    - 母公司間接取得額外股份
+    edge: e75f0a78306a8
+    event_date: null
+    events:
+    - amount: null
+      detail: 母公司間接取得額外股份
+      event_date: null
+    evidence_level: primary
+    id: tw.3260
+    name: 威剛
+    ranking_basis: unranked
+    role: seller
+    share_basis: null
+    share_pct: null
+    weight: 1
+unresolved_mentions:
+- 2025年報所列2025年度非關係人銷貨客戶A公司、D公司、E公司
+- 2025年報所列2024年度非關係人銷貨客戶C公司、I公司
+- 2025年報所述美國及東南亞地區OEM／ODM客戶網點
+- 2026年前三季合併財報列入銷貨收入但未逐一具名的兄弟公司及其他關係人
+- 2024年7月26日董事會網站及設備取得案的未具名關係人
 website: https://www.liwanli.com.tw
 tax_id: '86143822'
 incorporated: '1991-06-14'
 listed: '2002-11-18'
-as_of: '2026-10-23'
+as_of: '2026-12-03'
 confidence: ai_cross_checked
 has_research: true
 evidence:
+  tw.3054#e01:
+    locator: 第65頁，業務範圍
+    published_date: '2026-05-08'
+    publisher: 立萬利創新股份有限公司
+    quote_check: unreachable
+    title: 立萬利民國114年年報
+    url: https://financialfilings.com/filings/liwanli-3054/annual-report/2026/48068489/
   tw.3054#e02:
-    locator: 第10頁，主要產品項目及營業比重；儲存裝置列，欄位依序為2024、2025、2026 Q2；第28頁確認2026期間為1月至6月
-    published_date: '2026-09-15'
+    locator: 第10頁，儲存裝置列
+    published_date: '2026-11-20'
     publisher: 立萬利創新股份有限公司
     quote_check: found
-    title: 2026年9月15日法人說明會簡報
-    url: https://mopsov.twse.com.tw/nas/STR/305420260915M001.pdf
+    title: 立萬利2026年11月20日法人說明會簡報
+    url: https://mopsov.twse.com.tw/nas/STR/305420261120M001.pdf#page=10
   tw.3054#e03:
-    locator: 第10頁，其他產品列，欄位依序為2024、2025、2026 Q2；第28頁確認2026期間為1月至6月
-    published_date: '2026-09-15'
+    locator: 第10頁，其他產品列
+    published_date: '2026-11-20'
     publisher: 立萬利創新股份有限公司
     quote_check: found
-    title: 2026年9月15日法人說明會簡報
-    url: https://mopsov.twse.com.tw/nas/STR/305420260915M001.pdf
+    title: 立萬利2026年11月20日法人說明會簡報
+    url: https://mopsov.twse.com.tw/nas/STR/305420261120M001.pdf#page=10
   tw.3054#e04:
-    locator: 第5頁，公司基本資料／營業項目
-    published_date: '2026-09-15'
+    locator: 附註六（十四），115年前三季電子產品、生技產品及合計欄
+    published_date: '2026-10-28'
     publisher: 立萬利創新股份有限公司
-    quote_check: found
-    title: 2026年9月15日法人說明會簡報
-    url: https://mopsov.twse.com.tw/nas/STR/305420260915M001.pdf
+    quote_check: unreachable
+    title: 立萬利民國115年及114年第三季合併財務報告
+    url: https://financialfilings.com/filings/liwanli-3054/interim-quarterly-report/2026/74904380/
   tw.3054#e05:
-    locator: 第5頁，公司基本資料／營業項目
-    published_date: '2026-09-15'
+    locator: 聲明首段
+    published_date: null
     publisher: 立萬利創新股份有限公司
     quote_check: found
-    title: 2026年9月15日法人說明會簡報
-    url: https://mopsov.twse.com.tw/nas/STR/305420260915M001.pdf
+    title: 立萬利保健產品授權通路聲明
+    url: https://www.liwanli.com.tw/tw/20250421-2/
   tw.3054#e06:
-    locator: 威客維滴液系列
-    published_date: null
+    locator: 第11頁，威客維專科系列
+    published_date: '2026-11-20'
     publisher: 立萬利創新股份有限公司
     quote_check: found
-    title: 安心履歷
-    url: https://www.liwanli.com.tw/tw/product/vitae/
+    title: 立萬利2026年11月20日法人說明會簡報
+    url: https://mopsov.twse.com.tw/nas/STR/305420261120M001.pdf#page=11
   tw.3054#e07:
-    locator: 滴滴鮮養身飲系列
+    locator: 品牌介紹
     published_date: null
     publisher: 立萬利創新股份有限公司
     quote_check: found
-    title: 安心履歷
-    url: https://www.liwanli.com.tw/tw/product/vitae/
+    title: 森一品牌故事
+    url: https://www.liwanli.com.tw/tw/brand-story/sen1-brand-story/
   tw.3054#e08:
-    locator: 森一粉包系列
+    locator: 第70頁，主要產品之重要用途
+    published_date: '2026-05-08'
+    publisher: 立萬利創新股份有限公司
+    quote_check: unreachable
+    title: 立萬利民國114年年報
+    url: https://financialfilings.com/filings/liwanli-3054/annual-report/2026/48068489/
+  tw.3054#e09:
+    locator: 第17頁，滴滴鮮養生系列
+    published_date: '2026-11-20'
+    publisher: 立萬利創新股份有限公司
+    quote_check: found
+    title: 立萬利2026年11月20日法人說明會簡報
+    url: https://mopsov.twse.com.tw/nas/STR/305420261120M001.pdf#page=17
+  tw.3054#e10:
+    locator: 第20頁，代理品牌及產品
+    published_date: '2026-11-20'
+    publisher: 立萬利創新股份有限公司
+    quote_check: found
+    title: 立萬利2026年11月20日法人說明會簡報
+    url: https://mopsov.twse.com.tw/nas/STR/305420261120M001.pdf#page=20
+  tw.3054#e11:
+    locator: 第31頁，關係人之名稱及關係
+    published_date: '2026-10-28'
+    publisher: 立萬利創新股份有限公司
+    quote_check: unreachable
+    title: 立萬利民國115年及114年第三季合併財務報告
+    url: https://financialfilings.com/filings/liwanli-3054/interim-quarterly-report/2026/74904380/
+  tw.3054#e12:
+    locator: 重大會計政策，列入合併財務報表之子公司
+    published_date: '2026-08-07'
+    publisher: 威剛科技股份有限公司
+    quote_check: unreachable
+    title: 威剛民國115年及114年第二季合併財務報告
+    url: https://financialfilings.com/filings/adata-technology-co-ltd/interim-quarterly-report/2026/57135899/
+  tw.3054#e13:
+    locator: 附表二第1頁，與關係人進銷貨
+    published_date: '2026-10-28'
+    publisher: 立萬利創新股份有限公司
+    quote_check: unreachable
+    title: 立萬利民國115年及114年第三季合併財務報告
+    url: https://financialfilings.com/filings/liwanli-3054/interim-quarterly-report/2026/74904380/
+  tw.3054#e14:
+    locator: 第72頁，114年主要供應商資料
+    published_date: '2026-05-08'
+    publisher: 立萬利創新股份有限公司
+    quote_check: found
+    title: 立萬利民國114年年報
+    url: https://cdn.financialreports.eu/financialreports/media/filings/52285/2026/RNS/52285_rns_2026-06-14_01945405-9636-47e3-a333-2030122e77a6.pdf#page=76
+  tw.3054#e15:
+    locator: 第32頁，關係人銷貨交易
+    published_date: '2026-10-28'
+    publisher: 立萬利創新股份有限公司
+    quote_check: unreachable
+    title: 立萬利民國115年及114年第三季合併財務報告
+    url: https://financialfilings.com/filings/liwanli-3054/interim-quarterly-report/2026/74904380/
+  tw.3054#e16:
+    locator: 第32頁，前三季關係人營業收入
+    published_date: '2026-10-28'
+    publisher: 立萬利創新股份有限公司
+    quote_check: found
+    title: 立萬利民國115年及114年第三季合併財務報告
+    url: https://cdn.financialreports.eu/financialreports/media/filings/52285/2026/RNS/52285_rns_2026-10-29_b2eb0580-321c-4469-954e-d54804084d8a.pdf#page=32
+  tw.3054#e17:
+    locator: 第71頁，主要原料供應狀況
+    published_date: '2026-05-08'
+    publisher: 立萬利創新股份有限公司
+    quote_check: found
+    title: 立萬利民國114年年報
+    url: https://cdn.financialreports.eu/financialreports/media/filings/52285/2026/RNS/52285_rns_2026-06-14_01945405-9636-47e3-a333-2030122e77a6.pdf#page=75
+  tw.3054#e18:
+    locator: 公司名稱
+    published_date: null
+    publisher: 元弘草本科研股份有限公司
+    quote_check: found
+    title: 元弘草本科研生醫集團創業緣起
+    url: https://www.biomed.com.tw/tw/about
+  tw.3054#e19:
+    locator: 公司簡介首段
+    published_date: null
+    publisher: 大自然生技素材有限公司
+    quote_check: unreachable
+    title: 大自然生技素材公司簡介
+    url: https://www.healthmate.com.tw/about.php
+  tw.3054#e20:
+    locator: 附註七（二），關係人營業收入
+    published_date: null
+    publisher: 博士旺創新股份有限公司
+    quote_check: found
+    title: 博士旺民國113年及112年合併財務報告
+    url: https://zh.i-baas.com/wp-content/uploads/2025/03/%E5%8D%9A%E5%A3%AB%E6%97%BA113Q4_%E5%90%88%E4%BD%B5%E8%B2%A1%E5%A0%B1%E9%9B%BB%E5%AD%90%E6%9B%B8.pdf
+  tw.3054#e21:
+    locator: 附註七（二），關係人營業收入，立萬利列
+    published_date: null
+    publisher: 博士旺創新股份有限公司
+    quote_check: found
+    title: 博士旺民國113年及112年合併財務報告
+    url: https://zh.i-baas.com/wp-content/uploads/2025/03/%E5%8D%9A%E5%A3%AB%E6%97%BA113Q4_%E5%90%88%E4%BD%B5%E8%B2%A1%E5%A0%B1%E9%9B%BB%E5%AD%90%E6%9B%B8.pdf
+  tw.3054#e22:
+    locator: 第51頁，博士旺產品介紹與價值鏈
+    published_date: null
+    publisher: 博士旺創新股份有限公司
+    quote_check: found
+    title: 博士旺2024年永續報告書
+    url: https://zh.i-baas.com/wp-content/uploads/2025/08/114.07.28-%E5%8D%9A%E5%A3%AB%E6%97%BA2024%E6%B0%B8%E7%BA%8C%E5%A0%B1%E5%91%8A%E6%9B%B8.pdf#page=55
+  tw.3054#e23:
+    locator: 2021年沿革
     published_date: null
     publisher: 立萬利創新股份有限公司
     quote_check: found
-    title: 安心履歷
-    url: https://www.liwanli.com.tw/tw/product/vitae/
-  tw.3054#e09:
-    locator: 第20頁，生技類產品介紹／代理品牌
-    published_date: '2026-09-15'
+    title: 立萬利公司沿革
+    url: https://www.liwanli.com.tw/tw/history/
+  tw.3054#e24:
+    locator: 第15頁，威客維聯名系列
+    published_date: '2026-11-20'
     publisher: 立萬利創新股份有限公司
     quote_check: found
-    title: 2026年9月15日法人說明會簡報
-    url: https://mopsov.twse.com.tw/nas/STR/305420260915M001.pdf
-  tw.3054#e10:
-    locator: 第44頁，附註七（一）關係人之名稱及關係
-    published_date: '2026-02-25'
+    title: 立萬利2026年11月20日法人說明會簡報
+    url: https://mopsov.twse.com.tw/nas/STR/305420261120M001.pdf#page=15
+  tw.3054#e25:
+    locator: 授權通路範圍
+    published_date: null
     publisher: 立萬利創新股份有限公司
     quote_check: found
-    title: 114年度及113年度合併財務報告暨會計師查核報告
-    url: https://www.liwanli.com.tw/wp-content/uploads/download/financerp/114/114Q4Consolidatedresults.pdf
-  tw.3054#e11:
-    locator: 第21頁，附註四（三）2；投資公司為立萬利，持股欄為114及113年底百分比
-    published_date: '2026-02-25'
+    title: 立萬利保健產品授權通路聲明
+    url: https://www.liwanli.com.tw/tw/20250421-2/
+  tw.3054#e26:
+    locator: 公司名稱
+    published_date: null
+    publisher: 勞動部勞動力發展署
+    quote_check: found
+    title: 台灣就業通公司介紹
+    url: https://job.taiwanjobs.gov.tw/Internet/jobwanted/company_desc2.aspx?EMPLOYER_ID=16458
+  tw.3054#e27:
+    locator: 公司基本資料
+    published_date: null
+    publisher: 經濟部商業發展署
+    quote_check: found
+    title: 大樹醫藥股份有限公司商工登記公示資料
+    url: https://findbiz.nat.gov.tw/fts/company/12803476
+  tw.3054#e28:
+    locator: 授權通路範圍
+    published_date: null
     publisher: 立萬利創新股份有限公司
     quote_check: found
-    title: 114年度及113年度合併財務報告暨會計師查核報告
-    url: https://www.liwanli.com.tw/wp-content/uploads/download/financerp/114/114Q4Consolidatedresults.pdf
-  tw.3054#e12:
-    locator: 第21頁，附註四（三）2；投資公司為立萬利，持股欄為114及113年底百分比
-    published_date: '2026-02-25'
+    title: 立萬利保健產品授權通路聲明
+    url: https://www.liwanli.com.tw/tw/20250421-2/
+  tw.3054#e29:
+    locator: 公司基本資料
+    published_date: null
+    publisher: 富邦媒體科技股份有限公司
+    quote_check: found
+    title: momo投資人常見問題
+    url: https://corp.momo.com.tw/investor/faq
+  tw.3054#e30:
+    locator: 第21頁，電商平台
+    published_date: '2026-11-20'
     publisher: 立萬利創新股份有限公司
     quote_check: found
-    title: 114年度及113年度合併財務報告暨會計師查核報告
-    url: https://www.liwanli.com.tw/wp-content/uploads/download/financerp/114/114Q4Consolidatedresults.pdf
-  tw.3054#e13:
-    locator: 第21頁，附註四（三）2；投資公司為立萬利，持股欄為114及113年底百分比
-    published_date: '2026-02-25'
+    title: 立萬利2026年11月20日法人說明會簡報
+    url: https://mopsov.twse.com.tw/nas/STR/305420261120M001.pdf#page=21
+  tw.3054#e31:
+    locator: 附表四第1頁，振聯投資列
+    published_date: '2026-10-28'
     publisher: 立萬利創新股份有限公司
     quote_check: found
-    title: 114年度及113年度合併財務報告暨會計師查核報告
-    url: https://www.liwanli.com.tw/wp-content/uploads/download/financerp/114/114Q4Consolidatedresults.pdf
-  tw.3054#e14:
-    locator: 第62頁，附表三：母子公司間業務關係及重大交易往來情形
-    published_date: '2026-02-25'
+    title: 立萬利民國115年及114年第三季合併財務報告
+    url: https://cdn.financialreports.eu/financialreports/media/filings/52285/2026/RNS/52285_rns_2026-10-29_b2eb0580-321c-4469-954e-d54804084d8a.pdf#page=51
+  tw.3054#e32:
+    locator: 附表四第1頁，宏琦投資列
+    published_date: '2026-10-28'
     publisher: 立萬利創新股份有限公司
     quote_check: found
-    title: 114年度及113年度合併財務報告暨會計師查核報告
-    url: https://www.liwanli.com.tw/wp-content/uploads/download/financerp/114/114Q4Consolidatedresults.pdf
+    title: 立萬利民國115年及114年第三季合併財務報告
+    url: https://cdn.financialreports.eu/financialreports/media/filings/52285/2026/RNS/52285_rns_2026-10-29_b2eb0580-321c-4469-954e-d54804084d8a.pdf#page=51
+  tw.3054#e33:
+    locator: 附表四第1頁，Longevity Wealth Limited列
+    published_date: '2026-10-28'
+    publisher: 立萬利創新股份有限公司
+    quote_check: found
+    title: 立萬利民國115年及114年第三季合併財務報告
+    url: https://cdn.financialreports.eu/financialreports/media/filings/52285/2026/RNS/52285_rns_2026-10-29_b2eb0580-321c-4469-954e-d54804084d8a.pdf#page=51
+  tw.3054#e34:
+    locator: 附表五第1頁，註三
+    published_date: '2026-10-28'
+    publisher: 立萬利創新股份有限公司
+    quote_check: unreachable
+    title: 立萬利民國115年及114年第三季合併財務報告
+    url: https://financialfilings.com/filings/liwanli-3054/interim-quarterly-report/2026/74904380/
+  tw.3054#e35:
+    locator: 重大會計政策，列入合併財務報表之子公司
+    published_date: '2026-08-07'
+    publisher: 威剛科技股份有限公司
+    quote_check: unreachable
+    title: 威剛民國115年及114年第二季合併財務報告
+    url: https://financialfilings.com/filings/adata-technology-co-ltd/interim-quarterly-report/2026/57135899/
+  tw.3054#e36:
+    locator: 公告第1至3項
+    published_date: '2025-07-18'
+    publisher: 立萬利創新股份有限公司，MoneyDJ轉載重大訊息
+    quote_check: found
+    title: 立萬利公告本公司取得私募普通股
+    url: https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=50e9b2d3-c2ff-49a9-bb14-68b772b5ce76
+  tw.3054#e37:
+    locator: 公告第3項及第13項
+    published_date: '2025-07-18'
+    publisher: 立萬利創新股份有限公司，MoneyDJ轉載重大訊息
+    quote_check: found
+    title: 立萬利公告本公司取得私募普通股
+    url: https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=50e9b2d3-c2ff-49a9-bb14-68b772b5ce76
+  tw.3054#e38:
+    locator: 被投資公司相關資訊，立萬利投資博士旺列
+    published_date: '2026-08-07'
+    publisher: 威剛科技股份有限公司
+    quote_check: unreachable
+    title: 威剛民國115年及114年第二季合併財務報告
+    url: https://financialfilings.com/filings/adata-technology-co-ltd/interim-quarterly-report/2026/57135899/
+  tw.3054#e39:
+    locator: 第62頁，收購子公司額外權益
+    published_date: null
+    publisher: 威剛科技股份有限公司
+    quote_check: found
+    title: 威剛民國113年及112年第二季合併財務報告
+    url: https://webapi3.adata.com/storage/ir/%E5%A8%81%E5%89%9B%E5%90%88%E4%BD%B5%E8%B2%A1%E5%8B%99%E5%A0%B1%E5%91%8A%E6%9A%A8%E6%9C%83%E8%A8%88%E5%B8%AB%E6%A0%B8%E9%96%B1%E5%A0%B1%E5%91%8A%E6%B0%91%E5%9C%8B_113%E5%B9%B4%E5%8F%8A112%E5%B9%B4%E7%AC%AC%E4%BA%8C%E5%AD%A3%E4%B8%AD%E6%96%87.pdf#page=62
+  tw.3054#e40:
+    locator: 113年7月26日董事會
+    published_date: null
+    publisher: 立萬利創新股份有限公司
+    quote_check: found
+    title: 立萬利董事會重要決議摘錄
+    url: https://www.liwanli.com.tw/tw/director/
+  tw.3054#e41:
+    locator: 113年7月26日董事會
+    published_date: null
+    publisher: 立萬利創新股份有限公司
+    quote_check: found
+    title: 立萬利董事會重要決議摘錄
+    url: https://www.liwanli.com.tw/tw/director/

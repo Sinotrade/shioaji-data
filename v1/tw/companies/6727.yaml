@@ -25,41 +25,56 @@ chain_stage:
   stage: tools
   stage_name: 設備與廠務
   tier: upstream
-primary_chain_position: upstream
-summary_short: 製造銅箔基板含浸、塗佈貼合及陶瓷薄膜製程設備。
-summary_long: 亞泰金屬以印刷電路板基材製程設備為主要業務，2025年營收占比92.78%，薄膜製程設備占3.25%，其餘為舊機整改搬遷、售服及其他業務。主要產品包括銅箔基板直立式含浸機、PTFE鐵氟龍含浸機與軟性銅箔基板塗佈貼合機，另提供MLCC及LTCC陶瓷塗佈設備。其設備服務銅箔基板、軟性電路板基材與被動元件材料製程。集團持有薩摩亞天崴環球及泰國子公司，並透過天崴間接持有昆山睿平。
+primary_chain_position: midstream
+summary_short: 製造及銷售銅箔基板用含浸、塗佈與貼合設備，並提供設備改造與售後服務。
+summary_long: 亞泰金屬主要銷售印刷電路板基材製程設備，2025年占合併營業收入92.78%，薄膜製程設備占3.25%，另有舊機改造搬遷與售後服務收入。直立式含浸機用於製作銅箔基板所需的黏合片，高頻機型可製作氟系黏合片，公司也供應軟性銅箔基板貼合與被動元件薄膜塗佈設備。公開資料可確認台光電、聯茂和南亞塑膠的直接客戶關係，以及台燿泰國、中山及常熟子公司的設備採購。2026年11月，董事會核准楊梅二廠增建計畫，並通過泰國生產據點投資案。
 segments:
 - evidence_ids:
-  - e1
-  id: seg_pcb_equipment
+  - e01
+  id: pcb_equipment
   name: 印刷電路板基材製程設備
   period: '2025'
   revenue_share_pct: 92.78
 - evidence_ids:
-  - e1
-  id: seg_film_equipment
+  - e01
+  id: film_equipment
   name: 薄膜製程設備
   period: '2025'
   revenue_share_pct: 3.25
 - evidence_ids:
-  - e1
-  id: seg_relocation
-  name: 舊機整改搬遷設備
+  - e01
+  id: retrofit
+  name: 舊機改造與搬遷
   period: '2025'
   revenue_share_pct: 1.44
 - evidence_ids:
-  - e1
-  id: seg_service
-  name: 售服
+  - e01
+  id: after_sales
+  name: 售後服務
   period: '2025'
   revenue_share_pct: 0.97
 - evidence_ids:
-  - e1
-  id: seg_other
+  - e01
+  id: other
   name: 其他
   period: '2025'
   revenue_share_pct: 1.56
 relations:
+  competitors:
+  - as_of: 2026-05
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: BIOS 及 BMC 韌體
+    details:
+    - BIOS 及 BMC 韌體
+    edge: e380c83ae7533
+    evidence_level: primary
+    id: tw.6231
+    name: 系微
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
   customers:
   - as_of: '2026-05-04'
     confidence: ai_cross_checked
@@ -67,10 +82,95 @@ relations:
     detail: 高階CCL含浸與塗佈設備
     details:
     - 高階CCL含浸與塗佈設備
+    - 銅箔基板製程設備
     edge: ea2e24b350192
-    evidence_level: media
+    evidence_level: primary
     id: tw.6213
     name: 聯茂
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 2
+  - as_of: '2026-11-10'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 台光電中山廠的營業用機器設備
+    details:
+    - 台光電中山廠的營業用機器設備
+    edge: e65e0671fffd1
+    evidence_level: primary
+    id: org.elite-material-zhongshan
+    name: 中山台光電子材料有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-05-05'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 聯茂泰國廠的營業用機器設備
+    details:
+    - 聯茂泰國廠的營業用機器設備
+    edge: ee134e7211a44
+    evidence_level: primary
+    id: org.iteq-thailand
+    name: ITEQ Corporation (Thailand) LTD.
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-03-25'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 台燿泰國廠的營業用機器設備
+    details:
+    - 台燿泰國廠的營業用機器設備
+    edge: e94fe91f121d0
+    evidence_level: primary
+    id: org.taiwan-union-technology-thailand
+    name: TAIWAN UNION TECHNOLOGY (THAILAND) CO., LTD.
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-07-31'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 台燿中山廠的營業用機器設備
+    details:
+    - 台燿中山廠的營業用機器設備
+    edge: e688839dc1f62
+    evidence_level: primary
+    id: org.taiwan-union-technology-zhongshan
+    name: 台燿科技(中山)有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-09-01'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 銅箔基板製程設備
+    details:
+    - 銅箔基板製程設備
+    edge: ec5a7aa00f134
+    evidence_level: primary
+    id: tw.1303
+    name: 南亞
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-05-21'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 營業用機器設備
+    details:
+    - 營業用機器設備
+    edge: eaa12da1ba747
+    evidence_level: primary
+    id: tw.2383
+    name: 台光電
     ranking_basis: unranked
     share_basis: null
     share_pct: null
@@ -89,16 +189,45 @@ relations:
     share_basis: null
     share_pct: null
     weight: 1
+  partners:
+  - as_of: '2024-05-21'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 新製程與新材料研發合作
+    details:
+    - 新製程與新材料研發合作
+    edge: e1d343f4a1d43
+    evidence_level: primary
+    id: org.itri
+    name: 工業技術研究院
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
   subsidiaries:
+  - as_of: '2026-11-11'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 公告所列全資子公司及營業不動產購置計畫
+    details:
+    - 公告所列全資子公司及營業不動產購置計畫
+    edge: e331b974c3662
+    evidence_level: primary
+    id: org.asia-metal-industries-bangkok
+    name: Asia Metal Industries (Bangkok) Co.,Ltd.
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
   - as_of: '2026-06-30'
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 直接持股100%的泰國子公司
+    detail: 泰國設備安裝及維修子公司
     details:
-    - 直接持股100%的泰國子公司
-    edge: e65273a93d33d
+    - 泰國設備安裝及維修子公司
+    edge: e28145bfd4df8
     evidence_level: primary
-    id: org.asia-metal-industries-thailand-company-limited
+    id: org.asia-metal-industries-thailand
     name: Asia Metal Industries (Thailand) Company Limited
     ranking_basis: unranked
     share_basis: null
@@ -107,32 +236,307 @@ relations:
   - as_of: '2026-06-30'
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 透過薩摩亞天崴環球間接持股100%的子公司
+    detail: 全資投資控股子公司
     details:
-    - 透過薩摩亞天崴環球間接持股100%的子公司
-    edge: e9a7e30f4030f
+    - 全資投資控股子公司
+    edge: e2a0760e6cdfe
     evidence_level: primary
-    id: org.昆山睿平精密塗佈設備有限公司
-    name: 昆山睿平精密塗佈設備有限公司
-    ranking_basis: unranked
-    share_basis: null
-    share_pct: null
-    weight: 1
-  - as_of: '2026-06-30'
-    confidence: ai_cross_checked
-    counterparty_shares: []
-    detail: 直接持股100%的投資控股子公司
-    details:
-    - 直接持股100%的投資控股子公司
-    edge: e9af33eb918ef
-    evidence_level: primary
-    id: org.薩摩亞天崴環球有限公司
+    id: org.celestial-high-global
     name: 薩摩亞天崴環球有限公司
     ranking_basis: unranked
     share_basis: null
     share_pct: null
     weight: 1
+  - as_of: '2026-03-31'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 間接全資設備安裝與買賣公司
+    details:
+    - 間接全資設備安裝與買賣公司
+    edge: e8a58bae26e44
+    evidence_level: primary
+    id: org.kunshan-ruiping
+    name: 昆山睿平精密塗佈設備有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  suppliers:
+  - as_of: '2025-12-31'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 供貨
+    details:
+    - 供貨
+    edge: e3e96b6ec87a4
+    evidence_level: primary
+    id: org.fa-chiang-industrial
+    name: 發強工業有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2025-12-31'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 供貨
+    details:
+    - 供貨
+    edge: e0a207a9b2d7f
+    evidence_level: primary
+    id: org.hui-da
+    name: 輝大有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2025-12-31'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 供貨
+    details:
+    - 供貨
+    edge: e1300dfdd0348
+    evidence_level: primary
+    id: org.jian-hui-machinery
+    name: 建暉機械有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2025-12-31'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 供貨
+    details:
+    - 供貨
+    edge: e2f794275fc5d
+    evidence_level: primary
+    id: org.song-geng-machinery
+    name: 松庚機械有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
   transactions:
+  - amount: 泰銖2,000仟元
+    as_of: '2026-06-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 設立泰國設備安裝及維修公司
+    details:
+    - 設立泰國設備安裝及維修公司
+    edge: ed3a10018f920
+    event_date: '2026-05-13'
+    events:
+    - amount: 泰銖2,000仟元
+      detail: 設立泰國設備安裝及維修公司
+      event_date: '2026-05-13'
+    evidence_level: primary
+    id: org.asia-metal-industries-thailand
+    name: Asia Metal Industries (Thailand) Company Limited
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: 約新臺幣1,287,294仟元
+    as_of: '2026-11-10'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 昆山台光2026年5月採購案的A批設備
+    details:
+    - 昆山台光2026年5月採購案的A批設備
+    - 昆山台光2026年11月營業用機器設備採購
+    edge: e88ebd42c7812
+    event_date: '2026-05-27'
+    events:
+    - amount: 約新臺幣674,967仟元
+      detail: 昆山台光2026年11月營業用機器設備採購
+      event_date: '2026-11-10'
+    - amount: 約新臺幣1,287,294仟元
+      detail: 昆山台光2026年5月採購案的A批設備
+      event_date: '2026-05-27'
+    evidence_level: primary
+    id: org.elite-material-kunshan
+    name: 台光電子材料(昆山)股份有限公司
+    ranking_basis: unranked
+    role: seller
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: 一年內累計新臺幣1,396,659仟元
+    as_of: '2026-11-10'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 檳城台光一年內累計設備採購
+    details:
+    - 檳城台光一年內累計設備採購
+    edge: e53f97f86d3d4
+    event_date: '2026-11-10'
+    events:
+    - amount: 一年內累計新臺幣1,396,659仟元
+      detail: 檳城台光一年內累計設備採購
+      event_date: '2026-11-10'
+    evidence_level: primary
+    id: org.elite-material-penang
+    name: Elite Material (Penang) Sdn. Bhd.
+    ranking_basis: unranked
+    role: seller
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: 新臺幣621,720仟元
+    as_of: '2026-11-10'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 2025年12月營業用機器設備採購
+    details:
+    - 2025年12月營業用機器設備採購
+    - 中山台光2026年11月機器設備採購案的A項
+    edge: e8e7053b243b2
+    event_date: '2025-12-04'
+    events:
+    - amount: 新臺幣1,444,061仟元
+      detail: 中山台光2026年11月機器設備採購案的A項
+      event_date: '2026-11-10'
+    - amount: 新臺幣621,720仟元
+      detail: 2025年12月營業用機器設備採購
+      event_date: '2025-12-04'
+    evidence_level: primary
+    id: org.elite-material-zhongshan
+    name: 中山台光電子材料有限公司
+    ranking_basis: unranked
+    role: seller
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: 約新臺幣2,101,075仟元
+    as_of: '2026-08-28'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 聯茂子公司單批營業用設備採購
+    details:
+    - 聯茂子公司單批營業用設備採購
+    edge: ed9351e1c516a
+    event_date: '2026-08-28'
+    events:
+    - amount: 約新臺幣2,101,075仟元
+      detail: 聯茂子公司單批營業用設備採購
+      event_date: '2026-08-28'
+    evidence_level: primary
+    id: org.inspire-investments-iteq
+    name: Inspire Investments Ltd
+    ranking_basis: unranked
+    role: seller
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: 約新臺幣604,123仟元
+    as_of: '2026-05-05'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 聯茂泰國子公司三批設備採購
+    details:
+    - 聯茂泰國子公司三批設備採購
+    edge: e390a6ba6349e
+    event_date: '2026-05-05'
+    events:
+    - amount: 約新臺幣604,123仟元
+      detail: 聯茂泰國子公司三批設備採購
+      event_date: '2026-05-05'
+    evidence_level: primary
+    id: org.iteq-thailand
+    name: ITEQ Corporation (Thailand) LTD.
+    ranking_basis: unranked
+    role: seller
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: 新臺幣552,625仟元
+    as_of: '2026-04-24'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 台燿常熟子公司設備採購
+    details:
+    - 台燿常熟子公司設備採購
+    edge: eecc8a0bc3f69
+    event_date: '2026-04-24'
+    events:
+    - amount: 新臺幣552,625仟元
+      detail: 台燿常熟子公司設備採購
+      event_date: '2026-04-24'
+    evidence_level: primary
+    id: org.taiwan-union-technology-changshu
+    name: 台燿科技(常熟)有限公司
+    ranking_basis: unranked
+    role: seller
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: 新臺幣1,463,694仟元
+    as_of: '2026-03-25'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 台燿泰國子公司2026年3月設備採購
+    details:
+    - 台燿泰國子公司2026年3月設備採購
+    edge: e4678ea0e1c3a
+    event_date: '2026-03-25'
+    events:
+    - amount: 新臺幣1,463,694仟元
+      detail: 台燿泰國子公司2026年3月設備採購
+      event_date: '2026-03-25'
+    evidence_level: primary
+    id: org.taiwan-union-technology-thailand
+    name: TAIWAN UNION TECHNOLOGY (THAILAND) CO., LTD.
+    ranking_basis: unranked
+    role: seller
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: 新臺幣4,152,384仟元
+    as_of: '2026-07-31'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 台燿兩家子公司2026年7月設備採購
+    details:
+    - 台燿兩家子公司2026年7月設備採購
+    edge: ee9bdfddcd431
+    event_date: '2026-07-31'
+    events:
+    - amount: 新臺幣4,152,384仟元
+      detail: 台燿兩家子公司2026年7月設備採購
+      event_date: '2026-07-31'
+    evidence_level: primary
+    id: org.taiwan-union-technology-thailand-及台燿科技-中山
+    name: TAIWAN UNION TECHNOLOGY (THAILAND)及台燿科技(中山)
+    ranking_basis: unranked
+    role: seller
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: 新臺幣100,800萬元
+    as_of: '2026-05-21'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 台光電本公司採購營業用機器設備
+    details:
+    - 台光電本公司採購營業用機器設備
+    edge: ecaef257734b8
+    event_date: '2026-05-21'
+    events:
+    - amount: 新臺幣100,800萬元
+      detail: 台光電本公司採購營業用機器設備
+      event_date: '2026-05-21'
+    evidence_level: primary
+    id: tw.2383
+    name: 台光電
+    ranking_basis: unranked
+    role: seller
+    share_basis: null
+    share_pct: null
+    weight: 1
   - amount: 約新台幣6.04億元
     as_of: '2026-08-28'
     confidence: ai_cross_checked
@@ -183,81 +587,283 @@ relations:
     share_basis: null
     share_pct: null
     weight: 1
+unresolved_mentions:
+- 114年度年報主要銷貨客戶A公司、C公司、D公司、E公司及F公司（e40所列章…
+- 114年度年報主要進貨對象甲公司（e40）
+- 含浸機及塗佈機市場的日系競爭廠商（e41）
+- 2026年11月泰國生產據點投資案擬設立的子公司（e32）
+- Asia Metal Industries (Bangkok) Co.,Ltd…
 website: www.asiametalinc.com
 tax_id: 04393941
 incorporated: '1973-10-29'
 listed: '2020-12-01'
-as_of: '2026-10-18'
+as_of: '2026-11-27'
 confidence: ai_cross_checked
 has_research: true
 evidence:
-  tw.6727#e1:
-    locator: 第56頁，肆、營運概況／一、業務內容／營業比重
+  tw.6727#e01:
+    locator: 印刷頁56，營業比重表，113及114年度各項營業額與比重
     published_date: '2026-06-05'
     publisher: 亞泰金屬工業股份有限公司
     quote_check: found
-    title: 亞泰金屬工業股份有限公司114年度年報
+    title: 亞泰金屬工業股份有限公司一一四年度年報
     url: https://www.asiametalinc.com/proimage/images/1789538880.pdf
-  tw.6727#e10:
-    locator: 第17頁，附註十、子公司；持股表第二列
-    published_date: null
-    publisher: 亞泰金屬工業股份有限公司
-    quote_check: found
-    title: 亞泰金屬工業股份有限公司及子公司115年第2季合併財務報告暨會計師核閱報告
-    url: https://www.asiametalinc.com/proimage/images/1789538740.pdf
-  tw.6727#e2:
-    locator: 公司簡介首段
-    published_date: null
-    publisher: 亞泰金屬工業股份有限公司
-    quote_check: found
-    title: 公司簡介
-    url: https://www.asiametalinc.com/about/about-a
-  tw.6727#e3:
-    locator: 銅箔基板產品清單
+  tw.6727#e02:
+    locator: 產品與服務，銅箔基板機型
     published_date: null
     publisher: 亞泰金屬工業股份有限公司
     quote_check: found
     title: 銅箔基板
     url: https://www.asiametalinc.com/product/category9
-  tw.6727#e4:
-    locator: 高頻銅箔基板產品清單
+  tw.6727#e03:
+    locator: 4.1.1 產業概況，首段
+    published_date: null
+    publisher: 亞泰金屬工業股份有限公司
+    quote_check: found
+    title: 2024年永續報告書
+    url: https://www.asiametalinc.com/proimage/images/1756687071.pdf
+  tw.6727#e04:
+    locator: 營運概況，主要產品之重要用途及產製過程
+    published_date: '2025-06-06'
+    publisher: 亞泰金屬工業股份有限公司
+    quote_check: found
+    title: 亞泰金屬工業股份有限公司一一三年度年報
+    url: https://www.asiametalinc.com/proimage/images/1749704456.pdf
+  tw.6727#e05:
+    locator: 4.1.2 供應鏈結構
+    published_date: null
+    publisher: 亞泰金屬工業股份有限公司
+    quote_check: found
+    title: 2024年永續報告書
+    url: https://www.asiametalinc.com/proimage/images/1756687071.pdf
+  tw.6727#e06:
+    locator: 產品與服務，高頻銅箔基板機型
     published_date: null
     publisher: 亞泰金屬工業股份有限公司
     quote_check: found
     title: 高頻銅箔基板
     url: https://www.asiametalinc.com/product/category4
-  tw.6727#e5:
-    locator: 產品頁標題及應用領域
+  tw.6727#e07:
+    locator: 主要產品之重要用途及產製過程，高頻銅箔基板用直立式含浸機
+    published_date: '2025-06-06'
+    publisher: 亞泰金屬工業股份有限公司
+    quote_check: found
+    title: 亞泰金屬工業股份有限公司一一三年度年報
+    url: https://www.asiametalinc.com/proimage/images/1749704456.pdf
+  tw.6727#e08:
+    locator: 技術參數，雙層與三層塗佈規格
     published_date: null
     publisher: 亞泰金屬工業股份有限公司
     quote_check: found
     title: 軟性銅箔基板 (FCCL)塗佈貼合機
     url: https://www.asiametalinc.com/product/category6
-  tw.6727#e6:
-    locator: 被動元件產品清單
+  tw.6727#e09:
+    locator: 被動元件設備清單，列有LTCC及MLCC機型
     published_date: null
     publisher: 亞泰金屬工業股份有限公司
     quote_check: found
     title: 被動元件
     url: https://www.asiametalinc.com/product/category5
-  tw.6727#e7:
-    locator: 被動元件產品清單
+  tw.6727#e10:
+    locator: 印刷頁7，營業報告書，企業發展
     published_date: null
     publisher: 亞泰金屬工業股份有限公司
     quote_check: found
-    title: 被動元件
-    url: https://www.asiametalinc.com/product/category5
-  tw.6727#e8:
-    locator: 第17頁，附註十、子公司；持股表第一列
+    title: 亞泰金屬工業股份有限公司一一四年股東常會議事手冊
+    url: https://www.asiametalinc.com/proimage/images/1747980704.pdf
+  tw.6727#e11:
+    locator: 內文首段
+    published_date: '2026-09-01'
+    publisher: MoneyDJ理財網
+    quote_check: found
+    title: 亞泰金屬接單能見至2029年，全年獲利拚倍增
+    url: https://www.moneydj.com/KMDJ/news/newsviewer.aspx?a=45d0b9a2-1422-448f-89c5-697f6c9dafb3
+  tw.6727#e12:
+    locator: 公告第1、2、5、6項
+    published_date: '2026-05-21'
+    publisher: 台光電子材料股份有限公司
+    quote_check: found
+    title: 公告本公司取得供營業用之機器設備
+    url: https://www.emctw.com/zh-TW/investors_news/detail/2026052102/1
+  tw.6727#e13:
+    locator: 內文末段，具名客戶順位
+    published_date: '2026-05-04'
+    publisher: 自由財經
+    quote_check: found
+    title: 銅箔基板三雄大擴產！亞泰金屬訂單能見度直達2028年
+    url: https://ec.ltn.com.tw/article/breakingnews/5425018
+  tw.6727#e14:
+    locator: 印刷頁71，應收帳款明細表，非關係人貨款
     published_date: null
     publisher: 亞泰金屬工業股份有限公司
     quote_check: found
-    title: 亞泰金屬工業股份有限公司及子公司115年第2季合併財務報告暨會計師核閱報告
+    title: 亞泰金屬工業股份有限公司113及112年度個體財務報告
+    url: https://www.asiametalinc.com/proimage/images/1743469767.pdf
+  tw.6727#e15:
+    locator: 內文第二段，台光電、台燿、聯茂採購敘述
+    published_date: '2026-05-04'
+    publisher: 自由財經
+    quote_check: found
+    title: 銅箔基板三雄大擴產！亞泰金屬訂單能見度直達2028年
+    url: https://ec.ltn.com.tw/article/breakingnews/5425018
+  tw.6727#e16:
+    locator: 印刷頁71，應收帳款明細表，非關係人貨款
+    published_date: null
+    publisher: 亞泰金屬工業股份有限公司
+    quote_check: found
+    title: 亞泰金屬工業股份有限公司113及112年度個體財務報告
+    url: https://www.asiametalinc.com/proimage/images/1743469767.pdf
+  tw.6727#e17:
+    locator: 印刷頁77，合約負債明細表
+    published_date: null
+    publisher: 亞泰金屬工業股份有限公司
+    quote_check: found
+    title: 亞泰金屬工業股份有限公司114及113年度個體財務報告
+    url: https://www.asiametalinc.com/proimage/images/1789538397.pdf
+  tw.6727#e18:
+    locator: 公告第1、2、5、6項
+    published_date: '2026-03-25'
+    publisher: 台燿科技股份有限公司（MoneyDJ刊載重大訊息）
+    quote_check: found
+    title: 台燿代子公司TAIWAN UNION TECHNOLOGY (THAILAND) CO.,LTD公告取得供營業用之機器設備
+    url: https://www.moneydj.com/KMDJ/news/newsviewer.aspx?a=d11e60fd-fc14-47bd-971f-484b3ac6cc56
+  tw.6727#e19:
+    locator: 公告主旨及第1、2、5、6項
+    published_date: '2026-07-31'
+    publisher: 台燿科技股份有限公司（MoneyDJ刊載重大訊息）
+    quote_check: found
+    title: 台燿代重要子公司TAIWAN UNION TECHNOLOGY (THAILAND)及台燿科技(中山)公告取得供營業用之機器設備
+    url: https://www.moneydj.com/KMDJ/news/newsviewer.aspx?a=739be011-164c-4939-9a09-17dc5ac40ba9
+  tw.6727#e20:
+    locator: 廣東中山廠
+    published_date: null
+    publisher: 台燿科技股份有限公司
+    quote_check: found
+    title: 聯絡我們
+    url: https://www.tuc.com.tw/zh-tw/contact
+  tw.6727#e21:
+    locator: 公告第1、2、5、6項
+    published_date: '2025-12-04'
+    publisher: 台光電子材料股份有限公司
+    quote_check: found
+    title: 代子公司中山台光電子材料有限公司公告取得供營業用之機器設備
+    url: https://www.emctw.com/zh-TW/investors_news/detail/2025120401/1
+  tw.6727#e22:
+    locator: 公告第2、5、6項，A項為亞泰金屬
+    published_date: '2026-11-10'
+    publisher: 台光電子材料股份有限公司（MoneyDJ刊載重大訊息）
+    quote_check: found
+    title: 台光電代子公司中山台光電子材料有限公司公告取得供營業用之機器設備
+    url: https://www.moneydj.com/KMDJ/news/newsviewer.aspx?a=aa00997f-0b1e-4308-9863-43e10da84301
+  tw.6727#e23:
+    locator: 公告第1、2、5、6、23項
+    published_date: '2026-05-05'
+    publisher: 聯茂電子股份有限公司（MoneyDJ刊載重大訊息）
+    quote_check: found
+    title: 聯茂代子公司ITEQ Corporation (Thailand) LTD公告對單一廠商取得機器設備達新台幣5億元
+    url: https://www.moneydj.com/KMDJ/news/newsviewer.aspx?a=a3d053f6-dbb2-4df6-8950-e3e6b25c512c
+  tw.6727#e24:
+    locator: 印刷頁78，應付帳款明細表，非關係人貨款
+    published_date: null
+    publisher: 亞泰金屬工業股份有限公司
+    quote_check: found
+    title: 亞泰金屬工業股份有限公司114及113年度個體財務報告
+    url: https://www.asiametalinc.com/proimage/images/1789538397.pdf
+  tw.6727#e25:
+    locator: 營運模式，實驗工廠
+    published_date: '2024-05-21'
+    publisher: 亞泰金屬工業股份有限公司
+    quote_check: found
+    title: 亞泰金屬2024年5月21日法人說明會簡報
+    url: https://www.asiametalinc.com/proimage/images/1716195290.pdf
+  tw.6727#e26:
+    locator: 印刷頁17，附註十，合併報告編製主體
+    published_date: null
+    publisher: 亞泰金屬工業股份有限公司
+    quote_check: found
+    title: 亞泰金屬115及114年第二季合併財務報告
     url: https://www.asiametalinc.com/proimage/images/1789538740.pdf
-  tw.6727#e9:
-    locator: 第17頁，附註十、子公司；持股表第三列
+  tw.6727#e27:
+    locator: 印刷頁85，關係企業概況，轉投資事業概況註2
+    published_date: '2026-06-05'
+    publisher: 亞泰金屬工業股份有限公司
+    quote_check: found
+    title: 亞泰金屬工業股份有限公司一一四年度年報
+    url: https://www.asiametalinc.com/proimage/images/1789538880.pdf
+  tw.6727#e28:
+    locator: 印刷頁17，附註十，泰國子公司的業務性質及持股
     published_date: null
     publisher: 亞泰金屬工業股份有限公司
     quote_check: found
-    title: 亞泰金屬工業股份有限公司及子公司115年第2季合併財務報告暨會計師核閱報告
+    title: 亞泰金屬115及114年第二季合併財務報告
     url: https://www.asiametalinc.com/proimage/images/1789538740.pdf
+  tw.6727#e29:
+    locator: 印刷頁17，附註十註3，設立決議及資本金
+    published_date: null
+    publisher: 亞泰金屬工業股份有限公司
+    quote_check: found
+    title: 亞泰金屬115及114年第二季合併財務報告
+    url: https://www.asiametalinc.com/proimage/images/1789538740.pdf
+  tw.6727#e30:
+    locator: 公告第2至4項，子公司名稱及相互持股比例
+    published_date: '2026-11-11'
+    publisher: 亞泰金屬工業股份有限公司（MoneyDJ刊載重大訊息）
+    quote_check: found
+    title: 亞泰金屬公告授權董事長處理子公司Asia Metal Industries (Bangkok) Co.,Ltd.購置土地及建物案
+    url: https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=de337f2b-2813-4069-92a2-fa0eb741aa95
+  tw.6727#e31:
+    locator: 公告第5項，購置規劃與授權額度
+    published_date: '2026-11-11'
+    publisher: 亞泰金屬工業股份有限公司（MoneyDJ刊載重大訊息）
+    quote_check: found
+    title: 亞泰金屬公告授權董事長處理子公司Asia Metal Industries (Bangkok) Co.,Ltd.購置土地及建物案
+    url: https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=de337f2b-2813-4069-92a2-fa0eb741aa95
+  tw.6727#e32:
+    locator: 公告第1至6項，投資計畫、金額及目的
+    published_date: '2026-11-11'
+    publisher: 亞泰金屬工業股份有限公司（MoneyDJ刊載重大訊息）
+    quote_check: found
+    title: 亞泰金屬董事會通過設立泰國子公司，預計投資2億泰銖
+    url: https://www.moneydj.com/KMDJ/News/NewsViewer.aspx?a=4cd74ab1-502c-46af-bf4f-efb270bf23c7
+  tw.6727#e33:
+    locator: 公告第1、2、3、5及6項
+    published_date: '2026-11-11'
+    publisher: 亞泰金屬工業股份有限公司（MoneyDJ刊載重大訊息）
+    quote_check: found
+    title: 亞泰金屬董事會通過楊梅二廠廠房增建工程案，預計總金額3億元
+    url: https://www.moneydj.com/KMDJ/news/newsviewer.aspx?a=b984c6aa-315c-459b-ab1a-a035be43e7b2
+  tw.6727#e34:
+    locator: 公告第2、5、6項，按A、B分列金額及賣方
+    published_date: '2026-05-27'
+    publisher: 台光電子材料股份有限公司
+    quote_check: found
+    title: 代子公司台光電子材料(昆山)股份有限公司公告取得供營業用之機器設備
+    url: https://www.emctw.com/zh-TW/investors_news/detail/2026052702/5
+  tw.6727#e35:
+    locator: 公告第2、5、6項，A項累計金額及交易相對人
+    published_date: '2026-11-10'
+    publisher: 台光電子材料股份有限公司（MoneyDJ刊載重大訊息）
+    quote_check: found
+    title: 台光電代子公司台光電子材料(檳城)有限公司公告取得供營業用之機器設備
+    url: https://www.moneydj.com/KMDJ/news/newsviewer.aspx?a=f281f9ab-1ceb-48f2-bf74-67170241fdda
+  tw.6727#e36:
+    locator: 公告第1、2、5、6項
+    published_date: '2026-11-10'
+    publisher: 台光電子材料股份有限公司（MoneyDJ刊載重大訊息）
+    quote_check: found
+    title: 台光電代子公司台光電子材料(昆山)股份有限公司公告取得供營業用之機器設備
+    url: https://www.moneydj.com/KMDJ/news/newsviewer.aspx?a=6d317907-a7e3-40c0-a537-654322db4b30
+  tw.6727#e37:
+    locator: 公告第1、2、5、6項
+    published_date: '2026-04-24'
+    publisher: 台燿科技股份有限公司（MoneyDJ刊載重大訊息）
+    quote_check: found
+    title: 台燿代重要子公司台燿科技(常熟)有限公司公告取得供營業用之機器設備
+    url: https://www.moneydj.com/KMDJ/news/newsviewer.aspx?a=5d875fef-7659-4754-915d-c3819dccae64
+  tw.6727#e38:
+    locator: 公開資訊觀測站重大訊息轉載，公告主旨與第1、2、5、6項
+    published_date: '2026-08-31'
+    publisher: 聯茂電子股份有限公司（MoneyDJ刊載重大訊息）
+    quote_check: found
+    title: 聯茂：Inspire Investments向亞泰金屬取得供營業之機器設備一批，計約21.01億元
+    url: https://www.moneydj.com/KMDJ/news/newsviewer.aspx?a=2a16efa4-b0dd-4586-97fa-b86daacca008

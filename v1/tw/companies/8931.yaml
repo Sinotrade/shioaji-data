@@ -17,102 +17,410 @@ industry:
   l3: energy.power_gen
   l3_name: 發電與售電
   l3_name_en: Power Generation & Retail
-primary_chain_position: not_applicable
-summary_short: 以汽電共生銷售電力與蒸汽，兼營廢棄物處理及代運轉服務。
-summary_long: 大汽電經營汽電共生業務，主要收入來自電力與蒸汽銷售，另提供廢棄物處理及代運轉服務。2026年上半年營收中，電力占55.50%、蒸汽占32.41%、廢棄物處理占7.09%、代運轉占5.00%。再生資源業務將事業機構產出的有機廢溶劑經物理處理後再利用為燃料，供發電與產汽使用，並回收廢塑膠、舊衣及破布製成固體再生燃料。代營運業務涵蓋焚化爐與衍生燃料製造機組。
+primary_chain_position: midstream
+summary_short: 經營汽電共生，以售電及供應工業蒸汽為主，另提供廢棄物處理與焚化爐代運轉。
+summary_long: 大園汽電在桃園大園產業園區經營汽電共生，向區內工廠供應電力及製程蒸汽，並將餘電躉售台灣電力股份有限公司。2026年前三季，電力、蒸汽、焚化爐代運轉及廢棄物處理分別占營收59.31%、29.01%、5.27%及6.41%。台灣中油供應天然氣，對正隆的銷貨占公司同期總銷貨23.93%。公司在觀音的再生資源廠將廢溶劑及固體廢棄物轉製成汽電廠使用的燃料。燃氣渦輪汽電共生機組於2025年6月商轉，增設的燃氣複循環蒸汽輪機於2026年7月進入試運轉。
 segments:
 - evidence_ids:
-  - e2
-  id: seg_power
-  name: 電力
-  period: 2026H1
-  revenue_share_pct: 55.5
+  - e02
+  - e06
+  id: electricity
+  name: 電力銷售
+  period: 2026年前三季
+  revenue_share_pct: 59.31
 - evidence_ids:
-  - e3
-  id: seg_steam
-  name: 蒸汽
-  period: 2026H1
-  revenue_share_pct: 32.41
+  - e03
+  - e06
+  id: steam
+  name: 蒸汽銷售
+  period: 2026年前三季
+  revenue_share_pct: 29.01
 - evidence_ids:
-  - e4
-  id: seg_waste
+  - e04
+  - e06
+  id: incinerator_operation
+  name: 焚化爐代運轉
+  period: 2026年前三季
+  revenue_share_pct: 5.27
+- evidence_ids:
+  - e05
+  - e06
+  id: waste_treatment
   name: 廢棄物處理
-  period: 2026H1
-  revenue_share_pct: 7.09
-- evidence_ids:
-  - e5
-  id: seg_operation
-  name: 代運轉
-  period: 2026H1
-  revenue_share_pct: 5
+  period: 2026年前三季
+  revenue_share_pct: 6.41
+relations:
+  customers:
+  - as_of: '2026-09-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 能源銷售
+    details:
+    - 能源銷售
+    edge: ee486cc0b9fb6
+    evidence_level: primary
+    id: tw.1904
+    name: 正隆
+    ranking_basis: disclosed
+    share_basis: revenue
+    share_pct: 23.93
+    weight: 1
+  - as_of: 2026-05
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 汽電共生餘電躉售
+    details:
+    - 汽電共生餘電躉售
+    edge: ea5d4070099cd
+    evidence_level: primary
+    id: org.taipower
+    name: 台灣電力公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  suppliers:
+  - as_of: 2026-05
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 天然氣
+    details:
+    - 天然氣
+    edge: ec7df1aa7659f
+    evidence_level: primary
+    id: org.cpc
+    name: 台灣中油股份有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2026-05
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 煤炭
+    details:
+    - 煤炭
+    edge: e87d9185968ff
+    evidence_level: primary
+    id: org.energy-taiwan
+    name: 台美熱能有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2025-02-19'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 電力交易軟體與設備訂閱
+    details:
+    - 電力交易軟體與設備訂閱
+    edge: e759f88f5fffd
+    evidence_level: other
+    id: org.jia-yun-lian-wang
+    name: 加雲聯網股份有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2026-05
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 煤炭
+    details:
+    - 煤炭
+    edge: e26d3ef17f39a
+    evidence_level: primary
+    id: org.jiong-yuan
+    name: 熲原股份有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2026-05
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 煤炭
+    details:
+    - 煤炭
+    edge: ed04a753db12a
+    evidence_level: primary
+    id: org.sino-indo
+    name: 中印能源科技股份有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  transactions:
+  - amount: 新台幣92,425仟元
+    as_of: '2024-12-31'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 增持正隆股票
+    details:
+    - 增持正隆股票
+    edge: e184782ba2f90
+    event_date: null
+    events:
+    - amount: 新台幣92,425仟元
+      detail: 增持正隆股票
+      event_date: null
+    evidence_level: primary
+    id: tw.1904
+    name: 正隆
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: null
+    as_of: '2026-06-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 增持台汽電股票
+    details:
+    - 增持台汽電股票
+    edge: efb2947b798e1
+    event_date: null
+    events:
+    - amount: null
+      detail: 增持台汽電股票
+      event_date: null
+    evidence_level: primary
+    id: tw.8926
+    name: 台汽電
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+unresolved_mentions:
+- 114年度年報以A公司代稱的主要銷貨客戶
+- 114年度年報以Q公司、J公司、B公司及E公司代稱的進貨對象
+- 大園產業園區未具名的電力與蒸汽用戶
+- 提供有機廢溶劑的國內半導體、光電面板及化工業者
+- 提供紡織污泥與食品加工污泥的未具名業者
 website: http://www.tycc.com.tw
 tax_id: '84526079'
 incorporated: '1993-08-14'
 listed: '2001-05-10'
-as_of: '2026-10-20'
+as_of: '2026-12-03'
 confidence: ai_cross_checked
 has_research: true
 evidence:
-  tw.8931#e1:
-    locator: 印刷第71頁，PDF第73頁，主要產品
+  tw.8931#e02:
+    locator: PDF第14頁，營收比重圖，115Q3電力
+    published_date: '2026-11-20'
+    publisher: 大園汽電共生股份有限公司
+    quote_check: found
+    title: 115年11月20日法人說明會簡報
+    url: https://www.tycc.com.tw/public/uploads/web/tw/202611125.pdf#page=14
+  tw.8931#e03:
+    locator: PDF第14頁，營收比重圖，115Q3蒸汽
+    published_date: '2026-11-20'
+    publisher: 大園汽電共生股份有限公司
+    quote_check: found
+    title: 115年11月20日法人說明會簡報
+    url: https://www.tycc.com.tw/public/uploads/web/tw/202611125.pdf#page=14
+  tw.8931#e04:
+    locator: PDF第14頁，營收比重圖，115Q3代運轉
+    published_date: '2026-11-20'
+    publisher: 大園汽電共生股份有限公司
+    quote_check: found
+    title: 115年11月20日法人說明會簡報
+    url: https://www.tycc.com.tw/public/uploads/web/tw/202611125.pdf#page=14
+  tw.8931#e05:
+    locator: PDF第14頁，營收比重圖，115Q3廢棄物處理
+    published_date: '2026-11-20'
+    publisher: 大園汽電共生股份有限公司
+    quote_check: found
+    title: 115年11月20日法人說明會簡報
+    url: https://www.tycc.com.tw/public/uploads/web/tw/202611125.pdf#page=14
+  tw.8931#e06:
+    locator: 第24頁，附註十九收入
+    published_date: '2026-11-11'
+    publisher: 大園汽電共生股份有限公司
+    quote_check: found
+    title: 民國115年及114年第三季財務報告暨會計師核閱報告
+    url: https://www.tycc.com.tw/public/uploads/web/tw/202611981.pdf#page=24
+  tw.8931#e07:
+    locator: 第7頁，產品服務
+    published_date: '2026-08-12'
+    publisher: 大園汽電共生股份有限公司
+    quote_check: found
+    title: 2025年永續報告書
+    url: https://www.tycc.com.tw/public/uploads/web/tw/202608819.pdf#page=9
+  tw.8931#e08:
+    locator: 第65頁，汽電廠產業上、中、下游之關聯性，圖表中游欄
     published_date: '2026-05-15'
     publisher: 大園汽電共生股份有限公司
     quote_check: found
-    title: 大園汽電共生股份有限公司114年度年報
-    url: https://www.tycc.com.tw/public/uploads/web/tw/202605658.pdf
-  tw.8931#e2:
-    locator: 第14頁，營收比重(%)，115Q2欄；上半年累計期間由第10頁115H1財務資料核對
-    published_date: '2026-08-20'
-    publisher: 大園汽電共生股份有限公司
-    quote_check: not_found
-    title: 115年08月20日法人說明會
-    url: https://www.tycc.com.tw/public/uploads/web/tw/202608649.pdf
-  tw.8931#e3:
-    locator: 第14頁，營收比重(%)，115Q2欄
-    published_date: '2026-08-20'
-    publisher: 大園汽電共生股份有限公司
-    quote_check: found
-    title: 115年08月20日法人說明會
-    url: https://www.tycc.com.tw/public/uploads/web/tw/202608649.pdf
-  tw.8931#e4:
-    locator: 第14頁，營收比重(%)，115Q2欄
-    published_date: '2026-08-20'
-    publisher: 大園汽電共生股份有限公司
-    quote_check: found
-    title: 115年08月20日法人說明會
-    url: https://www.tycc.com.tw/public/uploads/web/tw/202608649.pdf
-  tw.8931#e5:
-    locator: 第14頁，營收比重(%)，115Q2欄
-    published_date: '2026-08-20'
-    publisher: 大園汽電共生股份有限公司
-    quote_check: not_found
-    title: 115年08月20日法人說明會
-    url: https://www.tycc.com.tw/public/uploads/web/tw/202608649.pdf
-  tw.8931#e6:
-    locator: 廢溶劑處理
-    published_date: null
-    publisher: 大園汽電共生股份有限公司
-    quote_check: found
-    title: 再生能源事業－業務
-    url: https://www.tycc.com.tw/green/index/2
-  tw.8931#e7:
-    locator: 代營運業務
-    published_date: null
-    publisher: 大園汽電共生股份有限公司
-    quote_check: found
-    title: 能源事業－業務
-    url: https://www.tycc.com.tw/energy/index/2
-  tw.8931#e8:
-    locator: SRF(固體再生燃料)處理
-    published_date: null
-    publisher: 大園汽電共生股份有限公司
-    quote_check: found
-    title: 再生能源事業－業務
-    url: https://www.tycc.com.tw/green/index/2
-  tw.8931#e9:
-    locator: 印刷第71頁，PDF第73頁，主要產品
+    title: 114年度年報
+    url: https://www.tycc.com.tw/public/uploads/web/tw/202605658.pdf#page=67
+  tw.8931#e09:
+    locator: 第71頁，汽電廠主要產品之用途及產製過程
     published_date: '2026-05-15'
     publisher: 大園汽電共生股份有限公司
     quote_check: found
-    title: 大園汽電共生股份有限公司114年度年報
-    url: https://www.tycc.com.tw/public/uploads/web/tw/202605658.pdf
+    title: 114年度年報
+    url: https://www.tycc.com.tw/public/uploads/web/tw/202605658.pdf#page=73
+  tw.8931#e10:
+    locator: 第24頁，附註十九收入，勞務收入
+    published_date: '2026-11-11'
+    publisher: 大園汽電共生股份有限公司
+    quote_check: found
+    title: 民國115年及114年第三季財務報告暨會計師核閱報告
+    url: https://www.tycc.com.tw/public/uploads/web/tw/202611981.pdf#page=24
+  tw.8931#e11:
+    locator: 第84頁，再生資源廠
+    published_date: '2026-08-12'
+    publisher: 大園汽電共生股份有限公司
+    quote_check: found
+    title: 2025年永續報告書
+    url: https://www.tycc.com.tw/public/uploads/web/tw/202608819.pdf#page=86
+  tw.8931#e12:
+    locator: 廢溶劑處理、SRF(固體再生燃料)處理
+    published_date: null
+    publisher: 大園汽電共生股份有限公司
+    quote_check: found
+    title: 再生能源事業業務
+    url: https://www.tycc.com.tw/green/index/2
+  tw.8931#e13:
+    locator: 第72頁，主要原料之供應狀況
+    published_date: '2026-05-15'
+    publisher: 大園汽電共生股份有限公司
+    quote_check: found
+    title: 114年度年報
+    url: https://www.tycc.com.tw/public/uploads/web/tw/202605658.pdf#page=74
+  tw.8931#e14:
+    locator: 第84頁，技術創新與數位轉型
+    published_date: '2026-08-12'
+    publisher: 大園汽電共生股份有限公司
+    quote_check: found
+    title: 2025年永續報告書
+    url: https://www.tycc.com.tw/public/uploads/web/tw/202608819.pdf#page=86
+  tw.8931#e15:
+    locator: 第80頁，重要契約
+    published_date: '2026-05-15'
+    publisher: 大園汽電共生股份有限公司
+    quote_check: found
+    title: 114年度年報
+    url: https://www.tycc.com.tw/public/uploads/web/tw/202605658.pdf#page=82
+  tw.8931#e16:
+    locator: 第39頁，附表二，正隆一列
+    published_date: '2026-11-11'
+    publisher: 大園汽電共生股份有限公司
+    quote_check: found
+    title: 民國115年及114年第三季財務報告暨會計師核閱報告
+    url: https://www.tycc.com.tw/public/uploads/web/tw/202611981.pdf#page=39
+  tw.8931#e17:
+    locator: 第39頁，附表二註
+    published_date: '2026-11-11'
+    publisher: 大園汽電共生股份有限公司
+    quote_check: found
+    title: 民國115年及114年第三季財務報告暨會計師核閱報告
+    url: https://www.tycc.com.tw/public/uploads/web/tw/202611981.pdf#page=39
+  tw.8931#e18:
+    locator: 第72頁，主要原料之供應狀況
+    published_date: '2026-05-15'
+    publisher: 大園汽電共生股份有限公司
+    quote_check: found
+    title: 114年度年報
+    url: https://www.tycc.com.tw/public/uploads/web/tw/202605658.pdf#page=74
+  tw.8931#e19:
+    locator: 判決當事人欄，被告
+    published_date: '2025-02-19'
+    publisher: 臺灣臺北地方法院
+    quote_check: found
+    title: 112年度重訴字第810號民事判決
+    url: https://judgment.judicial.gov.tw/FJUD/printData.aspx?id=TPDV%2C112%2C%E9%87%8D%E8%A8%B4%2C810%2C20250219%2C1
+  tw.8931#e20:
+    locator: 事實及理由，貳、四、㈡、⒉
+    published_date: '2025-02-19'
+    publisher: 臺灣臺北地方法院
+    quote_check: found
+    title: 112年度重訴字第810號民事判決
+    url: https://judgment.judicial.gov.tw/FJUD/printData.aspx?id=TPDV%2C112%2C%E9%87%8D%E8%A8%B4%2C810%2C20250219%2C1
+  tw.8931#e21:
+    locator: 第6頁，大園汽電重要里程碑
+    published_date: '2026-08-12'
+    publisher: 大園汽電共生股份有限公司
+    quote_check: found
+    title: 2025年永續報告書
+    url: https://www.tycc.com.tw/public/uploads/web/tw/202608819.pdf#page=8
+  tw.8931#e22:
+    locator: PDF第2頁，2024年9月11日第十一屆第十次董事會
+    published_date: '2025-03-31'
+    publisher: 大園汽電共生股份有限公司
+    quote_check: found
+    title: 113年董事會重要決議
+    url: https://www.tycc.com.tw/public/uploads/web/tw/202503589.pdf#page=2
+  tw.8931#e23:
+    locator: 投資臺灣三大方案新聞稿，投資計畫
+    published_date: '2025-09-11'
+    publisher: 投資臺灣事務所
+    quote_check: found
+    title: 推動低碳能源轉型　大園汽電導入AI智慧化複循環發電
+    url: https://investtaiwan.nat.gov.tw/threeMajorNewsPage11351386cht?lang=cht&newsNum=11351386
+  tw.8931#e24:
+    locator: 正文首段
+    published_date: '2025-09-11'
+    publisher: 中央社
+    quote_check: found
+    title: 大園汽電再度投資台灣 砸3億元建高效複循環發電
+    url: https://www.cna.com.tw/news/afe/202509110243.aspx
+  tw.8931#e25:
+    locator: PDF第6頁，公司沿革，115年7月
+    published_date: '2026-11-20'
+    publisher: 大園汽電共生股份有限公司
+    quote_check: found
+    title: 115年11月20日法人說明會簡報
+    url: https://www.tycc.com.tw/public/uploads/web/tw/202611125.pdf#page=6
+  tw.8931#e26:
+    locator: PDF第2頁，2024年12月17日第十一屆第十二次董事會
+    published_date: '2025-03-31'
+    publisher: 大園汽電共生股份有限公司
+    quote_check: found
+    title: 113年董事會重要決議
+    url: https://www.tycc.com.tw/public/uploads/web/tw/202503589.pdf#page=2
+  tw.8931#e27:
+    locator: 第6頁，大園汽電重要里程碑
+    published_date: '2026-08-12'
+    publisher: 大園汽電共生股份有限公司
+    quote_check: found
+    title: 2025年永續報告書
+    url: https://www.tycc.com.tw/public/uploads/web/tw/202608819.pdf#page=8
+  tw.8931#e28:
+    locator: PDF第1頁，2024年5月29日第十一屆第八次董事會
+    published_date: '2025-03-31'
+    publisher: 大園汽電共生股份有限公司
+    quote_check: found
+    title: 113年董事會重要決議
+    url: https://www.tycc.com.tw/public/uploads/web/tw/202503589.pdf#page=1
+  tw.8931#e29:
+    locator: 第60頁，明細表五，正隆股票
+    published_date: '2025-03-31'
+    publisher: 大園汽電共生股份有限公司
+    quote_check: found
+    title: 民國113及112年度財務報告暨會計師查核報告
+    url: https://www.tycc.com.tw/public/uploads/web/tw/202503701.pdf#page=60
+  tw.8931#e30:
+    locator: 第60頁，明細表五，台汽電股票
+    published_date: '2026-04-15'
+    publisher: 大園汽電共生股份有限公司
+    quote_check: found
+    title: 民國114及113年度財務報告暨會計師查核報告
+    url: https://www.tycc.com.tw/public/uploads/web/tw/202604644.pdf#page=60
+  tw.8931#e31:
+    locator: 第37頁，附表一，台汽電股票
+    published_date: '2026-08-03'
+    publisher: 大園汽電共生股份有限公司
+    quote_check: found
+    title: 民國115年及114年第二季財務報告暨會計師核閱報告
+    url: https://www.tycc.com.tw/public/uploads/web/tw/202609247.pdf#page=37
+  tw.8931#e32:
+    locator: 簡介，太陽能光電
+    published_date: null
+    publisher: 大園汽電共生股份有限公司
+    quote_check: found
+    title: 關於大汽電
+    url: https://www.tycc.com.tw/about

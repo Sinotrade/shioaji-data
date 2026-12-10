@@ -14,9 +14,9 @@ industry:
   l2: auto.vehicles
   l2_name: 汽機車
   l2_name_en: Autos & Motorcycles
-  l3: auto.parts
-  l3_name: 汽車零組件
-  l3_name_en: Auto Parts
+  l3: auto.aftermarket
+  l3_name: 售後市場零件（AM）
+  l3_name_en: Aftermarket Parts
 chain: chain.auto
 chain_stage:
   agreement: both
@@ -26,27 +26,23 @@ chain_stage:
   stage_name: 汽車零組件與模組
   tier: midstream
 primary_chain_position: midstream
-summary_short: 以TYC品牌供應車燈、後視鏡與汽車冷卻零件。
-summary_long: 堤維西以TYC品牌供應售後市場汽車零件，官網產品包括車燈、後視鏡、冷卻風扇、水箱與冷凝器。2025年產品營收組成為汽車類93%、機車類2%、其他5%，營運以汽車相關產品為主。年報在OEM照明業務段落揭露，常州與重慶生產基地結合當地資源，聚焦電動車市場的開發與供應，可對應電動車零組件題材。2025年合併財報亦將儒億科技與迪比恩列為子公司，分別屬直接及透過其他子公司間接持有的合併個體。
+summary_short: 設計、製造及銷售汽機車與商用車燈，以售後維修市場為主，也承接原廠車燈業務。
+summary_long: 堤維西設計、製造及銷售汽機車、卡車與巴士車燈，並銷售風扇、冷凝器等車用零件。2026年10月公開報導所載業務比重約為售後市場65%、原廠業務35%。母公司向儒億科技與迪比恩科技採購模具設備，並向美國及荷蘭子公司銷售車燈及零件。2025年集團透過子公司BESTE收購原合資方持有的50%股權，常州大茂堤維西自同年7月納入合併報表，負責推展集團原廠車燈業務。集團亦在美國底特律設立原廠車燈設計與製造據點。
 segments:
 - evidence_ids:
-  - e1
-  id: seg_auto
-  name: 汽車類
-  period: '2025'
-  revenue_share_pct: 93
+  - e02
+  - e04
+  id: am
+  name: 售後維修市場（AM）
+  period: 2026-10
+  revenue_share_pct: 65
 - evidence_ids:
-  - e1
-  id: seg_motorcycle
-  name: 機車類
-  period: '2025'
-  revenue_share_pct: 2
-- evidence_ids:
-  - e1
-  id: seg_other
-  name: 其他
-  period: '2025'
-  revenue_share_pct: 5
+  - e02
+  - e04
+  id: oe
+  name: 原廠業務（OE）
+  period: 2026-10
+  revenue_share_pct: 35
 main_theme: theme.ev
 themes:
 - also: []
@@ -55,11 +51,12 @@ themes:
   tier: midstream
 relations:
   competitors:
-  - as_of: '2024-03-11'
+  - as_of: 2024-11
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 汽車售後維修車燈市場
+    detail: 售後車燈
     details:
+    - 售後車燈
     - 汽車售後維修車燈市場
     edge: e2282c8bfc335
     evidence_level: media
@@ -68,51 +65,348 @@ relations:
     ranking_basis: unranked
     share_basis: null
     share_pct: null
+    weight: 2
+  - as_of: 2023-10
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 汽車售後改裝車燈
+    details:
+    - 汽車售後改裝車燈
+    edge: e71dff9bd40b2
+    evidence_level: primary
+    id: tw.2254
+    name: 巨鎧精密-創
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2026-06
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 售後維修車燈
+    details:
+    - 售後維修車燈
+    edge: ebb67c47cdeb9
+    evidence_level: primary
+    id: tw.3226
+    name: 龍鋒
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  customers:
+  - as_of: 2026-04
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 大茂堤維西體系的原廠車燈客戶
+    details:
+    - 大茂堤維西體系的原廠車燈客戶
+    edge: ea62d38af1416
+    evidence_level: primary
+    id: org.changan-ford
+    name: 長安福特
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2026-03
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 機車LED燈具
+    details:
+    - 機車LED燈具
+    edge: e4eda6192d05d
+    evidence_level: primary
+    id: org.ducati
+    name: Ducati
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2026-11
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 歐洲售後車燈通路
+    details:
+    - 歐洲售後車燈通路
+    edge: eada4d1f60e6c
+    evidence_level: primary
+    id: org.lexmond-trading
+    name: Lexmond Trading BV
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2026-03
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 電動車原廠客戶
+    details:
+    - 電動車原廠客戶
+    edge: e5ce1b81b879f
+    evidence_level: primary
+    id: org.livewire
+    name: LiveWire
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2026-03
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 原廠汽車燈具
+    details:
+    - 原廠汽車燈具
+    edge: ea79f8633e26f
+    evidence_level: primary
+    id: us.F
+    name: Ford Motor Company
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2021-08
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 北美售後零件歷史客戶及通路
+    details:
+    - 北美售後零件歷史客戶及通路
+    edge: eac612ed55e33
+    evidence_level: media
+    id: us.LKQ
+    name: LKQ Corporation
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  partners:
+  - as_of: 2024-08
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 與儒億科技的技術支援協定
+    details:
+    - 與儒億科技的技術支援協定
+    edge: e2c390368f507
+    evidence_level: primary
+    id: jp.6923
+    name: Stanley Electric Co.
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2024-08
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 合資設立迪比恩科技
+    details:
+    - 合資設立迪比恩科技
+    edge: ec475e7bf506a
+    evidence_level: primary
+    id: org.dbm-reflex-enterprise
+    name: DBM Reflex Enterprise
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
     weight: 1
   subsidiaries:
-  - as_of: '2025-12-31'
-    confidence: ai_cross_checked
-    counterparty_shares: []
-    detail: 迪比恩科技；透過堤福投資間接持有的合併子公司
-    details:
-    - 迪比恩科技；透過堤福投資間接持有的合併子公司
-    edge: e41e2bd2c43ed
-    evidence_level: primary
-    id: org.dbm-reflex-of-taiwan-co-ltd
-    name: DBM REFLEX OF TAIWAN CO., LTD.
-    ranking_basis: unranked
-    share_basis: null
-    share_pct: null
-    weight: 1
-  - as_of: '2025-12-31'
-    confidence: ai_cross_checked
-    counterparty_shares: []
-    detail: 儒億科技；直接持有的合併子公司
-    details:
-    - 儒億科技；直接持有的合併子公司
-    edge: e75d5c96fe697
-    evidence_level: primary
-    id: org.juoku-technology-co-ltd
-    name: JUOKU TECHNOLOGY CO., LTD.
-    ranking_basis: unranked
-    share_basis: null
-    share_pct: null
-    weight: 1
   - as_of: '2026-09-09'
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 母公司
+    detail: 精密模具與原廠燈具子公司
     details:
+    - 精密模具與原廠燈具子公司
     - 母公司
     edge: eb7c8a7d81a29
-    evidence_level: media
+    evidence_level: primary
+    id: tw.6604
+    name: 儒億
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 2
+  - as_of: '2024-09-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 電鑄模仁與模具子公司
+    details:
+    - 電鑄模仁與模具子公司
+    edge: e0484c31f2357
+    evidence_level: primary
+    id: org.dbm-reflex-taiwan
+    name: 迪比恩科技股份有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2024-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 美國車燈與零件配銷子公司
+    details:
+    - 美國車燈與零件配銷子公司
+    edge: e63f304397972
+    evidence_level: primary
+    id: org.genera-corporation
+    name: GENERA CORPORATION
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2026-03
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 底特律原廠車燈製造子公司
+    details:
+    - 底特律原廠車燈製造子公司
+    edge: e46730ee0671d
+    evidence_level: primary
+    id: org.tyc-americas-auto-parts
+    name: TYC AMERICAS AUTO PARTS COMPANY LLC
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2026-03
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 常州原廠車燈營運子公司
+    details:
+    - 常州原廠車燈營運子公司
+    edge: e8e0f2e73674f
+    evidence_level: primary
+    id: org.tyc-changzhou-auto-parts
+    name: 大茂堤維西汽車部件有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2026-03
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 重慶車燈設計與製造子公司
+    details:
+    - 重慶車燈設計與製造子公司
+    edge: e6a31b52366ba
+    evidence_level: primary
+    id: org.tyc-chongqing-auto-parts
+    name: 重慶大茂堤維西汽車部件有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2024-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 荷蘭車燈銷售子公司
+    details:
+    - 荷蘭車燈銷售子公司
+    edge: ec0bfa4ce6729
+    evidence_level: primary
+    id: org.tyc-europe
+    name: TYC EUROPE B.V.
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  suppliers:
+  - as_of: 2025-10
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 供應重慶大茂堤維西LED模組
+    details:
+    - 供應重慶大茂堤維西LED模組
+    edge: ec88d963381cd
+    evidence_level: primary
+    id: cn.920168
+    name: 常州通寶光電股份有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2024-09-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 反光片電鑄模仁及模具設備
+    details:
+    - 反光片電鑄模仁及模具設備
+    edge: eac48955a320f
+    evidence_level: primary
+    id: org.dbm-reflex-taiwan
+    name: 迪比恩科技股份有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2024-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 汽機車零組件進貨
+    details:
+    - 汽機車零組件進貨
+    edge: ed982e94e1a60
+    evidence_level: primary
+    id: org.fortop
+    name: 富添工業股份有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2024-09-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 車燈模具設備
+    details:
+    - 車燈模具設備
+    edge: e00e17496c0f2
+    evidence_level: primary
+    id: org.常州大茂精密模具有限公司
+    name: 常州大茂精密模具有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2024-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 車用散熱風扇及相關零件
+    details:
+    - 車用散熱風扇及相關零件
+    edge: eb40b4610042f
+    evidence_level: primary
+    id: tw.2235
+    name: 謚源
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2025-11
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 供應大茂堤維西車用LED燈具模組
+    details:
+    - 供應大茂堤維西車用LED燈具模組
+    edge: e34d28925f85d
+    evidence_level: primary
+    id: tw.3346
+    name: 麗清
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2024-09-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 模具設備
+    details:
+    - 模具設備
+    edge: e0307354ec93b
+    evidence_level: primary
     id: tw.6604
     name: 儒億
     ranking_basis: unranked
     share_basis: null
     share_pct: null
     weight: 1
-  suppliers:
   - as_of: 2026-10
     confidence: ai_cross_checked
     counterparty_shares: []
@@ -127,88 +421,467 @@ relations:
     share_basis: null
     share_pct: null
     weight: 1
+  transactions:
+  - amount: USD 45,000,000
+    as_of: '2025-01-03'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 董事會核准對子公司增資
+    details:
+    - 董事會核准對子公司增資
+    edge: ebf4bed31f060
+    event_date: '2025-01-03'
+    events:
+    - amount: USD 45,000,000
+      detail: 董事會核准對子公司增資
+      event_date: '2025-01-03'
+    evidence_level: primary
+    id: org.beste-motor
+    name: BESTE MOTOR CO., LTD.
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: 新台幣499,513,510元
+    as_of: '2025-01-03'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 母公司決議承購臺南產業園區科工段79地號
+    details:
+    - 母公司決議承購臺南產業園區科工段79地號
+    - 儒億科技決議承購臺南產業園區科工段80地號
+    edge: e20bbe05afea6
+    event_date: '2025-01-03'
+    events:
+    - amount: 新台幣499,513,510元
+      detail: 母公司決議承購臺南產業園區科工段79地號
+      event_date: '2025-01-03'
+    - amount: 新台幣620,172,485元
+      detail: 儒億科技決議承購臺南產業園區科工段80地號
+      event_date: '2025-01-03'
+    evidence_level: primary
+    id: org.bureau-of-industrial-parks
+    name: 經濟部產業園區管理局
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: US$15,000,000
+    as_of: 2024-09
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 透過INNOVA投資美國製造子公司
+    details:
+    - 透過INNOVA投資美國製造子公司
+    edge: e4a447407c5fe
+    event_date: '2024-03-14'
+    events:
+    - amount: US$15,000,000
+      detail: 透過INNOVA投資美國製造子公司
+      event_date: '2024-03-14'
+    evidence_level: primary
+    id: org.tyc-americas-auto-parts
+    name: TYC AMERICAS AUTO PARTS COMPANY LLC
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: 人民幣3.105億元
+    as_of: '2025-05-07'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 收購Varroc TYC Corporation剩餘50%股權
+    details:
+    - 收購Varroc TYC Corporation剩餘50%股權
+    edge: e201328a78569
+    event_date: '2025-01-03'
+    events:
+    - amount: 人民幣3.105億元
+      detail: 收購Varroc TYC Corporation剩餘50%股權
+      event_date: '2025-01-03'
+    evidence_level: primary
+    id: org.varroccorp-holding-b-v
+    name: VarrocCorp Holding B.V.
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: 新台幣193,660,000元
+    as_of: '2025-03-13'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 自動倉儲計畫的科工段343及343-2地號擬購案
+    details:
+    - 自動倉儲計畫的科工段343及343-2地號擬購案
+    edge: e2ca3cf634b1d
+    event_date: '2025-03-13'
+    events:
+    - amount: 新台幣193,660,000元
+      detail: 自動倉儲計畫的科工段343及343-2地號擬購案
+      event_date: '2025-03-13'
+    evidence_level: primary
+    id: org.宇光企業股份有限公司及翊驊國際貿易股份有限公司
+    name: 宇光企業股份有限公司及翊驊國際貿易股份有限公司
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+unresolved_mentions:
+- 2026年10月公司提到的一家美國新創電動車業者
+- 2024年11月自動倉儲整體投資公告中的生產設備與建置交易相對人
 website: www.tyc.com.tw
 tax_id: '22269487'
 incorporated: '1986-09-09'
 listed: '1997-10-06'
-as_of: '2026-10-18'
+as_of: '2026-11-27'
 confidence: ai_cross_checked
 has_research: true
 evidence:
-  tw.1522#e1:
-    locator: 印刷第62頁，IV. Operations Profile，產品營業比重表
+  tw.1522#e02:
+    locator: 第27頁，2.2 營運概況，主要產品與服務
     published_date: null
     publisher: 堤維西交通工業股份有限公司
     quote_check: found
-    title: 2025 Annual Shareholders Report
-    url: https://www.tyc.com.tw/assets/uploads/shareholders/file1781492762.pdf
+    title: 堤維西2024年永續報告書
+    url: https://www.tyc.com.tw/assets/uploads/sustainable/reports/TYC_2024_Sustainability_1_zh.pdf
+  tw.1522#e03:
+    locator: 4.1 供應鏈採購概況，第1段
+    published_date: null
+    publisher: 堤維西交通工業股份有限公司
+    quote_check: found
+    title: 堤維西2023年永續報告書
+    url: https://www.tyc.com.tw/assets/uploads/sustainable/reports/TYC_2023_Sustainability_zh.pdf
+  tw.1522#e04:
+    locator: 內文，OE與AM業務比重段落
+    published_date: '2026-10-20'
+    publisher: 財訊快報，東森財經新聞刊載
+    quote_check: found
+    title: 個股：堤維西(1522)切入美新創電動車供應鏈，估明年營運優於今年
+    url: https://fnc.ebc.net.tw/fncnews/stock/221119
+  tw.1522#e05:
+    locator: 第2頁，堤維西集團，母公司介紹
+    published_date: '2026-03-19'
+    publisher: 堤維西交通工業股份有限公司
+    quote_check: unreachable
+    title: 堤維西2026年3月19日法人說明會簡報
+    url: https://www.nstock.tw/api/v2/stock-financial-report/report?type=0&url=https%3A%2F%2Fmopsov.twse.com.tw%2Fnas%2FSTR%2F152220260318M001.pdf
+  tw.1522#e06:
+    locator: 第27頁，2.2 營運概況，主要產品與服務
+    published_date: null
+    publisher: 堤維西交通工業股份有限公司
+    quote_check: found
+    title: 堤維西2024年永續報告書
+    url: https://www.tyc.com.tw/assets/uploads/sustainable/reports/TYC_2024_Sustainability_1_zh.pdf
+  tw.1522#e07:
+    locator: 第52頁，TOYOTA GR86 改裝尾燈
+    published_date: null
+    publisher: 堤維西交通工業股份有限公司
+    quote_check: found
+    title: 堤維西2024年永續報告書
+    url: https://www.tyc.com.tw/assets/uploads/sustainable/reports/TYC_2024_Sustainability_2_zh.pdf
+  tw.1522#e08:
+    locator: 第62頁，附表一，母子公司間交易表，本公司對儒億列
+    published_date: null
+    publisher: 堤維西交通工業股份有限公司
+    quote_check: found
+    title: 堤維西及子公司113年第三季合併財務報告
+    url: https://www.tyc.com.tw/assets/uploads/financials/file1735894124.pdf
+  tw.1522#e09:
+    locator: 第2頁，儒億科技股份有限公司
+    published_date: '2024-08-27'
+    publisher: 堤維西交通工業股份有限公司
+    quote_check: found
+    title: 堤維西2024年8月27日法人說明會簡報
+    url: https://www.tyc.com.tw/assets/uploads/shareholders/file1724811845.pdf
   tw.1522#e10:
-    locator: 印刷第65頁，OEM market，生產基地布局段落
+    locator: 第62頁，附表一，母子公司間交易表，本公司對迪比恩列
     published_date: null
     publisher: 堤維西交通工業股份有限公司
     quote_check: found
-    title: 2025 Annual Shareholders Report
-    url: https://www.tyc.com.tw/assets/uploads/shareholders/file1781492762.pdf
+    title: 堤維西及子公司113年第三季合併財務報告
+    url: https://www.tyc.com.tw/assets/uploads/financials/file1735894124.pdf
   tw.1522#e11:
-    locator: 印刷第65頁，OEM market，電動車開發與供應段落
+    locator: 第2頁，迪比恩科技股份有限公司
+    published_date: '2024-08-27'
+    publisher: 堤維西交通工業股份有限公司
+    quote_check: found
+    title: 堤維西2024年8月27日法人說明會簡報
+    url: https://www.tyc.com.tw/assets/uploads/shareholders/file1724811845.pdf
+  tw.1522#e12:
+    locator: 內文首段
+    published_date: '2026-09-16'
+    publisher: 經濟日報
+    quote_check: found
+    title: 一顆車燈不只會亮！堤維西二代接班4年 靠智慧化翻身 儒億10月拚上櫃
+    url: https://money.udn.com/money/story/5591/9758739
+  tw.1522#e13:
+    locator: 附註四，列入合併財務報表之子公司，堤福對迪比恩列
     published_date: null
     publisher: 堤維西交通工業股份有限公司
     quote_check: found
-    title: 2025 Annual Shareholders Report
-    url: https://www.tyc.com.tw/assets/uploads/shareholders/file1781492762.pdf
-  tw.1522#e2:
-    locator: Affordable Excellence，產品介紹段落
+    title: 堤維西及子公司113年第三季合併財務報告
+    url: https://www.tyc.com.tw/assets/uploads/financials/file1735894124.pdf
+  tw.1522#e14:
+    locator: 第53頁，附註七，關係人交易，進貨
     published_date: null
     publisher: 堤維西交通工業股份有限公司
     quote_check: found
-    title: TYC產品總覽
-    url: https://www.tyc.com.tw/products
-  tw.1522#e3:
-    locator: 產品類別標題
+    title: 堤維西113年度及112年度個體財務報告
+    url: https://www.tyc.com.tw/assets/uploads/financials/file1742869005.pdf
+  tw.1522#e15:
+    locator: 第52頁，附註七，與關係人間之重大交易事項，銷貨
     published_date: null
     publisher: 堤維西交通工業股份有限公司
     quote_check: found
-    title: TYC產品總覽
-    url: https://www.tyc.com.tw/products
-  tw.1522#e4:
-    locator: 產品類別標題
+    title: 堤維西113年度及112年度個體財務報告
+    url: https://www.tyc.com.tw/assets/uploads/financials/file1742869005.pdf
+  tw.1522#e16:
+    locator: 第15頁，列入合併財務報表之子公司，GENERA及TYC EUROPE各列
     published_date: null
     publisher: 堤維西交通工業股份有限公司
     quote_check: found
-    title: TYC產品總覽
-    url: https://www.tyc.com.tw/products
-  tw.1522#e5:
-    locator: 產品類別標題
+    title: 堤維西及子公司113年第三季合併財務報告
+    url: https://www.tyc.com.tw/assets/uploads/financials/file1735894124.pdf
+  tw.1522#e17:
+    locator: 謚源上櫃評估第39頁，主要銷售對象，堤維西段落
+    published_date: null
+    publisher: 國泰證券
+    quote_check: not_found
+    title: 謚源實業上櫃相關評估資料
+    url: https://www.cathaysec.com.tw/RiskManage/5553ADEF-2071-4CF5-9EBB-7394290D8A63.pdf
+  tw.1522#e18:
+    locator: 第53頁，附註七，關係人交易，進貨
     published_date: null
     publisher: 堤維西交通工業股份有限公司
     quote_check: found
-    title: TYC產品總覽
-    url: https://www.tyc.com.tw/products
-  tw.1522#e6:
-    locator: 產品類別標題
+    title: 堤維西113年度及112年度個體財務報告
+    url: https://www.tyc.com.tw/assets/uploads/financials/file1742869005.pdf
+  tw.1522#e19:
+    locator: FORTOP 的客戶，堤維西標誌替代文字
+    published_date: null
+    publisher: 富添工業股份有限公司
+    quote_check: not_found
+    title: 富添工業官方網站
+    url: https://www.fortop-wireharness.com/CH/
+  tw.1522#e20:
+    locator: Sales Revenue proportion by customer，Varroc TYC列
+    published_date: '2025-12-24'
+    publisher: 麗清科技股份有限公司
+    quote_check: found
+    title: 麗清科技2025年12月24日法人說明會簡報英文版
+    url: https://www.lastertech.com/files/%E6%B3%95%E8%AA%AA%E6%9C%83%E7%B0%A1%E5%A0%B1%20%2820251224%29%E8%8B%B1%E6%96%87%E7%89%88.pdf
+  tw.1522#e21:
+    locator: PROGRESS THROUGH TIME，2025年
     published_date: null
     publisher: 堤維西交通工業股份有限公司
     quote_check: found
-    title: TYC產品總覽
-    url: https://www.tyc.com.tw/products
-  tw.1522#e7:
-    locator: 產品類別標題
+    title: TYC公司沿革
+    url: https://www.tyc.com.tw/about/history
+  tw.1522#e22:
+    locator: 主要新增客戶表，重慶大茂堤維西列
+    published_date: '2025-10-22'
+    publisher: 北京證券交易所
+    quote_check: found
+    title: 常州通寶光電公開發行股票並在北交所上市申請文件審核問詢函回覆
+    url: https://www.bse.cn/disclosure/2025/2025-10-22/1761124695_233848.pdf
+  tw.1522#e23:
+    locator: 第62頁，附表一，母子公司間交易表，本公司對大茂模具列
     published_date: null
     publisher: 堤維西交通工業股份有限公司
     quote_check: found
-    title: TYC產品總覽
-    url: https://www.tyc.com.tw/products
-  tw.1522#e8:
-    locator: 第72頁所得稅核定情形；第17頁合併個體表列由The Company持有JUOKU TECHNOLOGY
+    title: 堤維西及子公司113年第三季合併財務報告
+    url: https://www.tyc.com.tw/assets/uploads/financials/file1735894124.pdf
+  tw.1522#e24:
+    locator: 內文末段
+    published_date: '2013-04-17'
+    publisher: MoneyDJ理財網
+    quote_check: found
+    title: 匯損回沖，堤維西Q1獲利料明顯改善
+    url: https://m.moneydj.com/f1a.aspx?a=2cb647e8-dfd9-4cbd-9fff-7e16716b72db
+  tw.1522#e25:
+    locator: 第227段，附件5.47的訂單與發票
+    published_date: '2021-12-15'
+    publisher: Kia Corporation及Kia America, Inc.
+    quote_check: found
+    title: Certain Replacement Automotive Lamps，Kia向美國國際貿易委員會提交的申訴書
+    url: https://www.repairerdrivennews.com/wp-content/uploads/2022/01/USITC-Kia-complaint.pdf
+  tw.1522#e26:
+    locator: 重大訊息，第6點報導內容
+    published_date: '2014-11-11'
+    publisher: 公開資訊觀測站，MoneyDJ理財網刊載
+    quote_check: found
+    title: 堤維西：公司轉投資之大茂偉瑞柯車燈重慶廠工廠落成啟用
+    url: https://www.moneydj.com/KMDJ/News/NewsViewer.aspx?a=c02620e3-2d4c-466e-a840-2fcafc19a845
+  tw.1522#e27:
+    locator: 光電工程學院走訪大茂堤維西段落
+    published_date: '2026-04-14'
+    publisher: 常州工學院
+    quote_check: found
+    title: 定向訪企拓崗促就業專項行動，2026年4月13日至19日
+    url: https://www.czu.cn/2026/0414/c23a172342/page.htm
+  tw.1522#e28:
+    locator: Our suppliers，TYC段落標題
+    published_date: null
+    publisher: Lexmond Trading BV
+    quote_check: found
+    title: Suppliers
+    url: https://lexmondtradingbv.nl/en/suppliers
+  tw.1522#e29:
+    locator: 第14頁，Major OEM Customers，Automotive
+    published_date: '2026-03-19'
+    publisher: 堤維西交通工業股份有限公司
+    quote_check: unreachable
+    title: 堤維西2026年3月19日法人說明會簡報
+    url: https://www.nstock.tw/api/v2/stock-financial-report/report?type=0&url=https%3A%2F%2Fmopsov.twse.com.tw%2Fnas%2FSTR%2F152220260318M001.pdf
+  tw.1522#e30:
+    locator: 第13頁，Vehicle Lighting Products，Ducati產品
+    published_date: '2026-03-19'
+    publisher: 堤維西交通工業股份有限公司
+    quote_check: unreachable
+    title: 堤維西2026年3月19日法人說明會簡報
+    url: https://www.nstock.tw/api/v2/stock-financial-report/report?type=0&url=https%3A%2F%2Fmopsov.twse.com.tw%2Fnas%2FSTR%2F152220260318M001.pdf
+  tw.1522#e31:
+    locator: 第16頁，Major OEM Customers，Electric Vehicle
+    published_date: '2026-03-19'
+    publisher: 堤維西交通工業股份有限公司
+    quote_check: unreachable
+    title: 堤維西2026年3月19日法人說明會簡報
+    url: https://www.nstock.tw/api/v2/stock-financial-report/report?type=0&url=https%3A%2F%2Fmopsov.twse.com.tw%2Fnas%2FSTR%2F152220260318M001.pdf
+  tw.1522#e32:
+    locator: 內文第1段
+    published_date: '2013-09-02'
+    publisher: 自由時報
+    quote_check: found
+    title: 帝寶小火 車燈廠競爭降火
+    url: https://ec.ltn.com.tw/article/paper/710372
+  tw.1522#e33:
+    locator: 內文首段
+    published_date: '2024-11-26'
+    publisher: MoneyDJ理財網
+    quote_check: found
+    title: AM迎旺季，帝寶、堤維西今年營運都有望拚高
+    url: https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=99f9ed7c-87d8-48e3-9e00-851d2aca05ab
+  tw.1522#e34:
+    locator: 董事報告，JOINT VENTURE IN CHINA，交割段落
+    published_date: '2025-07-29'
+    publisher: Varroc Engineering Limited
+    quote_check: unreachable
+    title: Varroc Engineering Limited FY2024–25 Annual Report
+    url: https://www.bseindia.com/xml-data/corpfiling/AttachLive/8ad9e54a-a2a1-4a6c-9529-9ba41120736a.pdf
+  tw.1522#e35:
+    locator: 股東會報導，2025年合併營收段落
+    published_date: '2026-06-17'
+    publisher: 自由時報
+    quote_check: found
+    title: 堤維西訂單回溫 下半年營運樂觀
+    url: https://ec.ltn.com.tw/article/breakingnews/5474783
+  tw.1522#e36:
+    locator: 重大訊息，第2點被背書保證公司及關係
+    published_date: '2025-10-09'
+    publisher: 公開資訊觀測站，MoneyDJ理財網刊載
+    quote_check: found
+    title: 堤維西代子公司大茂堤維西汽車部件有限公司公告新增背書保證
+    url: https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=ecb6e27d-e93d-4e7a-a270-b5483a3d31a7
+  tw.1522#e37:
+    locator: 第3頁，常州及重慶大茂堤維西
+    published_date: '2026-03-19'
+    publisher: 堤維西交通工業股份有限公司
+    quote_check: unreachable
+    title: 堤維西2026年3月19日法人說明會簡報
+    url: https://www.nstock.tw/api/v2/stock-financial-report/report?type=0&url=https%3A%2F%2Fmopsov.twse.com.tw%2Fnas%2FSTR%2F152220260318M001.pdf
+  tw.1522#e38:
+    locator: 第15頁，列入合併財務報表之子公司，註一
     published_date: null
     publisher: 堤維西交通工業股份有限公司
     quote_check: found
-    title: 2025 Annual Financial Report
-    url: https://www.tyc.com.tw/assets/uploads/financials/file1781488654.pdf
-  tw.1522#e9:
-    locator: 第72頁所得稅核定情形；第17頁合併個體表列由TI FU持有DBM
-    published_date: null
+    title: 堤維西及子公司113年第三季合併財務報告
+    url: https://www.tyc.com.tw/assets/uploads/financials/file1735894124.pdf
+  tw.1522#e39:
+    locator: 第4頁，TYC Americas Auto Parts
+    published_date: '2026-03-19'
     publisher: 堤維西交通工業股份有限公司
+    quote_check: unreachable
+    title: 堤維西2026年3月19日法人說明會簡報
+    url: https://www.nstock.tw/api/v2/stock-financial-report/report?type=0&url=https%3A%2F%2Fmopsov.twse.com.tw%2Fnas%2FSTR%2F152220260318M001.pdf
+  tw.1522#e40:
+    locator: 內文，美國新創電動車業者段落
+    published_date: '2026-10-20'
+    publisher: 財訊快報，東森財經新聞刊載
     quote_check: found
-    title: 2025 Annual Financial Report
-    url: https://www.tyc.com.tw/assets/uploads/financials/file1781488654.pdf
+    title: 個股：堤維西(1522)切入美新創電動車供應鏈，估明年營運優於今年
+    url: https://fnc.ebc.net.tw/fncnews/stock/221119
+  tw.1522#e41:
+    locator: 重大訊息，主旨及第3點交易總金額
+    published_date: '2024-03-14'
+    publisher: 公開資訊觀測站，銀行證券資料庫刊載
+    quote_check: unreachable
+    title: 堤維西代重要子公司INNOVA HOLDING CORP.公告轉投資子公司TYC Americas Auto Parts Company LLC.
+    url: https://www.1458.com.tw/newsD363519.html
+  tw.1522#e42:
+    locator: 重大訊息，主旨及第3至4點交易條件
+    published_date: '2025-01-03'
+    publisher: 公開資訊觀測站，MoneyDJ理財網刊載
+    quote_check: found
+    title: 堤維西董事會通過增資子公司BESTE MOTOR，計4500萬美元
+    url: https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=42bc665c-bfcc-471e-af80-4faad21e5f2d&c=MB06
+  tw.1522#e43:
+    locator: 重大訊息，主旨及第1至4點
+    published_date: '2025-01-03'
+    publisher: 公開資訊觀測站，鉅亨網刊載
+    quote_check: found
+    title: 堤維西代子公司BESTE MOTOR CO., LTD.公告購買VARROCCORP HOLDING BV所持有之合資公司股權
+    url: https://news.cnyes.com/news/id/5825680
+  tw.1522#e44:
+    locator: 重大訊息，第5點，發生原委
+    published_date: '2024-12-11'
+    publisher: 公開資訊觀測站，鉅亨網刊載
+    quote_check: found
+    title: 堤維西公告本公司及子公司Beste Motor Co., Ltd.接獲ICC就股東協議爭議之仲裁結果
+    url: https://news.cnyes.com/news/id/5806888
+  tw.1522#e45:
+    locator: 重大訊息，第1至4點，標的、價款及交易相對人
+    published_date: '2025-01-03'
+    publisher: 公開資訊觀測站，MoneyDJ理財網刊載
+    quote_check: found
+    title: 堤維西董事會決議承購台南產業園區土地，計約5億元
+    url: https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=726e96a0-1f1f-4455-97da-2f58bf893390
+  tw.1522#e46:
+    locator: 重大訊息，第8點，交付或付款條件
+    published_date: '2025-01-03'
+    publisher: 公開資訊觀測站，MoneyDJ理財網刊載
+    quote_check: found
+    title: 堤維西董事會決議承購台南產業園區土地，計約5億元
+    url: https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=726e96a0-1f1f-4455-97da-2f58bf893390
+  tw.1522#e47:
+    locator: 重大訊息，主旨及第1至4點
+    published_date: '2025-01-03'
+    publisher: 公開資訊觀測站，MoneyDJ理財網刊載
+    quote_check: found
+    title: 堤維西：儒億科技董事會決議承購台南產業園區土地，計約6.2億元
+    url: https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=3822d798-e5c1-4c45-acf2-d8b63a63ec05
+  tw.1522#e48:
+    locator: 重大訊息，第8點，交付或付款條件
+    published_date: '2025-01-03'
+    publisher: 臺灣證券交易所即時重大訊息，非凡新聞刊載
+    quote_check: found
+    title: 代子公司儒億科技股份有限公司公告董事會決議購買承租土地
+    url: https://news.ustv.com.tw/companynews/98674
+  tw.1522#e49:
+    locator: 內文第1段
+    published_date: '2024-11-07'
+    publisher: 中央通訊社
+    quote_check: found
+    title: 堤維西砸11.6億元 台南擴建自動倉庫
+    url: https://www.cna.com.tw/news/afe/202411070341.aspx
+  tw.1522#e50:
+    locator: 重大訊息，第1至4點，土地標的、總價與交易相對人
+    published_date: '2025-03-13'
+    publisher: 公開資訊觀測站，MoneyDJ理財網刊載
+    quote_check: found
+    title: 堤維西擬購買台南市安南區科工段土地建置自動倉庫，計約1.94億元（補充）
+    url: https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=13fd9b3a-c769-4751-80ab-e2b0a4881adf

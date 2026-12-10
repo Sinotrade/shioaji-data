@@ -18,41 +18,104 @@ industry:
   l3_name: 水泥
   l3_name_en: Cement
 primary_chain_position: not_applicable
-summary_short: 以水泥及爐石粉銷售為主，合併業務另含預拌混凝土、不動產租售。
-summary_long: 東南水泥以水泥及爐石粉銷售為主要業務，產品包括卜特蘭第一型水泥與水淬高爐爐碴粉，後者可作為混凝土膠結材料。2025年合併營收中，水泥占60.13%、預拌混凝土占24.93%、爐石粉占6.36%、租賃占4.78%、出售房地占3.80%。集團旗下東泥建設經營住宅及大樓開發租售，東南米樂國際經營不動產租賃，東南高良資源再生從事廢棄物清除處理。
+summary_short: 以水泥通路及爐石粉銷售為主，集團另經營預拌混凝土、住宅開發與不動產租賃。
+summary_long: 東泥以水泥通路及爐石粉銷售為主，透過高雄港發貨站供應市場。2025年合併營收以水泥占60.13%居首，預拌混凝土占24.93%，爐石粉占6.36%，租賃及出售房地分別占4.78%與3.80%。東泥向中鋼採購水淬爐石，研磨成爐石粉銷往南部。子公司東南高良的高雄廠銷售預拌混凝土，大發廠處理一般事業廢棄物並產出混凝土再生粒料。全資子公司東泥建設從事住宅開發及銷售。東泥將高雄亞灣土地出租給子公司東南米樂，由東南米樂轉租部分土地給好市多，並開發東南米樂Plaza。
 segments:
 - evidence_ids:
-  - e1
-  id: seg_cement
-  name: 水泥
+  - e01
+  id: cement
+  name: 水泥銷售
   period: '2025'
   revenue_share_pct: 60.13
 - evidence_ids:
-  - e2
-  id: seg_concrete
+  - e02
+  id: concrete
   name: 預拌混凝土
   period: '2025'
   revenue_share_pct: 24.93
 - evidence_ids:
-  - e3
-  id: seg_slag
+  - e03
+  id: slag
   name: 爐石粉
   period: '2025'
   revenue_share_pct: 6.36
 - evidence_ids:
-  - e4
-  id: seg_leasing
-  name: 租賃
+  - e04
+  id: leasing
+  name: 不動產租賃
   period: '2025'
   revenue_share_pct: 4.78
 - evidence_ids:
-  - e5
-  id: seg_property
-  name: 出售房地
+  - e05
+  - e16
+  id: construction
+  name: 住宅開發及房地銷售
   period: '2025'
   revenue_share_pct: 3.8
+- evidence_ids:
+  - e17
+  id: recycling
+  name: 事業廢棄物處理與資源再生
+  period: null
+  revenue_share_pct: null
 relations:
   customers:
+  - as_of: '2025-12-31'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 具名銷貨客戶
+    details:
+    - 具名銷貨客戶
+    edge: e28857d598f5d
+    evidence_level: primary
+    id: org.liang-hsun-enterprise
+    name: 亮勳企業有限公司
+    ranking_basis: disclosed
+    share_basis: revenue
+    share_pct: 8.92
+    weight: 1
+  - as_of: '2026-09-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 關係人銷貨
+    details:
+    - 關係人銷貨
+    edge: ea8d4e0bdacfb
+    evidence_level: primary
+    id: org.tien-cheng-concrete
+    name: 天誠混凝土實業股份有限公司
+    ranking_basis: disclosed
+    share_basis: revenue
+    share_pct: 8.01
+    weight: 1
+  - as_of: '2026-09-15'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 高雄亞灣商場用地承租及轉租
+    details:
+    - 高雄亞灣商場用地承租及轉租
+    edge: edbffe04385a9
+    evidence_level: primary
+    id: org.southeast-milo-international
+    name: 東南米樂國際股份有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-09-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 預拌混凝土用水泥與爐石粉
+    details:
+    - 預拌混凝土用水泥與爐石粉
+    edge: e71714eb92cb0
+    evidence_level: primary
+    id: org.southeast-topgood-resources-recycling
+    name: 東南高良資源再生股份有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
   - as_of: '2025-12-31'
     confidence: ai_cross_checked
     counterparty_shares: []
@@ -67,194 +130,592 @@ relations:
     share_basis: null
     share_pct: null
     weight: 1
-  subsidiaries:
-  - as_of: '2025-12-31'
+  partners:
+  - as_of: '2026-11-26'
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 從事營造業的合併子公司
+    detail: 東南米樂Plaza商場開發
     details:
-    - 從事營造業的合併子公司
-    edge: e7da3c49e92d2
+    - 東南米樂Plaza商場開發
+    edge: e149033c4177e
     evidence_level: primary
-    id: org.大揚營造股份有限公司
+    id: org.wang-milo-international-investment
+    name: 旺米樂國際投資股份有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  subsidiaries:
+  - as_of: '2026-09-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 全資營造子公司
+    details:
+    - 全資營造子公司
+    edge: e3270f23daabb
+    evidence_level: primary
+    id: org.da-yang-construction
     name: 大揚營造股份有限公司
     ranking_basis: unranked
     share_basis: null
     share_pct: null
     weight: 1
-  - as_of: '2025-12-31'
+  - as_of: '2026-09-30'
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 從事轉投資業務的合併子公司
+    detail: 全資住宅開發子公司
     details:
-    - 從事轉投資業務的合併子公司
-    edge: ec767f1987268
+    - 全資住宅開發子公司
+    edge: ebdfcca2d7383
     evidence_level: primary
-    id: org.東南投資股份有限公司
-    name: 東南投資股份有限公司
-    ranking_basis: unranked
-    share_basis: null
-    share_pct: null
-    weight: 1
-  - as_of: '2025-12-31'
-    confidence: ai_cross_checked
-    counterparty_shares: []
-    detail: 從事不動產租賃的合併子公司
-    details:
-    - 從事不動產租賃的合併子公司
-    edge: e20ad06c720f4
-    evidence_level: primary
-    id: org.東南米樂國際股份有限公司
-    name: 東南米樂國際股份有限公司
-    ranking_basis: unranked
-    share_basis: null
-    share_pct: null
-    weight: 1
-  - as_of: '2025-12-31'
-    confidence: ai_cross_checked
-    counterparty_shares: []
-    detail: 從事不動產租賃的合併子公司
-    details:
-    - 從事不動產租賃的合併子公司
-    edge: e88fdbe9ab06e
-    evidence_level: primary
-    id: org.東南造紙股份有限公司
-    name: 東南造紙股份有限公司
-    ranking_basis: unranked
-    share_basis: null
-    share_pct: null
-    weight: 1
-  - as_of: '2025-12-31'
-    confidence: ai_cross_checked
-    counterparty_shares: []
-    detail: 從事廢棄物清除處理的合併子公司
-    details:
-    - 從事廢棄物清除處理的合併子公司
-    edge: e9c316092fb4f
-    evidence_level: primary
-    id: org.東南高良資源再生股份有限公司
-    name: 東南高良資源再生股份有限公司
-    ranking_basis: unranked
-    share_basis: null
-    share_pct: null
-    weight: 1
-  - as_of: '2025-12-31'
-    confidence: ai_cross_checked
-    counterparty_shares: []
-    detail: 從事住宅及大樓開發租售的合併子公司
-    details:
-    - 從事住宅及大樓開發租售的合併子公司
-    edge: eba1643dfa7f1
-    evidence_level: primary
-    id: org.東泥建設股份有限公司
+    id: org.dong-nai-construction
     name: 東泥建設股份有限公司
     ranking_basis: unranked
     share_basis: null
     share_pct: null
     weight: 1
+  - as_of: '2026-09-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 投資子公司
+    details:
+    - 投資子公司
+    edge: e4f85f006184e
+    evidence_level: primary
+    id: org.southeast-investment
+    name: 東南投資股份有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-09-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 商業不動產開發與租賃子公司
+    details:
+    - 商業不動產開發與租賃子公司
+    edge: e38b9544c283b
+    evidence_level: primary
+    id: org.southeast-milo-international
+    name: 東南米樂國際股份有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-09-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 合併子公司
+    details:
+    - 合併子公司
+    edge: e7d54604b9cd4
+    evidence_level: primary
+    id: org.southeast-paper
+    name: 東南造紙股份有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-09-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 預拌混凝土與資源再生子公司
+    details:
+    - 預拌混凝土與資源再生子公司
+    edge: e4a341fde64de
+    evidence_level: primary
+    id: org.southeast-topgood-resources-recycling
+    name: 東南高良資源再生股份有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  suppliers:
+  - as_of: '2025-12-31'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 水泥採購
+    details:
+    - 水泥採購
+    edge: e8153dc9401aa
+    evidence_level: primary
+    id: tw.1101
+    name: 台泥
+    ranking_basis: disclosed
+    share_basis: purchases
+    share_pct: 57.36
+    weight: 1
+  - as_of: '2026-09-15'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 高雄港45號碼頭水泥圓倉租賃
+    details:
+    - 高雄港45號碼頭水泥圓倉租賃
+    edge: e7c3c3cf71206
+    evidence_level: primary
+    id: org.taiwan-international-ports-kaohsiung
+    name: 臺灣港務股份有限公司高雄港務分公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-04-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 水淬爐石
+    details:
+    - 水淬爐石
+    edge: e0e98d12468b5
+    evidence_level: primary
+    id: tw.2002
+    name: 中鋼
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  transactions:
+  - amount: 新台幣30,000仟元（原始投資金額）
+    as_of: '2026-09-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 東南投資入股常鎰建設
+    details:
+    - 東南投資入股常鎰建設
+    - 東南投資帳列原始投資金額增加
+    edge: ea95185de4763
+    event_date: null
+    events:
+    - amount: 新台幣30,000仟元（原始投資金額）
+      detail: 東南投資入股常鎰建設
+      event_date: null
+    - amount: 新台幣37,500仟元（期末原始投資金額）
+      detail: 東南投資帳列原始投資金額增加
+      event_date: null
+    evidence_level: primary
+    id: org.chang-yi-construction
+    name: 常鎰建設股份有限公司
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: 約新台幣3.02億元（預計投入營建金額）
+    as_of: '2026-08-13'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 高雄仁武新後港西段合建分售
+    details:
+    - 高雄仁武新後港西段合建分售
+    - 高雄岡山清水段合建分售
+    edge: e5e42631dbef3
+    event_date: '2025-05-06'
+    events:
+    - amount: 約新台幣3.02億元（預計投入營建金額）
+      detail: 高雄岡山清水段合建分售
+      event_date: '2026-08-13'
+    - amount: null
+      detail: 高雄仁武新後港西段合建分售
+      event_date: '2025-05-06'
+    evidence_level: primary
+    id: org.dong-nai-construction
+    name: 東泥建設股份有限公司
+    ranking_basis: unranked
+    role: party
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: 新台幣20,000仟元
+    as_of: '2024-12-31'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 參與子公司現金增資
+    details:
+    - 參與子公司現金增資
+    - 董事會增加投資決議
+    edge: e6b5e4db57ffb
+    event_date: '2024-11-08'
+    events:
+    - amount: 新台幣5,000萬元（董事會決議）
+      detail: 董事會增加投資決議
+      event_date: '2024-11-08'
+    - amount: 新台幣20,000仟元
+      detail: 參與子公司現金增資
+      event_date: null
+    evidence_level: primary
+    id: org.southeast-milo-international
+    name: 東南米樂國際股份有限公司
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: 約新台幣2,579,252,316元（更正後使用權資產）
+    as_of: '2024-08-12'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 亞灣用地租約調整
+    details:
+    - 亞灣用地租約調整
+    edge: e75757e69d944
+    event_date: '2024-08-12'
+    events:
+    - amount: 約新台幣2,579,252,316元（更正後使用權資產）
+      detail: 亞灣用地租約調整
+      event_date: '2024-08-12'
+    evidence_level: primary
+    id: org.southeast-milo-international
+    name: 東南米樂國際股份有限公司
+    ranking_basis: unranked
+    role: seller
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: 新台幣14,480,583元（更正後使用權資產）
+    as_of: '2025-12-26'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 大發廠太陽光電用屋頂租賃
+    details:
+    - 大發廠太陽光電用屋頂租賃
+    edge: e82d8c148ba66
+    event_date: '2025-08-12'
+    events:
+    - amount: 新台幣14,480,583元（更正後使用權資產）
+      detail: 大發廠太陽光電用屋頂租賃
+      event_date: '2025-08-12'
+    evidence_level: primary
+    id: org.southeast-topgood-resources-recycling
+    name: 東南高良資源再生股份有限公司
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: 土地新台幣19,789,409元、建物新台幣59,783,886元（未稅使用權資產）
+    as_of: '2026-03-09'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 東南高良仁武善德段租賃使用權資產調整
+    details:
+    - 東南高良仁武善德段租賃使用權資產調整
+    edge: e919189ef0680
+    event_date: '2026-03-09'
+    events:
+    - amount: 土地新台幣19,789,409元、建物新台幣59,783,886元（未稅使用權資產）
+      detail: 東南高良仁武善德段租賃使用權資產調整
+      event_date: '2026-03-09'
+    evidence_level: primary
+    id: org.taihun-resources-development
+    name: 台混資源開發股份有限公司
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+unresolved_mentions:
+- 東泥官網所稱的其他預拌混凝土廠、經銷商及下游客戶
+- 東南高良高雄廠的飛灰、砂石及化學摻料供應商
+- 東南高良大發廠再生粒料的預拌混凝土、水泥製品及製磚客戶
+- 東南米樂Plaza招商資料中的未具名餐飲、運動及客服業者
 website: www.southeastcement.com.tw
 tax_id: '83078600'
 incorporated: '1956-12-28'
 listed: '1994-10-22'
-as_of: '2026-10-18'
+as_of: '2026-11-27'
 confidence: ai_cross_checked
 has_research: true
 evidence:
-  tw.1110#e1:
-    locator: 第86頁，114年營業比重，水泥列；後兩欄為合併金額及百分比
+  tw.1110#e01:
+    locator: 第86頁，114年營業比重，水泥列
     published_date: '2026-05-29'
-    publisher: 東南水泥股份有限公司（FinancialFilings轉載全文）
-    quote_check: unreachable
+    publisher: 東南水泥股份有限公司
+    quote_check: found
     title: 東南水泥114年度年報
-    url: https://financialfilings.com/filings/se-cement-1110/annual-report/2026/48058527/
+    url: https://southeastcement.com.tw/wp-content/uploads/2026/07/東南水泥114年報.pdf#page=90
+  tw.1110#e02:
+    locator: 第86頁，114年營業比重，預拌混凝土列
+    published_date: '2026-05-29'
+    publisher: 東南水泥股份有限公司
+    quote_check: found
+    title: 東南水泥114年度年報
+    url: https://southeastcement.com.tw/wp-content/uploads/2026/07/東南水泥114年報.pdf#page=90
+  tw.1110#e03:
+    locator: 第86頁，114年營業比重，爐石粉列
+    published_date: '2026-05-29'
+    publisher: 東南水泥股份有限公司
+    quote_check: found
+    title: 東南水泥114年度年報
+    url: https://southeastcement.com.tw/wp-content/uploads/2026/07/東南水泥114年報.pdf#page=90
+  tw.1110#e04:
+    locator: 第86頁，114年營業比重，租賃列
+    published_date: '2026-05-29'
+    publisher: 東南水泥股份有限公司
+    quote_check: found
+    title: 東南水泥114年度年報
+    url: https://southeastcement.com.tw/wp-content/uploads/2026/07/東南水泥114年報.pdf#page=90
+  tw.1110#e05:
+    locator: 第86頁，114年營業比重，出售房地列
+    published_date: '2026-05-29'
+    publisher: 東南水泥股份有限公司
+    quote_check: found
+    title: 東南水泥114年度年報
+    url: https://southeastcement.com.tw/wp-content/uploads/2026/07/東南水泥114年報.pdf#page=90
+  tw.1110#e06:
+    locator: 第71頁，附註十四（一）
+    published_date: '2026-11-12'
+    publisher: 東南水泥股份有限公司
+    quote_check: found
+    title: 115年第三季合併財務報告
+    url: https://southeastcement.com.tw/wp-content/uploads/2026/11/115年第三季合併財務報告.pdf#page=74
+  tw.1110#e07:
+    locator: 第72頁，115年1至9月部門財務資訊
+    published_date: '2026-11-12'
+    publisher: 東南水泥股份有限公司
+    quote_check: found
+    title: 115年第三季合併財務報告
+    url: https://southeastcement.com.tw/wp-content/uploads/2026/11/115年第三季合併財務報告.pdf#page=75
+  tw.1110#e08:
+    locator: 第45頁，產品特性與用途
+    published_date: '2026-08-28'
+    publisher: 東南水泥股份有限公司
+    quote_check: found
+    title: 東南水泥114年永續報告書
+    url: https://southeastcement.com.tw/wp-content/uploads/2026/08/114年永續報告書.pdf#page=46
+  tw.1110#e09:
+    locator: 第4頁，公司沿革，民國112年9月
+    published_date: '2026-09-14'
+    publisher: 東南水泥股份有限公司
+    quote_check: found
+    title: 2026年9月15日法人說明會簡報
+    url: https://southeastcement.com.tw/wp-content/uploads/2026/09/1150915法說會-中文.pdf#page=4
   tw.1110#e10:
-    locator: 財報第12頁，PDF第16頁，東南水泥之子公司表，東南米樂國際列
-    published_date: '2026-03-11'
-    publisher: 東南水泥股份有限公司
-    quote_check: unreachable
-    title: 東南水泥114及113年度合併財務報告
-    url: https://southeastcement.com.tw/wp-content/uploads/2026/04/114%E5%B9%B4%E7%AC%AC%E5%9B%9B%E5%AD%A3%E5%90%88%E4%BD%B5%E8%B2%A1%E5%91%8A.pdf
+    locator: 45W水泥圓倉，3,407平方公尺列
+    published_date: null
+    publisher: 臺灣港務股份有限公司高雄港務分公司
+    quote_check: found
+    title: 一般貨物倉棧（營業－出租）明細表
+    url: https://kh.twport.com.tw/port/Articles?a=930
   tw.1110#e11:
-    locator: 財報第12頁，PDF第16頁，東南水泥之子公司表，東泥建設列
-    published_date: '2026-03-11'
+    locator: 第90頁，長期計畫，東南水泥水泥業
+    published_date: '2026-05-29'
     publisher: 東南水泥股份有限公司
-    quote_check: unreachable
-    title: 東南水泥114及113年度合併財務報告
-    url: https://southeastcement.com.tw/wp-content/uploads/2026/04/114%E5%B9%B4%E7%AC%AC%E5%9B%9B%E5%AD%A3%E5%90%88%E4%BD%B5%E8%B2%A1%E5%91%8A.pdf
+    quote_check: found
+    title: 東南水泥114年度年報
+    url: https://southeastcement.com.tw/wp-content/uploads/2026/07/東南水泥114年報.pdf#page=94
   tw.1110#e12:
-    locator: 財報第12頁，PDF第16頁，東南水泥之子公司表，東南投資列
-    published_date: '2026-03-11'
+    locator: 第94頁，114年主要進貨廠商，台灣水泥列
+    published_date: '2026-05-29'
     publisher: 東南水泥股份有限公司
-    quote_check: unreachable
-    title: 東南水泥114及113年度合併財務報告
-    url: https://southeastcement.com.tw/wp-content/uploads/2026/04/114%E5%B9%B4%E7%AC%AC%E5%9B%9B%E5%AD%A3%E5%90%88%E4%BD%B5%E8%B2%A1%E5%91%8A.pdf
+    quote_check: found
+    title: 東南水泥114年度年報
+    url: https://southeastcement.com.tw/wp-content/uploads/2026/07/東南水泥114年報.pdf#page=98
   tw.1110#e13:
-    locator: 財報第12頁，PDF第16頁，東南水泥之子公司表，東南造紙列
-    published_date: '2026-03-11'
+    locator: 第6頁，供應商環境及社會評估
+    published_date: '2025-09-30'
     publisher: 東南水泥股份有限公司
-    quote_check: unreachable
-    title: 東南水泥114及113年度合併財務報告
-    url: https://southeastcement.com.tw/wp-content/uploads/2026/04/114%E5%B9%B4%E7%AC%AC%E5%9B%9B%E5%AD%A3%E5%90%88%E4%BD%B5%E8%B2%A1%E5%91%8A.pdf
+    quote_check: found
+    title: 東南水泥113年永續報告書
+    url: https://southeastcement.com.tw/wp-content/uploads/2025/09/113年永續報告書.pdf#page=7
   tw.1110#e14:
-    locator: 財報第12頁，PDF第16頁，東南水泥之子公司表，大揚營造列
-    published_date: '2026-03-11'
+    locator: 第94頁，114年主要銷貨客戶，亮勳企業列
+    published_date: '2026-05-29'
     publisher: 東南水泥股份有限公司
-    quote_check: unreachable
-    title: 東南水泥114及113年度合併財務報告
-    url: https://southeastcement.com.tw/wp-content/uploads/2026/04/114%E5%B9%B4%E7%AC%AC%E5%9B%9B%E5%AD%A3%E5%90%88%E4%BD%B5%E8%B2%A1%E5%91%8A.pdf
-  tw.1110#e2:
-    locator: 第86頁，114年營業比重，預拌混凝土列之合併金額及百分比
-    published_date: '2026-05-29'
-    publisher: 東南水泥股份有限公司（FinancialFilings轉載全文）
-    quote_check: unreachable
+    quote_check: found
     title: 東南水泥114年度年報
-    url: https://financialfilings.com/filings/se-cement-1110/annual-report/2026/48058527/
-  tw.1110#e3:
-    locator: 第86頁，114年營業比重，爐石粉列之合併金額及百分比
-    published_date: '2026-05-29'
-    publisher: 東南水泥股份有限公司（FinancialFilings轉載全文）
-    quote_check: unreachable
-    title: 東南水泥114年度年報
-    url: https://financialfilings.com/filings/se-cement-1110/annual-report/2026/48058527/
-  tw.1110#e4:
-    locator: 第86頁，114年營業比重，租賃列之合併金額及百分比
-    published_date: '2026-05-29'
-    publisher: 東南水泥股份有限公司（FinancialFilings轉載全文）
-    quote_check: unreachable
-    title: 東南水泥114年度年報
-    url: https://financialfilings.com/filings/se-cement-1110/annual-report/2026/48058527/
-  tw.1110#e5:
-    locator: 第86頁，114年營業比重，出售房地列之合併金額及百分比
-    published_date: '2026-05-29'
-    publisher: 東南水泥股份有限公司（FinancialFilings轉載全文）
-    quote_check: unreachable
-    title: 東南水泥114年度年報
-    url: https://financialfilings.com/filings/se-cement-1110/annual-report/2026/48058527/
-  tw.1110#e6:
-    locator: 產品介紹首段
+    url: https://southeastcement.com.tw/wp-content/uploads/2026/07/東南水泥114年報.pdf#page=98
+  tw.1110#e15:
+    locator: 第66頁，附表四，東南水泥與天誠混凝土實業銷貨列
+    published_date: '2026-11-12'
+    publisher: 東南水泥股份有限公司
+    quote_check: found
+    title: 115年第三季合併財務報告
+    url: https://southeastcement.com.tw/wp-content/uploads/2026/11/115年第三季合併財務報告.pdf#page=69
+  tw.1110#e16:
+    locator: 第11頁，附註四（三）2，合併子公司及持股表
+    published_date: '2026-11-12'
+    publisher: 東南水泥股份有限公司
+    quote_check: found
+    title: 115年第三季合併財務報告
+    url: https://southeastcement.com.tw/wp-content/uploads/2026/11/115年第三季合併財務報告.pdf#page=14
+  tw.1110#e17:
+    locator: 第10頁，東南高良大發廠循環經濟事業
+    published_date: '2026-09-14'
+    publisher: 東南水泥股份有限公司
+    quote_check: found
+    title: 2026年9月15日法人說明會簡報
+    url: https://southeastcement.com.tw/wp-content/uploads/2026/09/1150915法說會-中文.pdf#page=10
+  tw.1110#e18:
+    locator: 公司簡介，高雄廠產品
     published_date: null
+    publisher: 東南高良資源再生股份有限公司
+    quote_check: found
+    title: 東南高良公司介紹
+    url: https://setg.com.tw/about/
+  tw.1110#e19:
+    locator: 第9頁，東南高良高雄廠，預拌混凝土產銷表
+    published_date: '2026-09-14'
     publisher: 東南水泥股份有限公司
     quote_check: found
-    title: 產品介紹
-    url: https://southeastcement.com.tw/product-information/product/
-  tw.1110#e7:
-    locator: 主要產品，水淬高爐爐碴粉
+    title: 2026年9月15日法人說明會簡報
+    url: https://southeastcement.com.tw/wp-content/uploads/2026/09/1150915法說會-中文.pdf#page=9
+  tw.1110#e20:
+    locator: 第89頁，東南高良循環經濟事業，高雄廠
+    published_date: '2026-05-29'
+    publisher: 東南水泥股份有限公司
+    quote_check: found
+    title: 東南水泥114年度年報
+    url: https://southeastcement.com.tw/wp-content/uploads/2026/07/東南水泥114年報.pdf#page=93
+  tw.1110#e21:
+    locator: 第68至69頁，附表六，東南水泥對東南高良銷貨列及註四
+    published_date: '2026-11-12'
+    publisher: 東南水泥股份有限公司
+    quote_check: found
+    title: 115年第三季合併財務報告
+    url: https://southeastcement.com.tw/wp-content/uploads/2026/11/115年第三季合併財務報告.pdf#page=71
+  tw.1110#e22:
+    locator: 第98頁，重要契約（三），東南米樂承租與出租經貿段土地兩列
+    published_date: '2026-05-29'
+    publisher: 東南水泥股份有限公司
+    quote_check: found
+    title: 東南水泥114年度年報
+    url: https://southeastcement.com.tw/wp-content/uploads/2026/07/東南水泥114年報.pdf#page=102
+  tw.1110#e23:
+    locator: 第8頁，東南米樂土地開發事業
+    published_date: '2026-09-14'
+    publisher: 東南水泥股份有限公司
+    quote_check: found
+    title: 2026年9月15日法人說明會簡報
+    url: https://southeastcement.com.tw/wp-content/uploads/2026/09/1150915法說會-中文.pdf#page=8
+  tw.1110#e24:
+    locator: 第8頁，Costco亞灣賣場
+    published_date: '2026-09-14'
+    publisher: 東南水泥股份有限公司
+    quote_check: found
+    title: September 15, 2026 Investor Conference
+    url: https://southeastcement.com.tw/wp-content/uploads/2026/09/1150915法說會-EN.pdf#page=8
+  tw.1110#e25:
+    locator: 董事長所代表法人及持股
     published_date: null
-    publisher: 東南水泥股份有限公司
-    quote_check: found
-    title: 產品介紹
-    url: https://southeastcement.com.tw/product-information/product/
-  tw.1110#e8:
-    locator: 財報第12頁，PDF第16頁，附註四（三）2
-    published_date: '2026-03-11'
-    publisher: 東南水泥股份有限公司
-    quote_check: found
-    title: 東南水泥114及113年度合併財務報告
-    url: https://southeastcement.com.tw/wp-content/uploads/2026/04/114%E5%B9%B4%E7%AC%AC%E5%9B%9B%E5%AD%A3%E5%90%88%E4%BD%B5%E8%B2%A1%E5%8B%99%E5%A0%B1%E5%91%8A.pdf
-  tw.1110#e9:
-    locator: 財報第12頁，PDF第16頁，東南水泥之子公司表，東南高良資源再生列
-    published_date: '2026-03-11'
-    publisher: 東南水泥股份有限公司
+    publisher: 經濟部商業發展署
     quote_check: unreachable
-    title: 東南水泥114及113年度合併財務報告
-    url: https://southeastcement.com.tw/wp-content/uploads/2026/04/114%E5%B9%B4%E7%AC%AC%E5%9B%9B%E5%AD%A3%E5%90%88%E4%BD%B5%E8%B2%A1%E5%8B%99%E5%91%8A.pdf
+    title: 東泥建設股份有限公司商工登記
+    url: https://findbiz.nat.gov.tw/fts/company/54631594
+  tw.1110#e26:
+    locator: 第11頁，合併子公司表及東南造紙控制力註釋
+    published_date: '2026-11-12'
+    publisher: 東南水泥股份有限公司
+    quote_check: found
+    title: 115年第三季合併財務報告
+    url: https://southeastcement.com.tw/wp-content/uploads/2026/11/115年第三季合併財務報告.pdf#page=14
+  tw.1110#e27:
+    locator: 高雄東南米樂PLAZA一節
+    published_date: '2026-11-26'
+    publisher: 遠見雜誌城市學
+    quote_check: unreachable
+    title: 2027又有新百貨可以逛！6大新商場搶先看
+    url: https://city.gvm.com.tw/article/134837
+  tw.1110#e28:
+    locator: 第108頁，東南米樂法人股東代表及持股表
+    published_date: '2026-05-29'
+    publisher: 東南水泥股份有限公司
+    quote_check: found
+    title: 東南水泥114年度年報
+    url: https://southeastcement.com.tw/wp-content/uploads/2026/07/東南水泥114年報.pdf#page=112
+  tw.1110#e29:
+    locator: 申報內容第3項
+    published_date: '2024-08-13'
+    publisher: MoneyDJ理財網轉載公開資訊觀測站重大訊息
+    quote_check: found
+    title: 東泥子公司取得高雄市使用權資產案更正公告
+    url: https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=bca0cc03-beec-4a0b-9252-8bceb2df3963
+  tw.1110#e30:
+    locator: 事實發生日欄
+    published_date: '2024-08-12'
+    publisher: Win投資轉載公開資訊觀測站重大訊息
+    quote_check: found
+    title: 東泥更正代東南米樂公告向關係人取得使用權資產金額
+    url: https://winvest.tw/News/Detail/28548
+  tw.1110#e31:
+    locator: 第49頁，附註七（三）14（2），113年參與關係人現金增資
+    published_date: '2026-03-11'
+    publisher: 東南水泥股份有限公司
+    quote_check: found
+    title: 114年第四季個體財務報告
+    url: https://southeastcement.com.tw/wp-content/uploads/2026/04/114年第四季財務報告.pdf#page=53
+  tw.1110#e32:
+    locator: 第67頁，113年11月8日董事會重要決議第八案
+    published_date: '2025-07-15'
+    publisher: 東南水泥股份有限公司
+    quote_check: found
+    title: 東南水泥113年度年報
+    url: https://southeastcement.com.tw/wp-content/uploads/2025/07/113年年報資料.pdf#page=71
+  tw.1110#e33:
+    locator: 第26頁，114年5月6日審計委員會第4案，另見第72至73頁董事會重要決議
+    published_date: '2026-05-29'
+    publisher: 東南水泥股份有限公司
+    quote_check: found
+    title: 東南水泥114年度年報
+    url: https://southeastcement.com.tw/wp-content/uploads/2026/07/東南水泥114年報.pdf#page=30
+  tw.1110#e34:
+    locator: 第27頁，114年8月12日審計委員會第3案
+    published_date: '2026-05-29'
+    publisher: 東南水泥股份有限公司
+    quote_check: found
+    title: 東南水泥114年度年報
+    url: https://southeastcement.com.tw/wp-content/uploads/2026/07/東南水泥114年報.pdf#page=31
+  tw.1110#e35:
+    locator: 申報內容第3項
+    published_date: '2025-12-26'
+    publisher: MoneyDJ理財網轉載公開資訊觀測站重大訊息
+    quote_check: found
+    title: 東泥大寮區屋頂租賃使用權資產金額更正公告
+    url: https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=8d68e51e-996a-4515-85a4-81483bec040b
+  tw.1110#e36:
+    locator: 第45頁，附註七（三）9，台混資源開發承租協議
+    published_date: '2026-11-12'
+    publisher: 東南水泥股份有限公司
+    quote_check: found
+    title: 115年第三季合併財務報告
+    url: https://southeastcement.com.tw/wp-content/uploads/2026/11/115年第三季合併財務報告.pdf#page=48
+  tw.1110#e37:
+    locator: 申報內容第3項，土地使用權資產
+    published_date: '2026-01-30'
+    publisher: 鉅亨網轉載公開資訊觀測站重大訊息
+    quote_check: found
+    title: 東南高良取得使用權資產金額調整公告
+    url: https://news.cnyes.com/news/id/6327313
+  tw.1110#e38:
+    locator: 申報內容第3項，建築物使用權資產
+    published_date: '2026-03-09'
+    publisher: StockGo轉載公開資訊觀測站重大訊息
+    quote_check: found
+    title: 東南高良取得使用權資產金額調整公告
+    url: https://stockgo.tw/stock/1110/news/409571/
+  tw.1110#e39:
+    locator: 第1頁，主旨及第5至6項，案名與當事人
+    published_date: '2026-08-13'
+    publisher: 公開資訊觀測站，東南水泥股份有限公司申報
+    quote_check: found
+    title: 東泥建設與東南水泥簽訂合建分售契約案
+    url: https://southeastcement.com.tw/wp-content/uploads/2026/11/115.08.13-3-重大訊息.pdf#page=1
+  tw.1110#e40:
+    locator: 第1頁，第6項，契約主要內容
+    published_date: '2026-08-13'
+    publisher: 公開資訊觀測站，東南水泥股份有限公司申報
+    quote_check: found
+    title: 東泥建設與東南水泥簽訂合建分售契約案
+    url: https://southeastcement.com.tw/wp-content/uploads/2026/11/115.08.13-3-重大訊息.pdf#page=1
+  tw.1110#e41:
+    locator: 第71頁，附表七，東南投資對常鎰建設投資列
+    published_date: '2026-03-11'
+    publisher: 東南水泥股份有限公司
+    quote_check: not_found
+    title: 114年第四季合併財務報告
+    url: https://southeastcement.com.tw/wp-content/uploads/2026/04/114年第四季合併財務報告.pdf
+  tw.1110#e42:
+    locator: 第70頁，附表七，東南投資對常鎰建設投資列
+    published_date: '2026-11-12'
+    publisher: 東南水泥股份有限公司
+    quote_check: found
+    title: 115年第三季合併財務報告
+    url: https://southeastcement.com.tw/wp-content/uploads/2026/11/115年第三季合併財務報告.pdf#page=73

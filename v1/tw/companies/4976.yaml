@@ -17,28 +17,54 @@ industry:
   l3: comp.optical_component
   l3_name: 光學元件與鏡頭
   l3_name_en: Optical Components & Lenses
-primary_chain_position: not_applicable
-summary_short: 以製造及銷售各類光學應用鏡頭為主，涵蓋車載、安控、視訊與投影用途。
-summary_long: 佳凌以各類光學應用鏡頭的製造與銷售為主要收入來源，2025年度財報另列其他收入及不動產租金收入。產品涵蓋車載鏡頭、消費型鏡頭、玻璃研磨鏡片及非球面模造玻璃；車載應用包括倒車、環景及ADAS前視，消費型應用包括視訊、安控與投影。公司亦提供LiDAR雷射接收鏡頭組與反射鏡元件，以及客製化光通訊光學元件。2025年法說簡報並將無人機鏡頭與低軌衛星元件列入應用產品。
+chain: chain.auto
+chain_stage:
+  agreement: both
+  also: []
+  reason: 車載業務以先進駕駛輔助、環景、倒車及駕駛監控鏡頭為主，屬汽車零組件。
+  stage: parts
+  stage_name: 汽車零組件與模組
+  tier: midstream
+primary_chain_position: midstream
+summary_short: 以光學鏡頭設計、製造及銷售為主，車載與視訊是主要應用。
+summary_long: 佳凌科技設計、製造及銷售光學鏡頭與元件，2025 年各類光學應用鏡頭占營收 98.3%，車載與視訊為主要應用。車載產品涵蓋先進駕駛輔助、環景、倒車及駕駛監控鏡頭，公司也為光達設計及製造光學元件。其製程包含非球面玻璃模造、玻璃研磨、塑膠射出成型及鏡頭組裝，產品另應用於安控、投影、光通訊與無人機。早期曾供應台灣佳能單眼相機零組件並承接機身組裝，也曾透過 Delphi 將車載鏡頭供應美國及中國大陸車廠。
 segments:
 - evidence_ids:
-  - e2
-  id: seg_optical
+  - e1
+  id: optical_lenses
   name: 各類光學應用鏡頭
   period: '2025'
-  revenue_share_pct: null
+  revenue_share_pct: 98.3
 - evidence_ids:
-  - e9
-  id: seg_other
+  - e2
+  id: other
   name: 其他
   period: '2025'
-  revenue_share_pct: null
+  revenue_share_pct: 1.7
 - evidence_ids:
-  - e10
-  id: seg_rental
-  name: 不動產租金收入
-  period: '2025'
-  revenue_share_pct: null
+  - e4
+  id: automotive
+  name: 車載
+  period: 2025H1
+  revenue_share_pct: 39
+- evidence_ids:
+  - e4
+  id: consumer
+  name: 消費性
+  period: 2025H1
+  revenue_share_pct: 42
+- evidence_ids:
+  - e4
+  id: projection
+  name: 投影機
+  period: 2025H1
+  revenue_share_pct: 10
+- evidence_ids:
+  - e4
+  id: ai_vision
+  name: AI 視覺
+  period: 2025H1
+  revenue_share_pct: 9
 main_theme: theme.drone
 themes:
 - also: []
@@ -49,81 +75,308 @@ themes:
   stage: components
   theme: theme.leo_satellite
   tier: upstream
+relations:
+  competitors:
+  - as_of: 2026-05
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 取像光學
+    details:
+    - 取像光學
+    edge: e61399c599055
+    evidence_level: primary
+    id: tw.3504
+    name: 揚明光
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2012-11-02'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: Canon 單眼相機用研磨玻璃鏡片
+    details:
+    - Canon 單眼相機用研磨玻璃鏡片
+    edge: ec6d15b3db4e2
+    evidence_level: primary
+    id: tw.6209
+    name: 今國光
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  customers:
+  - as_of: 2012-09
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 單眼相機零組件與機身組裝代工
+    details:
+    - 單眼相機零組件與機身組裝代工
+    edge: e0caff49aa696
+    evidence_level: primary
+    id: org.taiwan-canon
+    name: 台灣佳能股份有限公司
+    ranking_basis: disclosed
+    share_basis: revenue
+    share_pct: 93
+    weight: 1
+  - as_of: 2015-06
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 車載鏡頭供貨
+    details:
+    - 車載鏡頭供貨
+    edge: e85ee9f0cd222
+    evidence_level: media
+    id: org.delphi
+    name: Delphi
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2015-06-28'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 車載光學鏡頭組
+    details:
+    - 車載光學鏡頭組
+    edge: eae6dd5add931
+    evidence_level: media
+    id: org.luxgen
+    name: 納智捷汽車股份有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2019-07-02'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 光達鏡頭供貨
+    details:
+    - 光達鏡頭供貨
+    edge: edd070523a0a1
+    evidence_level: media
+    id: org.velodyne-lidar
+    name: Velodyne Lidar
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  suppliers:
+  - as_of: '2022-11-02'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 光學產品銷售
+    details:
+    - 光學產品銷售
+    edge: e129f53dba5b2
+    evidence_level: media
+    id: tw.6859
+    name: 伯特光
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  transactions:
+  - amount: 新台幣300萬元
+    as_of: '2026-06-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 認購現金增資股份
+    details:
+    - 認購現金增資股份
+    edge: e5b0eff6ae903
+    event_date: null
+    events:
+    - amount: 新台幣300萬元
+      detail: 認購現金增資股份
+      event_date: null
+    evidence_level: primary
+    id: org.ruike-technology
+    name: 瑞柯科技股份有限公司
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+unresolved_mentions:
+- 2025 年主要銷貨客戶 UUS2402、ACN2426，以及 2026 年第…
+- 2025 年主要進貨廠商 R0094、R0133、R0106
+- 歐美及中國大陸的無人機鏡頭模組客戶
+- 由網路大廠獨立的自駕車商，以及由軟銀轉投資的貨運自駕新創公司
 website: http://www.calin.com.tw
 tax_id: '70848492'
 incorporated: '2002-12-26'
 listed: '2012-11-20'
-as_of: '2026-10-20'
+as_of: '2026-12-03'
 confidence: ai_cross_checked
 has_research: true
 evidence:
-  tw.4976#e10:
-    locator: 第37頁，營業收入，114年度及113年度欄
-    published_date: '2026-03-11'
+  tw.4976#e1:
+    locator: 第 49 頁，業務內容，各類光學應用鏡頭營收比重列
+    published_date: '2026-06-03'
     publisher: 佳凌科技股份有限公司
     quote_check: unreachable
-    title: 民國114及113年度財務報告暨會計師查核報告
-    url: https://www.calin.com.tw/tw/tool-download/investors_finance_year_files/file/119?note=
+    title: 佳凌科技股份有限公司一一四年度年報
+    url: https://financialfilings.com/filings/calin-4976/annual-report/2026/50480686/
+  tw.4976#e10:
+    locator: 消費型鏡頭
+    published_date: null
+    publisher: 佳凌科技股份有限公司
+    quote_check: found
+    title: 佳凌科技股份有限公司官網首頁
+    url: https://www.calin.com.tw/tw
   tw.4976#e11:
-    locator: PDF第8頁，應用產品
+    locator: LiDAR
+    published_date: null
+    publisher: 佳凌科技股份有限公司
+    quote_check: found
+    title: 佳凌科技股份有限公司官網首頁
+    url: https://www.calin.com.tw/tw
+  tw.4976#e12:
+    locator: 光通訊
+    published_date: null
+    publisher: 佳凌科技股份有限公司
+    quote_check: found
+    title: 佳凌科技股份有限公司官網首頁
+    url: https://www.calin.com.tw/tw
+  tw.4976#e13:
+    locator: PDF 第 8 頁，產品應用
+    published_date: '2025-09-18'
+    publisher: 佳凌科技股份有限公司
+    quote_check: not_found
+    title: 佳凌科技 2025 年 9 月 18 日法人說明會簡報
+    url: https://www.calin.com.tw/tw/tool-download/investors_govern_presentation_files/file/31?note=#page=8
+  tw.4976#e14:
+    locator: 正文，佳凌的無人機業務
+    published_date: '2025-09-03'
+    publisher: 中央通訊社
+    quote_check: found
+    title: 光學股點火　蘋果新機加無人機多題材添柴
+    url: https://www.cna.com.tw/news/afe/202509030144.aspx
+  tw.4976#e15:
+    locator: 公開導言
+    published_date: '2026-10-06'
+    publisher: DIGITIMES
+    quote_check: found
+    title: 無人機佔比突破1成　佳凌再攻低軌衛星光通訊、車用2027看旺
+    url: https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=770510
+  tw.4976#e17:
+    locator: PDF 第 8 頁，產品應用
     published_date: '2025-09-18'
     publisher: 佳凌科技股份有限公司
     quote_check: found
-    title: 2025年投資人說明會簡報
-    url: https://www.calin.com.tw/tw/tool-download/investors_govern_presentation_files/file/31?note=
+    title: 佳凌科技 2025 年 9 月 18 日法人說明會簡報
+    url: https://www.calin.com.tw/tw/tool-download/investors_govern_presentation_files/file/31?note=#page=8
+  tw.4976#e18:
+    locator: PDF 第 3 頁，公司概況
+    published_date: '2012-11-02'
+    publisher: 佳凌科技股份有限公司
+    quote_check: found
+    title: 佳凌科技上市前業績發表會簡報
+    url: https://www.calin.com.tw/tw/tool-download/investors_govern_presentation_files/file/5?note=#page=3
+  tw.4976#e19:
+    locator: 第 14 頁，本公司在 Canon 供應鏈之關鍵性
+    published_date: '2012-11-02'
+    publisher: 佳凌科技股份有限公司
+    quote_check: found
+    title: 佳凌科技上市前業績發表會簡報
+    url: https://www.calin.com.tw/tw/tool-download/investors_govern_presentation_files/file/5?note=#page=14
   tw.4976#e2:
-    locator: 第37頁，營業收入／主要產品收入分析，114年度欄
-    published_date: '2026-03-11'
+    locator: 第 49 頁，業務內容，其他營收比重列
+    published_date: '2026-06-03'
     publisher: 佳凌科技股份有限公司
     quote_check: unreachable
-    title: 民國114及113年度財務報告暨會計師查核報告
-    url: https://www.calin.com.tw/tw/tool-download/investors_finance_year_files/file/119?note=
+    title: 佳凌科技股份有限公司一一四年度年報
+    url: https://financialfilings.com/filings/calin-4976/annual-report/2026/50480686/
+  tw.4976#e20:
+    locator: 正文，車用鏡頭出貨
+    published_date: '2015-06-19'
+    publisher: 中央通訊社，工研院產業情報網轉載
+    quote_check: found
+    title: 佳凌車用訂單加持 虧損收斂
+    url: https://ieknet.iek.org.tw/ieknews/news_open.aspx?actiontype=ieknews&indu_idno=0&nsl_id=2a56aa8860964c389d6c0aaa1b5b2955
+  tw.4976#e21:
+    locator: 專訪，車用光學鏡頭組出貨與客戶
+    published_date: '2015-06-28'
+    publisher: 鉅亨網
+    quote_check: found
+    title: 〈專訪〉佳凌劉嘉彬：車用光學元件將呈現高倍速成長
+    url: https://news.cnyes.com/news/id/580917
+  tw.4976#e22:
+    locator: 正文，佳凌董事長談光達客戶
+    published_date: '2019-07-02'
+    publisher: 工商時報，工研院產業情報網轉載
+    quote_check: found
+    title: 車用多鏡頭成形 佳凌錢景俏
+    url: https://ieknet.iek.org.tw/ieknews/news_open.aspx?nsl_id=451e26dd226549b4b08c7c4c8d9e2fb0
+  tw.4976#e23:
+    locator: 第 14 頁，本公司在 Canon 供應鏈之關鍵性，研磨玻璃鏡片列
+    published_date: '2012-11-02'
+    publisher: 佳凌科技股份有限公司
+    quote_check: found
+    title: 佳凌科技上市前業績發表會簡報
+    url: https://www.calin.com.tw/tw/tool-download/investors_govern_presentation_files/file/5?note=#page=14
+  tw.4976#e24:
+    locator: PDF 第 15 頁，財務報表附註，股票投資
+    published_date: null
+    publisher: 佳凌科技股份有限公司
+    quote_check: not_found
+    title: 佳凌科技民國一百年及九十九年上半年度財務報表
+    url: https://www.calin.com.tw/tw/tool-download/investors_finance_year_files/file/12?note=#page=15
+  tw.4976#e25:
+    locator: PDF 第 38 頁，期末持有有價證券情形，瑞柯科技持股比例
+    published_date: '2026-08-12'
+    publisher: 佳凌科技股份有限公司
+    quote_check: unreachable
+    title: 佳凌科技 2026 年第二季財務報告暨會計師核閱報告
+    url: https://www.calin.com.tw/tw/tool-download/investors_finance_year_files/file/121?note=#page=38
   tw.4976#e3:
-    locator: 車載鏡頭產品分類列
+    locator: 第 2 章，供應鏈管理，產業概況
+    published_date: null
+    publisher: 佳凌科技股份有限公司
+    quote_check: unreachable
+    title: 佳凌科技 2025 年永續報告書
+    url: https://financialfilings.com/filings/calin-4976/environmental-social-information/2026/73439764/
+  tw.4976#e4:
+    locator: 正文，2025 年上半年營收結構
+    published_date: '2025-09-19'
+    publisher: MoneyDJ 理財網
+    quote_check: found
+    title: 佳凌啟動三大轉型，聚焦不可見光模組及AI視覺
+    url: https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=8bcb2c61-6af2-480b-8ae9-d499b2ec6858&c=MB06
+  tw.4976#e5:
+    locator: 業務內容，駕駛輔助、電動車及自駕車鏡頭
+    published_date: '2026-06-03'
+    publisher: 佳凌科技股份有限公司
+    quote_check: unreachable
+    title: 佳凌科技股份有限公司一一四年度年報
+    url: https://financialfilings.com/filings/calin-4976/annual-report/2026/50480686/
+  tw.4976#e6:
+    locator: 車載鏡頭產品規格，先進駕駛輔助與前視系列
     published_date: null
     publisher: 佳凌科技股份有限公司
     quote_check: found
     title: 車載鏡頭
     url: https://www.calin.com.tw/tw/product/application/48
-  tw.4976#e4:
-    locator: 光學鏡片產品項目
-    published_date: null
-    publisher: 佳凌科技股份有限公司
-    quote_check: found
-    title: 光學鏡片
-    url: https://www.calin.com.tw/tw/product/category/17
-  tw.4976#e5:
-    locator: LiDAR介紹末段
-    published_date: null
-    publisher: 佳凌科技股份有限公司
-    quote_check: found
-    title: LiDAR
-    url: https://www.calin.com.tw/tw/product/application/46
-  tw.4976#e6:
-    locator: 消費型鏡頭
-    published_date: null
-    publisher: 佳凌科技股份有限公司
-    quote_check: found
-    title: 佳凌科技股份有限公司－產品應用
-    url: https://www.calin.com.tw/tw
   tw.4976#e7:
-    locator: 光通訊
-    published_date: null
-    publisher: 佳凌科技股份有限公司
-    quote_check: found
-    title: 佳凌科技股份有限公司－產品應用
-    url: https://www.calin.com.tw/tw
-  tw.4976#e8:
-    locator: PDF第8頁，應用產品
-    published_date: '2025-09-18'
-    publisher: 佳凌科技股份有限公司
-    quote_check: not_found
-    title: 2025年投資人說明會簡報
-    url: https://www.calin.com.tw/tw/tool-download/investors_govern_presentation_files/file/31?note=
-  tw.4976#e9:
-    locator: 第37頁，營業收入，114年度及113年度欄
-    published_date: '2026-03-11'
+    locator: 業務內容，產業概況
+    published_date: '2026-06-03'
     publisher: 佳凌科技股份有限公司
     quote_check: unreachable
-    title: 民國114及113年度財務報告暨會計師查核報告
-    url: https://www.calin.com.tw/tw/tool-download/investors_finance_year_files/file/119?note=
+    title: 佳凌科技股份有限公司一一四年度年報
+    url: https://financialfilings.com/filings/calin-4976/annual-report/2026/50480686/
+  tw.4976#e8:
+    locator: 光學鏡片
+    published_date: null
+    publisher: 佳凌科技股份有限公司
+    quote_check: found
+    title: 佳凌科技股份有限公司官網首頁
+    url: https://www.calin.com.tw/tw
+  tw.4976#e9:
+    locator: 市場及產銷概況，發展遠景的有利因素
+    published_date: '2026-06-03'
+    publisher: 佳凌科技股份有限公司
+    quote_check: unreachable
+    title: 佳凌科技股份有限公司一一四年度年報
+    url: https://financialfilings.com/filings/calin-4976/annual-report/2026/50480686/

@@ -14,9 +14,9 @@ industry:
   l2: tech.components
   l2_name: 電子零組件
   l2_name_en: Electronic Components
-  l3: comp.ccl
-  l3_name: 銅箔基板與上游材料
-  l3_name_en: Copper Clad Laminates & Materials
+  l3: comp.other
+  l3_name: 其他電子零組件
+  l3_name_en: Other Electronic Components
 chain: chain.pcb
 chain_stage:
   agreement: tiebreak
@@ -26,47 +26,150 @@ chain_stage:
   stage_name: 銅箔、玻纖布、樹脂
   tier: upstream
 primary_chain_position: upstream
-summary_short: 製造PCB鑽孔用蓋墊板、電木絕緣板及美耐裝飾板。
-summary_long: 鉅橡以PCB鑽孔製程用蓋墊板為主要業務，並供應電木板及美耐板。2026年第二季合併營收中，PCB墊板占59%、電木板占16%、美耐板占20%，其他產品占5%。蓋墊板為電路板加工輔助耗材，亦供應ABF等高階載板鑽孔應用；電木板產品可用於檢驗治具與電氣絕緣。公司直接控制鉅橡維京控股有限公司及鉅莊企業股份有限公司，並透過鉅橡維京控股間接控制昆山鉅橡複合材料有限公司。
+summary_short: 主要銷售PCB鑽孔用酚醛墊板，另有電木板、絕緣材料及美耐板。
+summary_long: 鉅橡以印刷電路板鑽孔用酚醛墊板為主要收入來源，另銷售電木板、絕緣材料及美耐板。2026年第二季合併營收中，PCB墊板占59%、美耐板占20%、電木板占16%，其餘占5%。墊板用於高階PCB和ABF載板鑽孔，另有供銅箔基板裁切使用的保護墊板。公司法說點名欣興與景碩指定使用鑽孔下墊板，時報資訊亦報導南亞電路板為客戶。集團透過鉅莊經營防火裝飾板，鉅橡於2024年委建台南佳里廠房。
 segments:
 - evidence_ids:
-  - e2
-  id: seg_pcb
+  - e01
+  id: pcb_backing
   name: PCB墊板
-  period: 2026Q2
+  period: 2026-Q2
   revenue_share_pct: 59
 - evidence_ids:
-  - e2
-  id: seg_insulation
-  name: 電木板
-  period: 2026Q2
-  revenue_share_pct: 16
-- evidence_ids:
-  - e2
-  id: seg_decorative
+  - e01
+  id: decorative_laminate
   name: 美耐板
-  period: 2026Q2
+  period: 2026-Q2
   revenue_share_pct: 20
 - evidence_ids:
-  - e2
-  id: seg_other
+  - e01
+  id: phenolic_board
+  name: 電木板
+  period: 2026-Q2
+  revenue_share_pct: 16
+- evidence_ids:
+  - e01
+  id: other
   name: 其他
-  period: 2026Q2
+  period: 2026-Q2
   revenue_share_pct: 5
-main_theme: theme.abf
+main_theme: theme.ai_server
 themes:
+- also: []
+  stage: board_materials
+  theme: theme.ai_server
+  tier: upstream
 - also: []
   stage: materials
   theme: theme.abf
   tier: upstream
 relations:
-  subsidiaries:
-  - as_of: '2025-12-31'
+  customers:
+  - as_of: '2025-11-24'
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 直接控制子公司
+    detail: PCB鑽孔下墊板
     details:
-    - 直接控制子公司
+    - PCB鑽孔下墊板
+    edge: e9749e7716966
+    evidence_level: primary
+    id: tw.1303
+    name: 南亞
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2025-08-04'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 高階墊板
+    details:
+    - 高階墊板
+    edge: e2385fd8469c5
+    evidence_level: media
+    id: tw.2383
+    name: 台光電
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2025-11-24'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: PCB及載板鑽孔下墊板
+    details:
+    - PCB及載板鑽孔下墊板
+    edge: e40efaf6fa467
+    evidence_level: primary
+    id: tw.3037
+    name: 欣興
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2025-11-24'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: PCB及載板鑽孔下墊板
+    details:
+    - PCB及載板鑽孔下墊板
+    edge: ec6fb7ac7d601
+    evidence_level: primary
+    id: tw.3189
+    name: 景碩
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2025-08-04'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 高階墊板
+    details:
+    - 高階墊板
+    edge: e94291363125b
+    evidence_level: media
+    id: tw.6274
+    name: 台燿
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2025-08-04'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 高階墊板
+    details:
+    - 高階墊板
+    edge: e193698e5bba7
+    evidence_level: media
+    id: tw.8021
+    name: 尖點
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2025-12-16'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: PCB及載板鑽孔墊板
+    details:
+    - PCB及載板鑽孔墊板
+    edge: e1df4d737b302
+    evidence_level: media
+    id: tw.8046
+    name: 南電
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  subsidiaries:
+  - as_of: 2026-06
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 直接持股100%的投資控股公司
+    details:
+    - 直接持股100%的投資控股公司
     edge: e125bb1e1ebd7
     evidence_level: primary
     id: org.aurona-bvi-holdings
@@ -75,88 +178,616 @@ relations:
     share_basis: null
     share_pct: null
     weight: 1
-  - as_of: '2025-12-31'
+  - as_of: 2026-06
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 直接控制子公司
+    detail: 直接持股65.69%的建材子公司
     details:
-    - 直接控制子公司
-    edge: ef8650f13133f
+    - 直接持股65.69%的建材子公司
+    edge: ed264724057fe
     evidence_level: primary
-    id: org.ju-zhuang-enterprise
+    id: org.ju-zhuang
     name: 鉅莊企業股份有限公司
     ranking_basis: unranked
     share_basis: null
     share_pct: null
     weight: 1
-  - as_of: '2025-12-31'
+  - as_of: 2026-06
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 透過鉅橡維京控股間接控制
+    detail: 間接持股100%的複合材料子公司
     details:
-    - 透過鉅橡維京控股間接控制
-    edge: e619783d431bb
+    - 間接持股100%的複合材料子公司
+    edge: e727d40a9a0c4
     evidence_level: primary
-    id: org.kunshan-aurona-composite-materials
+    id: org.kunshan-aurona
     name: 昆山鉅橡複合材料有限公司
     ranking_basis: unranked
     share_basis: null
     share_pct: null
     weight: 1
+  suppliers:
+  - as_of: '2026-03-31'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 酚、甲醛
+    details:
+    - 酚、甲醛
+    edge: eb147a7070fc1
+    evidence_level: primary
+    id: org.chang-chun-plastics
+    name: 長春人造樹脂廠股份有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-03-31'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 甲醇及甲苯
+    details:
+    - 甲醇及甲苯
+    edge: e03d129073277
+    evidence_level: primary
+    id: org.chuan-ching-chemical
+    name: 川慶化學股份有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-03-31'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 甲醛
+    details:
+    - 甲醛
+    edge: eadb153b186e6
+    evidence_level: primary
+    id: org.gong-hong-enterprise
+    name: 恭宏企業有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-03-31'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 酚
+    details:
+    - 酚
+    edge: e3ce30a4b6d9f
+    evidence_level: primary
+    id: org.kao-tsang
+    name: 高倉企業有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-03-31'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 甲醇及甲苯
+    details:
+    - 甲醇及甲苯
+    edge: e89f2ee86e039
+    evidence_level: primary
+    id: org.quan-jin-chemical
+    name: 全瑨化工有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-03-31'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 酚
+    details:
+    - 酚
+    edge: e4e04093e30a5
+    evidence_level: primary
+    id: org.taiwan-prosperity-chemical
+    name: Taiwan Prosperity Chemical
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-03-31'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 原物料採購
+    details:
+    - 原物料採購
+    edge: e292c05bec889
+    evidence_level: primary
+    id: org.xiang-cheng-enterprise
+    name: 翔程興業股份有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-03-31'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 酚
+    details:
+    - 酚
+    edge: eefaaef7a1d44
+    evidence_level: primary
+    id: tw.1326
+    name: 台化
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-03-31'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 原紙
+    details:
+    - 原紙
+    edge: e6a69979eda49
+    evidence_level: primary
+    id: tw.1904
+    name: 正隆
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  transactions:
+  - amount: null
+    as_of: '2024-07-10'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 設備採購
+    details:
+    - 設備採購
+    edge: ebc36b7a56aa0
+    event_date: '2024-07-10'
+    events:
+    - amount: null
+      detail: 設備採購
+      event_date: '2024-07-10'
+    evidence_level: primary
+    id: org.da-tian-hydraulic
+    name: 大田油壓機工業股份有限公司
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: null
+    as_of: '2024-06-19'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 二廠新建水電及消防工程
+    details:
+    - 二廠新建水電及消防工程
+    edge: e03bf22944794
+    event_date: '2024-06-19'
+    events:
+    - amount: null
+      detail: 二廠新建水電及消防工程
+      event_date: '2024-06-19'
+    evidence_level: primary
+    id: org.guoguan-electro-mechanical
+    name: 國貫機電有限公司
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: null
+    as_of: '2025-07-25'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 設備採購
+    details:
+    - 設備採購
+    edge: e2d1b21d7fbae
+    event_date: '2025-07-25'
+    events:
+    - amount: null
+      detail: 設備採購
+      event_date: '2025-07-25'
+    evidence_level: primary
+    id: org.jiu-ding-machinery
+    name: 久鼎機械股份有限公司
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: null
+    as_of: '2025-09-01'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 設備採購
+    details:
+    - 設備採購
+    edge: e7598d9dc5447
+    event_date: '2025-05-12'
+    events:
+    - amount: null
+      detail: 設備採購
+      event_date: '2025-09-01'
+    - amount: null
+      detail: 設備採購
+      event_date: '2025-05-12'
+    evidence_level: primary
+    id: org.lin-xing-machinery
+    name: 霖興機械工業股份有限公司
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: null
+    as_of: '2025-02-20'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 設備採購
+    details:
+    - 設備採購
+    edge: ebfb6a7a3614b
+    event_date: '2025-02-20'
+    events:
+    - amount: null
+      detail: 設備採購
+      event_date: '2025-02-20'
+    evidence_level: primary
+    id: org.pin-han-precision
+    name: 品漢精密有限公司
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: 新台幣705,000仟元
+    as_of: 2024-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 委建台南佳里二廠土木工程
+    details:
+    - 委建台南佳里二廠土木工程
+    edge: e93ba3f43d713
+    event_date: '2024-01-11'
+    events:
+    - amount: 新台幣705,000仟元
+      detail: 委建台南佳里二廠土木工程
+      event_date: '2024-01-11'
+    evidence_level: primary
+    id: org.quan-xing-construction
+    name: 銓興營造有限公司
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: null
+    as_of: '2025-07-03'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 設備採購
+    details:
+    - 設備採購
+    edge: e163e6e794356
+    event_date: '2025-07-03'
+    events:
+    - amount: null
+      detail: 設備採購
+      event_date: '2025-07-03'
+    evidence_level: primary
+    id: org.rong-chang-machinery
+    name: 嶸昌機械股份有限公司
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: null
+    as_of: '2025-06-10'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 設備採購
+    details:
+    - 設備採購
+    edge: ec512250b599f
+    event_date: '2025-06-10'
+    events:
+    - amount: null
+      detail: 設備採購
+      event_date: '2025-06-10'
+    evidence_level: primary
+    id: org.sunshine-garden-technology
+    name: 陽光花園科技股份有限公司
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: null
+    as_of: '2025-02-19'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 設備採購
+    details:
+    - 設備採購
+    edge: e95f17a9d1a96
+    event_date: '2025-02-19'
+    events:
+    - amount: null
+      detail: 設備採購
+      event_date: '2025-02-19'
+    evidence_level: primary
+    id: org.zeng-jin-precision
+    name: 增縉精機股份有限公司
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+unresolved_mentions:
+- 其他ABF載板廠與高階PCB製造客戶
+- 年報以佳敬、IP簡稱揭露的原紙供應商
+- 114年度年報以B、C代號揭露的主要供應商
+- 2024年日本投資性不動產交易的非關係人賣方
 website: https://www.aurona.com.tw/
 tax_id: '96865657'
 incorporated: '1996-02-01'
 listed: '2004-01-27'
-as_of: '2026-10-20'
+as_of: '2026-12-03'
 confidence: ai_cross_checked
 has_research: true
 evidence:
-  tw.8074#e2:
-    locator: 第4頁，合併營收－產品別2026 Q2圓餅圖
+  tw.8074#e01:
+    locator: 第4頁，合併營收－產品別
     published_date: '2026-08-10'
     publisher: 鉅橡企業股份有限公司
     quote_check: found
     title: 2026 Q2營運說明
-    url: https://www.aurona.com.tw/picture/investor_service/6ad5d95387be1.pdf
-  tw.8074#e3:
-    locator: 內頁44，產業之現況與發展
-    published_date: '2026-03-31'
+    url: https://www.aurona.com.tw/picture/investor_service/6ad5d95387be1.pdf#page=4
+  tw.8074#e02:
+    locator: 印刷第44頁，公司目前銷售之產品
+    published_date: null
+    publisher: 鉅橡企業股份有限公司
+    quote_check: unreachable
+    title: 鉅橡企業股份有限公司114年度年報
+    url: https://doc.twse.com.tw/pdf/2025_8074_20260429F04_20261203_102947.pdf#page=48
+  tw.8074#e03:
+    locator: 印刷第45頁，產業上中下游之關聯性
+    published_date: null
+    publisher: 鉅橡企業股份有限公司
+    quote_check: unreachable
+    title: 鉅橡企業股份有限公司114年度年報
+    url: https://doc.twse.com.tw/pdf/2025_8074_20260429F04_20261203_102947.pdf#page=49
+  tw.8074#e04:
+    locator: 印刷第44頁，產業之現況與發展
+    published_date: null
+    publisher: 鉅橡企業股份有限公司
+    quote_check: unreachable
+    title: 鉅橡企業股份有限公司114年度年報
+    url: https://doc.twse.com.tw/pdf/2025_8074_20260429F04_20261203_102947.pdf#page=48
+  tw.8074#e05:
+    locator: PDF第7頁，公司產品介紹
+    published_date: '2025-11-24'
     publisher: 鉅橡企業股份有限公司
     quote_check: found
-    title: 114年度年報
-    url: https://www.aurona.com.tw/picture/investor_service/6ad5dc1252fd0.pdf
-  tw.8074#e4:
-    locator: 產品用途
+    title: 鉅橡2025年11月24日法人說明會簡報
+    url: https://www.aurona.com.tw/picture/investor_service/694a2abaa74e2.pdf#page=7
+  tw.8074#e06:
+    locator: 印刷第50頁，主要產品之重要用途，電木板列
+    published_date: null
+    publisher: 鉅橡企業股份有限公司
+    quote_check: unreachable
+    title: 鉅橡企業股份有限公司114年度年報
+    url: https://doc.twse.com.tw/pdf/2025_8074_20260429F04_20261203_102947.pdf#page=54
+  tw.8074#e07:
+    locator: 正文第二段，鉅橡說明ABF及BT載板鑽孔
+    published_date: '2025-11-25'
+    publisher: MoneyDJ理財網
+    quote_check: found
+    title: 獨供高階鑽孔墊板 鉅橡看好明年載板推動成長
+    url: https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=403fd13e-2fbc-4f66-a968-52609442b756
+  tw.8074#e08:
+    locator: 正文，鉅橡執行董事在展會說明鑽孔需求
+    published_date: '2026-10-22'
+    publisher: MoneyDJ理財網
+    quote_check: found
+    title: 《TPCA展》載板耗材用量/規格升 鉅橡明年增15%起跳
+    url: https://www.moneydj.com/KMDJ/News/NewsViewer.aspx?a=b4776605-4135-449b-a8fe-5db3652002f3
+  tw.8074#e09:
+    locator: 正文，引述鉅橡的產品布局
+    published_date: '2026-05-05'
+    publisher: 經濟日報
+    quote_check: found
+    title: 鉅橡財報／第1季淨賺0.42億元 EPS 0.52元、創同期新高
+    url: https://money.udn.com/money/story/5607/9483884?from=edn_related_storybottom
+  tw.8074#e10:
+    locator: PDF第14頁，競爭優勢及未來展望
+    published_date: '2025-11-24'
+    publisher: 鉅橡企業股份有限公司
+    quote_check: found
+    title: 鉅橡2025年11月24日法人說明會簡報
+    url: https://www.aurona.com.tw/picture/investor_service/694a2abaa74e2.pdf#page=14
+  tw.8074#e11:
+    locator: 正文末段，鉅橡說明指定使用的廠商
+    published_date: '2025-11-24'
+    publisher: 經濟日報
+    quote_check: found
+    title: 鉅橡法說會／今年營運高峰在第4季 明年續看好伺服器板與載板
+    url: https://money.udn.com/money/amp/story/5612/9159558
+  tw.8074#e12:
+    locator: 正文第二段，酚醛墊板與具名客戶
+    published_date: '2025-12-16'
+    publisher: 時報資訊，由元大證券刊載
+    quote_check: not_found
+    title: 《電零組》高階ABF載板需求強 鉅橡明年獲利俏 股價攻頂創高
+    url: https://www.yuanta.com.tw/eYuanta/Securities/News/GetAPItem?Type=StockTodayNews&id=202512160124643
+  tw.8074#e13:
+    locator: 正文，高階墊板供應對象
+    published_date: '2025-08-04'
+    publisher: 時報資訊，由nStock刊載
+    quote_check: found
+    title: 《電零組》CCL及PCB鑽孔高階墊板助攻 鉅橡業績可望旺到明年
+    url: https://www.nstock.tw/news/article_c?id=20250804-077307730000
+  tw.8074#e14:
+    locator: 印刷第50頁，主要原料之供應狀況，原紙列
+    published_date: null
+    publisher: 鉅橡企業股份有限公司
+    quote_check: unreachable
+    title: 鉅橡企業股份有限公司114年度年報
+    url: https://doc.twse.com.tw/pdf/2025_8074_20260429F04_20261203_102947.pdf#page=54
+  tw.8074#e15:
+    locator: 印刷第50頁，主要原料之供應狀況，酚列
+    published_date: null
+    publisher: 鉅橡企業股份有限公司
+    quote_check: unreachable
+    title: 鉅橡企業股份有限公司114年度年報
+    url: https://doc.twse.com.tw/pdf/2025_8074_20260429F04_20261203_102947.pdf#page=54
+  tw.8074#e16:
+    locator: 第19頁，附註十二，鉅莊企業列
+    published_date: '2026-08-03'
+    publisher: 鉅橡企業股份有限公司
+    quote_check: found
+    title: 鉅橡企業股份有限公司及子公司115年第2季合併財務報告
+    url: https://www.aurona.com.tw/picture/investor_service/6ad5d825bdd62.pdf#page=19
+  tw.8074#e17:
+    locator: 印刷第50頁，主要原料之供應狀況，甲醛列
+    published_date: null
+    publisher: 鉅橡企業股份有限公司
+    quote_check: unreachable
+    title: 鉅橡企業股份有限公司114年度年報
+    url: https://doc.twse.com.tw/pdf/2025_8074_20260429F04_20261203_102947.pdf#page=54
+  tw.8074#e18:
+    locator: 印刷第50頁，主要原料之供應狀況，甲醇及甲苯列
+    published_date: null
+    publisher: 鉅橡企業股份有限公司
+    quote_check: unreachable
+    title: 鉅橡企業股份有限公司114年度年報
+    url: https://doc.twse.com.tw/pdf/2025_8074_20260429F04_20261203_102947.pdf#page=54
+  tw.8074#e19:
+    locator: 第19頁，附註十二，鉅橡維京控股及昆山鉅橡列
+    published_date: '2026-08-03'
+    publisher: 鉅橡企業股份有限公司
+    quote_check: found
+    title: 鉅橡企業股份有限公司及子公司115年第2季合併財務報告
+    url: https://www.aurona.com.tw/picture/investor_service/6ad5d825bdd62.pdf#page=19
+  tw.8074#e20:
+    locator: 印刷第65頁，控制與從屬關係資料
+    published_date: null
+    publisher: 鉅橡企業股份有限公司
+    quote_check: unreachable
+    title: 鉅橡企業股份有限公司114年度年報
+    url: https://doc.twse.com.tw/pdf/2025_8074_20260429F04_20261203_102947.pdf#page=69
+  tw.8074#e21:
+    locator: 重大訊息第3及第4項，契約相對人與工程金額
+    published_date: '2024-01-11'
+    publisher: 鉅橡企業股份有限公司，重大訊息由鉅亨網刊載
+    quote_check: found
+    title: 公告本公司以自地委建廠房工程相關事宜
+    url: https://news.cnyes.com/news/id/5429920
+  tw.8074#e22:
+    locator: 第63頁，附表二，自地委建廠房列及表下注
+    published_date: '2025-03-03'
+    publisher: 鉅橡企業股份有限公司
+    quote_check: found
+    title: 鉅橡企業股份有限公司及子公司113年度合併財務報告
+    url: https://www.aurona.com.tw/picture/investor_service/68b1087af1839.pdf#page=63
+  tw.8074#e23:
+    locator: 正文第一段，發包工程地點及用途
+    published_date: '2024-01-11'
+    publisher: 鉅亨網
+    quote_check: found
+    title: 鉅橡台南美耐板新廠明年中完工 估滿載每月貢獻1.2億元營收
+    url: https://news.cnyes.com/news/id/5429926
+  tw.8074#e24:
+    locator: 印刷第55頁，重要契約，正隆採購合約列
+    published_date: null
+    publisher: 鉅橡企業股份有限公司
+    quote_check: unreachable
+    title: 鉅橡企業股份有限公司114年度年報
+    url: https://doc.twse.com.tw/pdf/2025_8074_20260429F04_20261203_102947.pdf#page=59
+  tw.8074#e25:
+    locator: 印刷第55頁，重要契約，翔程興業採購合約列
+    published_date: null
+    publisher: 鉅橡企業股份有限公司
+    quote_check: unreachable
+    title: 鉅橡企業股份有限公司114年度年報
+    url: https://doc.twse.com.tw/pdf/2025_8074_20260429F04_20261203_102947.pdf#page=59
+  tw.8074#e26:
+    locator: 印刷第55頁，重要契約，國貫機電工程合約列
+    published_date: null
+    publisher: 鉅橡企業股份有限公司
+    quote_check: unreachable
+    title: 鉅橡企業股份有限公司114年度年報
+    url: https://doc.twse.com.tw/pdf/2025_8074_20260429F04_20261203_102947.pdf#page=59
+  tw.8074#e27:
+    locator: 印刷第99頁，個體財報附註十五，投資性不動產
     published_date: null
     publisher: 鉅橡企業股份有限公司
     quote_check: found
-    title: 絕緣材料AU-1101
-    url: https://www.aurona.com.tw/product?main=114
-  tw.8074#e5:
-    locator: 內頁48，市場未來之供需狀況與成長性
-    published_date: '2026-03-31'
+    title: 鉅橡企業股份有限公司113年度年報
+    url: https://www.aurona.com.tw/picture/investor_service/68b1080eb5ad3.pdf#page=103
+  tw.8074#e28:
+    locator: 印刷第55頁，重要契約，大田油壓機工業列
+    published_date: null
     publisher: 鉅橡企業股份有限公司
-    quote_check: found
-    title: 114年度年報
-    url: https://www.aurona.com.tw/picture/investor_service/6ad5dc1252fd0.pdf
-  tw.8074#e6:
-    locator: PDF第69頁，控制與從屬關係表；欄位依序為轉投資事業名稱、主要股東
-    published_date: '2026-03-31'
+    quote_check: unreachable
+    title: 鉅橡企業股份有限公司114年度年報
+    url: https://doc.twse.com.tw/pdf/2025_8074_20260429F04_20261203_102947.pdf#page=59
+  tw.8074#e29:
+    locator: 印刷第55頁，重要契約，增縉精機列
+    published_date: null
     publisher: 鉅橡企業股份有限公司
-    quote_check: found
-    title: 114年度年報
-    url: https://www.aurona.com.tw/picture/investor_service/6ad5dc1252fd0.pdf
-  tw.8074#e7:
-    locator: PDF第69頁，控制與從屬關係表；欄位依序為轉投資事業名稱、主要股東
-    published_date: '2026-03-31'
+    quote_check: unreachable
+    title: 鉅橡企業股份有限公司114年度年報
+    url: https://doc.twse.com.tw/pdf/2025_8074_20260429F04_20261203_102947.pdf#page=59
+  tw.8074#e30:
+    locator: 印刷第55頁，重要契約，品漢精密列
+    published_date: null
     publisher: 鉅橡企業股份有限公司
-    quote_check: found
-    title: 114年度年報
-    url: https://www.aurona.com.tw/picture/investor_service/6ad5dc1252fd0.pdf
-  tw.8074#e8:
-    locator: PDF第69頁，控制與從屬關係表；欄位依序為轉投資事業名稱、主要股東
-    published_date: '2026-03-31'
+    quote_check: unreachable
+    title: 鉅橡企業股份有限公司114年度年報
+    url: https://doc.twse.com.tw/pdf/2025_8074_20260429F04_20261203_102947.pdf#page=59
+  tw.8074#e32:
+    locator: 印刷第55頁，重要契約，霖興機械第一筆合約
+    published_date: null
     publisher: 鉅橡企業股份有限公司
+    quote_check: unreachable
+    title: 鉅橡企業股份有限公司114年度年報
+    url: https://doc.twse.com.tw/pdf/2025_8074_20260429F04_20261203_102947.pdf#page=59
+  tw.8074#e33:
+    locator: 印刷第55頁，重要契約，陽光花園科技列
+    published_date: null
+    publisher: 鉅橡企業股份有限公司
+    quote_check: unreachable
+    title: 鉅橡企業股份有限公司114年度年報
+    url: https://doc.twse.com.tw/pdf/2025_8074_20260429F04_20261203_102947.pdf#page=59
+  tw.8074#e34:
+    locator: 正文，鉅莊的耐燃板技術授權
+    published_date: '2025-12-16'
+    publisher: MoneyDJ理財網
     quote_check: found
-    title: 114年度年報
-    url: https://www.aurona.com.tw/picture/investor_service/6ad5dc1252fd0.pdf
+    title: 鉅橡子公司鉅莊與ibiden集團合作 耐燃板技術到位
+    url: https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=14c5e56e-b95e-4958-b300-91f2f2881240
+  tw.8074#e35:
+    locator: 印刷第56頁，重要契約，嶸昌機械列
+    published_date: null
+    publisher: 鉅橡企業股份有限公司
+    quote_check: unreachable
+    title: 鉅橡企業股份有限公司114年度年報
+    url: https://doc.twse.com.tw/pdf/2025_8074_20260429F04_20261203_102947.pdf#page=60
+  tw.8074#e36:
+    locator: 印刷第56頁，重要契約，久鼎機械列
+    published_date: null
+    publisher: 鉅橡企業股份有限公司
+    quote_check: unreachable
+    title: 鉅橡企業股份有限公司114年度年報
+    url: https://doc.twse.com.tw/pdf/2025_8074_20260429F04_20261203_102947.pdf#page=60
+  tw.8074#e37:
+    locator: 印刷第56頁，重要契約，霖興機械第二筆合約
+    published_date: null
+    publisher: 鉅橡企業股份有限公司
+    quote_check: unreachable
+    title: 鉅橡企業股份有限公司114年度年報
+    url: https://doc.twse.com.tw/pdf/2025_8074_20260429F04_20261203_102947.pdf#page=60

@@ -26,24 +26,24 @@ chain_stage:
   stage_name: IP 與 IC 設計
   tier: upstream
 primary_chain_position: upstream
-summary_short: 以8位元及32位元微控制器與周邊IC的設計、研發及銷售為主要業務。
-summary_long: 盛群以微控制器及周邊IC的設計、研發與銷售為主要業務，位於半導體產業鏈上游。2025年營收中，微控制器IC占76%、周邊IC占23%，開發工具及設計收入等其他業務占1%。主要產品包括8位元與32位元MCU、BLDC馬達控制MCU、消防安防MCU、健康量測MCU及電源管理MCU。其BLDC馬達控制技術應用涵蓋AI伺服器散熱風扇與CDU水泵，另有兩輪及三輪電動車應用產品。
+summary_short: 設計與銷售8位元、32位元微控制器及周邊IC，2025年微控制器占營收76%。
+summary_long: 盛群設計與銷售8位元、32位元微控制器及周邊IC。2025年微控制器占營收76%，周邊IC占23%，開發工具及設計收入等其他項目占1%。微控制器用於家電、健康量測、安防及工業控制，公司也提供客製化ASIC MCU設計。盛群將晶圓製造及封裝測試委外，主要透過代理商銷售。2025年合併銷貨淨額中，欣宏、Newtek及Crown Rich分別占16%、14%及9%。截至2026年10月，盛群的AI伺服器散熱風扇控制方案已接獲訂單，液冷水泵控制方案仍在初期開發。
 segments:
 - evidence_ids:
-  - e2
-  id: seg_mcu
+  - e02
+  id: mcu
   name: 微控制器IC
   period: '2025'
   revenue_share_pct: 76
 - evidence_ids:
-  - e2
-  id: seg_peripheral
+  - e03
+  id: peripheral_ic
   name: 周邊IC
   period: '2025'
   revenue_share_pct: 23
 - evidence_ids:
-  - e2
-  id: seg_other
+  - e04
+  id: other
   name: 開發工具及設計收入等其他
   period: '2025'
   revenue_share_pct: 1
@@ -54,21 +54,200 @@ themes:
   theme: theme.ev
   tier: midstream
 - also: []
-  stage: chips
+  stage: components
+  theme: theme.robotics
+  tier: upstream
+- also: []
+  stage: components
   theme: theme.ai_server
+  tier: midstream
+- also: []
+  stage: components
+  theme: theme.drone
   tier: upstream
 - also: []
   stage: parts
   theme: theme.liquid_cooling
   tier: upstream
 relations:
-  subsidiaries:
+  competitors:
+  - as_of: '2026-03-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 家電控制 MCU
+    details:
+    - 家電控制 MCU
+    edge: e99b347147e73
+    evidence_level: primary
+    id: tw.4952
+    name: 凌通
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2022-05-05'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 國內微控制器市場
+    details:
+    - 國內微控制器市場
+    edge: e6b7fe77ea144
+    evidence_level: primary
+    id: tw.6494
+    name: 九齊
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  customers:
   - as_of: '2025-12-31'
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 直接持股100%的子公司
+    detail: 關聯企業銷貨客戶
     details:
-    - 直接持股100%的子公司
+    - 關聯企業銷貨客戶
+    edge: e85361a241782
+    evidence_level: primary
+    id: org.xinhong-electronics
+    name: 欣宏電子股份有限公司
+    ranking_basis: disclosed
+    share_basis: revenue
+    share_pct: 16
+    weight: 1
+  - as_of: '2025-12-31'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 關聯企業銷貨客戶
+    details:
+    - 關聯企業銷貨客戶
+    edge: e32a1df9c8905
+    evidence_level: primary
+    id: org.newtek-electronics
+    name: Newtek Electronics Ltd.
+    ranking_basis: disclosed
+    share_basis: revenue
+    share_pct: 14
+    weight: 1
+  - as_of: '2025-12-31'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 關聯企業銷貨客戶
+    details:
+    - 關聯企業銷貨客戶
+    edge: ed28a14bb811e
+    evidence_level: primary
+    id: org.crown-rich-technology-holding
+    name: Crown Rich Technology Holding Ltd.
+    ranking_basis: disclosed
+    share_basis: revenue
+    share_pct: 9
+    weight: 1
+  partners:
+  - as_of: '2026-03-31'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: Arm Cortex-M技術授權
+    details:
+    - Arm Cortex-M技術授權
+    edge: e8e16e66d9aa0
+    evidence_level: primary
+    id: org.arm-limited
+    name: Arm Limited
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2026-11
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: Holtek產品授權代理及技術支援
+    details:
+    - Holtek產品授權代理及技術支援
+    edge: ea9b636d914e7
+    evidence_level: primary
+    id: org.atlantik-elektronik
+    name: Atlantik Elektronik GmbH
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  subsidiaries:
+  - as_of: '2026-09-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 間接持有的投資控股子公司
+    details:
+    - 間接持有的投資控股子公司
+    edge: e63fc89924904
+    evidence_level: primary
+    id: org.best-health-electronics
+    name: Best Health Electronics Corporation
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-09-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 製造、銷售及技術服務子公司
+    details:
+    - 製造、銷售及技術服務子公司
+    edge: e4628cffe29a6
+    evidence_level: primary
+    id: org.best-modules-taiwan
+    name: 倍創科技股份有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-09-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 製造、銷售及技術服務子公司
+    details:
+    - 製造、銷售及技術服務子公司
+    edge: e273cc9f0a64a
+    evidence_level: primary
+    id: org.best-solution-technology
+    name: 優方科技股份有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-09-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 專業投資子公司
+    details:
+    - 專業投資子公司
+    edge: ec5e711a6f91f
+    evidence_level: primary
+    id: org.holtek-investment
+    name: 盛凌投資股份有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-09-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 東莞營運子公司
+    details:
+    - 東莞營運子公司
+    edge: e8c80810f55d5
+    evidence_level: primary
+    id: org.holtek-semiconductor-china
+    name: 合泰半導體(中國)有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-09-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 海外投資控股子公司
+    details:
+    - 海外投資控股子公司
     edge: e87aa4dc2a87b
     evidence_level: primary
     id: org.holtek-semiconductor-holding-bvi
@@ -77,12 +256,54 @@ relations:
     share_basis: null
     share_pct: null
     weight: 1
+  - as_of: '2026-09-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 印度營運子公司
+    details:
+    - 印度營運子公司
+    edge: ebf8d00e04234
+    evidence_level: primary
+    id: org.holtek-semiconductor-india
+    name: Holtek Semiconductor (India) Private Limited
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
   - as_of: '2025-12-31'
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 直接持股100%的子公司
+    detail: 原美國營運子公司清算
     details:
-    - 直接持股100%的子公司
+    - 原美國營運子公司清算
+    edge: e0d609f56ed83
+    evidence_level: primary
+    id: org.holtek-semiconductor-usa
+    name: Holtek Semiconductor (USA) Inc.
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2025-06-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 原海外投資控股子公司清算
+    details:
+    - 原海外投資控股子公司清算
+    edge: edd665b5459cd
+    evidence_level: primary
+    id: org.kingtek-semiconductor-holding-bvi
+    name: Kingtek Semiconductor Holding (BVI) Ltd.
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-09-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 海外投資控股子公司
+    details:
+    - 海外投資控股子公司
     edge: e8820521703fe
     evidence_level: primary
     id: org.mcu-holdings
@@ -94,13 +315,27 @@ relations:
   - as_of: '2025-12-31'
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 直接持股100%的子公司
+    detail: 原海外投資控股子公司清算
     details:
-    - 直接持股100%的子公司
-    edge: e9ea847ef7be8
+    - 原海外投資控股子公司清算
+    edge: e739c92cfd75f
     evidence_level: primary
-    id: org.sheng-ling-investment
-    name: 盛凌投資股份有限公司
+    id: org.sigmos-holdings
+    name: Sigmos Holdings Ltd.
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-09-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 廈門營運子公司
+    details:
+    - 廈門營運子公司
+    edge: e03bbabef2622
+    evidence_level: primary
+    id: org.xinquun-semiconductor-xiamen
+    name: 芯群集成電路(廈門)有限公司
     ranking_basis: unranked
     share_basis: null
     share_pct: null
@@ -112,6 +347,7 @@ relations:
     detail: 盛群委外封裝與測試
     details:
     - 盛群委外封裝與測試
+    - IC委外封裝與測試
     edge: e63e1364e4ac8
     evidence_level: primary
     id: tw.2441
@@ -119,82 +355,649 @@ relations:
     ranking_basis: unranked
     share_basis: null
     share_pct: null
+    weight: 2
+  - as_of: '2025-12-31'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: IC委外封裝
+    details:
+    - IC委外封裝
+    edge: ee6ecd4c1c53e
+    evidence_level: primary
+    id: org.ase-semiconductor
+    name: 日月光半導體製造(股)公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
     weight: 1
+  - as_of: '2026-07-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 晶圓代工
+    details:
+    - 晶圓代工
+    edge: eafdc0c431925
+    evidence_level: primary
+    id: tw.2303
+    name: 聯電
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2025-12-31'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: IC委外封裝
+    details:
+    - IC委外封裝
+    edge: e82da70b17e92
+    evidence_level: primary
+    id: tw.2329
+    name: 華泰
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2025-12-31'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 晶圓代工
+    details:
+    - 晶圓代工
+    edge: ef6ca663ff8c1
+    evidence_level: primary
+    id: tw.2330
+    name: 台積電
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2025-12-31'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 晶圓代工
+    details:
+    - 晶圓代工
+    edge: ed7554fd3056c
+    evidence_level: primary
+    id: tw.2337
+    name: 旺宏
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2025-12-31'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 晶圓代工
+    details:
+    - 晶圓代工
+    edge: eb74aea7386ee
+    evidence_level: primary
+    id: tw.3707
+    name: 漢磊
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2025-12-31'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: IC委外測試
+    details:
+    - IC委外測試
+    edge: e67a80efb1eda
+    evidence_level: primary
+    id: tw.6261
+    name: 久元
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  transactions:
+  - amount: null
+    as_of: '2025-07-16'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 認購盛群私募普通股
+    details:
+    - 認購盛群私募普通股
+    edge: e6a0ae85d52a0
+    event_date: '2025-07-02'
+    events:
+    - amount: null
+      detail: 認購盛群私募普通股
+      event_date: '2025-07-02'
+    evidence_level: primary
+    id: org.baiding-investment
+    name: 柏鼎投資股份有限公司
+    ranking_basis: unranked
+    role: seller
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: 新台幣8,651千元
+    as_of: 2025-11
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: MCU Holdings參與ForIC現金增資
+    details:
+    - MCU Holdings參與ForIC現金增資
+    edge: e0349803e8e5f
+    event_date: null
+    events:
+    - amount: 新台幣8,651千元
+      detail: MCU Holdings參與ForIC現金增資
+      event_date: null
+    evidence_level: primary
+    id: org.foric-electronics-holding
+    name: ForIC Electronics Holding Ltd.
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: 新台幣2,671千元
+    as_of: '2024-12-31'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: MCU Holdings參與JXY現金增資
+    details:
+    - MCU Holdings參與JXY現金增資
+    edge: eef645128b936
+    event_date: null
+    events:
+    - amount: 新台幣2,671千元
+      detail: MCU Holdings參與JXY現金增資
+      event_date: null
+    evidence_level: primary
+    id: org.jxy-electronics
+    name: JXY Electronics Corporation
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: 新台幣366,586,320元
+    as_of: '2024-06-27'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 盛凌投資處分諧永投資普通股
+    details:
+    - 盛凌投資處分諧永投資普通股
+    edge: e027574e22535
+    event_date: '2024-04-29'
+    events:
+    - amount: 新台幣366,586,320元
+      detail: 盛凌投資處分諧永投資普通股
+      event_date: '2024-04-29'
+    evidence_level: primary
+    id: org.xunjie-investment
+    name: 迅捷投資股份有限公司
+    ranking_basis: unranked
+    role: seller
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: 新台幣40,200千元
+    as_of: '2024-05-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 處分Unitech Capital Inc.股權
+    details:
+    - 處分Unitech Capital Inc.股權
+    edge: ecae8261b97fd
+    event_date: '2024-04-29'
+    events:
+    - amount: 新台幣40,200千元
+      detail: 處分Unitech Capital Inc.股權
+      event_date: '2024-04-29'
+    evidence_level: primary
+    id: org.yanyuan-investment
+    name: 焱元投資股份有限公司
+    ranking_basis: unranked
+    role: seller
+    share_basis: null
+    share_pct: null
+    weight: 1
+unresolved_mentions:
+- 114年度年報以A、B、C、D代稱的四家主要進貨供應商
+- 114年度年報重要契約所列某晶圓廠
+- 2026年第三季法說所指已下單的國內伺服器散熱風扇客戶
+- 2026年第三季法說所指共同開發液冷水泵的國內客戶
+- 2026年第三季法說所指已開始小批量產的SAN光模組客戶
 website: www.holtek.com.tw
 tax_id: '16130330'
 incorporated: '1998-10-01'
 listed: '2004-09-27'
-as_of: '2026-10-18'
+as_of: '2026-11-27'
 confidence: ai_cross_checked
 has_research: true
 evidence:
+  tw.6202#e02:
+    locator: 頁71，市場占有率
+    published_date: '2026-03-31'
+    publisher: 盛群半導體
+    quote_check: found
+    title: 盛群半導體114年度年報
+    url: https://www.holtek.com.tw/webapi/85976/%E7%9B%9B%E7%BE%A42025%E5%B9%B4%E5%A0%B1_%E4%B8%AD.pdf
+  tw.6202#e03:
+    locator: 頁58，主要產品之營業比重，週邊IC列
+    published_date: '2026-03-31'
+    publisher: 盛群半導體
+    quote_check: found
+    title: 盛群半導體114年度年報
+    url: https://www.holtek.com.tw/webapi/85976/%E7%9B%9B%E7%BE%A42025%E5%B9%B4%E5%A0%B1_%E4%B8%AD.pdf
+  tw.6202#e04:
+    locator: 頁58，主要產品之營業比重，開發工具及設計收入等其他列
+    published_date: '2026-03-31'
+    publisher: 盛群半導體
+    quote_check: found
+    title: 盛群半導體114年度年報
+    url: https://www.holtek.com.tw/webapi/85976/%E7%9B%9B%E7%BE%A42025%E5%B9%B4%E5%A0%B1_%E4%B8%AD.pdf
+  tw.6202#e05:
+    locator: 公司概要，產品及應用
+    published_date: null
+    publisher: 盛群半導體
+    quote_check: not_found
+    title: 盛群半導體公司概要
+    url: https://www.holtek.com.tw/page/about_holtek/CompanyProfile/company_profile
+  tw.6202#e06:
+    locator: 頁61，產業上、中、下游之關聯性
+    published_date: '2026-03-31'
+    publisher: 盛群半導體
+    quote_check: found
+    title: 盛群半導體114年度年報
+    url: https://www.holtek.com.tw/webapi/85976/%E7%9B%9B%E7%BE%A42025%E5%B9%B4%E5%A0%B1_%E4%B8%AD.pdf
+  tw.6202#e07:
+    locator: 頁61，產業上、中、下游之關聯性，委外生產與代理銷售
+    published_date: '2026-03-31'
+    publisher: 盛群半導體
+    quote_check: found
+    title: 盛群半導體114年度年報
+    url: https://www.holtek.com.tw/webapi/85976/%E7%9B%9B%E7%BE%A42025%E5%B9%B4%E5%A0%B1_%E4%B8%AD.pdf
+  tw.6202#e08:
+    locator: 公司概要，周邊元件
+    published_date: null
+    publisher: 盛群半導體
+    quote_check: not_found
+    title: 盛群半導體公司概要
+    url: https://www.holtek.com.tw/page/about_holtek/CompanyProfile/company_profile
+  tw.6202#e09:
+    locator: 頁58，目前產品及服務項目
+    published_date: '2026-03-31'
+    publisher: 盛群半導體
+    quote_check: found
+    title: 盛群半導體114年度年報
+    url: https://www.holtek.com.tw/webapi/85976/%E7%9B%9B%E7%BE%A42025%E5%B9%B4%E5%A0%B1_%E4%B8%AD.pdf
   tw.6202#e10:
-    locator: 第53頁，轉投資事業持股表；114年12月31日
-    published_date: '2026-03-31'
-    publisher: 盛群半導體股份有限公司
+    locator: 2026年10月29日會議，法人問答第6題
+    published_date: null
+    publisher: 盛群半導體
     quote_check: found
-    title: 盛群半導體股份有限公司一一四年度年報
-    url: https://www.holtek.com.tw/webapi/85976/%E7%9B%9B%E7%BE%A42025%E5%B9%B4%E5%A0%B1_%E4%B8%AD.pdf
+    title: 盛群半導體2026年第三季法人說明會文字記錄
+    url: https://www.holtek.com.tw/WebAPI/%E7%9B%9B%E7%BE%A4%E5%8D%8A%E5%B0%8E%E9%AB%94_2026%E5%B9%B4%E7%AC%AC%E4%B8%89%E5%AD%A3%E6%B3%95%E4%BA%BA%E8%AA%AA%E6%98%8E%E6%9C%83%E6%96%87%E5%AD%97%E8%A8%98%E9%8C%84.pdf/269f0e93-7d1f-4c73-b120-01712d3f4f6b
   tw.6202#e11:
-    locator: 第53頁，轉投資事業持股表；114年12月31日
+    locator: 展品亮點，BLDC馬達控制
+    published_date: '2026-09-15'
+    publisher: 盛群半導體
+    quote_check: not_found
+    title: 盛群半導體2026新產品發表會 晶創永續．智馭未來
+    url: https://www.holtek.com.tw/page/contentDetail?cCode=c060139
+  tw.6202#e12:
+    locator: 首段，盛群副總經理潘建州說明方案進度
+    published_date: '2026-10-15'
+    publisher: 自由財經
+    quote_check: found
+    title: 盛群：AI伺服器產品開始出貨 全力爭取明年晶圓產能
+    url: https://ec.ltn.com.tw/article/breakingnews/5607236
+  tw.6202#e13:
+    locator: 2026年10月29日會議，營運亮點及法人問答第9題
+    published_date: null
+    publisher: 盛群半導體
+    quote_check: found
+    title: 盛群半導體2026年第三季法人說明會文字記錄
+    url: https://www.holtek.com.tw/WebAPI/%E7%9B%9B%E7%BE%A4%E5%8D%8A%E5%B0%8E%E9%AB%94_2026%E5%B9%B4%E7%AC%AC%E4%B8%89%E5%AD%A3%E6%B3%95%E4%BA%BA%E8%AA%AA%E6%98%8E%E6%9C%83%E6%96%87%E5%AD%97%E8%A8%98%E9%8C%84.pdf/269f0e93-7d1f-4c73-b120-01712d3f4f6b
+  tw.6202#e14:
+    locator: 頁59，計劃開發之新產品及服務第11項
     published_date: '2026-03-31'
-    publisher: 盛群半導體股份有限公司
+    publisher: 盛群半導體
     quote_check: found
-    title: 盛群半導體股份有限公司一一四年度年報
+    title: 盛群半導體114年度年報
     url: https://www.holtek.com.tw/webapi/85976/%E7%9B%9B%E7%BE%A42025%E5%B9%B4%E5%A0%B1_%E4%B8%AD.pdf
-  tw.6202#e2:
-    locator: 第58頁，主要產品之營業比重；114年度
+  tw.6202#e15:
+    locator: 2026年10月29日會議，法人問答第10題
+    published_date: null
+    publisher: 盛群半導體
+    quote_check: found
+    title: 盛群半導體2026年第三季法人說明會文字記錄
+    url: https://www.holtek.com.tw/WebAPI/%E7%9B%9B%E7%BE%A4%E5%8D%8A%E5%B0%8E%E9%AB%94_2026%E5%B9%B4%E7%AC%AC%E4%B8%89%E5%AD%A3%E6%B3%95%E4%BA%BA%E8%AA%AA%E6%98%8E%E6%9C%83%E6%96%87%E5%AD%97%E8%A8%98%E9%8C%84.pdf/269f0e93-7d1f-4c73-b120-01712d3f4f6b
+  tw.6202#e16:
+    locator: 2026年10月29日會議，法人問答第5題
+    published_date: null
+    publisher: 盛群半導體
+    quote_check: found
+    title: 盛群半導體2026年第三季法人說明會文字記錄
+    url: https://www.holtek.com.tw/WebAPI/%E7%9B%9B%E7%BE%A4%E5%8D%8A%E5%B0%8E%E9%AB%94_2026%E5%B9%B4%E7%AC%AC%E4%B8%89%E5%AD%A3%E6%B3%95%E4%BA%BA%E8%AA%AA%E6%98%8E%E6%9C%83%E6%96%87%E5%AD%97%E8%A8%98%E9%8C%84.pdf/269f0e93-7d1f-4c73-b120-01712d3f4f6b
+  tw.6202#e17:
+    locator: 2026年2月10日會議，各主要產品線表現
+    published_date: null
+    publisher: 盛群半導體
+    quote_check: found
+    title: 盛群半導體114年第四季法人說明會紀錄
+    url: https://www.holtek.com.tw/WebAPI/%E7%9B%9B%E7%BE%A4%E5%8D%8A%E5%B0%8E%E9%AB%94_114%E5%B9%B4%E7%AC%AC%E5%9B%9B%E5%AD%A3%E6%B3%95%E4%BA%BA%E8%AA%AA%E6%98%8E%E6%9C%83%E7%B4%80%E9%8C%84_20260210.pdf/2cf0bca3-7185-4d13-a230-a5a7be8c19bb
+  tw.6202#e18:
+    locator: 2026年2月10日會議，問答第6題，無人機周邊
+    published_date: null
+    publisher: 盛群半導體
+    quote_check: found
+    title: 盛群半導體114年第四季法人說明會紀錄
+    url: https://www.holtek.com.tw/WebAPI/%E7%9B%9B%E7%BE%A4%E5%8D%8A%E5%B0%8E%E9%AB%94_114%E5%B9%B4%E7%AC%AC%E5%9B%9B%E5%AD%A3%E6%B3%95%E4%BA%BA%E8%AA%AA%E6%98%8E%E6%9C%83%E7%B4%80%E9%8C%84_20260210.pdf/2cf0bca3-7185-4d13-a230-a5a7be8c19bb
+  tw.6202#e19:
+    locator: 頁75，產品產製過程，晶圓代工資源
     published_date: '2026-03-31'
-    publisher: 盛群半導體股份有限公司
+    publisher: 盛群半導體
     quote_check: found
-    title: 盛群半導體股份有限公司一一四年度年報
+    title: 盛群半導體114年度年報
     url: https://www.holtek.com.tw/webapi/85976/%E7%9B%9B%E7%BE%A42025%E5%B9%B4%E5%A0%B1_%E4%B8%AD.pdf
-  tw.6202#e3:
-    locator: 第58頁，所營業務之主要內容
+  tw.6202#e20:
+    locator: 2026年4月29日會議，晶圓廠產能與產品結構
+    published_date: null
+    publisher: 盛群半導體
+    quote_check: found
+    title: 盛群半導體115年第一季法說會記錄
+    url: https://www.holtek.com.tw/WebAPI/%E7%9B%9B%E7%BE%A4%E5%8D%8A%E5%B0%8E%E9%AB%94_115%E5%B9%B4%E7%AC%AC%E4%B8%80%E5%AD%A3%E6%B3%95%E8%AA%AA%E6%9C%83%E8%A8%98%E9%8C%84_%E4%B8%AD%E6%96%87_20260429.pdf/329bd1d4-ea3e-4f0e-85bf-5df05c64c331
+  tw.6202#e21:
+    locator: 2026年7月30日會議，法人問答第12題
+    published_date: null
+    publisher: 盛群半導體
+    quote_check: found
+    title: 盛群半導體2026年第二季法人說明會文字記錄
+    url: https://www.holtek.com.tw/WebAPI/%E7%9B%9B%E7%BE%A4%E5%8D%8A%E5%B0%8E%E9%AB%94_115%E5%B9%B4%E7%AC%AC%E4%BA%8C%E5%AD%A3%E6%B3%95%E8%AA%AA%E6%9C%83%E8%A8%98%E9%8C%84_%E4%B8%AD%E6%96%87_20260730.pdf/41e47c28-dd45-4d6f-aa0d-fe7855e60394
+  tw.6202#e22:
+    locator: 頁75，產品產製過程，封裝
     published_date: '2026-03-31'
-    publisher: 盛群半導體股份有限公司
+    publisher: 盛群半導體
     quote_check: found
-    title: 盛群半導體股份有限公司一一四年度年報
+    title: 盛群半導體114年度年報
     url: https://www.holtek.com.tw/webapi/85976/%E7%9B%9B%E7%BE%A42025%E5%B9%B4%E5%A0%B1_%E4%B8%AD.pdf
-  tw.6202#e4:
-    locator: 第61頁，產業上、中、下游之關聯性
+  tw.6202#e23:
+    locator: 永續治理文件下載
+    published_date: null
+    publisher: 日月光半導體製造股份有限公司
+    quote_check: found
+    title: 日月光文件下載
+    url: https://ase.aseglobal.com/ch/downloads/
+  tw.6202#e24:
+    locator: 頁75，產品產製過程，測試
     published_date: '2026-03-31'
-    publisher: 盛群半導體股份有限公司
+    publisher: 盛群半導體
     quote_check: found
-    title: 盛群半導體股份有限公司一一四年度年報
+    title: 盛群半導體114年度年報
     url: https://www.holtek.com.tw/webapi/85976/%E7%9B%9B%E7%BE%A42025%E5%B9%B4%E5%A0%B1_%E4%B8%AD.pdf
-  tw.6202#e5:
-    locator: 第62頁，微控制器產品及用途
+  tw.6202#e25:
+    locator: 頁76，最近二年度銷貨客戶資料，114年度欣宏列
     published_date: '2026-03-31'
-    publisher: 盛群半導體股份有限公司
+    publisher: 盛群半導體
     quote_check: found
-    title: 盛群半導體股份有限公司一一四年度年報
+    title: 盛群半導體114年度年報
     url: https://www.holtek.com.tw/webapi/85976/%E7%9B%9B%E7%BE%A42025%E5%B9%B4%E5%A0%B1_%E4%B8%AD.pdf
-  tw.6202#e6:
-    locator: 第2頁，營業方針及計畫
+  tw.6202#e26:
+    locator: 頁76，最近二年度銷貨客戶資料，114年度NEWTEK列
     published_date: '2026-03-31'
-    publisher: 盛群半導體股份有限公司
+    publisher: 盛群半導體
     quote_check: found
-    title: 盛群半導體股份有限公司一一四年度年報
+    title: 盛群半導體114年度年報
     url: https://www.holtek.com.tw/webapi/85976/%E7%9B%9B%E7%BE%A42025%E5%B9%B4%E5%A0%B1_%E4%B8%AD.pdf
-  tw.6202#e7:
-    locator: 第63頁，BLDC馬達產品類用途
+  tw.6202#e27:
+    locator: 頁76，最近二年度銷貨客戶資料，114年度CROWN RICH列
     published_date: '2026-03-31'
-    publisher: 盛群半導體股份有限公司
+    publisher: 盛群半導體
     quote_check: found
-    title: 盛群半導體股份有限公司一一四年度年報
+    title: 盛群半導體114年度年報
     url: https://www.holtek.com.tw/webapi/85976/%E7%9B%9B%E7%BE%A42025%E5%B9%B4%E5%A0%B1_%E4%B8%AD.pdf
-  tw.6202#e8:
-    locator: 第19頁，電動車應用產品
-    published_date: '2026-02-10'
-    publisher: 盛群半導體股份有限公司
-    quote_check: found
-    title: 盛群半導體114年第四季法人說明會
-    url: https://www.holtek.com.tw/webapi/185756/%E7%9B%9B%E7%BE%A4%E5%8D%8A%E5%B0%8E%E9%AB%94%E8%82%A1%E4%BB%BD%E6%9C%89%E9%99%90%E5%85%AC%E5%8F%B8_114%E5%B9%B4%E7%AC%AC%E5%9B%9B%E5%AD%A3%E6%B3%95%E4%BA%BA%E8%AA%AA%E6%98%8E%E6%9C%83_%E4%B8%AD%E6%96%87.pdf
-  tw.6202#e9:
-    locator: 第53頁，轉投資事業持股表；114年12月31日
+  tw.6202#e28:
+    locator: 頁27，附註七之一，關係人名稱表
+    published_date: '2026-11-02'
+    publisher: 盛群半導體，FinancialFilings收錄
+    quote_check: unreachable
+    title: 盛群半導體115年第三季合併財務報告
+    url: https://financialfilings.com/filings/holtek-6202/interim-quarterly-report/2026/75329097/
+  tw.6202#e29:
+    locator: 頁31，重大關係人進銷貨，芯群對欣宏列
+    published_date: '2026-11-02'
+    publisher: 盛群半導體，FinancialFilings收錄
+    quote_check: unreachable
+    title: 盛群半導體115年第三季合併財務報告
+    url: https://financialfilings.com/filings/holtek-6202/interim-quarterly-report/2026/75329097/
+  tw.6202#e30:
+    locator: 頁31，重大關係人進銷貨，盛群對NEWTEK列
+    published_date: '2026-11-02'
+    publisher: 盛群半導體，FinancialFilings收錄
+    quote_check: unreachable
+    title: 盛群半導體115年第三季合併財務報告
+    url: https://financialfilings.com/filings/holtek-6202/interim-quarterly-report/2026/75329097/
+  tw.6202#e31:
+    locator: 頁31，重大關係人進銷貨，合泰對Crown Rich列
+    published_date: '2026-11-02'
+    publisher: 盛群半導體，FinancialFilings收錄
+    quote_check: unreachable
+    title: 盛群半導體115年第三季合併財務報告
+    url: https://financialfilings.com/filings/holtek-6202/interim-quarterly-report/2026/75329097/
+  tw.6202#e32:
+    locator: 頁31，重大關係人進銷貨，芯群對Crown Rich列
+    published_date: '2026-11-02'
+    publisher: 盛群半導體，FinancialFilings收錄
+    quote_check: unreachable
+    title: 盛群半導體115年第三季合併財務報告
+    url: https://financialfilings.com/filings/holtek-6202/interim-quarterly-report/2026/75329097/
+  tw.6202#e33:
+    locator: 頁83，重要契約，Arm Limited三項技術授權
     published_date: '2026-03-31'
-    publisher: 盛群半導體股份有限公司
+    publisher: 盛群半導體
     quote_check: found
-    title: 盛群半導體股份有限公司一一四年度年報
+    title: 盛群半導體114年度年報
     url: https://www.holtek.com.tw/webapi/85976/%E7%9B%9B%E7%BE%A42025%E5%B9%B4%E5%A0%B1_%E4%B8%AD.pdf
+  tw.6202#e34:
+    locator: Holtek產品組合介紹前段
+    published_date: null
+    publisher: Atlantik Elektronik GmbH
+    quote_check: found
+    title: Holtek Distributor
+    url: https://www.atlantikelektronik.com/en/manufacturer/holtek-distributor/
+  tw.6202#e35:
+    locator: 頁65，微控制器競爭分析
+    published_date: '2022-05-05'
+    publisher: 九齊科技股份有限公司
+    quote_check: found
+    title: 九齊科技110年度年報
+    url: https://www.nyquest.com.tw/upload/2022_05_054/%E4%B9%9D%E9%BD%8A110%E5%B9%B4%E5%BA%A6%E5%B9%B4%E5%A0%B1.pdf
+  tw.6202#e36:
+    locator: 頁10，列入合併財務報告之子公司，Holtek BVI列
+    published_date: '2026-11-02'
+    publisher: 盛群半導體，FinancialFilings收錄
+    quote_check: unreachable
+    title: 盛群半導體115年第三季合併財務報告
+    url: https://financialfilings.com/filings/holtek-6202/interim-quarterly-report/2026/75329097/
+  tw.6202#e37:
+    locator: 頁10，列入合併財務報告之子公司，芯群列
+    published_date: '2026-11-02'
+    publisher: 盛群半導體，FinancialFilings收錄
+    quote_check: unreachable
+    title: 盛群半導體115年第三季合併財務報告
+    url: https://financialfilings.com/filings/holtek-6202/interim-quarterly-report/2026/75329097/
+  tw.6202#e38:
+    locator: 頁11，列入合併財務報告之子公司，合泰列
+    published_date: '2026-11-02'
+    publisher: 盛群半導體，FinancialFilings收錄
+    quote_check: unreachable
+    title: 盛群半導體115年第三季合併財務報告
+    url: https://financialfilings.com/filings/holtek-6202/interim-quarterly-report/2026/75329097/
+  tw.6202#e39:
+    locator: 頁10，列入合併財務報告之子公司，MCU Holdings列
+    published_date: '2026-11-02'
+    publisher: 盛群半導體，FinancialFilings收錄
+    quote_check: unreachable
+    title: 盛群半導體115年第三季合併財務報告
+    url: https://financialfilings.com/filings/holtek-6202/interim-quarterly-report/2026/75329097/
+  tw.6202#e40:
+    locator: 頁10，列入合併財務報告之子公司，盛凌投資列
+    published_date: '2026-11-02'
+    publisher: 盛群半導體，FinancialFilings收錄
+    quote_check: unreachable
+    title: 盛群半導體115年第三季合併財務報告
+    url: https://financialfilings.com/filings/holtek-6202/interim-quarterly-report/2026/75329097/
+  tw.6202#e41:
+    locator: 公司概要，東莞子公司
+    published_date: null
+    publisher: 盛群半導體
+    quote_check: not_found
+    title: 盛群半導體公司概要
+    url: https://www.holtek.com.tw/page/about_holtek/CompanyProfile/company_profile
+  tw.6202#e42:
+    locator: 頁11，印度子公司列及註1，頁33載公司全名
+    published_date: '2026-11-02'
+    publisher: 盛群半導體，FinancialFilings收錄
+    quote_check: unreachable
+    title: 盛群半導體115年第三季合併財務報告
+    url: https://financialfilings.com/filings/holtek-6202/interim-quarterly-report/2026/75329097/
+  tw.6202#e43:
+    locator: 頁11，列入合併財務報告之子公司，倍創列
+    published_date: '2026-11-02'
+    publisher: 盛群半導體，FinancialFilings收錄
+    quote_check: unreachable
+    title: 盛群半導體115年第三季合併財務報告
+    url: https://financialfilings.com/filings/holtek-6202/interim-quarterly-report/2026/75329097/
+  tw.6202#e44:
+    locator: 頁11，優方科技列及註2
+    published_date: '2026-11-02'
+    publisher: 盛群半導體，FinancialFilings收錄
+    quote_check: unreachable
+    title: 盛群半導體115年第三季合併財務報告
+    url: https://financialfilings.com/filings/holtek-6202/interim-quarterly-report/2026/75329097/
+  tw.6202#e45:
+    locator: 頁10至11，Best Health列及註5
+    published_date: '2026-11-02'
+    publisher: 盛群半導體，FinancialFilings收錄
+    quote_check: unreachable
+    title: 盛群半導體115年第三季合併財務報告
+    url: https://financialfilings.com/filings/holtek-6202/interim-quarterly-report/2026/75329097/
+  tw.6202#e46:
+    locator: 頁10，合併子公司表，MCU持有Best Health列
+    published_date: '2026-09-24'
+    publisher: 盛群半導體，FinancialFilings收錄
+    quote_check: unreachable
+    title: Holtek Semiconductor and Subsidiaries Consolidated Financial Statements, June 30, 2026 and 2025
+    url: https://financialfilings.com/filings/holtek-6202/interim-quarterly-report/2026/64572355/
+  tw.6202#e47:
+    locator: 頁11至12，Kingtek及金科列，註3
+    published_date: '2026-02-09'
+    publisher: 盛群半導體
+    quote_check: found
+    title: 盛群半導體114年度合併財務報告
+    url: https://www.holtek.com/webapi/213417/%E7%9B%9B%E7%BE%A4114%E5%B9%B4%E5%BA%A6%E5%90%88%E4%BD%B5%E8%B2%A1%E5%A0%B1.pdf
+  tw.6202#e48:
+    locator: 頁11至12，Sigmos及Holtek USA等列，註4
+    published_date: '2026-02-09'
+    publisher: 盛群半導體
+    quote_check: found
+    title: 盛群半導體114年度合併財務報告
+    url: https://www.holtek.com/webapi/213417/%E7%9B%9B%E7%BE%A4114%E5%B9%B4%E5%BA%A6%E5%90%88%E4%BD%B5%E8%B2%A1%E5%A0%B1.pdf
+  tw.6202#e49:
+    locator: 頁11，Sigmos持有Holtek USA列及註4
+    published_date: '2026-11-02'
+    publisher: 盛群半導體，FinancialFilings收錄
+    quote_check: unreachable
+    title: 盛群半導體115年第三季合併財務報告
+    url: https://financialfilings.com/filings/holtek-6202/interim-quarterly-report/2026/75329097/
+  tw.6202#e50:
+    locator: 公告主旨與第1至4項
+    published_date: '2024-04-29'
+    publisher: 公開資訊觀測站，MoneyDJ轉載公告原文
+    quote_check: found
+    title: 代子公司盛凌投資公告處分諧永投資普通股
+    url: https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=8fae7145-66f0-46ce-b339-2a91fd99f13c
+  tw.6202#e51:
+    locator: 公告第3項，交易總金額
+    published_date: '2024-04-29'
+    publisher: 公開資訊觀測站，MoneyDJ轉載公告原文
+    quote_check: found
+    title: 代子公司盛凌投資公告處分諧永投資普通股
+    url: https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=8fae7145-66f0-46ce-b339-2a91fd99f13c
+  tw.6202#e52:
+    locator: 頁24，附註六之三，諧永與Unitech的處分日期和金額
+    published_date: '2025-02-10'
+    publisher: 盛群半導體
+    quote_check: found
+    title: 盛群半導體113年度合併財務報告
+    url: https://www.holtek.com.tw/webapi/213417/%E7%9B%9B%E7%BE%A4113%E5%B9%B4%E5%BA%A6%E5%90%88%E4%BD%B5%E8%B2%A1%E5%A0%B1.pdf
+  tw.6202#e53:
+    locator: 末段，董事會決議及股權買方
+    published_date: '2024-04-30'
+    publisher: 鉅亨網
+    quote_check: found
+    title: 〈盛群法說〉MCU春燕來了 Q2營收季增超過2成
+    url: https://news.cnyes.com/news/id/5541358
+  tw.6202#e54:
+    locator: 頁39至40，附註七之一，關係人表及浤達退出說明
+    published_date: '2025-02-10'
+    publisher: 盛群半導體
+    quote_check: found
+    title: 盛群半導體113年度個體財務報告
+    url: https://www.holtek.com.tw/WebAPI/213417/%E7%9B%9B%E7%BE%A4113%E5%B9%B4%E5%BA%A6%E5%80%8B%E9%AB%94%E8%B2%A1%E5%A0%B1.pdf
+  tw.6202#e55:
+    locator: 頁33，附註6(7)，2024年處分浤達股權
+    published_date: null
+    publisher: 盛群半導體
+    quote_check: found
+    title: Holtek Semiconductor and Subsidiaries 2025 Consolidated Financial Statements
+    url: https://www.holtek.com/WebAPI/%E7%9B%9B%E7%BE%A4114%E5%B9%B4%E5%BA%A6%E5%90%88%E4%BD%B5%E8%B2%A1%E5%A0%B1_%E8%8B%B1.pdf/a117ecdd-fdff-46e7-bddf-4403a5422bcc
+  tw.6202#e56:
+    locator: 頁26，附註六之七，113年度參與JXY現金增資
+    published_date: '2026-02-09'
+    publisher: 盛群半導體
+    quote_check: found
+    title: 盛群半導體114年度合併財務報告
+    url: https://www.holtek.com/webapi/213417/%E7%9B%9B%E7%BE%A4114%E5%B9%B4%E5%BA%A6%E5%90%88%E4%BD%B5%E8%B2%A1%E5%A0%B1.pdf
+  tw.6202#e57:
+    locator: 頁33，轉投資事業相關資訊，MCU Holdings投資JXY列
+    published_date: '2026-11-02'
+    publisher: 盛群半導體，FinancialFilings收錄
+    quote_check: unreachable
+    title: 盛群半導體115年第三季合併財務報告
+    url: https://financialfilings.com/filings/holtek-6202/interim-quarterly-report/2026/75329097/
+  tw.6202#e58:
+    locator: 公告第1至4項，決議日期、應募人及股數
+    published_date: '2025-07-02'
+    publisher: 公開資訊觀測站，MoneyDJ轉載公告原文
+    quote_check: found
+    title: 盛群董事會決議114年私募普通股定價相關事宜
+    url: https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=bb61d21c-72ea-4bbf-b5ef-248c5597e577
+  tw.6202#e59:
+    locator: 頁89，私募有價證券辦理情形，柏鼎認購數量欄
+    published_date: '2026-03-31'
+    publisher: 盛群半導體
+    quote_check: found
+    title: 盛群半導體114年度年報
+    url: https://www.holtek.com.tw/webapi/85976/%E7%9B%9B%E7%BE%A42025%E5%B9%B4%E5%A0%B1_%E4%B8%AD.pdf
+  tw.6202#e60:
+    locator: 其他應敘明事項，私募股數、價格與收款
+    published_date: '2025-07-16'
+    publisher: 公開資訊觀測站，MoneyDJ轉載公告原文
+    quote_check: found
+    title: 盛群私募普通股已收足股款
+    url: https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=75108a61-988b-43ac-8d6c-18e8c4dee95f
+  tw.6202#e61:
+    locator: 頁26，附註六之七，2025年11月ForIC現金增資
+    published_date: '2026-02-09'
+    publisher: 盛群半導體
+    quote_check: found
+    title: 盛群半導體114年度合併財務報告
+    url: https://www.holtek.com/webapi/213417/%E7%9B%9B%E7%BE%A4114%E5%B9%B4%E5%BA%A6%E5%90%88%E4%BD%B5%E8%B2%A1%E5%A0%B1.pdf
+  tw.6202#e62:
+    locator: 頁32，轉投資事業相關資訊，MCU Holdings投資ForIC列
+    published_date: '2026-11-02'
+    publisher: 盛群半導體，FinancialFilings收錄
+    quote_check: unreachable
+    title: 盛群半導體115年第三季合併財務報告
+    url: https://financialfilings.com/filings/holtek-6202/interim-quarterly-report/2026/75329097/

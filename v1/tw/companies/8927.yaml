@@ -17,54 +17,98 @@ industry:
   l3: energy.oil_gas
   l3_name: 油品與燃氣
   l3_name_en: Oil & Gas
-primary_chain_position: midstream
-summary_short: 以加油站汽柴油零售為主，另經營不動產開發及綠能業務。
-summary_long: 北基以加油站汽柴油零售為主要業務，另銷售車用機油，並提供洗車及打蠟服務。2025年汽柴油營收占70.47%，營建業占16.64%，太陽能占8.78%，儲能占0.51%，其他占3.61%。集團透過子公司北基國際開發實業經營不動產開發，並透過三地能源布局太陽光電與AFC儲能服務。加油站亦設置電動車充電設備，延伸能源補給服務。2026年第一季合併財報列高雄汽車客運為母公司，三地能源與北基國際開發實業為子公司。
+primary_chain_position: downstream
+summary_short: 以加油站汽柴油零售為主要收入，另有土地開發、綠能及旅館業務。
+summary_long: 北基以加油站零售車用汽油與柴油為主，並提供洗車服務。依公司公布的事業口徑，2026年前三季油品、土地建設及綠色能源分別約占合併營收61.46%、29.38%及8.43%。2025年台灣中油與台塑石化分別占公司揭露的全年進貨淨額69.71%及6.78%。綠能業務由子公司三地能源及其旗下公司經營，包括太陽光電、儲能及綠電銷售，其中合豐能源將光電案場電力躉售給台電。北基也在加油站導入電動車快充，並透過子公司金獅湖大酒店經營旅館業務。
 segments:
 - evidence_ids:
-  - e1
+  - e02
+  - e03
   id: fuel
-  name: 汽柴油
-  period: '2025'
-  revenue_share_pct: 70.47
+  name: 油品事業
+  period: 2026年前三季
+  revenue_share_pct: 61.46
 - evidence_ids:
-  - e1
-  id: construction
-  name: 營建業
-  period: '2025'
-  revenue_share_pct: 16.64
+  - e02
+  - e08
+  id: property
+  name: 土地建設事業
+  period: 2026年前三季
+  revenue_share_pct: 29.38
 - evidence_ids:
-  - e1
-  id: solar
-  name: 太陽能
-  period: '2025'
-  revenue_share_pct: 8.78
+  - e02
+  - e09
+  id: green
+  name: 綠色能源事業
+  period: 2026年前三季
+  revenue_share_pct: 8.43
 - evidence_ids:
-  - e1
-  id: storage
-  name: 儲能
-  period: '2025'
-  revenue_share_pct: 0.51
-- evidence_ids:
-  - e1
-  id: other
-  name: 其他
-  period: '2025'
-  revenue_share_pct: 3.61
+  - e10
+  id: hotel
+  name: 餐旅服務
+  period: 2026年上半年
+  revenue_share_pct: null
 main_theme: theme.ev
 themes:
 - also: []
   stage: vehicle
   theme: theme.ev
   tier: downstream
+- also: []
+  stage: engineering
+  theme: theme.power_grid
+  tier: downstream
 relations:
-  parents:
-  - as_of: '2026-03-31'
+  customers:
+  - as_of: 2026-06
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 母公司
+    detail: 太陽光電躉售，售方為合豐能源
     details:
-    - 母公司
+    - 太陽光電躉售，售方為合豐能源
+    edge: e24b36f471fb4
+    evidence_level: primary
+    id: org.taipower
+    name: 台灣電力公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2024-06
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 太陽能綠電購售，售方為三地怪獸電力
+    details:
+    - 太陽能綠電購售，售方為三地怪獸電力
+    edge: edde86211eba8
+    evidence_level: primary
+    id: tw.2809
+    name: 京城商業銀行股份有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  parents:
+  - as_of: 2026-06
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 最終母公司
+    details:
+    - 最終母公司
+    edge: e0b614cb70d9e
+    evidence_level: primary
+    id: org.dong-zheng-investment
+    name: 東正投資顧問股份有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2026-06
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 直接母公司
+    details:
+    - 直接母公司
     edge: e270f98921bd1
     evidence_level: primary
     id: org.kaohsiung-bus
@@ -73,118 +117,591 @@ relations:
     share_basis: null
     share_pct: null
     weight: 1
+  partners:
+  - as_of: 2021-10
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 加油站電動車快充建置合作
+    details:
+    - 加油站電動車快充建置合作
+    edge: e00b40057efeb
+    evidence_level: primary
+    id: tw.2308
+    name: 台達電
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
   subsidiaries:
-  - as_of: '2026-03-31'
+  - as_of: 2026-06
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 旅館營運子公司
+    details:
+    - 旅館營運子公司
+    edge: e080dde5c2213
+    evidence_level: primary
+    id: org.golden-lion-lake-hotel
+    name: 金獅湖大酒店股份有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2026-06
     confidence: ai_cross_checked
     counterparty_shares: []
     detail: 不動產開發子公司
     details:
     - 不動產開發子公司
-    edge: ee352dd1632f6
+    edge: e4ed2b1699ca0
     evidence_level: primary
-    id: org.north-star-international-development
-    name: 北基國際開發實業(股)公司
+    id: org.north-star-development
+    name: 北基國際開發實業股份有限公司
     ranking_basis: unranked
     share_basis: null
     share_pct: null
     weight: 1
-  - as_of: '2026-03-31'
+  - as_of: 2026-06
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 投資及能源技術服務子公司
+    detail: 加油站營運子公司
     details:
-    - 投資及能源技術服務子公司
-    edge: e0ebfd563b381
+    - 加油站營運子公司
+    edge: e0f44aee5e7eb
     evidence_level: primary
-    id: org.santi-energy
-    name: 三地能源(股)公司
+    id: org.north-star-energy
+    name: 北極星能源股份有限公司
     ranking_basis: unranked
     share_basis: null
     share_pct: null
+    weight: 1
+  - as_of: 2026-06
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 不動產投資控股子公司
+    details:
+    - 不動產投資控股子公司
+    edge: e4c55b95246f3
+    evidence_level: primary
+    id: org.santi-international-property
+    name: 三地國際地產股份有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-10-16'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 綠能營運子公司
+    details:
+    - 綠能營運子公司
+    edge: e53fba14d19d7
+    evidence_level: primary
+    id: tw.6946
+    name: 三地能源股份有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  suppliers:
+  - as_of: 2025-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 加油站汽油與柴油供應
+    details:
+    - 加油站汽油與柴油供應
+    edge: ec7051a9e3995
+    evidence_level: primary
+    id: org.cpc
+    name: 台灣中油股份有限公司
+    ranking_basis: disclosed
+    share_basis: purchases
+    share_pct: 69.71
+    weight: 1
+  - as_of: 2025-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 加油站油品供應
+    details:
+    - 加油站油品供應
+    edge: eb1b4fa4d8394
+    evidence_level: primary
+    id: tw.6505
+    name: 台塑化
+    ranking_basis: disclosed
+    share_basis: purchases
+    share_pct: 6.78
     weight: 1
   transactions:
   - amount: 新台幣7.41億元
-    as_of: '2025-12-22'
+    as_of: 2026-03
     confidence: ai_cross_checked
     counterparty_shares: []
     detail: 購入高雄市鼓山區龍中段土地
     details:
     - 購入高雄市鼓山區龍中段土地
+    - 處分高雄鼓山龍中段土地持分
     edge: e22734afec557
     event_date: '2025-12-22'
     events:
     - amount: 新台幣7.41億元
       detail: 購入高雄市鼓山區龍中段土地
       event_date: '2025-12-22'
-    evidence_level: media
+    - amount: 新台幣741,016,947元
+      detail: 處分高雄鼓山龍中段土地持分
+      event_date: '2025-12-12'
+    evidence_level: primary
     id: tw.2540
     name: 愛山林
     ranking_basis: unranked
     role: seller
     share_basis: null
     share_pct: null
+    weight: 2
+  - amount: 新台幣1,354,743,659元（分割標的淨營業價值）
+    as_of: '2026-11-19'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 三地能源儲能事業分割與北基取得嘉佑股權案
+    details:
+    - 三地能源儲能事業分割與北基取得嘉佑股權案
+    edge: eaa5d1e72857e
+    event_date: '2025-07-18'
+    events:
+    - amount: 新台幣1,354,743,659元（分割標的淨營業價值）
+      detail: 三地能源儲能事業分割與北基取得嘉佑股權案
+      event_date: '2025-07-18'
+    evidence_level: primary
+    id: org.jia-you-energy
+    name: 嘉佑能源股份有限公司
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
     weight: 1
+  - amount: 新台幣527,888,000元
+    as_of: '2025-12-12'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 處分高雄三民澄東段土地及建物持分
+    details:
+    - 處分高雄三民澄東段土地及建物持分
+    edge: e0b569a4a4ae7
+    event_date: '2025-12-12'
+    events:
+    - amount: 新台幣527,888,000元
+      detail: 處分高雄三民澄東段土地及建物持分
+      event_date: '2025-12-12'
+    evidence_level: primary
+    id: org.jian-zhi-construction
+    name: 建誌營造股份有限公司
+    ranking_basis: unranked
+    role: seller
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: 日幣204,062,148元
+    as_of: '2024-07-15'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 三地地產處分日本熊本土地持分
+    details:
+    - 三地地產處分日本熊本土地持分
+    edge: e52cdec1be9ec
+    event_date: '2024-07-15'
+    events:
+    - amount: 日幣204,062,148元
+      detail: 三地地產處分日本熊本土地持分
+      event_date: '2024-07-15'
+    evidence_level: primary
+    id: org.sanjia-property-japan
+    name: 三嘉地產株式會社
+    ranking_basis: unranked
+    role: seller
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: 新台幣449,000,000元
+    as_of: '2026-05-08'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 增購北基國際開發實業48%股權
+    details:
+    - 增購北基國際開發實業48%股權
+    edge: ecfdef153dbf0
+    event_date: '2026-05-08'
+    events:
+    - amount: 新台幣449,000,000元
+      detail: 增購北基國際開發實業48%股權
+      event_date: '2026-05-08'
+    evidence_level: primary
+    id: org.tai-jia-development
+    name: 泰嘉開發建設股份有限公司
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: 工程新台幣684,762,600元及機電設備與系統新台幣628,526,125元，均未稅
+    as_of: '2026-01-09'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 三陸儲能購置案場工程與機電設備
+    details:
+    - 三陸儲能購置案場工程與機電設備
+    edge: e3d26a2a15fc9
+    event_date: '2026-01-09'
+    events:
+    - amount: 工程新台幣684,762,600元及機電設備與系統新台幣628,526,125元，均未稅
+      detail: 三陸儲能購置案場工程與機電設備
+      event_date: '2026-01-09'
+    evidence_level: primary
+    id: tw.1503
+    name: 士電
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: 新台幣565,367,300元
+    as_of: '2026-02-02'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 北基國際開發實業處分台南安平國安段土地
+    details:
+    - 北基國際開發實業處分台南安平國安段土地
+    edge: ec9aecf6db28d
+    event_date: '2026-02-02'
+    events:
+    - amount: 新台幣565,367,300元
+      detail: 北基國際開發實業處分台南安平國安段土地
+      event_date: '2026-02-02'
+    evidence_level: primary
+    id: tw.3512
+    name: 皇龍
+    ranking_basis: unranked
+    role: seller
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: 約新臺幣1,094,141,222元
+    as_of: 2026-09
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 購入桃園三民段六筆土地
+    details:
+    - 購入桃園三民段六筆土地
+    edge: e9978763e6d1e
+    event_date: '2026-03-19'
+    events:
+    - amount: 約新臺幣1,094,141,222元
+      detail: 購入桃園三民段六筆土地
+      event_date: '2026-03-19'
+    evidence_level: primary
+    id: tw.6186
+    name: 新潤
+    ranking_basis: unranked
+    role: seller
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: 新台幣300,000,000元
+    as_of: '2026-10-16'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 以債權抵繳認購三地能源私募普通股
+    details:
+    - 以債權抵繳認購三地能源私募普通股
+    edge: eaeb12085c1a8
+    event_date: '2026-09-03'
+    events:
+    - amount: 新台幣300,000,000元
+      detail: 以債權抵繳認購三地能源私募普通股
+      event_date: '2026-09-03'
+    evidence_level: primary
+    id: tw.6946
+    name: 三地能源股份有限公司
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+unresolved_mentions:
+- 運輸業客戶及一般消費者
+- 未具名的企業會員與團體客戶
+- 高雄鼓山龍中段土地2024年購置案的未具名非關係人
+- 高雄三民大港段與桃園三民段處分案的未具名自然人買方
 website: http://www.nspco.com.tw
 tax_id: '23218091'
 incorporated: '1988-12-16'
 listed: '2000-11-02'
-as_of: '2026-10-20'
+as_of: '2026-12-03'
 confidence: ai_cross_checked
 has_research: true
 evidence:
-  tw.8927#e1:
-    locator: 印刷第74頁，營業比重表
+  tw.8927#e02:
+    locator: 正文引述北基說明前三季事業營收占比
+    published_date: '2026-11-09'
+    publisher: 鉅亨網
+    quote_check: found
+    title: 北基前3季EPS 0.65元年增4.41倍 三大事業推進前10月營收創同期次高
+    url: https://news.cnyes.com/news/id/6654500?embed=1
+  tw.8927#e03:
+    locator: 第16頁，1.2 價值鏈概況
+    published_date: '2026-08-27'
+    publisher: 北基國際股份有限公司
+    quote_check: unreachable
+    title: 北基國際2025年永續報告書
+    url: https://financialfilings.com/filings/north-star-international-co-ltd/environmental-social-information/2026/73495147/
+  tw.8927#e04:
+    locator: 第78頁，主要產品用途
     published_date: '2026-05-14'
     publisher: 北基國際股份有限公司
     quote_check: found
-    title: 北基國際股份有限公司114年度年報
-    url: https://www.nspco.com.tw/wp-content/uploads/2026/06/-.pdf
-  tw.8927#e2:
-    locator: 本公司目前之商品、服務項目
+    title: 北基國際114年度年報
+    url: https://www.nspco.com.tw/wp-content/uploads/2026/06/-.pdf#page=82
+  tw.8927#e05:
+    locator: 第17頁，競爭利基及產品發展
+    published_date: '2026-08-27'
+    publisher: 北基國際股份有限公司
+    quote_check: unreachable
+    title: 北基國際2025年永續報告書
+    url: https://financialfilings.com/filings/north-star-international-co-ltd/environmental-social-information/2026/73495147/
+  tw.8927#e06:
+    locator: 第79頁，最近二年度主要供應商資料，114年度台灣中油列
+    published_date: '2026-05-14'
+    publisher: 北基國際股份有限公司
+    quote_check: found
+    title: 北基國際114年度年報
+    url: https://www.nspco.com.tw/wp-content/uploads/2026/06/-.pdf#page=83
+  tw.8927#e07:
+    locator: 第79頁，最近二年度主要供應商資料，114年度台塑石油列
+    published_date: '2026-05-14'
+    publisher: 北基國際股份有限公司
+    quote_check: found
+    title: 北基國際114年度年報
+    url: https://www.nspco.com.tw/wp-content/uploads/2026/06/-.pdf#page=83
+  tw.8927#e08:
+    locator: 附註四，列入合併財務報告之子公司，北基國際開發實業列
     published_date: null
     publisher: 北基國際股份有限公司
     quote_check: found
-    title: 主營事業或產品、服務介紹
-    url: https://www.nspco.com.tw/03introduction/
-  tw.8927#e3:
-    locator: 第23頁，轉投資亮點—三地能源
+    title: 北基國際及子公司115年第二季合併財務報告
+    url: https://www.nspco.com.tw/wp-content/uploads/2026/10/273658_115q2___imsv1-_imsv1.pdf#page=12
+  tw.8927#e09:
+    locator: 新聞稿首段
+    published_date: '2025-11-13'
+    publisher: 三地能源股份有限公司
+    quote_check: found
+    title: 三地能源雙展亮相 宣布儲能啟用與綠電轉供進程
+    url: https://www.santienergy.com/news/santi2025netzerotaiwan
+  tw.8927#e10:
+    locator: 附註四，列入合併財務報告之子公司，金獅湖大酒店列
+    published_date: null
+    publisher: 北基國際股份有限公司
+    quote_check: found
+    title: 北基國際及子公司115年第二季合併財務報告
+    url: https://www.nspco.com.tw/wp-content/uploads/2026/10/273658_115q2___imsv1-_imsv1.pdf#page=12
+  tw.8927#e11:
+    locator: 第11頁，各事業結構分布
     published_date: '2025-12-29'
     publisher: 北基國際股份有限公司
     quote_check: found
-    title: 北基國際2025年12月29日法人說明會簡報
-    url: https://www.nspco.com.tw/wp-content/uploads/2025/12/892712291229.pdf
-  tw.8927#e4:
+    title: 北基國際2025年12月29日法人說明會
+    url: https://www.nspco.com.tw/wp-content/uploads/2025/12/892712291229.pdf#page=11
+  tw.8927#e12:
     locator: 第7頁，汽車新能源補給站
     published_date: '2025-12-29'
     publisher: 北基國際股份有限公司
     quote_check: found
-    title: 北基國際2025年12月29日法人說明會簡報
-    url: https://www.nspco.com.tw/wp-content/uploads/2025/12/892712291229.pdf
-  tw.8927#e5:
-    locator: 印刷第10頁，附註四（二）列入合併財務報告之子公司
+    title: 北基國際2025年12月29日法人說明會
+    url: https://www.nspco.com.tw/wp-content/uploads/2025/12/892712291229.pdf#page=7
+  tw.8927#e13:
+    locator: 第11頁，各事業結構分布，綠色能源事業
+    published_date: '2025-12-29'
+    publisher: 北基國際股份有限公司
+    quote_check: found
+    title: 北基國際2025年12月29日法人說明會
+    url: https://www.nspco.com.tw/wp-content/uploads/2025/12/892712291229.pdf#page=11
+  tw.8927#e14:
+    locator: 儲能案場進度段
+    published_date: '2025-11-13'
+    publisher: 三地能源股份有限公司
+    quote_check: found
+    title: 三地能源雙展亮相 宣布儲能啟用與綠電轉供進程
+    url: https://www.santienergy.com/news/santi2025netzerotaiwan
+  tw.8927#e15:
+    locator: PDF第6頁，致股東報告書
+    published_date: null
+    publisher: 三地能源股份有限公司
+    quote_check: found
+    title: 三地能源113年度年報
+    url: https://www.santienergy.com/wp-content/uploads/2025/06/114%E5%B9%B4%E8%82%A1%E6%9D%B1%E5%B8%B8%E6%9C%83_4.%E8%82%A1%E6%9D%B1%E6%9C%83%E5%B9%B4%E5%A0%B1.pdf#page=6
+  tw.8927#e16:
+    locator: 原公告第4、9、13項，子公司關係及認購後持股
+    published_date: '2026-09-03'
+    publisher: 北基國際股份有限公司，MoneyDJ轉載公開資訊觀測站公告
+    quote_check: found
+    title: 北基董事會決議以債權作價方式認購三地能源私募案，上限3億元
+    url: https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=04030fb6-43ab-45c2-bd9b-70e68837c836
+  tw.8927#e17:
+    locator: 第6項，應募人及出資方式
+    published_date: '2026-10-02'
+    publisher: 三地能源股份有限公司，MoneyDJ轉載公開資訊觀測站公告
+    quote_check: found
+    title: 三地能源董事會決議以貨幣債權抵繳方式增資發行私募普通股
+    url: https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=ae9ca1aa-5e49-4a88-9df7-6848747feafb
+  tw.8927#e18:
+    locator: 第5項，收足股款及增資基準日
+    published_date: '2026-10-16'
+    publisher: 三地能源股份有限公司，Goodinfo轉載公開資訊觀測站公告
+    quote_check: unreachable
+    title: 三地能源公告私募普通股收足股款暨增資基準日
+    url: https://goodinfo.tw/tw/StockAnnounceDetail.asp?CLAIM_TIME=2026%2F10%2F16+15%3A09%3A03&STOCK_ID=6946&SUBJECT=%E5%85%AC%E5%91%8A%E6%9C%AC%E5%85%AC%E5%8F%B8%E7%A7%81%E5%8B%9F%E6%99%AE%E9%80%9A%E8%82%A1%E6%94%B6%E8%B6%B3%E8%82%A1%E6%AC%BE%E6%9A%A8%E5%A2%9E%E8%B3%87%E5%9F%BA%E6%BA%96%E6%97%A5
+  tw.8927#e19:
+    locator: PDF第43頁，附註十二，合豐能源光電案場
     published_date: null
     publisher: 北基國際股份有限公司
     quote_check: found
-    title: 北基國際及子公司115年第一季合併財務報告
-    url: https://www.nspco.com.tw/wp-content/uploads/2026/06/273658_115q1___imsv1-_imsv1.pdf
-  tw.8927#e6:
-    locator: 印刷第10頁，附註四（二）列入合併財務報告之子公司
+    title: 北基國際及子公司115年第二季合併財務報告
+    url: https://www.nspco.com.tw/wp-content/uploads/2026/10/273658_115q2___imsv1-_imsv1.pdf#page=43
+  tw.8927#e20:
+    locator: PDF第34頁，附註七，母公司與最終控制者
     published_date: null
     publisher: 北基國際股份有限公司
     quote_check: found
-    title: 北基國際及子公司115年第一季合併財務報告
-    url: https://www.nspco.com.tw/wp-content/uploads/2026/06/273658_115q1___imsv1-_imsv1.pdf
-  tw.8927#e7:
-    locator: 印刷第31頁，附註七（一）母公司與最終控制者
+    title: 北基國際及子公司115年第二季合併財務報告
+    url: https://www.nspco.com.tw/wp-content/uploads/2026/10/273658_115q2___imsv1-_imsv1.pdf#page=34
+  tw.8927#e21:
+    locator: PDF第34頁，附註七，關係人名稱及關係
     published_date: null
     publisher: 北基國際股份有限公司
     quote_check: found
-    title: 北基國際及子公司115年第一季合併財務報告
-    url: https://www.nspco.com.tw/wp-content/uploads/2026/06/273658_115q1___imsv1-_imsv1.pdf
-  tw.8927#e8:
-    locator: 印刷第75頁，產業上、中、下游關聯圖；加油站位於中游欄
-    published_date: '2026-05-14'
+    title: 北基國際及子公司115年第二季合併財務報告
+    url: https://www.nspco.com.tw/wp-content/uploads/2026/10/273658_115q2___imsv1-_imsv1.pdf#page=34
+  tw.8927#e22:
+    locator: 第1、5、6項，標的、預計售價及相對人
+    published_date: '2025-12-12'
+    publisher: 北基國際股份有限公司，MoneyDJ轉載公開資訊觀測站公告
+    quote_check: found
+    title: 北基董事會通過處分高雄市鼓山區龍中段不動產予愛山林
+    url: https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=1b889b56-b528-49e3-8781-5aa299916de0&c=MB00
+  tw.8927#e23:
+    locator: 第1、5、6項，澄東段土地及建物、預計金額及相對人
+    published_date: '2025-12-12'
+    publisher: 北基國際股份有限公司，鉅亨網轉載公開資訊觀測站公告
+    quote_check: found
+    title: 北基公告董事會通過處分不動產案
+    url: https://news.cnyes.com/news/print/6273547
+  tw.8927#e24:
+    locator: 第1、5、6項，交易標的、預計售價及相對人
+    published_date: '2025-12-12'
+    publisher: 北基國際股份有限公司，MoneyDJ轉載公開資訊觀測站公告
+    quote_check: found
+    title: 北基董事會通過處分高雄市三民區大港段不動產
+    url: https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=0962f79b-e210-4e00-be72-34d8d90888e7
+  tw.8927#e25:
+    locator: 第1、5、6項，國安段土地、預計售價及相對人
+    published_date: '2026-02-02'
+    publisher: 北基國際股份有限公司，鉅亨網轉載公開資訊觀測站公告
+    quote_check: found
+    title: 北基代子公司北基國際開發實業公告董事會通過處分不動產
+    url: https://news.cnyes.com/news/print/6329660
+  tw.8927#e26:
+    locator: 第5至7項及第14項，取得金額、股東相對人及交易後持股
+    published_date: '2026-05-08'
+    publisher: 北基國際股份有限公司，MoneyDJ轉載公開資訊觀測站公告
+    quote_check: found
+    title: 北基董事會通過取得北基國際開發實業股權
+    url: https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=71a43936-9522-47b0-a1b7-80b402911d36
+  tw.8927#e27:
+    locator: 附註四，列入合併財務報告之子公司，北極星能源列
+    published_date: null
     publisher: 北基國際股份有限公司
     quote_check: found
-    title: 北基國際股份有限公司114年度年報
-    url: https://www.nspco.com.tw/wp-content/uploads/2026/06/-.pdf
+    title: 北基國際及子公司115年第二季合併財務報告
+    url: https://www.nspco.com.tw/wp-content/uploads/2026/10/273658_115q2___imsv1-_imsv1.pdf#page=12
+  tw.8927#e28:
+    locator: 附註四，列入合併財務報告之子公司，三地國際地產與三地地產列
+    published_date: null
+    publisher: 北基國際股份有限公司
+    quote_check: found
+    title: 北基國際及子公司114年第三季合併財務報告
+    url: https://www.nspco.com.tw/wp-content/uploads/2025/11/273658_114Q3_%E5%90%88%E4%BD%B5_%E5%AE%8C%E7%A8%BF%E8%B2%A1%E5%A0%B1_IMSv1-%E9%9B%BB%E5%AD%90%E6%9B%B8_IMSv1.pdf#page=12
+  tw.8927#e29:
+    locator: 新聞稿標題及合作說明，57座為當時規劃
+    published_date: '2021-04-19'
+    publisher: 台達電子工業股份有限公司
+    quote_check: found
+    title: 台達電動車充電樁進駐北基國際全台57座加油站
+    url: https://www.deltaww.com/zh-TW/press/24081
+  tw.8927#e30:
+    locator: 致股東報告，基礎設施
+    published_date: null
+    publisher: 台達電子工業股份有限公司
+    quote_check: found
+    title: 台達電子2021年年報
+    url: https://filecenter.deltaww.com/IR/download/annual_report/ch/2021%20Annual%20Report_chi.pdf#page=7
+  tw.8927#e31:
+    locator: 新聞稿標題及首段
+    published_date: '2024-06-21'
+    publisher: 三地能源股份有限公司
+    quote_check: found
+    title: 三地怪獸電力與京城銀行簽署綠電合約
+    url: https://www.santienergy.com/news/%E4%B8%89%E5%9C%B0%E8%83%BD%E6%BA%90%E6%97%97%E4%B8%8B%E4%B8%89%E5%9C%B0%E6%80%AA%E7%8D%B8%E9%9B%BB%E5%8A%9B%E8%88%87%E4%BA%AC%E5%9F%8E%E9%8A%80%E8%A1%8C%E7%B0%BD%E7%BD%B2%E7%B6%A0%E9%9B%BB%E5%90%88
+  tw.8927#e32:
+    locator: 第6項，分割標的、對價及嘉佑能源股權
+    published_date: '2025-07-18'
+    publisher: 北基國際股份有限公司，MoneyDJ轉載公開資訊觀測站公告
+    quote_check: found
+    title: 北基公告召開重大訊息記者會新聞稿內容
+    url: https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=f6aeefd1-fc57-435b-acce-368bf051ae78&c=MB06
+  tw.8927#e33:
+    locator: 第4項，主要內容，擬延至2027年6月30日
+    published_date: '2026-11-19'
+    publisher: 三地能源股份有限公司，Goodinfo轉載公開資訊觀測站公告
+    quote_check: unreachable
+    title: 三地能源公告調整分割減資基準日等相關事宜
+    url: https://goodinfo.tw/tw/StockAnnounceDetail.asp?CLAIM_TIME=2026%2F11%2F19+18%3A46%3A36&STOCK_ID=6946&SUBJECT=%E5%85%AC%E5%91%8A%E6%9C%AC%E5%85%AC%E5%8F%B8%E8%AA%BF%E6%95%B4%E5%88%86%E5%89%B2%E6%B8%9B%E8%B3%87%E5%9F%BA%E6%BA%96%E6%97%A5%E7%AD%89%E7%9B%B8%E9%97%9C%E4%BA%8B%E5%AE%9C
+  tw.8927#e34:
+    locator: 正文引述北基說明3月認列項目
+    published_date: '2026-04-10'
+    publisher: 經濟日報
+    quote_check: found
+    title: 北基營收／土地處分收益入帳 3月、首季齊攻歷年同期新高
+    url: https://money.udn.com/money/amp/story/11074/9434380
+  tw.8927#e35:
+    locator: 第1至4項，第一次變更及相對人
+    published_date: '2024-07-16'
+    publisher: 北基國際股份有限公司，MoneyDJ轉載公開資訊觀測站公告
+    quote_check: found
+    title: 北基代三陸儲能公告變更儲能設備採購合約
+    url: https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=c4ba6479-f53f-48a1-913f-739141775328
+  tw.8927#e36:
+    locator: 第5、6項，第二次變更後合約價與相對人
+    published_date: '2026-01-09'
+    publisher: 三地能源股份有限公司，第一銀行市場新聞轉載公開資訊觀測站公告
+    quote_check: found
+    title: 三地能源代三陸儲能公告購置儲能設備案變更
+    url: https://wealth.firstbank.com.tw/investment-tips/trend-insight/news/news-detail?id=%7B72B574E2-5DD1-4A72-83D1-3648845982EE%7D
+  tw.8927#e37:
+    locator: 第1、3、4項，熊本土地持分、預售總價及相對人
+    published_date: '2024-07-15'
+    publisher: 北基國際股份有限公司，Goodinfo轉載公開資訊觀測站公告
+    quote_check: unreachable
+    title: 北基代三地地產株式會社公告不動產處分案
+    url: https://goodinfo.tw/tw/StockAnnounceDetail.asp?CLAIM_TIME=2024%2F07%2F15+17%3A11%3A41&STOCK_ID=8927&SUBJECT=%E4%BB%A3%E5%AD%90%E5%85%AC%E5%8F%B8%E4%B8%89%E5%9C%B0%E5%9C%B0%E7%94%A2%E6%A0%AA%E5%BC%8F%E6%9C%83%E7%A4%BE%28%E4%BB%A5%E4%B8%8B%E7%B0%A1%E7%A8%B1%E4%B8%89%E5%9C%B0%E6%9C%83%E7%A4%BE%29%E5%85%AC%E5%91%8A%E4%B8%8D%E5%8B%95%E7%94%A2%E8%99%95%E5%88%86%E6%A1%88
+  tw.8927#e38:
+    locator: 第1、3、4項，龍中段標的、預計取得價格及相對人
+    published_date: '2024-11-08'
+    publisher: 北基國際股份有限公司，鉅亨網轉載公開資訊觀測站公告
+    quote_check: found
+    title: 北基公告董事會通過預計購置不動產
+    url: https://news.cnyes.com/news/id/5772412
+  tw.8927#e39:
+    locator: 第1、5、6項，桃園三民段土地、預計交易金額及相對人
+    published_date: '2025-11-07'
+    publisher: 北基國際股份有限公司，MoneyDJ轉載公開資訊觀測站公告
+    quote_check: found
+    title: 北基公告董事會通過處分不動產案
+    url: https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=83b329ac-a128-4374-9ff4-7267630df0cf&c=MB06

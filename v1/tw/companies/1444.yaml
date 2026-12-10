@@ -28,49 +28,57 @@ chain_stage:
   stage: fiber
   stage_name: 纖維與紗
   tier: upstream
-primary_chain_position: upstream
-summary_short: 以聚酯與尼龍加工絲、環保機能纖維為主，並透過子公司經營織物及其他材料。
-summary_long: 力麗主要製造銷售聚酯與尼龍加工絲，2025年加工絲占營業淨額45.87%，為最大營收來源。同年長纖織物占16.42%、煤炭占15.01%、瓶用酯粒占11.45%，另有聚酯原絲及聚酯粒、尼龍薄膜等收入。環保產品包括Ecoya高牢度環保原液染色纖維及RePET環保再生聚酯纖維。子公司印尼力寳龍從事人造纖維織品的織造染整與加工製造，力麟科技生產尼龍薄膜，力傑能源經營煤炭零售及批發。
+primary_chain_position: midstream
+summary_short: 以聚酯加工絲為最大收入來源，另銷售長纖織物、聚酯原絲及聚酯粒。
+summary_long: 力麗以聚酯加工絲為主要收入來源，2025年占合併營收45.87%，長纖織物占16.42%，聚酯原絲及聚酯粒占4.66%。公司於2025年停止生產瓶用酯粒，細丹尼紗已於2026年量產，可用於運動服飾與輕量機能布料。力鵬同時為銷貨及進貨對象，2025年分別占合併銷貨淨額16%及紡織與其他部門進貨淨額14%。印尼子公司從事人造纖維織物的織造與染整，織布三廠已有部分設備於2026年第四季投產。
 segments:
 - evidence_ids:
-  - e1
-  id: seg_yarn
-  name: 加工絲
+  - e02
+  - e05
+  id: textured_yarn
+  name: 聚酯加工絲
   period: '2025'
   revenue_share_pct: 45.87
 - evidence_ids:
-  - e1
-  id: seg_bottle_chip
-  name: 瓶用酯粒
-  period: '2025'
-  revenue_share_pct: 11.45
-- evidence_ids:
-  - e1
-  id: seg_fabric
+  - e02
+  - e05
+  id: filament_fabric
   name: 長纖織物
   period: '2025'
   revenue_share_pct: 16.42
 - evidence_ids:
-  - e1
-  id: seg_coal
-  name: 煤炭
+  - e02
+  - e05
+  id: coal
+  name: 煤炭銷售
   period: '2025'
   revenue_share_pct: 15.01
 - evidence_ids:
-  - e1
-  id: seg_polyester
+  - e02
+  - e05
+  - e07
+  id: bottle_chips
+  name: 瓶用酯粒
+  period: '2025'
+  revenue_share_pct: 11.45
+- evidence_ids:
+  - e02
+  - e05
+  id: polyester_yarn_chips
   name: 聚酯原絲及聚酯粒
   period: '2025'
   revenue_share_pct: 4.66
 - evidence_ids:
-  - e1
-  id: seg_film
+  - e02
+  - e05
+  id: nylon_film
   name: 尼龍薄膜
   period: '2025'
   revenue_share_pct: 4.3
 - evidence_ids:
-  - e1
-  id: seg_other
+  - e02
+  - e05
+  id: other
   name: 其他
   period: '2025'
   revenue_share_pct: 2.29
@@ -81,13 +89,172 @@ themes:
   theme: theme.apple
   tier: upstream
 relations:
-  subsidiaries:
-  - as_of: '2026-06-30'
+  competitors:
+  - as_of: 2026-10
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 印尼織造染整子公司
+    detail: 臺灣聚酯加工絲市場
     details:
-    - 印尼織造染整子公司
+    - 臺灣聚酯加工絲市場
+    edge: ed4f6a6316936
+    evidence_level: primary
+    id: tw.1452
+    name: 宏益
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  customers:
+  - as_of: '2025-12-31'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 紡織產品銷貨
+    details:
+    - 紡織產品銷貨
+    - 織布用加工絲
+    edge: e5933d68238af
+    evidence_level: primary
+    id: tw.1447
+    name: 力鵬
+    ranking_basis: disclosed
+    share_basis: revenue
+    share_pct: 16
+    weight: 2
+  - as_of: 2025-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 供應下游織布廠的紡織產品
+    details:
+    - 供應下游織布廠的紡織產品
+    edge: e6eddd8c643f2
+    evidence_level: primary
+    id: tw.1434
+    name: 福懋
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2025-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 供應下游織布廠的紡織產品
+    details:
+    - 供應下游織布廠的紡織產品
+    edge: ef9dd7897c8ff
+    evidence_level: primary
+    id: tw.1474
+    name: 弘裕
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2020-09
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: Apple Watch編織錶帶用紗訂單
+    details:
+    - Apple Watch編織錶帶用紗訂單
+    edge: ed17093522c7e
+    evidence_level: media
+    id: us.AAPL
+    name: Apple
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  partners:
+  - as_of: 2026-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 共同整合紡織產品與LIBOLON品牌
+    details:
+    - 共同整合紡織產品與LIBOLON品牌
+    - LIBOLON品牌與紡織產品整合
+    edge: e430ad32688d0
+    evidence_level: primary
+    id: tw.1447
+    name: 力鵬
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 2
+  - as_of: 2016-09
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 一片式鞋面指定用紗
+    details:
+    - 一片式鞋面指定用紗
+    edge: ebee8f58037bf
+    evidence_level: media
+    id: eu.ADS
+    name: adidas AG
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2026-04
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: PET聚酯貼合膠材料開發
+    details:
+    - PET聚酯貼合膠材料開發
+    edge: e957c79167d12
+    evidence_level: primary
+    id: org.itri
+    name: 工業技術研究院
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2025-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 北投士林科技園區住宅聯合開發
+    details:
+    - 北投士林科技園區住宅聯合開發
+    edge: e675335dd6e2f
+    evidence_level: primary
+    id: org.li-ming-construction
+    name: 力銘建設股份有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2019-10
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: Nest Mini音箱網布紗線開發與打樣
+    details:
+    - Nest Mini音箱網布紗線開發與打樣
+    edge: e2ac64e8339e4
+    evidence_level: media
+    id: us.GOOGL
+    name: Alphabet
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2016-09
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 機能性衣料指定用紗
+    details:
+    - 機能性衣料指定用紗
+    edge: eb0fe4e63f90d
+    evidence_level: media
+    id: us.NKE
+    name: Nike
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  subsidiaries:
+  - as_of: 2026-11
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 印尼人造纖維織物與染整
+    details:
+    - 印尼人造纖維織物與染整
     edge: e14de3be14cde
     evidence_level: primary
     id: org.indonesia-libolon-fiber-system
@@ -96,40 +263,68 @@ relations:
     share_basis: null
     share_pct: null
     weight: 1
-  - as_of: '2026-06-30'
+  - as_of: 2026-09
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 煤炭零售及批發子公司
+    detail: 煤炭零售及批發
     details:
-    - 煤炭零售及批發子公司
-    edge: ef4abd77f78eb
+    - 煤炭零售及批發
+    edge: e235c08a9b902
     evidence_level: primary
-    id: org.li-jie-energy
+    id: org.lea-jie-energy
     name: 力傑能源股份有限公司
     ranking_basis: unranked
     share_basis: null
     share_pct: null
     weight: 1
-  - as_of: '2026-06-30'
+  - as_of: 2026-09
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 尼龍薄膜子公司
+    detail: 轉投資
     details:
-    - 尼龍薄膜子公司
-    edge: ec154436e23e8
+    - 轉投資
+    edge: ec133fb581cdf
     evidence_level: primary
-    id: org.li-ling-film
+    id: org.li-hao-investment
+    name: 力豪投資股份有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2026-09
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 尼龍薄膜製造
+    details:
+    - 尼龍薄膜製造
+    edge: e83822d53cbcc
+    evidence_level: primary
+    id: org.li-lin-technology
     name: 力麟科技股份有限公司
     ranking_basis: unranked
     share_basis: null
     share_pct: null
     weight: 1
-  - as_of: '2026-06-30'
+  - as_of: 2026-09
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 發電業子公司
+    detail: 轉投資
     details:
-    - 發電業子公司
+    - 轉投資
+    edge: e2b3114f09b48
+    evidence_level: primary
+    id: org.li-zan-investment
+    name: 力贊投資股份有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2026-09
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 發電業
+    details:
+    - 發電業
     edge: e3e26c60aed77
     evidence_level: primary
     id: org.libolon-energy
@@ -138,74 +333,620 @@ relations:
     share_basis: null
     share_pct: null
     weight: 1
+  - as_of: 2026-09
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 休閒運動用品批發及零售
+    details:
+    - 休閒運動用品批發及零售
+    edge: e98048405e7ac
+    evidence_level: primary
+    id: org.libolon-enterprise
+    name: 力寳龍企業股份有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  suppliers:
+  - as_of: 2025-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 國際貿易採購
+    details:
+    - 國際貿易採購
+    edge: e59c805f26a90
+    evidence_level: primary
+    id: org.century-commodities-solution
+    name: Century Commodities Solution Pte Ltd.
+    ranking_basis: disclosed
+    share_basis: purchases
+    share_pct: 16
+    weight: 1
+  - as_of: 2025-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 對苯二甲酸（PTA）
+    details:
+    - 對苯二甲酸（PTA）
+    edge: e4e9f01e5c3d8
+    evidence_level: primary
+    id: org.oriental-petrochemical-taiwan
+    name: 亞東石化股份有限公司
+    ranking_basis: disclosed
+    share_basis: purchases
+    share_pct: 14
+    weight: 1
+  - as_of: 2025-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 紡織及其他部門進貨
+    details:
+    - 紡織及其他部門進貨
+    edge: e0b98dfbf536e
+    evidence_level: primary
+    id: tw.1447
+    name: 力鵬
+    ranking_basis: disclosed
+    share_basis: purchases
+    share_pct: 14
+    weight: 1
+  - as_of: 2025-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 聚酯粒及聚酯原絲
+    details:
+    - 聚酯粒及聚酯原絲
+    edge: ed3d88b0d6b44
+    evidence_level: primary
+    id: tw.1413
+    name: 宏洲
+    ranking_basis: disclosed
+    share_basis: purchases
+    share_pct: 11
+    weight: 1
+  - as_of: 2025-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 聚酯原絲（POY）
+    details:
+    - 聚酯原絲（POY）
+    edge: eff136bce065e
+    evidence_level: primary
+    id: tw.1440
+    name: 南紡
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2024-12-31'
+    confidence: ai_cross_checked
+    counterparty_shares:
+    - as_of: '2024-12-31'
+      basis: revenue
+      of: tw.1457
+      pct: 26.29
+    detail: 宏洲纖維的聚酯原絲客戶
+    details:
+    - 宏洲纖維的聚酯原絲客戶
+    edge: e7bfa9378a709
+    evidence_level: primary
+    id: tw.1457
+    name: 宜進
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2025-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 乙二醇（EG）
+    details:
+    - 乙二醇（EG）
+    edge: e942245040a19
+    evidence_level: primary
+    id: tw.1710
+    name: 東聯
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2025-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 乙二醇、聚酯粒及聚酯原絲
+    details:
+    - 乙二醇、聚酯粒及聚酯原絲
+    edge: e780c99e60fe7
+    evidence_level: primary
+    id: tw.1718
+    name: 中纖
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  transactions:
+  - amount: 使用權資產帳面價值減少新台幣8,494,625元
+    as_of: '2026-09-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 出售楊梅屋頂光電案場及終止部分租約
+    details:
+    - 出售楊梅屋頂光電案場及終止部分租約
+    - 購入楊梅廠屋頂光電案場
+    - 增加力麗股票持有部位
+    edge: e4f165c5a7b1a
+    event_date: '2026-07-22'
+    events:
+    - amount: 使用權資產帳面價值減少新台幣8,494,625元
+      detail: 出售楊梅屋頂光電案場及終止部分租約
+      event_date: '2026-07-22'
+    - amount: 新臺幣3,459.1萬元
+      detail: 購入楊梅廠屋頂光電案場
+      event_date: '2026-07-22'
+    - amount: 新臺幣2,089.4萬元
+      detail: 增加力麗股票持有部位
+      event_date: null
+    evidence_level: primary
+    id: tw.1447
+    name: 力鵬
+    ranking_basis: unranked
+    role: seller
+    share_basis: null
+    share_pct: null
+    weight: 2
+  - amount: 新台幣294,389仟元
+    as_of: 2025-08
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 參與現金增資並取得控制權
+    details:
+    - 參與現金增資並取得控制權
+    - 再參與子公司現金增資
+    edge: e0eaae4f8e0b5
+    event_date: '2024-05-31'
+    events:
+    - amount: null
+      detail: 再參與子公司現金增資
+      event_date: '2025-08-31'
+    - amount: 新台幣294,389仟元
+      detail: 參與現金增資並取得控制權
+      event_date: '2024-05-31'
+    evidence_level: primary
+    id: org.li-lin-technology
+    name: 力麟科技股份有限公司
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: 新台幣63,672仟元
+    as_of: 2025-01
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 現金增資取得60%股權
+    details:
+    - 現金增資取得60%股權
+    edge: e0b738d3a6693
+    event_date: '2025-01-02'
+    events:
+    - amount: 新台幣63,672仟元
+      detail: 現金增資取得60%股權
+      event_date: '2025-01-02'
+    evidence_level: primary
+    id: org.libolon-energy
+    name: 力寳龍能源股份有限公司
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: 使用權資產新台幣14,277,107元
+    as_of: 2025-05
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 租入彰化芳苑及桃園楊梅屋頂使用權
+    details:
+    - 租入彰化芳苑及桃園楊梅屋頂使用權
+    - 子公司力寳龍能源取得芳苑屋頂使用權
+    edge: e20255dd127cb
+    event_date: '2025-05-13'
+    events:
+    - amount: 使用權資產新台幣14,277,107元
+      detail: 租入彰化芳苑及桃園楊梅屋頂使用權
+      event_date: '2025-05-13'
+    - amount: 使用權資產新台幣6,370,823元
+      detail: 子公司力寳龍能源取得芳苑屋頂使用權
+      event_date: '2025-05-13'
+    evidence_level: primary
+    id: tw.1447
+    name: 力鵬
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: null
+    as_of: 2026-11
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 印尼上膠塗布廠合資
+    details:
+    - 印尼上膠塗布廠合資
+    edge: ed00bd3bb82ad
+    event_date: '2026-11-27'
+    events:
+    - amount: null
+      detail: 印尼上膠塗布廠合資
+      event_date: '2026-11-27'
+    evidence_level: media
+    id: tw.9910
+    name: 豐泰
+    ranking_basis: unranked
+    role: party
+    share_basis: null
+    share_pct: null
+    weight: 1
+unresolved_mentions:
+- 供應Sony智慧音箱用紗的日本商社
+- Google智慧音箱用紗的直接下單法人
+- Nike及Adidas指定用紗的代工廠
+- 2025年報以NB簡稱揭露的鞋材下單方
+- 2025年報營建部門的供應商A，即臺北市大同區玉泉段交易的非關係人自然人
 website: https://www.lealeagroup.com.tw/
 tax_id: 07663290
 incorporated: '1979-01-15'
 listed: '1990-08-08'
-as_of: '2026-10-20'
+as_of: '2026-12-03'
 confidence: ai_cross_checked
 has_research: true
 evidence:
-  tw.1444#e1:
-    locator: 印刷頁53，肆、營運概況／所營業務之主要內容及其營業比重
+  tw.1444#e01:
+    locator: 1444 力麗所屬產業鏈
+    published_date: null
+    publisher: 證券櫃檯買賣中心
+    quote_check: found
+    title: 產業價值鏈資訊平台：力麗所屬產業鏈
+    url: https://ic.tpex.org.tw/company_chain.php?stk_code=1444
+  tw.1444#e02:
+    locator: 第53頁，所營業務之主要內容及其營業比重
     published_date: '2026-04-30'
     publisher: 力麗企業股份有限公司
     quote_check: found
-    title: 力麗企業股份有限公司114年度年報
-    url: https://www.lealeagroup.com.tw/upload/download_files/twl_download_26f18_hhigd2cfdx.pdf
-  tw.1444#e2:
-    locator: 力麗股東專區／公司簡介／主要產品
+    title: 力麗企業114年度年報
+    url: https://www.lealeagroup.com.tw/upload/download_files/twl_download_26f18_hhigd2cfdx.pdf#page=57
+  tw.1444#e03:
+    locator: 第36頁，附註二十二收入，產品別收入表
     published_date: null
     publisher: 力麗企業股份有限公司
     quote_check: found
-    title: 主要產品
-    url: https://www.lealeagroup.com.tw/project-detail/ll02/
-  tw.1444#e3:
-    locator: 功能性纖維產品清單
+    title: 力麗企業115年第三季合併財務報告
+    url: https://www.lealeagroup.com.tw/upload/download_files/twl_download_26k18_c2ex77vwj8.pdf#page=36
+  tw.1444#e04:
+    locator: 力麗企業股份有限公司
+    published_date: null
+    publisher: 力麗集團
+    quote_check: found
+    title: 力寳龍關係企業
+    url: https://www.lealeagroup.com.tw/libolon/
+  tw.1444#e05:
+    locator: 第54頁，附註二十一收入
     published_date: null
     publisher: 力麗企業股份有限公司
     quote_check: found
-    title: 主要產品
-    url: https://www.lealeagroup.com.tw/project-detail/ll02/
-  tw.1444#e4:
-    locator: 功能性纖維產品清單
+    title: 力麗企業114及113年度合併財務報告
+    url: https://www.lealeagroup.com.tw/upload/download_files/twl_download_26c30_pp8ttgpems.pdf#page=54
+  tw.1444#e06:
+    locator: 第54頁，產業上、中、下游之關聯性
+    published_date: '2026-04-30'
+    publisher: 力麗企業股份有限公司
+    quote_check: found
+    title: 力麗企業114年度年報
+    url: https://www.lealeagroup.com.tw/upload/download_files/twl_download_26f18_hhigd2cfdx.pdf#page=58
+  tw.1444#e07:
+    locator: 正文，瓶用聚酯停產段落
+    published_date: '2025-12-24'
+    publisher: 自由時報
+    quote_check: found
+    title: 力麗瓶用聚酯停損退場 擴建印尼廠聚焦成衣需求
+    url: https://ec.ltn.com.tw/article/breakingnews/5288622
+  tw.1444#e08:
+    locator: 正文第一段，公司說明細丹尼紗量產及用途
+    published_date: '2026-06-29'
+    publisher: MoneyDJ理財網
+    quote_check: found
+    title: 力麗積極調整產品結構 細丹尼紗成新成長動能
+    url: https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=e4338b42-62c2-45ed-a71c-bebb54bb600c&c=MB06
+  tw.1444#e09:
+    locator: 第25頁，綠色產品設計
     published_date: null
     publisher: 力麗企業股份有限公司
     quote_check: found
-    title: 主要產品
-    url: https://www.lealeagroup.com.tw/project-detail/ll02/
-  tw.1444#e5:
-    locator: PDF第23頁，附註十三、子公司／合併財務報告編製主體，印尼力寳龍列
+    title: 2022力麗企業永續報告書
+    url: https://www.lealeagroup.com.tw/upload/download_files/twl_download_23f30_qfygf8u284.pdf#page=26
+  tw.1444#e10:
+    locator: 第59頁，主要原料之供應狀況
+    published_date: '2026-04-30'
+    publisher: 力麗企業股份有限公司
+    quote_check: found
+    title: 力麗企業114年度年報
+    url: https://www.lealeagroup.com.tw/upload/download_files/twl_download_26f18_hhigd2cfdx.pdf#page=63
+  tw.1444#e11:
+    locator: 第59頁，主要原料之供應狀況，對苯二甲酸
+    published_date: '2026-04-30'
+    publisher: 力麗企業股份有限公司
+    quote_check: found
+    title: 力麗企業114年度年報
+    url: https://www.lealeagroup.com.tw/upload/download_files/twl_download_26f18_hhigd2cfdx.pdf#page=63
+  tw.1444#e12:
+    locator: 第59頁，主要原料之供應狀況，乙二醇
+    published_date: '2026-04-30'
+    publisher: 力麗企業股份有限公司
+    quote_check: found
+    title: 力麗企業114年度年報
+    url: https://www.lealeagroup.com.tw/upload/download_files/twl_download_26f18_hhigd2cfdx.pdf#page=63
+  tw.1444#e13:
+    locator: 第59頁，聚酯粒之採購狀況
+    published_date: '2026-04-30'
+    publisher: 力麗企業股份有限公司
+    quote_check: found
+    title: 力麗企業114年度年報
+    url: https://www.lealeagroup.com.tw/upload/download_files/twl_download_26f18_hhigd2cfdx.pdf#page=63
+  tw.1444#e14:
+    locator: 第59頁，紡織及其他部門進貨表，114年度欄第2至4列
+    published_date: '2026-04-30'
+    publisher: 力麗企業股份有限公司
+    quote_check: found
+    title: 力麗企業114年度年報
+    url: https://www.lealeagroup.com.tw/upload/download_files/twl_download_26f18_hhigd2cfdx.pdf#page=63
+  tw.1444#e15:
+    locator: 第54頁，產業上、中、下游之關聯性
+    published_date: '2026-04-30'
+    publisher: 力麗企業股份有限公司
+    quote_check: found
+    title: 力麗企業114年度年報
+    url: https://www.lealeagroup.com.tw/upload/download_files/twl_download_26f18_hhigd2cfdx.pdf#page=58
+  tw.1444#e16:
+    locator: 第59頁，紡織及其他部門進貨表，114年度第一列
+    published_date: '2026-04-30'
+    publisher: 力麗企業股份有限公司
+    quote_check: found
+    title: 力麗企業114年度年報
+    url: https://www.lealeagroup.com.tw/upload/download_files/twl_download_26f18_hhigd2cfdx.pdf#page=63
+  tw.1444#e17:
+    locator: 附註二十三，關係人名稱及其關係
     published_date: null
     publisher: 力麗企業股份有限公司
     quote_check: found
-    title: 力麗企業股份有限公司及其子公司115年第二季合併財務報告
-    url: https://www.lealeagroup.com.tw/upload/download_files/twl_download_26h13_drbgsm6hse.pdf
-  tw.1444#e6:
-    locator: PDF第23頁，附註十三、子公司／合併財務報告編製主體，力麟科技列
+    title: 力麗企業114及113年度個體財務報告
+    url: https://www.lealeagroup.com.tw/upload/download_files/twl_download_26c30_w2mp5t4v5k.pdf#page=62
+  tw.1444#e18:
+    locator: 第60頁，銷貨表，114年度第一列
+    published_date: '2026-04-30'
+    publisher: 力麗企業股份有限公司
+    quote_check: found
+    title: 力麗企業114年度年報
+    url: https://www.lealeagroup.com.tw/upload/download_files/twl_download_26f18_hhigd2cfdx.pdf#page=64
+  tw.1444#e19:
+    locator: 市場銷售與競爭，國內外競爭廠商，頁面標示更新日2026年10月6日
+    published_date: null
+    publisher: MoneyDJ理財網
+    quote_check: found
+    title: 宏益纖維工業股份有限公司
+    url: https://www.moneydj.com/kmdj/Wiki/WikiViewer.aspx?keyid=cd1d4078-a583-4954-bb6f-3b4d51fa9061
+  tw.1444#e20:
+    locator: 第53頁，計劃開發之新商品
+    published_date: '2026-04-30'
+    publisher: 力麗企業股份有限公司
+    quote_check: found
+    title: 力麗企業114年度年報
+    url: https://www.lealeagroup.com.tw/upload/download_files/twl_download_26f18_hhigd2cfdx.pdf#page=57
+  tw.1444#e21:
+    locator: 公司介紹，LIBOLON品牌
+    published_date: null
+    publisher: 力麗集團
+    quote_check: found
+    title: 力麗企業股份有限公司
+    url: https://www.lealeagroup.com.tw/libolon-detail/LEALEAENTERPRISECOLTD/
+  tw.1444#e22:
+    locator: 正文第一段，公司證實訂單
+    published_date: '2020-09-29'
+    publisher: 中央社，科技新報刊載
+    quote_check: found
+    title: 力麗獲蘋果訂單，打進編織錶帶供應鏈
+    url: https://technews.tw/2020/09/29/lealea-enter-apple-watch-belt-supply-chain/
+  tw.1444#e23:
+    locator: 正文，公司證實錶帶供應
+    published_date: '2020-09-16'
+    publisher: 鉅亨網
+    quote_check: found
+    title: 〈傳產搶進蘋概鏈〉力麗再奪蘋果大單 打進Apple Watch編織錶帶
+    url: https://news.cnyes.com/news/id/4525685
+  tw.1444#e24:
+    locator: 新增承諾使用潔淨能源的供應商名單
+    published_date: '2019-04-11'
+    publisher: Apple
+    quote_check: found
+    title: Apple tops clean energy goal with new supplier commitments
+    url: https://www.apple.com/bh/newsroom/2019/04/apple-tops-clean-energy-goal-with-new-supplier-commitments/
+  tw.1444#e25:
+    locator: 第23頁，附註十三子公司，印尼子公司列
     published_date: null
     publisher: 力麗企業股份有限公司
     quote_check: found
-    title: 力麗企業股份有限公司及其子公司115年第二季合併財務報告
-    url: https://www.lealeagroup.com.tw/upload/download_files/twl_download_26h13_drbgsm6hse.pdf
-  tw.1444#e7:
-    locator: PDF第23頁，附註十三、子公司／合併財務報告編製主體，力傑能源列
+    title: 力麗企業115年第三季合併財務報告
+    url: https://www.lealeagroup.com.tw/upload/download_files/twl_download_26k18_c2ex77vwj8.pdf#page=23
+  tw.1444#e26:
+    locator: 正文導言，HomePod用紗
+    published_date: '2019-11-18'
+    publisher: 商業周刊
+    quote_check: found
+    title: 用一塊布打進蘋果、Google！做成衣44年的老台廠，如何搶下智慧音箱大單
+    url: https://www.businessweekly.com.tw/business/blog/3000758
+  tw.1444#e27:
+    locator: 正文，Google合作開發段落
+    published_date: '2019-04-16'
+    publisher: 自由時報
+    quote_check: found
+    title: 智慧音箱供應鏈 力麗打入Google、Sony
+    url: https://ec.ltn.com.tw/article/paper/1281860
+  tw.1444#e28:
+    locator: 正文，Nest Mini產品用料
+    published_date: '2019-10-16'
+    publisher: 鉅亨網
+    quote_check: found
+    title: 〈谷歌發表新硬體〉力麗躋身智慧音箱供應鏈 穿戴裝置相關應用成新動能
+    url: https://news.cnyes.com/news/id/4396957
+  tw.1444#e29:
+    locator: 正文，Sony音箱用紗供貨方式
+    published_date: '2019-04-16'
+    publisher: 自由時報
+    quote_check: found
+    title: 智慧音箱供應鏈 力麗打入Google、Sony
+    url: https://ec.ltn.com.tw/article/paper/1281860
+  tw.1444#e30:
+    locator: 正文，品牌產品對接與指定用紗
+    published_date: '2016-09-15'
+    publisher: 自由時報
+    quote_check: found
+    title: 力麗發展新藍圖 拚新南向、機器人
+    url: https://ec.ltn.com.tw/article/breakingnews/1827157
+  tw.1444#e31:
+    locator: 正文末段，印尼織布三廠
+    published_date: '2026-11-27'
+    publisher: 經濟日報
+    quote_check: found
+    title: 力麗、力鵬營運可望增溫
+    url: https://money.udn.com/money/story/5710/9906579
+  tw.1444#e32:
+    locator: 第23頁，附註十三子公司，力麟及力寳龍能源列
     published_date: null
     publisher: 力麗企業股份有限公司
     quote_check: found
-    title: 力麗企業股份有限公司及其子公司115年第二季合併財務報告
-    url: https://www.lealeagroup.com.tw/upload/download_files/twl_download_26h13_drbgsm6hse.pdf
-  tw.1444#e8:
-    locator: PDF第23頁，附註十三、子公司／合併財務報告編製主體，力寳龍能源列
+    title: 力麗企業115年第三季合併財務報告
+    url: https://www.lealeagroup.com.tw/upload/download_files/twl_download_26k18_c2ex77vwj8.pdf#page=23
+  tw.1444#e33:
+    locator: 第64頁，附註二十七與非控制權益之權益交易
     published_date: null
     publisher: 力麗企業股份有限公司
     quote_check: found
-    title: 力麗企業股份有限公司及其子公司115年第二季合併財務報告
-    url: https://www.lealeagroup.com.tw/upload/download_files/twl_download_26h13_drbgsm6hse.pdf
-  tw.1444#e9:
-    locator: PDF第62頁，Operational Highlights，第6點
-    published_date: '2025-04-30'
-    publisher: 力鵬企業股份有限公司
+    title: 力麗企業114及113年度合併財務報告
+    url: https://www.lealeagroup.com.tw/upload/download_files/twl_download_26c30_pp8ttgpems.pdf#page=64
+  tw.1444#e34:
+    locator: 附註子公司，力寶龍能源投資說明
+    published_date: null
+    publisher: 力麗企業股份有限公司
+    quote_check: not_found
+    title: 力麗企業114年第一季合併財務報告
+    url: https://www.lealeagroup.com.tw/upload/download_files/twl_download_25e21_9vhrffp8t8.pdf#page=20
+  tw.1444#e35:
+    locator: 第23頁，附註十三子公司，力傑及力寳龍企業列
+    published_date: null
+    publisher: 力麗企業股份有限公司
     quote_check: found
-    title: Li Peng Enterprise Co., Ltd. 2024 Annual Report
-    url: https://www.lealeagroup.com.tw/upload/download_files/twl_download_25e23_hkc4mp2xwk.pdf
+    title: 力麗企業115年第三季合併財務報告
+    url: https://www.lealeagroup.com.tw/upload/download_files/twl_download_26k18_c2ex77vwj8.pdf#page=23
+  tw.1444#e36:
+    locator: 第23頁，附註十三子公司，力豪及力贊投資列
+    published_date: null
+    publisher: 力麗企業股份有限公司
+    quote_check: found
+    title: 力麗企業115年第三季合併財務報告
+    url: https://www.lealeagroup.com.tw/upload/download_files/twl_download_26k18_c2ex77vwj8.pdf#page=23
+  tw.1444#e37:
+    locator: 第61頁，附註二十五企業合併，力麟收購表
+    published_date: null
+    publisher: 力麗企業股份有限公司
+    quote_check: found
+    title: 力麗企業114及113年度合併財務報告
+    url: https://www.lealeagroup.com.tw/upload/download_files/twl_download_26c30_pp8ttgpems.pdf#page=61
+  tw.1444#e38:
+    locator: 附註二十三企業合併，說明力麟收購前持股
+    published_date: null
+    publisher: 力麗企業股份有限公司
+    quote_check: found
+    title: 力麗企業113及112年度合併財務報告
+    url: https://www.lealeagroup.com.tw/upload/download_files/twl_download_25d09_q3hksxqu3f.pdf#page=61
+  tw.1444#e39:
+    locator: 第68頁，最近年度轉投資政策
+    published_date: '2026-04-30'
+    publisher: 力麗企業股份有限公司
+    quote_check: found
+    title: 力麗企業114年度年報
+    url: https://www.lealeagroup.com.tw/upload/download_files/twl_download_26f18_hhigd2cfdx.pdf#page=72
+  tw.1444#e40:
+    locator: 附註取得子公司，力寳龍能源現金增資
+    published_date: null
+    publisher: 力麗企業股份有限公司
+    quote_check: found
+    title: 力麗企業114年第二季合併財務報告
+    url: https://www.lealeagroup.com.tw/upload/download_files/twl_download_25h14_aj84qrg4ed.pdf
+  tw.1444#e42:
+    locator: 附註二十三，關係人名稱及其關係，瑞曼迪斯力麗企業列
+    published_date: null
+    publisher: 力麗企業股份有限公司
+    quote_check: found
+    title: 力麗企業114及113年度個體財務報告
+    url: https://www.lealeagroup.com.tw/upload/download_files/twl_download_26c30_w2mp5t4v5k.pdf#page=62
+  tw.1444#e43:
+    locator: 明細表十，瑞曼迪斯力麗企業列，本期減少欄
+    published_date: null
+    publisher: 力麗企業股份有限公司
+    quote_check: found
+    title: 力麗企業114及113年度個體財務報告
+    url: https://www.lealeagroup.com.tw/upload/download_files/twl_download_26c30_w2mp5t4v5k.pdf#page=89
+  tw.1444#e44:
+    locator: 合併現金流量表，投資活動
+    published_date: null
+    publisher: 力麗企業股份有限公司
+    quote_check: found
+    title: 力麗企業114年第三季合併財務報告
+    url: https://www.lealeagroup.com.tw/upload/download_files/twl_download_25k19_f9efj8uy7p.pdf#page=10
+  tw.1444#e45:
+    locator: 重大訊息，第1至4項，交易標的與金額
+    published_date: '2024-12-20'
+    publisher: 公開資訊觀測站，MoneyDJ轉載
+    quote_check: found
+    title: 力麗取得台北市大同區不動產，計3.63億元
+    url: https://m.moneydj.com/f1a.aspx?a=5891ca03-a00d-406d-94ee-43e6c64ecc6b
+  tw.1444#e46:
+    locator: 第60頁，營建部門進貨增減變動說明
+    published_date: '2026-04-30'
+    publisher: 力麗企業股份有限公司
+    quote_check: found
+    title: 力麗企業114年度年報
+    url: https://www.lealeagroup.com.tw/upload/download_files/twl_download_26f18_hhigd2cfdx.pdf#page=64
+  tw.1444#e47:
+    locator: 重大訊息，第1至6項，合建分屋契約
+    published_date: '2025-12-24'
+    publisher: 公開資訊觀測站，MoneyDJ轉載
+    quote_check: found
+    title: 力麗簽訂新北市新店區土地合建契約，預計參與投入約9.69億元
+    url: https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=5a1dc1e4-705e-4773-ab52-326dfd5cc035
+  tw.1444#e48:
+    locator: 重大訊息，第3至4項，使用權金額及交易相對人
+    published_date: '2025-05-13'
+    publisher: 公開資訊觀測站，MoneyDJ轉載
+    quote_check: found
+    title: 力麗取得桃園市楊梅區等使用權資產，計約1428萬元
+    url: https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=5d1a234d-e3d0-485a-a15e-a2beb2d9fc51
+  tw.1444#e49:
+    locator: 重大訊息，第3至4項，子公司交易
+    published_date: '2025-05-13'
+    publisher: 公開資訊觀測站，MoneyDJ轉載
+    quote_check: found
+    title: 力麗子公司取得彰化縣芳苑鄉後寮村工業路33號建物屋頂等使用權資產，計約637萬元
+    url: https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=3ba87ed3-41bf-46a9-b32c-4c2eab700a03
+  tw.1444#e50:
+    locator: 重大訊息，第5項金額及第23項目的
+    published_date: '2026-07-22'
+    publisher: 公開資訊觀測站，Goodinfo轉載
+    quote_check: unreachable
+    title: 力麗處分使用權資產（提前終止部分租約）
+    url: https://goodinfo.tw/tw/StockAnnounceDetail.asp?CLAIM_TIME=2026%2F07%2F22+17%3A11%3A39&STOCK_ID=1444&SUBJECT=%E8%99%95%E5%88%86%E4%BD%BF%E7%94%A8%E6%AC%8A%E8%B3%87%E7%94%A2%28%E6%8F%90%E5%89%8D%E7%B5%82%E6%AD%A2%E9%83%A8%E5%88%86%E7%A7%9F%E7%B4%84%29
+  tw.1444#e51:
+    locator: 正文末段，印尼上膠塗布廠合資
+    published_date: '2026-11-27'
+    publisher: 經濟日報
+    quote_check: found
+    title: 力麗、力鵬營運可望增溫
+    url: https://money.udn.com/money/story/5710/9906579

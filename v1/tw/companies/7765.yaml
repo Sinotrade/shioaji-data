@@ -18,21 +18,27 @@ industry:
   l3_name: 資訊安全
   l3_name_en: Cybersecurity
 primary_chain_position: not_applicable
-summary_short: 提供上網資安、專業檢測與監控服務，並銷售資安軟硬體及自有產品。
-summary_long: 中華資安主要經營上網資安服務、資安專業服務與資安商品銷售，2025年前三季以資安專業服務營收最高。服務涵蓋資安檢測、SOC監控、MDR威脅偵測應變與事件鑑識。2026年上半年持續性營收占47%，一次性營收占53%。產品包括提供封包側錄與威脅偵測的SecuTex NP、端點安全與合規檢測的SecuTex ED、硬體式端對端加密通訊系統CypherCom，以及外部曝險管理服務HorusEyes。公司另提供無人機資安檢測服務。
+summary_short: 以資安監控、檢測與上網防護服務為主，並銷售自研及引進的資安軟硬體。
+summary_long: 中華資安2025年營收以資安專業服務為主，占55.00%，上網資安服務占28.31%，資安商品銷售占16.69%。專業服務涵蓋資安檢測、SOC監控、託管偵測與應變及數位鑑識。公司與母公司中華電信合作提供防駭守門員、DDoS防護及網站防火牆等上網資安服務。自研產品包括用於網路側錄的SecuTex NP、端點合規與偵測的SecuTex ED、加密通訊系統CypherCom，以及外部曝險管理服務HorusEyes。
 segments:
 - evidence_ids:
-  - e3
-  id: recurring
-  name: 持續性營收
-  period: 2026年上半年
-  revenue_share_pct: 47
+  - e_pro_revenue
+  id: professional
+  name: 資安專業服務
+  period: '2025'
+  revenue_share_pct: 55
 - evidence_ids:
-  - e4
-  id: non_recurring
-  name: 一次性營收
-  period: 2026年上半年
-  revenue_share_pct: 53
+  - e_internet_revenue
+  id: internet
+  name: 上網資安服務
+  period: '2025'
+  revenue_share_pct: 28.31
+- evidence_ids:
+  - e_goods_revenue
+  id: products
+  name: 資安商品銷售
+  period: '2025'
+  revenue_share_pct: 16.69
 main_theme: theme.drone
 themes:
 - also: []
@@ -40,14 +46,102 @@ themes:
   theme: theme.drone
   tier: downstream
 relations:
+  competitors:
+  - as_of: '2026-03-19'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 政府機關SOC資安監控委外服務
+    details:
+    - 政府機關SOC資安監控委外服務
+    - SOC委外監控服務
+    edge: e4bb9c0837c68
+    evidence_level: other
+    id: tw.6690
+    name: 安碁資訊
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 2
+  - as_of: '2026-03-19'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: SOC委外監控服務
+    details:
+    - SOC委外監控服務
+    edge: e98d5f7865ba2
+    evidence_level: other
+    id: org.information-security-service-digital-united
+    name: 數聯資安股份有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  customers:
+  - as_of: '2025-12-31'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 關係人銷貨及勞務
+    details:
+    - 關係人銷貨及勞務
+    edge: e0f7900f45346
+    evidence_level: primary
+    id: tw.2412
+    name: 中華電
+    ranking_basis: disclosed
+    share_basis: revenue
+    share_pct: 17.29
+    weight: 1
+  - as_of: '2026-09-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 集團內銷貨
+    details:
+    - 集團內銷貨
+    - 關係人銷貨
+    edge: e0045e668448f
+    evidence_level: primary
+    id: tw.6614
+    name: 資拓宏宇
+    ranking_basis: disclosed
+    share_basis: revenue
+    share_pct: 9
+    weight: 2
+  - as_of: '2023-12-06'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: SOC與SRM資安管理及維運
+    details:
+    - SOC與SRM資安管理及維運
+    edge: e035fe17625fd
+    evidence_level: primary
+    id: org.mega-international-commercial-bank
+    name: 兆豐國際商業銀行股份有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-04-20'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 115至117年資安監控服務
+    details:
+    - 115至117年資安監控服務
+    edge: e7758d3d4468b
+    evidence_level: primary
+    id: org.tw-highway-bureau
+    name: 交通部公路局
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
   parents:
-  - as_of: '2026-05-05'
+  - as_of: '2026-09-30'
     confidence: ai_cross_checked
     counterparty_shares: []
     detail: 資安子公司
     details:
     - 資安子公司
-    - 財報揭露之母公司
+    - 母公司
     edge: ebb86b9cf0fe7
     evidence_level: primary
     id: tw.2412
@@ -56,88 +150,666 @@ relations:
     share_basis: null
     share_pct: null
     weight: 2
+  partners:
+  - as_of: '2026-09-08'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 穩定幣暨虛擬資產安全聯盟
+    details:
+    - 穩定幣暨虛擬資產安全聯盟
+    - 虛擬資產安全與區塊鏈整合
+    edge: efef376c2e811
+    evidence_level: primary
+    id: tw.3555
+    name: 博士旺
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 2
+  - as_of: '2025-04-09'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: AI資安產品與專業服務合作
+    details:
+    - AI資安產品與專業服務合作
+    edge: efdba7c245687
+    evidence_level: primary
+    id: org.cycarrier-technology
+    name: 奧義智慧科技股份有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-09-08'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 虛擬資產安全與數位資產保管
+    details:
+    - 虛擬資產安全與數位資產保管
+    edge: e4232cd5a88d6
+    evidence_level: primary
+    id: org.cycatena
+    name: 凱特納科技
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2026-11
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: SecuTex臺灣代理通路
+    details:
+    - SecuTex臺灣代理通路
+    edge: e5660cea4082d
+    evidence_level: primary
+    id: org.unicomp-taiwan
+    name: 聯達資訊股份有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2026-11
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 電信上網資安服務合作
+    details:
+    - 電信上網資安服務合作
+    edge: eb6b6e1f57e12
+    evidence_level: primary
+    id: tw.2412
+    name: 中華電
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-09-08'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 虛擬資產安全與金融系統整合
+    details:
+    - 虛擬資產安全與金融系統整合
+    edge: e0f2e95ed07ed
+    evidence_level: primary
+    id: tw.6590
+    name: 普鴻
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-07-25'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: Secure SD-WAN及FortiGate整合
+    details:
+    - Secure SD-WAN及FortiGate整合
+    edge: e46d282d221b4
+    evidence_level: primary
+    id: us.FTNT
+    name: Fortinet
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-10-01'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: ANDs次世代防火牆整合
+    details:
+    - ANDs次世代防火牆整合
+    edge: efbde54d6f1b6
+    evidence_level: primary
+    id: us.PANW
+    name: Palo Alto
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2025-03-06'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: MSSP協議與WAAP網站及API防護
+    details:
+    - MSSP協議與WAAP網站及API防護
+    edge: e23ce25c0ceeb
+    evidence_level: primary
+    id: us.RDWR
+    name: Radware
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  suppliers:
+  - as_of: '2026-09-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 關係人進貨
+    details:
+    - 關係人進貨
+    edge: e5b93fdb64bf9
+    evidence_level: primary
+    id: org.chunghwa-system-integration
+    name: 中華系統整合股份有限公司
+    ranking_basis: disclosed
+    share_basis: purchases
+    share_pct: 13
+    weight: 1
+  - as_of: '2026-09-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 辦公室租賃服務
+    details:
+    - 辦公室租賃服務
+    edge: ec022c130499c
+    evidence_level: primary
+    id: tw.2412
+    name: 中華電
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  transactions:
+  - amount: 新臺幣2,000萬元（中華資安原始投資）
+    as_of: '2026-09-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 合資設立智慧聯網資安公司
+    details:
+    - 合資設立智慧聯網資安公司
+    edge: ebbf65f5fd575
+    event_date: null
+    events:
+    - amount: 新臺幣2,000萬元（中華資安原始投資）
+      detail: 合資設立智慧聯網資安公司
+      event_date: null
+    evidence_level: primary
+    id: org.pao-hwa-security
+    name: 保華資安股份有限公司
+    ranking_basis: unranked
+    role: party
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: 新臺幣5,000萬元
+    as_of: 2026-05
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 取得五年期無擔保普通公司債
+    details:
+    - 取得五年期無擔保普通公司債
+    edge: e74c14d594d0a
+    event_date: null
+    events:
+    - amount: 新臺幣5,000萬元
+      detail: 取得五年期無擔保普通公司債
+      event_date: null
+    evidence_level: primary
+    id: tw.2330
+    name: 台積電
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: 新臺幣2,500,255元（使用權資產）
+    as_of: '2026-07-29'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 高雄左營辦公室使用權資產
+    details:
+    - 高雄左營辦公室使用權資產
+    - 臺北及臺中三處辦公室使用權資產
+    - 杭州南路辦公室租約增修
+    edge: e210e3f3046de
+    event_date: '2025-05-05'
+    events:
+    - amount: null
+      detail: 杭州南路辦公室租約增修
+      event_date: '2026-07-29'
+    - amount: 新臺幣44,753,513元（三處使用權資產合計）
+      detail: 臺北及臺中三處辦公室使用權資產
+      event_date: '2025-12-17'
+    - amount: 新臺幣2,500,255元（使用權資產）
+      detail: 高雄左營辦公室使用權資產
+      event_date: '2025-05-05'
+    evidence_level: primary
+    id: tw.2412
+    name: 中華電
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: 新臺幣2,030萬元
+    as_of: 2025-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 取得十年期有擔保累積次順位公司債
+    details:
+    - 取得十年期有擔保累積次順位公司債
+    edge: e74c7b2121feb
+    event_date: null
+    events:
+    - amount: 新臺幣2,030萬元
+      detail: 取得十年期有擔保累積次順位公司債
+      event_date: null
+    evidence_level: primary
+    id: tw.2867
+    name: 三商美邦人壽保險股份有限公司
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: 新臺幣193萬7千元
+    as_of: 2025-11
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 購入丙種特別股
+    details:
+    - 購入丙種特別股
+    edge: ef50217a18c96
+    event_date: null
+    events:
+    - amount: 新臺幣193萬7千元
+      detail: 購入丙種特別股
+      event_date: null
+    evidence_level: primary
+    id: tw.2881
+    name: 富邦金
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: 新臺幣6,500萬元
+    as_of: '2025-04-09'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 取得奧義賽博科技普通股
+    details:
+    - 取得奧義賽博科技普通股
+    edge: ee07a6300a885
+    event_date: '2025-04-09'
+    events:
+    - amount: 新臺幣6,500萬元
+      detail: 取得奧義賽博科技普通股
+      event_date: '2025-04-09'
+    evidence_level: primary
+    id: tw.7823
+    name: 奧義賽博-KY創
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+unresolved_mentions:
+- 114年度年報主要進貨表中的A供應商
+- 114年度年報主要進貨表中的B供應商
+- 114年度財務報告應收帳款明細的客戶A及客戶B
+- 泰國金融業及電信業客戶
+- 與公司策略結盟的東南亞在地夥伴
 website: https://www.chtsecurity.com/
 tax_id: '55765649'
 incorporated: '2017-12-14'
 listed: '2025-09-08'
-as_of: '2026-10-18'
+as_of: '2026-11-26'
 confidence: ai_cross_checked
 has_research: true
 evidence:
-  tw.7765#e1:
-    locator: 第9頁，營運說明，單位億元；欄序為Q3 2025、9M 2025、9M 2024、成長率
-    published_date: '2025-11-05'
+  tw.7765#e_alliance:
+    locator: 首段，聯盟成立與成員
+    published_date: '2026-09-08'
+    publisher: 中央通訊社
+    quote_check: found
+    title: 穩定幣暨虛擬資產安全聯盟成立　4業者攜手升級數位信任
+    url: https://www.cna.com.tw/news/afe/202609080267.aspx
+  tw.7765#e_alliance_blockchain:
+    locator: 創始企業分工，博士旺
+    published_date: '2026-09-09'
     publisher: 中華資安國際股份有限公司
     quote_check: found
-    title: 2025年第三季法人說明會
-    url: https://www.chtsecurity.com/investor/download/false/158343be-5dde-4efc-a2cf-705f802b72cc
-  tw.7765#e10:
-    locator: 第10頁，附註一公司沿革
-    published_date: null
+    title: 「穩定幣暨虛擬資產安全聯盟」成立，建立完整數位金融整合平台
+    url: https://www.chtsecurity.com/news/8c80efb9-1027-4320-bf5e-dd0f26c28014
+  tw.7765#e_alliance_hsm:
+    locator: 創始企業分工，普鴻資訊
+    published_date: '2026-09-09'
     publisher: 中華資安國際股份有限公司
     quote_check: found
-    title: 民國113年及112年第二季財務報告暨會計師核閱報告
-    url: https://www.chtsecurity.com/investor/download/true/33b8f0a0-2b89-4397-ab15-59789d8bcbe1
-  tw.7765#e11:
-    locator: 服務概述，全方位資安檢測
-    published_date: null
+    title: 「穩定幣暨虛擬資產安全聯盟」成立，建立完整數位金融整合平台
+    url: https://www.chtsecurity.com/news/8c80efb9-1027-4320-bf5e-dd0f26c28014
+  tw.7765#e_alliance_vault:
+    locator: 創始企業分工，凱特納科技
+    published_date: '2026-09-09'
     publisher: 中華資安國際股份有限公司
     quote_check: found
-    title: 無人機檢測服務
-    url: https://www.chtsecurity.com/service/m116
-  tw.7765#e2:
-    locator: 第9頁，資安專業服務
-    published_date: '2025-11-05'
+    title: 「穩定幣暨虛擬資產安全聯盟」成立，建立完整數位金融整合平台
+    url: https://www.chtsecurity.com/news/8c80efb9-1027-4320-bf5e-dd0f26c28014
+  tw.7765#e_archway:
+    locator: 首段，新產品說明
+    published_date: '2026-07-17'
     publisher: 中華資安國際股份有限公司
     quote_check: found
-    title: 2025年第三季法人說明會
-    url: https://www.chtsecurity.com/investor/download/false/158343be-5dde-4efc-a2cf-705f802b72cc
-  tw.7765#e3:
-    locator: 內文第二段
-    published_date: '2026-08-07'
+    title: 中華資安營收獲利續創高 上半年EPS 6.16元，推AI Archway AI治理新產品
+    url: https://www.chtsecurity.com/news/1174e40e-f4ff-4b65-a463-12610ed82e8a
+  tw.7765#e_bonds:
+    locator: 第19頁，附註九，按攤銷後成本衡量之金融資產
+    published_date: '2026-11-06'
+    publisher: 中華電信股份有限公司
+    quote_check: found
+    title: 中華電信股份有限公司及其子公司115年第三季合併財務報告
+    url: https://www.cht.com.tw/home/cht/-/media/web/pdf/investors/shareholder-services/ir-calendar/20261104/3115q3ch.pdf?sc_lang=zh-tw
+  tw.7765#e_cht_customer_annual:
+    locator: 印刷頁83，最近二年度主要進銷貨客戶名單，114年度銷貨表
+    published_date: '2026-04-30'
     publisher: 中華資安國際股份有限公司
     quote_check: found
-    title: 中華資安上半年EPS 6.16元創同期新高， AI成為營收成長新動能
-    url: https://www.chtsecurity.com/news/6369ab0c-b20e-4a54-be53-4d9c3f4674a1
-  tw.7765#e4:
-    locator: 內文第二段
-    published_date: '2026-08-07'
+    title: 中華資安國際股份有限公司114年度年報
+    url: https://www.chtsecurity.com/investor/finance/download/true/db340d9f-c716-467c-afd2-3123d85f9e2e
+  tw.7765#e_cht_customer_audit:
+    locator: 第52頁，附表二，與關係人進銷貨交易
+    published_date: '2026-02-11'
+    publisher: 中華資安國際股份有限公司，FinancialFilings公開轉錄
+    quote_check: unreachable
+    title: 中華資安國際股份有限公司114年度財務報告暨會計師查核報告
+    url: https://financialfilings.com/filings/cht-security-7765/annual-report/2026/45771648/
+  tw.7765#e_cht_rental:
+    locator: 第38頁，關係人交易，第9項，租賃
+    published_date: '2026-10-23'
+    publisher: 中華資安國際股份有限公司
+    quote_check: not_found
+    title: 中華資安國際股份有限公司115年第三季財務報告暨會計師核閱報告
+    url: https://doc.twse.com.tw/server-java/t57sb01?co_id=7765&colorchg=1&filename=202603_7765_AI2.pdf&kind=A&step=9
+  tw.7765#e_chtsi_purchases:
+    locator: 第41頁，附表二，中華系統整合進貨列
+    published_date: '2026-10-23'
+    publisher: 中華資安國際股份有限公司
+    quote_check: not_found
+    title: 中華資安國際股份有限公司115年第三季財務報告暨會計師核閱報告
+    url: https://doc.twse.com.tw/server-java/t57sb01?co_id=7765&colorchg=1&filename=202603_7765_AI2.pdf&kind=A&step=9
+  tw.7765#e_cycarrier:
+    locator: 市場拓展合作段落
+    published_date: '2025-04-09'
+    publisher: 奧義智慧科技股份有限公司
+    quote_check: found
+    title: 中華資安與奧義智慧強強聯手打造台灣資安國家隊
+    url: https://www.cycraft.com/news/cht-security-20250409
+  tw.7765#e_cycraft_announcement:
+    locator: 首段，投資公告
+    published_date: '2025-04-09'
+    publisher: 奧義智慧科技股份有限公司
+    quote_check: found
+    title: 中華資安與奧義智慧強強聯手打造台灣資安國家隊
+    url: https://www.cycraft.com/news/cht-security-20250409
+  tw.7765#e_cycraft_fin:
+    locator: 第13頁，附註十一，透過其他綜合損益按公允價值衡量之金融資產
+    published_date: '2025-10-29'
     publisher: 中華資安國際股份有限公司
     quote_check: found
-    title: 中華資安上半年EPS 6.16元創同期新高， AI成為營收成長新動能
-    url: https://www.chtsecurity.com/news/6369ab0c-b20e-4a54-be53-4d9c3f4674a1
-  tw.7765#e5:
-    locator: 產品簡介
-    published_date: null
-    publisher: 中華資安國際股份有限公司
+    title: 中華資安國際股份有限公司114年第三季財務報告暨會計師核閱報告
+    url: https://www.chtsecurity.com/investor/download/true/d2458071-6837-4064-802d-1e868c58a930
+  tw.7765#e_cycraft_identity:
+    locator: 第1頁，公司基本資料前言
+    published_date: '2025-10-14'
+    publisher: 臺灣證券交易所
     quote_check: found
-    title: SecuTex 先進資安威脅防禦系統
-    url: https://www.chtsecurity.com/solution/ms101
-  tw.7765#e6:
-    locator: 解決方案
-    published_date: null
-    publisher: 中華資安國際股份有限公司
-    quote_check: found
-    title: SecuTex ED
-    url: https://www.chtsecurity.com/solution/ms107
-  tw.7765#e7:
-    locator: 產品特色與核心價值，合規基準檢測
-    published_date: null
-    publisher: 中華資安國際股份有限公司
-    quote_check: found
-    title: SecuTex ED
-    url: https://www.chtsecurity.com/solution/ms107
-  tw.7765#e8:
+    title: 奧義賽博科技創新板第一上市審議新聞稿
+    url: https://wwwc.twse.com.tw/staticFiles/news/news/tsecnews/8a8216d6993bf1510199e21a058d02b1.pdf
+  tw.7765#e_cyphercom:
     locator: 產品簡介
     published_date: null
     publisher: 中華資安國際股份有限公司
     quote_check: found
     title: CypherCom 端對端加密通訊系統
     url: https://www.chtsecurity.com/solution/ms302
-  tw.7765#e9:
+  tw.7765#e_drone_regulator:
+    locator: 公告事項第一項，檢測機構名單
+    published_date: '2025-01-09'
+    publisher: 數位發展部
+    quote_check: found
+    title: 公告遙控無人機資安檢測專業機構或法人及相關事項
+    url: https://moda.gov.tw/press/bulletin/15008
+  tw.7765#e_drone_service:
+    locator: 服務概述，全方位資安檢測
+    published_date: null
+    publisher: 中華資安國際股份有限公司
+    quote_check: found
+    title: 無人機檢測服務
+    url: https://www.chtsecurity.com/service/m116
+  tw.7765#e_ed:
+    locator: 自主研發資安產品，SecuTex ED
+    published_date: null
+    publisher: 中華資安國際股份有限公司
+    quote_check: found
+    title: 公司簡介
+    url: https://www.chtsecurity.com/overview
+  tw.7765#e_fortinet:
+    locator: 首段，合作範圍
+    published_date: '2022-06-01'
+    publisher: 中華資安國際股份有限公司
+    quote_check: found
+    title: 中華資安國際攜手Fortinet 提供零信任安全驅動網路服務
+    url: https://www.chtsecurity.com/news/7ff3106b-7049-4630-80a9-71477b1b6f43
+  tw.7765#e_fortinet_resale:
+    locator: 一、名單關聯說明
+    published_date: '2026-07-25'
+    publisher: 中華資安國際股份有限公司
+    quote_check: found
+    title: 中華資安國際針對近日 FortiBleed 情資報導之澄清與說明
+    url: https://www.chtsecurity.com/news/0a0d95f1-164c-46ca-9b27-03f8a4865e2c
+  tw.7765#e_fubon:
+    locator: 第26頁，附註十一，權益工具投資
+    published_date: '2026-02-11'
+    publisher: 中華資安國際股份有限公司，FinancialFilings公開轉錄
+    quote_check: unreachable
+    title: 中華資安國際股份有限公司114年度財務報告暨會計師查核報告
+    url: https://financialfilings.com/filings/cht-security-7765/annual-report/2026/45771648/
+  tw.7765#e_goods_revenue:
+    locator: 印刷頁62，肆、營運概況，營業比重
+    published_date: '2026-04-30'
+    publisher: 中華資安國際股份有限公司
+    quote_check: found
+    title: 中華資安國際股份有限公司114年度年報
+    url: https://www.chtsecurity.com/investor/finance/download/true/db340d9f-c716-467c-afd2-3123d85f9e2e
+  tw.7765#e_highway:
+    locator: 案號115041，採購標的至決標日期欄
+    published_date: null
+    publisher: 交通部公路局
+    quote_check: unreachable
+    title: 本局115年度採購案決標案件
+    url: https://ws.thb.gov.tw/Download.ashx?icon=.pdf&n=MTE15bm05bqm5o6h6LO85aWR57SEMTE1MDUucGRm&u=LzAwMS9VcGxvYWQvNDM2L3JlbGZpbGUvMTMyOTEvMjY2NTk2Lzg2NDZmMjRlLTVhODQtNGQxMy05OGQyLWVmZWRmZTBiZmVlNC5wZGY%3D
+  tw.7765#e_hinet:
+    locator: 服務項目，第1項
+    published_date: null
+    publisher: 中華資安國際股份有限公司
+    quote_check: found
+    title: 公司簡介
+    url: https://www.chtsecurity.com/overview
+  tw.7765#e_horuseyes:
     locator: 產品簡介
     published_date: null
     publisher: 中華資安國際股份有限公司
     quote_check: found
     title: 資安眼HorusEyes
     url: https://www.chtsecurity.com/solution/ms417
+  tw.7765#e_horuseyes_self:
+    locator: 海外布局段落
+    published_date: '2026-11-12'
+    publisher: 中華資安國際股份有限公司
+    quote_check: found
+    title: 中華資安10月營收1.91億元，年增32%，公開三大錦囊抗AI Agent攻擊
+    url: https://www.chtsecurity.com/news/6b416d12-9915-43e6-8e52-cedb60305e44
+  tw.7765#e_internet_revenue:
+    locator: 印刷頁62，肆、營運概況，營業比重
+    published_date: '2026-04-30'
+    publisher: 中華資安國際股份有限公司
+    quote_check: found
+    title: 中華資安國際股份有限公司114年度年報
+    url: https://www.chtsecurity.com/investor/finance/download/true/db340d9f-c716-467c-afd2-3123d85f9e2e
+  tw.7765#e_internet_services:
+    locator: 第7頁，營運說明，上網資安服務
+    published_date: '2026-01-23'
+    publisher: 中華資安國際股份有限公司
+    quote_check: found
+    title: 2025年第四季投資人說明會
+    url: https://www.chtsecurity.com/investor/finance/download/false/b8d56b87-38ee-437c-b4ec-6bcce37157bd
+  tw.7765#e_isi_sales:
+    locator: 第41頁，附表二，資拓宏宇銷貨列
+    published_date: '2026-10-23'
+    publisher: 中華資安國際股份有限公司
+    quote_check: not_found
+    title: 中華資安國際股份有限公司115年第三季財務報告暨會計師核閱報告
+    url: https://doc.twse.com.tw/server-java/t57sb01?co_id=7765&colorchg=1&filename=202603_7765_AI2.pdf&kind=A&step=9
+  tw.7765#e_lease_2025_first:
+    locator: 重大訊息第5項，標的1
+    published_date: '2025-12-17'
+    publisher: 中華資安國際股份有限公司，MoneyDJ轉載重大訊息
+    quote_check: found
+    title: 中華資安 本公司向關係人取得使用權資產
+    url: https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=d5158646-c550-4482-8570-8b83aa51ffe2
+  tw.7765#e_lease_2025_second:
+    locator: 重大訊息第5項，標的2
+    published_date: '2025-12-17'
+    publisher: 中華資安國際股份有限公司，MoneyDJ轉載重大訊息
+    quote_check: found
+    title: 中華資安 本公司向關係人取得使用權資產
+    url: https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=d5158646-c550-4482-8570-8b83aa51ffe2
+  tw.7765#e_lease_2025_third:
+    locator: 重大訊息第5項，標的3
+    published_date: '2025-12-17'
+    publisher: 中華資安國際股份有限公司，MoneyDJ轉載重大訊息
+    quote_check: found
+    title: 中華資安 本公司向關係人取得使用權資產
+    url: https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=d5158646-c550-4482-8570-8b83aa51ffe2
+  tw.7765#e_lease_amend:
+    locator: 重大訊息第2項，原公告內容
+    published_date: '2026-07-29'
+    publisher: 中華資安國際股份有限公司，MoneyDJ轉載重大訊息
+    quote_check: found
+    title: 中華資安 本公司向關係人取得使用權資產（租賃範圍調整）
+    url: https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=4876facf-919e-487e-a161-2f0a93f57de7
+  tw.7765#e_lease_amend_terms:
+    locator: 重大訊息第3項，變動緣由及內容
+    published_date: '2026-07-29'
+    publisher: 中華資安國際股份有限公司，MoneyDJ轉載重大訊息
+    quote_check: found
+    title: 中華資安 本公司向關係人取得使用權資產（租賃範圍調整）
+    url: https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=4876facf-919e-487e-a161-2f0a93f57de7
+  tw.7765#e_lease_kaohsiung:
+    locator: 重大訊息第1至4項及第8項
+    published_date: '2025-05-05'
+    publisher: 中華資安國際股份有限公司，MoneyDJ轉載重大訊息
+    quote_check: found
+    title: 中華資安向中華電取得高雄市左營區至聖路使用權資產，計約250萬元
+    url: https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=9a81aa8c-7117-4fe8-9cd8-827bbd6b7863
+  tw.7765#e_mega:
+    locator: 導言及協同維運案例
+    published_date: '2023-12-06'
+    publisher: 中華資安國際股份有限公司
+    quote_check: found
+    title: 兆豐銀行聯合中華資安國際建立SOC / SRM迅速因應資安事件，打造資安韌性健全金融服務網
+    url: https://www.chtsecurity.com/news/caccd2ba-daa8-4975-be7a-92d99528b7dc
+  tw.7765#e_np:
+    locator: 產品簡介
+    published_date: null
+    publisher: 中華資安國際股份有限公司
+    quote_check: found
+    title: SecuTex 先進資安威脅防禦系統
+    url: https://www.chtsecurity.com/solution/ms101
+  tw.7765#e_palo:
+    locator: 先進網路防禦系統段落
+    published_date: '2022-06-15'
+    publisher: 中華資安國際股份有限公司
+    quote_check: found
+    title: 中華資安國際、Palo Alto Networks 深化合作共同強化企業資安防護力
+    url: https://www.chtsecurity.com/news/a92a87aa-e86b-45c7-ad24-2dd7b881f107
+  tw.7765#e_palo_recent:
+    locator: 正文首句
+    published_date: '2026-10-01'
+    publisher: 中華資安國際股份有限公司
+    quote_check: found
+    title: 中華資安榮獲Palo Alto Networks 2026 Taiwan Rising Star獎項
+    url: https://www.chtsecurity.com/news/d00ae2c5-3e15-4e2e-b4ae-45ec6bd262f6
+  tw.7765#e_pao_hwa_holding:
+    locator: 附表五，被投資公司資訊，中華資安國際、保華資安列
+    published_date: '2026-11-06'
+    publisher: 中華電信股份有限公司
+    quote_check: found
+    title: 中華電信股份有限公司及其子公司115年第三季合併財務報告
+    url: https://www.cht.com.tw/home/cht/-/media/web/pdf/investors/shareholder-services/ir-calendar/20261104/3115q3ch.pdf?sc_lang=zh-tw
+  tw.7765#e_pao_hwa_origin:
+    locator: 公司簡介
+    published_date: null
+    publisher: 經濟部中小及新創企業署FINDIT
+    quote_check: found
+    title: 保華資安股份有限公司基本資料
+    url: https://findit.sme.gov.tw/tw/Startup/WWI5eWIwbldvR1R0V0h6TWRrVnZ6QT09/Basic
+  tw.7765#e_parent:
+    locator: 第13頁，合併基礎，子公司註5
+    published_date: '2026-11-06'
+    publisher: 中華電信股份有限公司
+    quote_check: found
+    title: 中華電信股份有限公司及其子公司115年第三季合併財務報告
+    url: https://www.cht.com.tw/home/cht/-/media/web/pdf/investors/shareholder-services/ir-calendar/20261104/3115q3ch.pdf?sc_lang=zh-tw
+  tw.7765#e_pro_revenue:
+    locator: 印刷頁62，肆、營運概況，營業比重
+    published_date: '2026-04-30'
+    publisher: 中華資安國際股份有限公司
+    quote_check: found
+    title: 中華資安國際股份有限公司114年度年報
+    url: https://www.chtsecurity.com/investor/finance/download/true/db340d9f-c716-467c-afd2-3123d85f9e2e
+  tw.7765#e_pro_services:
+    locator: 第7頁，營運說明，資安專業服務
+    published_date: '2026-01-23'
+    publisher: 中華資安國際股份有限公司
+    quote_check: found
+    title: 2025年第四季投資人說明會
+    url: https://www.chtsecurity.com/investor/finance/download/false/b8d56b87-38ee-437c-b4ec-6bcce37157bd
+  tw.7765#e_radware:
+    locator: 首段，託管服務合作協議
+    published_date: '2025-03-06'
+    publisher: 中華資安國際股份有限公司
+    quote_check: found
+    title: 中華資安國際攜手國際大廠Radware 強強聯手提供多合一網站防護服務 協助企業抵禦駭客攻擊
+    url: https://www.chtsecurity.com/news/9841db31-b698-4fa4-bcaf-0dad9050f471
+  tw.7765#e_resale:
+    locator: 營運說明，資安商品銷售
+    published_date: '2026-01-23'
+    publisher: 中華資安國際股份有限公司
+    quote_check: found
+    title: 2025年第四季投資人說明會
+    url: https://www.chtsecurity.com/investor/finance/download/false/b8d56b87-38ee-437c-b4ec-6bcce37157bd
+  tw.7765#e_self_developed:
+    locator: 海外推廣段落
+    published_date: '2026-02-09'
+    publisher: 中華資安國際股份有限公司
+    quote_check: found
+    title: 中華資安1月營收2.2億，年成長 43%，AI賦能海外秀實力
+    url: https://www.chtsecurity.com/news/cc0894e3-0e20-480b-a334-fa82776ac560
+  tw.7765#e_soc_award:
+    locator: 案號115-00244，投標與決標結果
+    published_date: '2026-03-19'
+    publisher: 標案智庫，依政府電子採購網決標公告
+    quote_check: found
+    title: 「115年至117年資訊安全監控中心(SOC)」委外服務採購案
+    url: https://tenders.insightarise.com/tender/3.31/115-00244
+  tw.7765#e_soc_bidders:
+    locator: 2026年3月19日，退輔會115-00244案，未得標廠商欄
+    published_date: null
+    publisher: 台灣標案網，依政府電子採購網決標公告
+    quote_check: found
+    title: 中華資安國際股份有限公司投標紀錄
+    url: https://bid.twincn.com/c.aspx?fd_sel=1&sn=568374
+  tw.7765#e_unicomp:
+    locator: 標題及代理產品說明
+    published_date: '2022-03-09'
+    publisher: 中華資安國際股份有限公司
+    quote_check: found
+    title: 聯達資訊正式成為中華資安國際「SecuTex」台灣地區代理商
+    url: https://www.chtsecurity.com/news/73151a0f-fbb6-4302-a6fd-9b51cfe03d3a
+  tw.7765#e_unicomp_catalog:
+    locator: 產品資訊，代理產品
+    published_date: null
+    publisher: 聯達資訊股份有限公司
+    quote_check: found
+    title: 聯達資訊股份有限公司
+    url: https://www.unicomp.com.tw/

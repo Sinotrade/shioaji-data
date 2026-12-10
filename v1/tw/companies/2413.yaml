@@ -11,50 +11,62 @@ industry:
   l1: tech
   l1_name: 科技
   l1_name_en: Technology
-  l2: tech.components
-  l2_name: 電子零組件
-  l2_name_en: Electronic Components
-  l3: comp.power
-  l3_name: 電源供應器與電源管理模組
-  l3_name_en: Power Supplies & Power Modules
-primary_chain_position: midstream
-summary_short: 製造電源供應器、資通產品與磁性元件，並提供客製化電子設計及生產服務。
-summary_long: 環科以電源供應器、資通產品與電磁元件為主要業務，並提供電子產品客製化設計及生產服務。2025年電源供應器占營收46.56%，資通產品占42.71%，電磁零件占9.95%，其他占0.78%。電源產品包含DC/DC轉換器、開放式電源與電源轉接器，磁性元件涵蓋變壓器及電感；另有毫米波雷達與電動車、電池用充電器。公司文件揭露電感應用於AI伺服器，並列有無人機與低軌衛星電源應用。
+  l2: tech.hardware
+  l2_name: 電腦與硬體
+  l2_name_en: Computers & Hardware
+  l3: hw.ems
+  l3_name: 電子製造服務（EMS）
+  l3_name_en: Electronics Manufacturing Services
+chain: chain.pcb
+chain_stage:
+  agreement: both
+  also: []
+  reason: 最大營收來源為資通事業，涵蓋海事電子代工、車用雷達與電路板組裝，屬組裝與終端。
+  stage: assembly
+  stage_name: 組裝與終端
+  tier: downstream
+primary_chain_position: downstream
+summary_short: 以海事電子代工、車用毫米波雷達、電源供應器與磁性元件取得營收。
+summary_long: 環科以資通產品、電源供應器與電磁零件為主要業務。2025年全年電源供應器占合併營收46.56%，資通產品占42.71%，電磁零件占9.95%。2026年9月公司發言人表示，包含海事電子代工與車用雷達的資通事業已成為最大營收來源，約占四成。環科透過系統整合商供應毫米波感測器，應用於現代起亞車款的哨兵系統。電源產品包括已出貨的800G網通設備用電源，以及採用英飛凌氮化鎵功率電晶體的乙太網路供電轉接器。
 segments:
 - evidence_ids:
-  - e6
-  id: power
-  name: 電源供應器
-  period: '2025'
-  revenue_share_pct: 46.56
-- evidence_ids:
-  - e7
+  - e03
+  - e04
   id: icp
   name: 資通產品
   period: '2025'
   revenue_share_pct: 42.71
 - evidence_ids:
-  - e8
-  id: magnetic
+  - e03
+  - e04
+  id: power
+  name: 電源供應器
+  period: '2025'
+  revenue_share_pct: 46.56
+- evidence_ids:
+  - e03
+  - e04
+  id: magnetics
   name: 電磁零件
   period: '2025'
   revenue_share_pct: 9.95
 - evidence_ids:
-  - e9
+  - e03
+  - e04
   id: other
-  name: 其他
+  name: 其他項目
   period: '2025'
   revenue_share_pct: 0.78
-main_theme: theme.ev
+main_theme: theme.ai_server
 themes:
-- also: []
-  stage: vehicle
-  theme: theme.ev
-  tier: downstream
 - also: []
   stage: components
   theme: theme.ai_server
   tier: midstream
+- also: []
+  stage: components
+  theme: theme.5g
+  tier: upstream
 - also: []
   stage: components
   theme: theme.drone
@@ -67,14 +79,133 @@ themes:
   stage: components
   theme: theme.leo_satellite
   tier: upstream
+- also: []
+  stage: application
+  theme: theme.gan
+  tier: downstream
 relations:
-  subsidiaries:
-  - as_of: '2025-09-30'
+  competitors:
+  - as_of: 2026-10
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 透過UMEC Investment持有的間接子公司
+    detail: 網通設備電源供應器
     details:
-    - 透過UMEC Investment持有的間接子公司
+    - 網通設備電源供應器
+    edge: ebf28b3372171
+    evidence_level: primary
+    id: tw.2301
+    name: 光寶科
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2026-10
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 網通設備電源供應器
+    details:
+    - 網通設備電源供應器
+    edge: e7a194f1de7e4
+    evidence_level: primary
+    id: tw.2308
+    name: 台達電
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  customers:
+  - as_of: '2025-12-31'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 集團內部銷貨
+    details:
+    - 集團內部銷貨
+    edge: e59c5b0186328
+    evidence_level: primary
+    id: org.umec-jialong-shenzhen
+    name: 嘉隆科技(深圳)有限公司
+    ranking_basis: disclosed
+    share_basis: revenue
+    share_pct: 13.24
+    weight: 1
+  - as_of: 2024-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 2024年度關係人商品供應
+    details:
+    - 2024年度關係人商品供應
+    edge: e4de7cc8de539
+    evidence_level: primary
+    id: tw.7717
+    name: 萊德光電-KY
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  partners:
+  - as_of: '2025-12-18'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 低軌衛星電源與濾波模組共同開發
+    details:
+    - 低軌衛星電源與濾波模組共同開發
+    edge: ec9c710e56f05
+    evidence_level: primary
+    id: org.tasa
+    name: 國家太空中心
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  subsidiaries:
+  - as_of: '2025-12-31'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 電子零組件製造子公司
+    details:
+    - 電子零組件製造子公司
+    edge: e6f3c7cd5de2f
+    evidence_level: primary
+    id: org.hualei-technology
+    name: 華雷科技股份有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2025-12-31'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 臺灣投資子公司
+    details:
+    - 臺灣投資子公司
+    edge: ede9c77d4f130
+    evidence_level: primary
+    id: org.tien-lung-investment
+    name: 天隆投資股份有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2025-12-31'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 龍岩製造子公司
+    details:
+    - 龍岩製造子公司
+    edge: ef8a7377f97e1
+    evidence_level: primary
+    id: org.umec-fulong-longyan
+    name: 福隆電子(龍岩)有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2025-12-31'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 間接投資控股子公司
+    details:
+    - 間接投資控股子公司
     edge: e926e5502c4c9
     evidence_level: primary
     id: org.umec-global-development
@@ -83,26 +214,40 @@ relations:
     share_basis: null
     share_pct: null
     weight: 1
-  - as_of: '2025-09-30'
+  - as_of: '2025-12-31'
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 直接子公司
+    detail: 香港子公司停業及清算
     details:
-    - 直接子公司
-    edge: ead721c11d671
+    - 香港子公司停業及清算
+    edge: ef74978a887e0
     evidence_level: primary
-    id: org.umec-investment
-    name: UMEC Investment Co.,Ltd.
+    id: org.umec-hk
+    name: UMEC (H.K.) Company Ltd.
     ranking_basis: unranked
     share_basis: null
     share_pct: null
     weight: 1
-  - as_of: '2025-09-30'
+  - as_of: '2025-12-31'
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 透過Global持有的間接子公司
+    detail: 英屬維京群島投資控股子公司
     details:
-    - 透過Global持有的間接子公司
+    - 英屬維京群島投資控股子公司
+    edge: e8f3a5df82703
+    evidence_level: primary
+    id: org.umec-investment-bvi
+    name: UMEC Investment Co., Ltd.
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2025-12-31'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 深圳製造子公司
+    details:
+    - 深圳製造子公司
     edge: e5f81ce728be5
     evidence_level: primary
     id: org.umec-jialong-shenzhen
@@ -111,12 +256,26 @@ relations:
     share_basis: null
     share_pct: null
     weight: 1
-  - as_of: '2025-09-30'
+  - as_of: '2025-12-31'
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 直接子公司
+    detail: 梅州子公司停產及清算決議
     details:
-    - 直接子公司
+    - 梅州子公司停產及清算決議
+    edge: e6d5c23d8ff96
+    evidence_level: primary
+    id: org.umec-renlong-meizhou
+    name: 仁隆電子(梅州)有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2025-12-31'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 越南製造子公司
+    details:
+    - 越南製造子公司
     edge: ec6996d242294
     evidence_level: primary
     id: org.umec-vietnam
@@ -125,116 +284,404 @@ relations:
     share_basis: null
     share_pct: null
     weight: 1
+  suppliers:
+  - as_of: '2025-12-31'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 集團內部進貨
+    details:
+    - 集團內部進貨
+    edge: edada6d02aeb2
+    evidence_level: primary
+    id: org.umec-jialong-shenzhen
+    name: 嘉隆科技(深圳)有限公司
+    ranking_basis: disclosed
+    share_basis: purchases
+    share_pct: 54.21
+    weight: 1
+  - as_of: '2025-09-23'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: CoolGaN 功率電晶體
+    details:
+    - CoolGaN 功率電晶體
+    edge: eabee76556176
+    evidence_level: primary
+    id: eu.IFX
+    name: Infineon Technologies AG
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2025-12-31'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 集團內部委託加工
+    details:
+    - 集團內部委託加工
+    edge: ecd0c3e5327cf
+    evidence_level: primary
+    id: org.umec-vietnam
+    name: 環隆科技(越南)責任有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  transactions:
+  - amount: null
+    as_of: '2025-12-31'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 華雷科技現金增資
+    details:
+    - 華雷科技現金增資
+    edge: e1b91110e2c0f
+    event_date: '2025-06-26'
+    events:
+    - amount: null
+      detail: 華雷科技現金增資
+      event_date: '2025-06-26'
+    evidence_level: primary
+    id: org.hualei-technology
+    name: 華雷科技股份有限公司
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: 新台幣1,000萬元
+    as_of: '2024-12-31'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 參與毫米波科技現金增資
+    details:
+    - 參與毫米波科技現金增資
+    edge: e6d6c98f4e253
+    event_date: '2024-03-22'
+    events:
+    - amount: 新台幣1,000萬元
+      detail: 參與毫米波科技現金增資
+      event_date: '2024-03-22'
+    evidence_level: primary
+    id: org.millilab
+    name: 毫米波科技股份有限公司
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: 越南盾184,023,201,485元
+    as_of: 2024-03
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 取得環隆越南74.27%股權
+    details:
+    - 取得環隆越南74.27%股權
+    edge: e99e7ae8cc6c1
+    event_date: '2023-12-07'
+    events:
+    - amount: 越南盾184,023,201,485元
+      detail: 取得環隆越南74.27%股權
+      event_date: '2023-12-07'
+    evidence_level: primary
+    id: org.umec-global-development
+    name: Global Development Company Ltd.
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+unresolved_mentions:
+- 現代起亞哨兵系統供應鏈中的系統整合商
+- 2025年合併財報重要客戶資訊所列的甲客戶
+- 2024年個體財報應付帳款明細所列的甲公司
+- 採用環科盲點偵測產品的印尼車廠
+- 向環科驗證輔助電源的網通客戶
 website: http://www.umec.com.tw
 tax_id: '52878846'
 incorporated: '1984-02-18'
 listed: '2000-09-11'
-as_of: '2026-10-20'
+as_of: '2026-12-03'
 confidence: ai_cross_checked
 has_research: true
 evidence:
-  tw.2413#e1:
-    locator: UMEC current major products are
+  tw.2413#e01:
+    locator: 第3段，公司發言人說明營收結構
+    published_date: '2026-09-17'
+    publisher: 工商時報，工研院產業科技國際策略發展所轉載
+    quote_check: found
+    title: 攻高功率電源 環科H2熱轉
+    url: https://ieknet.iek.org.tw/ieknews/news_open.aspx?nsl_id=6929aa3649724bc4b41bfd3061ccd331
+  tw.2413#e02:
+    locator: 第48頁，主要產品說明，資通產品
+    published_date: null
+    publisher: 環隆科技股份有限公司
+    quote_check: unreachable
+    title: 2023年環隆科技公司ESG永續發展報告書
+    url: https://www.umec.com.tw/file/CorporateSocialResponsibility/2023%E7%92%B0%E9%86%86%E7%A7%91%E6%8A%80%E5%85%AC%E5%8F%B8ESG%E6%B0%B8%E7%BA%8C%E5%85%BC%E5%B1%95%E5%A0%B1%E5%91%8A.pdf#page=48
+  tw.2413#e03:
+    locator: 營收分布－產品組合－114年度，轉錄年報表格，金額單位為新台幣千元
+    published_date: null
+    publisher: 樹懶生活
+    quote_check: found
+    title: 環科（2413）年報查詢
+    url: https://treelazy.com/stock/2413
+  tw.2413#e04:
+    locator: 第74頁，114年度部門資訊，依序為電子零組件、資通、光通訊、其他、調節及銷除與合計
+    published_date: '2026-03-05'
+    publisher: 環隆科技股份有限公司
+    quote_check: found
+    title: 一一四年度及一一三年度合併財務報告暨會計師查核報告
+    url: https://www.umec.com.tw/file/FINANCE_BIZREPORT/2025_umecQ4.pdf#page=74
+  tw.2413#e05:
+    locator: 網通電源與共用備援電源段落
+    published_date: '2026-10-06'
+    publisher: MoneyDJ理財網
+    quote_check: found
+    title: 環科電源/雷達訂單看至2027年底，續接車用網通
+    url: https://www.moneydj.com/KMDJ/news/newsviewer.aspx?a=a005c528-b8fc-4236-8556-8b101280fb98
+  tw.2413#e06:
+    locator: 磁性元件產品分類
     published_date: null
     publisher: 環隆科技股份有限公司
     quote_check: found
-    title: 公司介紹
-    url: https://www.umec.com.tw/Company
+    title: MagneticComponents
+    url: https://www.umec.com.tw/MagneticComponents/MagneticIndex?guid=5c555f48-8849-f20b-907d-bc7f6b3a16e2
+  tw.2413#e07:
+    locator: 第11頁，哨兵系統毫米波傳感器
+    published_date: '2025-12-17'
+    publisher: 環隆科技股份有限公司，nStock 鏡像
+    quote_check: unreachable
+    title: 環隆科技法人說明會
+    url: https://nstock.tw/api/v2/stock-financial-report/report?type=0&url=https%3A%2F%2Fmopsov.twse.com.tw%2Fnas%2FSTR%2F241320251216M001.pdf#page=11
+  tw.2413#e08:
+    locator: 股東會報導，車用產品段
+    published_date: '2026-06-16'
+    publisher: 時報資訊，富聯網轉載
+    quote_check: found
+    title: 《電零組》環科配息0.5元 下半年維持成長 有望勝上半年
+    url: https://ww2.money-link.com.tw/RealtimeNews/NewsContent.aspx?pu=News_0002_5&sn=6209302001
+  tw.2413#e09:
+    locator: 車用毫米波雷達出貨段落
+    published_date: '2026-09-17'
+    publisher: 工商時報，工研院產業科技國際策略發展所轉載
+    quote_check: found
+    title: 攻高功率電源 環科H2熱轉
+    url: https://ieknet.iek.org.tw/ieknews/news_open.aspx?nsl_id=6929aa3649724bc4b41bfd3061ccd331
   tw.2413#e10:
-    locator: 第58頁，Market Trends and Product Positioning
-    published_date: 2026-08
-    publisher: 環隆科技股份有限公司
+    locator: 車用產品線段落
+    published_date: '2026-09-10'
+    publisher: MoneyDJ理財網，台視財經轉載
     quote_check: found
-    title: 2025 Sustainability Report
-    url: https://www.umec.com.tw/file/CorporateSocialResponsibility/UMEC_2025_ESG_REPORT.pdf
+    title: 環科衝高功率電源與雷達，下半年接單看供料
+    url: https://www.ttv.com.tw/finance/view/092026101034DF8AF09D099145168FF5F8BD0ACD2C367D68/588
   tw.2413#e11:
-    locator: 第16頁，2025年產品開發紀錄
-    published_date: 2026-08
-    publisher: 環隆科技股份有限公司
+    locator: 新聞稿首段
+    published_date: '2025-09-23'
+    publisher: Infineon Technologies AG
     quote_check: found
-    title: 2025 Sustainability Report
-    url: https://www.umec.com.tw/file/CorporateSocialResponsibility/UMEC_2025_ESG_REPORT.pdf
+    title: Infineon CoolGaN™ technology boosts power performance in network PoE applications of Universal Microelectronics
+    url: https://www.infineon.com/technology-news/2025/INFPSS202509-148
   tw.2413#e12:
-    locator: 第16頁，合併報表所包括之子公司；投資公司名稱及子公司名稱欄
-    published_date: '2025-11-07'
-    publisher: 環隆科技股份有限公司
+    locator: 市場銷售及競爭，國內外競爭廠商，頁面標示2026-09-11更新
+    published_date: null
+    publisher: MoneyDJ理財網／嘉實投顧
     quote_check: found
-    title: 2025年第三季合併財務報告
-    url: https://www.umec.com.tw/file/FINANCE_BIZREPORT/2025_umecQ3.pdf
+    title: 環隆科技股份有限公司
+    url: https://www.moneydj.com/KMDJ/Wiki/wikiviewer.aspx?keyid=eced638a-eecd-4370-b776-63e1fe7f0ccd
   tw.2413#e13:
-    locator: 第16頁，合併報表所包括之子公司；投資公司名稱及子公司名稱欄
-    published_date: '2025-11-07'
-    publisher: 環隆科技股份有限公司
+    locator: 交換式電源供應器，產品頁標題
+    published_date: null
+    publisher: 台達電子工業股份有限公司
     quote_check: found
-    title: 2025年第三季合併財務報告
-    url: https://www.umec.com.tw/file/FINANCE_BIZREPORT/2025_umecQ3.pdf
+    title: 產品－網通設備電源
+    url: https://www.deltaww.com/zh-TW/products/Networking-Power
   tw.2413#e14:
-    locator: 第16頁，合併報表所包括之子公司；投資公司名稱及子公司名稱欄
-    published_date: '2025-11-07'
-    publisher: 環隆科技股份有限公司
+    locator: 雲端資料中心電源系統，產品頁標題
+    published_date: null
+    publisher: 光寶科技股份有限公司
     quote_check: found
-    title: 2025年第三季合併財務報告
-    url: https://www.umec.com.tw/file/FINANCE_BIZREPORT/2025_umecQ3.pdf
+    title: 網通設備電源
+    url: https://www.liteon.com/zh-tw/product/energy-management/data-center-power-supply-system/networking-power
   tw.2413#e15:
-    locator: 第16頁，合併報表所包括之子公司；投資公司名稱及子公司名稱欄
-    published_date: '2025-11-07'
+    locator: 低軌衛星合作段落
+    published_date: '2025-12-18'
+    publisher: 財訊快報，東森財經新聞轉載
+    quote_check: found
+    title: 個股：車用毫米波、網通電源帶動，環科明年營運可望優於今年，估雙位數成長
+    url: https://fnc.ebc.net.tw/fncnews/stock/202806
+  tw.2413#e16:
+    locator: PDF第73頁，研究發展狀況
+    published_date: '2025-05-08'
     publisher: 環隆科技股份有限公司
     quote_check: found
-    title: 2025年第三季合併財務報告
-    url: https://www.umec.com.tw/file/FINANCE_BIZREPORT/2025_umecQ3.pdf
-  tw.2413#e2:
-    locator: 第4頁，Company Profile，POWER
+    title: 一一三年度年報
+    url: https://www.umec.com.tw/file/SHAREHOLDER_COMPANYREPORT/UMEC_2025%28CN%29.pdf#page=73
+  tw.2413#e17:
+    locator: 第12頁，無人機領域之應用，電源供應器
     published_date: '2025-12-17'
-    publisher: 環隆科技股份有限公司
-    quote_check: found
-    title: 2025年法人說明會簡報
-    url: https://www.umec.com.tw/file/COOP_SEMINAR/2025_UMEC法說會簡報稿_英文.pdf
-  tw.2413#e3:
-    locator: 第12頁，Drone Application，Power Supply
+    publisher: 環隆科技股份有限公司，nStock 鏡像
+    quote_check: unreachable
+    title: 環隆科技法人說明會
+    url: https://nstock.tw/api/v2/stock-financial-report/report?type=0&url=https%3A%2F%2Fmopsov.twse.com.tw%2Fnas%2FSTR%2F241320251216M001.pdf#page=12
+  tw.2413#e18:
+    locator: 第12頁，無人機領域之應用，毫米波傳感器
     published_date: '2025-12-17'
+    publisher: 環隆科技股份有限公司，nStock 鏡像
+    quote_check: unreachable
+    title: 環隆科技法人說明會
+    url: https://nstock.tw/api/v2/stock-financial-report/report?type=0&url=https%3A%2F%2Fmopsov.twse.com.tw%2Fnas%2FSTR%2F241320251216M001.pdf#page=12
+  tw.2413#e19:
+    locator: 第48頁，主要產品說明，電源供應器
+    published_date: null
+    publisher: 環隆科技股份有限公司
+    quote_check: unreachable
+    title: 2023年環隆科技公司ESG永續發展報告書
+    url: https://www.umec.com.tw/file/CorporateSocialResponsibility/2023%E7%92%B0%E9%86%86%E7%A7%91%E6%8A%80%E5%85%AC%E5%8F%B8ESG%E6%B0%B8%E7%BA%8C%E7%99%BC%E5%B1%95%E5%A0%B1%E5%91%8A.pdf#page=48
+  tw.2413#e20:
+    locator: PDF第73頁，研究發展狀況
+    published_date: '2025-05-08'
     publisher: 環隆科技股份有限公司
     quote_check: found
-    title: 2025年法人說明會簡報
-    url: https://www.umec.com.tw/file/COOP_SEMINAR/2025_UMEC法說會簡報稿_英文.pdf
-  tw.2413#e4:
-    locator: 第14頁，Aerospace Application
-    published_date: '2025-12-17'
+    title: 一一三年度年報
+    url: https://www.umec.com.tw/file/SHAREHOLDER_COMPANYREPORT/UMEC_2025%28CN%29.pdf#page=73
+  tw.2413#e21:
+    locator: PDF第11頁，電源供應器研發成果
+    published_date: null
     publisher: 環隆科技股份有限公司
     quote_check: found
-    title: 2025年法人說明會簡報
-    url: https://www.umec.com.tw/file/COOP_SEMINAR/2025_UMEC法說會簡報稿_英文.pdf
-  tw.2413#e5:
-    locator: 第4頁，Company Profile，MAGNETIC
-    published_date: '2025-12-17'
+    title: 一一二年股東常會議事手冊
+    url: https://www.umec.com.tw/file/SHAREHOLDER_PROCEEDINGS/2023%E4%B8%AD%E6%96%87.pdf#page=11
+  tw.2413#e22:
+    locator: 股東會報導，產品應用段
+    published_date: '2026-06-16'
+    publisher: 時報資訊，富聯網轉載
+    quote_check: found
+    title: 《電零組》環科配息0.5元 下半年維持成長 有望勝上半年
+    url: https://ww2.money-link.com.tw/RealtimeNews/NewsContent.aspx?pu=News_0002_5&sn=6209302001
+  tw.2413#e23:
+    locator: 第81頁，附表七，環隆越南列項
+    published_date: '2026-03-05'
     publisher: 環隆科技股份有限公司
     quote_check: found
-    title: 2025年法人說明會簡報
-    url: https://www.umec.com.tw/file/COOP_SEMINAR/2025_UMEC法說會簡報稿_英文.pdf
-  tw.2413#e6:
-    locator: 第14頁，Product types sold，2025年電源供應器
-    published_date: 2026-08
+    title: 一一四年度及一一三年度合併財務報告暨會計師查核報告
+    url: https://www.umec.com.tw/file/FINANCE_BIZREPORT/2025_umecQ4.pdf#page=81
+  tw.2413#e24:
+    locator: 第85頁，長期股權投資變動明細，註1
+    published_date: '2025-03-11'
     publisher: 環隆科技股份有限公司
-    quote_check: not_found
-    title: 2025 Sustainability Report
-    url: https://www.umec.com.tw/file/CorporateSocialResponsibility/UMEC_2025_ESG_REPORT.pdf
-  tw.2413#e7:
-    locator: 第14頁，Product types sold，2025年資通產品
-    published_date: 2026-08
+    quote_check: found
+    title: 一一三年度及一一二年度個體財務報告暨會計師查核報告
+    url: https://www.umec.com.tw/file/FINANCE_BIZREPORT/2024_umecQ4%E5%80%8B%E9%AB%94.pdf#page=85
+  tw.2413#e25:
+    locator: 第20頁，合併財報編製主體
+    published_date: '2026-03-05'
     publisher: 環隆科技股份有限公司
-    quote_check: not_found
-    title: 2025 Sustainability Report
-    url: https://www.umec.com.tw/file/CorporateSocialResponsibility/UMEC_2025_ESG_REPORT.pdf
-  tw.2413#e8:
-    locator: 第14頁，Product types sold，2025年電磁零件
-    published_date: 2026-08
+    quote_check: found
+    title: 一一四年度及一一三年度合併財務報告暨會計師查核報告
+    url: https://www.umec.com.tw/file/FINANCE_BIZREPORT/2025_umecQ4.pdf#page=20
+  tw.2413#e26:
+    locator: 第20頁，合併財報編製主體，Global 列項
+    published_date: '2026-03-05'
     publisher: 環隆科技股份有限公司
-    quote_check: not_found
-    title: 2025 Sustainability Report
-    url: https://www.umec.com.tw/file/CorporateSocialResponsibility/UMEC_2025_ESG_REPORT.pdf
-  tw.2413#e9:
-    locator: 第14頁，Product types sold，2025年其他
-    published_date: 2026-08
+    quote_check: found
+    title: 一一四年度及一一三年度合併財務報告暨會計師查核報告
+    url: https://www.umec.com.tw/file/FINANCE_BIZREPORT/2025_umecQ4.pdf#page=20
+  tw.2413#e27:
+    locator: 第21頁，合併財報編製主體，嘉隆深圳列項
+    published_date: '2026-03-05'
     publisher: 環隆科技股份有限公司
-    quote_check: not_found
-    title: 2025 Sustainability Report
-    url: https://www.umec.com.tw/file/CorporateSocialResponsibility/UMEC_2025_ESG_REPORT.pdf
+    quote_check: found
+    title: 一一四年度及一一三年度合併財務報告暨會計師查核報告
+    url: https://www.umec.com.tw/file/FINANCE_BIZREPORT/2025_umecQ4.pdf#page=21
+  tw.2413#e28:
+    locator: 第21頁，合併財報編製主體，福隆龍岩列項
+    published_date: '2026-03-05'
+    publisher: 環隆科技股份有限公司
+    quote_check: found
+    title: 一一四年度及一一三年度合併財務報告暨會計師查核報告
+    url: https://www.umec.com.tw/file/FINANCE_BIZREPORT/2025_umecQ4.pdf#page=21
+  tw.2413#e29:
+    locator: 第81頁，附表七，華雷列項
+    published_date: '2026-03-05'
+    publisher: 環隆科技股份有限公司
+    quote_check: found
+    title: 一一四年度及一一三年度合併財務報告暨會計師查核報告
+    url: https://www.umec.com.tw/file/FINANCE_BIZREPORT/2025_umecQ4.pdf#page=81
+  tw.2413#e30:
+    locator: 第81頁，附表七，天隆投資列項
+    published_date: '2026-03-05'
+    publisher: 環隆科技股份有限公司
+    quote_check: found
+    title: 一一四年度及一一三年度合併財務報告暨會計師查核報告
+    url: https://www.umec.com.tw/file/FINANCE_BIZREPORT/2025_umecQ4.pdf#page=81
+  tw.2413#e31:
+    locator: 第79頁，附表四，母公司進貨列項
+    published_date: '2026-03-05'
+    publisher: 環隆科技股份有限公司
+    quote_check: found
+    title: 一一四年度及一一三年度合併財務報告暨會計師查核報告
+    url: https://www.umec.com.tw/file/FINANCE_BIZREPORT/2025_umecQ4.pdf#page=79
+  tw.2413#e32:
+    locator: 第79頁，附表四，母公司銷貨列項
+    published_date: '2026-03-05'
+    publisher: 環隆科技股份有限公司
+    quote_check: found
+    title: 一一四年度及一一三年度合併財務報告暨會計師查核報告
+    url: https://www.umec.com.tw/file/FINANCE_BIZREPORT/2025_umecQ4.pdf#page=79
+  tw.2413#e33:
+    locator: 第80頁，附表六，環隆越南加工費列項
+    published_date: '2026-03-05'
+    publisher: 環隆科技股份有限公司
+    quote_check: found
+    title: 一一四年度及一一三年度合併財務報告暨會計師查核報告
+    url: https://www.umec.com.tw/file/FINANCE_BIZREPORT/2025_umecQ4.pdf#page=80
+  tw.2413#e34:
+    locator: 重大訊息第2、3及4項
+    published_date: '2023-12-07'
+    publisher: 環隆科技股份有限公司，Win 投資轉載重大訊息
+    quote_check: found
+    title: 變更本公司之子公司「Global Development Company Ltd.」及「環隆科技(越南)責任有限公司」之投資架構。
+    url: https://winvest.tw/News/Detail/8024
+  tw.2413#e35:
+    locator: 第84頁，金融資產變動明細，註2，單位為新台幣仟元
+    published_date: '2025-03-11'
+    publisher: 環隆科技股份有限公司
+    quote_check: found
+    title: 一一三年度及一一二年度個體財務報告暨會計師查核報告
+    url: https://www.umec.com.tw/file/FINANCE_BIZREPORT/2024_umecQ4%E5%80%8B%E9%AB%94.pdf#page=84
+  tw.2413#e36:
+    locator: 首段，公布增資與參與投資人
+    published_date: '2024-03-22'
+    publisher: flyingVest Ventures 曙光網路加速器
+    quote_check: found
+    title: 恭喜新創毫米波科技 完成5000萬元增資
+    url: https://www.flyingvest.com.tw/news-post/240322
+  tw.2413#e37:
+    locator: 第21頁，合併財報編製主體，註3
+    published_date: '2026-03-05'
+    publisher: 環隆科技股份有限公司
+    quote_check: found
+    title: 一一四年度及一一三年度合併財務報告暨會計師查核報告
+    url: https://www.umec.com.tw/file/FINANCE_BIZREPORT/2025_umecQ4.pdf#page=21
+  tw.2413#e38:
+    locator: 第85頁，長期股權投資變動明細，華雷2024年底股數與比例
+    published_date: '2025-03-11'
+    publisher: 環隆科技股份有限公司
+    quote_check: found
+    title: 一一三年度及一一二年度個體財務報告暨會計師查核報告
+    url: https://www.umec.com.tw/file/FINANCE_BIZREPORT/2024_umecQ4%E5%80%8B%E9%AB%94.pdf#page=85
+  tw.2413#e39:
+    locator: 第21頁，合併財報編製主體，仁隆梅州列項及註1
+    published_date: '2026-03-05'
+    publisher: 環隆科技股份有限公司
+    quote_check: found
+    title: 一一四年度及一一三年度合併財務報告暨會計師查核報告
+    url: https://www.umec.com.tw/file/FINANCE_BIZREPORT/2025_umecQ4.pdf#page=21
+  tw.2413#e40:
+    locator: 第20至21頁，合併財報編製主體，UMEC (H.K.) 列項及註2
+    published_date: '2026-03-05'
+    publisher: 環隆科技股份有限公司
+    quote_check: found
+    title: 一一四年度及一一三年度合併財務報告暨會計師查核報告
+    url: https://www.umec.com.tw/file/FINANCE_BIZREPORT/2025_umecQ4.pdf#page=21

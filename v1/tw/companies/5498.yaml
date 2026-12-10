@@ -8,15 +8,15 @@ industry:
   l0_code: '28'
   l0_name: 電子零組件業
   l0_name_en: Electronic Parts and Components
-  l1: tech
-  l1_name: 科技
-  l1_name_en: Technology
-  l2: tech.components
-  l2_name: 電子零組件
-  l2_name_en: Electronic Components
-  l3: comp.pcb
-  l3_name: 印刷電路板
-  l3_name_en: Printed Circuit Boards
+  l1: industrials
+  l1_name: 工業
+  l1_name_en: Industrials
+  l2: ind.machinery
+  l2_name: 機械與自動化
+  l2_name_en: Machinery & Automation
+  l3: mach.tools
+  l3_name: 手工具與五金
+  l3_name_en: Hand Tools & Hardware
 chain: chain.pcb
 chain_stage:
   agreement: both
@@ -28,27 +28,31 @@ chain_stage:
   stage: tools
   stage_name: 設備與廠務
   tier: upstream
-primary_chain_position: upstream
-summary_short: 製造銷售PCB鑽針與銑刀，提供鑽孔代工並銷售基板及耗材。
-summary_long: 凱崴經營印刷電路板製程所需的鑽針、銑刀等切削刀具，提供鑽孔、雷射與成型代工服務，另銷售基板、PP及相關耗材。2025年上半年營收組成中，鑽針占53%，鑽孔及基板合計占47%。鑽針產品包含用於超厚多層板的高縱橫比鍍膜鑽針，以及用於增層法多層板加工的ABF專用鑽針。公司2025年法說資料列示，鑽針與鑽孔代工的應用涵蓋AI伺服器及車載板，鑽孔代工亦涵蓋低軌衛星相關電路板。
+primary_chain_position: midstream
+summary_short: 製造銷售印刷電路板用鑽針與刀具，並經營鑽孔代工及銅箔基板代理。
+summary_long: 凱崴製造印刷電路板用鑽針、銑刀及鍍膜刀具，也提供機械與雷射鑽孔、成型加工及電性測試，並代理銅箔基板。2025 年鑽頭占營收約 55%，銅箔基板與鑽孔代工合計約 45%。其產品包含 ABF 載板專用鑽針，法說列出的應用另包括 AI 伺服器板與低軌衛星電路板。公司曾揭露欣興、景碩及南電為載板代工客戶，華通為高密度互連板代工客戶。凱崴於 2024 年設立泰國鑽孔代工子公司，集團另由昆山滬崴出資設立湖北鐳崴。
 segments:
 - evidence_ids:
-  - e4
-  id: seg_drill
-  name: 鑽針
-  period: 2025年上半年
-  revenue_share_pct: 53
+  - e03
+  id: drill_bits
+  name: 鑽頭
+  period: '2025'
+  revenue_share_pct: 55
 - evidence_ids:
-  - e4
-  id: seg_service_board
-  name: 鑽孔及基板
-  period: 2025年上半年
-  revenue_share_pct: 47
+  - e03
+  id: laminate_and_drilling
+  name: 銅箔基板及鑽孔代工
+  period: '2025'
+  revenue_share_pct: 45
 main_theme: theme.ai_server
 themes:
 - also: []
   stage: board_materials
   theme: theme.ai_server
+  tier: upstream
+- also: []
+  stage: components
+  theme: theme.5g
   tier: upstream
 - also: []
   stage: components
@@ -63,8 +67,9 @@ relations:
   - as_of: '2025-12-31'
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: PCB鑽針市場
+    detail: PCB 專用鑽針
     details:
+    - PCB 專用鑽針
     - PCB鑽針市場
     edge: ea7ccc8329218
     evidence_level: primary
@@ -73,74 +78,243 @@ relations:
     ranking_basis: unranked
     share_basis: null
     share_pct: null
+    weight: 2
+  - as_of: '2021-04-29'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: PCB 專用鑽針
+    details:
+    - PCB 專用鑽針
+    edge: e389ff814f834
+    evidence_level: primary
+    id: jp.6278
+    name: Union Tool Co.
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2021-04-29'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: PCB 專用鑽針
+    details:
+    - PCB 專用鑽針
+    edge: ee07606a0f17b
+    evidence_level: primary
+    id: org.tct
+    name: 創國精密股份有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-09-18'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: PCB 微型鑽頭
+    details:
+    - PCB 微型鑽頭
+    edge: e31f64275484c
+    evidence_level: media
+    id: tw.6234
+    name: 高僑
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  customers:
+  - as_of: 2019-09
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 電路板乾製程代工
+    details:
+    - 電路板乾製程代工
+    edge: e94f80ff3a3c5
+    evidence_level: media
+    id: tw.1303
+    name: 南亞
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2021-05-24'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 高密度互連板代工
+    details:
+    - 高密度互連板代工
+    edge: e7dfb2fbc15fd
+    evidence_level: primary
+    id: tw.2313
+    name: 華通
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2021-05-24'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 車用多層板代工
+    details:
+    - 車用多層板代工
+    edge: e1bb94047de8b
+    evidence_level: primary
+    id: tw.2355
+    name: 敬鵬
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2021-05-24'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 多層板代工
+    details:
+    - 多層板代工
+    edge: edeb76cadde14
+    evidence_level: primary
+    id: tw.2368
+    name: 金像電
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2021-05-24'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 載板及高密度互連板代工
+    details:
+    - 載板及高密度互連板代工
+    edge: ef4681ef3b433
+    evidence_level: primary
+    id: tw.3037
+    name: 欣興
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2021-05-24'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 車用多層板代工
+    details:
+    - 車用多層板代工
+    edge: ecf4440c3049a
+    evidence_level: primary
+    id: tw.3044
+    name: 健鼎
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2021-05-24'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 載板鑽孔代工
+    details:
+    - 載板鑽孔代工
+    edge: ea2d38eeaf6a2
+    evidence_level: primary
+    id: tw.3189
+    name: 景碩
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2021-05-24'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 多層板代工
+    details:
+    - 多層板代工
+    edge: eb49235e5b6dc
+    evidence_level: primary
+    id: tw.5469
+    name: 瀚宇博
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2021-05-24'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 載板及高密度互連板代工
+    details:
+    - 載板及高密度互連板代工
+    edge: e256331f1c071
+    evidence_level: primary
+    id: tw.8046
+    name: 南電
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
     weight: 1
   subsidiaries:
   - as_of: '2025-06-30'
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 直接持有100%的泰國鑽孔代工子公司
+    detail: 境外投資控股
     details:
-    - 直接持有100%的泰國鑽孔代工子公司
-    edge: ec9f88404453a
+    - 境外投資控股
+    edge: e861e7263b210
     evidence_level: primary
-    id: org.key-ware-electronics-thailand-co-ltd
-    name: KEY WARE ELECTRONICS（THAILAND）CO.,LTD.
+    id: org.advisor-move-investments
+    name: Advisor Move Investments Limited
     ranking_basis: unranked
     share_basis: null
     share_pct: null
     weight: 1
-  - as_of: '2025-06-30'
+  - as_of: '2025-03-31'
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 直接持有100%的投資子公司
+    detail: 湖北鑽孔代工
     details:
-    - 直接持有100%的投資子公司
-    edge: e9c959c284134
+    - 湖北鑽孔代工
+    edge: e4519d01ef745
     evidence_level: primary
-    id: org.key-ware-international-limited
-    name: Key Ware International Limited
+    id: org.hubei-laserware
+    name: 湖北鐳崴光電科技有限公司
     ranking_basis: unranked
     share_basis: null
     share_pct: null
     weight: 1
-  - as_of: '2025-06-30'
+  - as_of: '2025-03-31'
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 直接持有83.63%的鑽孔代工子公司
+    detail: 雷射鑽孔代工
     details:
-    - 直接持有83.63%的鑽孔代工子公司
-    edge: e01603b58148a
+    - 雷射鑽孔代工
+    edge: e991043c067b5
     evidence_level: primary
-    id: org.佳緻股份有限公司
+    id: org.jia-chi
     name: 佳緻股份有限公司
     ranking_basis: unranked
     share_basis: null
     share_pct: null
     weight: 1
-  - as_of: '2025-06-30'
+  - as_of: '2025-03-31'
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 直接持有51%的電子零組件批發及加工子公司
+    detail: 銅箔基板銷售及電子零組件加工
     details:
-    - 直接持有51%的電子零組件批發及加工子公司
-    edge: e951984fa85ac
+    - 銅箔基板銷售及電子零組件加工
+    edge: e8d2e7d451114
     evidence_level: primary
-    id: org.凱德精密工業股份有限公司
+    id: org.key-de-precise-industries
     name: 凱德精密工業股份有限公司
     ranking_basis: unranked
     share_basis: null
     share_pct: null
     weight: 1
-  - as_of: '2025-06-30'
+  - as_of: '2026-08-07'
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 直接持有60%的電子零組件及機械設備子公司
+    detail: 泰國鑽孔代工
     details:
-    - 直接持有60%的電子零組件及機械設備子公司
-    edge: e85813f2d00bd
+    - 泰國鑽孔代工
+    edge: e28a73deb513d
     evidence_level: primary
-    id: org.慧朋科技股份有限公司
-    name: 慧朋科技股份有限公司
+    id: org.key-ware-electronics-thailand
+    name: KEY WARE ELECTRONICS (THAILAND) CO., LTD.
     ranking_basis: unranked
     share_basis: null
     share_pct: null
@@ -148,106 +322,545 @@ relations:
   - as_of: '2025-06-30'
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 直接持有99.99%的子公司
+    detail: 境外投資控股
     details:
-    - 直接持有99.99%的子公司
-    edge: ea16da9634c12
+    - 境外投資控股
+    edge: e4659155dae41
     evidence_level: primary
-    id: org.鐳崴光電科技股份有限公司
-    name: 鐳崴光電科技股份有限公司
+    id: org.key-ware-international
+    name: Key Ware International Limited
     ranking_basis: unranked
     share_basis: null
     share_pct: null
     weight: 1
+  - as_of: '2025-03-31'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 鑽孔工具
+    details:
+    - 鑽孔工具
+    edge: ed906c7c6781c
+    evidence_level: primary
+    id: org.kunshan-key-ware
+    name: 昆山滬崴電子有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2025-03-31'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 雷射鑽孔代工
+    details:
+    - 雷射鑽孔代工
+    edge: ed3b8dceac10a
+    evidence_level: primary
+    id: org.kunshan-laserware
+    name: 昆山鐳崴光電科技有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2025-06-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 境外投資控股
+    details:
+    - 境外投資控股
+    edge: e87d1376f6a86
+    evidence_level: primary
+    id: org.module-system-international
+    name: Module System International Limited
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  suppliers:
+  - as_of: 2025-04
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 不鏽鋼接合把柄
+    details:
+    - 不鏽鋼接合把柄
+    edge: ebfc9f6adaf33
+    evidence_level: primary
+    id: org.tai-yu-sheng
+    name: 台煜晟有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2023-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 南亞銅箔基板代理
+    details:
+    - 南亞銅箔基板代理
+    edge: e9eacb09f01de
+    evidence_level: primary
+    id: tw.1303
+    name: 南亞
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2025-04
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 碳化鎢棒材
+    details:
+    - 碳化鎢棒材
+    edge: e28b33cfabbe9
+    evidence_level: primary
+    id: tw.6292
+    name: 迅德
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  transactions:
+  - amount: 人民幣11,180仟元
+    as_of: 2024-09
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 昆山滬崴購入鑽孔加工設備
+    details:
+    - 昆山滬崴購入鑽孔加工設備
+    edge: e1ff3b2ec2a66
+    event_date: null
+    events:
+    - amount: 人民幣11,180仟元
+      detail: 昆山滬崴購入鑽孔加工設備
+      event_date: null
+    evidence_level: primary
+    id: org.chongqing-jinzexin-technology
+    name: 重慶市金澤鑫科技有限公司
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: 人民幣9,880仟元
+    as_of: 2024-06
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 昆山滬崴修訂鑽頭設備出售合約
+    details:
+    - 昆山滬崴修訂鑽頭設備出售合約
+    edge: edd9dce822693
+    event_date: null
+    events:
+    - amount: 人民幣9,880仟元
+      detail: 昆山滬崴修訂鑽頭設備出售合約
+      event_date: null
+    evidence_level: primary
+    id: org.chongqing-jinzexin-technology
+    name: 重慶市金澤鑫科技有限公司
+    ranking_basis: unranked
+    role: seller
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: 人民幣13,500仟元
+    as_of: 2024-03
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 由昆山滬崴出資設立湖北鐳崴
+    details:
+    - 由昆山滬崴出資設立湖北鐳崴
+    edge: ef198e78a2e0c
+    event_date: null
+    events:
+    - amount: 人民幣13,500仟元
+      detail: 由昆山滬崴出資設立湖北鐳崴
+      event_date: null
+    evidence_level: primary
+    id: org.hubei-laserware
+    name: 湖北鐳崴光電科技有限公司
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: 泰銖2,500仟元
+    as_of: 2025-03
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 設立泰國鑽孔代工子公司
+    details:
+    - 設立泰國鑽孔代工子公司
+    - 向泰國子公司追加匯入資本金
+    edge: ebe064a728a66
+    event_date: null
+    events:
+    - amount: 泰銖2,500仟元
+      detail: 設立泰國鑽孔代工子公司
+      event_date: null
+    - amount: 泰銖1,100仟元
+      detail: 向泰國子公司追加匯入資本金
+      event_date: null
+    evidence_level: primary
+    id: org.key-ware-electronics-thailand
+    name: KEY WARE ELECTRONICS (THAILAND) CO., LTD.
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: 新台幣5,191,066元
+    as_of: '2026-11-25'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 凱德精密取得營運用不動產使用權
+    details:
+    - 凱德精密取得營運用不動產使用權
+    edge: edafa33442e62
+    event_date: '2026-11-25'
+    events:
+    - amount: 新台幣5,191,066元
+      detail: 凱德精密取得營運用不動產使用權
+      event_date: '2026-11-25'
+    evidence_level: primary
+    id: org.蔡娟娟受託信託財產專戶
+    name: 蔡娟娟受託信託財產專戶
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+unresolved_mentions:
+- 2025 年法說簡報以健X、金X電、博X、高X及景X列示主要鑽針客戶
+- 2025 年法說簡報以欣X、華X及超X列示主要鑽孔代工客戶
+- 2025 年法說簡報以邑X及百X列示主要基板客戶
+- 建滔體系銅箔基板供貨法人
+- 湖北鐳崴及泰國凱崴廠區工程承包商
 website: www.key-ware.com.tw
 tax_id: '97326828'
 incorporated: '1997-02-27'
 listed: '2001-03-29'
-as_of: '2026-10-18'
+as_of: '2026-11-27'
 confidence: ai_cross_checked
 has_research: true
 evidence:
-  tw.5498#e10:
-    locator: 第17頁，附註十二，鐳崴光電
+  tw.5498#e03:
+    locator: 公司簡介，營業項目與產品結構，2026-11-11 更新
     published_date: null
+    publisher: MoneyDJ 理財網
+    quote_check: found
+    title: 凱崴電子股份有限公司
+    url: https://www.moneydj.com/kmdj/wiki/wikiviewer.aspx?keyid=5a885b26-156e-4017-984d-e38b3ad780e3
+  tw.5498#e04:
+    locator: 第 58 頁，Current Products (Services)
+    published_date: '2025-04-26'
     publisher: 凱崴電子股份有限公司
     quote_check: found
-    title: 民國114及113年第2季合併財務報告暨會計師核閱報告
-    url: https://www.key-ware.com.tw/Download/inv_2/%E5%87%B1%E5%B4%B4114Q2%E8%B2%A1%E5%A0%B1%E4%B8%8A%E5%82%B3%E6%AA%94.pdf
-  tw.5498#e11:
-    locator: 第17頁，附註十二，佳緻
-    published_date: null
-    publisher: 凱崴電子股份有限公司
-    quote_check: found
-    title: 民國114及113年第2季合併財務報告暨會計師核閱報告
-    url: https://www.key-ware.com.tw/Download/inv_2/%E5%87%B1%E5%B4%B4114Q2%E8%B2%A1%E5%A0%B1%E4%B8%8A%E5%82%B3%E6%AA%94.pdf
-  tw.5498#e12:
-    locator: 第17頁，附註十二，慧朋科技
-    published_date: null
-    publisher: 凱崴電子股份有限公司
-    quote_check: found
-    title: 民國114及113年第2季合併財務報告暨會計師核閱報告
-    url: https://www.key-ware.com.tw/Download/inv_2/%E5%87%B1%E5%B4%B4114Q2%E8%B2%A1%E5%A0%B1%E4%B8%8A%E5%82%B3%E6%AA%94.pdf
-  tw.5498#e13:
-    locator: 第17頁，附註十二，泰國子公司
-    published_date: null
-    publisher: 凱崴電子股份有限公司
-    quote_check: found
-    title: 民國114及113年第2季合併財務報告暨會計師核閱報告
-    url: https://www.key-ware.com.tw/Download/inv_2/%E5%87%B1%E5%B4%B4114Q2%E8%B2%A1%E5%A0%B1%E4%B8%8A%E5%82%B3%E6%AA%94.pdf
-  tw.5498#e2:
-    locator: 經營產品項目
+    title: 2024 Annual Report
+    url: https://www.key-ware.com.tw/Content/Upload/files/114/ENG-%E5%87%B1%E5%B4%B4113%E5%B9%B4%E5%B9%B4%E5%A0%B1-FINAL1140425.pdf
+  tw.5498#e05:
+    locator: 公司簡介首段
     published_date: null
     publisher: 凱崴電子股份有限公司
     quote_check: found
     title: 公司簡介
-    url: https://www.key-ware.com.tw/tw/About/1/公司簡介
-  tw.5498#e3:
+    url: https://www.key-ware.com.tw/tw/About/1/%E5%85%AC%E5%8F%B8%E7%B0%A1%E4%BB%8B
+  tw.5498#e06:
+    locator: 關於凱崴，主要產品與服務，電路板製程代工
+    published_date: '2024-11-15'
+    publisher: 凱崴電子股份有限公司
+    quote_check: not_found
+    title: 2023 年企業永續報告書
+    url: https://www.key-ware.com.tw/Download/dl3Set/2023%E5%87%B1%E5%B4%B4%E6%B0%B8%E7%BA%8C%E5%A0%B1%E5%91%8A%E6%9B%B8.pdf
+  tw.5498#e07:
+    locator: 關於凱崴，主要產品與服務，銅箔基板
+    published_date: '2024-11-15'
+    publisher: 凱崴電子股份有限公司
+    quote_check: not_found
+    title: 2023 年企業永續報告書
+    url: https://www.key-ware.com.tw/Download/dl3Set/2023%E5%87%B1%E5%B4%B4%E6%B0%B8%E7%BA%8C%E5%A0%B1%E5%91%8A%E6%9B%B8.pdf
+  tw.5498#e08:
+    locator: 第 4 頁，部門別單季／累計營收，Y25-H1 圓餅圖
+    published_date: '2025-09-18'
+    publisher: 凱崴電子股份有限公司
+    quote_check: not_found
+    title: 2025 Q2暨H1營運說明
+    url: https://www.key-ware.com.tw/Download/dl2set/5498_IR_2025%20Q2-%E4%B8%AD%E6%96%87.pdf
+  tw.5498#e09:
+    locator: 報導正文第二段
+    published_date: '2026-08-20'
+    publisher: 經濟日報
+    quote_check: found
+    title: 凱崴擴產 營運季季高
+    url: https://money.udn.com/money/amp/story/11074/9704375
+  tw.5498#e10:
     locator: 高縱橫比鍍膜鑽針
     published_date: null
     publisher: 凱崴電子股份有限公司
     quote_check: found
     title: 鑽針
-    url: https://www.key-ware.com.tw/tw/Products_detail/1/鑽針
-  tw.5498#e4:
-    locator: 第4頁，部門別單季／累計營收，Y25-H1圓餅圖
-    published_date: '2025-09-18'
+    url: https://www.key-ware.com.tw/tw/Products_detail/1/
+  tw.5498#e11:
+    locator: 陳柏穎說明三大業務段落
+    published_date: '2021-05-24'
+    publisher: 鉅亨網
+    quote_check: found
+    title: 〈凱崴營運展望〉代工服務下半年強勁成長 已與多家載板廠簽長約
+    url: https://gfe-desktop.cnyes.com/news/id/4651280
+  tw.5498#e12:
+    locator: 主要原料之供應狀況，碳化鎢棒材列
+    published_date: null
+    publisher: 凱崴電子股份有限公司
+    quote_check: not_found
+    title: 112 年度年報
+    url: https://www.key-ware.com.tw/Content/Upload/files/113/112%E5%B9%B4%E5%A0%B1-1130504FINAL.pdf
+  tw.5498#e13:
+    locator: 第 67 頁，Supply situation for major raw materials，供應商欄
+    published_date: '2025-04-26'
     publisher: 凱崴電子股份有限公司
     quote_check: found
-    title: 2025 Q2暨H1營運說明
-    url: https://www.key-ware.com.tw/Download/dl2set/5498_IR_2025%20Q2-%E4%B8%AD%E6%96%87.pdf
-  tw.5498#e5:
-    locator: 第7頁，營運據點及主要客戶、類型，鑽孔代工
-    published_date: '2025-09-18'
+    title: 2024 Annual Report
+    url: https://www.key-ware.com.tw/Content/Upload/files/114/ENG-%E5%87%B1%E5%B4%B4113%E5%B9%B4%E5%B9%B4%E5%A0%B1-FINAL1140425.pdf
+  tw.5498#e14:
+    locator: 主要原料之供應狀況，不鏽鋼接合把柄列
+    published_date: null
+    publisher: 凱崴電子股份有限公司
+    quote_check: not_found
+    title: 112 年度年報
+    url: https://www.key-ware.com.tw/Content/Upload/files/113/112%E5%B9%B4%E5%A0%B1-1130504FINAL.pdf
+  tw.5498#e15:
+    locator: 序號 1729，公司名稱欄
+    published_date: null
+    publisher: 臺中市政府經濟發展局
+    quote_check: found
+    title: 113年07月公司變更登記清冊
+    url: https://serv.gcis.nat.gov.tw/pub/cmpy/reportAction.do?fileName=11307TCC.pdf&method=report&reportClass=cmpy&subPath=11307
+  tw.5498#e16:
+    locator: 第 13 頁，聚焦代工布局，主要服務客群，載板
+    published_date: '2021-05-24'
     publisher: 凱崴電子股份有限公司
     quote_check: found
-    title: 2025 Q2暨H1營運說明
-    url: https://www.key-ware.com.tw/Download/dl2set/5498_IR_2025%20Q2-%E4%B8%AD%E6%96%87.pdf
-  tw.5498#e6:
-    locator: 第7頁，營運據點及主要客戶、類型，鑽針
-    published_date: '2025-09-18'
+    title: 2021 年第一季線上法人說明會
+    url: https://www.key-ware.com.tw/Download/dl2set/%E5%87%B1%E5%B4%B41100524%E6%B3%95%E8%AA%AA%E6%9C%83-IR_%2021Q1-%E4%B8%AD%E6%96%87.pdf
+  tw.5498#e17:
+    locator: 第 13 頁，聚焦代工布局，主要服務客群，高密度連結板
+    published_date: '2021-05-24'
     publisher: 凱崴電子股份有限公司
     quote_check: found
-    title: 2025 Q2暨H1營運說明
-    url: https://www.key-ware.com.tw/Download/dl2set/5498_IR_2025%20Q2-%E4%B8%AD%E6%96%87.pdf
-  tw.5498#e7:
-    locator: ABF專用
+    title: 2021 年第一季線上法人說明會
+    url: https://www.key-ware.com.tw/Download/dl2set/%E5%87%B1%E5%B4%B41100524%E6%B3%95%E8%AA%AA%E6%9C%83-IR_%2021Q1-%E4%B8%AD%E6%96%87.pdf
+  tw.5498#e18:
+    locator: 第 13 頁，聚焦代工布局，主要服務客群，車用多層板
+    published_date: '2021-05-24'
+    publisher: 凱崴電子股份有限公司
+    quote_check: not_found
+    title: 2021 年第一季線上法人說明會
+    url: https://www.key-ware.com.tw/Download/dl2set/%E5%87%B1%E5%B4%B41100524%E6%B3%95%E8%AA%AA%E6%9C%83-IR_%2021Q1-%E4%B8%AD%E6%96%87.pdf
+  tw.5498#e19:
+    locator: 第 13 頁，聚焦代工布局，主要服務客群，其他多層板
+    published_date: '2021-05-24'
+    publisher: 凱崴電子股份有限公司
+    quote_check: found
+    title: 2021 年第一季線上法人說明會
+    url: https://www.key-ware.com.tw/Download/dl2set/%E5%87%B1%E5%B4%B41100524%E6%B3%95%E8%AA%AA%E6%9C%83-IR_%2021Q1-%E4%B8%AD%E6%96%87.pdf
+  tw.5498#e20:
+    locator: 第三季鑽孔及成型加工訂單段落
+    published_date: '2019-11-13'
+    publisher: 自由財經
+    quote_check: found
+    title: PCB廠凱崴第3季獲利創7季新高 未來營運走俏
+    url: https://ec.ltn.com.tw/article/breakingnews/2976723
+  tw.5498#e21:
+    locator: 第 41 頁，競爭情形
+    published_date: '2021-04-29'
+    publisher: 凱崴電子股份有限公司
+    quote_check: found
+    title: 凱崴電子股份有限公司公開說明書
+    url: https://www.honsec.com.tw/uploads/underWriting/5_4.pdf
+  tw.5498#e22:
+    locator: 尖點與凱崴各自的鑽針產能段落
+    published_date: '2025-12-13'
+    publisher: 工商時報，工研院產業科技國際策略發展所轉載
+    quote_check: found
+    title: 尖點、凱崴新產能 明年強勢開出
+    url: https://ieknet.iek.org.tw/ieknews/news_open.aspx?nsl_id=fd573b8733f04cd8af7bbe169fbb9393
+  tw.5498#e23:
+    locator: 第 41 頁，競爭情形，海外競爭同業
+    published_date: '2021-04-29'
+    publisher: 凱崴電子股份有限公司
+    quote_check: found
+    title: 凱崴電子股份有限公司公開說明書
+    url: https://www.honsec.com.tw/uploads/underWriting/5_4.pdf
+  tw.5498#e24:
+    locator: ABF 專用，產品說明及規格表
     published_date: null
     publisher: 凱崴電子股份有限公司
     quote_check: found
     title: 鑽針
-    url: https://www.key-ware.com.tw/tw/Products_detail/1/鑽針
-  tw.5498#e8:
-    locator: 第17頁，附註十二，列入合併財務報告之子公司
+    url: https://www.key-ware.com.tw/tw/Products_detail/1/
+  tw.5498#e25:
+    locator: 第 7 頁，營運據點及主要客戶、類型，鑽針
+    published_date: '2025-09-18'
+    publisher: 凱崴電子股份有限公司
+    quote_check: found
+    title: 2025 Q2暨H1營運說明
+    url: https://www.key-ware.com.tw/Download/dl2set/5498_IR_2025%20Q2-%E4%B8%AD%E6%96%87.pdf
+  tw.5498#e26:
+    locator: 第 7 頁，營運據點及主要客戶、類型，鑽孔代工
+    published_date: '2025-09-18'
+    publisher: 凱崴電子股份有限公司
+    quote_check: found
+    title: 2025 Q2暨H1營運說明
+    url: https://www.key-ware.com.tw/Download/dl2set/5498_IR_2025%20Q2-%E4%B8%AD%E6%96%87.pdf
+  tw.5498#e27:
+    locator: 2019 年沿革
     published_date: null
     publisher: 凱崴電子股份有限公司
     quote_check: found
-    title: 民國114及113年第2季合併財務報告暨會計師核閱報告
-    url: https://www.key-ware.com.tw/Download/inv_2/%E5%87%B1%E5%B4%B4114Q2%E8%B2%A1%E5%A0%B1%E4%B8%8A%E5%82%B3%E6%AA%94.pdf
-  tw.5498#e9:
-    locator: 第17頁，附註十二，凱德精密
+    title: 公司沿革
+    url: https://www.key-ware.com.tw/tw/About/5/
+  tw.5498#e28:
+    locator: 第 18 頁，附註十二，凱德精密列，持股 51%
+    published_date: '2025-05-09'
+    publisher: 凱崴電子股份有限公司
+    quote_check: found
+    title: 114 年第 1 季合併財務報告暨會計師核閱報告
+    url: https://www.key-ware.com.tw/Download/inv_2/%E5%87%B1%E5%B4%B4114Q1%E8%B2%A1%E5%A0%B1%E7%94%A8%E5%8D%B0%E7%94%B3%E5%A0%B1%E6%AA%94.pdf
+  tw.5498#e29:
+    locator: 2017 年沿革
     published_date: null
     publisher: 凱崴電子股份有限公司
     quote_check: found
-    title: 民國114及113年第2季合併財務報告暨會計師核閱報告
+    title: 公司沿革
+    url: https://www.key-ware.com.tw/tw/About/5/
+  tw.5498#e30:
+    locator: 第 17 頁，附註十二，Key Ware International 列
+    published_date: '2025-08-08'
+    publisher: 凱崴電子股份有限公司
+    quote_check: found
+    title: 114 年第 2 季合併財務報告暨會計師核閱報告
     url: https://www.key-ware.com.tw/Download/inv_2/%E5%87%B1%E5%B4%B4114Q2%E8%B2%A1%E5%A0%B1%E4%B8%8A%E5%82%B3%E6%AA%94.pdf
+  tw.5498#e31:
+    locator: 第 17 頁，附註十二，Module System 列
+    published_date: '2025-08-08'
+    publisher: 凱崴電子股份有限公司
+    quote_check: found
+    title: 114 年第 2 季合併財務報告暨會計師核閱報告
+    url: https://www.key-ware.com.tw/Download/inv_2/%E5%87%B1%E5%B4%B4114Q2%E8%B2%A1%E5%A0%B1%E4%B8%8A%E5%82%B3%E6%AA%94.pdf
+  tw.5498#e32:
+    locator: 第 17 頁，附註十二，Advisor Move 列
+    published_date: '2025-08-08'
+    publisher: 凱崴電子股份有限公司
+    quote_check: found
+    title: 114 年第 2 季合併財務報告暨會計師核閱報告
+    url: https://www.key-ware.com.tw/Download/inv_2/%E5%87%B1%E5%B4%B4114Q2%E8%B2%A1%E5%A0%B1%E4%B8%8A%E5%82%B3%E6%AA%94.pdf
+  tw.5498#e33:
+    locator: 第 19 頁，附註十二，昆山滬崴子公司列
+    published_date: '2025-05-09'
+    publisher: 凱崴電子股份有限公司
+    quote_check: found
+    title: 114 年第 1 季合併財務報告暨會計師核閱報告
+    url: https://www.key-ware.com.tw/Download/inv_2/%E5%87%B1%E5%B4%B4114Q1%E8%B2%A1%E5%A0%B1%E7%94%A8%E5%8D%B0%E7%94%B3%E5%A0%B1%E6%AA%94.pdf
+  tw.5498#e34:
+    locator: 第 19 頁，附註十二，昆山滬崴持有昆山鐳崴列
+    published_date: '2025-05-09'
+    publisher: 凱崴電子股份有限公司
+    quote_check: found
+    title: 114 年第 1 季合併財務報告暨會計師核閱報告
+    url: https://www.key-ware.com.tw/Download/inv_2/%E5%87%B1%E5%B4%B4114Q1%E8%B2%A1%E5%A0%B1%E7%94%A8%E5%8D%B0%E7%94%B3%E5%A0%B1%E6%AA%94.pdf
+  tw.5498#e35:
+    locator: 第 18 頁，附註十二，佳緻子公司列
+    published_date: '2025-05-09'
+    publisher: 凱崴電子股份有限公司
+    quote_check: found
+    title: 114 年第 1 季合併財務報告暨會計師核閱報告
+    url: https://www.key-ware.com.tw/Download/inv_2/%E5%87%B1%E5%B4%B4114Q1%E8%B2%A1%E5%A0%B1%E7%94%A8%E5%8D%B0%E7%94%B3%E5%A0%B1%E6%AA%94.pdf
+  tw.5498#e36:
+    locator: 第 18 至 19 頁，附註十二，泰國子公司列及註二
+    published_date: '2025-05-09'
+    publisher: 凱崴電子股份有限公司
+    quote_check: found
+    title: 114 年第 1 季合併財務報告暨會計師核閱報告
+    url: https://www.key-ware.com.tw/Download/inv_2/%E5%87%B1%E5%B4%B4114Q1%E8%B2%A1%E5%A0%B1%E7%94%A8%E5%8D%B0%E7%94%B3%E5%A0%B1%E6%AA%94.pdf
+  tw.5498#e37:
+    locator: 公開資訊觀測站重大訊息轉載，第 2 項第 1 至 2 款
+    published_date: '2026-08-07'
+    publisher: 凱崴電子股份有限公司，MoneyDJ 理財網轉載
+    quote_check: found
+    title: 凱崴新增資金貸與金額達公告標準
+    url: https://m.moneydj.com/f1a.aspx?a=052c7113-08b8-4e14-8538-e5906639c157
+  tw.5498#e38:
+    locator: 2024 年沿革
+    published_date: null
+    publisher: 凱崴電子股份有限公司
+    quote_check: found
+    title: 公司沿革
+    url: https://www.key-ware.com.tw/tw/About/5/
+  tw.5498#e39:
+    locator: 第 19 頁，附註十二，湖北鐳崴子公司列及註三
+    published_date: '2025-05-09'
+    publisher: 凱崴電子股份有限公司
+    quote_check: found
+    title: 114 年第 1 季合併財務報告暨會計師核閱報告
+    url: https://www.key-ware.com.tw/Download/inv_2/%E5%87%B1%E5%B4%B4114Q1%E8%B2%A1%E5%A0%B1%E7%94%A8%E5%8D%B0%E7%94%B3%E5%A0%B1%E6%AA%94.pdf
+  tw.5498#e40:
+    locator: 第 19 頁，附註十二，註二
+    published_date: '2025-05-09'
+    publisher: 凱崴電子股份有限公司
+    quote_check: found
+    title: 114 年第 1 季合併財務報告暨會計師核閱報告
+    url: https://www.key-ware.com.tw/Download/inv_2/%E5%87%B1%E5%B4%B4114Q1%E8%B2%A1%E5%A0%B1%E7%94%A8%E5%8D%B0%E7%94%B3%E5%A0%B1%E6%AA%94.pdf
+  tw.5498#e41:
+    locator: 第 20 頁，附註十四，不動產、廠房及設備，第（三）款
+    published_date: '2025-05-09'
+    publisher: 凱崴電子股份有限公司
+    quote_check: found
+    title: 114 年第 1 季合併財務報告暨會計師核閱報告
+    url: https://www.key-ware.com.tw/Download/inv_2/%E5%87%B1%E5%B4%B4114Q1%E8%B2%A1%E5%A0%B1%E7%94%A8%E5%8D%B0%E7%94%B3%E5%A0%B1%E6%AA%94.pdf
+  tw.5498#e42:
+    locator: 第 20 頁，附註十四，第（三）款修訂合約
+    published_date: '2025-05-09'
+    publisher: 凱崴電子股份有限公司
+    quote_check: found
+    title: 114 年第 1 季合併財務報告暨會計師核閱報告
+    url: https://www.key-ware.com.tw/Download/inv_2/%E5%87%B1%E5%B4%B4114Q1%E8%B2%A1%E5%A0%B1%E7%94%A8%E5%8D%B0%E7%94%B3%E5%A0%B1%E6%AA%94.pdf
+  tw.5498#e43:
+    locator: 第 20 頁，附註十四，第（四）款
+    published_date: '2025-05-09'
+    publisher: 凱崴電子股份有限公司
+    quote_check: found
+    title: 114 年第 1 季合併財務報告暨會計師核閱報告
+    url: https://www.key-ware.com.tw/Download/inv_2/%E5%87%B1%E5%B4%B4114Q1%E8%B2%A1%E5%A0%B1%E7%94%A8%E5%8D%B0%E7%94%B3%E5%A0%B1%E6%AA%94.pdf
+  tw.5498#e44:
+    locator: 第 21 頁，附註十四，第（五）款，湖北鐳崴廠房工程
+    published_date: '2025-05-09'
+    publisher: 凱崴電子股份有限公司
+    quote_check: found
+    title: 114 年第 1 季合併財務報告暨會計師核閱報告
+    url: https://www.key-ware.com.tw/Download/inv_2/%E5%87%B1%E5%B4%B4114Q1%E8%B2%A1%E5%A0%B1%E7%94%A8%E5%8D%B0%E7%94%B3%E5%A0%B1%E6%AA%94.pdf
+  tw.5498#e45:
+    locator: 第 21 頁，附註十四，第（六）款，泰國廠房工程
+    published_date: '2025-05-09'
+    publisher: 凱崴電子股份有限公司
+    quote_check: found
+    title: 114 年第 1 季合併財務報告暨會計師核閱報告
+    url: https://www.key-ware.com.tw/Download/inv_2/%E5%87%B1%E5%B4%B4114Q1%E8%B2%A1%E5%A0%B1%E7%94%A8%E5%8D%B0%E7%94%B3%E5%A0%B1%E6%AA%94.pdf
+  tw.5498#e46:
+    locator: 第 17 頁，附註十二，泰國子公司註二
+    published_date: '2025-08-08'
+    publisher: 凱崴電子股份有限公司
+    quote_check: found
+    title: 114 年第 2 季合併財務報告暨會計師核閱報告
+    url: https://www.key-ware.com.tw/Download/inv_2/%E5%87%B1%E5%B4%B4114Q2%E8%B2%A1%E5%A0%B1%E4%B8%8A%E5%82%B3%E6%AA%94.pdf
+  tw.5498#e47:
+    locator: 重大訊息轉載，第 1 至 3 項
+    published_date: '2026-11-25'
+    publisher: 凱崴電子股份有限公司，StockGo 轉載
+    quote_check: found
+    title: 代子公司凱德精密工業股份有限公司公告向關係人取得不動產使用權資產
+    url: https://stockgo.tw/stock/5498/news/437025/
+  tw.5498#e48:
+    locator: 重大訊息轉載，第 5 至 6 項
+    published_date: '2026-11-25'
+    publisher: 凱崴電子股份有限公司，StockGo 轉載
+    quote_check: found
+    title: 代子公司凱德精密工業股份有限公司公告向關係人取得不動產使用權資產
+    url: https://stockgo.tw/stock/5498/news/437025/

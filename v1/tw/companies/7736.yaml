@@ -26,69 +26,118 @@ chain_stage:
   stage_name: 汽車零組件與模組
   tier: midstream
 primary_chain_position: midstream
-summary_short: 以汽車售後市場車門把手、車用鏡頭及其他維修零件的製造與銷售為主。
-summary_long: 虎山主要從事汽車售後市場零組件的設計、開發、製造與銷售，產品包括車門把手、車用鏡頭、停車感測器、車用主機，以及車窗升降機與扣件等維修零件。2025年車門把手占營收52.36%，為最大產品來源；鏡頭占12.69%、車用主機占10.11%，其他產品占24.84%。公司在汽車產業鏈屬中游零組件製造階段，並持有美國與越南子公司；越南子公司於2025年底仍在清算程序中。
+summary_short: 開發、生產及銷售汽車售後維修零件，以車門把手為主，另有車用鏡頭、感測器與主機。
+summary_long: 虎山以 HUSHAN 品牌開發、生產並銷售汽車售後維修零件。2025 年車門把手占營收 52.36%，為最大產品類別，鏡頭與車用主機分別占 12.69% 與 10.11%。產品也包括車窗升降機、車用扣件及門鎖等五金。部分後視鏡頭與超音波停車感測器分別取得 CAPA 702 與 703 認證。虎山也為美國郵政署新一代郵務車專案供應車載顯示與環景攝影系統，並於 2026 年入股緯恩工業，合作開發整合車燈、鏡頭及感測器的產品。
 segments:
 - evidence_ids:
-  - e2
-  id: handles
+  - e_handles
+  id: door_handles
   name: 車門把手
   period: '2025'
   revenue_share_pct: 52.36
 - evidence_ids:
-  - e3
+  - e_cameras
   id: cameras
   name: 鏡頭
   period: '2025'
   revenue_share_pct: 12.69
 - evidence_ids:
-  - e4
+  - e_head_units
   id: head_units
   name: 車用主機
   period: '2025'
   revenue_share_pct: 10.11
 - evidence_ids:
-  - e5
-  id: other_parts
+  - e_other
+  id: other_products
   name: 其他
   period: '2025'
   revenue_share_pct: 24.84
+main_theme: theme.ev
+themes:
+- also: []
+  stage: parts
+  theme: theme.ev
+  tier: midstream
 relations:
-  subsidiaries:
-  - as_of: '2025-12-31'
+  partners:
+  - as_of: 2025-02
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 美國全資子公司
+    detail: 車用鏡頭及超音波停車感測器認證標準
     details:
-    - 美國全資子公司
+    - 車用鏡頭及超音波停車感測器認證標準
+    edge: e8e0070354a41
+    evidence_level: primary
+    id: org.capa
+    name: Certified Automotive Parts Association
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2026-01
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 車燈、鏡頭與感測器整合開發
+    details:
+    - 車燈、鏡頭與感測器整合開發
+    edge: eedd3518065b9
+    evidence_level: media
+    id: org.taiwan-bull-motor-parts
+    name: 緯恩工業股份有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2026-01
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 北美汽車售後零組件通路合作
+    details:
+    - 北美汽車售後零組件通路合作
+    edge: ea271e7e3f72c
+    evidence_level: media
+    id: us.DORM
+    name: Dorman Products, Inc.
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  subsidiaries:
+  - as_of: 2025-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 美國汽車零件研發、認證及行銷服務
+    details:
+    - 美國汽車零件研發、認證及行銷服務
     edge: eff8bbe55ad02
     evidence_level: primary
     id: org.hushan-autoparts-us
-    name: HUSHAN AUTOPARTS INC.
+    name: Hushan Autoparts Inc.
     ranking_basis: unranked
     share_basis: null
     share_pct: null
     weight: 1
-  - as_of: '2025-12-31'
+  - as_of: 2025-12
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 越南全資子公司，清算尚未完成
+    detail: 越南汽車零件製造及買賣子公司
     details:
-    - 越南全資子公司，清算尚未完成
+    - 越南汽車零件製造及買賣子公司
     edge: e23b954b6d475
     evidence_level: primary
     id: org.hushan-autoparts-vietnam
-    name: Hushan Autoparts (Vietnam) Company Limited.
+    name: Hushan Autoparts (Vietnam) Company Limited
     ranking_basis: unranked
     share_basis: null
     share_pct: null
     weight: 1
-  - as_of: '2025-12-31'
+  - as_of: 2025-12
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 全資子公司，年底尚未出資
+    detail: 全資投資子公司
     details:
-    - 全資子公司，年底尚未出資
+    - 全資投資子公司
     edge: ed78749f5629c
     evidence_level: primary
     id: org.hushan-global
@@ -97,74 +146,494 @@ relations:
     share_basis: null
     share_pct: null
     weight: 1
+  suppliers:
+  - as_of: 2025-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 塑膠粒
+    details:
+    - 塑膠粒
+    edge: ec4a11e36d402
+    evidence_level: primary
+    id: org.chimei
+    name: 奇美實業股份有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2026-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 車用鏡頭用光學鏡片組
+    details:
+    - 車用鏡頭用光學鏡片組
+    edge: e0fcd5fe45d8b
+    evidence_level: primary
+    id: org.nidec-lens
+    name: Nidec Lens
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2026-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 車用鏡頭用 CMOS 影像感測器
+    details:
+    - 車用鏡頭用 CMOS 影像感測器
+    edge: e235688513990
+    evidence_level: primary
+    id: us.ON
+    name: onsemi
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  transactions:
+  - amount: null
+    as_of: 2026-07
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 共同出資成立汽車售後零件商務平台
+    details:
+    - 共同出資成立汽車售後零件商務平台
+    edge: e2c39a8cf184b
+    event_date: '2026-07-09'
+    events:
+    - amount: null
+      detail: 共同出資成立汽車售後零件商務平台
+      event_date: '2026-07-09'
+    evidence_level: media
+    id: org.101-autotech
+    name: 美鑫車用控股股份有限公司
+    ranking_basis: unranked
+    role: party
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: 新台幣36,937仟元（含稅）
+    as_of: '2025-09-25'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 自地委建廠辦自動倉儲工程
+    details:
+    - 自地委建廠辦自動倉儲工程
+    edge: e40c9e289ec53
+    event_date: '2025-09-25'
+    events:
+    - amount: 新台幣36,937仟元（含稅）
+      detail: 自地委建廠辦自動倉儲工程
+      event_date: '2025-09-25'
+    evidence_level: primary
+    id: org.alp
+    name: 永聯物流開發股份有限公司
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: 新台幣39,270仟元（含稅）
+    as_of: '2025-09-25'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 自地委建廠辦自動倉儲工程
+    details:
+    - 自地委建廠辦自動倉儲工程
+    edge: eb26a163f6aa3
+    event_date: '2025-09-25'
+    events:
+    - amount: 新台幣39,270仟元（含稅）
+      detail: 自地委建廠辦自動倉儲工程
+      event_date: '2025-09-25'
+    evidence_level: primary
+    id: org.dengyan-technology
+    name: 登彥科技股份有限公司
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: 新台幣199,710,250元
+    as_of: '2025-04-10'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 新北市瑞芳區傑魚段土地及建物出售
+    details:
+    - 新北市瑞芳區傑魚段土地及建物出售
+    edge: eac65a81b7491
+    event_date: '2025-04-10'
+    events:
+    - amount: 新台幣199,710,250元
+      detail: 新北市瑞芳區傑魚段土地及建物出售
+      event_date: '2025-04-10'
+    evidence_level: primary
+    id: org.fengchao-aerospace
+    name: 豐兆航太股份有限公司
+    ranking_basis: unranked
+    role: seller
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: 70萬美元
+    as_of: '2025-02-21'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 對美國全資子公司追加出資
+    details:
+    - 對美國全資子公司追加出資
+    edge: e680d832c4a26
+    event_date: null
+    events:
+    - amount: 70萬美元
+      detail: 對美國全資子公司追加出資
+      event_date: null
+    evidence_level: primary
+    id: org.hushan-autoparts-us
+    name: Hushan Autoparts Inc.
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: 新台幣162,000仟元（含稅）
+    as_of: '2024-12-02'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 瑞芳自建廠辦機電工程
+    details:
+    - 瑞芳自建廠辦機電工程
+    edge: e5fea216be848
+    event_date: '2024-12-02'
+    events:
+    - amount: 新台幣162,000仟元（含稅）
+      detail: 瑞芳自建廠辦機電工程
+      event_date: '2024-12-02'
+    evidence_level: primary
+    id: org.longtong-engineering
+    name: 隆通工程股份有限公司
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: 新台幣6,000萬元
+    as_of: '2026-01-29'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 參與車燈廠現金增資
+    details:
+    - 參與車燈廠現金增資
+    edge: e31b00afe9abd
+    event_date: '2026-01-28'
+    events:
+    - amount: 新台幣6,000萬元
+      detail: 參與車燈廠現金增資
+      event_date: '2026-01-28'
+    evidence_level: media
+    id: org.taiwan-bull-motor-parts
+    name: 緯恩工業股份有限公司
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: 新台幣835,880仟元（含稅）
+    as_of: '2024-08-13'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 瑞芳頂坪路 58 號廠辦大樓營造工程
+    details:
+    - 瑞芳頂坪路 58 號廠辦大樓營造工程
+    edge: e950d000e918d
+    event_date: '2024-08-13'
+    events:
+    - amount: 新台幣835,880仟元（含稅）
+      detail: 瑞芳頂坪路 58 號廠辦大樓營造工程
+      event_date: '2024-08-13'
+    evidence_level: primary
+    id: org.xuyuan-construction
+    name: 旭源營造工程股份有限公司
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+unresolved_mentions:
+- 2025 年報匿名客戶 A 公司及 B 公司，後者涉及郵務車量產出貨。
+- 2025 年報匿名主要供應商 Company I、Company II 及 C…
+- 2025 年報匿名鋅合金供應商 Company Mao、Company Ji，…
+- 美國郵政署郵務車專案的直接下單法人。
 website: http://www.huhandle.com/
 tax_id: '34556891'
 incorporated: '1983-01-10'
 listed: '2025-03-18'
-as_of: '2026-10-20'
+as_of: '2026-12-03'
 confidence: ai_cross_checked
 has_research: true
 evidence:
-  tw.7736#e1:
-    locator: 公司介紹首段
+  tw.7736#e_101_investment:
+    locator: 內文，美鑫出資成員及成立背景
+    published_date: '2026-10-21'
+    publisher: 虎山實業股份有限公司，轉載 NNA 報導
+    quote_check: found
+    title: シークス（SIIX）入股 101 AutoTech
+    url: https://www.huhandle.com/zh/blogs/news/siix-invests-in-101-autotech
+  tw.7736#e_101_launch:
+    locator: 產業聯盟串聯製造能量，共拓國際市場版圖
+    published_date: '2026-08-17'
+    publisher: 中華民國對外貿易發展協會
+    quote_check: found
+    title: 《韌性成長篇》 匯聚臺灣製造深厚底蘊 串聯供應鏈拓展海外 打造汽配競爭新格局
+    url: https://info.taiwantrade.com/News_Content_Businessinfo.aspx?n=911&s=203398
+  tw.7736#e_brand:
+    locator: 虎山實業，公司簡介首段
     published_date: null
     publisher: 虎山實業股份有限公司
     quote_check: found
     title: 關於我們
     url: https://www.huhandle.com/zh/pages/about-hushan
-  tw.7736#e2:
-    locator: 印刷第59頁／PDF第64頁，產品營收表Door handles列，2025年占比欄
-    published_date: '2026-06-03'
-    publisher: 虎山實業股份有限公司
-    quote_check: not_found
-    title: HUSHAN AUTOPARTS INC. 2025 Annual Report
-    url: https://cdn.financialreports.eu/financialreports/media/filings/52691/2026/RNS/52691_rns_2026-06-03_97ec4386-b724-4d58-b8ce-e469f2e932f9.pdf
-  tw.7736#e3:
-    locator: 印刷第59頁／PDF第64頁，產品營收表Rear View Camera列，2025年占比欄
-    published_date: '2026-06-03'
-    publisher: 虎山實業股份有限公司
-    quote_check: not_found
-    title: HUSHAN AUTOPARTS INC. 2025 Annual Report
-    url: https://cdn.financialreports.eu/financialreports/media/filings/52691/2026/RNS/52691_rns_2026-06-03_97ec4386-b724-4d58-b8ce-e469f2e932f9.pdf
-  tw.7736#e4:
-    locator: 印刷第59頁／PDF第64頁，產品營收表Automotive head unit列，2025年占比欄
-    published_date: '2026-06-03'
-    publisher: 虎山實業股份有限公司
-    quote_check: not_found
-    title: HUSHAN AUTOPARTS INC. 2025 Annual Report
-    url: https://cdn.financialreports.eu/financialreports/media/filings/52691/2026/RNS/52691_rns_2026-06-03_97ec4386-b724-4d58-b8ce-e469f2e932f9.pdf
-  tw.7736#e5:
-    locator: 印刷第59頁／PDF第64頁，產品營收表Others列，2025年占比欄
-    published_date: '2026-06-03'
-    publisher: 虎山實業股份有限公司
-    quote_check: not_found
-    title: HUSHAN AUTOPARTS INC. 2025 Annual Report
-    url: https://cdn.financialreports.eu/financialreports/media/filings/52691/2026/RNS/52691_rns_2026-06-03_97ec4386-b724-4d58-b8ce-e469f2e932f9.pdf
-  tw.7736#e6:
-    locator: 印刷第54頁／PDF第59頁，轉投資事業持股表，公司投資股數與持股比例欄
+  tw.7736#e_cameras:
+    locator: 印刷頁 59，Business proportion，Rear View Camera 列
     published_date: '2026-06-03'
     publisher: 虎山實業股份有限公司
     quote_check: found
     title: HUSHAN AUTOPARTS INC. 2025 Annual Report
-    url: https://cdn.financialreports.eu/financialreports/media/filings/52691/2026/RNS/52691_rns_2026-06-03_97ec4386-b724-4d58-b8ce-e469f2e932f9.pdf
-  tw.7736#e7:
-    locator: 印刷第54頁／PDF第59頁，轉投資事業持股表越南子公司列及Note 1清算說明
+    url: https://cdn.financialreports.eu/financialreports/media/filings/52691/2026/RNS/52691_rns_2026-06-03_97ec4386-b724-4d58-b8ce-e469f2e932f9.pdf#page=64
+  tw.7736#e_capa:
+    locator: 第 1 頁，新聞稿第二段
+    published_date: '2023-08-03'
+    publisher: Certified Automotive Parts Association
+    quote_check: unreachable
+    title: CAPA Announces Certification of Hushan Autoparts Ultrasonic Sensors
+    url: https://www.capacertified.org/uploads/2023/08/CAPA%20Press%20Release_Hushan%20Certified%20Sensors.pdf#page=1
+  tw.7736#e_capa_collaboration:
+    locator: 上市前業績發表會新聞稿，CAPA 合作段
+    published_date: '2025-02-18'
+    publisher: 虎山實業股份有限公司
+    quote_check: found
+    title: 全球AM車門把手製造龍頭 虎山營收多元拚成長
+    url: https://www.huhandle.com/zh/blogs/news/global-am-car-door-handle-leader-tiger-hill-expands-revenue-streams-for-growth
+  tw.7736#e_catalog_notice:
+    locator: 產品型錄頁尾，零件來源說明
+    published_date: null
+    publisher: 虎山實業股份有限公司
+    quote_check: unreachable
+    title: 商品 Tesla
+    url: https://www.huhandle.com/zh/collections/all/maker_tesla
+  tw.7736#e_chimei:
+    locator: 印刷頁 75，主要原料之供應狀況
+    published_date: '2025-06-06'
+    publisher: 虎山實業股份有限公司
+    quote_check: found
+    title: 虎山實業股份有限公司 113 年度年報
+    url: https://cdn.shopify.com/s/files/1/0552/7853/4759/files/2025_yearly_report.pdf?v=1784703643#page=79
+  tw.7736#e_chimei_2025:
+    locator: 印刷頁 83，主要原料供應商表
     published_date: '2026-06-03'
     publisher: 虎山實業股份有限公司
     quote_check: found
     title: HUSHAN AUTOPARTS INC. 2025 Annual Report
-    url: https://cdn.financialreports.eu/financialreports/media/filings/52691/2026/RNS/52691_rns_2026-06-03_97ec4386-b724-4d58-b8ce-e469f2e932f9.pdf
-  tw.7736#e8:
-    locator: 印刷第54頁／PDF第59頁，轉投資事業持股表Hushan Global Inc.列及Note 2設立與出資說明
+    url: https://cdn.financialreports.eu/financialreports/media/filings/52691/2026/RNS/52691_rns_2026-06-03_97ec4386-b724-4d58-b8ce-e469f2e932f9.pdf#page=88
+  tw.7736#e_cmos:
+    locator: Product Description，Advanced Image Sensing Technology
+    published_date: null
+    publisher: 虎山實業股份有限公司
+    quote_check: unreachable
+    title: HU-FDL353-OECA
+    url: https://www.huhandle.com/zh/products/hu-fdl353-oeca
+  tw.7736#e_construction:
+    locator: 重大訊息第 3、4 欄
+    published_date: '2024-08-14'
+    publisher: 公開資訊觀測站，玉山證券轉載申報原文
+    quote_check: found
+    title: 虎山董事會通過自地委建廠辦大樓工程及購置設備總預算案
+    url: https://m.esunsec.com.tw/news/instant-detail.aspx?id=%7BA1529D12-D338-4BDE-8C77-9BD720F97B7E%7D
+  tw.7736#e_construction_confirmation:
+    locator: 新聞內文首段，承攬工程及地址
+    published_date: '2025-11-27'
+    publisher: 旭源營造工程股份有限公司
+    quote_check: found
+    title: 賀虎山實業上樑典禮2025/11/27吉時上樑
+    url: https://www.xuyuan158.com.tw/news/13
+  tw.7736#e_dorman:
+    locator: 內文末段，具名通路合作
+    published_date: '2026-01-29'
+    publisher: 經濟日報
+    quote_check: found
+    title: 虎山投資緯恩 獲利喊衝
+    url: https://money.udn.com/money/story/5710/9297362
+  tw.7736#e_ev_fitment:
+    locator: Detailed Applications，Tesla 適用車款表
+    published_date: null
+    publisher: 虎山實業股份有限公司
+    quote_check: unreachable
+    title: HU-TS4001-TG
+    url: https://www.huhandle.com/products/hu-ts4001-tg
+  tw.7736#e_ev_part:
+    locator: 產品名稱與適用車款表，另列 Model 3
+    published_date: null
+    publisher: 虎山實業股份有限公司
+    quote_check: unreachable
+    title: HU-TS4001-TG
+    url: https://www.huhandle.com/products/hu-ts4001-tg
+  tw.7736#e_global_holding:
+    locator: 印刷頁 93，轉投資事業持股比率表
     published_date: '2026-06-03'
     publisher: 虎山實業股份有限公司
     quote_check: found
     title: HUSHAN AUTOPARTS INC. 2025 Annual Report
-    url: https://cdn.financialreports.eu/financialreports/media/filings/52691/2026/RNS/52691_rns_2026-06-03_97ec4386-b724-4d58-b8ce-e469f2e932f9.pdf
-  tw.7736#e9:
-    locator: 印刷第67頁／PDF第72頁，產業概況，說明售後零組件設計、開發、製造、銷售及產業位置
+    url: https://cdn.financialreports.eu/financialreports/media/filings/52691/2026/RNS/52691_rns_2026-06-03_97ec4386-b724-4d58-b8ce-e469f2e932f9.pdf#page=98
+  tw.7736#e_global_registration:
+    locator: 附註十一，子公司持股表註 3
+    published_date: '2026-05-22'
+    publisher: 虎山實業股份有限公司
+    quote_check: unreachable
+    title: 虎山實業股份有限公司 2025 年度個體財務報告英文版
+    url: https://financialfilings.com/filings/hushan-7736/annual-report/2026/46759683/
+  tw.7736#e_handles:
+    locator: 印刷頁 59，Business proportion，Door handles 列
     published_date: '2026-06-03'
     publisher: 虎山實業股份有限公司
     quote_check: found
     title: HUSHAN AUTOPARTS INC. 2025 Annual Report
-    url: https://cdn.financialreports.eu/financialreports/media/filings/52691/2026/RNS/52691_rns_2026-06-03_97ec4386-b724-4d58-b8ce-e469f2e932f9.pdf
+    url: https://cdn.financialreports.eu/financialreports/media/filings/52691/2026/RNS/52691_rns_2026-06-03_97ec4386-b724-4d58-b8ce-e469f2e932f9.pdf#page=64
+  tw.7736#e_hardware:
+    locator: Featured Product Categories
+    published_date: null
+    publisher: 虎山實業股份有限公司
+    quote_check: found
+    title: HUSHAN Autoparts Inc.
+    url: https://www.huhandle.com/
+  tw.7736#e_head_units:
+    locator: 印刷頁 59，Business proportion，Automotive head unit 列
+    published_date: '2026-06-03'
+    publisher: 虎山實業股份有限公司
+    quote_check: found
+    title: HUSHAN AUTOPARTS INC. 2025 Annual Report
+    url: https://cdn.financialreports.eu/financialreports/media/filings/52691/2026/RNS/52691_rns_2026-06-03_97ec4386-b724-4d58-b8ce-e469f2e932f9.pdf#page=64
+  tw.7736#e_market:
+    locator: 虎山實業，公司簡介首段
+    published_date: null
+    publisher: 虎山實業股份有限公司
+    quote_check: found
+    title: 關於我們
+    url: https://www.huhandle.com/zh/pages/about-hushan
+  tw.7736#e_mep:
+    locator: 重大訊息第 3、4 欄及其他敘明事項
+    published_date: '2024-12-02'
+    publisher: 公開資訊觀測站，MoneyDJ 轉載申報原文
+    quote_check: found
+    title: 虎山自地委建廠辦大樓機電工程，計1.62億元(補充)
+    url: https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=0da77659-c8d6-4ec4-ae9b-b6aa0b3347ec
+  tw.7736#e_operations:
+    locator: 第 1 頁，主要經營業務
+    published_date: null
+    publisher: 臺灣證券交易所
+    quote_check: found
+    title: 虎山實業股份有限公司（股票代號：7736）個股資訊
+    url: https://www.twse.com.tw/pdf/ch/7736_ch.pdf#page=1
+  tw.7736#e_optical_lens:
+    locator: Product Description，Premium Lens and Field of View
+    published_date: null
+    publisher: 虎山實業股份有限公司
+    quote_check: unreachable
+    title: HU-FDL353-OECA
+    url: https://www.huhandle.com/zh/products/hu-fdl353-oeca
+  tw.7736#e_optics_suppliers:
+    locator: 虎山實業，公司簡介車用鏡頭段
+    published_date: null
+    publisher: 虎山實業股份有限公司
+    quote_check: found
+    title: 關於我們
+    url: https://www.huhandle.com/zh/pages/about-hushan
+  tw.7736#e_other:
+    locator: 印刷頁 59，Business proportion，Others 列
+    published_date: '2026-06-03'
+    publisher: 虎山實業股份有限公司
+    quote_check: found
+    title: HUSHAN AUTOPARTS INC. 2025 Annual Report
+    url: https://cdn.financialreports.eu/financialreports/media/filings/52691/2026/RNS/52691_rns_2026-06-03_97ec4386-b724-4d58-b8ce-e469f2e932f9.pdf#page=64
+  tw.7736#e_postal_application:
+    locator: 故事，第二段
+    published_date: null
+    publisher: 美鑫車用控股股份有限公司
+    quote_check: unreachable
+    title: 虎山實業股份有限公司
+    url: https://101autotech.com/zh/collections/member-hushan
+  tw.7736#e_postal_ship:
+    locator: 上市前業績發表會新聞稿，郵務車出貨段
+    published_date: '2025-02-18'
+    publisher: 虎山實業股份有限公司
+    quote_check: found
+    title: 全球AM車門把手製造龍頭 虎山營收多元拚成長
+    url: https://www.huhandle.com/zh/blogs/news/global-am-car-door-handle-leader-tiger-hill-expands-revenue-streams-for-growth
+  tw.7736#e_property_sale:
+    locator: 重大訊息第 1 至 4 欄，標的、價金及相對人
+    published_date: '2025-04-10'
+    publisher: 公開資訊觀測站，MoneyDJ 轉載申報原文
+    quote_check: found
+    title: 虎山處分新北市瑞芳區不動產，預估淨處分利益約1.03億元
+    url: https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=d27ee970-0d7f-46fa-8b4c-469ed82b3936
+  tw.7736#e_tbm_announcement:
+    locator: 內文首段，虎山同日宣布的增資案
+    published_date: '2026-01-28'
+    publisher: 自由財經
+    quote_check: found
+    title: 虎山策略投資智慧車燈廠緯恩 取得1席董事
+    url: https://ec.ltn.com.tw/article/breakingnews/5325182
+  tw.7736#e_tbm_collaboration:
+    locator: 內文第二段，技術合作範圍
+    published_date: '2026-01-29'
+    publisher: 經濟日報
+    quote_check: found
+    title: 虎山投資緯恩 獲利喊衝
+    url: https://money.udn.com/money/story/5710/9297362
+  tw.7736#e_tbm_stake:
+    locator: 內文第二段，投資金額與股權
+    published_date: '2026-01-29'
+    publisher: 經濟日報
+    quote_check: found
+    title: 虎山投資緯恩 獲利喊衝
+    url: https://money.udn.com/money/story/5710/9297362
+  tw.7736#e_us_investment:
+    locator: 附註十一，子公司持股表註 1
+    published_date: '2026-05-22'
+    publisher: 虎山實業股份有限公司
+    quote_check: unreachable
+    title: 虎山實業股份有限公司 2025 年度個體財務報告英文版
+    url: https://financialfilings.com/filings/hushan-7736/annual-report/2026/46759683/
+  tw.7736#e_us_sub:
+    locator: 附表，被投資公司名稱、所在地區等相關資訊，美國子公司列
+    published_date: '2026-05-22'
+    publisher: 虎山實業股份有限公司
+    quote_check: unreachable
+    title: 虎山實業股份有限公司 2025 年度個體財務報告英文版
+    url: https://financialfilings.com/filings/hushan-7736/annual-report/2026/46759683/
+  tw.7736#e_vn_announcement:
+    locator: 重大訊息第 2 至 5 欄
+    published_date: '2025-08-12'
+    publisher: 公開資訊觀測站，MoneyDJ 轉載申報原文
+    quote_check: found
+    title: 虎山 公告本公司董事會決議解散清算子公司
+    url: https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=f5e9a31f-6a40-49f2-b0f0-f491c52f1616
+  tw.7736#e_vn_sub:
+    locator: 附註十一，子公司持股表及註 2
+    published_date: '2026-05-22'
+    publisher: 虎山實業股份有限公司
+    quote_check: unreachable
+    title: 虎山實業股份有限公司 2025 年度個體財務報告英文版
+    url: https://financialfilings.com/filings/hushan-7736/annual-report/2026/46759683/
+  tw.7736#e_warehouse_alp:
+    locator: 重大訊息第 6 欄，個別契約金額
+    published_date: '2025-09-25'
+    publisher: 公開資訊觀測站，MoneyDJ 轉載申報原文
+    quote_check: found
+    title: 虎山 公告本公司自地委建廠辦大樓工程事宜(自動倉儲工程/補充113年8月13日公告)
+    url: https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=6d5b12ad-4d0e-4a70-8476-72186451fdd2
+  tw.7736#e_warehouse_dengyan:
+    locator: 重大訊息第 6 欄，個別契約金額
+    published_date: '2025-09-25'
+    publisher: 公開資訊觀測站，MoneyDJ 轉載申報原文
+    quote_check: found
+    title: 虎山 公告本公司自地委建廠辦大樓工程事宜(自動倉儲工程/補充113年8月13日公告)
+    url: https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=6d5b12ad-4d0e-4a70-8476-72186451fdd2

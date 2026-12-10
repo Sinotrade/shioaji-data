@@ -17,46 +17,55 @@ industry:
   l3: mach.automation
   l3_name: 工業自動化與機器人
   l3_name_en: Industrial Automation & Robotics
-primary_chain_position: not_applicable
-summary_short: 易發集團銷售自動化製程設備、設備代工及鋁擠型機械架構。
-summary_long: 易發集團的營收涵蓋鋁擠型機械架構、設備代工及跨產業自動化設備。2025年合併營收中，鋁擠型機械架構占31.89%，半導體設備占20.54%，設備代工占18.97%；鋁擠型設計製造及設備代工業務涉及子公司東野精機。易發本身的產品包括全自動晶圓檢查機、ILB內引線鍵合機及AI伺服器自動化組裝線。公司與南亞科技合作導入晶圓檢測專利及AI軟體技術，並與美超微、群光電能等業者參與貨櫃式超級算力櫃的概念驗證。官網亦揭露曾切入CoWoS先進封裝製程供應鏈。
+primary_chain_position: midstream
+summary_short: 以鋁擠型機架等系統化組件為最大營收來源，並銷售精密自動化設備及提供設備代工。
+summary_long: 易發精機開發客製化精密製程設備，集團旗下東野精機提供鋁擠型機械架構與設備代工。2026年前三季，系統化組件占合併營收39%，為最大產品線，生醫及新能源業務分別占21%及13%。集團設備涵蓋晶圓與玻璃基板光學檢測、顯示面板貼合、隱形眼鏡製造與檢測，以及動力電池端蓋板自動組裝。公司在法說會列出台積電與南亞科為半導體客戶，另與南亞科合作導入晶圓影像分析技術，並與群電及美超微共同驗證液冷貨櫃式算力櫃。
 segments:
 - evidence_ids:
-  - e2
-  id: seg_frame
-  name: 鋁擠型機械架構產品
-  period: '2025'
-  revenue_share_pct: 31.89
+  - e02
+  - e03
+  id: system_components
+  name: 系統化組件
+  period: 2026年前三季
+  revenue_share_pct: 39
 - evidence_ids:
-  - e3
-  id: seg_oem
-  name: 設備代工業務
-  period: '2025'
-  revenue_share_pct: 18.97
+  - e02
+  - e03
+  id: biomedical
+  name: 生醫
+  period: 2026年前三季
+  revenue_share_pct: 21
 - evidence_ids:
-  - e4
-  id: seg_semi
-  name: 半導體產業設備業務
-  period: '2025'
-  revenue_share_pct: 20.54
+  - e02
+  - e03
+  id: new_energy
+  name: 新能源
+  period: 2026年前三季
+  revenue_share_pct: 13
 - evidence_ids:
-  - e5
-  id: seg_automation
-  name: 其他產業自動化設備
-  period: '2025'
-  revenue_share_pct: 16.83
+  - e02
+  id: equipment_oem
+  name: 設備代工
+  period: 2026年前三季
+  revenue_share_pct: 11
 - evidence_ids:
-  - e6
-  id: seg_display
-  name: 光電產業設備
-  period: '2025'
-  revenue_share_pct: 5.35
+  - e02
+  id: automation
+  name: 自動化設備
+  period: 2026年前三季
+  revenue_share_pct: 6
 - evidence_ids:
-  - e7
-  id: seg_battery
-  name: 動力電池產業設備
-  period: '2025'
-  revenue_share_pct: 6.42
+  - e02
+  id: optoelectronics
+  name: 光電
+  period: 2026年前三季
+  revenue_share_pct: 5
+- evidence_ids:
+  - e02
+  id: semiconductor
+  name: 半導體
+  period: 2026年前三季
+  revenue_share_pct: 5
 main_theme: theme.ai_server
 themes:
 - also: []
@@ -71,14 +80,36 @@ themes:
   stage: equipment
   theme: theme.cowos
   tier: upstream
+- also: []
+  stage: system
+  theme: theme.liquid_cooling
+  tier: downstream
+- also: []
+  stage: packaging
+  theme: theme.cpo
+  tier: midstream
 relations:
   customers:
-  - as_of: '2025-12-01'
+  - as_of: '2026-11-30'
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 公司法說揭露的客戶；採購品項未揭露
+    detail: 隱形眼鏡生產設備
     details:
-    - 公司法說揭露的客戶；採購品項未揭露
+    - 隱形眼鏡生產設備
+    edge: e53064945b86a
+    evidence_level: primary
+    id: org.innova-vision
+    name: 昱嘉科技
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-11-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 半導體設備
+    details:
+    - 半導體設備
     edge: ef4d725643e27
     evidence_level: other
     id: tw.2330
@@ -87,15 +118,71 @@ relations:
     share_basis: null
     share_pct: null
     weight: 1
+  - as_of: '2026-11-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 半導體設備
+    details:
+    - 半導體設備
+    edge: e3f66a6a4895e
+    evidence_level: other
+    id: tw.2408
+    name: 南亞科
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-11-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 半導體設備
+    details:
+    - 半導體設備
+    edge: ee9c26f40912e
+    evidence_level: other
+    id: tw.3481
+    name: 群創
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-11-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 隱形眼鏡生產設備
+    details:
+    - 隱形眼鏡生產設備
+    edge: e5644f1964e71
+    evidence_level: other
+    id: tw.6782
+    name: 視陽
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-11-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 光纖陣列與透鏡光耦合機
+    details:
+    - 光纖陣列與透鏡光耦合機
+    edge: e2599a5365036
+    evidence_level: other
+    id: us.AAOI
+    name: Applied Optoelectronics
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
   partners:
   - as_of: '2024-12-18'
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 儲能產品台灣代理權
+    detail: 儲能設備臺灣代理
     details:
-    - 儲能產品台灣代理權
+    - 儲能設備臺灣代理
     edge: e83858f2cd1bc
-    evidence_level: other
+    evidence_level: primary
     id: org.freedom-won
     name: Freedom Won
     ranking_basis: unranked
@@ -105,53 +192,53 @@ relations:
   - as_of: '2025-03-26'
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 晶圓檢測與SiC製程測試方案合作
+    detail: SiC 晶圓檢測與老化測試整合
     details:
-    - 晶圓檢測與SiC製程測試方案合作
+    - SiC 晶圓檢測與老化測試整合
     edge: eadb802c55fc4
-    evidence_level: other
+    evidence_level: primary
     id: org.pentamaster
     name: Pentamaster
     ranking_basis: unranked
     share_basis: null
     share_pct: null
     weight: 1
-  - as_of: '2025-05-12'
+  - as_of: '2025-05-15'
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: WIC晶圓檢測專利授權與AI軟體技術移轉
+    detail: WIC 專利授權與 AI 軟體技轉
     details:
-    - WIC晶圓檢測專利授權與AI軟體技術移轉
+    - WIC 專利授權與 AI 軟體技轉
     edge: e76e1b6cd8612
-    evidence_level: other
+    evidence_level: primary
     id: tw.2408
     name: 南亞科
     ranking_basis: unranked
     share_basis: null
     share_pct: null
     weight: 1
-  - as_of: '2025-12-23'
+  - as_of: 2025-12
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 貨櫃式超級算力櫃聯合概念驗證
+    detail: 貨櫃式算力櫃概念驗證
     details:
-    - 貨櫃式超級算力櫃聯合概念驗證
+    - 貨櫃式算力櫃概念驗證
     edge: e3602648c73d6
-    evidence_level: other
+    evidence_level: media
     id: tw.6412
     name: 群電
     ranking_basis: unranked
     share_basis: null
     share_pct: null
     weight: 1
-  - as_of: '2025-12-23'
+  - as_of: 2025-12
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 貨櫃式超級算力櫃聯合概念驗證
+    detail: 貨櫃式算力櫃概念驗證
     details:
-    - 貨櫃式超級算力櫃聯合概念驗證
+    - 貨櫃式算力櫃概念驗證
     edge: ebbb0efb534c4
-    evidence_level: other
+    evidence_level: media
     id: us.SMCI
     name: Supermicro
     ranking_basis: unranked
@@ -159,16 +246,100 @@ relations:
     share_pct: null
     weight: 1
   subsidiaries:
-  - as_of: '2025-12-01'
+  - as_of: 2025-12
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 設備代工與系統化組件子公司
+    detail: 香港投資控股子公司
     details:
-    - 設備代工與系統化組件子公司
-    edge: ee289206115b5
-    evidence_level: other
-    id: org.east-field-corporation
+    - 香港投資控股子公司
+    edge: e43bbb100817a
+    evidence_level: primary
+    id: org.east-field-holdings-hk
+    name: East Field Holdings (H.K.) Ltd.
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2025-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 昆山設備生產子公司
+    details:
+    - 昆山設備生產子公司
+    edge: e4cfebb3337cd
+    evidence_level: primary
+    id: org.efc-intelligent-kunshan
+    name: 易發智能裝備(昆山)有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2025-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 海外控股子公司
+    details:
+    - 海外控股子公司
+    edge: e27b348ab13d4
+    evidence_level: primary
+    id: org.euro-treasure
+    name: EURO Treasure Inc.
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2025-09
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 工業機械設備與精密零組件
+    details:
+    - 工業機械設備與精密零組件
+    edge: e63a0006d82d2
+    evidence_level: primary
+    id: org.nifuku-precision
+    name: 日福精工股份有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-06-17'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 昆山設備生產子公司
+    details:
+    - 昆山設備生產子公司
+    edge: e36e86deb539d
+    evidence_level: primary
+    id: org.tono-kunshan
+    name: 東野精機(昆山)有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2025-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 鋁擠型機械架構與設備代工子公司
+    details:
+    - 鋁擠型機械架構與設備代工子公司
+    edge: e0c5b0ba3d7a3
+    evidence_level: primary
+    id: org.tono-precision
     name: 東野精機股份有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2025-09
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 新設資訊系統子公司
+    details:
+    - 新設資訊系統子公司
+    edge: e89c7d970601a
+    evidence_level: primary
+    id: org.ziyun-intelligent
+    name: 資云智能股份有限公司
     ranking_basis: unranked
     share_basis: null
     share_pct: null
@@ -177,11 +348,25 @@ relations:
   - as_of: '2026-03-20'
     confidence: ai_cross_checked
     counterparty_shares: []
+    detail: 空壓元件
+    details:
+    - 空壓元件
+    edge: e9da6e1ff558a
+    evidence_level: primary
+    id: jp.6273
+    name: SMC
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-03-20'
+    confidence: ai_cross_checked
+    counterparty_shares: []
     detail: 電控元件
     details:
     - 電控元件
     edge: e415699507958
-    evidence_level: other
+    evidence_level: primary
     id: jp.6645
     name: OMRON Corporation
     ranking_basis: unranked
@@ -195,7 +380,7 @@ relations:
     details:
     - 電控元件
     edge: e3ad0701798ce
-    evidence_level: other
+    evidence_level: primary
     id: jp.6861
     name: KEYENCE
     ranking_basis: unranked
@@ -209,192 +394,438 @@ relations:
     details:
     - 傳動元件
     edge: e018d4056407d
-    evidence_level: other
+    evidence_level: primary
     id: tw.2049
     name: 上銀
     ranking_basis: unranked
     share_basis: null
     share_pct: null
     weight: 1
+  - as_of: '2024-10-17'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: YLS-6KW-AMB 雷射源
+    details:
+    - YLS-6KW-AMB 雷射源
+    edge: e781df8b565ba
+    evidence_level: primary
+    id: us.IPGP
+    name: IPG Photonics Corporation
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  transactions:
+  - amount: null
+    as_of: '2026-06-17'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 昆山東野全數股權集團內移轉
+    details:
+    - 昆山東野全數股權集團內移轉
+    edge: eddd81a15780b
+    event_date: '2026-06-17'
+    events:
+    - amount: null
+      detail: 昆山東野全數股權集團內移轉
+      event_date: '2026-06-17'
+    evidence_level: primary
+    id: org.east-field-holdings-hk
+    name: East Field Holdings (H.K.) Ltd.
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: 不超過新台幣40,000千元
+    as_of: '2025-11-11'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 擬參與昱嘉科技增資
+    details:
+    - 擬參與昱嘉科技增資
+    edge: e8c3f28053c0f
+    event_date: '2025-11-11'
+    events:
+    - amount: 不超過新台幣40,000千元
+      detail: 擬參與昱嘉科技增資
+      event_date: '2025-11-11'
+    evidence_level: primary
+    id: org.innova-vision
+    name: 昱嘉科技
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: 美金五百萬元
+    as_of: '2025-03-12'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 私募基金投資決議
+    details:
+    - 私募基金投資決議
+    edge: e4daa5d1da0bc
+    event_date: '2025-03-12'
+    events:
+    - amount: 美金五百萬元
+      detail: 私募基金投資決議
+      event_date: '2025-03-12'
+    evidence_level: primary
+    id: org.jc-nexus-fund
+    name: JC Nexus Fund
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: 日幣165,078仟元（新台幣34,782仟元）
+    as_of: '2024-03-31'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 東野精機加碼日福精工股權
+    details:
+    - 東野精機加碼日福精工股權
+    edge: e4fd1c02576fa
+    event_date: null
+    events:
+    - amount: 日幣165,078仟元（新台幣34,782仟元）
+      detail: 東野精機加碼日福精工股權
+      event_date: null
+    evidence_level: primary
+    id: org.nifuku-precision
+    name: 日福精工股份有限公司
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: 泰銖109,099,200元
+    as_of: '2026-11-03'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 泰國 Bhakasa 工業區 A-27 土地
+    details:
+    - 泰國 Bhakasa 工業區 A-27 土地
+    edge: e63805f3cd81c
+    event_date: '2026-11-03'
+    events:
+    - amount: 泰銖109,099,200元
+      detail: 泰國 Bhakasa 工業區 A-27 土地
+      event_date: '2026-11-03'
+    evidence_level: primary
+    id: org.sino-thailand
+    name: Sino (Thailand) Co., Ltd.
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: 新台幣6,000仟元
+    as_of: 2025-08
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 出資新設子公司
+    details:
+    - 出資新設子公司
+    edge: e1874baa7f1ef
+    event_date: null
+    events:
+    - amount: 新台幣6,000仟元
+      detail: 出資新設子公司
+      event_date: null
+    evidence_level: primary
+    id: org.ziyun-intelligent
+    name: 資云智能股份有限公司
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
 unresolved_mentions:
-- 全球晶圓代工製造大廠：官網CoWoS供應鏈公告未具名，未自行認定為台積電。
-- 伺服器大廠：官網提及AI伺服器生產線設備建置，未揭露名稱。
-- 國內半導體大廠：官網提及導入高階封裝AOI設備，未揭露名稱。
-- T客戶：2025年年報以代號揭露銷貨集中度，未對應任何具名公司。
-- L廠商及H廠商：年報進貨集中度表使用匿名代號，未對應任何具名供應商。
+- 114年度年報以 T 客戶揭露銷貨集中度，以 L 廠商及 H 廠商揭露進貨來源…
+- 2023年官網刊載訪談所稱的 CoWoS 晶圓代工大廠及 AI 伺服器產線客戶…
+- 2025年公司公告所稱導入高階封裝 AOI 設備的國內半導體大廠未具名。
+- 2026年11月法說會所稱印度 ASM 未以完整法人名稱辨識。
+- 2026年9月設立泰國子公司案的公告未揭露子公司正式名稱。
 website: https://www.efctw.com
 tax_id: '22994919'
 incorporated: '1988-08-22'
 listed: '2019-01-18'
-as_of: '2026-10-13'
+as_of: '2026-12-03'
 confidence: ai_cross_checked
 has_research: true
 evidence:
+  tw.6425#e01:
+    locator: 公司簡介
+    published_date: null
+    publisher: 易發精機
+    quote_check: found
+    title: 公司概況
+    url: https://www.efctw.com/index.php?path=29&route=investor/investor
+  tw.6425#e02:
+    locator: 投影片18，前三季產品組合表，最右欄為2026年占比
+    published_date: '2026-11-30'
+    publisher: 易發精機
+    quote_check: found
+    title: 2026年11月30日法人說明會簡報英文版
+    url: https://www.efctw.com/download/20261130081652.pdf
+  tw.6425#e03:
+    locator: 各產品線營運成果
+    published_date: '2026-11-30'
+    publisher: 經濟日報
+    quote_check: found
+    title: 易發多元布局 衝刺業績
+    url: https://money.udn.com/money/story/11074/9911520
+  tw.6425#e04:
+    locator: 頁66營業比重、頁69產業上中下游之關聯性
+    published_date: null
+    publisher: 易發精機
+    quote_check: found
+    title: 114年度年報
+    url: https://www.efctw.com/download/20260612085928.pdf
+  tw.6425#e05:
+    locator: 投影片9，晶圓與玻璃基板光學檢測
+    published_date: '2026-11-30'
+    publisher: 易發精機
+    quote_check: found
+    title: 2026年11月30日法人說明會簡報英文版
+    url: https://www.efctw.com/download/20261130081652.pdf
+  tw.6425#e06:
+    locator: 頁67，晶圓瑕疵檢測設備
+    published_date: null
+    publisher: 易發精機
+    quote_check: found
+    title: 114年度年報
+    url: https://www.efctw.com/download/20260612085928.pdf
+  tw.6425#e07:
+    locator: 頁66，OCA 或 OCR 貼合設備
+    published_date: null
+    publisher: 易發精機
+    quote_check: found
+    title: 114年度年報
+    url: https://www.efctw.com/download/20260612085928.pdf
+  tw.6425#e08:
+    locator: 頁67，隱形眼鏡自動化組裝生產線
+    published_date: null
+    publisher: 易發精機
+    quote_check: found
+    title: 114年度年報
+    url: https://www.efctw.com/download/20260612085928.pdf
+  tw.6425#e09:
+    locator: 頁67，端蓋板自動組裝機
+    published_date: null
+    publisher: 易發精機
+    quote_check: found
+    title: 114年度年報
+    url: https://www.efctw.com/download/20260612085928.pdf
   tw.6425#e10:
-    locator: 設備特性與優點首段
-    published_date: null
-    publisher: 易發精機股份有限公司
+    locator: 投影片11，光通訊耦合及量測自動化設備
+    published_date: '2026-11-30'
+    publisher: 易發精機
     quote_check: found
-    title: Wafer Auto Inspection Machine（OM）全自動晶圓檢查機
-    url: https://www.efctw.com/index.php?path=93&route=product/product
+    title: 2026年11月30日法人說明會簡報英文版
+    url: https://www.efctw.com/download/20261130081652.pdf
   tw.6425#e11:
-    locator: AI伺服器組裝線段落
-    published_date: '2025-09-08'
-    publisher: 易發精機股份有限公司
-    quote_check: found
-    title: 易發精機推多元智能設備解決方案 以創新整合滿足跨產業需求
-    url: https://www.efctw.com/index.php?path=119&route=news/news_detail
-  tw.6425#e12:
-    locator: 先進鍵合方案段落
-    published_date: '2025-10-03'
-    publisher: 易發精機股份有限公司
-    quote_check: found
-    title: 易發精機以解決方案思維 協助半導體產業客戶提升產能與品質
-    url: https://www.efctw.com/index.php?path=121&route=news/news_detail
-  tw.6425#e13:
-    locator: 首段，易發精機與合作團隊名單
-    published_date: '2025-12-24'
-    publisher: 經濟日報
-    quote_check: found
-    title: 易發精機搶攻AI商機 結合供應鏈推高度集成超級算力櫃
-    url: https://money.udn.com/money/story/5640/9223051
-  tw.6425#e14:
-    locator: 首段POC成果；次段記載12月23日於易發集團廠區展示
-    published_date: '2025-12-24'
-    publisher: 經濟日報
-    quote_check: found
-    title: 易發精機搶攻AI商機 結合供應鏈推高度集成超級算力櫃
-    url: https://money.udn.com/money/story/5640/9223051
-  tw.6425#e15:
-    locator: 首段合作團隊名單
-    published_date: '2025-12-29'
-    publisher: 科技新報
-    quote_check: found
-    title: 台灣AI算力國家隊成軍：易發攜手資策會與美超微，打造L13貨櫃式算力中心
-    url: https://technews.tw/2025/12/29/efc-iii-supermicro-taiwan-ai-computing-team/
-  tw.6425#e16:
-    locator: L13貨櫃級資料中心段落，說明工廠端整合工作
-    published_date: '2025-12-29'
-    publisher: 科技新報
-    quote_check: found
-    title: 台灣AI算力國家隊成軍：易發攜手資策會與美超微，打造L13貨櫃式算力中心
-    url: https://technews.tw/2025/12/29/efc-iii-supermicro-taiwan-ai-computing-team/
-  tw.6425#e17:
-    locator: 首段，記載5月12日合作儀式及授權方向
-    published_date: '2025-05-15'
-    publisher: 易發精機股份有限公司
-    quote_check: found
-    title: 易發精機與南亞科技攜手推動WIC專利授權與AI軟體技轉合作
-    url: https://www.efctw.com/index.php?path=116&route=news/news_detail
-  tw.6425#e18:
-    locator: 迎接第三代半導體浪潮段落
-    published_date: '2025-03-26'
-    publisher: 易發精機股份有限公司
-    quote_check: found
-    title: 易發精機強化半導體設備研發 持續深耕先進封裝與智能製造
-    url: https://www.efctw.com/index.php?path=113&route=news/news_detail
-  tw.6425#e19:
-    locator: 首段，台灣產品代理權公告
-    published_date: '2024-12-18'
-    publisher: 易發精機股份有限公司
-    quote_check: found
-    title: 易發精機攜手Freedom Won啟動儲能設備合作
-    url: https://www.efctw.com/index.php?path=112&route=news/news_detail
-  tw.6425#e2:
-    locator: 印刷第66頁／PDF第70頁，營業比重表，鋁擠型機械架構產品列，114年度金額及比重；單位千元、%
-    published_date: null
-    publisher: 易發精機股份有限公司
-    quote_check: found
-    title: 易發精機股份有限公司114年度年報
-    url: https://www.efctw.com/download/20260612085928.pdf
-  tw.6425#e20:
-    locator: PDF第16頁，客戶章節標題；下一頁為客戶名單
-    published_date: '2025-12-01'
-    publisher: 易發精機股份有限公司
-    quote_check: not_found
-    title: 易發精機股份有限公司2025年12月1日法人說明會簡報
-    url: https://www.efctw.com/download/20251202020458.pdf
-  tw.6425#e21:
-    locator: PDF第17頁，客戶夥伴名單，半導體事業部
-    published_date: '2025-12-01'
-    publisher: 易發精機股份有限公司
-    quote_check: not_found
-    title: 易發精機股份有限公司2025年12月1日法人說明會簡報
-    url: https://www.efctw.com/download/20251202020458.pdf
-  tw.6425#e22:
-    locator: 印刷第91頁／PDF第95頁，主要原料供應狀況，電控元件供應來源；資料日期2026年3月20日
-    published_date: null
-    publisher: 易發精機股份有限公司
-    quote_check: found
-    title: 易發精機股份有限公司114年度年報
-    url: https://www.efctw.com/download/20260612085928.pdf
-  tw.6425#e23:
-    locator: 印刷第91頁／PDF第95頁，主要原料供應狀況，傳動元件供應來源；資料日期2026年3月20日
-    published_date: null
-    publisher: 易發精機股份有限公司
-    quote_check: not_found
-    title: 易發精機股份有限公司114年度年報
-    url: https://www.efctw.com/download/20260612085928.pdf
-  tw.6425#e24:
-    locator: 印刷第54頁／PDF第58頁，2025年8月11日董事會決議，子公司總經理變更案
-    published_date: null
-    publisher: 易發精機股份有限公司
-    quote_check: found
-    title: 易發精機股份有限公司114年度年報
-    url: https://www.efctw.com/download/20260612085928.pdf
-  tw.6425#e25:
-    locator: 半導體領域供應鏈段落
+    locator: AI 伺服器產線段
     published_date: '2023-12-08'
-    publisher: 易發精機股份有限公司
+    publisher: 經濟日報，易發精機官網刊載
     quote_check: found
     title: 易發AI視覺檢測 拓展應用商機
     url: https://www.efctw.com/index.php?path=103&route=news/news_detail
-  tw.6425#e3:
-    locator: 印刷第66頁／PDF第70頁，營業比重表，設備代工業務列，114年度金額及比重
+  tw.6425#e12:
+    locator: 半導體先進封裝段
+    published_date: '2023-12-08'
+    publisher: 經濟日報，易發精機官網刊載
+    quote_check: found
+    title: 易發AI視覺檢測 拓展應用商機
+    url: https://www.efctw.com/index.php?path=103&route=news/news_detail
+  tw.6425#e13:
+    locator: 22:48起，三大核心產業與主要客戶
+    published_date: '2026-11-30'
+    publisher: 財報狗刊載易發法說會逐字稿
+    quote_check: unreachable
+    title: 易發2026年第三季法說會
+    url: https://statementdog.com/analysis/6425/earnings-calls/520
+  tw.6425#e14:
+    locator: 問答環節，矽光子設備出貨及客戶
+    published_date: '2026-11-30'
+    publisher: 財報狗刊載易發法說會逐字稿
+    quote_check: unreachable
+    title: 易發2026年第三季法說會
+    url: https://statementdog.com/analysis/6425/earnings-calls/520
+  tw.6425#e15:
+    locator: 22:48起，生醫主要客戶
+    published_date: '2026-11-30'
+    publisher: 財報狗刊載易發法說會逐字稿
+    quote_check: unreachable
+    title: 易發2026年第三季法說會
+    url: https://statementdog.com/analysis/6425/earnings-calls/520
+  tw.6425#e16:
+    locator: 首段，授權方向與範圍
+    published_date: '2025-05-15'
+    publisher: 易發精機
+    quote_check: found
+    title: 易發精機與南亞科技攜手推動WIC專利授權與AI軟體技轉合作
+    url: https://www.efctw.com/index.php?path=116&route=news/news_detail
+  tw.6425#e17:
+    locator: 驗證團隊與發表日期段
+    published_date: '2025-12-29'
+    publisher: 科技新報
+    quote_check: found
+    title: 台灣 AI 算力國家隊成軍：易發攜手資策會與美超微，打造 L13 貨櫃式算力中心
+    url: https://technews.tw/2025/12/29/efc-iii-supermicro-taiwan-ai-computing-team/
+  tw.6425#e18:
+    locator: DCBBS專案分工
+    published_date: '2025-12-29'
+    publisher: DIGITIMES
+    quote_check: found
+    title: 資策會籌組國家隊 全球首座DCBBS算力櫃進入交付階段
+    url: https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000742160_P2J0ZTPX715FV7LSCYLZW
+  tw.6425#e19:
+    locator: SiC 檢測設備合作段
+    published_date: '2025-03-26'
+    publisher: 易發精機
+    quote_check: found
+    title: 易發精機強化半導體設備研發 持續深耕先進封裝與智能製造
+    url: https://www.efctw.com/index.php?path=113&route=news/news_detail
+  tw.6425#e20:
+    locator: 東野精機業務段
+    published_date: '2026-10-30'
+    publisher: 臺南市政府經濟發展局
+    quote_check: found
+    title: 臺南再添3家企業擴大投資
+    url: https://economic.tainan.gov.tw/News_Content.aspx?n=5140&s=8844445&sms=9749
+  tw.6425#e21:
+    locator: 首段
+    published_date: '2024-12-18'
+    publisher: 易發精機
+    quote_check: found
+    title: 易發精機攜手Freedom Won啟動儲能設備合作
+    url: https://www.efctw.com/index.php?path=112&route=news/news_detail
+  tw.6425#e22:
+    locator: 主要原料之供應狀況，電控元件列
     published_date: null
-    publisher: 易發精機股份有限公司
+    publisher: 易發精機
     quote_check: found
-    title: 易發精機股份有限公司114年度年報
+    title: 114年度年報
     url: https://www.efctw.com/download/20260612085928.pdf
-  tw.6425#e4:
-    locator: 印刷第66頁／PDF第70頁，營業比重表，半導體產業設備業務列，114年度金額及比重
+  tw.6425#e23:
+    locator: 主要原料之供應狀況，空壓元件列
     published_date: null
-    publisher: 易發精機股份有限公司
+    publisher: 易發精機
     quote_check: found
-    title: 易發精機股份有限公司114年度年報
+    title: 114年度年報
     url: https://www.efctw.com/download/20260612085928.pdf
-  tw.6425#e5:
-    locator: 印刷第66頁／PDF第70頁，營業比重表，其他產業自動化設備列，114年度金額及比重
+  tw.6425#e24:
+    locator: 主要原料之供應狀況，傳動元件列
     published_date: null
-    publisher: 易發精機股份有限公司
-    quote_check: found
-    title: 易發精機股份有限公司114年度年報
+    publisher: 易發精機
+    quote_check: not_found
+    title: 114年度年報
     url: https://www.efctw.com/download/20260612085928.pdf
-  tw.6425#e6:
-    locator: 印刷第66頁／PDF第70頁，營業比重表，光電產業設備列，114年度金額及比重
+  tw.6425#e25:
+    locator: 展示設備規格段
+    published_date: '2024-10-17'
+    publisher: 易發精機
+    quote_check: found
+    title: 易發精機舉辦BUSBAR & FPC雷射焊接機展示會
+    url: https://www.efctw.com/index.php?path=115&route=news/news_detail
+  tw.6425#e26:
+    locator: 高階封裝設備段
+    published_date: '2025-03-26'
+    publisher: 易發精機
+    quote_check: found
+    title: 易發精機強化半導體設備研發 持續深耕先進封裝與智能製造
+    url: https://www.efctw.com/index.php?path=113&route=news/news_detail
+  tw.6425#e27:
+    locator: 貨櫃式算力櫃展示配置段
+    published_date: '2025-12-29'
+    publisher: 科技新報
+    quote_check: found
+    title: 台灣 AI 算力國家隊成軍：易發攜手資策會與美超微，打造 L13 貨櫃式算力中心
+    url: https://technews.tw/2025/12/29/efc-iii-supermicro-taiwan-ai-computing-team/
+  tw.6425#e28:
+    locator: 頁98附近，轉投資事業表的投資公司、被投資公司及持股欄
     published_date: null
-    publisher: 易發精機股份有限公司
+    publisher: 易發精機
     quote_check: found
-    title: 易發精機股份有限公司114年度年報
-    url: https://www.efctw.com/download/20260612085928.pdf
-  tw.6425#e7:
-    locator: 印刷第66頁／PDF第70頁，營業比重表，動力電池產業設備列，114年度金額及比重
+    title: 114年度年報
+    url: https://www.efctw.com/download/20260612085928.pdf#page=102
+  tw.6425#e29:
+    locator: 附註十二，合併子公司表及註2
+    published_date: '2025-11-12'
+    publisher: 易發精機
+    quote_check: found
+    title: 114年第三季合併財務報告暨會計師核閱報告
+    url: https://www.efctw.com/download/20251128081607.pdf#page=20
+  tw.6425#e30:
+    locator: 附註十二，合併子公司表及註1
+    published_date: '2025-11-12'
+    publisher: 易發精機
+    quote_check: found
+    title: 114年第三季合併財務報告暨會計師核閱報告
+    url: https://www.efctw.com/download/20251128081607.pdf#page=20
+  tw.6425#e31:
+    locator: 公司基本資料，核准設立日期
     published_date: null
-    publisher: 易發精機股份有限公司
+    publisher: 經濟部商業發展署
     quote_check: found
-    title: 易發精機股份有限公司114年度年報
-    url: https://www.efctw.com/download/20260612085928.pdf
-  tw.6425#e8:
-    locator: 印刷第86頁／PDF第90頁，競爭利基C，東野精機鋁擠型設計製造段落
+    title: 資云智能股份有限公司商工登記
+    url: https://findbiz.nat.gov.tw/fts/company/60594229
+  tw.6425#e32:
+    locator: 114年董事會重要決議事項，114/03/12 第十一項
     published_date: null
-    publisher: 易發精機股份有限公司
+    publisher: 易發精機
     quote_check: found
-    title: 易發精機股份有限公司114年度年報
+    title: 114年度年報
     url: https://www.efctw.com/download/20260612085928.pdf
-  tw.6425#e9:
-    locator: PDF第7頁，營運範疇，東野精機欄
-    published_date: '2025-12-01'
-    publisher: 易發精機股份有限公司
+  tw.6425#e33:
+    locator: 114年董事會重要決議事項，114/11/11 第六項
+    published_date: null
+    publisher: 易發精機
     quote_check: found
-    title: 易發精機股份有限公司2025年12月1日法人說明會簡報
-    url: https://www.efctw.com/download/20251202020458.pdf
+    title: 114年度年報
+    url: https://www.efctw.com/download/20260612085928.pdf
+  tw.6425#e34:
+    locator: 公告主旨及第1、5、6項
+    published_date: '2026-06-17'
+    publisher: 公開資訊觀測站，MoneyDJ轉載
+    quote_check: found
+    title: 易發代子公司昆山易發公告執行董事決議通過取得昆山東野100%股權案
+    url: https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=7371ba6f-8b18-4288-9850-867a866f249d
+  tw.6425#e35:
+    locator: 公告主旨及第1、5、6項
+    published_date: '2026-06-17'
+    publisher: 公開資訊觀測站，MoneyDJ轉載
+    quote_check: found
+    title: 易發代子公司East Field Holdings (H.K.) Ltd.公告執行董事決議通過處分昆山東野100%股權案
+    url: https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=9eb92ad7-a929-4ebb-90a0-91238abeebe0
+  tw.6425#e36:
+    locator: 董事會決議及投資上限段
+    published_date: '2026-09-11'
+    publisher: 中央社
+    quote_check: found
+    title: 易發通過設立泰國子公司 預計投資500萬美元
+    url: https://www.cna.com.tw/news/afe/202609113002.aspx
+  tw.6425#e37:
+    locator: 投資計畫及各廠地點段
+    published_date: '2026-10-30'
+    publisher: 臺南市政府經濟發展局
+    quote_check: found
+    title: 臺南再添3家企業擴大投資
+    url: https://economic.tainan.gov.tw/News_Content.aspx?n=5140&s=8844445&sms=9749
+  tw.6425#e38:
+    locator: 公告第1、5、6項
+    published_date: '2026-11-03'
+    publisher: 公開資訊觀測站，Open Data 轉載
+    quote_check: found
+    title: 易發董事會通過簽訂泰國工業區土地買賣契約案
+    url: https://www.opendata.vip/en/stocks/listedCompanyNewsInfo/38587
+  tw.6425#e39:
+    locator: 標的及交易相對人段
+    published_date: '2026-11-03'
+    publisher: 中央社
+    quote_check: found
+    title: 易發通過簽訂泰國工業區土地買賣契約案 金額逾1億泰銖
+    url: https://www.cna.com.tw/news/afe/202611033004.aspx

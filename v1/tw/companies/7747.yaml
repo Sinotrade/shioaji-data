@@ -19,37 +19,149 @@ industry:
   l3_name_en: System Integration & IT Services
 chain: chain.server
 chain_stage:
-  agreement: research
+  agreement: both
   also: []
-  reason: 主要提供公有雲代管與營運服務，歸於雲端服務端。
+  reason: 雲端服務占營收78.70%，以公有雲資源銷售、多雲整合與代管維運為主。
   stage: datacenter
   stage_name: 雲端與資料中心
   tier: downstream
 primary_chain_position: downstream
-summary_short: 提供公有雲代管、跨雲帳務管理與辦公協作軟體服務。
-summary_long: 昕奇雲端以公有雲服務與跨雲管理服務為主要業務，2025年合併營收中，雲端服務占78.70%，網通資安占21.30%。其雲端服務涵蓋AWS、Google Cloud Platform與Microsoft Azure，並提供顧問諮詢、代管、管理及安全監控。自研ARMIN平台提供雲端用量監控、成本優化與跨區域帳務管理，另提供Google Workspace及Microsoft 365辦公協作方案。母公司為上奇科技，子公司包括碩泰網通、香港及日本雲端公司與洤奇。
+summary_short: 銷售公有雲資源並提供多雲整合、帳務節費及代管服務，另有網通資安業務。
+summary_long: 昕奇雲端銷售 AWS、Google Cloud 與 Microsoft Azure 的公有雲基礎設施服務，並提供架構規劃、系統整合、技術顧問及代管維運。自研 ARMIN 平台提供跨雲用量監控、成本優化及跨區域帳務管理。2025 年年報原列合併營收中，雲端服務占 78.70%，網通資安占 21.30%，旗下碩泰網通負責網通與資安產品代理及整合。昕奇雲端向母公司上奇科技取得洤奇全部股權，交易基準日為 2026 年 1 月 1 日，並間接取得馬來西亞、新加坡及印尼的雲端服務公司。
 segments:
 - evidence_ids:
-  - e_cloud_revenue
-  id: cloud_services
+  - e_cloud_share
+  id: cloud
   name: 雲端服務
   period: '2025'
   revenue_share_pct: 78.7
 - evidence_ids:
-  - e_network_revenue
+  - e_network_share
   id: network_security
   name: 網通資安
   period: '2025'
   revenue_share_pct: 21.3
+main_theme: theme.data_center
+themes:
+- also:
+  - stage: operation
+    tier: downstream
+  stage: it
+  theme: theme.data_center
+  tier: midstream
+- also: []
+  stage: system
+  theme: theme.nvidia
+  tier: downstream
 relations:
+  competitors:
+  - as_of: 2025-07
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: AWS 公有雲經銷與加值服務
+    details:
+    - AWS 公有雲經銷與加值服務
+    edge: eff8c48450c2b
+    evidence_level: media
+    id: tw.6689
+    name: 伊雲谷
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2025-07
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 企業公有雲服務
+    details:
+    - 企業公有雲服務
+    edge: e9c35f3e9cf1f
+    evidence_level: media
+    id: tw.6811
+    name: 宏碁資訊
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2025-07
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: AWS 公有雲經銷與加值服務
+    details:
+    - AWS 公有雲經銷與加值服務
+    edge: e9680a03710ef
+    evidence_level: media
+    id: tw.6997
+    name: 博弘
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  customers:
+  - as_of: 2026-04
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: Google Cloud 架構諮詢與成本控管
+    details:
+    - Google Cloud 架構諮詢與成本控管
+    edge: e5dba8381f05a
+    evidence_level: primary
+    id: org.91app-taiwan
+    name: 九易宇軒股份有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2026-04
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: LINE TV 的 AWS 雲端帳務分析
+    details:
+    - LINE TV 的 AWS 雲端帳務分析
+    edge: ef8680885dcb4
+    evidence_level: primary
+    id: org.choco-media-entertainment
+    name: 巧克科技新媒體股份有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2026-04
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: AWS 雲端顧問與帳務優化
+    details:
+    - AWS 雲端顧問與帳務優化
+    edge: e6c189b281f03
+    evidence_level: primary
+    id: org.kkday
+    name: KKday
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2026-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: Google Compute Engine 算力導入
+    details:
+    - Google Compute Engine 算力導入
+    edge: ea7cac0e42100
+    evidence_level: primary
+    id: tw.5203
+    name: 訊連
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
   parents:
-  - as_of: '2025-12-31'
+  - as_of: '2026-09-30'
     confidence: ai_cross_checked
     counterparty_shares: []
     detail: 直接持股60.86%的雲端服務子公司
     details:
     - 直接持股60.86%的雲端服務子公司
-    - 母公司
+    - 最終控制母公司
     edge: e9a30144c475a
     evidence_level: primary
     id: tw.6123
@@ -58,173 +170,901 @@ relations:
     share_basis: null
     share_pct: null
     weight: 2
-  subsidiaries:
-  - as_of: '2026-05-04'
+  partners:
+  - as_of: '2024-06-06'
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 香港子公司
+    detail: H100 GPU 系統與亞洲雲端算力通路
     details:
-    - 香港子公司
-    edge: ea30e751891b1
+    - H100 GPU 系統與亞洲雲端算力通路
+    edge: e51bae19794f4
     evidence_level: primary
-    id: org.grandtech-cloud-services-hk-ltd
-    name: GrandTech Cloud Services (HK) Ltd.
+    id: org.gmi-cloud
+    name: GMI Cloud
     ranking_basis: unranked
     share_basis: null
     share_pct: null
     weight: 1
-  - as_of: '2026-05-04'
+  - as_of: 2026-05
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 日本子公司
+    detail: 日本與韓國雲端服務戰略經銷
     details:
-    - 日本子公司
-    edge: e430529def80a
+    - 日本與韓國雲端服務戰略經銷
+    edge: e0204fb6e7285
     evidence_level: primary
-    id: org.grandtech-cloud-services-japan-co-ltd
+    id: org.kdan-japan
+    name: 株式会社 KDAN Japan
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2026-05
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 美國與加拿大雲端服務戰略經銷
+    details:
+    - 美國與加拿大雲端服務戰略經銷
+    edge: e22a7f7d36091
+    evidence_level: primary
+    id: org.kdan-mobile-software-america
+    name: KDAN Mobile Software America, Inc.
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2026-05
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 東南亞雲端服務戰略經銷
+    details:
+    - 東南亞雲端服務戰略經銷
+    edge: e8595d17b07f6
+    evidence_level: primary
+    id: org.kdan-singapore
+    name: KDAN SINGAPORE PTE. LTD
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2024-06-06'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: GPU 雲算力與 IDC 三方合作
+    details:
+    - GPU 雲算力與 IDC 三方合作
+    edge: e699a798651eb
+    evidence_level: primary
+    id: tw.6561
+    name: 是方
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2026-03
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: AWS Bedrock 上的 Claude 授權經銷
+    details:
+    - AWS Bedrock 上的 Claude 授權經銷
+    edge: e978bd23730ea
+    evidence_level: primary
+    id: us.ANT
+    name: Anthropic, PBC
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2026-05
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: Microsoft Azure 雲端方案銷售與整合
+    details:
+    - Microsoft Azure 雲端方案銷售與整合
+    edge: e2a14c31a1e35
+    evidence_level: primary
+    id: us.MSFT
+    name: Microsoft
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  subsidiaries:
+  - as_of: '2026-09-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 香港雲端服務子公司
+    details:
+    - 香港雲端服務子公司
+    edge: edfc3230eed0d
+    evidence_level: primary
+    id: org.grandtech-cloud-services-hk
+    name: GrandTech Cloud Services (HK) Limited
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-09-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 日本雲端服務子公司
+    details:
+    - 日本雲端服務子公司
+    edge: e394a077e7b69
+    evidence_level: primary
+    id: org.grandtech-cloud-services-japan
     name: GrandTech Cloud Services Japan Co., Ltd.
     ranking_basis: unranked
     share_basis: null
     share_pct: null
     weight: 1
-  - as_of: '2026-04-24'
+  - as_of: '2026-09-30'
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 東南亞雲端服務子公司
+    detail: 馬來西亞雲端服務孫公司
     details:
-    - 東南亞雲端服務子公司
-    edge: ed62f96062a38
+    - 馬來西亞雲端服務孫公司
+    edge: eea6f874d70d9
     evidence_level: primary
-    id: org.洤奇股份有限公司
-    name: 洤奇股份有限公司
+    id: org.grandtech-cloud-services-malaysia
+    name: GrandTech Cloud Services Sdn. Bhd.
     ranking_basis: unranked
     share_basis: null
     share_pct: null
     weight: 1
-  - as_of: '2026-04-24'
+  - as_of: '2026-09-30'
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 網通資安子公司
+    detail: 新加坡雲端服務孫公司
     details:
-    - 網通資安子公司
-    edge: e80c21fdc4472
+    - 新加坡雲端服務孫公司
+    edge: eee32c29feea5
     evidence_level: primary
-    id: org.碩泰網通股份有限公司
+    id: org.grandtech-cloud-services-singapore
+    name: GrandTech Cloud Services Pte Ltd.
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-09-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 印尼間接持有雲端服務公司
+    details:
+    - 印尼間接持有雲端服務公司
+    edge: e5d58c0ad2587
+    evidence_level: primary
+    id: org.grandtech-systems-indonesia
+    name: PT. GrandTech Systems Indonesia
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-09-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 網通資安代理與整合子公司
+    details:
+    - 網通資安代理與整合子公司
+    edge: ef78bf46059dd
+    evidence_level: primary
+    id: org.netcore-network-communication
     name: 碩泰網通股份有限公司
     ranking_basis: unranked
     share_basis: null
     share_pct: null
     weight: 1
+  - as_of: '2026-09-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 東南亞雲端業務控股子公司
+    details:
+    - 東南亞雲端業務控股子公司
+    edge: ea4b8fb250b07
+    evidence_level: primary
+    id: org.quan-qi
+    name: 洤奇股份有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  suppliers:
+  - as_of: 2026-05
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: AWS 公有雲資源供應及經銷授權
+    details:
+    - AWS 公有雲資源供應及經銷授權
+    edge: e04788f09228c
+    evidence_level: primary
+    id: org.amazon-web-services
+    name: Amazon Web Services
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2026-05
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: Google Cloud 經銷與算力資源
+    details:
+    - Google Cloud 經銷與算力資源
+    edge: ebdeaff48f882
+    evidence_level: primary
+    id: org.google
+    name: Google LLC
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2026-05
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: IDC 伺服器託管
+    details:
+    - IDC 伺服器託管
+    edge: e61e2a4d8ddf8
+    evidence_level: primary
+    id: tw.6561
+    name: 是方
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  transactions:
+  - amount: null
+    as_of: '2026-09-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: Autopass 可轉換公司債投資
+    details:
+    - Autopass 可轉換公司債投資
+    edge: ee1651f3b610f
+    event_date: null
+    events:
+    - amount: null
+      detail: Autopass 可轉換公司債投資
+      event_date: null
+    evidence_level: primary
+    id: org.autopass
+    name: Autopass Inc.
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: null
+    as_of: '2026-06-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: Dcard 可轉換票據投資
+    details:
+    - Dcard 可轉換票據投資
+    edge: edea1e4e8b4dc
+    event_date: null
+    events:
+    - amount: null
+      detail: Dcard 可轉換票據投資
+      event_date: null
+    evidence_level: primary
+    id: org.dcard-holdings
+    name: Dcard Holdings Ltd.
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: null
+    as_of: '2026-03-31'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: Deeli AI 未來股權簡單協議
+    details:
+    - Deeli AI 未來股權簡單協議
+    edge: efeccbc65ca9d
+    event_date: null
+    events:
+    - amount: null
+      detail: Deeli AI 未來股權簡單協議
+      event_date: null
+    evidence_level: primary
+    id: org.deeli-ai
+    name: Deeli AI, Inc
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: null
+    as_of: '2025-12-31'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 智齡科技乙種特別股投資
+    details:
+    - 智齡科技乙種特別股投資
+    edge: e568dbad43493
+    event_date: null
+    events:
+    - amount: null
+      detail: 智齡科技乙種特別股投資
+      event_date: null
+    evidence_level: primary
+    id: org.jubo
+    name: 智齡科技
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: null
+    as_of: '2026-03-31'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 麻布數據科技普通股投資
+    details:
+    - 麻布數據科技普通股投資
+    edge: eb62f77399d36
+    event_date: null
+    events:
+    - amount: null
+      detail: 麻布數據科技普通股投資
+      event_date: null
+    evidence_level: primary
+    id: org.moneybook
+    name: 睿元國際股份有限公司
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: 新臺幣405,000元
+    as_of: '2026-06-26'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 向非控制股東增購碩泰網通 3 萬股
+    details:
+    - 向非控制股東增購碩泰網通 3 萬股
+    edge: eff032f9c084a
+    event_date: '2026-03-05'
+    events:
+    - amount: 新臺幣405,000元
+      detail: 向非控制股東增購碩泰網通 3 萬股
+      event_date: '2026-03-05'
+    evidence_level: primary
+    id: org.netcore-network-communication
+    name: 碩泰網通股份有限公司
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: null
+    as_of: '2025-09-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 取得 NextDrive 特別股
+    details:
+    - 取得 NextDrive 特別股
+    edge: e1d37f7ec6d22
+    event_date: null
+    events:
+    - amount: null
+      detail: 取得 NextDrive 特別股
+      event_date: null
+    evidence_level: primary
+    id: org.nextdrive-holding
+    name: NextDrive Holding Co., Ltd.
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: 新臺幣49,112,000元（港幣12,067,000元）
+    as_of: '2026-08-31'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 取得香港資訊服務公司 10% 股權
+    details:
+    - 取得香港資訊服務公司 10% 股權
+    edge: e6992a7b6d0d6
+    event_date: '2026-03-05'
+    events:
+    - amount: 新臺幣49,112,000元（港幣12,067,000元）
+      detail: 取得香港資訊服務公司 10% 股權
+      event_date: '2026-03-05'
+    evidence_level: primary
+    id: org.senco-masslink-technology
+    name: Senco-Masslink Technology Limited
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: null
+    as_of: '2026-09-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 悠勢科技可轉債投資
+    details:
+    - 悠勢科技可轉債投資
+    edge: eca1d536fbf86
+    event_date: null
+    events:
+    - amount: null
+      detail: 悠勢科技可轉債投資
+      event_date: null
+    evidence_level: primary
+    id: org.uspace
+    name: USPACE
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: null
+    as_of: '2026-06-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 順立智慧普通股投資
+    details:
+    - 順立智慧普通股投資
+    edge: e424c49b21f33
+    event_date: null
+    events:
+    - amount: null
+      detail: 順立智慧普通股投資
+      event_date: null
+    evidence_level: primary
+    id: org.順立智慧股份有限公司
+    name: 順立智慧股份有限公司
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: 新臺幣24,500,000元
+    as_of: '2026-04-01'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 向上奇科技收購洤奇 100% 股權
+    details:
+    - 向上奇科技收購洤奇 100% 股權
+    edge: e328711212968
+    event_date: '2025-11-04'
+    events:
+    - amount: 新臺幣24,500,000元
+      detail: 向上奇科技收購洤奇 100% 股權
+      event_date: '2025-11-04'
+    evidence_level: primary
+    id: tw.6123
+    name: 上奇
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: null
+    as_of: '2026-09-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 達人網科技普通股投資
+    details:
+    - 達人網科技普通股投資
+    edge: e1200cbbf47bc
+    event_date: null
+    events:
+    - amount: null
+      detail: 達人網科技普通股投資
+      event_date: null
+    evidence_level: primary
+    id: tw.7839
+    name: 達人網
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+unresolved_mentions:
+- 114 年度年報以 A01、A02、A03 揭露進貨廠商，未公開代號對應的公司…
+- 昕奇雲端於 2026 年第三季公布首件新加坡 Buy Revenue 合作案，…
+- 2026 年 3 月碩泰網通股權加購案的出售方僅揭露為非控制股東。
 website: https://www.grandtechcloud.com
 tax_id: '55639539'
 incorporated: '2017-10-11'
 listed: '2025-07-11'
-as_of: '2026-10-23'
+as_of: '2026-12-03'
 confidence: ai_cross_checked
 has_research: true
 evidence:
+  tw.7747#e_91app:
+    locator: GCS提供的解決方案
+    published_date: null
+    publisher: 昕奇雲端科技股份有限公司
+    quote_check: not_found
+    title: 91APP
+    url: https://www.grandtechcloud.com/xcdoc/cont?sid=0O276079096126873311&xsmsid=0J178110222811657139
+  tw.7747#e_91app_identity:
+    locator: 公司名稱及出進口廠商英文名稱
+    published_date: null
+    publisher: 經濟部商工登記公示資料查詢服務
+    quote_check: found
+    title: 九易宇軒股份有限公司
+    url: https://findbiz.nat.gov.tw/fts/company/54361439
+  tw.7747#e_ally:
+    locator: 附註十三(一)3，順立智慧普通股列
+    published_date: '2026-08-05'
+    publisher: 昕奇雲端科技股份有限公司
+    quote_check: found
+    title: 昕奇雲端2026年第二季合併財務報告
+    url: https://www.grandtechcloud.com/files/file_pool/1/0Q242623185792851023/2026Q2%E5%90%88%E4%BD%B5%E8%B2%A1%E5%A0%B1-115Q2_%E6%98%95%E5%A5%87%E5%90%88%E4%BD%B5.pdf#page=43
+  tw.7747#e_anthropic:
+    locator: AI 生態系布局
+    published_date: '2026-04-15'
+    publisher: 昕奇雲端科技股份有限公司
+    quote_check: found
+    title: 昕奇雲端2026第一季自結營運成果
+    url: https://www.grandtechcloud.com/xmdoc/cont?sid=0Q106364488504218952&xsmsid=0L064217841873659121
+  tw.7747#e_anthropic_identity:
+    locator: 發行人與掛牌代號
+    published_date: '2026-11-18'
+    publisher: Anthropic
+    quote_check: found
+    title: Anthropic prices initial public offering
+    url: https://www.anthropic.com/news/anthropic-prices-initial-public-offering
+  tw.7747#e_argus:
+    locator: 第32頁，新服務
+    published_date: '2026-05-04'
+    publisher: 昕奇雲端科技股份有限公司
+    quote_check: found
+    title: 昕奇雲端114年度年報
+    url: https://www.grandtechcloud.com/files/file_pool/1/0Q132550581676739118/115%E6%98%95%E5%A5%87%E5%B9%B4%E5%A0%B1.pdf#page=36
   tw.7747#e_armin:
-    locator: 一站式跨國多雲FinOps管理平台介紹首段
+    locator: ARMIN 平台介紹
     published_date: null
     publisher: 昕奇雲端科技股份有限公司
     quote_check: found
-    title: ARMIN
+    title: Armin
     url: https://www.grandtechcloud.com/cht/xcdoc/cont?sid=0P122648659711077474&xsmsid=0P122503642775247597
-  tw.7747#e_aws:
-    locator: 為何選擇我們／一站式雲端服務
+  tw.7747#e_autopass:
+    locator: 第44頁，附註十三(一)3，Autopass 可轉換公司債列
+    published_date: '2026-11-04'
+    publisher: 昕奇雲端科技股份有限公司
+    quote_check: found
+    title: 昕奇雲端2026年第三季合併財務報告
+    url: https://www.grandtechcloud.com/files/file_pool/1/0Q331338456013658199/2026Q3%E5%90%88%E4%BD%B5%E8%B2%A1%E5%A0%B1-115Q3_%E6%98%95%E5%A5%87%E5%90%88%E4%BD%B5.pdf#page=45
+  tw.7747#e_aws_contract:
+    locator: 第54頁，重要契約記載，AWS Solution Provider Pricing Addendum 列
     published_date: null
     publisher: 昕奇雲端科技股份有限公司
     quote_check: found
-    title: AWS服務
-    url: https://www.grandtechcloud.com/cht/xcdoc/cont?sid=0P122650888417166461&xsmsid=0P122650365337843499
-  tw.7747#e_azure:
-    locator: 為何選擇我們／一站式雲端服務
-    published_date: null
-    publisher: 昕奇雲端科技股份有限公司
-    quote_check: found
-    title: Microsoft Azure服務
-    url: https://www.grandtechcloud.com/xcdoc/cont?sid=0P122640146629526750&xsmsid=0P122611464490812079
-  tw.7747#e_cloud_revenue:
-    locator: 印刷頁31，主要產品之營業比重；末兩欄為2025年度營收與比重
+    title: 昕奇雲端113年度年報
+    url: https://www.grandtechcloud.com/files/file_pool/1/0P143554457114014178/%E6%98%95%E5%A5%87113%E5%B9%B4%E5%A0%B1-%E4%B8%AD.pdf#page=58
+  tw.7747#e_aws_risk:
+    locator: 第54頁，進貨及銷貨集中所面臨之風險
     published_date: '2026-05-04'
     publisher: 昕奇雲端科技股份有限公司
     quote_check: found
-    title: 114年度年報
-    url: https://www.grandtechcloud.com/files/file_pool/1/0Q132550581676739118/115%E6%98%95%E5%A5%87%E5%B9%B4%E5%A0%B1.pdf
-  tw.7747#e_gcp:
-    locator: 為何選擇我們／一站式雲端服務
+    title: 昕奇雲端114年度年報
+    url: https://www.grandtechcloud.com/files/file_pool/1/0Q132550581676739118/115%E6%98%95%E5%A5%87%E5%B9%B4%E5%A0%B1.pdf#page=58
+  tw.7747#e_chief_alliance:
+    locator: 三方合作與戰略分工
+    published_date: '2024-06-06'
+    publisher: 是方電訊股份有限公司
+    quote_check: found
+    title: 是方、昕奇、GMI Cloud三方攜手合作 共創亞洲AI雲算力新格局
+    url: https://www.chief.com.tw/announce/news/20240606news/
+  tw.7747#e_chief_hosting:
+    locator: 資通安全管理，投入資通安全管理之資源
+    published_date: '2026-05-04'
+    publisher: 昕奇雲端科技股份有限公司
+    quote_check: found
+    title: 昕奇雲端114年度年報
+    url: https://www.grandtechcloud.com/files/file_pool/1/0Q132550581676739118/115%E6%98%95%E5%A5%87%E5%B9%B4%E5%A0%B1.pdf#page=53
+  tw.7747#e_cloud_service:
+    locator: 我們的服務，專業顧問諮詢
     published_date: null
     publisher: 昕奇雲端科技股份有限公司
     quote_check: found
-    title: Google Cloud Platform服務
-    url: https://www.grandtechcloud.com/xcdoc/cont?sid=0P122631145706288959&xsmsid=0P120630145872115148
-  tw.7747#e_group:
-    locator: PDF第5頁，關係企業組織圖／碩泰網通業務說明
+    title: 昕奇雲端科技官網
+    url: https://www.grandtechcloud.com/
+  tw.7747#e_cloud_share:
+    locator: 第31頁，主要產品之營業比重，雲端服務列
+    published_date: '2026-05-04'
+    publisher: 昕奇雲端科技股份有限公司
+    quote_check: found
+    title: 昕奇雲端114年度年報
+    url: https://www.grandtechcloud.com/files/file_pool/1/0Q132550581676739118/115%E6%98%95%E5%A5%87%E5%B9%B4%E5%A0%B1.pdf#page=35
+  tw.7747#e_competition:
+    locator: 第743期，資源集中新創圈
+    published_date: '2025-07-31'
+    publisher: 財訊雙週刊
+    quote_check: found
+    title: 昕奇坐享ＡＷＳ雲端服務二房東商機
+    url: https://www.zinio.com/tw/publications/cai-xun-shuang-zhou-kan/8130/issues/675944/articles
+  tw.7747#e_cyberlink:
+    locator: GCS提供的解決方案
+    published_date: null
+    publisher: 昕奇雲端科技股份有限公司
+    quote_check: found
+    title: Cyberlink訊連科技
+    url: https://www.grandtechcloud.com/xcdoc/cont?sid=0O281227839058463711&xsmsid=0J178110222811657139
+  tw.7747#e_cyberlink_gce:
+    locator: GCS提供的解決方案
+    published_date: null
+    publisher: 昕奇雲端科技股份有限公司
+    quote_check: found
+    title: Cyberlink訊連科技
+    url: https://www.grandtechcloud.com/xcdoc/cont?sid=0O281227839058463711&xsmsid=0J178110222811657139
+  tw.7747#e_daren:
+    locator: 第44頁，附註十三(一)3，達人網科技普通股列
+    published_date: '2026-11-04'
+    publisher: 昕奇雲端科技股份有限公司
+    quote_check: found
+    title: 昕奇雲端2026年第三季合併財務報告
+    url: https://www.grandtechcloud.com/files/file_pool/1/0Q331338456013658199/2026Q3%E5%90%88%E4%BD%B5%E8%B2%A1%E5%A0%B1-115Q3_%E6%98%95%E5%A5%87%E5%90%88%E4%BD%B5.pdf#page=45
+  tw.7747#e_dcard:
+    locator: 附註十三(一)3，Dcard 可轉換票據列
+    published_date: '2026-08-05'
+    publisher: 昕奇雲端科技股份有限公司
+    quote_check: found
+    title: 昕奇雲端2026年第二季合併財務報告
+    url: https://www.grandtechcloud.com/files/file_pool/1/0Q242623185792851023/2026Q2%E5%90%88%E4%BD%B5%E8%B2%A1%E5%A0%B1-115Q2_%E6%98%95%E5%A5%87%E5%90%88%E4%BD%B5.pdf#page=42
+  tw.7747#e_deeli:
+    locator: 附註十三(一)3，本公司期末持有之重大有價證券
+    published_date: '2026-05-06'
+    publisher: 昕奇雲端科技股份有限公司
+    quote_check: found
+    title: 昕奇雲端2026年第一季合併財務報告
+    url: https://www.grandtechcloud.com/files/file_pool/1/0Q135601970129523300/2026Q1%E5%90%88%E4%BD%B5%E8%B2%A1%E5%A0%B1-115Q1_%E6%98%95%E5%A5%87%E5%90%88%E4%BD%B5.pdf#page=38
+  tw.7747#e_gmi_channel:
+    locator: 戰略合作分工
+    published_date: '2024-06-06'
+    publisher: 昕奇雲端科技股份有限公司
+    quote_check: found
+    title: 昕奇、GMI Cloud、是方三強聯手 共創亞洲AI雲算力新格局
+    url: https://www.grandtechcloud.com/xmdoc/cont?sid=0O158255301458444166&xsmsid=0L064217841873659121
+  tw.7747#e_google_contract:
+    locator: 第54頁，重要契約記載，Google 合約相對人
+    published_date: null
+    publisher: 昕奇雲端科技股份有限公司
+    quote_check: found
+    title: 昕奇雲端113年度年報
+    url: https://www.grandtechcloud.com/files/file_pool/1/0P143554457114014178/%E6%98%95%E5%A5%87113%E5%B9%B4%E5%A0%B1-%E4%B8%AD.pdf#page=58
+  tw.7747#e_google_reseller:
+    locator: 首段
+    published_date: '2021-09-23'
+    publisher: 昕奇雲端科技股份有限公司
+    quote_check: found
+    title: 昕奇雲端正式取得Google Cloud菁英合作夥伴資格
+    url: https://www.grandtechcloud.com/xmdoc/cont?sid=0L266260058126972687&xsmsid=0L064217841873659121
+  tw.7747#e_hk:
+    locator: 第10頁，附註四(三)，直接持有香港子公司列
+    published_date: '2026-11-04'
+    publisher: 昕奇雲端科技股份有限公司
+    quote_check: found
+    title: 昕奇雲端2026年第三季合併財務報告
+    url: https://www.grandtechcloud.com/files/file_pool/1/0Q331338456013658199/2026Q3%E5%90%88%E4%BD%B5%E8%B2%A1%E5%A0%B1-115Q3_%E6%98%95%E5%A5%87%E5%90%88%E4%BD%B5.pdf#page=11
+  tw.7747#e_jp:
+    locator: 第10頁，附註四(三)，直接持有日本子公司列
+    published_date: '2026-11-04'
+    publisher: 昕奇雲端科技股份有限公司
+    quote_check: found
+    title: 昕奇雲端2026年第三季合併財務報告
+    url: https://www.grandtechcloud.com/files/file_pool/1/0Q331338456013658199/2026Q3%E5%90%88%E4%BD%B5%E8%B2%A1%E5%A0%B1-115Q3_%E6%98%95%E5%A5%87%E5%90%88%E4%BD%B5.pdf#page=11
+  tw.7747#e_jubo:
+    locator: 第43頁，附註十三(一)3，本公司持有之乙種特別股列
+    published_date: '2026-03-05'
+    publisher: 昕奇雲端科技股份有限公司
+    quote_check: found
+    title: 昕奇雲端2025年度合併財務報告
+    url: https://www.grandtechcloud.com/files/file_pool/1/0Q135593311206394658/2025%E5%90%88%E4%BD%B5%E8%B2%A1%E5%A0%B1-114Q4_%E6%98%95%E5%A5%87%E5%90%88%E4%BD%B5.pdf#page=45
+  tw.7747#e_kdan_jp:
+    locator: 第49頁，重要契約記載，KDAN Japan 列
+    published_date: '2026-05-04'
+    publisher: 昕奇雲端科技股份有限公司
+    quote_check: found
+    title: 昕奇雲端114年度年報
+    url: https://www.grandtechcloud.com/files/file_pool/1/0Q132550581676739118/115%E6%98%95%E5%A5%87%E5%B9%B4%E5%A0%B1.pdf#page=53
+  tw.7747#e_kdan_sg:
+    locator: 第49頁，重要契約記載，KDAN SINGAPORE 列
+    published_date: '2026-05-04'
+    publisher: 昕奇雲端科技股份有限公司
+    quote_check: found
+    title: 昕奇雲端114年度年報
+    url: https://www.grandtechcloud.com/files/file_pool/1/0Q132550581676739118/115%E6%98%95%E5%A5%87%E5%B9%B4%E5%A0%B1.pdf#page=53
+  tw.7747#e_kdan_us:
+    locator: 第49頁，重要契約記載，KDAN America 列
+    published_date: '2026-05-04'
+    publisher: 昕奇雲端科技股份有限公司
+    quote_check: found
+    title: 昕奇雲端114年度年報
+    url: https://www.grandtechcloud.com/files/file_pool/1/0Q132550581676739118/115%E6%98%95%E5%A5%87%E5%B9%B4%E5%A0%B1.pdf#page=53
+  tw.7747#e_kkday:
+    locator: 攜手合作
+    published_date: null
+    publisher: 昕奇雲端科技股份有限公司
+    quote_check: found
+    title: 酷遊天 KKDAY
+    url: https://www.grandtechcloud.com/xcdoc/cont?sid=0N222228780219134119&xsmsid=0J178110222811657139
+  tw.7747#e_kkday_identity:
+    locator: 企業基本資料與簡介
+    published_date: null
+    publisher: 經濟部中小及新創企業署 FINDIT
+    quote_check: found
+    title: 酷遊天股份有限公司
+    url: https://findit.sme.gov.tw/tw/Startup/NGFsQWhVQ3pSNkhWZUJwTFhwcE5Edz09/Basic
+  tw.7747#e_linetv:
+    locator: 多項優勢與成果，成本優化
+    published_date: null
+    publisher: 昕奇雲端科技股份有限公司
+    quote_check: found
+    title: 巧克科技新媒體 LINE TV
+    url: https://www.grandtechcloud.com/xcdoc/cont?sid=0N221262925314515747&xsmsid=0J178110222811657139
+  tw.7747#e_moneybook:
+    locator: 附註十三(一)3，麻布數據科技普通股列
+    published_date: '2026-05-06'
+    publisher: 昕奇雲端科技股份有限公司
+    quote_check: found
+    title: 昕奇雲端2026年第一季合併財務報告
+    url: https://www.grandtechcloud.com/files/file_pool/1/0Q135601970129523300/2026Q1%E5%90%88%E4%BD%B5%E8%B2%A1%E5%A0%B1-115Q1_%E6%98%95%E5%A5%87%E5%90%88%E4%BD%B5.pdf#page=38
+  tw.7747#e_named_customers:
+    locator: 第7頁，客戶案例
     published_date: '2026-04-24'
     publisher: 昕奇雲端科技股份有限公司
-    quote_check: found
-    title: 2026年第一季法說會簡報
-    url: https://www.grandtechcloud.com/files/file_pool/1/0Q114674406280040256/20260420%2026Q1%20%E6%B3%95%E8%AA%AA%E6%9C%83%E7%B0%A1%E5%A0%B1_final%20%281%29.pdf
-  tw.7747#e_hk_subsidiary:
-    locator: 印刷頁28，轉投資事業持股表／本公司投資欄
-    published_date: '2026-05-04'
+    quote_check: not_found
+    title: 昕奇雲端2026年第一季法說會簡報
+    url: https://www.grandtechcloud.com/files/file_pool/1/0Q114674406280040256/20260420%2026Q1%20%E6%B3%95%E8%AA%AA%E6%9C%83%E7%B0%A1%E5%A0%B1_final%20%281%29.pdf#page=7
+  tw.7747#e_netcore_build:
+    locator: 第7頁，昕奇雲端與碩泰網通雲地整合
+    published_date: '2024-08-19'
     publisher: 昕奇雲端科技股份有限公司
     quote_check: found
-    title: 114年度年報
-    url: https://www.grandtechcloud.com/files/file_pool/1/0Q132550581676739118/115%E6%98%95%E5%A5%87%E5%B9%B4%E5%A0%B1.pdf
-  tw.7747#e_japan_subsidiary:
-    locator: 印刷頁28，轉投資事業持股表／本公司投資欄
-    published_date: '2026-05-04'
-    publisher: 昕奇雲端科技股份有限公司
-    quote_check: found
-    title: 114年度年報
-    url: https://www.grandtechcloud.com/files/file_pool/1/0Q132550581676739118/115%E6%98%95%E5%A5%87%E5%B9%B4%E5%A0%B1.pdf
-  tw.7747#e_m365:
-    locator: MS 365服務
+    title: 昕奇雲端2024年興櫃業績說明會簡報
+    url: https://www.grandtechcloud.com/files/file_pool/1/0O232400253507919548/GCS_%E8%88%88%E6%AB%83%E6%A5%AD%E7%B8%BE%E8%AA%AA%E6%98%8E%E6%9C%83_%E4%B8%AD%E6%96%87_%E4%B8%8A%E5%82%B32.pdf#page=7
+  tw.7747#e_netcore_dc:
+    locator: 網路加值經銷服務，企業有線網路方案
     published_date: null
+    publisher: 碩泰網通股份有限公司
+    quote_check: found
+    title: 碩泰網通介紹
+    url: https://www.netcore.com.tw/edcontent.php?id=7&lang=tw&tb=1
+  tw.7747#e_netcore_purchase:
+    locator: 第11頁，附註四(三)註三
+    published_date: '2026-11-04'
     publisher: 昕奇雲端科技股份有限公司
     quote_check: found
-    title: 雲端服務
-    url: https://www.grandtechcloud.com/cht/cloudservices
-  tw.7747#e_network_revenue:
-    locator: 印刷頁31，主要產品之營業比重；末兩欄為2025年度營收與比重
+    title: 昕奇雲端2026年第三季合併財務報告
+    url: https://www.grandtechcloud.com/files/file_pool/1/0Q331338456013658199/2026Q3%E5%90%88%E4%BD%B5%E8%B2%A1%E5%A0%B1-115Q3_%E6%98%95%E5%A5%87%E5%90%88%E4%BD%B5.pdf#page=12
+  tw.7747#e_netcore_service:
+    locator: 公司沿革與定位
+    published_date: null
+    publisher: 碩泰網通股份有限公司
+    quote_check: found
+    title: 碩泰網通介紹
+    url: https://www.netcore.com.tw/edcontent.php?id=7&lang=tw&tb=1
+  tw.7747#e_netcore_stake:
+    locator: 第10頁，附註四(三)，碩泰網通列
+    published_date: '2026-11-04'
+    publisher: 昕奇雲端科技股份有限公司
+    quote_check: found
+    title: 昕奇雲端2026年第三季合併財務報告
+    url: https://www.grandtechcloud.com/files/file_pool/1/0Q331338456013658199/2026Q3%E5%90%88%E4%BD%B5%E8%B2%A1%E5%A0%B1-115Q3_%E6%98%95%E5%A5%87%E5%90%88%E4%BD%B5.pdf#page=11
+  tw.7747#e_network_share:
+    locator: 第31頁，主要產品之營業比重，網通資安列
     published_date: '2026-05-04'
     publisher: 昕奇雲端科技股份有限公司
     quote_check: found
-    title: 114年度年報
-    url: https://www.grandtechcloud.com/files/file_pool/1/0Q132550581676739118/115%E6%98%95%E5%A5%87%E5%B9%B4%E5%A0%B1.pdf
-  tw.7747#e_network_subsidiary:
-    locator: 印刷頁28，轉投資事業持股表／本公司投資欄
-    published_date: '2026-05-04'
+    title: 昕奇雲端114年度年報
+    url: https://www.grandtechcloud.com/files/file_pool/1/0Q132550581676739118/115%E6%98%95%E5%A5%87%E5%B9%B4%E5%A0%B1.pdf#page=35
+  tw.7747#e_nextdrive:
+    locator: 附註十三(一)3，期末持有之重大有價證券，特別股列
+    published_date: '2025-11-04'
     publisher: 昕奇雲端科技股份有限公司
-    quote_check: found
-    title: 114年度年報
-    url: https://www.grandtechcloud.com/files/file_pool/1/0Q132550581676739118/115%E6%98%95%E5%A5%87%E5%B9%B4%E5%A0%B1.pdf
+    quote_check: unreachable
+    title: 昕奇雲端2025年第三季合併財務報告
+    url: https://www.grandtechcloud.com/files/file_pool/1/0P345642057287089307/%E6%98%95%E5%A5%87%E9%9B%B2%E7%AB%AF%E7%A7%91%E6%8A%80_114Q3%E5%90%88%E4%BD%B5%E9%9B%BB%E5%AD%90%E6%9B%B8.pdf#page=33
   tw.7747#e_parent:
-    locator: 公告第6項，交易相對人及其與公司之關係
-    published_date: '2025-11-04'
-    publisher: MoneyDJ理財網／公開資訊觀測站重大訊息公告
-    quote_check: found
-    title: 昕奇雲端 董事會決議取得洤奇股份有限公司股權公告
-    url: https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=d3cf6421-f1b9-4ea3-a042-74e1b2910a8b
-  tw.7747#e_quanqi:
-    locator: PDF第5頁，關係企業組織圖註2
-    published_date: '2026-04-24'
+    locator: 第36頁，附註七(一)至(二)
+    published_date: '2026-11-04'
     publisher: 昕奇雲端科技股份有限公司
     quote_check: found
-    title: 2026年第一季法說會簡報
-    url: https://www.grandtechcloud.com/files/file_pool/1/0Q114674406280040256/20260420%2026Q1%20%E6%B3%95%E8%AA%AA%E6%9C%83%E7%B0%A1%E5%A0%B1_final%20%281%29.pdf
-  tw.7747#e_quanqi_name:
-    locator: 公告第1項，標的物名稱
+    title: 昕奇雲端2026年第三季合併財務報告
+    url: https://www.grandtechcloud.com/files/file_pool/1/0Q331338456013658199/2026Q3%E5%90%88%E4%BD%B5%E8%B2%A1%E5%A0%B1-115Q3_%E6%98%95%E5%A5%87%E5%90%88%E4%BD%B5.pdf#page=37
+  tw.7747#e_quan_amount:
+    locator: 第5至6項，交易金額及相對人
     published_date: '2025-11-04'
-    publisher: MoneyDJ理財網／公開資訊觀測站重大訊息公告
+    publisher: 公開資訊觀測站，MoneyDJ 刊載
     quote_check: found
-    title: 昕奇雲端 董事會決議取得洤奇股份有限公司股權公告
+    title: 昕奇雲端董事會決議取得洤奇股份有限公司股權公告
     url: https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=d3cf6421-f1b9-4ea3-a042-74e1b2910a8b
-  tw.7747#e_workspace:
-    locator: Google Workspace服務
+  tw.7747#e_quan_close:
+    locator: 第11頁，附註四(三)註二，共同控制下組織重整
+    published_date: '2026-11-04'
+    publisher: 昕奇雲端科技股份有限公司
+    quote_check: found
+    title: 昕奇雲端2026年第三季合併財務報告
+    url: https://www.grandtechcloud.com/files/file_pool/1/0Q331338456013658199/2026Q3%E5%90%88%E4%BD%B5%E8%B2%A1%E5%A0%B1-115Q3_%E6%98%95%E5%A5%87%E5%90%88%E4%BD%B5.pdf#page=12
+  tw.7747#e_quan_target:
+    locator: 第1至6項，標的、決議日、股數及相對人
+    published_date: '2025-11-04'
+    publisher: 公開資訊觀測站，MoneyDJ 刊載
+    quote_check: found
+    title: 昕奇雲端董事會決議取得洤奇股份有限公司股權公告
+    url: https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=d3cf6421-f1b9-4ea3-a042-74e1b2910a8b
+  tw.7747#e_sea_id:
+    locator: 第47頁，附註十三(二)，新加坡公司持有印尼公司列
+    published_date: '2026-11-04'
+    publisher: 昕奇雲端科技股份有限公司
+    quote_check: found
+    title: 昕奇雲端2026年第三季合併財務報告
+    url: https://www.grandtechcloud.com/files/file_pool/1/0Q331338456013658199/2026Q3%E5%90%88%E4%BD%B5%E8%B2%A1%E5%A0%B1-115Q3_%E6%98%95%E5%A5%87%E5%90%88%E4%BD%B5.pdf#page=48
+  tw.7747#e_sea_my:
+    locator: 第47頁，附註十三(二)，洤奇持有馬來西亞公司列
+    published_date: '2026-11-04'
+    publisher: 昕奇雲端科技股份有限公司
+    quote_check: found
+    title: 昕奇雲端2026年第三季合併財務報告
+    url: https://www.grandtechcloud.com/files/file_pool/1/0Q331338456013658199/2026Q3%E5%90%88%E4%BD%B5%E8%B2%A1%E5%A0%B1-115Q3_%E6%98%95%E5%A5%87%E5%90%88%E4%BD%B5.pdf#page=48
+  tw.7747#e_sea_sg:
+    locator: 第47頁，附註十三(二)，洤奇持有新加坡公司列
+    published_date: '2026-11-04'
+    publisher: 昕奇雲端科技股份有限公司
+    quote_check: found
+    title: 昕奇雲端2026年第三季合併財務報告
+    url: https://www.grandtechcloud.com/files/file_pool/1/0Q331338456013658199/2026Q3%E5%90%88%E4%BD%B5%E8%B2%A1%E5%A0%B1-115Q3_%E6%98%95%E5%A5%87%E5%90%88%E4%BD%B5.pdf#page=48
+  tw.7747#e_senco_associate:
+    locator: 第36頁，附註七(二)，Senco-Masslink 列
+    published_date: '2026-11-04'
+    publisher: 昕奇雲端科技股份有限公司
+    quote_check: found
+    title: 昕奇雲端2026年第三季合併財務報告
+    url: https://www.grandtechcloud.com/files/file_pool/1/0Q331338456013658199/2026Q3%E5%90%88%E4%BD%B5%E8%B2%A1%E5%A0%B1-115Q3_%E6%98%95%E5%A5%87%E5%90%88%E4%BD%B5.pdf#page=37
+  tw.7747#e_senco_board:
+    locator: 第26頁，2026年3月5日董事會重要決議案十
+    published_date: '2026-05-04'
+    publisher: 昕奇雲端科技股份有限公司
+    quote_check: found
+    title: 昕奇雲端114年度年報
+    url: https://www.grandtechcloud.com/files/file_pool/1/0Q132550581676739118/115%E6%98%95%E5%A5%87%E5%B9%B4%E5%A0%B1.pdf#page=30
+  tw.7747#e_senco_purchase:
+    locator: 第17頁，附註六(九)，採用權益法之投資
+    published_date: '2026-11-04'
+    publisher: 昕奇雲端科技股份有限公司
+    quote_check: found
+    title: 昕奇雲端2026年第三季合併財務報告
+    url: https://www.grandtechcloud.com/files/file_pool/1/0Q331338456013658199/2026Q3%E5%90%88%E4%BD%B5%E8%B2%A1%E5%A0%B1-115Q3_%E6%98%95%E5%A5%87%E5%90%88%E4%BD%B5.pdf#page=18
+  tw.7747#e_service_scope:
+    locator: 服務介紹，公有雲整合與加值服務
     published_date: null
     publisher: 昕奇雲端科技股份有限公司
     quote_check: found
-    title: 雲端服務
-    url: https://www.grandtechcloud.com/cht/cloudservices
+    title: 服務介紹
+    url: https://www.grandtechcloud.com/xcdoc?xsmsid=0J178109449731234167
+  tw.7747#e_subsidiary_structure:
+    locator: 第5頁，關係企業組織圖註1至註2
+    published_date: '2026-04-24'
+    publisher: 昕奇雲端科技股份有限公司
+    quote_check: found
+    title: 昕奇雲端2026年第一季法說會簡報
+    url: https://www.grandtechcloud.com/files/file_pool/1/0Q114674406280040256/20260420%2026Q1%20%E6%B3%95%E8%AA%AA%E6%9C%83%E7%B0%A1%E5%A0%B1_final%20%281%29.pdf#page=5
+  tw.7747#e_uspace_bond:
+    locator: 第43頁，附註十三(一)3，本公司持有之可轉債列
+    published_date: '2026-03-05'
+    publisher: 昕奇雲端科技股份有限公司
+    quote_check: found
+    title: 昕奇雲端2025年度合併財務報告
+    url: https://www.grandtechcloud.com/files/file_pool/1/0Q135593311206394658/2025%E5%90%88%E4%BD%B5%E8%B2%A1%E5%A0%B1-114Q4_%E6%98%95%E5%A5%87%E5%90%88%E4%BD%B5.pdf#page=45
+  tw.7747#e_uspace_shares:
+    locator: 第45頁，附註十三(一)3，悠勢科技普通股列
+    published_date: '2026-11-04'
+    publisher: 昕奇雲端科技股份有限公司
+    quote_check: found
+    title: 昕奇雲端2026年第三季合併財務報告
+    url: https://www.grandtechcloud.com/files/file_pool/1/0Q331338456013658199/2026Q3%E5%90%88%E4%BD%B5%E8%B2%A1%E5%A0%B1-115Q3_%E6%98%95%E5%A5%87%E5%90%88%E4%BD%B5.pdf#page=46
+  tw.7747#e_value_chain:
+    locator: 第34至35頁，雲端產業上、中、下游之關聯性
+    published_date: '2026-05-04'
+    publisher: 昕奇雲端科技股份有限公司
+    quote_check: found
+    title: 昕奇雲端114年度年報
+    url: https://www.grandtechcloud.com/files/file_pool/1/0Q132550581676739118/115%E6%98%95%E5%A5%87%E5%B9%B4%E5%A0%B1.pdf#page=39

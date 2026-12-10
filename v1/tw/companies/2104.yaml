@@ -11,34 +11,34 @@ industry:
   l1: materials
   l1_name: 原物料
   l1_name_en: Materials
-  l2: mat.chemicals
-  l2_name: 化工
-  l2_name_en: Chemicals
-  l3: chem.specialty
-  l3_name: 特用化學品
-  l3_name_en: Specialty Chemicals
-chain: chain.petrochem
+  l2: mat.other
+  l2_name: 其他原物料
+  l2_name_en: Other Materials
+  l3: matl.rubber
+  l3_name: 橡膠與輪胎
+  l3_name_en: Rubber & Tires
+chain: chain.auto
 chain_stage:
   agreement: both
   also: []
-  reason: 碳黑占營收98.35%，將石化與煉鋼油料加工為下游使用的碳黑材料。
-  stage: midstream
-  stage_name: 中間原料
-  tier: midstream
-primary_chain_position: midstream
-summary_short: 以集團碳黑製造與銷售為主，另經營蒸汽及開發先進碳材料。
-summary_long: 國際中橡以集團碳黑製造與銷售為主要業務，2025年碳黑營收占98.35%，其他業務占1.65%，並經營蒸汽製造與買賣。產品涵蓋一般碳黑、適用於車用鋰離子電池與IC載帶的超導電碳黑，以及使用回收材料的環保循環碳黑。公司亦開發單壁奈米碳管，2025年已進入小批量產階段。主要碳黑營運子公司包括林園先進材料科技，以及透過CCC USA Corp.持有的Continental Carbon Company。
+  reason: 碳黑占營收98.35%，約八成用於輪胎，屬汽車產業鏈上游材料。
+  stage: materials
+  stage_name: 材料與電子元件
+  tier: upstream
+primary_chain_position: upstream
+summary_short: 透過子公司製造與銷售碳黑，主要供輪胎及工業橡膠製品使用。
+summary_long: 國際中橡透過子公司製造與銷售碳黑，2025 年碳黑銷售占合併營收 98.35%。公司年報指出，所產碳黑約八成用於輪胎，也用於輸送帶等工業橡膠製品。特殊碳黑可用於塑膠、油墨及塗料，導電品級則可用於車用鋰離子電池。台灣碳黑事業由全資子公司林園先進材料科技經營，集團也供應正新環保循環碳黑，用於自行車胎。國際中橡與美國子公司及泰國 Eco Infinic 合資發展回收碳黑事業，並於 2025 年透過新加坡子公司出售重慶碳黑子公司全部股權。
 segments:
 - evidence_ids:
-  - e1
+  - e01
   id: carbon_black
   name: 碳黑
   period: '2025'
   revenue_share_pct: 98.35
 - evidence_ids:
-  - e1
+  - e01
   id: other
-  name: 其他
+  name: 其他產品
   period: '2025'
   revenue_share_pct: 1.65
 main_theme: theme.ev
@@ -48,12 +48,84 @@ themes:
   theme: theme.ev
   tier: upstream
 relations:
+  competitors:
+  - as_of: 2025-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 全球碳黑生產市場
+    details:
+    - 全球碳黑生產市場
+    edge: e225b112a722e
+    evidence_level: primary
+    id: cn.002068
+    name: 江西黑貓
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2025-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 全球碳黑生產市場
+    details:
+    - 全球碳黑生產市場
+    edge: ea39c0e941930
+    evidence_level: primary
+    id: jp.5301
+    name: Tokai Carbon
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2025-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 全球碳黑生產市場
+    details:
+    - 全球碳黑生產市場
+    edge: e777d2faad46f
+    evidence_level: primary
+    id: org.birla-carbon
+    name: Birla
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2025-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 全球碳黑生產市場
+    details:
+    - 全球碳黑生產市場
+    edge: ef18e6663575c
+    evidence_level: primary
+    id: us.CBT
+    name: Cabot
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2025-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 全球碳黑生產市場
+    details:
+    - 全球碳黑生產市場
+    edge: eb80d691cac58
+    evidence_level: primary
+    id: us.OEC
+    name: Orion
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
   customers:
   - as_of: 2026-10
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: CONTINEX CC環保循環碳黑
+    detail: 自行車胎用環保循環碳黑
     details:
+    - 自行車胎用環保循環碳黑
     - CONTINEX CC環保循環碳黑
     edge: e4ebeb0783b5f
     evidence_level: primary
@@ -62,14 +134,99 @@ relations:
     ranking_basis: unranked
     share_basis: null
     share_pct: null
-    weight: 1
-  subsidiaries:
-  - as_of: '2026-06-30'
+    weight: 2
+  - as_of: '2021-11-11'
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 經CCC USA Corp.持有的間接碳黑子公司
+    detail: 龐貝氏症孤兒藥專利授權
     details:
-    - 經CCC USA Corp.持有的間接碳黑子公司
+    - 龐貝氏症孤兒藥專利授權
+    edge: ed7bb66463d1a
+    evidence_level: primary
+    id: org.genzyme
+    name: Genzyme Corporation
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '1988-10-14'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 輪胎用碳黑的歷史供貨
+    details:
+    - 輪胎用碳黑的歷史供貨
+    edge: e980dff9ae0b6
+    evidence_level: media
+    id: tw.2101
+    name: 南港
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2019-12-31'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 輪胎用碳黑
+    details:
+    - 輪胎用碳黑
+    edge: e931a52414279
+    evidence_level: media
+    id: tw.2106
+    name: 建大
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2002-09
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 美國碳黑歷史供貨
+    details:
+    - 美國碳黑歷史供貨
+    edge: e433a56b162be
+    evidence_level: primary
+    id: us.GT
+    name: The Goodyear Tire & Rubber Company
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  partners:
+  - as_of: 2019-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 碳黑產品客製化合作
+    details:
+    - 碳黑產品客製化合作
+    edge: ee2e7ce7d6756
+    evidence_level: primary
+    id: eu.ML
+    name: Michelin
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2019-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 碳黑產品客製化合作
+    details:
+    - 碳黑產品客製化合作
+    edge: e4677c14020f9
+    evidence_level: primary
+    id: jp.5108
+    name: Bridgestone Tire Co., Ltd.
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  subsidiaries:
+  - as_of: '2026-09-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 美國碳黑製造及銷售
+    details:
+    - 美國碳黑製造及銷售
     edge: e069b8f0d8cb3
     evidence_level: primary
     id: org.continental-carbon-company
@@ -78,12 +235,54 @@ relations:
     share_basis: null
     share_pct: null
     weight: 1
-  - as_of: '2026-06-30'
+  - as_of: '2026-09-30'
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 林園先進材料科技；碳黑製造與銷售子公司
+    detail: 印度碳黑製造及銷售
     details:
-    - 林園先進材料科技；碳黑製造與銷售子公司
+    - 印度碳黑製造及銷售
+    edge: e96f764c05a6f
+    evidence_level: primary
+    id: org.continental-carbon-eco-tech
+    name: Continental Carbon Eco Tech Pvt Ltd.
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-09-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 全資子公司停業及清算
+    details:
+    - 全資子公司停業及清算
+    edge: e985adc985a3d
+    evidence_level: primary
+    id: org.csrc-anshan
+    name: 中橡（鞍山）化學工業有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-09-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 生物技術服務及投資
+    details:
+    - 生物技術服務及投資
+    edge: e3974c229cfea
+    evidence_level: primary
+    id: org.full-cycle-economy
+    name: 全循環經濟股份有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-09-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 台灣碳黑製造及銷售
+    details:
+    - 台灣碳黑製造及銷售
     edge: ef705f9d2e5da
     evidence_level: primary
     id: org.linyuan-advanced-materials-technology
@@ -92,67 +291,395 @@ relations:
     share_basis: null
     share_pct: null
     weight: 1
+  suppliers:
+  - as_of: 2025-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 台灣碳黑進料油
+    details:
+    - 台灣碳黑進料油
+    edge: eb6bff9b706fa
+    evidence_level: primary
+    id: org.cpc-corporation-taiwan
+    name: 台灣中油
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2024-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 回收碳黑與輪胎裂解油
+    details:
+    - 回收碳黑與輪胎裂解油
+    edge: e0d9f98ba85e2
+    evidence_level: primary
+    id: org.eco-infinic
+    name: Eco Infinic Co., Ltd.
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2025-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 雜酚油
+    details:
+    - 雜酚油
+    edge: e1a4227d82d4c
+    evidence_level: primary
+    id: tw.1723
+    name: 中碳
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  transactions:
+  - amount: 人民幣7,481萬元
+    as_of: '2025-04-10'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 出售中橡（重慶）炭黑有限公司 100% 股權
+    details:
+    - 出售中橡（重慶）炭黑有限公司 100% 股權
+    edge: eac5efd759e46
+    event_date: '2025-03-11'
+    events:
+    - amount: 人民幣7,481萬元
+      detail: 出售中橡（重慶）炭黑有限公司 100% 股權
+      event_date: '2025-03-11'
+    evidence_level: primary
+    id: cn.002442
+    name: 龍星科技集團股份有限公司
+    ranking_basis: unranked
+    role: seller
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: 美金30,000仟元
+    as_of: '2024-05-10'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 增資荷蘭合資公司以支應土耳其建廠
+    details:
+    - 增資荷蘭合資公司以支應土耳其建廠
+    edge: e0c381acef22d
+    event_date: '2024-05-10'
+    events:
+    - amount: 美金30,000仟元
+      detail: 增資荷蘭合資公司以支應土耳其建廠
+      event_date: '2024-05-10'
+    evidence_level: primary
+    id: org.continental-carbon-oyak-netherlands
+    name: Continental Carbon OYAK (Netherlands) B.V.
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: 美金35,000仟元
+    as_of: '2024-11-12'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 董事會通過間接現金增資案
+    details:
+    - 董事會通過間接現金增資案
+    edge: e4bacc1724d60
+    event_date: '2024-11-12'
+    events:
+    - amount: 美金35,000仟元
+      detail: 董事會通過間接現金增資案
+      event_date: '2024-11-12'
+    evidence_level: primary
+    id: org.csrc-anshan
+    name: 中橡（鞍山）化學工業有限公司
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: 美金7,000仟元
+    as_of: '2026-09-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 透過第三地匯出投資款
+    details:
+    - 透過第三地匯出投資款
+    edge: edeac4149e98c
+    event_date: null
+    events:
+    - amount: 美金7,000仟元
+      detail: 透過第三地匯出投資款
+      event_date: null
+    evidence_level: primary
+    id: org.csrc-maanshan
+    name: 中橡(馬鞍山)化學工業有限公司
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: null
+    as_of: '2026-09-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 合資設立 Eco CSRC Infinic, LLC
+    details:
+    - 合資設立 Eco CSRC Infinic, LLC
+    edge: eb5e24e297fdd
+    event_date: '2024-05-10'
+    events:
+    - amount: null
+      detail: 合資設立 Eco CSRC Infinic, LLC
+      event_date: '2024-05-10'
+    evidence_level: primary
+    id: org.eco-infinic
+    name: Eco Infinic Co., Ltd.
+    ranking_basis: unranked
+    role: party
+    share_basis: null
+    share_pct: null
+    weight: 1
+unresolved_mentions:
+- 2024 至 2025 年年報以代號列示的甲客戶、乙客戶及 A 公司
+- 採購製程副產蒸汽的鄰近化工廠
+- 2025 年董事會決議擬出售的新竹土地買方
 website: http://www.csrcgroup.com
 tax_id: 04382114
 incorporated: '1973-06-15'
 listed: '1986-07-15'
-as_of: '2026-10-18'
+as_of: '2026-11-27'
 confidence: ai_cross_checked
 has_research: true
 evidence:
-  tw.2104#e1:
-    locator: 文件第98頁：主要產品及其營業比重，114年銷售金額
+  tw.2104#e01:
+    locator: 第 102 頁，主要產品及其營業比重
+    published_date: '2026-05-07'
+    publisher: 國際中橡投資控股股份有限公司
+    quote_check: unreachable
+    title: 國際中橡 114 年度年報
+    url: https://financialfilings.com/filings/csrc-2104/annual-report/2026/46978473/
+  tw.2104#e02:
+    locator: 第 112 頁，主要產品之重要用途
+    published_date: '2026-05-07'
+    publisher: 國際中橡投資控股股份有限公司
+    quote_check: unreachable
+    title: 國際中橡 114 年度年報
+    url: https://financialfilings.com/filings/csrc-2104/annual-report/2026/46978473/
+  tw.2104#e03:
+    locator: 第 104–106 頁，產業概況／發展趨勢
+    published_date: '2026-05-07'
+    publisher: 國際中橡投資控股股份有限公司
+    quote_check: unreachable
+    title: 國際中橡 114 年度年報
+    url: https://financialfilings.com/filings/csrc-2104/annual-report/2026/46978473/
+  tw.2104#e04:
+    locator: 碳黑產品 2025 年研發情形／高成長導電材料佈局
     published_date: null
     publisher: 國際中橡投資控股股份有限公司
     quote_check: found
-    title: 國際中橡114年度年報
-    url: https://media.taiwancement.com/web_csrc/report/stockholders/115%20114%E5%B9%B4%E5%A0%B1.pdf
-  tw.2104#e2:
-    locator: 文件第98頁：目前之主要商品（服務）項目
-    published_date: null
-    publisher: 國際中橡投資控股股份有限公司
-    quote_check: found
-    title: 國際中橡114年度年報
-    url: https://media.taiwancement.com/web_csrc/report/stockholders/115%20114%E5%B9%B4%E5%A0%B1.pdf
-  tw.2104#e3:
-    locator: 碳黑之價值鏈即是循環經濟模型的典範
-    published_date: null
-    publisher: 國際中橡投資控股股份有限公司
-    quote_check: found
-    title: 循環經濟｜國際中橡投資控股股份有限公司
-    url: https://www.csrcgroup.com/governanceTw3-1-1.html
-  tw.2104#e4:
-    locator: 碳黑產品2025年研發情形／高成長導電材料佈局／超導電碳黑
-    published_date: null
-    publisher: 國際中橡投資控股股份有限公司
-    quote_check: found
-    title: 創新研發與科技前瞻｜國際中橡ESG REPORT
+    title: 創新研發與科技前瞻
     url: https://www.csrcgroup.com/csr/report_p2-1/p2-1.html
-  tw.2104#e5:
-    locator: 碳黑產品2025年研發情形／環保循環碳黑（CC系列）
+  tw.2104#e05:
+    locator: Ouroboros 解決方案與正新輪胎
     published_date: null
     publisher: 國際中橡投資控股股份有限公司
     quote_check: found
-    title: 創新研發與科技前瞻｜國際中橡ESG REPORT
-    url: https://www.csrcgroup.com/csr/report_p2-1/p2-1.html
-  tw.2104#e6:
-    locator: 2025產品研發亮點／SWCNT技術突破與商業化實績
+    title: 綠色產品
+    url: https://www.csrcgroup.com/governanceTw3-2-1.html
+  tw.2104#e06:
+    locator: 第 109–111 頁，市場及產銷概況／競爭利基
+    published_date: '2026-05-07'
+    publisher: 國際中橡投資控股股份有限公司
+    quote_check: unreachable
+    title: 國際中橡 114 年度年報
+    url: https://financialfilings.com/filings/csrc-2104/annual-report/2026/46978473/
+  tw.2104#e07:
+    locator: 第 112 頁，主要原料之供應狀況
+    published_date: '2026-05-07'
+    publisher: 國際中橡投資控股股份有限公司
+    quote_check: unreachable
+    title: 國際中橡 114 年度年報
+    url: https://financialfilings.com/filings/csrc-2104/annual-report/2026/46978473/
+  tw.2104#e08:
+    locator: 供應商管理／原料供應
+    published_date: null
+    publisher: 國際中橡投資控股股份有限公司
+    quote_check: unreachable
+    title: 國際中橡 2018 年企業社會責任報告書
+    url: https://sustaihubtokyo.s3-ap-northeast-1.amazonaws.com/CSRreport/Mops/04382114_%E5%9C%8B%E9%9A%9B%E4%B8%AD%E6%A9%A1_2104/04382114_2104_107_CSRreport.pdf
+  tw.2104#e09:
+    locator: 第 67 頁，關係人交易／營業收入
+    published_date: null
+    publisher: 中鋼碳素化學股份有限公司
+    quote_check: found
+    title: 中鋼碳素化學 114 年度合併財務報告
+    url: https://www.cscc.com.tw/downlaod/fin_report114_season4_other.pdf
+  tw.2104#e10:
+    locator: 正新發表永續材料自行車胎段落
+    published_date: '2024-03-07'
+    publisher: MoneyDJ理財網
+    quote_check: found
+    title: 正新董座：目標2030年50%產品使用永續材料
+    url: https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=ec3ff84a-92fe-4afe-af73-4ba88820e6f9
+  tw.2104#e11:
+    locator: 客戶是全球前十大輪胎廠段落
+    published_date: '2019-12-31'
+    publisher: 天下雜誌
+    quote_check: found
+    title: 貿易戰衝擊中橡獲利、電池事業虧損　台泥辜家第四代接班的艱困一年
+    url: https://www.cw.com.tw/article/5098419
+  tw.2104#e12:
+    locator: 重刊 1988 年 10 月 14 日聯合報第 4 版
+    published_date: '2025-02-15'
+    publisher: 聯合報系報時光
+    quote_check: found
+    title: 損害至今仍無法復原 「林園事件」1988年居民發起反公害運動
+    url: https://time.udn.com/udntime/story/122833/8539446
+  tw.2104#e13:
+    locator: 誠信經營／碳黑事業國際化
     published_date: null
     publisher: 國際中橡投資控股股份有限公司
     quote_check: found
-    title: 創新研發與科技前瞻｜國際中橡ESG REPORT
-    url: https://www.csrcgroup.com/csr/report_p2-1/p2-1.html
-  tw.2104#e7:
-    locator: PDF第21頁，文件第20頁，附註13子公司表；國際中橡直接投資列
+    title: 國際中橡 2019 年企業社會責任報告書
+    url: https://www.csrcgroup.com/csr/report/report_2019.pdf
+  tw.2104#e14:
+    locator: Goodyear Cancels Continental Carbon Contract
+    published_date: null
+    publisher: ICEM（IndustriALL 網站典藏）
+    quote_check: found
+    title: Goodyear Network Global Bulletin, October 2002
+    url: https://www.industriall-union.org/archive/icem/archive-icem-goodyear-network-global-bulletin-english-version-october-2002/
+  tw.2104#e15:
+    locator: 公司治理／碳黑事業客戶合作
     published_date: null
     publisher: 國際中橡投資控股股份有限公司
     quote_check: found
-    title: 國際中橡2026年第二季合併財務報告
-    url: https://media.taiwancement.com/web_csrc/report/financial/115%202Q%20%E8%B2%A1%E5%A0%B1.pdf
-  tw.2104#e8:
-    locator: PDF第21頁，文件第20頁，附註13子公司表；CCC USA Corp.投資列
+    title: 國際中橡 2020 年永續報告書
+    url: https://media.taiwancement.com/web_csrc/tw/report/csr/report_2020.pdf
+  tw.2104#e17:
+    locator: 專利授權背景段落
+    published_date: '2020-06-12'
+    publisher: 中央社
+    quote_check: found
+    title: 孤兒藥權利金仲裁案 中橡估2021年下半年有結果
+    url: https://www.cna.com.tw/news/afe/202006120173.aspx
+  tw.2104#e18:
+    locator: 會計師查核報告／Genzyme 專利授權金爭議和解
+    published_date: null
+    publisher: 國際中橡投資控股股份有限公司
+    quote_check: not_found
+    title: 國際中橡 110 年度合併財務報告
+    url: https://media.taiwancement.com/web_csrc/report/financial/110%20%E5%90%88%E4%BD%B5%E8%B2%A1%E5%A0%B1.pdf
+  tw.2104#e20:
+    locator: 價值鏈／Eco Infinic 循環供應鏈合作
+    published_date: null
+    publisher: 國際中橡投資控股股份有限公司
+    quote_check: unreachable
+    title: 國際中橡 2024 年永續報告書
+    url: https://financialfilings.com/filings/csrc-2104/environmental-social-information/2025/72989512/
+  tw.2104#e21:
+    locator: 附註一，公司沿革
+    published_date: '2026-11-12'
+    publisher: 國際中橡投資控股股份有限公司
+    quote_check: unreachable
+    title: 國際中橡 115 年第三季合併財務報告
+    url: https://financialfilings.com/filings/csrc-2104/interim-quarterly-report/2026/76166871/
+  tw.2104#e22:
+    locator: 附註十三，列入合併財務報表之子公司
+    published_date: '2026-11-12'
+    publisher: 國際中橡投資控股股份有限公司
+    quote_check: unreachable
+    title: 國際中橡 115 年第三季合併財務報告
+    url: https://financialfilings.com/filings/csrc-2104/interim-quarterly-report/2026/76166871/
+  tw.2104#e23:
+    locator: 附註十三，列入合併財務報表之子公司
+    published_date: '2026-11-12'
+    publisher: 國際中橡投資控股股份有限公司
+    quote_check: unreachable
+    title: 國際中橡 115 年第三季合併財務報告
+    url: https://financialfilings.com/filings/csrc-2104/interim-quarterly-report/2026/76166871/
+  tw.2104#e24:
+    locator: 附註十三，列入合併財務報表之子公司，印度兩筆出資
+    published_date: '2026-11-12'
+    publisher: 國際中橡投資控股股份有限公司
+    quote_check: unreachable
+    title: 國際中橡 115 年第三季合併財務報告
+    url: https://financialfilings.com/filings/csrc-2104/interim-quarterly-report/2026/76166871/
+  tw.2104#e25:
+    locator: 附註十三，列入合併財務報表之子公司
+    published_date: '2026-11-12'
+    publisher: 國際中橡投資控股股份有限公司
+    quote_check: unreachable
+    title: 國際中橡 115 年第三季合併財務報告
+    url: https://financialfilings.com/filings/csrc-2104/interim-quarterly-report/2026/76166871/
+  tw.2104#e26:
+    locator: 附註十一，停業單位
+    published_date: '2026-11-12'
+    publisher: 國際中橡投資控股股份有限公司
+    quote_check: unreachable
+    title: 國際中橡 115 年第三季合併財務報告
+    url: https://financialfilings.com/filings/csrc-2104/interim-quarterly-report/2026/76166871/
+  tw.2104#e27:
+    locator: 附註三十二，處分子公司
+    published_date: '2026-11-12'
+    publisher: 國際中橡投資控股股份有限公司
+    quote_check: unreachable
+    title: 國際中橡 115 年第三季合併財務報告
+    url: https://financialfilings.com/filings/csrc-2104/interim-quarterly-report/2026/76166871/
+  tw.2104#e28:
+    locator: 管理層討論與分析／合併範圍變動
+    published_date: '2026-04-29'
+    publisher: 龍星科技集團股份有限公司
+    quote_check: found
+    title: 龍星科技集團股份有限公司 2025 年年度報告全文
+    url: https://disc.static.szse.cn/disc/disk03/finalpage/2026-04-29/fb5a1f3f-f536-4daa-a437-bb5771aeeb88.pdf
+  tw.2104#e29:
+    locator: 第 3 頁，113 年 5 月 10 日
     published_date: null
     publisher: 國際中橡投資控股股份有限公司
     quote_check: found
-    title: 國際中橡2026年第二季合併財務報告
-    url: https://media.taiwancement.com/web_csrc/report/financial/115%202Q%20%E8%B2%A1%E5%A0%B1.pdf
+    title: 國際中橡第 18 屆董事會重要議案
+    url: https://www.csrcgroup.com/report/director/%E7%AC%AC%2018%20%E5%B1%86%E8%91%A3%E4%BA%8B%E6%9C%83%E9%87%8D%E8%A6%81%E8%AD%B0%E6%A1%88.pdf
+  tw.2104#e30:
+    locator: 附註十四，投資合資
+    published_date: '2026-11-12'
+    publisher: 國際中橡投資控股股份有限公司
+    quote_check: unreachable
+    title: 國際中橡 115 年第三季合併財務報告
+    url: https://financialfilings.com/filings/csrc-2104/interim-quarterly-report/2026/76166871/
+  tw.2104#e31:
+    locator: 第 37 頁，採用權益法之投資／投資合資
+    published_date: null
+    publisher: 國際中橡投資控股股份有限公司
+    quote_check: found
+    title: 國際中橡 113 年度合併財務報告
+    url: https://media.taiwancement.com/web_csrc/report/financial/113%20%E5%90%88%E4%BD%B5%E8%B2%A1%E5%A0%B1.pdf?t=1747440000012
+  tw.2104#e32:
+    locator: 公告第 2、3、22 項
+    published_date: '2024-11-12'
+    publisher: 國際中橡投資控股股份有限公司（MoneyDJ 刊載公開資訊觀測站公告）
+    quote_check: found
+    title: 國際中橡間接增資中橡(鞍山)化學工業，計3500萬美元
+    url: https://m.moneydj.com/f1a.aspx?a=53601cc6-8ee2-4656-804e-dae09933f3bc
+  tw.2104#e33:
+    locator: 附表七，大陸投資資訊，中橡（馬鞍山）列／本期匯出
+    published_date: '2026-11-12'
+    publisher: 國際中橡投資控股股份有限公司
+    quote_check: unreachable
+    title: 國際中橡 115 年第三季合併財務報告
+    url: https://financialfilings.com/filings/csrc-2104/interim-quarterly-report/2026/76166871/
+  tw.2104#e34:
+    locator: 公告第 1 至 4 項
+    published_date: '2025-05-12'
+    publisher: 國際中橡投資控股股份有限公司（MoneyDJ 刊載公開資訊觀測站公告）
+    quote_check: found
+    title: 國際中橡董事會決議處分新竹市長興段及海山段等90筆地號土地
+    url: https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=8a9bd939-bff2-412e-a753-48bf93ad1c06
+  tw.2104#e35:
+    locator: 第 106 頁，碳黑事業競爭情形
+    published_date: '2026-05-07'
+    publisher: 國際中橡投資控股股份有限公司
+    quote_check: unreachable
+    title: 國際中橡 114 年度年報
+    url: https://financialfilings.com/filings/csrc-2104/annual-report/2026/46978473/

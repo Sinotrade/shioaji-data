@@ -18,22 +18,55 @@ industry:
   l3_name: 建設開發
   l3_name_en: Property Development
 primary_chain_position: not_applicable
-summary_short: 以住宅不動產開發及房地銷售為主，兼營不動產租賃。
-summary_long: 三發地產以住宅不動產開發及房地銷售為核心，合併業務亦包含不動產租賃。2025年合併財報將營運分為營建部及影音部，兩部門對外收入分別為1,769,178千元及18,556千元，營建部為主要收入來源。旗下京富祥營造從事土木及建築工程，金革國際唱片從事CD及DVD生產、製作、出版與進出口買賣，金革資產開發經營不動產開發。截至2025年底，這三家公司均為三發地產直接持有百分之百股權的子公司。
+summary_short: 開發並銷售住宅及大樓，以房地銷售為主要營收來源。
+summary_long: 三發地產開發住宅及大樓，在完成房地所有權移轉及實際交屋時認列銷售收入。2025年合併營收為新台幣17.88億元，其中房地銷售為17.48億元，另有租賃收入。建案包括高雄仁武的三發首席大院及台南中西區的三發 DIAMOND ONE。全資子公司京富祥營造承攬三發地產發包的工程，金革國際唱片經營影音製作與出版，金革資產開發從事不動產開發。三發地產於2025年向關係人購入台南安平的營建用地與建照，並將高雄苓雅的土地出售予金革資產開發。
 segments:
 - evidence_ids:
-  - e2
-  id: seg_construction
-  name: 營建部
+  - e02
+  - e03
+  - e04
+  id: construction
+  name: 營建部門
   period: '2025'
   revenue_share_pct: null
 - evidence_ids:
-  - e2
-  id: seg_audiovisual
-  name: 影音部
+  - e03
+  - e08
+  id: audiovisual
+  name: 影音部門
   period: '2025'
   revenue_share_pct: null
 relations:
+  customers:
+  - as_of: '2025-12-31'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 承租辦公大樓
+    details:
+    - 承租辦公大樓
+    edge: e3dbfd58cf5f4
+    evidence_level: primary
+    id: org.jingo-music
+    name: 金革國際唱片股份有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  partners:
+  - as_of: 2026-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 三發 DIAMOND ONE 公共設施設計
+    details:
+    - 三發 DIAMOND ONE 公共設施設計
+    edge: e33ab37132464
+    evidence_level: primary
+    id: org.mvrdv
+    name: MVRDV
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
   subsidiaries:
   - as_of: '2025-12-31'
     confidence: ai_cross_checked
@@ -41,9 +74,9 @@ relations:
     detail: 全資營造子公司
     details:
     - 全資營造子公司
-    edge: efc83a11c9a19
+    edge: eb43ea636823c
     evidence_level: primary
-    id: org.jingfuxiang-construction
+    id: org.jing-fu-xiang-construction
     name: 京富祥營造股份有限公司
     ranking_basis: unranked
     share_basis: null
@@ -66,78 +99,443 @@ relations:
   - as_of: '2025-12-31'
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 全資唱片子公司
+    detail: 全資影音子公司
     details:
-    - 全資唱片子公司
-    edge: ecf20946784df
+    - 全資影音子公司
+    edge: e91e80ee479cf
     evidence_level: primary
-    id: org.jingo-records
+    id: org.jingo-music
     name: 金革國際唱片股份有限公司
     ranking_basis: unranked
     share_basis: null
     share_pct: null
     weight: 1
+  suppliers:
+  - as_of: '2016-03-31'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 歷史進貨供應
+    details:
+    - 歷史進貨供應
+    edge: e85504665ac3f
+    evidence_level: primary
+    id: tw.1101
+    name: 台泥
+    ranking_basis: disclosed
+    share_basis: purchases
+    share_pct: 47.72
+    weight: 1
+  - as_of: '2025-12-31'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 營建工程承攬
+    details:
+    - 營建工程承攬
+    edge: e98c64c3c6185
+    evidence_level: primary
+    id: org.jing-fu-xiang-construction
+    name: 京富祥營造股份有限公司
+    ranking_basis: disclosed
+    share_basis: purchases
+    share_pct: 47.53
+    weight: 1
+  - as_of: '2025-12-31'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 雲端系統維運服務
+    details:
+    - 雲端系統維運服務
+    edge: ed99a845c733a
+    evidence_level: primary
+    id: org.jingo-music
+    name: 金革國際唱片股份有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-04-29'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 企業車輛租賃
+    details:
+    - 企業車輛租賃
+    edge: e5cd68f4e6f98
+    evidence_level: primary
+    id: tw.7855
+    name: 和運租車
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  transactions:
+  - amount: 新台幣1,608,341,325元
+    as_of: '2026-09-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 公開收購普通股
+    details:
+    - 公開收購普通股
+    - 2025年4月增持普通股
+    - 2026年1月公開市場增持
+    - 全心投控公開收購三發地產普通股
+    edge: e205173d367d1
+    event_date: '2025-02-25'
+    events:
+    - amount: 新台幣1,608,341,325元
+      detail: 公開收購普通股
+      event_date: '2025-02-25'
+    - amount: 新台幣509仟元
+      detail: 2025年4月增持普通股
+      event_date: null
+    - amount: 新台幣2,000仟元
+      detail: 2026年1月公開市場增持
+      event_date: null
+    evidence_level: primary
+    id: tw.2718
+    name: 全心投控
+    ranking_basis: unranked
+    role: seller
+    share_basis: null
+    share_pct: null
+    weight: 2
+  - amount: 新台幣12億元
+    as_of: '2025-01-17'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 出資設立金革資產開發
+    details:
+    - 出資設立金革資產開發
+    edge: e1c7e18103e4f
+    event_date: '2024-12-17'
+    events:
+    - amount: 新台幣12億元
+      detail: 出資設立金革資產開發
+      event_date: '2024-12-17'
+    evidence_level: primary
+    id: org.jingo-asset-development
+    name: 金革資產開發股份有限公司
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: 新台幣1,903,000,000元
+    as_of: '2025-12-31'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 出售高雄市苓雅區五塊厝段2032地號土地
+    details:
+    - 出售高雄市苓雅區五塊厝段2032地號土地
+    edge: ed42aaa921abf
+    event_date: '2025-01-23'
+    events:
+    - amount: 新台幣1,903,000,000元
+      detail: 出售高雄市苓雅區五塊厝段2032地號土地
+      event_date: '2025-01-23'
+    evidence_level: primary
+    id: org.jingo-asset-development
+    name: 金革資產開發股份有限公司
+    ranking_basis: unranked
+    role: seller
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: 新台幣20,000千元
+    as_of: '2025-12-31'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 取得台南市安平區金城段建造執照
+    details:
+    - 取得台南市安平區金城段建造執照
+    edge: ec30bce97466a
+    event_date: '2025-01-14'
+    events:
+    - amount: 新台幣20,000千元
+      detail: 取得台南市安平區金城段建造執照
+      event_date: '2025-01-14'
+    evidence_level: primary
+    id: org.ming-fa-construction-development
+    name: 名發建設開發股份有限公司
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: 原公告新台幣948,997,777元
+    as_of: '2025-03-07'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 台南安南和館段合建與約定買回房地，契約已終止
+    details:
+    - 台南安南和館段合建與約定買回房地，契約已終止
+    edge: ea94de80ff576
+    event_date: '2024-04-08'
+    events:
+    - amount: 原公告新台幣948,997,777元
+      detail: 台南安南和館段合建與約定買回房地，契約已終止
+      event_date: '2024-04-08'
+    evidence_level: primary
+    id: org.taisugar
+    name: 台灣糖業股份有限公司
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: 新台幣931,600千元
+    as_of: '2025-12-31'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 取得台南市安平區金城段49地號營建用地
+    details:
+    - 取得台南市安平區金城段49地號營建用地
+    edge: e50a419cca88b
+    event_date: '2025-01-14'
+    events:
+    - amount: 新台幣931,600千元
+      detail: 取得台南市安平區金城段49地號營建用地
+      event_date: '2025-01-14'
+    evidence_level: primary
+    id: org.楊顯玲
+    name: 楊顯玲
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+unresolved_mentions:
+- 未具名住宅購屋人
+- 未具名現行建材供應商
+- 2026年8月董事會核准擬設的美國子公司及孫公司，名稱與實際出資進度未核實
 website: https://www.sanfar.com.tw
 tax_id: '84466749'
 incorporated: '1993-09-20'
 listed: '2013-09-17'
-as_of: '2026-10-20'
+as_of: '2026-12-03'
 confidence: ai_cross_checked
 has_research: true
 evidence:
-  tw.9946#e1:
-    locator: PDF第24頁，印刷頁20，附註四(十四)
-    published_date: '2026-03-03'
+  tw.9946#e02:
+    locator: 附註六（十七），114年度主要產品與服務線，單位新台幣千元
+    published_date: '2026-03-12'
     publisher: 三發地產股份有限公司
     quote_check: found
-    title: 三發地產股份有限公司及子公司114年度及113年度合併財務報告
-    url: https://www.sanfar.com.tw/zh-TW/download-file?id=2b0009ac-dd4c-f111-93f6-9fa59eb5e8b1
-  tw.9946#e2:
-    locator: PDF第57頁，印刷頁53，附註十四(二)；金額單位為新台幣千元
-    published_date: '2026-03-03'
+    title: 三發地產114年度合併財務報告
+    url: https://www.sanfar.com.tw/zh-TW/download-file?id=2b0009ac-dd4c-f111-93f6-9fa59eb5e8b1#page=42
+  tw.9946#e03:
+    locator: 附註十四（二），114年度營建、影音及合計外部客戶收入
+    published_date: '2026-03-12'
     publisher: 三發地產股份有限公司
     quote_check: found
-    title: 三發地產股份有限公司及子公司114年度及113年度合併財務報告
-    url: https://www.sanfar.com.tw/zh-TW/download-file?id=2b0009ac-dd4c-f111-93f6-9fa59eb5e8b1
-  tw.9946#e3:
-    locator: PDF第13頁，印刷頁9，附註一
-    published_date: '2026-03-03'
+    title: 三發地產114年度合併財務報告
+    url: https://www.sanfar.com.tw/zh-TW/download-file?id=2b0009ac-dd4c-f111-93f6-9fa59eb5e8b1#page=57
+  tw.9946#e04:
+    locator: 附註十四（一）部門資訊
+    published_date: '2026-03-12'
     publisher: 三發地產股份有限公司
     quote_check: found
-    title: 三發地產股份有限公司及子公司114年度及113年度合併財務報告
-    url: https://www.sanfar.com.tw/zh-TW/download-file?id=2b0009ac-dd4c-f111-93f6-9fa59eb5e8b1
-  tw.9946#e4:
-    locator: PDF第42頁，印刷頁38，附註六(十七)；欄位依序為營建部、影音部、合計，單位為新台幣千元
-    published_date: '2026-03-03'
+    title: 三發地產114年度合併財務報告
+    url: https://www.sanfar.com.tw/zh-TW/download-file?id=2b0009ac-dd4c-f111-93f6-9fa59eb5e8b1#page=57
+  tw.9946#e05:
+    locator: 會計師查核報告，關鍵查核事項一
+    published_date: '2026-03-12'
     publisher: 三發地產股份有限公司
     quote_check: found
-    title: 三發地產股份有限公司及子公司114年度及113年度合併財務報告
-    url: https://www.sanfar.com.tw/zh-TW/download-file?id=2b0009ac-dd4c-f111-93f6-9fa59eb5e8b1
-  tw.9946#e5:
-    locator: PDF第16頁，印刷頁12，列入合併財務報告之子公司表；股權欄為114.12.31及113.12.31
-    published_date: '2026-03-03'
+    title: 三發地產114年度合併財務報告暨會計師查核報告
+    url: https://www.sanfar.com.tw/zh-TW/download-file?id=2b0009ac-dd4c-f111-93f6-9fa59eb5e8b1#page=5
+  tw.9946#e06:
+    locator: 附註六（十七），114年度租賃收入
+    published_date: '2026-03-12'
     publisher: 三發地產股份有限公司
     quote_check: found
-    title: 三發地產股份有限公司及子公司114年度及113年度合併財務報告
-    url: https://www.sanfar.com.tw/zh-TW/download-file?id=2b0009ac-dd4c-f111-93f6-9fa59eb5e8b1
-  tw.9946#e6:
-    locator: PDF第16頁，印刷頁12，列入合併財務報告之子公司表；投資公司同上為本公司
-    published_date: '2026-03-03'
+    title: 三發地產114年度合併財務報告
+    url: https://www.sanfar.com.tw/zh-TW/download-file?id=2b0009ac-dd4c-f111-93f6-9fa59eb5e8b1#page=42
+  tw.9946#e07:
+    locator: 附註四（三），京富祥營造持股與業務
+    published_date: '2026-03-12'
     publisher: 三發地產股份有限公司
     quote_check: found
-    title: 三發地產股份有限公司及子公司114年度及113年度合併財務報告
-    url: https://www.sanfar.com.tw/zh-TW/download-file?id=2b0009ac-dd4c-f111-93f6-9fa59eb5e8b1
-  tw.9946#e7:
-    locator: PDF第16頁，印刷頁12，列入合併財務報告之子公司表；投資公司同上為本公司
-    published_date: '2026-03-03'
+    title: 三發地產114年度合併財務報告
+    url: https://www.sanfar.com.tw/zh-TW/download-file?id=2b0009ac-dd4c-f111-93f6-9fa59eb5e8b1#page=16
+  tw.9946#e08:
+    locator: 附註四（三），金革國際唱片持股與業務
+    published_date: '2026-03-12'
     publisher: 三發地產股份有限公司
     quote_check: found
-    title: 三發地產股份有限公司及子公司114年度及113年度合併財務報告
-    url: https://www.sanfar.com.tw/zh-TW/download-file?id=2b0009ac-dd4c-f111-93f6-9fa59eb5e8b1
-  tw.9946#e8:
-    locator: PDF第43頁，印刷頁39，關係人名稱及關係表，用於核對子公司正式全名
+    title: 三發地產114年度合併財務報告
+    url: https://www.sanfar.com.tw/zh-TW/download-file?id=2b0009ac-dd4c-f111-93f6-9fa59eb5e8b1#page=16
+  tw.9946#e09:
+    locator: 附註四（三），金革資產開發持股與業務
+    published_date: '2026-03-12'
+    publisher: 三發地產股份有限公司
+    quote_check: found
+    title: 三發地產114年度合併財務報告
+    url: https://www.sanfar.com.tw/zh-TW/download-file?id=2b0009ac-dd4c-f111-93f6-9fa59eb5e8b1#page=16
+  tw.9946#e10:
+    locator: 附註十三（二）轉投資事業，京富祥營造及金革國際唱片列
+    published_date: '2026-03-12'
+    publisher: 三發地產股份有限公司
+    quote_check: found
+    title: 三發地產114年度個體財務報告
+    url: https://www.sanfar.com.tw/zh-TW/download-file?id=f4f079e2-dd4c-f111-93f6-9fa59eb5e8b1#page=52
+  tw.9946#e11:
+    locator: 附註十三（一），本公司對京富祥營造發包工程列
+    published_date: '2026-03-12'
+    publisher: 三發地產股份有限公司
+    quote_check: found
+    title: 三發地產114年度個體財務報告
+    url: https://www.sanfar.com.tw/zh-TW/download-file?id=f4f079e2-dd4c-f111-93f6-9fa59eb5e8b1#page=51
+  tw.9946#e12:
+    locator: 附註七（二）其他交易
+    published_date: '2026-03-12'
+    publisher: 三發地產股份有限公司
+    quote_check: found
+    title: 三發地產114年度個體財務報告
+    url: https://www.sanfar.com.tw/zh-TW/download-file?id=f4f079e2-dd4c-f111-93f6-9fa59eb5e8b1#page=47
+  tw.9946#e13:
+    locator: 建案介紹
+    published_date: null
+    publisher: 三發地產股份有限公司
+    quote_check: not_found
+    title: 三發首席大院
+    url: https://www.sanfar.com.tw/zh-TW/journey/projectDetail?id=29&type=hot
+  tw.9946#e14:
+    locator: 建案介紹
     published_date: null
     publisher: 三發地產股份有限公司
     quote_check: found
-    title: 三發地產股份有限公司113年度及112年度個體財務報告
-    url: https://www.sanfar.com.tw/zh-TW/download-file?id=03d3ee97-89fd-ef11-93f5-e4e8e5f263dd
+    title: 三發 DIAMOND ONE
+    url: https://www.sanfar.com.tw/zh-TW/journey/projectDetail?id=31&type=hot
+  tw.9946#e15:
+    locator: 附註七（二）租賃
+    published_date: '2026-03-12'
+    publisher: 三發地產股份有限公司
+    quote_check: found
+    title: 三發地產114年度個體財務報告
+    url: https://www.sanfar.com.tw/zh-TW/download-file?id=f4f079e2-dd4c-f111-93f6-9fa59eb5e8b1#page=47
+  tw.9946#e16:
+    locator: 第58頁，最近二年度主要供應商資料，105年第一季欄
+    published_date: '2016-05-20'
+    publisher: 三發地產股份有限公司
+    quote_check: not_found
+    title: 三發地產104年度年報
+    url: https://sanfar.com.tw/zh-TW/download-file?id=43ff05dc-9efe-e811-80f2-3497f682c5d0#page=62
+  tw.9946#e17:
+    locator: 附註六（五）採用權益法之投資
+    published_date: '2026-03-12'
+    publisher: 三發地產股份有限公司
+    quote_check: found
+    title: 三發地產114年度個體財務報告
+    url: https://www.sanfar.com.tw/zh-TW/download-file?id=f4f079e2-dd4c-f111-93f6-9fa59eb5e8b1#page=27
+  tw.9946#e18:
+    locator: 建案設計團隊
+    published_date: null
+    publisher: 三發地產股份有限公司
+    quote_check: found
+    title: 三發 DIAMOND ONE
+    url: https://www.sanfar.com.tw/zh-TW/journey/projectDetail?id=31&type=hot
+  tw.9946#e19:
+    locator: 公司基本資料，核准設立日期
+    published_date: null
+    publisher: 經濟部商業發展署
+    quote_check: found
+    title: 金革資產開發股份有限公司商工登記
+    url: https://findbiz.nat.gov.tw/fts/company/96817847
+  tw.9946#e20:
+    locator: 附註七（二），楊顯玲土地交易
+    published_date: '2026-03-12'
+    publisher: 三發地產股份有限公司
+    quote_check: found
+    title: 三發地產114年度個體財務報告
+    url: https://www.sanfar.com.tw/zh-TW/download-file?id=f4f079e2-dd4c-f111-93f6-9fa59eb5e8b1#page=46
+  tw.9946#e21:
+    locator: 公告第1至4項
+    published_date: '2025-01-15'
+    publisher: MoneyDJ理財網轉載公開資訊觀測站重大訊息
+    quote_check: found
+    title: 三發地產購買臺南市安平區金城段49地號土地及建造執照，計約9.52億元
+    url: https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=7a4b09c8-cd5e-479a-a388-c64dcd0a341f
+  tw.9946#e22:
+    locator: 附註七，名發建設開發建照交易
+    published_date: '2026-03-12'
+    publisher: 三發地產股份有限公司
+    quote_check: found
+    title: 三發地產114年度合併財務報告
+    url: https://www.sanfar.com.tw/zh-TW/download-file?id=2b0009ac-dd4c-f111-93f6-9fa59eb5e8b1#page=51
+  tw.9946#e23:
+    locator: 公告主旨及第2至4項
+    published_date: '2025-01-23'
+    publisher: 鉅亨網轉載三發地產重大訊息
+    quote_check: found
+    title: 三發地產公告董事會決議出售高雄市苓雅區五塊厝段2032地號土地
+    url: https://news.cnyes.com/news/id/5845100
+  tw.9946#e24:
+    locator: 附註十三（一）關係人進銷貨
+    published_date: '2025-11-13'
+    publisher: 三發地產股份有限公司
+    quote_check: found
+    title: 三發地產114年第三季合併財務報告
+    url: https://sanfar.com.tw/zh-TW/download-file?id=0940252e-70d6-f011-93f5-e4e8e5f263dd#page=37
+  tw.9946#e25:
+    locator: 第5頁，報告事項第七案
+    published_date: '2025-04-25'
+    publisher: 三發地產股份有限公司
+    quote_check: found
+    title: 三發地產114年股東常會議事手冊
+    url: https://www.sanfar.com.tw/zh-TW/download-file?id=98d523d1-43f4-f011-93f5-e4e8e5f263dd#page=7
+  tw.9946#e26:
+    locator: 報告事項第八案，公開收購三發地產股票執行結果
+    published_date: null
+    publisher: 全心投資控股股份有限公司
+    quote_check: not_found
+    title: 全心投控114年股東常會議事錄
+    url: https://api.allmindholdings.com.tw/storage/shareholder-meeting/minutes/01KKWZYBRGTTSF2CM5NA636ZBD.pdf#page=6
+  tw.9946#e27:
+    locator: 附註七（一），全心投控關係及註記
+    published_date: '2026-03-12'
+    publisher: 三發地產股份有限公司
+    quote_check: found
+    title: 三發地產114年度個體財務報告
+    url: https://www.sanfar.com.tw/zh-TW/download-file?id=f4f079e2-dd4c-f111-93f6-9fa59eb5e8b1#page=45
+  tw.9946#e28:
+    locator: 公告第3至4項
+    published_date: '2024-04-08'
+    publisher: MoneyDJ理財網轉載公開資訊觀測站重大訊息
+    quote_check: found
+    title: 三發地產標購取得台南市安南區和館段20地號土地，合作興建房屋
+    url: https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=8fb77c90-721a-49ce-8436-736a1bf5f564
+  tw.9946#e29:
+    locator: 公告第3項
+    published_date: '2025-03-07'
+    publisher: 鉅亨網轉載三發地產重大訊息
+    quote_check: found
+    title: 三發地產公告取消台南市安南區和館段20地號土地合作興建房屋
+    url: https://news.cnyes.com/news/id/5889425
+  tw.9946#e30:
+    locator: 公告第1、5、17及29至30項
+    published_date: '2026-08-11'
+    publisher: 鉅亨網轉載三發地產重大訊息
+    quote_check: found
+    title: 三發地產公告董事會決議通過設立美國子公司及孫公司案
+    url: https://news.cnyes.com/news/id/6571553
+  tw.9946#e31:
+    locator: 公告第5項
+    published_date: '2026-08-11'
+    publisher: PChome股市轉載公開資訊觀測站重大訊息
+    quote_check: not_found
+    title: 三發地產公告董事會決議通過設立美國子公司及孫公司案
+    url: https://pchome.megatime.com.tw/m/news/cat2/20260811/9700009946202608114.html
+  tw.9946#e32:
+    locator: 公告第2至4項
+    published_date: '2025-03-13'
+    publisher: MoneyDJ理財網轉載公開資訊觀測站重大訊息
+    quote_check: found
+    title: 三發地產董事會決議設立子公司
+    url: https://www.moneydj.com/KMDJ/news/newsviewer.aspx?a=f333f8bd-01b8-48a6-b94e-d9691ba74f76
+  tw.9946#e33:
+    locator: 公告第1及6項
+    published_date: '2025-11-12'
+    publisher: MoneyDJ理財網轉載公開資訊觀測站重大訊息
+    quote_check: found
+    title: 三發地產：由於投標案未得標，故取消設立子公司案
+    url: https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=e20ed4b6-0d38-4df7-82f3-16fce73fbca3

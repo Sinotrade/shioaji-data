@@ -17,40 +17,40 @@ industry:
   l3: comp.connector
   l3_name: 連接器與線材
   l3_name_en: Connectors & Cables
+chain: chain.server
+chain_stage:
+  agreement: both
+  also: []
+  reason: 連接線組占營收約78.92%，供應伺服器高速訊號線、電源線束及水冷漏液偵測線，屬零組件。
+  stage: components
+  stage_name: 板卡、電源、散熱、機構件
+  tier: midstream
 primary_chain_position: midstream
-summary_short: 研發製造各類電子連接線組，並經銷工程型塑膠機能材料。
-summary_long: 鴻呈主要研發、製造及銷售連接線組，另經銷工程型塑膠機能材料。2025年營收中，AIOT智能物聯網應用線組占43.41%，車載、醫療用等線組占29.10%，電腦消費性電子線組占7.57%，工程型塑膠機能材占19.92%。產品應用涵蓋工業、雲端伺服器與儲存、醫療、車載、再生能源及5G通訊，並具備高速傳輸與浸沒式液冷線組技術。公司亦提供AI伺服器高速互連解決方案，主要營運子公司包括允拓國際、吉安鴻呈及鴻呈電子的越南與蘇州公司。
+summary_short: 研發、製造及銷售客製化連接線組，並透過子公司經銷工程塑料。
+summary_long: 鴻呈研發、設計與製造客製化連接線組，並透過子公司允拓國際銷售用於光學、車載及消費性電子產品的工程塑料。2026年前三季，連接線組與工程塑料分別約占合併外部客戶收入的78.92%與21.08%。伺服器產品包括機內高速訊號線、電源線束及水冷漏液偵測線，高速線材已切入AI伺服器與資料中心應用。鴻呈也供應研華線纜，並在越南北寧及河內設有線材子公司，河內子公司於2024年簽約取得新廠用地使用權。
 segments:
 - evidence_ids:
-  - e2
-  id: seg.aiot
-  name: AIOT智能物聯網應用連接線組
-  period: '2025'
-  revenue_share_pct: 43.41
+  - e02
+  id: cable_assembly
+  name: 連接線組部門
+  period: 2026年前三季
+  revenue_share_pct: 78.92
 - evidence_ids:
-  - e3
-  id: seg.consumer
-  name: 電腦消費性電子連接線組
-  period: '2025'
-  revenue_share_pct: 7.57
-- evidence_ids:
-  - e4
-  id: seg.auto_medical
-  name: 車載、醫療用等連接線組
-  period: '2025'
-  revenue_share_pct: 29.1
-- evidence_ids:
-  - e5
-  id: seg.materials
-  name: 工程型塑膠機能材
-  period: '2025'
-  revenue_share_pct: 19.92
+  - e02
+  id: engineering_plastics
+  name: 工程塑料部門
+  period: 2026年前三季
+  revenue_share_pct: 21.08
 main_theme: theme.ev
 themes:
 - also: []
   stage: parts
   theme: theme.ev
   tier: midstream
+- also: []
+  stage: components
+  theme: theme.robotics
+  tier: upstream
 - also: []
   stage: components
   theme: theme.ai_server
@@ -60,30 +60,153 @@ themes:
   theme: theme.5g
   tier: upstream
 - also: []
-  stage: components
-  theme: theme.leo_satellite
-  tier: upstream
+  stage: it
+  theme: theme.data_center
+  tier: midstream
 - also: []
   stage: parts
   theme: theme.liquid_cooling
   tier: upstream
+- also: []
+  stage: components
+  theme: theme.leo_satellite
+  tier: upstream
+- also: []
+  stage: components
+  theme: theme.nvidia
+  tier: midstream
 relations:
-  subsidiaries:
-  - as_of: '2026-06-30'
+  competitors:
+  - as_of: 2026-03
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 吉安連接線材生產及銷售子公司
+    detail: 工業、醫療和車用連接線組
     details:
-    - 吉安連接線材生產及銷售子公司
-    edge: ef787b482e45e
+    - 工業、醫療和車用連接線組
+    edge: e122be075a402
     evidence_level: primary
-    id: org.jian-vso-electronics
-    name: 吉安鴻呈電子有限公司
+    id: tw.3023
+    name: 信邦
     ranking_basis: unranked
     share_basis: null
     share_pct: null
     weight: 1
-  - as_of: '2026-06-30'
+  - as_of: 2026-03
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 工業物聯網和車用線束模組
+    details:
+    - 工業物聯網和車用線束模組
+    edge: e2e579d7eeef3
+    evidence_level: primary
+    id: tw.3597
+    name: 映興
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2026-03
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 高頻線纜與網通連接線組
+    details:
+    - 高頻線纜與網通連接線組
+    edge: ee8ba205c67c9
+    evidence_level: primary
+    id: tw.6197
+    name: 佳必琪
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  customers:
+  - as_of: '2026-09-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 關係人銷貨
+    details:
+    - 關係人銷貨
+    edge: e2b68cb50e2e3
+    evidence_level: primary
+    id: org.advantech-china
+    name: 研華科技(中國)有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2025-12-31'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 線纜採購
+    details:
+    - 線纜採購
+    edge: e594aaec55601
+    evidence_level: primary
+    id: tw.2395
+    name: 研華
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  partners:
+  - as_of: '2026-09-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 合資經營工程塑膠材料經銷
+    details:
+    - 合資經營工程塑膠材料經銷
+    edge: e750a3997963e
+    evidence_level: primary
+    id: org.linkupon-materials-technology
+    name: 允拓材料科技股份有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-09-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 共投資工程塑料複合材料公司
+    details:
+    - 共投資工程塑料複合材料公司
+    edge: efd7516a6fc80
+    evidence_level: primary
+    id: org.mitsui-chemicals-china
+    name: 三井化學(中國)管理有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2025-08
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 液冷技術峰會展示與交流
+    details:
+    - 液冷技術峰會展示與交流
+    edge: e869929dd7026
+    evidence_level: primary
+    id: us.INTC
+    name: Intel
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  subsidiaries:
+  - as_of: '2026-09-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 薩摩亞全資投資控股子公司
+    details:
+    - 薩摩亞全資投資控股子公司
+    edge: e2e1fa72378a5
+    evidence_level: primary
+    id: org.cable-garden-holdings
+    name: Cable Garden Holdings Limited
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-09-30'
     confidence: ai_cross_checked
     counterparty_shares: []
     detail: 直接持股60%的工程塑料銷售子公司
@@ -97,26 +220,26 @@ relations:
     share_basis: null
     share_pct: null
     weight: 1
-  - as_of: '2026-06-30'
+  - as_of: '2026-09-30'
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 蘇州連接線材生產及銷售子公司
+    detail: 江蘇蘇州全資線材子公司
     details:
-    - 蘇州連接線材生產及銷售子公司
+    - 江蘇蘇州全資線材子公司
     edge: e7b818c820971
     evidence_level: primary
     id: org.vso-electronics-suzhou
-    name: 鴻呈電子(蘇州)有限公司
+    name: 鴻呈電子（蘇州）有限公司
     ranking_basis: unranked
     share_basis: null
     share_pct: null
     weight: 1
-  - as_of: '2026-06-30'
+  - as_of: '2026-09-30'
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 越南連接線材生產及銷售子公司
+    detail: 越南北寧全資線材子公司
     details:
-    - 越南連接線材生產及銷售子公司
+    - 越南北寧全資線材子公司
     edge: e56150140726b
     evidence_level: primary
     id: org.vso-electronics-vietnam
@@ -125,12 +248,26 @@ relations:
     share_basis: null
     share_pct: null
     weight: 1
-  - as_of: '2026-06-30'
+  - as_of: '2026-09-30'
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 河內連接線材生產及銷售子公司
+    detail: 江西吉安全資線材子公司
     details:
-    - 河內連接線材生產及銷售子公司
+    - 江西吉安全資線材子公司
+    edge: e5711980af565
+    evidence_level: primary
+    id: org.vso-jian-electronics
+    name: 吉安鴻呈電子有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-09-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 越南河內全資線材子公司
+    details:
+    - 越南河內全資線材子公司
     edge: e448e096e06fe
     evidence_level: primary
     id: org.vsovn-electronics-hanoi
@@ -139,123 +276,370 @@ relations:
     share_basis: null
     share_pct: null
     weight: 1
+  suppliers:
+  - as_of: '2026-09-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 集團內連接線組供應
+    details:
+    - 集團內連接線組供應
+    edge: e89a00361a2c5
+    evidence_level: primary
+    id: org.vso-jian-electronics
+    name: 吉安鴻呈電子有限公司
+    ranking_basis: disclosed
+    share_basis: purchases
+    share_pct: 57
+    weight: 1
+  - as_of: '2026-09-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 集團內連接線組供應
+    details:
+    - 集團內連接線組供應
+    edge: ebd8b5276c8e1
+    evidence_level: primary
+    id: org.vso-electronics-vietnam
+    name: 鴻呈電子(越南)有限公司
+    ranking_basis: disclosed
+    share_basis: purchases
+    share_pct: 38
+    weight: 1
+  - as_of: '2026-09-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 集團關係人進貨
+    details:
+    - 集團關係人進貨
+    edge: e0afc21824ab3
+    evidence_level: primary
+    id: org.linkupon-materials-technology
+    name: 允拓材料科技股份有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  transactions:
+  - amount: 越南盾74,856,528仟元
+    as_of: 2024-09
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 越南河內新廠土地使用權
+    details:
+    - 越南河內新廠土地使用權
+    edge: e18f7494da4b1
+    event_date: '2024-05-31'
+    events:
+    - amount: 越南盾74,856,528仟元
+      detail: 越南河內新廠土地使用權
+      event_date: '2024-05-31'
+    evidence_level: primary
+    id: org.ng-investment-development
+    name: N&G 投資開發股份公司
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: 美金5,000,000元
+    as_of: '2026-08-11'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 現金增資河內線材子公司
+    details:
+    - 現金增資河內線材子公司
+    - 追加現金增資河內線材子公司
+    - 再度核准河內線材子公司現金增資
+    edge: ef819b4ef8ab3
+    event_date: '2024-08-12'
+    events:
+    - amount: 美金5,000,000元
+      detail: 再度核准河內線材子公司現金增資
+      event_date: '2026-08-11'
+    - amount: 美金5,000仟元
+      detail: 追加現金增資河內線材子公司
+      event_date: '2025-03-13'
+    - amount: 美金5,000,000元
+      detail: 現金增資河內線材子公司
+      event_date: '2024-08-12'
+    evidence_level: primary
+    id: org.vsovn-electronics-hanoi
+    name: Vsovn Electronics (HANOI) Company Limited
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+unresolved_mentions:
+- 114年度年報所列客戶A公司
+- 114年度年報所列供應商甲、供應商乙
+- 上櫃前業績發表所稱採用高速傳輸線及伺服器內部線的多家ODM
+- NVIDIA GB200平台用鴻呈線組的直接採購方
+- 採用水冷漏液偵測線的美系雲端服務商所屬專案之直接採購方
 website: https://www.vso-corp.com
 tax_id: '89238750'
 incorporated: '1994-08-13'
 listed: '2024-10-01'
-as_of: '2026-10-20'
+as_of: '2026-12-03'
 confidence: ai_cross_checked
 has_research: true
 evidence:
-  tw.6913#e1:
-    locator: 新聞正文首段
-    published_date: '2024-07-11'
+  tw.6913#e02:
+    locator: 第48頁附註十四，115年1至9月連接線組部門、工程塑料部門及合計
+    published_date: '2026-11-16'
     publisher: 鴻呈實業股份有限公司
     quote_check: found
-    title: 鴻呈於7/10通過櫃買中心上櫃案審議
-    url: https://www.vso-corp.com/zh-tw/news/the-tpex-listing-review-committee-approves-the-listing-application-of-vso-on-july-10
+    title: 115年第3季合併財務報告
+    url: https://www.vso-corp.com/storage/media/investor/financial_information/2026/115Q3-%E9%B4%BB%E5%91%88%E5%90%88%E4%BD%B5%E8%B2%A1%E5%8B%99%E5%A0%B1%E5%91%8A.pdf#page=48
+  tw.6913#e03:
+    locator: 印刷第48頁，營運概況／業務範圍
+    published_date: '2026-04-20'
+    publisher: 鴻呈實業股份有限公司
+    quote_check: unreachable
+    title: 114年度年報
+    url: https://www.vso-corp.com/storage/media/investor/shareholder_services/%E5%B9%B4%E5%A0%B1/%E9%B4%BB%E5%91%88%E5%AF%A6%E5%A5%AD114%E5%B9%B4%E5%BA%A6%E5%B9%B4%E5%A0%B1.pdf#page=52
+  tw.6913#e04:
+    locator: 第6頁集團合併營收占比，伺服器與資料存取列
+    published_date: '2026-04-10'
+    publisher: 鴻呈實業股份有限公司
+    quote_check: found
+    title: 2026年4月10日法人說明會簡報
+    url: https://www.vso-corp.com/storage/media/investor/institutional_investor_conference/VSO%20company%20profile%28iSMART%29_20260410_%E6%B3%95%E8%AA%AA_CH.pdf#page=6
+  tw.6913#e05:
+    locator: 第4頁iSMART產品組合，Server and Storage
+    published_date: '2026-04-10'
+    publisher: 鴻呈實業股份有限公司
+    quote_check: found
+    title: 2026年4月10日法人說明會簡報
+    url: https://www.vso-corp.com/storage/media/investor/institutional_investor_conference/VSO%20company%20profile%28iSMART%29_20260410_%E6%B3%95%E8%AA%AA_CH.pdf#page=4
+  tw.6913#e06:
+    locator: 第10頁產品展示
+    published_date: '2026-04-10'
+    publisher: 鴻呈實業股份有限公司
+    quote_check: found
+    title: 2026年4月10日法人說明會簡報
+    url: https://www.vso-corp.com/storage/media/investor/institutional_investor_conference/VSO%20company%20profile%28iSMART%29_20260410_%E6%B3%95%E8%AA%AA_CH.pdf#page=10
+  tw.6913#e07:
+    locator: 活動公告首兩段，高速線材、客製線纜及平台應用
+    published_date: '2026-01-02'
+    publisher: 鴻呈實業股份有限公司
+    quote_check: found
+    title: 鴻呈 VSO 首次參展 DesignCon 2026
+    url: https://www.vso-corp.com/zh-tw/news/Design_Con_2026
+  tw.6913#e08:
+    locator: 正文首段
+    published_date: '2024-09-04'
+    publisher: 鴻呈實業股份有限公司
+    quote_check: found
+    title: 鴻呈上櫃前業績發表會
+    url: https://www.vso-corp.com/zh-tw/news/Pre-listingPresentation
+  tw.6913#e09:
+    locator: 正文，簡忠正說明Blackwell產品出貨
+    published_date: '2025-02-12'
+    publisher: 財訊快報，東森財經新聞刊載
+    quote_check: found
+    title: 個股分析：GB200出貨增溫，鴻呈積極擴產高速線
+    url: https://fnc.ebc.net.tw/fncnews/stock/184455
   tw.6913#e10:
-    locator: 產品清單
-    published_date: null
+    locator: 第4頁iSMART產品組合，Renewable Energy
+    published_date: '2026-04-10'
     publisher: 鴻呈實業股份有限公司
     quote_check: found
-    title: 5G & 電信系統
-    url: https://www.vso-corp.com/zh-tw/product-categories/5g-communication
+    title: 2026年4月10日法人說明會簡報
+    url: https://www.vso-corp.com/storage/media/investor/institutional_investor_conference/VSO%20company%20profile%28iSMART%29_20260410_%E6%B3%95%E8%AA%AA_CH.pdf#page=4
   tw.6913#e11:
-    locator: 射頻纜線與天線技術介紹
+    locator: Product Range／Telecom & Others
     published_date: null
     publisher: 鴻呈實業股份有限公司
     quote_check: found
-    title: 5G通訊應用與其他
-    url: https://www.vso-corp.com/zh-tw/product-categories/telecom-others
+    title: VSO Electronics Co., Ltd
+    url: https://www.vso-corp.com/en
   tw.6913#e12:
-    locator: 第11頁，合併財務報表編製主體，投資公司為鴻呈實業；持股欄依序為2026年6月底、2025年底、2025年6月底
-    published_date: '2026-08-12'
+    locator: 第56頁附表七，允拓國際列
+    published_date: '2026-11-16'
     publisher: 鴻呈實業股份有限公司
     quote_check: found
-    title: 鴻呈實業及子公司115年第2季合併財務報告
-    url: https://www.vso-corp.com/storage/media/investor/financial_information/2026/115Q2-%E9%B4%BB%E5%91%88%E5%90%88%E4%BD%B5%E8%B2%A1%E5%8B%99%E5%A0%B1%E5%91%8A.pdf
+    title: 115年第3季合併財務報告
+    url: https://www.vso-corp.com/storage/media/investor/financial_information/2026/115Q3-%E9%B4%BB%E5%91%88%E5%90%88%E4%BD%B5%E8%B2%A1%E5%8B%99%E5%A0%B1%E5%91%8A.pdf#page=56
   tw.6913#e13:
-    locator: 第11頁，合併財務報表編製主體，鴻呈實業直接子公司及主要業務欄
-    published_date: '2026-08-12'
+    locator: 第58頁關係人交易，營業收入表
+    published_date: '2026-03-26'
     publisher: 鴻呈實業股份有限公司
     quote_check: found
-    title: 鴻呈實業及子公司115年第2季合併財務報告
-    url: https://www.vso-corp.com/storage/media/investor/financial_information/2026/115Q2-%E9%B4%BB%E5%91%88%E5%90%88%E4%BD%B5%E8%B2%A1%E5%8B%99%E5%A0%B1%E5%91%8A.pdf
+    title: 114年度個體財務報告
+    url: https://www.vso-corp.com/storage/media/investor/financial_information/2025/114Q4%20%E5%80%8B%E9%AB%94%E8%B2%A1%E5%8B%99%E5%A0%B1%E5%91%8A.pdf#page=58
   tw.6913#e14:
-    locator: 第11至12頁，合併財務報表編製主體；透過Cable Garden Holdings Limited間接持有
-    published_date: '2026-08-12'
-    publisher: 鴻呈實業股份有限公司
+    locator: 正文第二段，研華董事長劉克振說明
+    published_date: '2024-09-09'
+    publisher: 自由時報
     quote_check: found
-    title: 鴻呈實業及子公司115年第2季合併財務報告
-    url: https://www.vso-corp.com/storage/media/investor/financial_information/2026/115Q2-%E9%B4%BB%E5%91%88%E5%90%88%E4%BD%B5%E8%B2%A1%E5%8B%99%E5%A0%B1%E5%91%8A.pdf
+    title: 鴻呈上櫃前競拍底價80.8元 暫定10/1掛牌
+    url: https://ec.ltn.com.tw/amp/article/breakingnews/4794395
   tw.6913#e15:
-    locator: 第11至12頁，合併財務報表編製主體；透過Cable Garden Holdings Limited間接持有
-    published_date: '2026-08-12'
+    locator: 第37頁附註七，與關係人間之重大交易事項第1項營業收入
+    published_date: '2026-11-16'
     publisher: 鴻呈實業股份有限公司
     quote_check: found
-    title: 鴻呈實業及子公司115年第2季合併財務報告
-    url: https://www.vso-corp.com/storage/media/investor/financial_information/2026/115Q2-%E9%B4%BB%E5%91%88%E5%90%88%E4%BD%B5%E8%B2%A1%E5%8B%99%E5%A0%B1%E5%91%8A.pdf
+    title: 115年第3季合併財務報告
+    url: https://www.vso-corp.com/storage/media/investor/financial_information/2026/115Q3-%E9%B4%BB%E5%91%88%E5%90%88%E4%BD%B5%E8%B2%A1%E5%8B%99%E5%A0%B1%E5%91%8A.pdf#page=37
   tw.6913#e16:
-    locator: 第11至12頁，合併財務報表編製主體；透過Cable Garden Holdings Limited及Cleveland Investments Limited間接持有
-    published_date: '2026-08-12'
+    locator: 第53頁附表四，鴻呈向吉安鴻呈進貨列
+    published_date: '2026-11-16'
     publisher: 鴻呈實業股份有限公司
     quote_check: found
-    title: 鴻呈實業及子公司115年第2季合併財務報告
-    url: https://www.vso-corp.com/storage/media/investor/financial_information/2026/115Q2-%E9%B4%BB%E5%91%88%E5%90%88%E4%BD%B5%E8%B2%A1%E5%8B%99%E5%A0%B1%E5%91%8A.pdf
-  tw.6913#e2:
-    locator: 印刷頁49，主要產品之營業比重；數值依序為2024年金額、比例及2025年金額、比例
+    title: 115年第3季合併財務報告
+    url: https://www.vso-corp.com/storage/media/investor/financial_information/2026/115Q3-%E9%B4%BB%E5%91%88%E5%90%88%E4%BD%B5%E8%B2%A1%E5%8B%99%E5%A0%B1%E5%91%8A.pdf#page=53
+  tw.6913#e17:
+    locator: 第53頁附表四，鴻呈向鴻呈電子(越南)進貨列
+    published_date: '2026-11-16'
+    publisher: 鴻呈實業股份有限公司
+    quote_check: found
+    title: 115年第3季合併財務報告
+    url: https://www.vso-corp.com/storage/media/investor/financial_information/2026/115Q3-%E9%B4%BB%E5%91%88%E5%90%88%E4%BD%B5%E8%B2%A1%E5%8B%99%E5%A0%B1%E5%91%8A.pdf#page=53
+  tw.6913#e18:
+    locator: 第37頁附註七，與關係人間之重大交易事項第2項進貨
+    published_date: '2026-11-16'
+    publisher: 鴻呈實業股份有限公司
+    quote_check: found
+    title: 115年第3季合併財務報告
+    url: https://www.vso-corp.com/storage/media/investor/financial_information/2026/115Q3-%E9%B4%BB%E5%91%88%E5%90%88%E4%BD%B5%E8%B2%A1%E5%8B%99%E5%A0%B1%E5%91%8A.pdf#page=37
+  tw.6913#e19:
+    locator: PDF第19頁，允拓國際進銷貨情形
+    published_date: null
+    publisher: 鴻呈實業股份有限公司
+    quote_check: unreachable
+    title: 鴻呈實業公開說明書（申請上櫃）
+    url: https://www.vso-corp.com/storage/media/investor/shareholder_services/%E9%B4%BB%E5%91%88%E5%AF%A6%E5%A5%AD%E5%85%AC%E9%96%8B%E8%AA%AA%E6%98%8E%E6%9B%B8%28%E7%94%B3%E8%AB%8B%E4%B8%8A%E6%AB%83%29.pdf#page=19
+  tw.6913#e20:
+    locator: 越南據點，鴻呈電子（越南）有限公司
+    published_date: null
+    publisher: 鴻呈實業股份有限公司
+    quote_check: found
+    title: 聯絡我們
+    url: https://www.vso-corp.com/zh-tw/contact
+  tw.6913#e21:
+    locator: 印刷第51頁競爭情況，同業產品表信邦、佳必琪、映興三列
     published_date: '2026-04-20'
     publisher: 鴻呈實業股份有限公司
+    quote_check: unreachable
+    title: 114年度年報
+    url: https://www.vso-corp.com/storage/media/investor/shareholder_services/%E5%B9%B4%E5%A0%B1/%E9%B4%BB%E5%91%88%E5%AF%A6%E5%A5%AD114%E5%B9%B4%E5%BA%A6%E5%B9%B4%E5%A0%B1.pdf#page=55
+  tw.6913#e22:
+    locator: 2015年公司沿革
+    published_date: null
+    publisher: 允拓材料科技股份有限公司
     quote_check: found
-    title: 鴻呈實業114年度年報
-    url: https://www.vso-corp.com/storage/media/investor/shareholder_services/%E5%B9%B4%E5%A0%B1/%E9%B4%BB%E5%91%88%E5%AF%A6%E6%A5%AD114%E5%B9%B4%E5%BA%A6%E5%B9%B4%E5%A0%B1.pdf
-  tw.6913#e3:
-    locator: 印刷頁49，主要產品之營業比重；末欄為2025年比例
-    published_date: '2026-04-20'
+    title: 允拓材料科技公司沿革
+    url: https://www.linkupon.com/zh-tw/about/4
+  tw.6913#e23:
+    locator: 正文，液冷出貨及峰會段落
+    published_date: '2025-08-31'
+    publisher: 自由時報
+    quote_check: found
+    title: 鴻呈AI高速線需求強勁 越南新廠明年第3季投產
+    url: https://ec.ltn.com.tw/article/breakingnews/5162505
+  tw.6913#e24:
+    locator: 印刷第45頁，最近年度開發成功之技術或產品，車載與車聯網列
+    published_date: '2025-04-23'
     publisher: 鴻呈實業股份有限公司
-    quote_check: found
-    title: 鴻呈實業114年度年報
-    url: https://www.vso-corp.com/storage/media/investor/shareholder_services/%E5%B9%B4%E5%A0%B1/%E9%B4%BB%E5%91%88%E5%AF%A6%E6%A5%AD114%E5%B9%B4%E5%BA%A6%E5%B9%B4%E5%A0%B1.pdf
-  tw.6913#e4:
-    locator: 印刷頁49，主要產品之營業比重；末欄為2025年比例
-    published_date: '2026-04-20'
+    quote_check: unreachable
+    title: 113年度年報
+    url: https://www.vso-corp.com/storage/media/investor/shareholder_services/%E5%B9%B4%E5%A0%B1/%E9%B4%BB%E5%91%88%E5%AF%A6%E5%A5%AD113%E5%B9%B4%E5%BA%A6%E5%B9%B4%E5%A0%B1.pdf#page=49
+  tw.6913#e25:
+    locator: 印刷第45頁，最近年度開發成功之技術或產品，5G通訊列
+    published_date: '2025-04-23'
     publisher: 鴻呈實業股份有限公司
-    quote_check: found
-    title: 鴻呈實業114年度年報
-    url: https://www.vso-corp.com/storage/media/investor/shareholder_services/%E5%B9%B4%E5%A0%B1/%E9%B4%BB%E5%91%88%E5%AF%A6%E6%A5%AD114%E5%B9%B4%E5%BA%A6%E5%B9%B4%E5%A0%B1.pdf
-  tw.6913#e5:
-    locator: 印刷頁49，主要產品之營業比重；末欄為2025年比例
-    published_date: '2026-04-20'
+    quote_check: unreachable
+    title: 113年度年報
+    url: https://www.vso-corp.com/storage/media/investor/shareholder_services/%E5%B9%B4%E5%A0%B1/%E9%B4%BB%E5%91%88%E5%AF%A6%E5%A5%AD113%E5%B9%B4%E5%BA%A6%E5%B9%B4%E5%A0%B1.pdf#page=49
+  tw.6913#e26:
+    locator: 印刷第45頁，最近年度開發成功之技術或產品，工業應用列
+    published_date: '2025-04-23'
     publisher: 鴻呈實業股份有限公司
-    quote_check: found
-    title: 鴻呈實業114年度年報
-    url: https://www.vso-corp.com/storage/media/investor/shareholder_services/%E5%B9%B4%E5%A0%B1/%E9%B4%BB%E5%91%88%E5%AF%A6%E6%A5%AD114%E5%B9%B4%E5%BA%A6%E5%B9%B4%E5%A0%B1.pdf
-  tw.6913#e6:
-    locator: 印刷頁51，產業上、中、下游之關聯性
-    published_date: '2026-04-20'
+    quote_check: unreachable
+    title: 113年度年報
+    url: https://www.vso-corp.com/storage/media/investor/shareholder_services/%E5%B9%B4%E5%A0%B1/%E9%B4%BB%E5%91%88%E5%AF%A6%E5%A5%AD113%E5%B9%B4%E5%BA%A6%E5%B9%B4%E5%A0%B1.pdf#page=49
+  tw.6913#e27:
+    locator: 印刷第59頁，進貨集中風險因應及三井合作
+    published_date: '2025-04-23'
     publisher: 鴻呈實業股份有限公司
-    quote_check: found
-    title: 鴻呈實業114年度年報
-    url: https://www.vso-corp.com/storage/media/investor/shareholder_services/%E5%B9%B4%E5%A0%B1/%E9%B4%BB%E5%91%88%E5%AF%A6%E6%A5%AD114%E5%B9%B4%E5%BA%A6%E5%B9%B4%E5%A0%B1.pdf
-  tw.6913#e7:
-    locator: 公司簡介
+    quote_check: unreachable
+    title: 113年度年報
+    url: https://www.vso-corp.com/storage/media/investor/shareholder_services/%E5%B9%B4%E5%A0%B1/%E9%B4%BB%E5%91%88%E5%AF%A6%E5%A5%AD113%E5%B9%B4%E5%BA%A6%E5%B9%B4%E5%A0%B1.pdf#page=63
+  tw.6913#e28:
+    locator: 正文首段，峰會邀請及發表內容
     published_date: '2025-08-15'
     publisher: 鴻呈實業股份有限公司
     quote_check: found
     title: 鴻呈VSO將於2025高效能智算中心與液冷技術峰會發表最新材料相容性研究成果
     url: https://www.vso-corp.com/zh-tw/news/2025HPC_and_liquidcooling_summit
-  tw.6913#e8:
-    locator: 新聞正文第二段
-    published_date: '2026-01-02'
+  tw.6913#e29:
+    locator: 第56頁附表七，鴻呈及Cable Garden轉投資明細
+    published_date: '2026-11-16'
     publisher: 鴻呈實業股份有限公司
     quote_check: found
-    title: 鴻呈 VSO 首次參展 DesignCon 2026∣以設計實證，推進高速互連技術發展
-    url: https://www.vso-corp.com/zh-tw/news/Design_Con_2026
-  tw.6913#e9:
-    locator: 車載系統連接解決方案介紹
+    title: 115年第3季合併財務報告
+    url: https://www.vso-corp.com/storage/media/investor/financial_information/2026/115Q3-%E9%B4%BB%E5%91%88%E5%90%88%E4%BD%B5%E8%B2%A1%E5%8B%99%E5%A0%B1%E5%91%8A.pdf#page=56
+  tw.6913#e30:
+    locator: 第57頁附表八，吉安、蘇州及張家港三井允拓投資列與投資方式註解
+    published_date: '2026-11-16'
+    publisher: 鴻呈實業股份有限公司
+    quote_check: found
+    title: 115年第3季合併財務報告
+    url: https://www.vso-corp.com/storage/media/investor/financial_information/2026/115Q3-%E9%B4%BB%E5%91%88%E5%90%88%E4%BD%B5%E8%B2%A1%E5%8B%99%E5%A0%B1%E5%91%8A.pdf#page=57
+  tw.6913#e31:
+    locator: 第81頁附表五，交易金額表及註三
+    published_date: '2025-03-26'
+    publisher: 鴻呈實業股份有限公司
+    quote_check: found
+    title: 113年度合併財務報告
+    url: https://www.vso-corp.com/storage/media/investor/financial_information/2024/202404-IFRS%E5%90%88%E4%BD%B5%E8%B2%A1%E5%8B%99%E5%A0%B1%E5%91%8A.pdf#page=81
+  tw.6913#e32:
+    locator: 印刷第59頁，最近年度重大資本支出
+    published_date: '2026-04-20'
+    publisher: 鴻呈實業股份有限公司
+    quote_check: unreachable
+    title: 114年度年報
+    url: https://www.vso-corp.com/storage/media/investor/shareholder_services/%E5%B9%B4%E5%A0%B1/%E9%B4%BB%E5%91%88%E5%AF%A6%E5%A5%AD114%E5%B9%B4%E5%BA%A6%E5%B9%B4%E5%A0%B1.pdf#page=63
+  tw.6913#e33:
+    locator: 正文首段
+    published_date: '2025-03-05'
+    publisher: 鴻呈實業股份有限公司
+    quote_check: found
+    title: 鴻呈實業越南河內新廠正式奠基 深化全球佈局
+    url: https://www.vso-corp.com/zh-tw/news/Hanoi_Breaks_Ground
+  tw.6913#e34:
+    locator: 印刷第13頁，113年8月12日董事會通過之增資表
     published_date: null
     publisher: 鴻呈實業股份有限公司
     quote_check: found
-    title: 車載與車聯網
-    url: https://www.vso-corp.com/zh-tw/product-categories/automotive
+    title: 114年股東會議事手冊
+    url: https://www.vso-corp.com/storage/media/investor/shareholder_services/114%E5%B9%B4/114%E5%B9%B4%E8%82%A1%E6%9D%B1%E6%9C%83%E8%AD%B0%E4%BA%8B%E6%89%8B%E5%86%8A%28%E5%AE%8C%E6%95%B4%E7%89%88%29.pdf#page=15
+  tw.6913#e35:
+    locator: PDF第38頁，河內子公司現金增資
+    published_date: '2026-03-26'
+    publisher: 鴻呈實業股份有限公司
+    quote_check: found
+    title: 2025 Individual Financial Statements
+    url: https://www.vso-corp.com/storage/media/investor/financial_information/2025/114Q4%20IFRS%20Individual%20Financial%20Statements.pdf#page=38
+  tw.6913#e36:
+    locator: 公告第3及第5項
+    published_date: '2026-08-11'
+    publisher: 鴻呈實業股份有限公司，Goodinfo刊載
+    quote_check: unreachable
+    title: 公告本公司董事會決議現金增資子公司VSOVN ELECTRONICS (HANOI) COMPANY LIMITED
+    url: https://goodinfo.tw/tw/StockAnnounceDetail.asp?CLAIM_TIME=2026%2F08%2F11+14%3A35%3A06&STOCK_ID=6913&SUBJECT=%E5%85%AC%E5%91%8A%E6%9C%AC%E5%85%AC%E5%8F%B8%E8%91%A3%E4%BA%8B%E6%9C%83%E6%B1%BA%E8%AD%B0%E7%8F%BE%E9%87%91%E5%A2%9E%E8%B3%87%E5%AD%90%E5%85%AC%E5%8F%B8VSOVN+ELECTRONICS+%28HANOI%29+COMPANY+LIMITED
+  tw.6913#e37:
+    locator: 公開資訊觀測站重大訊息第5項
+    published_date: '2024-11-12'
+    publisher: 鴻呈實業股份有限公司，MoneyDJ刊載
+    quote_check: found
+    title: 鴻呈董事會決議變更112/8/10設立子公司及越南子公司案
+    url: https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=213ca83c-470e-4899-bb1a-292de3172fba
+  tw.6913#e38:
+    locator: 印刷第1頁，致股東報告書
+    published_date: '2025-04-23'
+    publisher: 鴻呈實業股份有限公司
+    quote_check: unreachable
+    title: 113年度年報
+    url: https://www.vso-corp.com/storage/media/investor/shareholder_services/%E5%B9%B4%E5%A0%B1/%E9%B4%BB%E5%91%88%E5%AF%A6%E5%A5%AD113%E5%B9%B4%E5%BA%A6%E5%B9%B4%E5%A0%B1.pdf#page=5

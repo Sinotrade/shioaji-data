@@ -26,203 +26,438 @@ chain_stage:
   stage_name: IP 與 IC 設計
   tier: upstream
 primary_chain_position: upstream
-summary_short: 設計與銷售乙太網路控制晶片，另提供電子紙驅動、視訊解碼及邊緣AI晶片。
-summary_long: 聯傑以通訊網路IC設計與銷售為主，提供乙太網路控制器，DM9051NP整合SPI介面、MAC與10/100M PHY。2026年上半年工業控制IC占營收46.4%。產品線另包括電子紙顯示驅動、單路視訊解碼、邊緣AI系統單晶片及生理訊號處理MCU。公司並開發供自主移動機器人與協作型機器人使用的10BASE-T1S乙太網路控制器，此項仍屬研發布局。合併財報列有Medicom Corp.、Davicom Investment Inc.、TSCC Inc.及Aidialink Corp.等直接子公司。
+summary_short: 設計與銷售乙太網路晶片，主要營收來自區域網路晶片組。
+summary_long: 聯傑國際是無晶圓廠 IC 設計公司，2025 年區域網路晶片組占營業比重 89%，晶片製造委外，主要原料晶圓向聯華電子採購。乙太網路產品涵蓋嵌入式控制器與實體層收發器，應用於工業控制與物聯網，2026 年上半年工控 IC 占營收 46.4%。其他產品包括電子紙驅動晶片、影像解碼晶片及邊緣 AI 系統單晶片。公司也開發單對乙太網路 10BASE-T1S 控制器，用於自主移動機器人與協作機器人的有線連接。
 segments:
 - evidence_ids:
-  - e4
-  id: seg_industrial_control
-  name: 工業控制IC（應用市場）
-  period: 2026年上半年
-  revenue_share_pct: 46.4
-main_theme: theme.robotics
+  - e01
+  id: lan
+  name: 區域網路晶片組（LAN）
+  period: '2025'
+  revenue_share_pct: 89
+- evidence_ids:
+  - e01
+  id: other
+  name: 其他產品
+  period: '2025'
+  revenue_share_pct: 11
+main_theme: theme.ev
 themes:
+- also: []
+  stage: parts
+  theme: theme.ev
+  tier: midstream
 - also: []
   stage: components
   theme: theme.robotics
   tier: upstream
+- also: []
+  stage: equipment
+  theme: theme.power_grid
+  tier: midstream
 relations:
+  competitors:
+  - as_of: 2026-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 10/100/1000M 乙太網路實體層收發器
+    details:
+    - 10/100/1000M 乙太網路實體層收發器
+    edge: eddafb446740a
+    evidence_level: primary
+    id: tw.2379
+    name: 瑞昱
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-05-08'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 嵌入式乙太網路控制晶片
+    details:
+    - 嵌入式乙太網路控制晶片
+    edge: e412f9802b205
+    evidence_level: primary
+    id: us.MCHP
+    name: Microchip Technology
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  customers:
+  - as_of: '2026-06-04'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 半導體
+    details:
+    - 半導體
+    - 半導體元件
+    edge: e417de2bffd39
+    evidence_level: primary
+    id: tw.3078
+    name: 僑威
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 2
+  partners:
+  - as_of: 2026-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 乙太網路晶片通路代理
+    details:
+    - 乙太網路晶片通路代理
+    edge: e0ffe296c8a97
+    evidence_level: primary
+    id: org.dacom-west
+    name: DACOM West GmbH
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2026-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: DAVICOM 晶片授權代理
+    details:
+    - DAVICOM 晶片授權代理
+    edge: e0f6d37243efa
+    evidence_level: primary
+    id: org.jlink-technology
+    name: 傑聯特科技股份有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-08-07'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 車用乙太網路標準聯盟會員
+    details:
+    - 車用乙太網路標準聯盟會員
+    edge: ec0cfe05eac60
+    evidence_level: primary
+    id: org.open-alliance
+    name: OPEN ALLIANCE
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
   subsidiaries:
-  - as_of: '2026-06-30'
+  - as_of: '2026-09-30'
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 直接子公司
+    detail: 無線通訊與 RFID 子公司
     details:
-    - 直接子公司
-    edge: e756835f7a4f1
+    - 無線通訊與 RFID 子公司
+    edge: e1e02fa2d369f
     evidence_level: primary
-    id: org.aidialink-corp
-    name: Aidialink Corp.
+    id: org.aidialink
+    name: 佰儒科技股份有限公司
     ranking_basis: unranked
     share_basis: null
     share_pct: null
     weight: 1
-  - as_of: '2026-06-30'
+  - as_of: '2026-09-30'
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 直接子公司
+    detail: 一般投資子公司
     details:
-    - 直接子公司
-    edge: e7c3ed1cd0e54
+    - 一般投資子公司
+    edge: e394c42c2aaac
     evidence_level: primary
-    id: org.davicom-investment-inc
-    name: Davicom Investment Inc.
+    id: org.davicom-investment
+    name: 聯傑投資股份有限公司
     ranking_basis: unranked
     share_basis: null
     share_pct: null
     weight: 1
-  - as_of: '2026-06-30'
+  - as_of: '2026-09-30'
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 透過TSCC Inc.持有的間接子公司
+    detail: 經 TSCC Inc. 持有的間接子公司
     details:
-    - 透過TSCC Inc.持有的間接子公司
-    edge: e27056a8a7fc1
+    - 經 TSCC Inc. 持有的間接子公司
+    edge: e853cf7cc329b
     evidence_level: primary
-    id: org.jubilink-ltd
-    name: Jubilink Ltd.
+    id: org.jubilink
+    name: JUBILINK LIMITED
     ranking_basis: unranked
     share_basis: null
     share_pct: null
     weight: 1
-  - as_of: '2026-06-30'
+  - as_of: '2026-09-30'
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 直接子公司
+    detail: IC 設計製造子公司
     details:
-    - 直接子公司
-    edge: e5478ffdf6c8a
+    - IC 設計製造子公司
+    edge: ef7314bd6083e
     evidence_level: primary
-    id: org.medicom-corp
-    name: Medicom Corp.
+    id: org.medicom-tw
+    name: 聯旺發股份有限公司
     ranking_basis: unranked
     share_basis: null
     share_pct: null
     weight: 1
-  - as_of: '2026-06-30'
+  - as_of: '2026-09-30'
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 直接子公司
+    detail: 轉投資子公司
     details:
-    - 直接子公司
-    edge: eebee50244859
+    - 轉投資子公司
+    edge: e795072571c09
     evidence_level: primary
-    id: org.tscc-inc
+    id: org.tscc
     name: TSCC Inc.
     ranking_basis: unranked
     share_basis: null
     share_pct: null
     weight: 1
+  suppliers:
+  - as_of: '2026-05-08'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 晶圓供應與晶圓製造
+    details:
+    - 晶圓供應與晶圓製造
+    edge: eeacac760d992
+    evidence_level: primary
+    id: tw.2303
+    name: 聯電
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+unresolved_mentions:
+- 聯傑民國 114 年年報的主要銷貨客戶代號 C、L、A
+- 聯傑民國 114 年年報的主要進貨對象代號甲、丙、辛
+- 聯傑民國 114 年年報提及的國內一線封裝、測試業者
+- 聯傑民國 114 年年報提及的全球主要系統供應商客戶
+- 佰儒科技 RFID 物料管理系統導入的全球一線半導體廠
 website: http://www.davicom.com.tw
 tax_id: '84149759'
 incorporated: '1996-08-16'
 listed: '2007-08-06'
-as_of: '2026-10-23'
+as_of: '2026-12-03'
 confidence: ai_cross_checked
 has_research: true
 evidence:
-  tw.3094#e1:
-    locator: 公司基本資料／主要經營業務；同頁列示股票代號、全名與統一編號
+  tw.3094#e01:
+    locator: 印刷頁 50，營業比重表
+    published_date: '2026-05-08'
+    publisher: 聯傑國際股份有限公司
+    quote_check: found
+    title: 聯傑國際民國 114 年度年報
+    url: https://cdn.financialreports.eu/financialreports/media/filings/52295/2026/RNS/52295_rns_2026-06-01_23fb86ca-6ea6-4c6f-9374-9d6c22409baa.pdf#page=52
+  tw.3094#e02:
+    locator: 印刷頁 56，主要產品之重要用途及產製過程
+    published_date: '2026-05-08'
+    publisher: 聯傑國際股份有限公司
+    quote_check: found
+    title: 聯傑國際民國 114 年度年報
+    url: https://cdn.financialreports.eu/financialreports/media/filings/52295/2026/RNS/52295_rns_2026-06-01_23fb86ca-6ea6-4c6f-9374-9d6c22409baa.pdf#page=58
+  tw.3094#e03:
+    locator: 簡報 P5，目前產品線總覽
+    published_date: '2026-08-07'
+    publisher: 聯傑國際股份有限公司
+    quote_check: found
+    title: 聯傑國際 2026 年上半年度法人說明會
+    url: https://www.davicom.com.tw/pdf/ir/InvestorConference_115_cht.pdf#page=6
+  tw.3094#e04:
+    locator: 簡報 P4，四大產品主軸之網路控制晶片
+    published_date: '2026-08-07'
+    publisher: 聯傑國際股份有限公司
+    quote_check: found
+    title: 聯傑國際 2026 年上半年度法人說明會
+    url: https://www.davicom.com.tw/pdf/ir/InvestorConference_115_cht.pdf#page=5
+  tw.3094#e05:
+    locator: 簡報 P20，核心業務實績
+    published_date: '2026-08-07'
+    publisher: 聯傑國際股份有限公司
+    quote_check: found
+    title: 聯傑國際 2026 年上半年度法人說明會
+    url: https://www.davicom.com.tw/pdf/ir/InvestorConference_115_cht.pdf#page=21
+  tw.3094#e06:
+    locator: 第 5 頁，General Description
     published_date: null
     publisher: 聯傑國際股份有限公司
     quote_check: found
-    title: 公司基本資料
-    url: https://www.davicom.com.tw/investor-finance01.php?lang_id=tw
+    title: DM9051(I) SPI to Ethernet Controller
+    url: https://www.davicom.com.tw/pddocs/DM9051%28I%29-12-MCO-DS-P01_03302015.pdf#page=5
+  tw.3094#e07:
+    locator: 簡報 P4，電子紙顯示驅動
+    published_date: '2026-08-07'
+    publisher: 聯傑國際股份有限公司
+    quote_check: found
+    title: 聯傑國際 2026 年上半年度法人說明會
+    url: https://www.davicom.com.tw/pdf/ir/InvestorConference_115_cht.pdf#page=5
+  tw.3094#e08:
+    locator: 簡報 P5，Video Decoder
+    published_date: '2026-08-07'
+    publisher: 聯傑國際股份有限公司
+    quote_check: found
+    title: 聯傑國際 2026 年上半年度法人說明會
+    url: https://www.davicom.com.tw/pdf/ir/InvestorConference_115_cht.pdf#page=6
+  tw.3094#e09:
+    locator: 簡報 P4，人工智慧物聯網
+    published_date: '2026-08-07'
+    publisher: 聯傑國際股份有限公司
+    quote_check: found
+    title: 聯傑國際 2026 年上半年度法人說明會
+    url: https://www.davicom.com.tw/pdf/ir/InvestorConference_115_cht.pdf#page=5
   tw.3094#e10:
-    locator: PDF第7頁／P6／AMR & Cobot段落
+    locator: 簡報 P5，雲端物流與智能醫電 MCU
     published_date: '2026-08-07'
     publisher: 聯傑國際股份有限公司
     quote_check: found
-    title: 2026年上半年營運回顧與展望法說會簡報
-    url: https://www.davicom.com.tw/pdf/ir/InvestorConference_115_eng.pdf
+    title: 聯傑國際 2026 年上半年度法人說明會
+    url: https://www.davicom.com.tw/pdf/ir/InvestorConference_115_cht.pdf#page=6
   tw.3094#e11:
-    locator: PDF第43頁／附表二／Investor與Investee欄，The Company為聯傑
+    locator: 簡報 P6，機器人與自動化
     published_date: '2026-08-07'
     publisher: 聯傑國際股份有限公司
     quote_check: found
-    title: 2026年上半年合併財務報告
-    url: https://www.davicom.com.tw/pdf/fr/fr-115Q2-E.pdf
+    title: 聯傑國際 2026 年上半年度法人說明會
+    url: https://www.davicom.com.tw/pdf/ir/InvestorConference_115_cht.pdf#page=7
   tw.3094#e12:
-    locator: PDF第43頁／附表二／Investor與Investee欄，並見第12頁合併子公司表
-    published_date: '2026-08-07'
+    locator: 印刷頁 51，目前正在開發之新商品，車用網路晶片
+    published_date: '2026-05-08'
     publisher: 聯傑國際股份有限公司
-    quote_check: found
-    title: 2026年上半年合併財務報告
-    url: https://www.davicom.com.tw/pdf/fr/fr-115Q2-E.pdf
+    quote_check: unreachable
+    title: 聯傑國際民國 114 年度年報
+    url: https://financialfilings.com/filings/davicom-3094/annual-report/2026/47918413/
   tw.3094#e13:
-    locator: PDF第43頁／附表二／Investor與Investee欄，並見第12頁合併子公司表
-    published_date: '2026-08-07'
+    locator: 印刷頁 57，主要進貨客戶表下方說明
+    published_date: '2026-05-08'
     publisher: 聯傑國際股份有限公司
     quote_check: found
-    title: 2026年上半年合併財務報告
-    url: https://www.davicom.com.tw/pdf/fr/fr-115Q2-E.pdf
+    title: 聯傑國際民國 114 年度年報
+    url: https://cdn.financialreports.eu/financialreports/media/filings/52295/2026/RNS/52295_rns_2026-06-01_23fb86ca-6ea6-4c6f-9374-9d6c22409baa.pdf#page=59
   tw.3094#e14:
-    locator: PDF第43頁／附表二／Investor與Investee欄，並見第12頁合併子公司表
-    published_date: '2026-08-07'
+    locator: 印刷頁 49，主要原料之供應狀況，晶圓供應商欄
+    published_date: null
     publisher: 聯傑國際股份有限公司
     quote_check: found
-    title: 2026年上半年合併財務報告
-    url: https://www.davicom.com.tw/pdf/fr/fr-115Q2-E.pdf
+    title: 聯傑國際 2025 年度永續報告書
+    url: https://davicom.com.tw/pdf/csr/ESG_2025_TW.pdf#page=51
   tw.3094#e15:
-    locator: PDF第43頁／附表二／投資人TSCC Inc.及被投資公司Jubilink Ltd.
-    published_date: '2026-08-07'
-    publisher: 聯傑國際股份有限公司
+    locator: 印刷頁 69，主要原料之供應狀況，半導體欄
+    published_date: '2026-06-04'
+    publisher: 僑威科技股份有限公司
     quote_check: found
-    title: 2026年上半年合併財務報告
-    url: https://www.davicom.com.tw/pdf/fr/fr-115Q2-E.pdf
-  tw.3094#e2:
-    locator: Company Profile第二段
+    title: 僑威科技民國 114 年度年報
+    url: https://cdn.financialreports.eu/financialreports/media/filings/73163/2026/RNS/73163_rns_2026-07-06_72a5d727-9221-40fa-8797-4d1cc60462bb.pdf#page=73
+  tw.3094#e16:
+    locator: 印刷頁 53，產品之各種發展趨勢及競爭情形
+    published_date: '2026-05-08'
+    publisher: 聯傑國際股份有限公司
+    quote_check: unreachable
+    title: 聯傑國際民國 114 年度年報
+    url: https://financialfilings.com/filings/davicom-3094/annual-report/2026/47918413/
+  tw.3094#e17:
+    locator: 產品概要
     published_date: null
+    publisher: Microchip Technology Inc.
+    quote_check: unreachable
+    title: KSZ8851
+    url: https://www.microchip.com/en-us/product/KSZ8851
+  tw.3094#e18:
+    locator: 第 1 頁，Features
+    published_date: '2019-07-10'
     publisher: 聯傑國際股份有限公司
     quote_check: found
-    title: 公司簡介
-    url: https://www.davicom.com.tw/about.php?lang_id=en
-  tw.3094#e3:
-    locator: SPI-to-Ethernet chip DM9051NP
+    title: DM9119INP Gigabit Ethernet Transceiver
+    url: https://www.davicom.com.tw/pddocs/DM9119_PB_07102019.pdf#page=1
+  tw.3094#e19:
+    locator: General Description
     published_date: null
-    publisher: 聯傑國際股份有限公司
+    publisher: 瑞昱半導體股份有限公司
     quote_check: found
-    title: DM9051NP產品應用與技術說明
-    url: https://www.davicom.com.tw/production-item.php?lang_id=en&pc=1
-  tw.3094#e4:
-    locator: PDF第21頁／P20／Core Business Performance
-    published_date: '2026-08-07'
-    publisher: 聯傑國際股份有限公司
-    quote_check: found
-    title: 2026年上半年營運回顧與展望法說會簡報
-    url: https://www.davicom.com.tw/pdf/ir/InvestorConference_115_eng.pdf
-  tw.3094#e5:
-    locator: 產品資訊／DM130036
+    title: RTL8211F(I)-CG
+    url: https://www.realtek.com/Product/Index?cate_id=194&id=3975&menu_id=291
+  tw.3094#e20:
+    locator: 產品線業務窗口，Connect
     published_date: null
-    publisher: 聯傑國際股份有限公司
+    publisher: DACOM West GmbH
     quote_check: found
-    title: 官網產品資訊
-    url: https://www.davicom.com.tw/index.php?lang_id=tw
-  tw.3094#e6:
-    locator: 產品資訊／DM5150
+    title: Contact
+    url: https://www.dacomwest.de/en/contact-en
+  tw.3094#e21:
+    locator: 常見問題，傑聯特科技代理哪些半導體品牌
     published_date: null
-    publisher: 聯傑國際股份有限公司
+    publisher: 傑聯特科技股份有限公司
     quote_check: found
-    title: 官網產品資訊
-    url: https://www.davicom.com.tw/index.php?lang_id=tw
-  tw.3094#e7:
-    locator: PDF第6頁／P5／Current Product Lines
+    title: 傑聯特科技授權代理品牌
+    url: https://jlinks.net/zh-tw/
+  tw.3094#e22:
+    locator: 簡報 P20，Open Alliance Member
     published_date: '2026-08-07'
     publisher: 聯傑國際股份有限公司
     quote_check: found
-    title: 2026年上半年營運回顧與展望法說會簡報
-    url: https://www.davicom.com.tw/pdf/ir/InvestorConference_115_eng.pdf
-  tw.3094#e8:
-    locator: PDF第6頁／P5／Current Product Lines
+    title: 聯傑國際 2026 年上半年度法人說明會
+    url: https://www.davicom.com.tw/pdf/ir/InvestorConference_115_cht.pdf#page=21
+  tw.3094#e23:
+    locator: 會員名錄 D 段
+    published_date: null
+    publisher: OPEN Alliance
+    quote_check: found
+    title: Members
+    url: https://opensig.org/members/
+  tw.3094#e24:
+    locator: 第 14 頁，列入合併財務報告之子公司，聯旺發列
+    published_date: '2026-11-06'
+    publisher: 聯傑國際股份有限公司
+    quote_check: unreachable
+    title: 聯傑國際民國 115 年第三季合併財務報告
+    url: https://financialfilings.com/filings/davicom-3094/interim-quarterly-report/2026/76106477/
+  tw.3094#e25:
+    locator: 第 14 頁，列入合併財務報告之子公司，聯傑投資列
+    published_date: '2026-11-06'
+    publisher: 聯傑國際股份有限公司
+    quote_check: unreachable
+    title: 聯傑國際民國 115 年第三季合併財務報告
+    url: https://financialfilings.com/filings/davicom-3094/interim-quarterly-report/2026/76106477/
+  tw.3094#e26:
+    locator: 第 14 頁，列入合併財務報告之子公司，TSCC 列
+    published_date: '2026-11-06'
+    publisher: 聯傑國際股份有限公司
+    quote_check: unreachable
+    title: 聯傑國際民國 115 年第三季合併財務報告
+    url: https://financialfilings.com/filings/davicom-3094/interim-quarterly-report/2026/76106477/
+  tw.3094#e27:
+    locator: 第 14 頁，列入合併財務報告之子公司，佰儒科技列
+    published_date: '2026-11-06'
+    publisher: 聯傑國際股份有限公司
+    quote_check: unreachable
+    title: 聯傑國際民國 115 年第三季合併財務報告
+    url: https://financialfilings.com/filings/davicom-3094/interim-quarterly-report/2026/76106477/
+  tw.3094#e28:
+    locator: 第 14 頁，列入合併財務報告之子公司，JUBILINK 列
+    published_date: '2026-11-06'
+    publisher: 聯傑國際股份有限公司
+    quote_check: unreachable
+    title: 聯傑國際民國 115 年第三季合併財務報告
+    url: https://financialfilings.com/filings/davicom-3094/interim-quarterly-report/2026/76106477/
+  tw.3094#e29:
+    locator: 簡報 P7，RFID 產品應用與發展戰略
     published_date: '2026-08-07'
     publisher: 聯傑國際股份有限公司
     quote_check: found
-    title: 2026年上半年營運回顧與展望法說會簡報
-    url: https://www.davicom.com.tw/pdf/ir/InvestorConference_115_eng.pdf
-  tw.3094#e9:
-    locator: PDF第7頁／P6／Growth Strategy & Outlook應用標題
+    title: 聯傑國際 2026 年上半年度法人說明會
+    url: https://www.davicom.com.tw/pdf/ir/InvestorConference_115_cht.pdf#page=8
+  tw.3094#e30:
+    locator: 簡報 P6，車載網路晶片
     published_date: '2026-08-07'
     publisher: 聯傑國際股份有限公司
     quote_check: found
-    title: 2026年上半年營運回顧與展望法說會簡報
-    url: https://www.davicom.com.tw/pdf/ir/InvestorConference_115_eng.pdf
+    title: 聯傑國際 2026 年上半年度法人說明會
+    url: https://www.davicom.com.tw/pdf/ir/InvestorConference_115_cht.pdf#page=7
+  tw.3094#e31:
+    locator: 第 9 頁，2017 年營運回顧
+    published_date: '2017-12-15'
+    publisher: 聯傑國際股份有限公司
+    quote_check: found
+    title: 聯傑國際 2017 年法人說明會
+    url: https://www.davicom.com.tw/pdf/ir/InvestorConference_1061215_cht.pdf#page=9

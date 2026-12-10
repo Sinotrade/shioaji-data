@@ -26,63 +26,293 @@ chain_stage:
   stage_name: IP 與 IC 設計
   tier: upstream
 primary_chain_position: upstream
-summary_short: 研發設計與銷售32位元微控制器，應用於智慧設備、馬達控制及車載電子。
-summary_long: 雅特力-KY以32位元微控制器的研發設計與銷售為主，2025年微控制器占營收99.94%。產品涵蓋高效能、馬達控制與車規級MCU，其中AT32F435主頻最高288MHz，AT32M416可用於機器人驅動與控制。2026年第二季應用營收以AIoT占25%最高，智慧運輸占19%，智慧家居占18%，智慧工業與智慧商業各占16%，其他占6%。截至2026年3月，台灣雅特力及重慶雅特力均為持股100%的子公司。
+summary_short: 設計與銷售32位元微控制器，晶圓製造及封裝測試採委外。
+summary_long: 雅特力-KY以32位元微控制器的設計與銷售為主，產品採用Arm Cortex-M4及M0+核心，晶圓製造、封裝與測試均採委外。2025年微控制器占營收99.94%，最大晶圓供應商聯華電子占全年進貨淨額54.61%。按2026年第三季終端應用營收計算，智慧運輸以23%居首，人工智慧物聯網占21%。AT32系列微控制器應用於電動兩輪車馬達控制、無人機飛控，以及機器人的關節與靈巧手控制。
 segments:
 - evidence_ids:
-  - e3
-  id: aiot
-  name: AIoT
-  period: 2026-Q2
-  revenue_share_pct: 25
+  - e02
+  id: mcu
+  name: 微控制器
+  period: 2025年度
+  revenue_share_pct: 99.94
 - evidence_ids:
-  - e3
-  id: smart_mobility
+  - e02
+  id: other_products
+  name: 其他產品收入
+  period: 2025年度
+  revenue_share_pct: 0.06
+- evidence_ids:
+  - e04
+  id: smart_transport
   name: 智慧運輸
-  period: 2026-Q2
-  revenue_share_pct: 19
+  period: 2026年第三季
+  revenue_share_pct: 23
 - evidence_ids:
-  - e3
+  - e04
+  id: aiot
+  name: 人工智慧物聯網
+  period: 2026年第三季
+  revenue_share_pct: 21
+- evidence_ids:
+  - e04
   id: smart_home
   name: 智慧家居
-  period: 2026-Q2
+  period: 2026年第三季
   revenue_share_pct: 18
 - evidence_ids:
-  - e3
-  id: smart_industrial
+  - e04
+  id: smart_industry
   name: 智慧工業
-  period: 2026-Q2
-  revenue_share_pct: 16
+  period: 2026年第三季
+  revenue_share_pct: 18
 - evidence_ids:
-  - e3
+  - e04
   id: smart_business
-  name: 智慧商業
-  period: 2026-Q2
-  revenue_share_pct: 16
+  name: 智慧商務
+  period: 2026年第三季
+  revenue_share_pct: 15
 - evidence_ids:
-  - e3
-  id: others
+  - e04
+  id: other_applications
   name: 其他應用
-  period: 2026-Q2
-  revenue_share_pct: 6
-main_theme: theme.robotics
+  period: 2026年第三季
+  revenue_share_pct: 5
+main_theme: theme.ev
 themes:
+- also: []
+  stage: parts
+  theme: theme.ev
+  tier: midstream
 - also: []
   stage: control
   theme: theme.robotics
   tier: midstream
 - also: []
-  stage: components
+  stage: modules
   theme: theme.drone
-  tier: upstream
+  tier: midstream
 relations:
-  subsidiaries:
-  - as_of: '2026-03-31'
+  competitors:
+  - as_of: 2026-04
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 持股100%的重慶子公司
+    detail: 中國微控制器市場
     details:
-    - 持股100%的重慶子公司
+    - 中國微控制器市場
+    edge: ed24bb4465148
+    evidence_level: primary
+    id: cn.603986
+    name: 兆易創新
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2026-04
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 微控制器
+    details:
+    - 微控制器
+    edge: ecea5be82c797
+    evidence_level: primary
+    id: tw.4919
+    name: 新唐
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2026-04
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 中高階微控制器
+    details:
+    - 中高階微控制器
+    edge: eabf88c0745a4
+    evidence_level: primary
+    id: us.NXPI
+    name: NXP Semiconductors
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2026-04
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 中高階微控制器
+    details:
+    - 中高階微控制器
+    edge: e48bd49cf618d
+    evidence_level: primary
+    id: us.STM
+    name: STMicro
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  customers:
+  - as_of: 2023-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 美的集團終端產品採用
+    details:
+    - 美的集團終端產品採用
+    edge: e8fec137b735b
+    evidence_level: primary
+    id: cn.000333
+    name: Midea
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2025-09
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 關係人銷售
+    details:
+    - 關係人銷售
+    edge: e8575193546d9
+    evidence_level: primary
+    id: tw.3035
+    name: 智原
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  parents:
+  - as_of: '2026-09-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 直接持股母公司
+    details:
+    - 直接持股母公司
+    edge: e3927b80d36b3
+    evidence_level: primary
+    id: org.faraday-technology-bvi
+    name: Faraday Technology Corp. (B.V.I.)
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-09-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 最終母公司
+    details:
+    - 最終母公司
+    edge: e44b6addb3bff
+    evidence_level: primary
+    id: tw.3035
+    name: 智原
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  partners:
+  - as_of: '2025-11-06'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 韓國經銷代理與AT32技術培訓
+    details:
+    - 韓國經銷代理與AT32技術培訓
+    edge: ebed029e76423
+    evidence_level: primary
+    id: org.igm
+    name: IGM
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2024-02-20'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: AT32燒錄與除錯工具
+    details:
+    - AT32燒錄與除錯工具
+    edge: e9b32eb1173c3
+    evidence_level: primary
+    id: org.segger
+    name: SEGGER Microcontroller GmbH
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-11-17'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 邊緣AI產學合作
+    details:
+    - 邊緣AI產學合作
+    edge: e7b8ad08e9861
+    evidence_level: primary
+    id: org.yuntech
+    name: 國立雲林科技大學
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2025-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 28奈米嵌入式快閃記憶體平台開發
+    details:
+    - 28奈米嵌入式快閃記憶體平台開發
+    edge: ec82bf621b8e6
+    evidence_level: primary
+    id: tw.2303
+    name: 聯電
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2025-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 28奈米嵌入式快閃記憶體平台開發
+    details:
+    - 28奈米嵌入式快閃記憶體平台開發
+    edge: ee8eee7b5d2bb
+    evidence_level: primary
+    id: tw.3035
+    name: 智原
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-05-08'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 臺灣經銷代理與AT32技術培訓
+    details:
+    - 臺灣經銷代理與AT32技術培訓
+    edge: e81655e588a2a
+    evidence_level: primary
+    id: tw.6227
+    name: 茂綸
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2026-09
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: Arm Total Design for Physical AI
+    details:
+    - Arm Total Design for Physical AI
+    edge: efea950f660e6
+    evidence_level: primary
+    id: us.ARM
+    name: Arm Holdings plc
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  subsidiaries:
+  - as_of: '2026-09-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 重慶全資營運子公司
+    details:
+    - 重慶全資營運子公司
     edge: ee62b0f7d8afe
     evidence_level: primary
     id: org.artery-technology-chongqing
@@ -91,12 +321,12 @@ relations:
     share_basis: null
     share_pct: null
     weight: 1
-  - as_of: '2026-03-31'
+  - as_of: '2026-09-30'
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 持股100%的台灣子公司
+    detail: 臺灣全資營運子公司
     details:
-    - 持股100%的台灣子公司
+    - 臺灣全資營運子公司
     edge: e8d50fe3fcb65
     evidence_level: primary
     id: org.artery-technology-taiwan
@@ -105,89 +335,437 @@ relations:
     share_basis: null
     share_pct: null
     weight: 1
+  suppliers:
+  - as_of: 2025-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 晶圓代工
+    details:
+    - 晶圓代工
+    edge: ea4104fa0f01e
+    evidence_level: primary
+    id: tw.2303
+    name: 聯電
+    ranking_basis: disclosed
+    share_basis: purchases
+    share_pct: 54.61
+    weight: 1
+  - as_of: 2026-04
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 原料供應
+    details:
+    - 原料供應
+    edge: e146c7e71c21c
+    evidence_level: primary
+    id: cn.688766
+    name: 普冉半導體（上海）(股)公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2026-04
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 矽智財授權
+    details:
+    - 矽智財授權
+    edge: ed4986ba897fb
+    evidence_level: primary
+    id: org.arm-china
+    name: ARM TECHNOLOGY (CHINA) CO., LTD.
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2026-04
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 矽智財授權
+    details:
+    - 矽智財授權
+    edge: e24c6dcf017ca
+    evidence_level: primary
+    id: org.faraday-microelectronics-suzhou
+    name: 智原微電子（蘇州）有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2025-09
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 晶圓代工
+    details:
+    - 晶圓代工
+    edge: ee7bec3db999a
+    evidence_level: primary
+    id: org.usc-xiamen
+    name: 聯芯集成電路製造(廈門)有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2026-04
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 矽智財授權
+    details:
+    - 矽智財授權
+    edge: eb022c12fc54f
+    evidence_level: primary
+    id: tw.3035
+    name: 智原
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  transactions:
+  - amount: 新臺幣70,000千元
+    as_of: 2026-09
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 2025年認購臺灣子公司現金增資
+    details:
+    - 2025年認購臺灣子公司現金增資
+    - 2026年認購臺灣子公司現金增資
+    edge: e16c786cab7e9
+    event_date: '2025-02-18'
+    events:
+    - amount: 新台幣125,000,000元
+      detail: 2026年認購臺灣子公司現金增資
+      event_date: '2026-02-09'
+    - amount: 新臺幣70,000千元
+      detail: 2025年認購臺灣子公司現金增資
+      event_date: '2025-02-18'
+    evidence_level: primary
+    id: org.artery-technology-taiwan
+    name: 雅特力科技股份有限公司
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: 新臺幣12,055千元
+    as_of: 2026-05
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 智原購入雅特力股權
+    details:
+    - 智原購入雅特力股權
+    edge: e4622e4d57ab9
+    event_date: '2026-10-28'
+    events:
+    - amount: 新臺幣12,055千元
+      detail: 智原購入雅特力股權
+      event_date: '2026-10-28'
+    evidence_level: primary
+    id: tw.3035
+    name: 智原
+    ranking_basis: unranked
+    role: seller
+    share_basis: null
+    share_pct: null
+    weight: 1
+unresolved_mentions:
+- 2025年年報A客戶，年銷貨淨額占比15.07%，未揭露名稱。
+- 2025年年報B客戶，年銷貨淨額占比12.64%，未揭露名稱。
+- 2025年年報甲供應商，為委外封裝加工廠，年進貨淨額占比18.96%，未揭露名…
+- 年報丙供應商，為IC封裝與測試加工合約對象，未揭露名稱。
+- 美的集團導入案例涉及的實際採購法人與下單通路未具名。
 website: https://www.arterychip.com/tw/
 tax_id: '61215582'
 incorporated: '2016-03-15'
 listed: '2026-01-29'
 foreign_registration: KY 開曼群島
-as_of: '2026-10-18'
+as_of: '2026-12-03'
 confidence: ai_cross_checked
 has_research: true
 evidence:
-  tw.6907#e1:
-    locator: 關於雅特力，首段
-    published_date: null
-    publisher: 雅特力科技
+  tw.6907#e01:
+    locator: 公司及集團簡介
+    published_date: '2026-01-20'
+    publisher: 雅特力科技(開曼)股份有限公司
     quote_check: found
-    title: 公司簡介
-    url: https://www.arterychip.com/tw/about/index.jsp
+    title: 雅特力科技(開曼)股份有限公司公開說明書
+    url: https://www.honsec.com.tw/uploads/underWriting/2203_4.pdf#page=31
+  tw.6907#e02:
+    locator: 第54頁，營業比重，2025年度欄
+    published_date: '2026-04-02'
+    publisher: 雅特力科技(開曼)股份有限公司
+    quote_check: found
+    title: 雅特力科技(開曼)股份有限公司114年度年報
+    url: https://www.arterytek.com/download/AnnualReport/2025AnnualReport_tw.pdf#page=59
+  tw.6907#e03:
+    locator: 第64頁，產品之產製過程
+    published_date: '2026-04-02'
+    publisher: 雅特力科技(開曼)股份有限公司
+    quote_check: found
+    title: 雅特力科技(開曼)股份有限公司114年度年報
+    url: https://www.arterytek.com/download/AnnualReport/2025AnnualReport_tw.pdf#page=69
+  tw.6907#e04:
+    locator: 第3頁，營收佔比，第一數值欄為2026年第三季
+    published_date: '2026-10-23'
+    publisher: 雅特力科技(開曼)股份有限公司
+    quote_check: found
+    title: 雅特力科技2026年第三季財務報告
+    url: https://www.arterychip.com/download/AnnualReport/InvestorConference/2026Q3_FinancialResults_PRNews_CH.pdf#page=3
+  tw.6907#e05:
+    locator: AT32F435／437封裝與機器人應用段
+    published_date: '2026-08-07'
+    publisher: 雅特力科技(開曼)股份有限公司
+    quote_check: found
+    title: 雅特力科技亮相 D Forum 2026 微控制器論壇
+    url: https://www.arterychip.com/tw/news/260807_cht.jsp
+  tw.6907#e06:
+    locator: AT32A423車載產品段
+    published_date: '2024-08-09'
+    publisher: 雅特力科技(開曼)股份有限公司
+    quote_check: found
+    title: 雅特力科技D Forum 2024微控制器論壇新聞
+    url: https://www.arterytek.com/tw/news/240809_cht.jsp
+  tw.6907#e07:
+    locator: AT32 AI Studio與開發板段
+    published_date: '2026-08-07'
+    publisher: 雅特力科技(開曼)股份有限公司
+    quote_check: found
+    title: 雅特力科技亮相 D Forum 2026 微控制器論壇
+    url: https://www.arterychip.com/tw/news/260807_cht.jsp
+  tw.6907#e08:
+    locator: AT32 MCU無人機應用段
+    published_date: '2025-03-20'
+    publisher: 雅特力科技(開曼)股份有限公司
+    quote_check: found
+    title: ARTERY AT32 MCU Powers Next-Gen Drone Innovation, Advancing Smart Skies and the Low-Altitude Economy
+    url: https://arterychip.com/en/news/250320_eng.jsp
+  tw.6907#e09:
+    locator: 第60至61頁，開發成功之技術或產品，AT32M412欄
+    published_date: '2026-04-02'
+    publisher: 雅特力科技(開曼)股份有限公司
+    quote_check: found
+    title: 雅特力科技(開曼)股份有限公司114年度年報
+    url: https://www.arterytek.com/download/AnnualReport/2025AnnualReport_tw.pdf#page=65
   tw.6907#e10:
-    locator: 印刷頁81、PDF第86頁，關係企業圖及持股表；重慶雅特力正式名稱見圖及附註
-    published_date: '2026-04-02'
+    locator: 第1頁，第三季營運與應用別說明
+    published_date: '2026-10-23'
     publisher: 雅特力科技(開曼)股份有限公司
     quote_check: found
-    title: 2025年度年報
-    url: https://www.arterychip.com/download/AnnualReport/2025AnnualReport_tw.pdf
+    title: 雅特力科技2026年第三季財務報告
+    url: https://www.arterychip.com/download/AnnualReport/InvestorConference/2026Q3_FinancialResults_PRNews_CH.pdf#page=1
   tw.6907#e11:
-    locator: 第3頁，2025年2月18日決議第六案；確認台灣子公司全名
-    published_date: null
-    publisher: 雅特力科技
-    quote_check: found
-    title: 審計委員會組織與運作
-    url: https://arterychip.com/download/AnnualReport/AuditCommittee/2.AuditCommittee_Operation_20250623.pdf
-  tw.6907#e2:
-    locator: 印刷頁57、PDF第62頁，業務內容及營業比重表；依序為2024年金額、占比及2025年金額、占比
+    locator: 第64頁，主要供應商及進貨占比表，2025年度欄
     published_date: '2026-04-02'
     publisher: 雅特力科技(開曼)股份有限公司
     quote_check: found
-    title: 2025年度年報
-    url: https://www.arterychip.com/download/AnnualReport/2025AnnualReport_tw.pdf
-  tw.6907#e3:
-    locator: 第10頁，季度營收分析－應用佔比；外圈為2026年第二季，依圖例對應AIoT、智慧運輸、智慧家居、智慧工業、智慧商業及其他
-    published_date: '2026-09-10'
-    publisher: 雅特力科技(開曼)股份有限公司
-    quote_check: found
-    title: 2026年第二季財務及營運報告
-    url: https://www.arterychip.com/download/AnnualReport/InvestorConference/2026Q2_FinancialResult_BusinessUpdate_CH_01.pdf
-  tw.6907#e4:
-    locator: 主要特性，效能／性能
-    published_date: null
-    publisher: 雅特力科技
-    quote_check: found
-    title: AT32F435系列
-    url: https://www.arterychip.com/tw/product/AT32F435.jsp
-  tw.6907#e5:
-    locator: 產品介紹首段
-    published_date: null
-    publisher: 雅特力科技
-    quote_check: found
-    title: AT32M416系列
-    url: https://www.arterychip.com/tw/product/AT32M416.jsp
-  tw.6907#e6:
-    locator: 產品介紹第二段
-    published_date: null
-    publisher: 雅特力科技
-    quote_check: found
-    title: AT32A423系列
-    url: https://www.arterychip.com/tw/product/AT32A423.jsp
-  tw.6907#e7:
-    locator: AT32M416與AT32F456機器人應用段落
-    published_date: '2025-11-07'
-    publisher: 雅特力科技
-    quote_check: found
-    title: 喜訊！雅特力科技榮獲“2025年度優秀電機控制技術產品獎”
-    url: https://www.arterychip.com/tw/news/251107_cht.jsp
-  tw.6907#e8:
-    locator: 第20頁，MCU在無人機中的應用，FMU飛行控制器欄
-    published_date: '2025-12-30'
-    publisher: 雅特力科技(開曼)股份有限公司
-    quote_check: found
-    title: 上櫃前業績發表會簡報
-    url: https://www.arterychip.com/download/AnnualReport/InvestorConference/20251230_IPO_PPT.pdf
-  tw.6907#e9:
-    locator: 印刷頁81、PDF第86頁，公司與關係企業間相互持股表；兩列均列示子公司及100%持股
+    title: 雅特力科技(開曼)股份有限公司114年度年報
+    url: https://www.arterytek.com/download/AnnualReport/2025AnnualReport_tw.pdf#page=69
+  tw.6907#e12:
+    locator: 第64頁，主要供應商增減變動原因說明
     published_date: '2026-04-02'
     publisher: 雅特力科技(開曼)股份有限公司
     quote_check: found
-    title: 2025年度年報
-    url: https://www.arterychip.com/download/AnnualReport/2025AnnualReport_tw.pdf
+    title: 雅特力科技(開曼)股份有限公司114年度年報
+    url: https://www.arterytek.com/download/AnnualReport/2025AnnualReport_tw.pdf#page=69
+  tw.6907#e13:
+    locator: 進貨集中於母公司智原科技及關係人聯電之說明
+    published_date: '2026-01-20'
+    publisher: 雅特力科技(開曼)股份有限公司
+    quote_check: found
+    title: 雅特力科技(開曼)股份有限公司公開說明書
+    url: https://www.honsec.com.tw/uploads/underWriting/2203_4.pdf#page=17
+  tw.6907#e14:
+    locator: 關係人交易，進貨，2025年前三季
+    published_date: '2026-01-20'
+    publisher: 雅特力科技(開曼)股份有限公司
+    quote_check: found
+    title: 雅特力公開說明書所附2025年第三季合併財務報告
+    url: https://www.honsec.com.tw/uploads/underWriting/2203_4.pdf#page=326
+  tw.6907#e15:
+    locator: 第68頁，重要契約
+    published_date: '2026-04-02'
+    publisher: 雅特力科技(開曼)股份有限公司
+    quote_check: found
+    title: 雅特力科技(開曼)股份有限公司114年度年報
+    url: https://www.arterytek.com/download/AnnualReport/2025AnnualReport_tw.pdf#page=73
+  tw.6907#e16:
+    locator: 第68頁，重要契約
+    published_date: '2026-04-02'
+    publisher: 雅特力科技(開曼)股份有限公司
+    quote_check: found
+    title: 雅特力科技(開曼)股份有限公司114年度年報
+    url: https://www.arterytek.com/download/AnnualReport/2025AnnualReport_tw.pdf#page=73
+  tw.6907#e17:
+    locator: 第68頁，重要契約
+    published_date: '2026-04-02'
+    publisher: 雅特力科技(開曼)股份有限公司
+    quote_check: found
+    title: 雅特力科技(開曼)股份有限公司114年度年報
+    url: https://www.arterytek.com/download/AnnualReport/2025AnnualReport_tw.pdf#page=73
+  tw.6907#e18:
+    locator: 第68頁，重要契約
+    published_date: '2026-04-02'
+    publisher: 雅特力科技(開曼)股份有限公司
+    quote_check: found
+    title: 雅特力科技(開曼)股份有限公司114年度年報
+    url: https://www.arterytek.com/download/AnnualReport/2025AnnualReport_tw.pdf#page=73
+  tw.6907#e19:
+    locator: 關係人交易，營業收入，2025年前三季
+    published_date: '2026-01-20'
+    publisher: 雅特力科技(開曼)股份有限公司
+    quote_check: found
+    title: 雅特力公開說明書所附2025年第三季合併財務報告
+    url: https://www.honsec.com.tw/uploads/underWriting/2203_4.pdf#page=326
+  tw.6907#e20:
+    locator: 2023年度營業報告，終端產品案例
+    published_date: null
+    publisher: 雅特力科技(開曼)股份有限公司
+    quote_check: not_found
+    title: 雅特力科技2024年股東常會議事錄
+    url: https://arterychip.com/download/AnnualReport/20240419_MeetingMinutes_cht.pdf#page=1
+  tw.6907#e21:
+    locator: 2023年沿革
+    published_date: null
+    publisher: 雅特力科技(開曼)股份有限公司
+    quote_check: found
+    title: Artery Technology Milestones
+    url: https://arterytek.com/en/about/Milestones.jsp
+  tw.6907#e22:
+    locator: 第60頁，產品之競爭情形，國際大廠
+    published_date: '2026-04-02'
+    publisher: 雅特力科技(開曼)股份有限公司
+    quote_check: found
+    title: 雅特力科技(開曼)股份有限公司114年度年報
+    url: https://www.arterytek.com/download/AnnualReport/2025AnnualReport_tw.pdf#page=65
+  tw.6907#e23:
+    locator: 第60頁，產品之競爭情形，中國與臺灣之新興本土企業
+    published_date: '2026-04-02'
+    publisher: 雅特力科技(開曼)股份有限公司
+    quote_check: found
+    title: 雅特力科技(開曼)股份有限公司114年度年報
+    url: https://www.arterytek.com/download/AnnualReport/2025AnnualReport_tw.pdf#page=65
+  tw.6907#e24:
+    locator: 第60頁，產品之競爭情形，中國與臺灣之新興本土企業
+    published_date: '2026-04-02'
+    publisher: 雅特力科技(開曼)股份有限公司
+    quote_check: found
+    title: 雅特力科技(開曼)股份有限公司114年度年報
+    url: https://www.arterytek.com/download/AnnualReport/2025AnnualReport_tw.pdf#page=65
+  tw.6907#e25:
+    locator: 開頭活動說明
+    published_date: '2026-05-08'
+    publisher: 雅特力科技(開曼)股份有限公司
+    quote_check: found
+    title: 2026 雅特力台北技術培訓登場
+    url: https://www.arterytek.com/tw/news/260508_cht.jsp
+  tw.6907#e26:
+    locator: 新聞稿首段
+    published_date: '2025-11-06'
+    publisher: 雅特力科技(開曼)股份有限公司
+    quote_check: found
+    title: ARTERY Strengthens Global Developer Ecosystem with 2025 AT32 MCU Training in Seoul
+    url: https://arterychip.com/en/news/251106_eng.jsp
+  tw.6907#e27:
+    locator: SEGGER大中華區總經理引述
+    published_date: '2024-02-20'
+    publisher: 雅特力科技(開曼)股份有限公司
+    quote_check: found
+    title: ARTERY AT32 MCU Works with SEGGER to Promote Development Efficiency
+    url: https://www.arterychip.com/en/news/240220_eng.jsp
+  tw.6907#e28:
+    locator: 第1頁，實體人工智慧生態系段
+    published_date: '2026-10-23'
+    publisher: 雅特力科技(開曼)股份有限公司
+    quote_check: found
+    title: 雅特力科技2026年第三季財務報告
+    url: https://www.arterychip.com/download/AnnualReport/InvestorConference/2026Q3_FinancialResults_PRNews_CH.pdf#page=1
+  tw.6907#e29:
+    locator: 新聞稿首段
+    published_date: '2026-11-17'
+    publisher: 雅特力科技(開曼)股份有限公司
+    quote_check: found
+    title: 雅特力科技攜手雲科大深化產學合作，推動 Edge AI 技術創新與人才培育
+    url: https://www.arterychip.com/tw/news/261117_cht.jsp
+  tw.6907#e30:
+    locator: 第1頁，三大成長策略
+    published_date: '2025-12-29'
+    publisher: 雅特力科技(開曼)股份有限公司
+    quote_check: found
+    title: 雅特力-KY上櫃前業績發表會新聞稿
+    url: https://arterytek.com/download/AnnualReport/InvestorConference/20251229_IPO_News.pdf#page=1
+  tw.6907#e31:
+    locator: 向母公司智原科技採購之緣由及合理性
+    published_date: '2026-01-20'
+    publisher: 雅特力科技(開曼)股份有限公司
+    quote_check: not_found
+    title: 雅特力科技(開曼)股份有限公司公開說明書
+    url: https://www.honsec.com.tw/uploads/underWriting/2203_4.pdf#page=17
+  tw.6907#e32:
+    locator: 第75頁，轉投資事業相關資訊，註2
+    published_date: '2026-10-28'
+    publisher: 智原科技股份有限公司
+    quote_check: found
+    title: 智原科技股份有限公司及子公司115年第三季合併財務報告
+    url: https://cdn.financialreports.eu/financialreports/media/filings/52268/2026/RNS/52268_rns_2026-10-28_d227e8f2-e233-43a7-886e-31a40a0e83ce.pdf#page=75
+  tw.6907#e33:
+    locator: 第13頁，合併個體說明，註3
+    published_date: '2026-10-28'
+    publisher: 智原科技股份有限公司
+    quote_check: found
+    title: 智原科技股份有限公司及子公司115年第三季合併財務報告
+    url: https://cdn.financialreports.eu/financialreports/media/filings/52268/2026/RNS/52268_rns_2026-10-28_d227e8f2-e233-43a7-886e-31a40a0e83ce.pdf#page=13
+  tw.6907#e34:
+    locator: 第79頁，關係企業組織圖、基本資料及持股表
+    published_date: '2026-04-02'
+    publisher: 雅特力科技(開曼)股份有限公司
+    quote_check: found
+    title: 雅特力科技(開曼)股份有限公司114年度年報
+    url: https://www.arterytek.com/download/AnnualReport/2025AnnualReport_tw.pdf#page=84
+  tw.6907#e35:
+    locator: 第75頁，轉投資事業相關資訊，註2
+    published_date: '2026-10-28'
+    publisher: 智原科技股份有限公司
+    quote_check: found
+    title: 智原科技股份有限公司及子公司115年第三季合併財務報告
+    url: https://cdn.financialreports.eu/financialreports/media/filings/52268/2026/RNS/52268_rns_2026-10-28_d227e8f2-e233-43a7-886e-31a40a0e83ce.pdf#page=75
+  tw.6907#e36:
+    locator: 第77頁，大陸投資資訊，註6
+    published_date: '2026-10-28'
+    publisher: 智原科技股份有限公司
+    quote_check: found
+    title: 智原科技股份有限公司及子公司115年第三季合併財務報告
+    url: https://cdn.financialreports.eu/financialreports/media/filings/52268/2026/RNS/52268_rns_2026-10-28_d227e8f2-e233-43a7-886e-31a40a0e83ce.pdf#page=77
+  tw.6907#e37:
+    locator: 轉投資架構與臺灣子公司增資註解
+    published_date: '2026-01-20'
+    publisher: 雅特力科技(開曼)股份有限公司
+    quote_check: found
+    title: 雅特力科技(開曼)股份有限公司公開說明書
+    url: https://www.honsec.com.tw/uploads/underWriting/2203_4.pdf#page=132
+  tw.6907#e38:
+    locator: 承銷商評估報告，申請年度投資案
+    published_date: '2026-01-20'
+    publisher: 雅特力科技(開曼)股份有限公司
+    quote_check: found
+    title: 雅特力科技(開曼)股份有限公司公開說明書
+    url: https://www.honsec.com.tw/uploads/underWriting/2203_4.pdf#page=671
+  tw.6907#e39:
+    locator: 刊載重大訊息第3至6項
+    published_date: '2026-02-10'
+    publisher: MoneyDJ理財網
+    quote_check: found
+    title: 雅特力-KY董事會決議參與雅特力科技現增案，上限1.25億元
+    url: https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=a09b32a2-2e9e-4419-b42d-f070f0acae80
+  tw.6907#e40:
+    locator: 第74頁，轉投資事業相關資訊，雅特力科技股份有限公司列
+    published_date: '2026-10-28'
+    publisher: 智原科技股份有限公司
+    quote_check: found
+    title: 智原科技股份有限公司及子公司115年第三季合併財務報告
+    url: https://cdn.financialreports.eu/financialreports/media/filings/52268/2026/RNS/52268_rns_2026-10-28_d227e8f2-e233-43a7-886e-31a40a0e83ce.pdf#page=74
+  tw.6907#e41:
+    locator: 統一編號55945039，實收資本額
+    published_date: null
+    publisher: 經濟部中小及新創企業署
+    quote_check: found
+    title: FINDIT臺灣新創資訊平台，雅特力科技股份有限公司基本資料
+    url: https://findit.sme.gov.tw/tw/Startup/T0I4Y20rQVZLOVh5dklaeEc3WVRGQT09/Basic

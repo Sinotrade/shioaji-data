@@ -17,42 +17,193 @@ industry:
   l3: comp.connector
   l3_name: 連接器與線材
   l3_name_en: Connectors & Cables
+chain: chain.server
+chain_stage:
+  agreement: both
+  also: []
+  reason: 主要營收來自連接器與線纜組件，供應伺服器電源及備援電力模組用板端連接器。
+  stage: components
+  stage_name: 板卡、電源、散熱、機構件
+  tier: midstream
 primary_chain_position: midstream
-summary_short: 以連接器、軟性排線與線纜組件製造銷售為核心。
-summary_long: 瀚荃以連接器、FFC軟性排線與線纜組件製造銷售為核心，線纜組件供電子設備傳輸訊號或電源。2024年度連接器占營收67.75%，線纜組件占27.92%，電子配件占3.22%。連接器產品包含連接液晶顯示器與驅動電路的FPC系列，亦推出CPFx儲能與電動車連接器。集團官網另列藍牙、Wi-Fi與NFC無線模組。子公司瀚雲科技提供物聯網及軟硬體系統整合服務；瀚荃另於2024年增設越南子公司。
+summary_short: 以CviLux品牌製造及銷售連接器、軟性排線和線纜組件。
+summary_long: 瀚荃以CviLux品牌研發、製造及銷售連接器與線纜組件，產品包括CF系列FPC／FFC連接器、軟性扁平排線及客製線組。2024年連接器與線纜組件分別占合併營收67.75%和27.92%。按應用別，2026年上半年伺服器與網通合計占46%，其中AI電源占整體營收24%。瀚荃供應伺服器電源模組與備援電力模組使用的板端連接器，另有電動車高功率連接器及人形機器人靈巧手用排線。2026年3月，瀚荃完成公開收購全宇昕科技15%股權。同年1月，集團子公司廣東瀚揚投資有限公司簽訂東莞廠房新建工程合約。
 segments:
 - evidence_ids:
-  - e2
-  id: seg_connector
+  - e_mix24
+  id: connectors
   name: 連接器
-  period: 2024年度
+  period: '2024'
   revenue_share_pct: 67.75
 - evidence_ids:
-  - e2
-  id: seg_cable
+  - e_mix24
+  id: cable
   name: 線纜組件
-  period: 2024年度
+  period: '2024'
   revenue_share_pct: 27.92
 - evidence_ids:
-  - e2
-  id: seg_accessories
-  name: 電子配件
-  period: 2024年度
-  revenue_share_pct: 3.22
+  - e_wireless
+  id: wireless
+  name: 無線模組
+  period: null
+  revenue_share_pct: null
+- evidence_ids:
+  - e_mix26
+  id: server_network
+  name: 伺服器與網通應用
+  period: 2026H1
+  revenue_share_pct: 46
+- evidence_ids:
+  - e_mix26_other
+  id: notebook
+  name: 筆電應用
+  period: 2026H1
+  revenue_share_pct: 19
+- evidence_ids:
+  - e_mix26_other
+  id: industrial
+  name: 工業電子應用
+  period: 2026H1
+  revenue_share_pct: 18
+- evidence_ids:
+  - e_mix26_other
+  id: automotive
+  name: 車用電子應用
+  period: 2026H1
+  revenue_share_pct: 4
+- evidence_ids:
+  - e_mix26_other
+  id: other_apps
+  name: 其他應用
+  period: 2026H1
+  revenue_share_pct: 13
 main_theme: theme.ev
 themes:
 - also: []
   stage: parts
   theme: theme.ev
   tier: midstream
+- also: []
+  stage: components
+  theme: theme.robotics
+  tier: upstream
+- also: []
+  stage: components
+  theme: theme.ai_server
+  tier: midstream
+- also: []
+  stage: components
+  theme: theme.nvidia
+  tier: midstream
 relations:
-  subsidiaries:
-  - as_of: '2024-12-31'
+  competitors:
+  - as_of: '2017-12-31'
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 物聯網及軟硬體系統整合子公司
+    detail: 傳統連接器市場
     details:
-    - 物聯網及軟硬體系統整合子公司
+    - 傳統連接器市場
+    edge: e078b4812c681
+    evidence_level: primary
+    id: tw.2392
+    name: 正崴
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2017-12-31'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 傳統連接器市場
+    details:
+    - 傳統連接器市場
+    edge: e342a34d2e146
+    evidence_level: primary
+    id: tw.3605
+    name: 宏致
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  customers:
+  - as_of: '2026-01-19'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 越南廠連接器供貨
+    details:
+    - 越南廠連接器供貨
+    edge: eb22411a2a33e
+    evidence_level: primary
+    id: tw.2301
+    name: 光寶科
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-01-19'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 連接器供貨
+    details:
+    - 連接器供貨
+    edge: e6f8451c41080
+    evidence_level: media
+    id: tw.2308
+    name: 台達電
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2023-04-07'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 連接器業務客戶
+    details:
+    - 連接器業務客戶
+    edge: e0efe23d031d0
+    evidence_level: media
+    id: tw.2317
+    name: 鴻海
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2023-04-07'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 連接器業務客戶
+    details:
+    - 連接器業務客戶
+    edge: efb57884f21ab
+    evidence_level: media
+    id: tw.2324
+    name: 仁寶
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  partners:
+  - as_of: 2026-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 北美電子零組件經銷
+    details:
+    - 北美電子零組件經銷
+    edge: ef744764cb494
+    evidence_level: primary
+    id: org.digikey
+    name: DigiKey
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  subsidiaries:
+  - as_of: '2025-12-31'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 物聯網與軟硬體系統整合子公司
+    details:
+    - 物聯網與軟硬體系統整合子公司
     edge: e24ec9973c7e3
     evidence_level: primary
     id: org.cvicloud
@@ -61,12 +212,96 @@ relations:
     share_basis: null
     share_pct: null
     weight: 1
-  - as_of: '2024-12-31'
+  - as_of: '2025-12-31'
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 越南子公司
+    detail: 重慶連接器與線纜製造子公司
     details:
-    - 越南子公司
+    - 重慶連接器與線纜製造子公司
+    edge: e7a1d66d0cb07
+    evidence_level: primary
+    id: org.cvilux-chongqing
+    name: 瀚荃電子科技(重慶)有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2025-12-31'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 東莞連接器與線纜製造子公司
+    details:
+    - 東莞連接器與線纜製造子公司
+    edge: e438cb8dc973f
+    evidence_level: primary
+    id: org.cvilux-dongguan
+    name: 瀚荃電子(東莞)有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2025-12-31'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 韓國連接器與線纜銷售子公司
+    details:
+    - 韓國連接器與線纜銷售子公司
+    edge: e8f21a607af21
+    evidence_level: primary
+    id: org.cvilux-korea
+    name: Cvilux Korea Corp.
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2025-12-31'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 寮國線纜組件製造子公司
+    details:
+    - 寮國線纜組件製造子公司
+    edge: e591ac57162e4
+    evidence_level: primary
+    id: org.cvilux-lao
+    name: Cvilux Lao Co., Ltd
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2025-12-31'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 蘇州連接器與線纜製造子公司
+    details:
+    - 蘇州連接器與線纜製造子公司
+    edge: ee6f97acde4eb
+    evidence_level: primary
+    id: org.cvilux-suzhou
+    name: 瀚荃電子科技(蘇州)有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2025-12-31'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 美國連接器與線纜銷售子公司
+    details:
+    - 美國連接器與線纜銷售子公司
+    edge: e7650fea987b4
+    evidence_level: primary
+    id: org.cvilux-usa
+    name: Cvilux USA Corporation
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2025-12-31'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 越南連接器製造子公司
+    details:
+    - 越南連接器製造子公司
     edge: ed0aa8df55dac
     evidence_level: primary
     id: org.cvilux-vietnam
@@ -75,67 +310,954 @@ relations:
     share_basis: null
     share_pct: null
     weight: 1
+  - as_of: '2025-12-31'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 東莞連接器與電子配件子公司
+    details:
+    - 東莞連接器與電子配件子公司
+    edge: e8e3ce4b0c961
+    evidence_level: primary
+    id: org.dongguan-qunhan
+    name: 東莞群翰電子有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2025-12-31'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 東莞廠房投資子公司
+    details:
+    - 東莞廠房投資子公司
+    edge: e2902b273531a
+    evidence_level: primary
+    id: org.guangdong-hanyang-investment
+    name: 廣東瀚揚投資有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  suppliers:
+  - as_of: '2025-12-31'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 集團內部進貨
+    details:
+    - 集團內部進貨
+    edge: ef31659c51c44
+    evidence_level: primary
+    id: org.cvilux-dongguan
+    name: 瀚荃電子(東莞)有限公司
+    ranking_basis: disclosed
+    share_basis: purchases
+    share_pct: 37
+    weight: 1
+  - as_of: '2025-12-31'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 集團內部進貨
+    details:
+    - 集團內部進貨
+    edge: e958f3d60fa2f
+    evidence_level: primary
+    id: org.cvilux-suzhou
+    name: 瀚荃電子科技(蘇州)有限公司
+    ranking_basis: disclosed
+    share_basis: purchases
+    share_pct: 22
+    weight: 1
+  - as_of: '2025-12-31'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 集團內部進貨
+    details:
+    - 集團內部進貨
+    edge: e657b569971c7
+    evidence_level: primary
+    id: org.cvilux-chongqing
+    name: 瀚荃電子科技(重慶)有限公司
+    ranking_basis: disclosed
+    share_basis: purchases
+    share_pct: 15
+    weight: 1
+  - as_of: '2025-12-31'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 集團內部進貨
+    details:
+    - 集團內部進貨
+    edge: eac4bb6beffb2
+    evidence_level: primary
+    id: org.dongguan-qunhan
+    name: 東莞群翰電子有限公司
+    ranking_basis: disclosed
+    share_basis: purchases
+    share_pct: 12
+    weight: 1
+  - as_of: '2025-12-31'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 集團內部進貨
+    details:
+    - 集團內部進貨
+    edge: ecfe48ceb329c
+    evidence_level: primary
+    id: org.cvilux-lao
+    name: Cvilux Lao Co., Ltd
+    ranking_basis: disclosed
+    share_basis: purchases
+    share_pct: 6
+    weight: 1
+  - as_of: '2024-12-31'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 電鍍加工
+    details:
+    - 電鍍加工
+    edge: e970a716957b6
+    evidence_level: primary
+    id: org.senores
+    name: 盛暘企業有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2024-12-31'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 端子
+    details:
+    - 端子
+    edge: e036d01f0fb19
+    evidence_level: primary
+    id: org.shuo-ting
+    name: 碩頂精密工業股份有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2024-12-31'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 電鍍加工
+    details:
+    - 電鍍加工
+    edge: e91d1a35b8390
+    evidence_level: primary
+    id: org.udan-precision
+    name: 祐電精密有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2024-12-31'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 端子
+    details:
+    - 端子
+    edge: e6654814c2a72
+    evidence_level: primary
+    id: org.wu-ching-precision
+    name: 伍慶精密工業股份有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2024-12-31'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 端子
+    details:
+    - 端子
+    edge: e461eec8bc0ed
+    evidence_level: primary
+    id: org.台善利
+    name: 台善利
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2024-12-31'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 電鍍加工
+    details:
+    - 電鍍加工
+    edge: ecf93e2bc9b3e
+    evidence_level: primary
+    id: org.台鵬
+    name: 台鵬
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2024-12-31'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 包材
+    details:
+    - 包材
+    edge: efd9da7b3c17a
+    evidence_level: primary
+    id: org.吉順包裝
+    name: 吉順包裝
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2024-12-31'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 包材
+    details:
+    - 包材
+    edge: e9885a4b2ebc0
+    evidence_level: primary
+    id: org.安天德
+    name: 安天德
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2024-12-31'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 端子
+    details:
+    - 端子
+    edge: ef586d68583de
+    evidence_level: primary
+    id: org.百仕威
+    name: 百仕威
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2024-12-31'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 端子
+    details:
+    - 端子
+    edge: e7c6af2eee7e3
+    evidence_level: primary
+    id: org.端豐
+    name: 端豐
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2024-12-31'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 端子
+    details:
+    - 端子
+    edge: e5d838f8964e5
+    evidence_level: primary
+    id: org.翔興
+    name: 翔興
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2024-12-31'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 包材
+    details:
+    - 包材
+    edge: ecacb38f5117b
+    evidence_level: primary
+    id: org.菘新
+    name: 菘新
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2024-12-31'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 端子
+    details:
+    - 端子
+    edge: e08d705685021
+    evidence_level: primary
+    id: org.謙豐
+    name: 謙豐
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2024-12-31'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 包材
+    details:
+    - 包材
+    edge: ed287129ffbc0
+    evidence_level: primary
+    id: org.金森
+    name: 金森
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2024-12-31'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 包材
+    details:
+    - 包材
+    edge: e333deb18d064
+    evidence_level: primary
+    id: org.鑫聯
+    name: 鑫聯
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  transactions:
+  - amount: 新台幣539,864千元
+    as_of: '2026-03-31'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 瀚荃公開收購全宇昕普通股15%
+    details:
+    - 瀚荃公開收購全宇昕普通股15%
+    - 公開收購15%普通股股權
+    edge: e45f986c2e111
+    event_date: '2026-02-02'
+    events:
+    - amount: 新台幣539,864千元
+      detail: 瀚荃公開收購全宇昕普通股15%
+      event_date: '2026-02-02'
+    - amount: 新台幣539,864千元
+      detail: 公開收購15%普通股股權
+      event_date: '2026-01-30'
+    evidence_level: primary
+    id: tw.6651
+    name: 全宇昕
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 2
+  - amount: 新台幣19,239千元
+    as_of: 2024-04
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 參與韓國子公司現金增資
+    details:
+    - 參與韓國子公司現金增資
+    edge: eb196a7d02fb4
+    event_date: null
+    events:
+    - amount: 新台幣19,239千元
+      detail: 參與韓國子公司現金增資
+      event_date: null
+    evidence_level: primary
+    id: org.cvilux-korea
+    name: Cvilux Korea Corp.
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: 新台幣144,891千元
+    as_of: 2024-01
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 參與寮國子公司現金增資
+    details:
+    - 參與寮國子公司現金增資
+    edge: e10a7cf59b24d
+    event_date: null
+    events:
+    - amount: 新台幣144,891千元
+      detail: 參與寮國子公司現金增資
+      event_date: null
+    evidence_level: primary
+    id: org.cvilux-lao
+    name: Cvilux Lao Co., Ltd
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: 3,000萬泰銖
+    as_of: '2026-05-13'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 泰國子公司設立計畫
+    details:
+    - 泰國子公司設立計畫
+    edge: e230d2719e689
+    event_date: '2026-05-13'
+    events:
+    - amount: 3,000萬泰銖
+      detail: 泰國子公司設立計畫
+      event_date: '2026-05-13'
+    evidence_level: primary
+    id: org.cvilux-thailand-ltd
+    name: CviLux Thailand Ltd.
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: 新台幣32,595千元
+    as_of: 2024-04
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 設立及注資越南子公司
+    details:
+    - 設立及注資越南子公司
+    edge: e33809413a82a
+    event_date: null
+    events:
+    - amount: 新台幣32,595千元
+      detail: 設立及注資越南子公司
+      event_date: null
+    evidence_level: primary
+    id: org.cvilux-vietnam
+    name: CVILUX VIETNAM COMPANY LIMITED
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: 人民幣1,000千元及人民幣10,000千元
+    as_of: '2025-03-31'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 集團子公司合資設立廣東瀚揚
+    details:
+    - 集團子公司合資設立廣東瀚揚
+    edge: edda322a8c544
+    event_date: '2024-11-07'
+    events:
+    - amount: 人民幣1,000千元及人民幣10,000千元
+      detail: 集團子公司合資設立廣東瀚揚
+      event_date: '2024-11-07'
+    evidence_level: primary
+    id: org.guangdong-hanyang-investment
+    name: 廣東瀚揚投資有限公司
+    ranking_basis: unranked
+    role: party
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: 人民幣77,854,567.56元
+    as_of: '2026-01-27'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 廣東瀚揚東莞廠房自地委建
+    details:
+    - 廣東瀚揚東莞廠房自地委建
+    edge: ebeb759244001
+    event_date: '2026-01-27'
+    events:
+    - amount: 人民幣77,854,567.56元
+      detail: 廣東瀚揚東莞廠房自地委建
+      event_date: '2026-01-27'
+    evidence_level: primary
+    id: org.guangdong-yuanyu-construction
+    name: 廣東元禹建設有限公司
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: null
+    as_of: '2025-10-25'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 處分轉投資股權
+    details:
+    - 處分轉投資股權
+    edge: e58057127aca9
+    event_date: '2025-05-08'
+    events:
+    - amount: null
+      detail: 處分轉投資股權
+      event_date: '2025-05-08'
+    evidence_level: primary
+    id: org.shenzhen-ruikang-cvicloud
+    name: 深圳瑞康瀚雲科技有限公司
+    ranking_basis: unranked
+    role: seller
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: 新台幣9千元
+    as_of: '2025-09-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 集團增持關聯企業
+    details:
+    - 集團增持關聯企業
+    edge: e518550393560
+    event_date: null
+    events:
+    - amount: 新台幣9千元
+      detail: 集團增持關聯企業
+      event_date: null
+    evidence_level: primary
+    id: org.yuanhan-sensor
+    name: 元瀚傳感技術(東莞)有限公司
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: 695,061,120越南盾
+    as_of: '2025-03-13'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 越南子公司取得員工宿舍使用權資產
+    details:
+    - 越南子公司取得員工宿舍使用權資產
+    edge: e4395c95e7fe2
+    event_date: '2025-03-13'
+    events:
+    - amount: 695,061,120越南盾
+      detail: 越南子公司取得員工宿舍使用權資產
+      event_date: '2025-03-13'
+    evidence_level: primary
+    id: org.楊奕康
+    name: 楊奕康
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+unresolved_mentions:
+- 公司未具名的全球電子製造服務商客戶
+- 經電源供應器廠出貨的ASIC伺服器終端客戶，公開說明未指明採購法人
+- 與瀚荃合作開發機器人用超薄排線的中國大陸機器人廠
+- 2023年專訪列名三星與聯想，採購法人未具體揭露
+- 深圳瑞康瀚雲股權轉讓的受讓方
 website: www.cvilux-group.com
 tax_id: '23632274'
 incorporated: '1990-03-16'
 listed: '2009-09-29'
-as_of: '2026-10-18'
+as_of: '2026-12-03'
 confidence: ai_cross_checked
 has_research: true
 evidence:
-  tw.8103#e2:
-    locator: 第89頁，營業比重；依序為112年度與113年度金額及占比
-    published_date: '2025-04-30'
+  tw.8103#e_2024_indiv:
+    locator: 附註六（六），採用權益法之投資，第1至3項
+    published_date: '2025-03-13'
     publisher: 瀚荃股份有限公司
-    quote_check: unreachable
-    title: 瀚荃113年度年報
-    url: https://www.cvilux-group.com/uploads/files/%E7%80%9A%E8%8D%83113%E5%B9%B4%E5%B9%B4%E5%A0%B1(%E4%B8%8A%E5%82%B3%E6%AA%94)(1).pdf
-  tw.8103#e3:
-    locator: Q11，線纜組件
+    quote_check: found
+    title: 瀚荃股份有限公司113年度及112年度個體財務報告
+    url: https://www.cvilux-group.com/uploads/files/2024Q4_%E7%80%9A%E8%8D%83_%E5%80%8B%E9%AB%94%E8%B2%A1%E5%A0%B1-%E9%9B%BB%E5%AD%90%E6%9B%B8.pdf#page=27
+  tw.8103#e_ai:
+    locator: 新聞內文
+    published_date: '2026-05-19'
+    publisher: CviLux Corporation
+    quote_check: found
+    title: 'Connectivity Technology: A Key Driver Behind the AI Revolution'
+    url: https://www.cvilux.com/news/576
+  tw.8103#e_build_amount:
+    locator: 公告第6項，契約總金額
+    published_date: '2026-01-27'
+    publisher: 公開資訊觀測站重大訊息，MoneyDJ刊載
+    quote_check: found
+    title: 瀚荃代廣東瀚揚公告自地委建興建廠房
+    url: https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=f122fc1a-b568-4338-9dda-513a12dff214
+  tw.8103#e_build_sign:
+    locator: 第58頁，重大之期後事項第2項
+    published_date: '2026-03-12'
+    publisher: 瀚荃股份有限公司
+    quote_check: found
+    title: 瀚荃股份有限公司及子公司114年度及113年度合併財務報告
+    url: https://www.cvilux-group.com/uploads/files/%E7%80%9A%E8%8D%83_114Q4_%E5%90%88%E4%BD%B5_%E5%AE%8C%E7%A8%BF%E8%B2%A1%E5%A0%B1-%E9%9B%BB%E5%AD%90%E6%9B%B8.pdf
+  tw.8103#e_build_terms:
+    locator: 公告第3、5、6及22項
+    published_date: '2026-01-27'
+    publisher: 公開資訊觀測站重大訊息，MoneyDJ刊載
+    quote_check: found
+    title: 瀚荃代廣東瀚揚公告自地委建興建廠房
+    url: https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=f122fc1a-b568-4338-9dda-513a12dff214
+  tw.8103#e_cable:
+    locator: 公司產品介紹，第3項
     published_date: null
     publisher: 瀚荃股份有限公司
     quote_check: found
-    title: 投資人專區Q&A
-    url: https://www.cvilux-group.com/zh-cht/investors/question
-  tw.8103#e4:
-    locator: 產品介紹首段
-    published_date: '2022-12-27'
+    title: 基本資料
+    url: https://www.cvilux-group.com/zh-cht/investors/data
+  tw.8103#e_cf:
+    locator: 產品公告標題
+    published_date: '2024-12-19'
+    publisher: CviLux Corporation
+    quote_check: found
+    title: FPC/FFC Connector - CF Series
+    url: https://www.cvilux.com/news/410
+  tw.8103#e_cf42:
+    locator: 第1張，圖面標題及發行章
+    published_date: '2026-08-07'
+    publisher: CviLux Corporation
+    quote_check: not_found
+    title: CF4201SG 產品圖面
+    url: https://www.cvilux.com/uploads/drawings/101/210/CF4201S.pdf#page=1
+  tw.8103#e_chongqing_sub:
+    locator: 第12頁，列入合併財務報告之子公司，HICON及瀚荃蘇州列
+    published_date: '2026-03-12'
     publisher: 瀚荃股份有限公司
     quote_check: found
-    title: 〖Product Info〗FPC Connector - CF Series
-    url: https://www.cvilux.com/news/152
-  tw.8103#e5:
-    locator: 公司簡介首段
+    title: 瀚荃股份有限公司及子公司114年度及113年度合併財務報告
+    url: https://www.cvilux-group.com/uploads/files/%E7%80%9A%E8%8D%83_114Q4_%E5%90%88%E4%BD%B5_%E5%AE%8C%E7%A8%BF%E8%B2%A1%E5%A0%B1-%E9%9B%BB%E5%AD%90%E6%9B%B8.pdf
+  tw.8103#e_cloud_sub:
+    locator: 第12頁，列入合併財務報告之子公司，瀚雲科技列
+    published_date: '2026-03-12'
+    publisher: 瀚荃股份有限公司
+    quote_check: found
+    title: 瀚荃股份有限公司及子公司114年度及113年度合併財務報告
+    url: https://www.cvilux-group.com/uploads/files/%E7%80%9A%E8%8D%83_114Q4_%E5%90%88%E4%BD%B5_%E5%AE%8C%E7%A8%BF%E8%B2%A1%E5%A0%B1-%E9%9B%BB%E5%AD%90%E6%9B%B8.pdf
+  tw.8103#e_core:
+    locator: 集團簡介首段
     published_date: null
     publisher: 瀚荃股份有限公司
     quote_check: found
-    title: About Us
-    url: https://www.cvilux.com/about-us/introduction
-  tw.8103#e6:
-    locator: Product introductions，第4項
+    title: 集團簡介
+    url: https://www.cvilux-group.com/zh-cht/about/introduction
+  tw.8103#e_customers23:
+    locator: 智能管控　業界獲利哥
+    published_date: '2023-04-07'
+    publisher: 鏡週刊
+    quote_check: found
+    title: 瀚荃集團董事長楊超群專訪
+    url: https://www.mirrormedia.mg/story/20230406bus001
+  tw.8103#e_delta_liteon:
+    locator: 內文末段，泰國及越南產能
+    published_date: '2026-01-19'
+    publisher: 經濟日報
+    quote_check: found
+    title: 瀚荃獲兩大 ASIC 訂單
+    url: https://money.udn.com/money/story/5612/9275226?from=edn_newest_index
+  tw.8103#e_digikey:
+    locator: 公告標題
+    published_date: '2023-08-25'
+    publisher: CviLux Corporation
+    quote_check: found
+    title: DigiKey , our distributor in North America
+    url: https://www.cvilux.com/news/233
+  tw.8103#e_digikey_buy:
+    locator: CviLux供應商品牌頁，公司介紹
+    published_date: null
+    publisher: DigiKey Electronics
+    quote_check: unreachable
+    title: CviLux Distributor
+    url: https://www.digikey.com/en/supplier-centers/cvilux
+  tw.8103#e_dongguan_sub:
+    locator: 第12頁，列入合併財務報告之子公司
+    published_date: '2026-03-12'
+    publisher: 瀚荃股份有限公司
+    quote_check: found
+    title: 瀚荃股份有限公司及子公司114年度及113年度合併財務報告
+    url: https://www.cvilux-group.com/uploads/files/%E7%80%9A%E8%8D%83_114Q4_%E5%90%88%E4%BD%B5_%E5%AE%8C%E7%A8%BF%E8%B2%A1%E5%A0%B1-%E9%9B%BB%E5%AD%90%E6%9B%B8.pdf
+  tw.8103#e_ev:
+    locator: 產品公告內文
+    published_date: '2026-03-11'
+    publisher: CviLux Corporation
+    quote_check: found
+    title: Reliable Connectors Built for Electric Vehicles
+    url: https://www.cvilux.com/news/548
+  tw.8103#e_ffc:
+    locator: 第1頁，Introduction
+    published_date: null
+    publisher: CviLux Corporation
+    quote_check: not_found
+    title: CviLux Flat Flexible Cable
+    url: https://www.cvilux.com/uploads/download/catalog/2025%20B-FFC.pdf#page=1
+  tw.8103#e_gpu:
+    locator: 內文開頭，GPU電源櫃應用
+    published_date: '2026-01-19'
+    publisher: 經濟日報
+    quote_check: found
+    title: 瀚荃獲兩大 ASIC 訂單
+    url: https://money.udn.com/money/story/5612/9275226?from=edn_newest_index
+  tw.8103#e_gpu_company:
+    locator: 引述瀚荃的訂單說明
+    published_date: '2026-01-19'
+    publisher: 經濟日報
+    quote_check: found
+    title: 瀚荃獲兩大 ASIC 訂單
+    url: https://money.udn.com/money/story/5612/9275226?from=edn_newest_index
+  tw.8103#e_hanyang_invest:
+    locator: 第10頁，合併基礎註3
+    published_date: '2025-05-08'
+    publisher: 瀚荃股份有限公司
+    quote_check: found
+    title: 瀚荃股份有限公司及子公司114年第一季合併財務報告
+    url: https://www.cvilux-group.com/uploads/files/2025Q1_%E7%80%9A%E8%8D%83_%E8%B2%A1%E5%A0%B1-%E9%9B%BB%E5%AD%90%E6%9B%B8%281%29.pdf#page=10
+  tw.8103#e_hanyang_jv:
+    locator: 第2頁，113年11月7日議案第2項
     published_date: null
     publisher: 瀚荃股份有限公司
     quote_check: found
-    title: Company Overview
-    url: https://www.cvilux-group.com/en/about/data
-  tw.8103#e7:
-    locator: 產品消息標題
-    published_date: '2026-02-10'
-    publisher: 瀚荃集團
+    title: 瀚荃股份有限公司113年審計委員會運作情形
+    url: https://esg.cvilux-group.com/uploads/files/0c044a5239b562e6988f1922153d6f95.pdf#page=2
+  tw.8103#e_hanyang_sub:
+    locator: 第12頁，列入合併財務報告之子公司，表下註解
+    published_date: '2026-03-12'
+    publisher: 瀚荃股份有限公司
     quote_check: found
-    title: Energy Storage / EV Connector Series - CPFx
-    url: https://shop.cvilux-group.com/news?news_id=152
-  tw.8103#e8:
-    locator: 第149頁，列入合併財務報告之子公司；投資公司本公司，113.12.31欄
-    published_date: '2025-04-30'
+    title: 瀚荃股份有限公司及子公司114年度及113年度合併財務報告
+    url: https://www.cvilux-group.com/uploads/files/%E7%80%9A%E8%8D%83_114Q4_%E5%90%88%E4%BD%B5_%E5%AE%8C%E7%A8%BF%E8%B2%A1%E5%A0%B1-%E9%9B%BB%E5%AD%90%E6%9B%B8.pdf
+  tw.8103#e_lao_invest:
+    locator: 第10頁，合併基礎註1
+    published_date: '2025-05-08'
+    publisher: 瀚荃股份有限公司
+    quote_check: found
+    title: 瀚荃股份有限公司及子公司114年第一季合併財務報告
+    url: https://www.cvilux-group.com/uploads/files/2025Q1_%E7%80%9A%E8%8D%83_%E8%B2%A1%E5%A0%B1-%E9%9B%BB%E5%AD%90%E6%9B%B8%281%29.pdf#page=10
+  tw.8103#e_lao_sub:
+    locator: 第12頁，列入合併財務報告之子公司，本公司及瀚荃蘇州列
+    published_date: '2026-03-12'
+    publisher: 瀚荃股份有限公司
+    quote_check: found
+    title: 瀚荃股份有限公司及子公司114年度及113年度合併財務報告
+    url: https://www.cvilux-group.com/uploads/files/%E7%80%9A%E8%8D%83_114Q4_%E5%90%88%E4%BD%B5_%E5%AE%8C%E7%A8%BF%E8%B2%A1%E5%A0%B1-%E9%9B%BB%E5%AD%90%E6%9B%B8.pdf
+  tw.8103#e_mix24:
+    locator: 第16頁，2.1 公司簡介，主要產品銷售比重
+    published_date: null
+    publisher: 瀚荃股份有限公司
+    quote_check: not_found
+    title: 瀚荃股份有限公司2024永續報告書
+    url: https://esg.cvilux-group.com/uploads/files/40/%E7%80%9A%E8%8D%832024%E6%B0%B8%E7%BA%8C%E5%A0%B1%E5%91%8A%E6%9B%B8-%E4%B8%AD%E6%96%87.pdf#page=17
+  tw.8103#e_mix26:
+    locator: PDF第8頁，2026年1至6月產品組合，伺服器與網通及AI Power列
+    published_date: '2026-09-15'
+    publisher: 瀚荃股份有限公司
+    quote_check: found
+    title: 瀚荃2026年9月15日法人說明會簡報
+    url: https://mopsov.twse.com.tw/nas/STR/810320260915M001.pdf#page=8
+  tw.8103#e_mix26_other:
+    locator: PDF第8頁，25年1至6月、26年1至6月及年增率三欄
+    published_date: '2026-09-15'
+    publisher: 瀚荃股份有限公司
+    quote_check: found
+    title: 瀚荃2026年9月15日法人說明會簡報
+    url: https://mopsov.twse.com.tw/nas/STR/810320260915M001.pdf#page=8
+  tw.8103#e_pack:
+    locator: 第104頁，主要原料之供應狀況，包材列
+    published_date: '2025-05-26'
+    publisher: 瀚荃股份有限公司
+    quote_check: found
+    title: 瀚荃股份有限公司113年度年報
+    url: https://www.cvilux-group.com/uploads/files/%E7%80%9A%E8%8D%83113%E5%B9%B4%E5%B9%B4%E5%A0%B1%28%E4%B8%8A%E5%82%B3%E6%AA%94%29.pdf#page=105
+  tw.8103#e_peer:
+    locator: 第63頁，營運概況，競爭情形
+    published_date: null
     publisher: 瀚荃股份有限公司
     quote_check: unreachable
-    title: 瀚荃113年度年報
-    url: https://www.cvilux-group.com/uploads/files/%E7%80%9A%E8%8D%83113%E5%B9%B4%E5%B9%B4%E5%A0%B1(%E4%B8%8A%E5%82%B3%E6%AA%94)(1).pdf
-  tw.8103#e9:
-    locator: 第149頁，列入合併財務報告之子公司，註2
-    published_date: '2025-04-30'
+    title: 瀚荃股份有限公司106年度年報
+    url: https://www.cvilux-group.com/uploads/files/%E7%80%9A%E8%8D%83106%E5%B9%B4%E5%B9%B4%E5%A0%B1.pdf#page=69
+  tw.8103#e_plating:
+    locator: 第104頁，主要原料之供應狀況，電鍍列
+    published_date: '2025-05-26'
     publisher: 瀚荃股份有限公司
+    quote_check: found
+    title: 瀚荃股份有限公司113年度年報
+    url: https://www.cvilux-group.com/uploads/files/%E7%80%9A%E8%8D%83113%E5%B9%B4%E5%B9%B4%E5%A0%B1%28%E4%B8%8A%E5%82%B3%E6%AA%94%29.pdf#page=105
+  tw.8103#e_psu:
+    locator: 瀚荃如何成功打入AI電源市場
+    published_date: null
+    publisher: 天下雜誌
+    quote_check: found
+    title: 樓下阿婆鐵蛋，樓上是AI奇兵？瀚荃如何從傳統3C成功攻入AI電源產業
+    url: https://www.cw.com.tw/index.php/article/5141124?rec=es
+  tw.8103#e_purchase:
+    locator: 附註十三，與關係人進銷貨表，本公司進貨列及占總進貨比率欄
+    published_date: '2026-03-12'
+    publisher: 瀚荃股份有限公司
+    quote_check: found
+    title: 瀚荃股份有限公司114年度及113年度個體財務報告
+    url: https://www.cvilux-group.com/uploads/files/%E7%80%9A%E8%8D%83_114Q4_%E5%80%8B%E9%AB%94_%E5%AE%8C%E7%A8%BF%E8%B2%A1%E5%A0%B1-%E9%9B%BB%E5%AD%90%E6%9B%B8.pdf
+  tw.8103#e_qunhan_sub:
+    locator: 第12頁，列入合併財務報告之子公司
+    published_date: '2026-03-12'
+    publisher: 瀚荃股份有限公司
+    quote_check: found
+    title: 瀚荃股份有限公司及子公司114年度及113年度合併財務報告
+    url: https://www.cvilux-group.com/uploads/files/%E7%80%9A%E8%8D%83_114Q4_%E5%90%88%E4%BD%B5_%E5%AE%8C%E7%A8%BF%E8%B2%A1%E5%A0%B1-%E9%9B%BB%E5%AD%90%E6%9B%B8.pdf
+  tw.8103#e_robot:
+    locator: 首段，公司策略與產品
+    published_date: '2026-04-13'
+    publisher: CviLux Corporation
+    quote_check: found
+    title: 'From Cables to Humanoid Robots: CviLux Enters Dexterous Hand Supply Chain'
+    url: https://www.cvilux.com/news/567
+  tw.8103#e_robot_coop:
+    locator: 內文，執行長談機器人產品
+    published_date: '2026-04-10'
+    publisher: 經濟日報
+    quote_check: found
+    title: 瀚荃營收／3月3.32億元、年增25.79% 今年業務三箭齊發
+    url: https://money.udn.com/money/amp/story/5710/9434520
+  tw.8103#e_ruikang_board:
+    locator: 114年5月8日董事會決議，第5案
+    published_date: null
+    publisher: 瀚荃股份有限公司
+    quote_check: found
+    title: 董事會相關資訊
+    url: https://esg.cvilux-group.com/organization/%E8%91%A3%E4%BA%8B%E6%9C%83%E7%9B%B8%E9%97%9C%E8%B3%87%E8%A8%8A
+  tw.8103#e_ruikang_disposal:
+    locator: 第29頁，採用權益法之投資，深圳瑞康瀚雲
+    published_date: '2026-03-12'
+    publisher: 瀚荃股份有限公司
+    quote_check: found
+    title: 瀚荃股份有限公司及子公司114年度及113年度合併財務報告
+    url: https://www.cvilux-group.com/uploads/files/%E7%80%9A%E8%8D%83_114Q4_%E5%90%88%E4%BD%B5_%E5%AE%8C%E7%A8%BF%E8%B2%A1%E5%A0%B1-%E9%9B%BB%E5%AD%90%E6%9B%B8.pdf
+  tw.8103#e_senores:
+    locator: 公司簡介
+    published_date: null
+    publisher: 盛暘企業有限公司
+    quote_check: found
+    title: 盛暘企業有限公司
+    url: https://www.senores.com.tw/yellowpageMobile/
+  tw.8103#e_server:
+    locator: 產品公告內文
+    published_date: '2024-08-26'
+    publisher: CviLux Corporation
+    quote_check: found
+    title: Power supply of Server application
+    url: https://www.cvilux.com/news/365
+  tw.8103#e_shuoting:
+    locator: 公司沿革，2014年
+    published_date: null
+    publisher: 碩頂精密工業股份有限公司
+    quote_check: found
+    title: 碩頂精密工業｜關於我們
+    url: https://www.shuoting.com.tw/profile.html
+  tw.8103#e_suzhou_sub:
+    locator: 第12頁，列入合併財務報告之子公司，HICON列
+    published_date: '2026-03-12'
+    publisher: 瀚荃股份有限公司
+    quote_check: found
+    title: 瀚荃股份有限公司及子公司114年度及113年度合併財務報告
+    url: https://www.cvilux-group.com/uploads/files/%E7%80%9A%E8%8D%83_114Q4_%E5%90%88%E4%BD%B5_%E5%AE%8C%E7%A8%BF%E8%B2%A1%E5%A0%B1-%E9%9B%BB%E5%AD%90%E6%9B%B8.pdf
+  tw.8103#e_tender:
+    locator: 第1頁，公開收購人及被收購公司
+    published_date: null
+    publisher: 瀚荃股份有限公司，兆豐證券刊載
+    quote_check: not_found
+    title: 瀚荃股份有限公司公開收購全宇昕科技股份有限公司普通股公開收購說明書
+    url: https://www.emega.com.tw/emega/upload/publicOffer/67b5fd9cba0000004d97.pdf#page=1
+  tw.8103#e_tender_closed:
+    locator: 第16頁，關聯企業，公開收購完成及入帳金額
+    published_date: '2026-05-13'
+    publisher: 瀚荃股份有限公司
+    quote_check: found
+    title: 瀚荃股份有限公司及子公司115年第一季合併財務報告
+    url: https://www.cvilux-group.com/uploads/files/%E7%80%9A%E8%8D%83_115%E5%B9%B4%E5%BA%A6%E7%AC%AC%E4%B8%80%E5%AD%A3_%E5%90%88%E4%BD%B5%E8%B2%A1%E5%A0%B1_%E9%9B%BB%E5%AD%90%E6%9B%B8.pdf#page=17
+  tw.8103#e_tender_result:
+    locator: 公告第8項，實際成交數量
+    published_date: '2026-03-10'
+    publisher: 公開資訊觀測站重大訊息，Goodinfo刊載
     quote_check: unreachable
-    title: 瀚荃113年度年報
-    url: https://www.cvilux-group.com/uploads/files/%E7%80%9A%E8%8D%83113%E5%B9%B4%E5%B9%B4%E5%A0%B1(%E4%B8%8A%E5%82%B3%E6%AA%94)(1).pdf
+    title: 瀚荃公開收購全宇昕普通股之公開收購期間屆滿公告
+    url: https://goodinfo.tw/tw/StockAnnounceDetail.asp?CLAIM_TIME=2026%2F03%2F10+17%3A39%3A26&STOCK_ID=8103&SUBJECT=%E5%85%AC%E5%91%8A%E6%9C%AC%E5%85%AC%E5%8F%B8%E5%85%AC%E9%96%8B%E6%94%B6%E8%B3%BC%E5%85%A8%E5%AE%87%E6%98%95%E7%A7%91%E6%8A%80%E8%82%A1%E4%BB%BD%E6%9C%89%E9%99%90%E5%85%AC%E5%8F%B8%E6%99%AE%E9%80%9A%E8%82%A1%E4%B9%8B%E5%85%AC%E9%96%8B%E6%94%B6%E8%B3%BC%E6%9C%9F%E9%96%93%E5%B1%86%E6%BB%BF
+  tw.8103#e_tender_stake:
+    locator: 第17頁，對被投資公司是否具實質控制之判斷
+    published_date: '2026-05-13'
+    publisher: 瀚荃股份有限公司
+    quote_check: found
+    title: 瀚荃股份有限公司及子公司115年第一季合併財務報告
+    url: https://www.cvilux-group.com/uploads/files/%E7%80%9A%E8%8D%83_115%E5%B9%B4%E5%BA%A6%E7%AC%AC%E4%B8%80%E5%AD%A3_%E5%90%88%E4%BD%B5%E8%B2%A1%E5%A0%B1_%E9%9B%BB%E5%AD%90%E6%9B%B8.pdf#page=18
+  tw.8103#e_terminal:
+    locator: 第104頁，主要原料之供應狀況，端子列
+    published_date: '2025-05-26'
+    publisher: 瀚荃股份有限公司
+    quote_check: found
+    title: 瀚荃股份有限公司113年度年報
+    url: https://www.cvilux-group.com/uploads/files/%E7%80%9A%E8%8D%83113%E5%B9%B4%E5%B9%B4%E5%A0%B1%28%E4%B8%8A%E5%82%B3%E6%AA%94%29.pdf#page=105
+  tw.8103#e_thailand:
+    locator: 第37頁，重大之期後事項
+    published_date: '2026-05-13'
+    publisher: 瀚荃股份有限公司
+    quote_check: found
+    title: 瀚荃股份有限公司及子公司115年第一季合併財務報告
+    url: https://www.cvilux-group.com/uploads/files/%E7%80%9A%E8%8D%83_115%E5%B9%B4%E5%BA%A6%E7%AC%AC%E4%B8%80%E5%AD%A3_%E5%90%88%E4%BD%B5%E8%B2%A1%E5%A0%B1_%E9%9B%BB%E5%AD%90%E6%9B%B8.pdf#page=38
+  tw.8103#e_udan:
+    locator: 公司簡介
+    published_date: null
+    publisher: 祐電精密有限公司
+    quote_check: not_found
+    title: 祐電精密有限公司｜新北市電鍍廠
+    url: https://www.udan376.com/
+  tw.8103#e_us_korea_sub:
+    locator: 第12頁，列入合併財務報告之子公司，美國及韓國兩列
+    published_date: '2026-03-12'
+    publisher: 瀚荃股份有限公司
+    quote_check: found
+    title: 瀚荃股份有限公司及子公司114年度及113年度合併財務報告
+    url: https://www.cvilux-group.com/uploads/files/%E7%80%9A%E8%8D%83_114Q4_%E5%90%88%E4%BD%B5_%E5%AE%8C%E7%A8%BF%E8%B2%A1%E5%A0%B1-%E9%9B%BB%E5%AD%90%E6%9B%B8.pdf
+  tw.8103#e_vietnam_invest:
+    locator: 第10頁，合併基礎註2
+    published_date: '2025-05-08'
+    publisher: 瀚荃股份有限公司
+    quote_check: found
+    title: 瀚荃股份有限公司及子公司114年第一季合併財務報告
+    url: https://www.cvilux-group.com/uploads/files/2025Q1_%E7%80%9A%E8%8D%83_%E8%B2%A1%E5%A0%B1-%E9%9B%BB%E5%AD%90%E6%9B%B8%281%29.pdf#page=10
+  tw.8103#e_vietnam_lease:
+    locator: 公告第3至4項，使用權資產金額及相對人
+    published_date: '2025-03-14'
+    publisher: 公開資訊觀測站重大訊息，MoneyDJ刊載
+    quote_check: found
+    title: 瀚荃代子公司CVILUX VIETNAM COMPANY LIMITED公告向關係人取得不動產使用權資產
+    url: https://www.moneydj.com/KMDJ/news/newsviewer.aspx?a=5a7e9e1f-f7d2-4b76-b827-026af5588566
+  tw.8103#e_vietnam_lease_confirm:
+    locator: PDF第107頁，瀚荃越南子公司案例
+    published_date: null
+    publisher: 經濟部投資促進司
+    quote_check: found
+    title: 投資臺灣入口網，企業在越南投資案例
+    url: https://investtaiwan.nat.gov.tw/getFile?Fun=ArticleAction&file=a8d28fc2-5d08-42ec-857b-19d42ba50f6e.pdf&lang=cht#page=107
+  tw.8103#e_vietnam_sub:
+    locator: 第12頁，列入合併財務報告之子公司，越南列
+    published_date: '2026-03-12'
+    publisher: 瀚荃股份有限公司
+    quote_check: found
+    title: 瀚荃股份有限公司及子公司114年度及113年度合併財務報告
+    url: https://www.cvilux-group.com/uploads/files/%E7%80%9A%E8%8D%83_114Q4_%E5%90%88%E4%BD%B5_%E5%AE%8C%E7%A8%BF%E8%B2%A1%E5%A0%B1-%E9%9B%BB%E5%AD%90%E6%9B%B8.pdf
+  tw.8103#e_wireless:
+    locator: 公司產品介紹，第4項
+    published_date: null
+    publisher: 瀚荃股份有限公司
+    quote_check: found
+    title: 基本資料
+    url: https://www.cvilux-group.com/zh-cht/investors/data
+  tw.8103#e_wireless_plant:
+    locator: PDF第6頁，產能擴張與資源重新分配，華南廠一廠
+    published_date: '2026-09-15'
+    publisher: 瀚荃股份有限公司
+    quote_check: found
+    title: 瀚荃2026年9月15日法人說明會簡報
+    url: https://mopsov.twse.com.tw/nas/STR/810320260915M001.pdf#page=6
+  tw.8103#e_wuching:
+    locator: 公司名稱與端子產品分類
+    published_date: null
+    publisher: 伍慶精密工業股份有限公司
+    quote_check: found
+    title: 產品介紹
+    url: https://www.wchn.com.tw/products/16/1.htm
+  tw.8103#e_yuanhan_invest:
+    locator: 第29頁，採用權益法之投資，元瀚傳感
+    published_date: '2026-03-12'
+    publisher: 瀚荃股份有限公司
+    quote_check: found
+    title: 瀚荃股份有限公司及子公司114年度及113年度合併財務報告
+    url: https://www.cvilux-group.com/uploads/files/%E7%80%9A%E8%8D%83_114Q4_%E5%90%88%E4%BD%B5_%E5%AE%8C%E7%A8%BF%E8%B2%A1%E5%A0%B1-%E9%9B%BB%E5%AD%90%E6%9B%B8.pdf
+  tw.8103#e_yuanhan_name:
+    locator: 第50頁，關係人名稱及關係
+    published_date: '2026-03-12'
+    publisher: 瀚荃股份有限公司
+    quote_check: found
+    title: 瀚荃股份有限公司114年度及113年度個體財務報告
+    url: https://www.cvilux-group.com/uploads/files/%E7%80%9A%E8%8D%83_114Q4_%E5%80%8B%E9%AB%94_%E5%AE%8C%E7%A8%BF%E8%B2%A1%E5%A0%B1-%E9%9B%BB%E5%AD%90%E6%9B%B8.pdf

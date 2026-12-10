@@ -26,24 +26,25 @@ chain_stage:
   stage_name: 設備與廠務
   tier: upstream
 primary_chain_position: upstream
-summary_short: 製造銷售真空零組件、閥門與腔體，並提供真空泵維修及廢氣處理設備。
-summary_long: 日揚以真空零組件、真空閥及客製化真空腔體的設計製造與銷售，以及真空泵銷售維修為主要業務。產品包括真空法蘭、波紋管、管件、高真空與超高真空腔體，應用涵蓋半導體、光電及鍍膜製程。公司也提供微氣泡水洗式廢氣處理設備的銷售與保養服務。2025年報揭露，商品銷貨占營業收入61%、勞務收入占38%，其餘1%為租金及佣金收入。
+summary_short: 製造與銷售真空腔體、閥門及尾氣處理設備，並提供真空幫浦銷售與維修。
+summary_long: 日揚設計製造真空腔體、閥門與零組件，並提供客製真空模組及系統整合，服務半導體與光電製程。2025年商品銷貨占營收61%，勞務占38%，其餘1%為租金及佣金。公司代理Edwards磁浮渦輪分子幫浦，提供維修服務，也開發微氣泡洗滌及微波電漿尾氣處理設備。日揚曾為台積電與聯電提供真空設備安裝與維修。2026年日揚公告出售兩筆臺南閒置土地，並通過與全資子公司夏諾的簡易合併案。
 segments:
 - evidence_ids:
-  - e6
-  id: seg_goods
+  - e03a
+  id: goods
   name: 商品銷貨收入
   period: '2025'
   revenue_share_pct: 61
 - evidence_ids:
-  - e6
-  id: seg_services
+  - e03b
+  id: services
   name: 勞務收入
   period: '2025'
   revenue_share_pct: 38
 - evidence_ids:
-  - e6
-  id: seg_other
+  - e03c
+  - e03d
+  id: other_revenue
   name: 其他收入（租金及佣金）
   period: '2025'
   revenue_share_pct: 1
@@ -54,13 +55,113 @@ themes:
   theme: theme.sic
   tier: upstream
 relations:
-  subsidiaries:
-  - as_of: '2025-12-31'
+  customers:
+  - as_of: 2021-04
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 直接持股100%的子公司
+    detail: 真空設備安裝與維修
     details:
-    - 直接持股100%的子公司
+    - 真空設備安裝與維修
+    edge: eb5594c2c962f
+    evidence_level: media
+    id: tw.2303
+    name: 聯電
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2024-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 真空設備安裝與維修
+    details:
+    - 真空設備安裝與維修
+    edge: edf1f7fcaf702
+    evidence_level: primary
+    id: tw.2330
+    name: 台積電
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2020-11
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 渦輪分子真空幫浦供應
+    details:
+    - 渦輪分子真空幫浦供應
+    edge: ee7d083e7f06a
+    evidence_level: media
+    id: tw.2409
+    name: 友達
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2024-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 供應商認證
+    details:
+    - 供應商認證
+    edge: e91c604c27dc6
+    evidence_level: primary
+    id: tw.2467
+    name: 志聖
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2020-11
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 渦輪分子真空幫浦供應
+    details:
+    - 渦輪分子真空幫浦供應
+    edge: e65034598335a
+    evidence_level: media
+    id: tw.3481
+    name: 群創
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2018-02
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 真空零件、閥件及構件模組
+    details:
+    - 真空零件、閥件及構件模組
+    edge: ed7788003e537
+    evidence_level: media
+    id: us.AMAT
+    name: Applied Materials
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  partners:
+  - as_of: 2025-01
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 技術合作開發合約
+    details:
+    - 技術合作開發合約
+    edge: e4aac3ced257a
+    evidence_level: primary
+    id: tw.7704
+    name: 明遠精密
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  subsidiaries:
+  - as_of: '2026-05-26'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 英屬維京群島投資控股子公司
+    details:
+    - 英屬維京群島投資控股子公司
     edge: e5dd628655cd2
     evidence_level: primary
     id: org.highlight-tech-international
@@ -69,12 +170,40 @@ relations:
     share_basis: null
     share_pct: null
     weight: 1
-  - as_of: '2025-12-31'
+  - as_of: '2025-03-31'
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 直接持股100%的美國子公司
+    detail: 日本真空設備銷售維修子公司
     details:
-    - 直接持股100%的美國子公司
+    - 日本真空設備銷售維修子公司
+    edge: eaf24f55f459c
+    evidence_level: primary
+    id: org.highlight-tech-japan
+    name: Highlight Tech Japan Co., Ltd.
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-09-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 間接子公司，65%股權出售待交割
+    details:
+    - 間接子公司，65%股權出售待交割
+    edge: ec1f1788d9e61
+    evidence_level: primary
+    id: org.highlight-tech-shanghai
+    name: 日揚電子科技(上海)有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2025-09-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 美國全資子公司
+    details:
+    - 美國全資子公司
     edge: ec11778caf592
     evidence_level: primary
     id: org.highlight-tech-us
@@ -83,130 +212,593 @@ relations:
     share_basis: null
     share_pct: null
     weight: 1
-  - as_of: '2025-12-31'
+  - as_of: 2025-12
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 直接持股100%的日本子公司
+    detail: 全資子公司
     details:
-    - 直接持股100%的日本子公司
-    edge: e8b8f3d91bacc
+    - 全資子公司
+    edge: ed6be0e07f832
     evidence_level: primary
-    id: org.htc-vacuum-japan
-    name: Htc真空株式会社
-    ranking_basis: unranked
-    share_basis: null
-    share_pct: null
-    weight: 1
-  - as_of: '2025-12-31'
-    confidence: ai_cross_checked
-    counterparty_shares: []
-    detail: 直接持股100%的子公司
-    details:
-    - 直接持股100%的子公司
-    edge: e95519c0a35a0
-    evidence_level: primary
-    id: org.lisuo-trading
+    id: org.litho-med-trading
     name: 利梭貿易股份有限公司
     ranking_basis: unranked
     share_basis: null
     share_pct: null
     weight: 1
-  - as_of: '2025-12-31'
+  - as_of: '2025-09-30'
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 直接持股75%的子公司
+    detail: 半導體與光電設備銷售及維修子公司
     details:
-    - 直接持股75%的子公司
-    edge: e78ac9a09a2aa
+    - 半導體與光電設備銷售及維修子公司
+    edge: e6f4469ae185a
     evidence_level: primary
-    id: org.zhaohe-technology
+    id: org.schmidt-scientific-taiwan
+    name: 實密科技股份有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-11-05'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 全資子公司
+    details:
+    - 全資子公司
+    edge: e50f0c1d3c31c
+    evidence_level: primary
+    id: org.shanorm-tech
+    name: 夏諾科技股份有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2025-03-31'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 機械設備及電子零組件維修子公司
+    details:
+    - 機械設備及電子零組件維修子公司
+    edge: ecf9c5fe72f3e
+    evidence_level: primary
+    id: org.tetratrio-tech
     name: 兆合科技股份有限公司
     ranking_basis: unranked
     share_basis: null
     share_pct: null
     weight: 1
+  - as_of: '2025-12-31'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 原合併子公司，2026年起改採權益法
+    details:
+    - 原合併子公司，2026年起改採權益法
+    edge: e6b1d6651e157
+    evidence_level: primary
+    id: tw.7704
+    name: 明遠精密
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  suppliers:
+  - as_of: 2026-05
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 磁浮渦輪分子真空幫浦代理及原廠維修技術支援
+    details:
+    - 磁浮渦輪分子真空幫浦代理及原廠維修技術支援
+    edge: e19f1978d57b9
+    evidence_level: primary
+    id: org.edwards-vacuum
+    name: Edwards
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2024-03
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 二手設備維修料件及半導體設備技術服務
+    details:
+    - 二手設備維修料件及半導體設備技術服務
+    edge: eb24ab0ea1223
+    evidence_level: primary
+    id: tw.7704
+    name: 明遠精密
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  transactions:
+  - amount: 人民幣188,500千元
+    as_of: '2026-11-05'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 日揚國際擬出售日揚上海65%股權
+    details:
+    - 日揚國際擬出售日揚上海65%股權
+    edge: e1a0715bb4b46
+    event_date: '2026-05-26'
+    events:
+    - amount: 人民幣188,500千元
+      detail: 日揚國際擬出售日揚上海65%股權
+      event_date: '2026-05-26'
+    evidence_level: primary
+    id: cn.688409
+    name: 沈陽富創精密設備股份有限公司
+    ranking_basis: unranked
+    role: seller
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: 新台幣702,401千元
+    as_of: '2026-11-05'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 出售臺南新市及善化兩筆閒置土地
+    details:
+    - 出售臺南新市及善化兩筆閒置土地
+    edge: e3b8977e1a29c
+    event_date: '2026-08-14'
+    events:
+    - amount: 新台幣702,401千元
+      detail: 出售臺南新市及善化兩筆閒置土地
+      event_date: '2026-08-14'
+    evidence_level: primary
+    id: org.chuan-ju-chemical
+    name: 詮聚化學股份有限公司
+    ranking_basis: unranked
+    role: seller
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: 美元500千元
+    as_of: '2025-09-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 現金設立美國子公司
+    details:
+    - 現金設立美國子公司
+    edge: e12c1f0de28ee
+    event_date: null
+    events:
+    - amount: 美元500千元
+      detail: 現金設立美國子公司
+      event_date: null
+    evidence_level: primary
+    id: org.highlight-tech-us
+    name: Highlight Tech US LLC
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: 新台幣710千元
+    as_of: '2025-12-18'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 向子公司出租臺南廠房
+    details:
+    - 向子公司出租臺南廠房
+    edge: e98a28af26d0f
+    event_date: '2025-12-18'
+    events:
+    - amount: 新台幣710千元
+      detail: 向子公司出租臺南廠房
+      event_date: '2025-12-18'
+    evidence_level: primary
+    id: org.litho-med-trading
+    name: 利梭貿易股份有限公司
+    ranking_basis: unranked
+    role: seller
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: 新台幣100,000千元
+    as_of: '2024-07-01'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 現金收購利梭100%股權
+    details:
+    - 現金收購利梭100%股權
+    edge: eefcc5dbd272f
+    event_date: null
+    events:
+    - amount: 新台幣100,000千元
+      detail: 現金收購利梭100%股權
+      event_date: null
+    evidence_level: primary
+    id: org.litho-med-trading
+    name: 利梭貿易股份有限公司
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: null
+    as_of: '2026-11-05'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 吸收合併全資子公司夏諾
+    details:
+    - 吸收合併全資子公司夏諾
+    edge: e452462a1bd98
+    event_date: '2026-11-05'
+    events:
+    - amount: null
+      detail: 吸收合併全資子公司夏諾
+      event_date: '2026-11-05'
+    evidence_level: primary
+    id: org.shanorm-tech
+    name: 夏諾科技股份有限公司
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: 新台幣22,500千元
+    as_of: '2025-03-31'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 出資設立兆合
+    details:
+    - 出資設立兆合
+    edge: e84be74af9a2f
+    event_date: '2025-01-07'
+    events:
+    - amount: 新台幣22,500千元
+      detail: 出資設立兆合
+      event_date: '2025-01-07'
+    evidence_level: primary
+    id: org.tetratrio-tech
+    name: 兆合科技股份有限公司
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+unresolved_mentions:
+- 114年度年報匿名客戶A公司，2025年占銷貨淨額22%
+- 114年度年報匿名供應商甲公司、乙公司，2025年各占進貨淨額10%
+- 114年度年報所述採用日揚真空零組件的國際真空設備廠
+- 德揚股份處分的受讓人
+- 夏諾竹北廠辦擬處分案的買方
 website: http://www.htcvacuum.com/
 tax_id: '16101031'
 incorporated: '1997-05-29'
 listed: '2002-12-23'
-as_of: '2026-10-20'
+as_of: '2026-12-03'
 confidence: ai_cross_checked
 has_research: true
 evidence:
-  tw.6208#e1:
-    locator: 印刷頁53，業務範圍
+  tw.6208#e01:
+    locator: 個體公司所屬產業鏈
+    published_date: null
+    publisher: 證券櫃檯買賣中心
+    quote_check: found
+    title: 產業價值鏈資訊平台：日揚所屬產業鏈
+    url: https://ic.tpex.org.tw/company_chain.php?stk_code=6208
+  tw.6208#e02:
+    locator: 第5頁，公司基本資料
+    published_date: '2024-05-21'
+    publisher: 日揚科技股份有限公司
+    quote_check: not_found
+    title: 日揚科技法人說明會簡報
+    url: https://www.tpex.org.tw/event/web/supervise_11302/2.%20%E6%97%A5%E6%8F%9A%EF%BC%886208%EF%BC%89.pdf#page=5
+  tw.6208#e03:
+    locator: 第53頁，所營業務之主要內容
     published_date: null
     publisher: 日揚科技股份有限公司
     quote_check: found
-    title: 日揚科技2025年度年報
-    url: https://www.htcvacuum.com/upload/media/investors/financial/annual_report/2025.pdf
-  tw.6208#e10:
-    locator: 印刷頁48，2025年12月31日轉投資持股表
+    title: 日揚科技114年度年報
+    url: https://www.htcvacuum.com/upload/media/investors/financial/annual_report/2025.pdf#page=57
+  tw.6208#e03a:
+    locator: 第53頁，所營業務之營業比重，商品銷貨收入列
     published_date: null
     publisher: 日揚科技股份有限公司
     quote_check: found
-    title: 日揚科技2025年度年報
-    url: https://www.htcvacuum.com/upload/media/investors/financial/annual_report/2025.pdf
-  tw.6208#e11:
-    locator: 印刷頁76，未來研發計畫，晶圓化製程代工之目前研發進度
+    title: 日揚科技114年度年報
+    url: https://www.htcvacuum.com/upload/media/investors/financial/annual_report/2025.pdf#page=57
+  tw.6208#e03b:
+    locator: 第53頁，所營業務之營業比重，勞務收入列
     published_date: null
     publisher: 日揚科技股份有限公司
     quote_check: found
-    title: 日揚科技2025年度年報
-    url: https://www.htcvacuum.com/upload/media/investors/financial/annual_report/2025.pdf
-  tw.6208#e2:
-    locator: 真空零組件
+    title: 日揚科技114年度年報
+    url: https://www.htcvacuum.com/upload/media/investors/financial/annual_report/2025.pdf#page=57
+  tw.6208#e03c:
+    locator: 第53頁，所營業務之營業比重，其他列
+    published_date: null
+    publisher: 日揚科技股份有限公司
+    quote_check: not_found
+    title: 日揚科技114年度年報
+    url: https://www.htcvacuum.com/upload/media/investors/financial/annual_report/2025.pdf#page=57
+  tw.6208#e03d:
+    locator: 第53頁，所營業務之營業比重表註
     published_date: null
     publisher: 日揚科技股份有限公司
     quote_check: found
-    title: Htc日揚真空營業真空產品項目
-    url: https://www.htcvacuum.com/zh-tw/about/index/products-line
-  tw.6208#e3:
-    locator: 超高真空-高真空腔體
-    published_date: null
-    publisher: 日揚科技股份有限公司
-    quote_check: found
-    title: Htc日揚真空營業真空產品項目
-    url: https://www.htcvacuum.com/zh-tw/about/index/products-line
-  tw.6208#e4:
+    title: 日揚科技114年度年報
+    url: https://www.htcvacuum.com/upload/media/investors/financial/annual_report/2025.pdf#page=57
+  tw.6208#e04:
     locator: 真空泵銷售維修服務
     published_date: null
     publisher: 日揚科技股份有限公司
     quote_check: found
     title: Htc日揚真空營業真空產品項目
     url: https://www.htcvacuum.com/zh-tw/about/index/products-line
-  tw.6208#e5:
-    locator: 設備介紹
+  tw.6208#e05:
+    locator: 真空泵維修
+    published_date: null
+    publisher: 日揚科技股份有限公司
+    quote_check: found
+    title: 磁浮渦輪分子真空泵維修
+    url: https://www.htcvacuum.com/zh-tw/services/index
+  tw.6208#e06:
+    locator: 產品介紹首段
     published_date: null
     publisher: 日揚科技股份有限公司
     quote_check: found
     title: Local Scrubber 濕式洗滌設備
     url: https://www.htcvacuum.com/zh-tw/local-scrubber
-  tw.6208#e6:
-    locator: 印刷頁53，所營業務之營業比重
+  tw.6208#e07:
+    locator: 第61頁，主要產品之重要用途，Scrubber設備列
+    published_date: null
+    publisher: 日揚科技股份有限公司
+    quote_check: not_found
+    title: 日揚科技114年度年報
+    url: https://www.htcvacuum.com/upload/media/investors/financial/annual_report/2025.pdf#page=65
+  tw.6208#e08:
+    locator: 第4頁，經營者的話
+    published_date: null
+    publisher: 日揚科技股份有限公司
+    quote_check: not_found
+    title: 日揚2024年永續報告書
+    url: https://www.htcvacuum.com/upload/media/about/Htc-2024-ESG-report%28CN%29-v2.pdf#page=4
+  tw.6208#e09:
+    locator: 第34頁，客戶滿意度
     published_date: null
     publisher: 日揚科技股份有限公司
     quote_check: found
-    title: 日揚科技2025年度年報
-    url: https://www.htcvacuum.com/upload/media/investors/financial/annual_report/2025.pdf
-  tw.6208#e7:
-    locator: 印刷頁48，2025年12月31日轉投資持股表
+    title: 日揚2024年永續報告書
+    url: https://www.htcvacuum.com/upload/media/about/Htc-2024-ESG-report%28CN%29-v2.pdf#page=34
+  tw.6208#e10:
+    locator: 正文，真空渦輪泵代理與客戶服務段落
+    published_date: '2021-04-15'
+    publisher: DIGITIMES
+    quote_check: found
+    title: 半導體帶旺 日揚營運拼全方位整合
+    url: https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000608270_29G30MTC6TUGUI1NNF9Z3
+  tw.6208#e11:
+    locator: 逐園區設點、24小時隨叩隨到
+    published_date: '2020-11-04'
+    publisher: 今周刊
+    quote_check: found
+    title: 台積魔鬼訓練下 熬出頭的最強隊友
+    url: https://www.businesstoday.com.tw/article/category/183015/post/202011040028/
+  tw.6208#e12:
+    locator: 日揚段落，應用材料採購
+    published_date: '2018-02-07'
+    publisher: 理財周刊
+    quote_check: found
+    title: 具題材性、籌碼面優勢個股冒出頭
+    url: https://www.moneyweekly.com.tw/Magazine/Info/%E7%90%86%E8%B2%A1%E5%91%A8%E5%88%8A/30551
+  tw.6208#e13:
+    locator: 第7頁，日揚集團在半導體廠提供的服務及產品
+    published_date: '2026-05-14'
+    publisher: 日揚科技股份有限公司
+    quote_check: unreachable
+    title: 日揚科技2026年5月法人說明會簡報
+    url: https://www.nstock.tw/api/v2/stock-financial-report/report?type=0&url=https%3A%2F%2Fmopsov.twse.com.tw%2Fnas%2FSTR%2F620820260514M001.pdf#page=7
+  tw.6208#e14:
+    locator: PDF第130頁，前十大進銷貨交易對象中同時有進銷貨交易之合理性
+    published_date: null
+    publisher: 明遠精密科技股份有限公司
+    quote_check: found
+    title: 明遠精密科技初次上櫃公開說明書
+    url: https://www.kgi.com.tw/zh-tw/-/media/files/kgis/3_2_6_ipo/competitive-bidding/7704-3.pdf#page=130
+  tw.6208#e15:
+    locator: 董事會重要決議，114年1月7日
     published_date: null
     publisher: 日揚科技股份有限公司
     quote_check: found
-    title: 日揚科技2025年度年報
-    url: https://www.htcvacuum.com/upload/media/investors/financial/annual_report/2025.pdf
-  tw.6208#e8:
-    locator: 印刷頁48，2025年12月31日轉投資持股表
+    title: 日揚科技114年度年報
+    url: https://www.htcvacuum.com/upload/media/investors/financial/annual_report/2025.pdf#page=47
+  tw.6208#e15a:
+    locator: 董事會重要決議，114年1月7日
     published_date: null
     publisher: 日揚科技股份有限公司
     quote_check: found
-    title: 日揚科技2025年度年報
-    url: https://www.htcvacuum.com/upload/media/investors/financial/annual_report/2025.pdf
-  tw.6208#e9:
-    locator: 印刷頁48，2025年12月31日轉投資持股表
+    title: 日揚科技114年度年報
+    url: https://www.htcvacuum.com/upload/media/investors/financial/annual_report/2025.pdf#page=47
+  tw.6208#e16:
+    locator: 董事會決議，114年1月22日
+    published_date: null
+    publisher: 明遠精密科技股份有限公司
+    quote_check: found
+    title: 明遠精密科技113年度年報
+    url: https://www.finesse-tech.com/upload/2025_05_13_0927480.pdf#page=37
+  tw.6208#e17:
+    locator: 其他應敘明事項
+    published_date: '2026-05-05'
+    publisher: 日揚科技股份有限公司／公開資訊觀測站，MoneyDJ轉載
+    quote_check: found
+    title: 日揚董事會通過115年第1季財務報告
+    url: https://m.moneydj.com/f1a.aspx?a=b9dc82a2-0b0a-4b89-8332-874d3221a092
+  tw.6208#e18:
+    locator: 第37頁，關係人交易
+    published_date: null
+    publisher: 明遠精密科技股份有限公司
+    quote_check: found
+    title: 明遠精密科技115年第三季合併財務報告
+    url: https://www.finesse-tech.com/upload/2026_11_04_1639520.pdf#page=37
+  tw.6208#e19:
+    locator: 第6及17項，交易相對人與預定完成日程
+    published_date: '2026-11-05'
+    publisher: 日揚科技股份有限公司／公開資訊觀測站，MoneyDJ轉載
+    quote_check: found
+    title: 日揚董事會通過與子公司夏諾科技股份有限公司簡易合併案
+    url: https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=623bce60-b41c-4635-ac98-e1bf49374ee9
+  tw.6208#e20:
+    locator: 第40頁，附註六（二十七），收購子公司額外權益
+    published_date: '2025-11-04'
+    publisher: 日揚科技股份有限公司
+    quote_check: found
+    title: 日揚科技114年第三季合併財務報告
+    url: https://www.htcvacuum.com/upload/media/investors/financial/quarterly_report/2025/114Q3.pdf#page=40
+  tw.6208#e21:
+    locator: 第50頁，附註六（二十八），企業合併
     published_date: null
     publisher: 日揚科技股份有限公司
     quote_check: found
-    title: 日揚科技2025年度年報
-    url: https://www.htcvacuum.com/upload/media/investors/financial/annual_report/2025.pdf
+    title: 日揚科技113年第三季合併財務報告
+    url: https://www.htcvacuum.com/upload/media/investors/financial/quarterly_report/2024/113Q3_6208.pdf#page=50
+  tw.6208#e22:
+    locator: 第6項，交易相對人及其與公司之關係
+    published_date: '2025-12-18'
+    publisher: 日揚科技股份有限公司／公開資訊觀測站，MoneyDJ轉載
+    quote_check: found
+    title: 代子公司利梭貿易股份有限公司公告向關係人取得不動產使用權資產
+    url: https://www.moneydj.com/KMDJ/news/newsviewer.aspx?a=99a378b5-a714-4e95-9533-14d022f0296f
+  tw.6208#e22a:
+    locator: 第5項，承租面積與使用權資產金額
+    published_date: '2025-12-18'
+    publisher: 日揚科技股份有限公司／公開資訊觀測站，MoneyDJ轉載
+    quote_check: found
+    title: 代子公司利梭貿易股份有限公司公告向關係人取得不動產使用權資產
+    url: https://www.moneydj.com/KMDJ/news/newsviewer.aspx?a=99a378b5-a714-4e95-9533-14d022f0296f
+  tw.6208#e23:
+    locator: 第17頁，合併基礎註2
+    published_date: null
+    publisher: 日揚科技股份有限公司
+    quote_check: found
+    title: 日揚科技114年第一季合併財務報告
+    url: https://www.htcvacuum.com/upload/media/investors/financial/quarterly_report/2025/114Q1.pdf#page=17
+  tw.6208#e24:
+    locator: 第15頁，列入合併財務報告之子公司
+    published_date: null
+    publisher: 日揚科技股份有限公司
+    quote_check: found
+    title: 日揚科技114年第一季合併財務報告
+    url: https://www.htcvacuum.com/upload/media/investors/financial/quarterly_report/2025/114Q1.pdf#page=15
+  tw.6208#e25:
+    locator: 第4頁，經營者的話
+    published_date: null
+    publisher: 日揚科技股份有限公司
+    quote_check: found
+    title: 日揚2024年永續報告書
+    url: https://www.htcvacuum.com/upload/media/about/Htc-2024-ESG-report%28CN%29-v2.pdf#page=4
+  tw.6208#e26:
+    locator: 第17頁，合併基礎註3
+    published_date: '2025-11-04'
+    publisher: 日揚科技股份有限公司
+    quote_check: found
+    title: Highlight Tech Corp. and its Subsidiaries 2025 Q3 Consolidated Financial Statements
+    url: https://www.htcvacuum.com/upload/media/about/financial-reports-en/2025Q3.pdf#page=17
+  tw.6208#e27:
+    locator: 第2項，本次減少投資方式；第9項，營業項目；第14項，交易相對人
+    published_date: '2026-05-26'
+    publisher: 日揚科技股份有限公司／公開資訊觀測站，鉅亨網轉載
+    quote_check: found
+    title: 日揚代重要子公司公告處分日揚電子科技(上海)有限公司部分股權案
+    url: https://news.cnyes.com/news/id/6475987
+  tw.6208#e27a:
+    locator: 第5項，交易總金額
+    published_date: '2026-05-26'
+    publisher: 日揚科技股份有限公司／公開資訊觀測站，鉅亨網轉載
+    quote_check: found
+    title: 日揚代重要子公司公告處分日揚電子科技(上海)有限公司部分股權案
+    url: https://news.cnyes.com/news/id/6475987
+  tw.6208#e28:
+    locator: 第14項，其他應敘明事項第2款
+    published_date: '2026-11-05'
+    publisher: 日揚科技股份有限公司／公開資訊觀測站，MoneyDJ轉載
+    quote_check: found
+    title: 日揚董事會通過115年第3季財務報告
+    url: https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=c1bdfdef-a011-4b11-abfd-8f14b8398551
+  tw.6208#e29:
+    locator: 附表六，兆合科技列，原始投資金額及股數
+    published_date: null
+    publisher: 日揚科技股份有限公司
+    quote_check: not_found
+    title: 日揚科技114年第一季合併財務報告
+    url: https://www.htcvacuum.com/upload/media/investors/financial/quarterly_report/2025/114Q1.pdf#page=55
+  tw.6208#e30:
+    locator: 附表六，Highlight Tech US LLC列，原始投資金額
+    published_date: '2025-11-04'
+    publisher: 日揚科技股份有限公司
+    quote_check: found
+    title: 日揚科技114年第三季合併財務報告
+    url: https://www.htcvacuum.com/upload/media/investors/financial/quarterly_report/2025/114Q3.pdf#page=62
+  tw.6208#e31:
+    locator: 第三季202603_6208_AI1.pdf，第31頁，附註六（七）第6項
+    published_date: '2026-11-05'
+    publisher: 日揚科技股份有限公司／公開資訊觀測站電子書
+    quote_check: not_found
+    title: 日揚科技115年第三季合併財務報告
+    url: https://doc.twse.com.tw/server-java/t57sb01?co_id=6208&colorchg=1&mtype=A&step=1&year=115
+  tw.6208#e32:
+    locator: 115年3月13日股東表，日揚科技列
+    published_date: null
+    publisher: 德揚科技股份有限公司
+    quote_check: found
+    title: 德揚科技主要股東
+    url: https://www.htcsolar.com/investor/article-detail/Major-shareholder/
+  tw.6208#e33:
+    locator: 德揚科技股份有限公司，公司沿革與主要業務
+    published_date: null
+    publisher: 德揚科技股份有限公司
+    quote_check: found
+    title: 德揚科技公司介紹
+    url: https://www.htcsolar.com/about/about/
+  tw.6208#e34:
+    locator: 附註六（七），採用權益法之投資，關聯企業表
+    published_date: '2025-11-04'
+    publisher: 日揚科技股份有限公司
+    quote_check: found
+    title: 日揚科技114年第三季合併財務報告
+    url: https://www.htcvacuum.com/upload/media/investors/financial/quarterly_report/2025/114Q3.pdf#page=22
+  tw.6208#e35:
+    locator: 第5項，發生緣由
+    published_date: '2026-01-27'
+    publisher: 日揚科技股份有限公司／公開資訊觀測站，鉅亨網轉載
+    quote_check: found
+    title: 日揚代子公司夏諾科技公告董事會決議擬處分不動產案
+    url: https://news.cnyes.com/news/id/6323412
+  tw.6208#e36:
+    locator: 第1頁，重要內容提示及交易架構
+    published_date: '2026-05-27'
+    publisher: 沈陽富創精密設備股份有限公司
+    quote_check: found
+    title: 沈陽富創精密設備股份有限公司關于收購日揚電子科技（上海）有限公司65%股權的公告
+    url: https://static.cninfo.com.cn/finalpage/2026-05-27/1225331701.PDF
+  tw.6208#e37:
+    locator: 第1及6項，標的及交易相對人
+    published_date: '2026-08-14'
+    publisher: 日揚科技股份有限公司／公開資訊觀測站，鉅亨網轉載
+    quote_check: found
+    title: 日揚公告處分閒置土地案
+    url: https://news.cnyes.com/news/print/6577358
+  tw.6208#e37a:
+    locator: 第5項，交易總金額
+    published_date: '2026-08-14'
+    publisher: 日揚科技股份有限公司／公開資訊觀測站，PChome轉載
+    quote_check: not_found
+    title: 日揚公告處分閒置土地案
+    url: https://pchome.megatime.com.tw/m/news/cat2/20260814/9700006208202608141.html
+  tw.6208#e38:
+    locator: 第三季202603_6208_AI1.pdf，第27至28頁，附註六（六）第2項
+    published_date: '2026-11-05'
+    publisher: 日揚科技股份有限公司／公開資訊觀測站電子書
+    quote_check: not_found
+    title: 日揚科技115年第三季合併財務報告
+    url: https://doc.twse.com.tw/server-java/t57sb01?co_id=6208&colorchg=1&mtype=A&step=1&year=115
+  tw.6208#e39:
+    locator: 第3、17及18項，參與公司、合併基準日及權利義務承受
+    published_date: '2026-11-05'
+    publisher: 日揚科技股份有限公司／公開資訊觀測站，MoneyDJ轉載
+    quote_check: found
+    title: 日揚董事會通過與子公司夏諾科技股份有限公司簡易合併案
+    url: https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=623bce60-b41c-4635-ac98-e1bf49374ee9

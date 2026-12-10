@@ -26,240 +26,634 @@ chain_stage:
   stage_name: 玻璃、光學膜、驅動 IC
   tier: upstream
 primary_chain_position: upstream
-summary_short: 以LCD光學材料為主要收入，另製造機能材料、保護膜、散熱產品及CMP元件。
-summary_long: 華宏以顯示器光電材料為主要營收來源，2025年LCD材料占80.57%，BMC材料及成型品占14.15%，其他占5.28%。光電產品包括擴散膜、反射片、增亮膜與導光板，應用於液晶背光及顯示產品。其他產品涵蓋精密塗佈保護膜、機能性工程塑膠、鋰電池材料，以及熱管、均熱板、氣冷與液冷散熱模組。官網將AI伺服器列為散熱模組的應用，並列有無人機電池組用途。精密元件則包括供晶圓研磨製程使用的CMP晶圓夾持環。
+summary_short: 主要製造、裁切與銷售液晶顯示器用光學材料，另供應 BMC 成型材料及成型品。
+summary_long: 華宏主要製造、裁切與銷售液晶顯示器用光學材料。2025 年 LCD 材料占營收 80.57%，產品包括擴散膜、增亮膜、無鎘量子點膜、偏光膜及導光板。年報列出的面板客戶包括友達光電、群創光電、京東方、LG Display 與華星光電。BMC 材料及成型品占營收 14.15%，應用包括汽車前燈反射鏡。公司也提供精密塗佈、晶圓研磨用夾持環，以及氣冷與液冷散熱模組。華宏於 2026 年 1 月完成錦德氣體 29% 股權的交割。
 segments:
 - evidence_ids:
-  - e2
-  - e3
-  id: seg_lcd
-  name: LCD材料
+  - e01
+  id: lcd
+  name: LCD 材料
   period: '2025'
   revenue_share_pct: 80.57
 - evidence_ids:
-  - e2
-  - e3
-  id: seg_bmc
-  name: BMC材料及成型品
+  - e02
+  id: bmc
+  name: BMC 材料及成型品
   period: '2025'
   revenue_share_pct: 14.15
 - evidence_ids:
-  - e2
-  - e3
-  id: seg_other
+  - e03
+  id: other
   name: 其他
   period: '2025'
   revenue_share_pct: 5.28
-main_theme: theme.ai_server
+main_theme: theme.ev
 themes:
+- also: []
+  stage: parts
+  theme: theme.ev
+  tier: midstream
 - also: []
   stage: components
   theme: theme.ai_server
   tier: midstream
 - also: []
-  stage: components
-  theme: theme.drone
-  tier: upstream
+  stage: display
+  theme: theme.mini_led
+  tier: downstream
 - also: []
   stage: modules
   theme: theme.liquid_cooling
   tier: midstream
 relations:
-  subsidiaries:
-  - as_of: '2025-12-31'
+  customers:
+  - as_of: '2026-03-31'
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 合併子公司
+    detail: TFT-LCD 光學材料
     details:
-    - 合併子公司
+    - TFT-LCD 光學材料
+    edge: ec8cf8ea50585
+    evidence_level: primary
+    id: cn.000725
+    name: BOE
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-03-31'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: TFT-LCD 光學材料
+    details:
+    - TFT-LCD 光學材料
+    edge: e1c6161e978a3
+    evidence_level: primary
+    id: kr.034220
+    name: LG Display
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-03-31'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: TFT-LCD 光學材料
+    details:
+    - TFT-LCD 光學材料
+    edge: e922ef46e5f45
+    evidence_level: primary
+    id: org.tcl-csot
+    name: 華星光電
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-03-31'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: TFT-LCD 光學材料
+    details:
+    - TFT-LCD 光學材料
+    edge: e18d8e32ed6bc
+    evidence_level: primary
+    id: tw.2409
+    name: 友達
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-03-31'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: TFT-LCD 光學材料
+    details:
+    - TFT-LCD 光學材料
+    edge: e8cb8706771fc
+    evidence_level: primary
+    id: tw.3481
+    name: 群創
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  partners:
+  - as_of: 2026-01
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 共同投資錦德氣體
+    details:
+    - 共同投資錦德氣體
+    edge: e8160884eea1f
+    evidence_level: primary
+    id: tw.3010
+    name: 華立
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  subsidiaries:
+  - as_of: '2026-09-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 寧波顯示器與光學膜片產銷子公司
+    details:
+    - 寧波顯示器與光學膜片產銷子公司
+    edge: e0e39dbd41303
+    evidence_level: primary
+    id: org.ningbo-changhong-optoelectronics
+    name: 寧波長宏光電科技有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-09-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 印尼 LCD 與 BMC 材料產銷子公司
+    details:
+    - 印尼 LCD 與 BMC 材料產銷子公司
     edge: e9c2e98f6b6a1
     evidence_level: primary
     id: org.pt-wah-hong-indonesia
-    name: PT. Wah Hong Indonesia
+    name: PT Wah Hong Indonesia
     ranking_basis: unranked
     share_basis: null
     share_pct: null
     weight: 1
-  - as_of: '2025-12-31'
+  - as_of: '2026-09-30'
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 直接持有的投資控股子公司
+    detail: 惠州 LCD 與 BMC 材料產銷子公司
     details:
-    - 直接持有的投資控股子公司
-    edge: e1933efe8a8ac
+    - 惠州 LCD 與 BMC 材料產銷子公司
+    edge: e2304f3ab23e1
     evidence_level: primary
-    id: org.wah-hong-holding-ltd
-    name: Wah Hong Holding Ltd.
-    ranking_basis: unranked
-    share_basis: null
-    share_pct: null
-    weight: 1
-  - as_of: '2025-12-31'
-    confidence: ai_cross_checked
-    counterparty_shares: []
-    detail: 機能材料子公司
-    details:
-    - 機能材料子公司
-    edge: efa38cdd7aaa1
-    evidence_level: primary
-    id: org.wah-ma-technology-sdn-bhd
-    name: Wah Ma Technology Sdn. Bhd.
-    ranking_basis: unranked
-    share_basis: null
-    share_pct: null
-    weight: 1
-  - as_of: '2025-12-31'
-    confidence: ai_cross_checked
-    counterparty_shares: []
-    detail: 合併子公司
-    details:
-    - 合併子公司
-    edge: ec179059c0e3d
-    evidence_level: primary
-    id: org.廈門廣宏光電有限公司
-    name: 廈門廣宏光電有限公司
-    ranking_basis: unranked
-    share_basis: null
-    share_pct: null
-    weight: 1
-  - as_of: '2025-12-31'
-    confidence: ai_cross_checked
-    counterparty_shares: []
-    detail: 合併子公司
-    details:
-    - 合併子公司
-    edge: ee2ce069d576c
-    evidence_level: primary
-    id: org.盛宏光電-惠州-有限公司
+    id: org.shenghong-optoelectronics-huizhou
     name: 盛宏光電（惠州）有限公司
     ranking_basis: unranked
     share_basis: null
     share_pct: null
     weight: 1
-  - as_of: '2025-12-31'
+  - as_of: '2026-09-30'
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 合併子公司
+    detail: 蘇州 LCD 與 BMC 材料產銷子公司
     details:
-    - 合併子公司
-    edge: e7a1a04e203ff
+    - 蘇州 LCD 與 BMC 材料產銷子公司
+    edge: effa8ad1574cd
     evidence_level: primary
-    id: org.蘇州工業園區長宏光電科技有限公司
+    id: org.suzhou-changhong-optoelectronics
     name: 蘇州工業園區長宏光電科技有限公司
     ranking_basis: unranked
     share_basis: null
     share_pct: null
     weight: 1
+  - as_of: '2026-09-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 模里西斯投資控股子公司
+    details:
+    - 模里西斯投資控股子公司
+    edge: eb883394de6de
+    evidence_level: primary
+    id: org.wah-hong-holding
+    name: Wah Hong Holding Ltd.
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-09-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 海外間接投資控股子公司
+    details:
+    - 海外間接投資控股子公司
+    edge: e07dd4037dc21
+    evidence_level: primary
+    id: org.wah-hong-technology
+    name: Wah Hong Technology Ltd.
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-09-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 馬來西亞 BMC 材料及成型品子公司
+    details:
+    - 馬來西亞 BMC 材料及成型品子公司
+    edge: ea4a198ee043e
+    evidence_level: primary
+    id: org.wah-ma-technology
+    name: Wah Ma Technology Sdn. Bhd.
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  suppliers:
+  - as_of: '2017-06-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 無鎘量子點樹脂的歷史訂單
+    details:
+    - 無鎘量子點樹脂的歷史訂單
+    edge: e590b690257b1
+    evidence_level: primary
+    id: org.nanoco-group-plc
+    name: Nanoco Group plc
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2026-08
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 2026 年 8 月關係人進貨
+    details:
+    - 2026 年 8 月關係人進貨
+    edge: e421b911f9f6a
+    evidence_level: primary
+    id: org.pt-wah-lee-indonesia
+    name: PT. Wah Lee Indonesia
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  transactions:
+  - amount: 新台幣3.19億元
+    as_of: '2026-09-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 取得混合氣體製造商 29% 股權
+    details:
+    - 取得混合氣體製造商 29% 股權
+    edge: e4d177275a112
+    event_date: '2025-12-30'
+    events:
+    - amount: 新台幣3.19億元
+      detail: 取得混合氣體製造商 29% 股權
+      event_date: '2025-12-30'
+    evidence_level: primary
+    id: org.jing-de-gases
+    name: 錦德氣體股份有限公司
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: 人民幣47,447千元
+    as_of: 2024-09
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 子公司寧波長宏處分舊廠土地及建物
+    details:
+    - 子公司寧波長宏處分舊廠土地及建物
+    edge: e919b3fd1ca68
+    event_date: '2024-03-13'
+    events:
+    - amount: 人民幣47,447千元
+      detail: 子公司寧波長宏處分舊廠土地及建物
+      event_date: '2024-03-13'
+    evidence_level: primary
+    id: org.ningbo-songli-stationery-gifts
+    name: 寧波松立文具禮品製造有限公司
+    ranking_basis: unranked
+    role: seller
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: 新台幣1,000萬元
+    as_of: '2026-09-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 債權轉增資及後續清算
+    details:
+    - 債權轉增資及後續清算
+    edge: ef8e400006843
+    event_date: null
+    events:
+    - amount: 新台幣1,000萬元
+      detail: 債權轉增資及後續清算
+      event_date: null
+    evidence_level: primary
+    id: org.wah-sheng-industrial
+    name: 華盛新技股份有限公司
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: 新台幣34,739千元
+    as_of: '2026-03-27'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 華立於公開市場增持華宏股份
+    details:
+    - 華立於公開市場增持華宏股份
+    edge: edf3f092d8643
+    event_date: null
+    events:
+    - amount: 新台幣34,739千元
+      detail: 華立於公開市場增持華宏股份
+      event_date: null
+    evidence_level: primary
+    id: tw.3010
+    name: 華立
+    ranking_basis: unranked
+    role: seller
+    share_basis: null
+    share_pct: null
+    weight: 1
+unresolved_mentions:
+- 2025 年報以代號 A、B 揭露的主要進貨廠商
+- 與華宏共同開發半導體封裝用熱解黏膜及 UV 解黏膜的客戶
+- 桃園散熱模組樣品線與水冷散熱模組小量產線所服務的驗證客戶
 website: https://www.wahhong.com
 tax_id: '83428825'
 incorporated: '1973-08-09'
 listed: '2005-06-23'
-as_of: '2026-10-20'
+as_of: '2026-12-03'
 confidence: ai_cross_checked
 has_research: true
 evidence:
+  tw.8240#e01:
+    locator: 印刷頁 71，公司目前主要產品之營業比重
+    published_date: '2026-03-31'
+    publisher: 華宏新技股份有限公司
+    quote_check: found
+    title: 一一四年度年報
+    url: https://www.wahhong.com/download/2025rep.pdf#page=75
+  tw.8240#e02:
+    locator: 印刷頁 71，公司目前主要產品之營業比重
+    published_date: '2026-03-31'
+    publisher: 華宏新技股份有限公司
+    quote_check: found
+    title: 一一四年度年報
+    url: https://www.wahhong.com/download/2025rep.pdf#page=75
+  tw.8240#e03:
+    locator: 印刷頁 71，公司目前主要產品之營業比重
+    published_date: '2026-03-31'
+    publisher: 華宏新技股份有限公司
+    quote_check: found
+    title: 一一四年度年報
+    url: https://www.wahhong.com/download/2025rep.pdf#page=75
+  tw.8240#e04:
+    locator: 印刷頁 79，市場佔有率，LCD 材料
+    published_date: '2026-03-31'
+    publisher: 華宏新技股份有限公司
+    quote_check: found
+    title: 一一四年度年報
+    url: https://www.wahhong.com/download/2025rep.pdf#page=83
+  tw.8240#e05:
+    locator: 光電材料，產品介紹
+    published_date: null
+    publisher: 華宏新技股份有限公司
+    quote_check: found
+    title: 產品與應用
+    url: https://www.wahhong.com/product.html?id=pro3
+  tw.8240#e06:
+    locator: 印刷頁 79，市場佔有率，LCD 材料
+    published_date: '2026-03-31'
+    publisher: 華宏新技股份有限公司
+    quote_check: found
+    title: 一一四年度年報
+    url: https://www.wahhong.com/download/2025rep.pdf#page=83
+  tw.8240#e07:
+    locator: 印刷頁 72，公司目前之產品及服務項目
+    published_date: '2026-03-31'
+    publisher: 華宏新技股份有限公司
+    quote_check: found
+    title: 一一四年度年報
+    url: https://www.wahhong.com/download/2025rep.pdf#page=76
+  tw.8240#e08:
+    locator: 機能材料，產品介紹
+    published_date: null
+    publisher: 華宏新技股份有限公司
+    quote_check: found
+    title: 產品與應用
+    url: https://www.wahhong.com/product.html?id=pro3
+  tw.8240#e09:
+    locator: 精密塗佈，產品介紹
+    published_date: null
+    publisher: 華宏新技股份有限公司
+    quote_check: found
+    title: 產品與應用
+    url: https://www.wahhong.com/product.html?id=pro3
   tw.8240#e10:
-    locator: 機能材料／鋰電池模組應用
+    locator: 精密塗佈，產品應用
     published_date: null
     publisher: 華宏新技股份有限公司
     quote_check: found
     title: 產品與應用
-    url: https://www.wahhong.com/product.html
+    url: https://www.wahhong.com/product.html?id=pro3
   tw.8240#e11:
-    locator: 第35頁，附註十四子公司，114年12月31日持股比例
+    locator: 精密元件，研磨拘束環
     published_date: null
     publisher: 華宏新技股份有限公司
     quote_check: found
-    title: 2025年合併財務報告暨會計師查核報告
-    url: https://www.wahhong.com/download/fin/fin_report2025_Q4.pdf
+    title: 產品與應用
+    url: https://www.wahhong.com/product.html?id=pro3
   tw.8240#e12:
-    locator: 第77頁，附表四應收關係人款項
+    locator: 散熱材料和散熱模組，產品介紹
     published_date: null
     publisher: 華宏新技股份有限公司
     quote_check: found
-    title: 2025年合併財務報告暨會計師查核報告
-    url: https://www.wahhong.com/download/fin/fin_report2025_Q4.pdf
+    title: 產品與應用
+    url: https://www.wahhong.com/product.html?id=pro3
   tw.8240#e13:
-    locator: 第78頁，附表五母子公司間業務關係
-    published_date: null
-    publisher: 華宏新技股份有限公司
+    locator: 重大訊息第 8 項，更正後內容
+    published_date: '2026-10-22'
+    publisher: 華宏新技股份有限公司，MoneyDJ 理財網轉載
     quote_check: found
-    title: 2025年合併財務報告暨會計師查核報告
-    url: https://www.wahhong.com/download/fin/fin_report2025_Q4.pdf
+    title: 華宏 更正本公司115年8月關係人交易申報資訊
+    url: https://www.moneydj.com/KMDJ/news/newsviewer.aspx?a=68c508bc-065a-4552-ab34-6fc1a5bf9144
   tw.8240#e14:
-    locator: 第74頁，附表一為他人背書保證
-    published_date: null
+    locator: 第 46 頁，附註二八，關係人名稱及關係
+    published_date: '2026-11-12'
     publisher: 華宏新技股份有限公司
     quote_check: found
-    title: 2025年合併財務報告暨會計師查核報告
-    url: https://www.wahhong.com/download/fin/fin_report2025_Q4.pdf
+    title: 民國115及114年第3季合併財務報告暨會計師核閱報告
+    url: https://www.wahhong.com/download/fin/fin_report2026_Q3.pdf#page=46
   tw.8240#e15:
-    locator: 第78頁，附表五母子公司間業務關係
+    locator: 印刷頁 14，Strategic Report
     published_date: null
-    publisher: 華宏新技股份有限公司
+    publisher: Nanoco Group plc
     quote_check: found
-    title: 2025年合併財務報告暨會計師查核報告
-    url: https://www.wahhong.com/download/fin/fin_report2025_Q4.pdf
+    title: Annual Report and Accounts 2016
+    url: https://wp-nanoco-2020.s3.eu-west-2.amazonaws.com/media/2024/03/annual-report-2016.pdf#page=16
   tw.8240#e16:
-    locator: 第35頁，附註十四子公司
-    published_date: null
-    publisher: 華宏新技股份有限公司
+    locator: 新聞稿首段
+    published_date: '2017-06-30'
+    publisher: Nanoco Group plc
     quote_check: found
-    title: 2025年合併財務報告暨會計師查核報告
-    url: https://www.wahhong.com/download/fin/fin_report2025_Q4.pdf
-  tw.8240#e2:
-    locator: 第73頁，附註三六（三）主要產品收入；單位為新台幣千元
-    published_date: null
-    publisher: 華宏新技股份有限公司
+    title: Nanoco receives first commercial order
+    url: https://www.nanocotechnologies.com/nanoco-receives-first-commercial-order/
+  tw.8240#e17:
+    locator: 第 4 頁，產品與應用，光電材料
+    published_date: '2025-12-16'
+    publisher: 華宏新技股份有限公司，nStock 提供原檔
+    quote_check: unreachable
+    title: 華宏新技股份有限公司2025年度第三季法人說明會
+    url: https://www.nstock.tw/api/v2/stock-financial-report/report?type=0&url=https%3A%2F%2Fmopsov.twse.com.tw%2Fnas%2FSTR%2F824020251216M001.pdf#page=4
+  tw.8240#e18:
+    locator: 首段，桃園新產線
+    published_date: '2026-11-09'
+    publisher: MoneyDJ 理財網
     quote_check: found
-    title: 2025年合併財務報告暨會計師查核報告
-    url: https://www.wahhong.com/download/fin/fin_report2025_Q4.pdf
-  tw.8240#e3:
-    locator: 基本資料／營收比重
-    published_date: null
-    publisher: MoneyDJ／康和證券
-    quote_check: found
-    title: 華宏（8240）基本資料
-    url: https://concords.moneydj.com/z/zc/zca/zca_8240.djhtm
-  tw.8240#e4:
-    locator: 認識華宏
-    published_date: null
-    publisher: 華宏新技股份有限公司
-    quote_check: found
-    title: 關於華宏－認識華宏
-    url: https://www.wahhong.com/about.html
-  tw.8240#e5:
-    locator: 產品介紹／機能材料
-    published_date: null
-    publisher: 華宏新技股份有限公司
-    quote_check: found
-    title: 華宏新技－產品介紹
-    url: https://www.wahhong.com/
-  tw.8240#e6:
-    locator: 精密塗佈／產品介紹
+    title: 華宏佈局AI伺服器散熱，新產線年底啟動
+    url: https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=43c32548-926e-4e6a-bfc8-825f6b6a6ea6
+  tw.8240#e19:
+    locator: 散熱材料和散熱模組，散熱模組的產品應用清單
     published_date: null
     publisher: 華宏新技股份有限公司
     quote_check: found
     title: 產品與應用
-    url: https://www.wahhong.com/product.html
-  tw.8240#e7:
-    locator: 產品介紹／散熱材料和散熱模組
+    url: https://www.wahhong.com/product.html?id=pro3
+  tw.8240#e20:
+    locator: 產品應用，第 2 項 UP 成型材料
     published_date: null
     publisher: 華宏新技股份有限公司
     quote_check: found
-    title: 華宏新技－產品介紹
-    url: https://www.wahhong.com/
-  tw.8240#e8:
-    locator: 精密元件／產品應用／研磨拘束圜
+    title: 粒狀熱固性成型材料
+    url: https://www.wahhong.com/pro_fun2.html
+  tw.8240#e21:
+    locator: 114 年董事會重要決議，114.12.30 第二次臨時會
     published_date: null
     publisher: 華宏新技股份有限公司
     quote_check: found
-    title: 產品與應用
-    url: https://www.wahhong.com/product.html
-  tw.8240#e9:
-    locator: 散熱材料和散熱模組／產品應用／散熱模組
+    title: 董事會重要決議
+    url: https://www.wahhong.com/cov_maj.html
+  tw.8240#e22:
+    locator: 第 19 頁，附註十一，採用權益法之投資
+    published_date: '2026-11-12'
+    publisher: 華宏新技股份有限公司
+    quote_check: found
+    title: 民國115及114年第3季合併財務報告暨會計師核閱報告
+    url: https://www.wahhong.com/download/fin/fin_report2026_Q3.pdf#page=19
+  tw.8240#e23:
+    locator: 第 61 頁，附表六，錦德氣體列及註 1，金額單位為新台幣千元
+    published_date: '2026-11-12'
+    publisher: 華宏新技股份有限公司
+    quote_check: found
+    title: 民國115及114年第3季合併財務報告暨會計師核閱報告
+    url: https://www.wahhong.com/download/fin/fin_report2026_Q3.pdf#page=61
+  tw.8240#e24:
+    locator: 新聞稿首段
+    published_date: null
+    publisher: 華立企業股份有限公司
+    quote_check: found
+    title: 華立併購錦德氣體 切入半導體高門檻混配氣市場
+    url: https://www.wahlee.com/zh-TW/news-detail/5940d561282dc78/675def7ff66ae7b7
+  tw.8240#e25:
+    locator: 113 年董事會重要決議，113.03.13 第二次會議第九案
     published_date: null
     publisher: 華宏新技股份有限公司
     quote_check: found
-    title: 產品與應用
-    url: https://www.wahhong.com/product.html
+    title: 董事會重要決議
+    url: https://www.wahhong.com/cov_maj.html
+  tw.8240#e26:
+    locator: 第 77 頁，附表四，寧波長宏處分不動產列，交易金額與對象欄
+    published_date: '2025-03-11'
+    publisher: 華宏新技股份有限公司
+    quote_check: found
+    title: 民國113及112年度合併財務報告暨會計師查核報告
+    url: https://www.wahhong.com/download/fin/fin_report2024_Q4.pdf#page=77
+  tw.8240#e27:
+    locator: 第 34 頁，附註十一，待出售非流動資產
+    published_date: '2025-03-11'
+    publisher: 華宏新技股份有限公司
+    quote_check: found
+    title: 民國113及112年度合併財務報告暨會計師查核報告
+    url: https://www.wahhong.com/download/fin/fin_report2024_Q4.pdf#page=34
+  tw.8240#e28:
+    locator: 第 19 頁，附註十一，華盛新技轉增資
+    published_date: '2026-11-12'
+    publisher: 華宏新技股份有限公司
+    quote_check: found
+    title: 民國115及114年第3季合併財務報告暨會計師核閱報告
+    url: https://www.wahhong.com/download/fin/fin_report2026_Q3.pdf#page=19
+  tw.8240#e29:
+    locator: 第 19 頁，附註十一，華盛新技清算
+    published_date: '2026-11-12'
+    publisher: 華宏新技股份有限公司
+    quote_check: found
+    title: 民國115及114年第3季合併財務報告暨會計師核閱報告
+    url: https://www.wahhong.com/download/fin/fin_report2026_Q3.pdf#page=19
+  tw.8240#e30:
+    locator: 第 25 頁，附註十三，投資關聯企業及合資變動資訊
+    published_date: '2024-08-08'
+    publisher: 華立企業股份有限公司
+    quote_check: unreachable
+    title: 民國113及112年第2季合併財務報告暨會計師核閱報告
+    url: https://www.wahlee.com/Upload/CFinancialReport/2024-Q2_CFinancialReport.pdf#page=25
+  tw.8240#e31:
+    locator: 印刷頁 68，主要股東名單，基準日為 2026 年 3 月 27 日
+    published_date: '2026-03-31'
+    publisher: 華宏新技股份有限公司
+    quote_check: found
+    title: 一一四年度年報
+    url: https://www.wahhong.com/download/2025rep.pdf#page=72
+  tw.8240#e32:
+    locator: 第 46 頁，附註二八，關係人名稱及關係
+    published_date: '2026-11-12'
+    publisher: 華宏新技股份有限公司
+    quote_check: found
+    title: 民國115及114年第3季合併財務報告暨會計師核閱報告
+    url: https://www.wahhong.com/download/fin/fin_report2026_Q3.pdf#page=46
+  tw.8240#e33:
+    locator: 第 61 頁，附表六，華宏新技投資 Wah Hong Holding 列
+    published_date: '2026-11-12'
+    publisher: 華宏新技股份有限公司
+    quote_check: found
+    title: 民國115及114年第3季合併財務報告暨會計師核閱報告
+    url: https://www.wahhong.com/download/fin/fin_report2026_Q3.pdf#page=61
+  tw.8240#e34:
+    locator: 第 61 頁，附表六，Wah Hong Holding 投資 Wah Hong Technology 列
+    published_date: '2026-11-12'
+    publisher: 華宏新技股份有限公司
+    quote_check: found
+    title: 民國115及114年第3季合併財務報告暨會計師核閱報告
+    url: https://www.wahhong.com/download/fin/fin_report2026_Q3.pdf#page=61
+  tw.8240#e35:
+    locator: 第 61 頁，附表六，華宏新技及 Wah Hong Holding 各自投資 PT Wah Hong Indonesia 列
+    published_date: '2026-11-12'
+    publisher: 華宏新技股份有限公司
+    quote_check: found
+    title: 民國115及114年第3季合併財務報告暨會計師核閱報告
+    url: https://www.wahhong.com/download/fin/fin_report2026_Q3.pdf#page=61
+  tw.8240#e36:
+    locator: 印刷頁 67，轉投資事業綜合持股比例，PT WAH HONG INDONESIA 列
+    published_date: '2026-03-31'
+    publisher: 華宏新技股份有限公司
+    quote_check: found
+    title: 一一四年度年報
+    url: https://www.wahhong.com/download/2025rep.pdf#page=71
+  tw.8240#e37:
+    locator: 第 61 頁，附表六，Wah Ma Technology 列
+    published_date: '2026-11-12'
+    publisher: 華宏新技股份有限公司
+    quote_check: found
+    title: 民國115及114年第3季合併財務報告暨會計師核閱報告
+    url: https://www.wahhong.com/download/fin/fin_report2026_Q3.pdf#page=61
+  tw.8240#e38:
+    locator: 第 20 頁，附註十三，Wah Hong Technology 持有子公司表，蘇州長宏列
+    published_date: '2026-11-12'
+    publisher: 華宏新技股份有限公司
+    quote_check: found
+    title: 民國115及114年第3季合併財務報告暨會計師核閱報告
+    url: https://www.wahhong.com/download/fin/fin_report2026_Q3.pdf#page=20
+  tw.8240#e39:
+    locator: 第 20 頁，附註十三，Wah Hong Technology 持有子公司表，寧波長宏列
+    published_date: '2026-11-12'
+    publisher: 華宏新技股份有限公司
+    quote_check: found
+    title: 民國115及114年第3季合併財務報告暨會計師核閱報告
+    url: https://www.wahhong.com/download/fin/fin_report2026_Q3.pdf#page=20
+  tw.8240#e40:
+    locator: 第 20 頁，附註十三，Wah Hong International 持有子公司表，惠州盛宏列
+    published_date: '2026-11-12'
+    publisher: 華宏新技股份有限公司
+    quote_check: found
+    title: 民國115及114年第3季合併財務報告暨會計師核閱報告
+    url: https://www.wahhong.com/download/fin/fin_report2026_Q3.pdf#page=20

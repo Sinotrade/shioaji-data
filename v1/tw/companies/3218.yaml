@@ -26,123 +26,810 @@ chain_stage:
   stage_name: 通路與醫療服務
   tier: downstream
 primary_chain_position: downstream
-summary_short: 以眼科品牌授權、技術顧問、設備租賃及眼視光商品銷售取得收入。
-summary_long: 大學光以眼視光商品銷售及診所支援服務取得收入，向合作診所提供品牌授權、眼科設備租賃與技術服務。2025年合併營收中，品牌授權、技術與醫學服務占49.82%，商品銷售占25.98%，醫療耗材占15.34%，其餘為顧問及租金收入。商品涵蓋光學眼鏡、隱形眼鏡及大學金三明葉黃素等眼睛保健品，亦銷售眼科藥品耗材。主要直接子公司為太學投資控股與UNIVERSAL GROUP (BVI) INC.，均從事投資控股。
+summary_short: 以眼科診所品牌授權、技術服務、設備租賃與耗材銷售為主，並經營大學眼鏡門市。
+summary_long: 大學光以「e大學」品牌向合作眼科診所提供品牌授權、技術支援及營運顧問，也經營大學眼鏡直營門市。2025年合併營收中，醫學營運部門約占74%，光學營運部門約占26%，其中品牌授權、技術及醫學服務是最大的收入項目。醫學業務另有眼科藥品及醫療耗材銷售、儀器租賃與維修，光學業務則銷售眼鏡、鏡片及隱形眼鏡。2026年，大學光透過品牌授權與林金花眼科診所合作開設斗六大學眼科。
 segments:
 - evidence_ids:
-  - e2
-  id: s1
-  name: 品牌授權、技術與醫學服務收入
+  - e02
+  - e03
+  id: medical
+  name: 醫學營運部門
   period: '2025'
-  revenue_share_pct: 49.82
+  revenue_share_pct: 74
 - evidence_ids:
-  - e2
-  id: s2
-  name: 商品銷售收入
+  - e02
+  - e03
+  id: optical
+  name: 光學營運部門
   period: '2025'
-  revenue_share_pct: 25.98
-- evidence_ids:
-  - e2
-  id: s3
-  name: 醫療耗材收入
-  period: '2025'
-  revenue_share_pct: 15.34
-- evidence_ids:
-  - e2
-  id: s4
-  name: 顧問收入
-  period: '2025'
-  revenue_share_pct: 3.75
-- evidence_ids:
-  - e2
-  id: s5
-  name: 租金收入
-  period: '2025'
-  revenue_share_pct: 5.11
+  revenue_share_pct: 26
 relations:
-  subsidiaries:
-  - as_of: '2025-12-31'
+  competitors:
+  - as_of: 2026-11
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 直接持有100%之投資控股子公司
+    detail: 台灣連鎖驗光配鏡與眼鏡零售
     details:
-    - 直接持有100%之投資控股子公司
-    edge: e8bad9a7484e3
+    - 台灣連鎖驗光配鏡與眼鏡零售
+    edge: e7ae40a8be4c2
     evidence_level: primary
-    id: org.universal-group-bvi-inc
-    name: UNIVERSAL GROUP (BVI) INC.
+    id: tw.5312
+    name: 寶島科
     ranking_basis: unranked
     share_basis: null
     share_pct: null
     weight: 1
-  - as_of: '2025-12-31'
+  customers:
+  - as_of: 2026-03
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 直接持有100%之投資控股子公司
+    detail: 母公司銷貨給集團內子公司
     details:
-    - 直接持有100%之投資控股子公司
-    edge: e137b55eb5577
+    - 母公司銷貨給集團內子公司
+    edge: ecc21e2ceec73
     evidence_level: primary
-    id: org.太學投資控股股份有限公司
+    id: org.taixue-chongde
+    name: 太學崇德股份有限公司
+    ranking_basis: disclosed
+    share_basis: revenue
+    share_pct: 0.61
+    weight: 1
+  - as_of: 2026-03
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 母公司銷貨給集團內子公司
+    details:
+    - 母公司銷貨給集團內子公司
+    edge: e9d3db02dbcd0
+    evidence_level: primary
+    id: org.taixue-zhongke
+    name: 太學中科股份有限公司
+    ranking_basis: disclosed
+    share_basis: revenue
+    share_pct: 0.11
+    weight: 1
+  partners:
+  - as_of: '2026-03-14'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 斗六據點品牌授權合作
+    details:
+    - 斗六據點品牌授權合作
+    edge: e0a25aaaa39f5
+    evidence_level: primary
+    id: org.lin-jinhua-eye-clinic
+    name: 林金花眼科診所
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2024-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 合作診所與醫療評鑑支援
+    details:
+    - 合作診所與醫療評鑑支援
+    edge: e0dcd66bfb52e
+    evidence_level: primary
+    id: org.xinnan-eyecenter-clinic
+    name: 新南大學眼科診所
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  subsidiaries:
+  - as_of: 2026-03
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 台灣醫療器材批發及零售
+    details:
+    - 台灣醫療器材批發及零售
+    edge: e42afddd150d7
+    evidence_level: primary
+    id: org.eyesure
+    name: 愛視樂股份有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2025-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 2025年新設醫療器材通路子公司
+    details:
+    - 2025年新設醫療器材通路子公司
+    edge: e34603ca2ec03
+    evidence_level: primary
+    id: org.taixue-chongde
+    name: 太學崇德股份有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2026-03
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 台灣投資控股子公司
+    details:
+    - 台灣投資控股子公司
+    edge: e17d4894ec709
+    evidence_level: primary
+    id: org.taixue-investment-holdings
     name: 太學投資控股股份有限公司
     ranking_basis: unranked
     share_basis: null
     share_pct: null
     weight: 1
+  - as_of: 2025-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 2025年新設醫療器材通路子公司
+    details:
+    - 2025年新設醫療器材通路子公司
+    edge: e05eb02156194
+    evidence_level: primary
+    id: org.taixue-keelung
+    name: 太學基隆股份有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2026-03
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 中國大陸眼科器械貿易
+    details:
+    - 中國大陸眼科器械貿易
+    edge: e83a6534d48a0
+    evidence_level: primary
+    id: org.taixue-shanghai-medical-device
+    name: 太學（上海）醫療器械貿易有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2026-03
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 中國大陸醫療項目投資
+    details:
+    - 中國大陸醫療項目投資
+    edge: e3f22ece93cfc
+    evidence_level: primary
+    id: org.taixue-zhejiang-medical-investment
+    name: 太學醫療投資管理（浙江）有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2026-03
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 台灣醫療器材與西藥通路
+    details:
+    - 台灣醫療器材與西藥通路
+    edge: ebb35e3b37e21
+    evidence_level: primary
+    id: org.taixue-zhongke
+    name: 太學中科股份有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2026-03
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 境外投資控股子公司
+    details:
+    - 境外投資控股子公司
+    edge: eb9293d80e930
+    evidence_level: primary
+    id: org.universal-group-bvi
+    name: UNIVERSAL GROUP (BVI) INC.
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  suppliers:
+  - as_of: 2024-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 視光商品供應
+    details:
+    - 視光商品供應
+    edge: e51d6917caaf5
+    evidence_level: primary
+    id: org.coopervision
+    name: 美商酷柏光學CooperVision
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2024-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 眼科儀器設備及耗材
+    details:
+    - 眼科儀器設備及耗材
+    edge: e74fb41c89f0b
+    evidence_level: primary
+    id: org.eyecare-tech
+    name: 科明儀器股份有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2024-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 雷射視力矯正用耗材
+    details:
+    - 雷射視力矯正用耗材
+    edge: e15cff48b29b5
+    evidence_level: primary
+    id: org.zeiss
+    name: ZEISS
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2024-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 視光商品供應
+    details:
+    - 視光商品供應
+    edge: e850cdddfb2b3
+    evidence_level: primary
+    id: tw.6747
+    name: 亨泰光學股份有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2025-08
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 保健食品供應
+    details:
+    - 保健食品供應
+    edge: e665b2ca2281a
+    evidence_level: primary
+    id: tw.6846
+    name: 綠茵
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2026-05
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 眼科儀器設備及耗材
+    details:
+    - 眼科儀器設備及耗材
+    edge: e0b982a4bae57
+    evidence_level: primary
+    id: us.ALC
+    name: 瑞士商愛爾康Alcon
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  transactions:
+  - amount: 每年度新台幣1,000萬元
+    as_of: 2025-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 子公司參與愛視樂增資
+    details:
+    - 子公司參與愛視樂增資
+    edge: e3853d14e5121
+    event_date: null
+    events:
+    - amount: 每年度新台幣1,000萬元
+      detail: 子公司參與愛視樂增資
+      event_date: null
+    evidence_level: primary
+    id: org.eyesure
+    name: 愛視樂股份有限公司
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: 人民幣4,500萬元
+    as_of: '2026-05-11'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 收購太學醫療投資管理（浙江）剩餘30%股權
+    details:
+    - 收購太學醫療投資管理（浙江）剩餘30%股權
+    edge: e71de4835a58e
+    event_date: '2026-05-11'
+    events:
+    - amount: 人民幣4,500萬元
+      detail: 收購太學醫療投資管理（浙江）剩餘30%股權
+      event_date: '2026-05-11'
+    evidence_level: primary
+    id: org.hangzhou-dian-holdings
+    name: 杭州迪安控股有限公司
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: 計畫投資人民幣5,000萬元
+    as_of: '2026-05-20'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 蘇州眼科醫院設立投資案
+    details:
+    - 蘇州眼科醫院設立投資案
+    edge: e99b8a59264f0
+    event_date: '2026-01-12'
+    events:
+    - amount: 計畫投資人民幣5,000萬元
+      detail: 蘇州眼科醫院設立投資案
+      event_date: '2026-01-12'
+    evidence_level: primary
+    id: org.jiangsu-taixue-eye-hospital
+    name: 江蘇太學眼科醫院有限公司
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: 新台幣3,500萬元
+    as_of: '2026-04-01'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 取得太學精華少數股權
+    details:
+    - 取得太學精華少數股權
+    edge: e4fb6fd497f86
+    event_date: '2024-01-19'
+    events:
+    - amount: 新台幣3,500萬元
+      detail: 取得太學精華少數股權
+      event_date: '2024-01-19'
+    evidence_level: primary
+    id: org.taixue-jinghua
+    name: 太學精華股份有限公司
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: 擬新增900萬美元
+    as_of: '2026-05-27'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 擬新增中國大陸投資額度
+    details:
+    - 擬新增中國大陸投資額度
+    - 集團內現金增資
+    edge: e0c70e80643c9
+    event_date: '2026-05-11'
+    events:
+    - amount: 300萬美元
+      detail: 集團內現金增資
+      event_date: '2026-05-27'
+    - amount: 擬新增900萬美元
+      detail: 擬新增中國大陸投資額度
+      event_date: '2026-05-11'
+    evidence_level: primary
+    id: org.taixue-shanghai-medical-device
+    name: 太學（上海）醫療器械貿易有限公司
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: 新台幣3,210萬元
+    as_of: '2026-05-11'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 取得太學中都少數股權
+    details:
+    - 取得太學中都少數股權
+    edge: e0c44b49fb8cb
+    event_date: '2024-01-19'
+    events:
+    - amount: 新台幣3,210萬元
+      detail: 取得太學中都少數股權
+      event_date: '2024-01-19'
+    evidence_level: primary
+    id: org.taixue-zhongdu
+    name: 太學中都股份有限公司
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: 新台幣1,750萬元
+    as_of: '2026-01-15'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 2025年取得太學中科少數股權
+    details:
+    - 2025年取得太學中科少數股權
+    - 2026年增購太學中科少數股權
+    edge: e4f439005d928
+    event_date: '2025-12-15'
+    events:
+    - amount: 新台幣1,750萬元
+      detail: 2026年增購太學中科少數股權
+      event_date: '2026-01-15'
+    - amount: 新台幣1,750萬元
+      detail: 2025年取得太學中科少數股權
+      event_date: '2025-12-15'
+    evidence_level: primary
+    id: org.taixue-zhongke
+    name: 太學中科股份有限公司
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: 新台幣177,674,912元
+    as_of: '2026-07-08'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 取得台積電普通股作財務投資
+    details:
+    - 取得台積電普通股作財務投資
+    edge: e0213dcf2bb0e
+    event_date: '2026-06-08'
+    events:
+    - amount: 新台幣184,482,975元
+      detail: 取得台積電普通股作財務投資
+      event_date: '2026-07-08'
+    - amount: 新台幣214,496,475元
+      detail: 取得台積電普通股作財務投資
+      event_date: '2026-06-25'
+    - amount: 新台幣177,674,912元
+      detail: 取得台積電普通股作財務投資
+      event_date: '2026-06-08'
+    evidence_level: primary
+    id: tw.2330
+    name: 台積電
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+unresolved_mentions:
+- 數家合作之大學眼科診所，年報重要契約以集合名稱揭露
+- 光學門市顧客
+- 2024年年報代稱甲與乙的進貨廠商
+- 太學精華、太學中都及太學中科股權交易的原少數股東
 website: www.uvb.com.tw/
 tax_id: '84926791'
 incorporated: '1994-08-03'
 listed: '2004-11-29'
-as_of: '2026-10-18'
+as_of: '2026-11-26'
 confidence: ai_cross_checked
 has_research: true
 evidence:
-  tw.3218#e2:
-    locator: 第103頁／肆、營運概況／營業比重；2025年合併營收組成
-    published_date: '2026-03-31'
+  tw.3218#e02:
+    locator: 第24頁事業別營收結構，2025年醫學事業及光學事業
+    published_date: '2026-03-06'
+    publisher: 大學光學科技股份有限公司
+    quote_check: unreachable
+    title: FY2025法說報告
+    url: https://www.nstock.tw/api/v2/stock-financial-report/report?type=0&url=https%3A%2F%2Fmopsov.twse.com.tw%2Fnas%2FSTR%2F321820260305M001.pdf
+  tw.3218#e03:
+    locator: 第65頁附註三十六外部客戶收入，醫學、光學及合計欄。第46頁附註二十三各營業收入項目。
+    published_date: '2026-03-05'
     publisher: 大學光學科技股份有限公司
     quote_check: found
-    title: 大學光學科技股份有限公司114年度年報
-    url: https://www.uvb.com.tw/file/annual/2025-2.pdf
-  tw.3218#e3:
-    locator: 「e大學」品牌授權 發展通路平台
+    title: 2025年合併財務報告暨會計師查核報告
+    url: https://www.uvb.com.tw/file/quarterly/2025-4.pdf#page=65
+  tw.3218#e04:
+    locator: 「e大學」品牌授權發展通路平台
     published_date: null
     publisher: 大學光學科技股份有限公司
     quote_check: not_found
-    title: 合作診所 顧問諮詢
-    url: https://uvb.com.tw/service/
-  tw.3218#e4:
-    locator: 公司基本資訊／主要經營業務
+    title: 合作診所顧問諮詢
+    url: https://www.uvb.com.tw/service/
+  tw.3218#e05:
+    locator: 第24頁事業別營收結構，技術醫學服務、醫療耗材、顧問及租賃列
+    published_date: '2026-03-06'
+    publisher: 大學光學科技股份有限公司
+    quote_check: unreachable
+    title: FY2025法說報告
+    url: https://www.nstock.tw/api/v2/stock-financial-report/report?type=0&url=https%3A%2F%2Fmopsov.twse.com.tw%2Fnas%2FSTR%2F321820260305M001.pdf
+  tw.3218#e06:
+    locator: 企業簡介
     published_date: null
     publisher: 大學光學科技股份有限公司
     quote_check: not_found
-    title: 公司基本資訊
-    url: https://uvb.com.tw/investor/
-  tw.3218#e5:
+    title: 集團簡介
+    url: https://www.uvb.com.tw/about/
+  tw.3218#e07:
     locator: 大學眼鏡服務項目
     published_date: null
     publisher: 大學光學科技股份有限公司
     quote_check: not_found
     title: 大學眼鏡
-    url: https://uvb.com.tw/service/service_a02/
-  tw.3218#e6:
-    locator: 第103頁／目前商品（服務）項目
-    published_date: '2026-03-31'
-    publisher: 大學光學科技股份有限公司
+    url: https://www.uvb.com.tw/service/service_a02/
+  tw.3218#e09:
+    locator: 第1頁第2.3、2.5及2.7節，衛授食字第1131611195號公告附件
+    published_date: '2025-01-14'
+    publisher: 衛生福利部食品藥物管理署
     quote_check: found
-    title: 大學光學科技股份有限公司114年度年報
-    url: https://www.uvb.com.tw/file/annual/2025-2.pdf
-  tw.3218#e7:
-    locator: 第33頁／附註十三、子公司／投資公司為大學光學科技股份有限公司之列
+    title: 愛視樂植入式人工晶體上市後安全監視計畫書
+    url: https://www.fda.gov.tw/tc/includes/GetFile.ashx?id=f638724701190758403&type=1
+  tw.3218#e10:
+    locator: 供應商管理實施情形，國際供應鏈
+    published_date: null
+    publisher: 大學光學科技股份有限公司
+    quote_check: not_found
+    title: 供應商管理
+    url: https://www.uvb.com.tw/investor/investor_a05_02
+  tw.3218#e11:
+    locator: 第110頁主要原料之供應狀況，儀器設備及其耗材列與其下敘述
     published_date: null
     publisher: 大學光學科技股份有限公司
     quote_check: found
-    title: 大學光學科技股份有限公司及子公司114年度合併財務報告
-    url: https://www.uvb.com.tw/file/quarterly/2025-4.pdf
-  tw.3218#e8:
-    locator: 第33頁／附註十三、子公司／投資公司為大學光學科技股份有限公司之列
+    title: 一一三年度年報
+    url: https://www.uvb.com.tw/file/annual/2024-2.pdf
+  tw.3218#e12:
+    locator: 內文首段
+    published_date: '2026-05-11'
+    publisher: CNEWS匯流新聞網，民視財經網刊載
+    quote_check: found
+    title: 大學眼科導入超微創全眼手術平台　一站式照護視力健康
+    url: https://finance.ftvnews.com.tw/news/detail/2026511W0241
+  tw.3218#e13:
+    locator: 第110頁主要原料之供應狀況，眼鏡光學類進貨廠商
     published_date: null
     publisher: 大學光學科技股份有限公司
     quote_check: found
-    title: 大學光學科技股份有限公司及子公司114年度合併財務報告
-    url: https://www.uvb.com.tw/file/quarterly/2025-4.pdf
+    title: 一一三年度年報
+    url: https://www.uvb.com.tw/file/annual/2024-2.pdf
+  tw.3218#e14:
+    locator: 供應商管理實施情形，在地化供應
+    published_date: null
+    publisher: 大學光學科技股份有限公司
+    quote_check: not_found
+    title: 供應商管理
+    url: https://www.uvb.com.tw/investor/investor_a05_02
+  tw.3218#e15:
+    locator: 主旨及公告事項
+    published_date: '2025-11-05'
+    publisher: 證券櫃檯買賣中心
+    quote_check: found
+    title: 亨泰光學有價證券停止及終止櫃檯買賣公告
+    url: https://www.tpex.org.tw/storage/eb_data/11411/11402027051.html
+  tw.3218#e16:
+    locator: 第33頁附註十三子公司，愛視樂列
+    published_date: '2026-03-05'
+    publisher: 大學光學科技股份有限公司
+    quote_check: found
+    title: 2025年合併財務報告暨會計師查核報告
+    url: https://www.uvb.com.tw/file/quarterly/2025-4.pdf#page=33
+  tw.3218#e17:
+    locator: 公司基本資料及出進口廠商英文名稱
+    published_date: null
+    publisher: 經濟部
+    quote_check: unreachable
+    title: 科明儀器股份有限公司商工登記
+    url: https://findbiz.nat.gov.tw/fts/company/54275531
+  tw.3218#e18:
+    locator: 公司名稱及股票代號
+    published_date: null
+    publisher: 證券櫃檯買賣中心
+    quote_check: found
+    title: 綠茵生技公司基本資料
+    url: https://www.tpex.org.tw/storage/emerging_register/2022/04/1649306549_10316_CH_6846.pdf
+  tw.3218#e19:
+    locator: 2026年3月16日新聞項目
+    published_date: '2026-03-16'
+    publisher: 大學眼科
+    quote_check: not_found
+    title: 深入雲林！斗六大學眼科與大學眼鏡盛大開幕 捐贈公益眼鏡回饋地方
+    url: https://www.eyedoctor.com.tw/News
+  tw.3218#e20:
+    locator: 新聞內文首段
+    published_date: '2026-03-14'
+    publisher: 雲林縣政府
+    quote_check: unreachable
+    title: 眼科診所捐贈百萬公益配鏡券予縣府
+    url: https://www.yunlin.gov.tw/News_Content.aspx?n=1244&s=584087
+  tw.3218#e21:
+    locator: 關於大學光學，品牌授權合作診所。報告載明2025年8月發行。
+    published_date: null
+    publisher: 大學光學科技股份有限公司
+    quote_check: found
+    title: 2024永續報告書
+    url: https://www.uvb.com.tw/file/financial/pdf6/113%E5%B9%B4%E6%B0%B8%E7%BA%8C%E5%A0%B1%E5%91%8A%E6%9B%B8.pdf
+  tw.3218#e22:
+    locator: 眼鏡通路事業群簡介
+    published_date: null
+    publisher: 金可集團
+    quote_check: found
+    title: 眼鏡通路事業群
+    url: https://www.ginko.com.tw/about2_tw_2.php
+  tw.3218#e23:
+    locator: 第52頁附表四，大學光對太學中科銷貨列
+    published_date: '2026-05-11'
+    publisher: 大學光學科技股份有限公司
+    quote_check: found
+    title: 2026年第一季合併財務報告暨會計師核閱報告
+    url: https://www.uvb.com.tw/file/quarterly/2026-1.pdf#page=52
+  tw.3218#e24:
+    locator: 第52頁附表四，大學光對太學崇德銷貨列
+    published_date: '2026-05-11'
+    publisher: 大學光學科技股份有限公司
+    quote_check: found
+    title: 2026年第一季合併財務報告暨會計師核閱報告
+    url: https://www.uvb.com.tw/file/quarterly/2026-1.pdf#page=52
+  tw.3218#e25:
+    locator: 第33頁附註十三子公司，太學投資控股列
+    published_date: '2026-03-05'
+    publisher: 大學光學科技股份有限公司
+    quote_check: found
+    title: 2025年合併財務報告暨會計師查核報告
+    url: https://www.uvb.com.tw/file/quarterly/2025-4.pdf#page=33
+  tw.3218#e26:
+    locator: 第53頁附表五，太學投資控股及其子公司列
+    published_date: '2026-05-11'
+    publisher: 大學光學科技股份有限公司
+    quote_check: found
+    title: 2026年第一季合併財務報告暨會計師核閱報告
+    url: https://www.uvb.com.tw/file/quarterly/2026-1.pdf#page=53
+  tw.3218#e27:
+    locator: 第17頁附註十三子公司，UNIVERSAL GROUP (BVI) INC. 列
+    published_date: '2026-05-11'
+    publisher: 大學光學科技股份有限公司
+    quote_check: found
+    title: 2026年第一季合併財務報告暨會計師核閱報告
+    url: https://www.uvb.com.tw/file/quarterly/2026-1.pdf#page=17
+  tw.3218#e28:
+    locator: 第54頁附表六，太學（上海）列的間接投資方式及持股比率
+    published_date: '2026-05-11'
+    publisher: 大學光學科技股份有限公司
+    quote_check: found
+    title: 2026年第一季合併財務報告暨會計師核閱報告
+    url: https://www.uvb.com.tw/file/quarterly/2026-1.pdf#page=54
+  tw.3218#e29:
+    locator: 重大訊息第5至9項，被投資公司、金額及營業項目
+    published_date: '2026-05-11'
+    publisher: 大學光學科技股份有限公司，MoneyDJ轉載公開資訊觀測站公告
+    quote_check: found
+    title: 大學光董事會通過擬增加對外投資額度公告
+    url: https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=32326685-c8e6-44fb-9e52-ac6e23f9a911
+  tw.3218#e30:
+    locator: 第54頁附表六，太學醫療投資管理（浙江）列
+    published_date: '2026-05-11'
+    publisher: 大學光學科技股份有限公司
+    quote_check: found
+    title: 2026年第一季合併財務報告暨會計師核閱報告
+    url: https://www.uvb.com.tw/file/quarterly/2026-1.pdf#page=54
+  tw.3218#e31:
+    locator: 第19頁附註十三備註4及第35頁附註二十七，兩次股權交易
+    published_date: '2026-05-11'
+    publisher: 大學光學科技股份有限公司
+    quote_check: found
+    title: 2026年第一季合併財務報告暨會計師核閱報告
+    url: https://www.uvb.com.tw/file/quarterly/2026-1.pdf#page=35
+  tw.3218#e32:
+    locator: 附註十三子公司備註5
+    published_date: '2025-08-13'
+    publisher: 大學光學科技股份有限公司
+    quote_check: found
+    title: 2025年第二季合併財務報告暨會計師核閱報告
+    url: https://www.uvb.com.tw/file/quarterly/2025-2.pdf
+  tw.3218#e33:
+    locator: 第33頁附註十三太學基隆列及第34至35頁備註6
+    published_date: '2026-03-05'
+    publisher: 大學光學科技股份有限公司
+    quote_check: found
+    title: 2025年合併財務報告暨會計師查核報告
+    url: https://www.uvb.com.tw/file/quarterly/2025-4.pdf#page=34
+  tw.3218#e34:
+    locator: 民國115年5月11日審計委員會及董事會決議
+    published_date: null
+    publisher: 大學光學科技股份有限公司
+    quote_check: found
+    title: 審計委員會工作重點與決議事項
+    url: https://www.uvb.com.tw/file/%E5%AF%A9%E8%A8%88%E5%A7%94%E5%93%A1%E6%9C%83%E5%B7%A5%E4%BD%9C%E9%87%8D%E9%BB%9E%E8%88%87%E6%B1%BA%E8%AD%B0%E4%BA%8B%E9%A0%85.pdf
+  tw.3218#e35:
+    locator: 第35頁附註二十六第二款，2024年1月19日持股變動及給付對價
+    published_date: null
+    publisher: 大學光學科技股份有限公司
+    quote_check: found
+    title: 2024年第一季合併財務報告暨會計師核閱報告
+    url: https://www.uvb.com.tw/file/quarterly/2024-1.pdf#page=35
+  tw.3218#e36:
+    locator: 第18頁附註十三備註1，太學精華持股變動與清算
+    published_date: '2026-05-11'
+    publisher: 大學光學科技股份有限公司
+    quote_check: found
+    title: 2026年第一季合併財務報告暨會計師核閱報告
+    url: https://www.uvb.com.tw/file/quarterly/2026-1.pdf#page=18
+  tw.3218#e37:
+    locator: 第19頁附註十三備註2，太學中都持股變動與清算
+    published_date: '2026-05-11'
+    publisher: 大學光學科技股份有限公司
+    quote_check: found
+    title: 2026年第一季合併財務報告暨會計師核閱報告
+    url: https://www.uvb.com.tw/file/quarterly/2026-1.pdf#page=19
+  tw.3218#e38:
+    locator: 第34頁附註十三備註4及第54頁附註二十七第二款
+    published_date: '2026-03-05'
+    publisher: 大學光學科技股份有限公司
+    quote_check: found
+    title: 2025年合併財務報告暨會計師查核報告
+    url: https://www.uvb.com.tw/file/quarterly/2025-4.pdf#page=54
+  tw.3218#e39:
+    locator: 第34頁附註十三備註3，愛視樂增資
+    published_date: '2026-03-05'
+    publisher: 大學光學科技股份有限公司
+    quote_check: found
+    title: 2025年合併財務報告暨會計師查核報告
+    url: https://www.uvb.com.tw/file/quarterly/2025-4.pdf#page=34
+  tw.3218#e40:
+    locator: 重大訊息第5、6、14及40項，原公告事發日為2026年5月11日
+    published_date: '2026-05-12'
+    publisher: 大學光學科技股份有限公司，MoneyDJ轉載公開資訊觀測站公告
+    quote_check: found
+    title: 太學（江蘇）取得太學醫療投資管理（浙江）股權公告
+    url: https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=aed7a332-495e-4165-a2f1-571686d5d754
+  tw.3218#e41:
+    locator: 民國115年5月11日對大陸地區投資額度案
+    published_date: null
+    publisher: 大學光學科技股份有限公司
+    quote_check: found
+    title: 審計委員會工作重點與決議事項
+    url: https://www.uvb.com.tw/file/%E5%AF%A9%E8%A8%88%E5%A7%94%E5%93%A1%E6%9C%83%E5%B7%A5%E4%BD%9C%E9%87%8D%E9%BB%9E%E8%88%87%E6%B1%BA%E8%AD%B0%E4%BA%8B%E9%A0%85.pdf
+  tw.3218#e42:
+    locator: 重大訊息第1、4、11及14項
+    published_date: '2026-05-27'
+    publisher: 大學光學科技股份有限公司，第一銀行轉載公開資訊觀測站公告
+    quote_check: found
+    title: 太學（上海）醫療器械貿易有限公司董事會決議現金增資公告
+    url: https://wealth.firstbank.com.tw/investment-tips/trend-insight/news/news-detail?id=%7BFF512CED-3B80-480E-B8A5-1A0DDC37DE1E%7D
+  tw.3218#e43:
+    locator: 第20頁中國大陸展店計畫，江蘇太學眼科醫院
+    published_date: '2026-03-06'
+    publisher: 大學光學科技股份有限公司
+    quote_check: unreachable
+    title: FY2025法說報告
+    url: https://www.nstock.tw/api/v2/stock-financial-report/report?type=0&url=https%3A%2F%2Fmopsov.twse.com.tw%2Fnas%2FSTR%2F321820260305M001.pdf
+  tw.3218#e44:
+    locator: 正文首段
+    published_date: '2026-01-13'
+    publisher: 蘇州市相城區人民政府
+    quote_check: found
+    title: 外商獨資眼科醫院落戶相城
+    url: https://www.suzhou.gov.cn/szsrmzf/qxkx/202601/ee8572b11095475e9f5cd72ae29df4c8.shtml
+  tw.3218#e45:
+    locator: 設置單位、醫療機構類別及投資總額
+    published_date: '2026-05-20'
+    publisher: 江蘇省衛生健康委員會
+    quote_check: found
+    title: 江蘇省衛生健康委擬批准設置蘇州太學眼科醫院公示書
+    url: https://wjw.jiangsu.gov.cn/art/2026/5/20/art_49511_11773592.html
+  tw.3218#e46:
+    locator: 重大訊息第1、2、5及10項
+    published_date: '2026-06-08'
+    publisher: 大學光學科技股份有限公司，MoneyDJ轉載公開資訊觀測站公告
+    quote_check: found
+    title: 大學光6月4日至8日取得台積電普通股公告
+    url: https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=33762152-6f48-4419-bd74-78abbb782138
+  tw.3218#e47:
+    locator: 重大訊息第1、2、5及10項
+    published_date: '2026-06-25'
+    publisher: 大學光學科技股份有限公司，鉅亨網轉載公開資訊觀測站公告
+    quote_check: found
+    title: 大學光取得有價證券公告
+    url: https://news.cnyes.com/news/id/6512355
+  tw.3218#e48:
+    locator: 重大訊息第1、2、5及10項
+    published_date: '2026-07-08'
+    publisher: 大學光學科技股份有限公司，鉅亨網轉載公開資訊觀測站公告
+    quote_check: found
+    title: 大學光取得有價證券公告
+    url: https://news.cnyes.com/news/id/6527676

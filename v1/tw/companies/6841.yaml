@@ -14,9 +14,9 @@ industry:
   l2: health.devices
   l2_name: 醫療器材與服務
   l2_name_en: Medical Devices & Services
-  l3: med.devices
-  l3_name: 醫療器材
-  l3_name_en: Medical Devices
+  l3: med.services
+  l3_name: 醫療服務與通路
+  l3_name_en: Healthcare Services & Distribution
 chain: chain.biotech
 chain_stage:
   agreement: both
@@ -25,9 +25,41 @@ chain_stage:
   stage: null
   stage_name: null
   tier: null
-primary_chain_position: unknown
-summary_short: 提供醫療影像AI軟體與客製化雲端生醫平台服務。
-summary_long: 長佳智能提供醫療影像人工智慧軟體及客製化雲端生醫平台服務。AutoSeg以深度學習自動勾勒放射治療所需的危及器官與淋巴區域；骨齡系統分析兒童及青少年左手X光影像，輔助評估骨齡。急診與放射影像產品涵蓋腦出血、腦中線偏移及胸腔X光異常偵測，部分功能仍屬研究用途或審核中。雲端平台採模組化設計，依需求提供客製化服務。此外，公司透過子公司長聯科技開發生成式AI照護機器人，應用包含導覽、衛教諮詢及送藥支援。
+primary_chain_position: downstream
+summary_short: 合併營收以商品銷售為主，另提供醫療AI軟體、雲端生醫平台與醫療資料分析。
+summary_long: 長佳智能2025年合併營收為新臺幣3.79億元，其中商品銷售占74.15%，雲端生醫平台、醫療人工智慧及醫療大數據分別占12.6%、11.77%及1.48%。集團的商品收入包含保健產品販售，間接子公司康健生活國際銷售益生菌等產品。長佳智能開發放射治療器官自動勾勒系統與急診影像輔助判讀軟體，並提供基因檢測結果分析、健檢排程及醫療資料分析服務。長佳智能與群聯電子等共同投資成立長聯科技，由長聯科技與中國醫藥大學附設醫院共同研發照護機器人愛寶。
+segments:
+- evidence_ids:
+  - e02
+  - e06
+  - e07
+  id: goods
+  name: 商品銷售收入
+  period: '2025'
+  revenue_share_pct: 74.15
+- evidence_ids:
+  - e03
+  - e10
+  - e11
+  id: cloud_biomedical
+  name: 雲端生醫平台
+  period: '2025'
+  revenue_share_pct: 12.6
+- evidence_ids:
+  - e04
+  - e08
+  - e09
+  id: medical_ai
+  name: 醫療人工智慧
+  period: '2025'
+  revenue_share_pct: 11.77
+- evidence_ids:
+  - e05
+  - e12
+  id: medical_data
+  name: 醫療大數據
+  period: '2025'
+  revenue_share_pct: 1.48
 main_theme: theme.robotics
 themes:
 - also: []
@@ -35,32 +67,264 @@ themes:
   theme: theme.robotics
   tier: downstream
 relations:
-  subsidiaries:
-  - as_of: '2026-03-31'
+  competitors:
+  - as_of: 2025-02
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 開發生成式AI照護機器人的子公司
+    detail: 臺灣AI心電圖分析醫材
     details:
-    - 開發生成式AI照護機器人的子公司
-    edge: ed265ff5b4f18
+    - 臺灣AI心電圖分析醫材
+    edge: e5a5c6421a3de
     evidence_level: primary
-    id: org.chang-lian-technology
+    id: org.gigamobility
+    name: 巨量移動科技股份有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  customers:
+  - as_of: '2025-12-31'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 合併財報揭露的關係人營業收入
+    details:
+    - 合併財報揭露的關係人營業收入
+    edge: e3aa6495a6e5a
+    evidence_level: primary
+    id: org.asia-university-hospital
+    name: 亞洲大學附屬醫院
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-06-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: AI醫療輔助診斷系統採購
+    details:
+    - AI醫療輔助診斷系統採購
+    edge: e66cf7e64c984
+    evidence_level: primary
+    id: org.cmuh
+    name: 中國醫藥大學附設醫院
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-03-13'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 四項AI醫療輔助診斷系統
+    details:
+    - 四項AI醫療輔助診斷系統
+    edge: ed01db7aacf64
+    evidence_level: other
+    id: org.dachien-general-hospital
+    name: 大千綜合醫院
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-06-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 合併財報揭露的關係人營業收入
+    details:
+    - 合併財報揭露的關係人營業收入
+    edge: ef3be8bd86f03
+    evidence_level: primary
+    id: org.tainan-municipal-annan-hospital
+    name: 臺南市立安南醫院
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-06-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 合併財報揭露的關係人營業收入
+    details:
+    - 合併財報揭露的關係人營業收入
+    edge: e485cbc392c5c
+    evidence_level: primary
+    id: org.xueding-biotech
+    name: 學鼎生技股份有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  partners:
+  - as_of: '2024-08-13'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 腎臟照護AI共同開發
+    details:
+    - 腎臟照護AI共同開發
+    edge: e867dbc41fdfc
+    evidence_level: primary
+    id: org.awak-technologies
+    name: AWAK Technologies
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-08-25'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 照護機器人臨床場域驗證
+    details:
+    - 照護機器人臨床場域驗證
+    edge: eab50227e0919
+    evidence_level: primary
+    id: org.cmuh
+    name: 中國醫藥大學附設醫院
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2021-01
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 遠距會診影像AI判讀
+    details:
+    - 遠距會診影像AI判讀
+    edge: e564fa999290b
+    evidence_level: primary
+    id: tw.4904
+    name: 遠傳
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  subsidiaries:
+  - as_of: '2026-06-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 全資子公司
+    details:
+    - 全資子公司
+    edge: ed08577b81db9
+    evidence_level: primary
+    id: org.changying-technology
+    name: 長穎科技股份有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-06-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 偉裕生技全資持有的間接子公司
+    details:
+    - 偉裕生技全資持有的間接子公司
+    edge: eb20d0193a16e
+    evidence_level: primary
+    id: org.vitaphile
+    name: 康健生活國際股份有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-06-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 長穎科技持股51%的間接子公司
+    details:
+    - 長穎科技持股51%的間接子公司
+    edge: ec8112ddd5440
+    evidence_level: primary
+    id: org.weiyu-biotech
+    name: 偉裕生技股份有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-10-31'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 智慧醫療照護機器人子公司
+    details:
+    - 智慧醫療照護機器人子公司
+    edge: e0c1358c17528
+    evidence_level: primary
+    id: tw.7986
     name: 長聯科技股份有限公司
     ranking_basis: unranked
     share_basis: null
     share_pct: null
     weight: 1
-  transactions:
-  - amount: null
-    as_of: '2025-03-27'
+  suppliers:
+  - as_of: '2026-06-30'
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 合資設立長聯科技，開發生成式AI醫療照護機器人
+    detail: 人體保健資訊資料集授權
     details:
+    - 人體保健資訊資料集授權
+    edge: e860cc35efdce
+    evidence_level: primary
+    id: org.china-medical-university-tw
+    name: 中國醫藥大學
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-06-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 放射治療研究服務
+    details:
+    - 放射治療研究服務
+    edge: ee0436888cd0d
+    evidence_level: primary
+    id: org.intrinsic-imaging
+    name: Intrinsic Imaging, LLC
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-06-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 人力韌性系統委託開發
+    details:
+    - 人力韌性系統委託開發
+    edge: ed3e7c8a14c23
+    evidence_level: primary
+    id: org.liandian-digital
+    name: 聯點數創商行
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-06-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 醫療影像專案委託服務
+    details:
+    - 醫療影像專案委託服務
+    edge: ee9ae3ef2600a
+    evidence_level: primary
+    id: org.segmed
+    name: Segmed, Inc.
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  transactions:
+  - amount: 新臺幣2億元
+    as_of: '2025-04-18'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 共同投資設立長聯科技
+    details:
+    - 共同投資設立長聯科技
     - 合資設立長聯科技，開發生成式AI醫療照護機器人
     edge: e399905c6955f
     event_date: '2025-03-27'
     events:
+    - amount: 新臺幣2億元
+      detail: 共同投資設立長聯科技
+      event_date: '2025-03-27'
     - amount: null
       detail: 合資設立長聯科技，開發生成式AI醫療照護機器人
       event_date: '2025-03-27'
@@ -71,89 +335,361 @@ relations:
     role: party
     share_basis: null
     share_pct: null
+    weight: 2
+  - amount: null
+    as_of: 2025-04
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 參與磐石醫藥生技A輪募資
+    details:
+    - 參與磐石醫藥生技A輪募資
+    edge: e26ab45a78cc3
+    event_date: null
+    events:
+    - amount: null
+      detail: 參與磐石醫藥生技A輪募資
+      event_date: null
+    evidence_level: primary
+    id: org.rock-biomedical
+    name: 磐石醫藥生技股份有限公司
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
     weight: 1
+  - amount: 新臺幣1,000萬元
+    as_of: '2025-12-31'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 取得無形資產
+    details:
+    - 取得無形資產
+    edge: eba6be073dac3
+    event_date: null
+    events:
+    - amount: 新臺幣1,000萬元
+      detail: 取得無形資產
+      event_date: null
+    evidence_level: primary
+    id: org.聖安生醫股份有限公司
+    name: 聖安生醫股份有限公司
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: 新台幣450,040,000元
+    as_of: '2026-04-10'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 認購長聯科技現金增資
+    details:
+    - 認購長聯科技現金增資
+    edge: e9ed94d0f3612
+    event_date: '2026-03-31'
+    events:
+    - amount: 新台幣450,040,000元
+      detail: 認購長聯科技現金增資
+      event_date: '2026-03-31'
+    evidence_level: primary
+    id: tw.7986
+    name: 長聯科技股份有限公司
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+unresolved_mentions:
+- 法說會簡報所列的新加坡國際醫材廠
+- 法說會簡報所列的某國際級乳業公司
+- 法說會簡報所列的某臺灣母嬰品牌
+- 法說會簡報所列的某壽險公司
+- 法說會簡報所列的某直線加速器供應商
 website: https://www.everfortuneai.com.tw/
 tax_id: '50824681'
 incorporated: '2018-06-28'
 listed: '2023-03-01'
-as_of: '2026-10-20'
+as_of: '2026-12-03'
 confidence: ai_cross_checked
 has_research: true
 evidence:
-  tw.6841#e1:
-    locator: 第5頁，公司基本資料；第4頁載明2026年8月發行，未列確切日期
+  tw.6841#e02:
+    locator: 114年度營收分布／商品銷售收入列，金額280,884千元
+    published_date: null
+    publisher: Treelazy
+    quote_check: not_found
+    title: 長佳智能（6841）年報查詢
+    url: https://treelazy.com/stock/6841
+  tw.6841#e03:
+    locator: 114年度營收分布／雲端生醫平台列，金額47,749千元
+    published_date: null
+    publisher: Treelazy
+    quote_check: not_found
+    title: 長佳智能（6841）年報查詢
+    url: https://treelazy.com/stock/6841
+  tw.6841#e04:
+    locator: 114年度營收分布／醫療人工智慧列，金額44,581千元
+    published_date: null
+    publisher: Treelazy
+    quote_check: not_found
+    title: 長佳智能（6841）年報查詢
+    url: https://treelazy.com/stock/6841
+  tw.6841#e05:
+    locator: 114年度營收分布／醫療大數據列，金額5,592千元
+    published_date: null
+    publisher: Treelazy
+    quote_check: not_found
+    title: 長佳智能（6841）年報查詢
+    url: https://treelazy.com/stock/6841
+  tw.6841#e06:
+    locator: 會計師查核報告／關鍵查核事項／收入認列
+    published_date: '2026-03-31'
+    publisher: 長佳智能股份有限公司
+    quote_check: unreachable
+    title: 長佳智能114年第4季合併財務報告
+    url: https://financialfilings.com/filings/ever-fortune-ai-co-ltd/annual-report/2026/60568437/
+  tw.6841#e07:
+    locator: Healthcare+ B2B刊載的報導末段
+    published_date: '2025-06-25'
+    publisher: 財訊快報
+    quote_check: found
+    title: 長佳智能法說會報導
+    url: https://www.taiwan-healthcare.org/zh/news-detail?id=0sydz9cvzydfwk1j
+  tw.6841#e08:
+    locator: 放射治療器官自動勾勒系統 AutoSeg
     published_date: null
     publisher: 長佳智能股份有限公司
     quote_check: found
-    title: 長佳智能2025年永續報告書
-    url: https://www.everfortuneai.com.tw/api/v1/s3/file?file=1uxlevg1000dl2rlvkdaae1600p4gbhe.ESG-%E9%95%B7%E4%BD%B3%E6%99%BA%E8%83%BD2025+-+0828.pdf
-  tw.6841#e2:
-    locator: 產品介紹
+    title: 癌症放射治療 AI
+    url: https://medical.everfortuneai.com.tw/oncology-radiotherapy-ai
+  tw.6841#e09:
+    locator: 產品總覽及胸腔X光檢測系統
     published_date: null
     publisher: 長佳智能股份有限公司
     quote_check: found
-    title: 放射治療器官自動勾勒系統AutoSeg
-    url: https://medical.everfortuneai.com.tw/products/efai-autoseg
-  tw.6841#e3:
-    locator: 產品介紹
-    published_date: null
-    publisher: 長佳智能股份有限公司
-    quote_check: found
-    title: 骨齡輔助評估系統
-    url: https://medical.everfortuneai.com.tw/products/efai-bap
-  tw.6841#e4:
-    locator: 產品標題
-    published_date: null
-    publisher: 長佳智能股份有限公司
-    quote_check: found
-    title: 腦出血與腦中線偏移檢測系統
-    url: https://medical.everfortuneai.com.tw/products/efai-ich
-  tw.6841#e4b:
-    locator: 功能列表註記
-    published_date: null
-    publisher: 長佳智能股份有限公司
-    quote_check: found
-    title: 腦出血與腦中線偏移檢測系統
-    url: https://medical.everfortuneai.com.tw/products/efai-ich
-  tw.6841#e5:
-    locator: 產品功能
-    published_date: null
-    publisher: 長佳智能股份有限公司
-    quote_check: found
-    title: 胸腔X光檢測系統
-    url: https://medical.everfortuneai.com.tw/products/efai-cxr
-  tw.6841#e5b:
-    locator: 功能列表註記
-    published_date: null
-    publisher: 長佳智能股份有限公司
-    quote_check: found
-    title: 胸腔X光檢測系統
-    url: https://medical.everfortuneai.com.tw/products/efai-cxr
-  tw.6841#e6:
-    locator: 模組化的應用設計
+    title: 急診與放射影像 AI
+    url: https://medical.everfortuneai.com.tw/emergency-radiology-ai
+  tw.6841#e10:
+    locator: 元基因
     published_date: null
     publisher: 長佳智能股份有限公司
     quote_check: found
     title: 雲端生醫平台
     url: https://www.everfortuneai.com.tw/product/cloud_medical_list
-  tw.6841#e7:
-    locator: 2026-03-31 23:39:33公告主旨
+  tw.6841#e11:
+    locator: 智慧健檢
+    published_date: null
+    publisher: 長佳智能股份有限公司
+    quote_check: found
+    title: 雲端生醫平台
+    url: https://www.everfortuneai.com.tw/product/cloud_medical_list
+  tw.6841#e12:
+    locator: 第13頁／醫療大數據產品
+    published_date: '2024-08-13'
+    publisher: 長佳智能股份有限公司
+    quote_check: unreachable
+    title: 長佳智能法人說明會簡報
+    url: https://www.everfortuneai.com.tw/wp-content/uploads/2024/08/20240813%E6%B3%95%E4%BA%BA%E8%AA%AA%E6%98%8E%E6%9C%83.pdf#page=13
+  tw.6841#e13:
+    locator: CT影像產品
+    published_date: null
+    publisher: 長佳智能股份有限公司
+    quote_check: found
+    title: 急診與放射影像 AI
+    url: https://medical.everfortuneai.com.tw/emergency-radiology-ai
+  tw.6841#e14:
+    locator: 第1頁／衛部醫器製字第007324號
+    published_date: null
+    publisher: 衛生福利部食品藥物管理署
+    quote_check: not_found
+    title: 食藥署109～113年核准之人工智慧／機器學習醫療器材許可證（國產）
+    url: https://www.fda.gov.tw/tc/includes/GetFile.ashx?id=f638751217416032514&type=1#page=1
+  tw.6841#e15:
+    locator: 114WG004／機關資訊與得標廠商
+    published_date: null
+    publisher: 開放政府標案
+    quote_check: found
+    title: 健康台灣深耕計畫(為恭)-AI醫療輔助診斷系統共計4項設備採購案
+    url: https://pcc.mlwmlw.org/tender/%E4%B8%AD%E5%9C%8B%E9%86%AB%E8%97%A5%E5%A4%A7%E5%AD%B8%E9%99%84%E8%A8%AD%E9%86%AB%E9%99%A2/114WG004
+  tw.6841#e16:
+    locator: 關係人交易／營業收入／中國醫藥大學附設醫院列，本期累計，單位新臺幣仟元
+    published_date: '2026-08-14'
+    publisher: 長佳智能股份有限公司
+    quote_check: unreachable
+    title: 長佳智能115年第2季合併財務報告
+    url: https://financialfilings.com/filings/ever-fortune-ai-co-ltd/interim-quarterly-report/2026/60578685/
+  tw.6841#e17:
+    locator: 115-002／2026-03-13決標公告及投標與決標結果，統編50824681
+    published_date: null
+    publisher: 標案智庫
+    quote_check: found
+    title: 大千綜合醫院AI醫療輔助診斷系統共計4項
+    url: https://tenders.insightarise.com/tender/02899043/115-002
+  tw.6841#e18:
+    locator: 關係人交易／營業收入／學鼎生技股份有限公司列，本期累計，單位新臺幣仟元
+    published_date: '2026-08-14'
+    publisher: 長佳智能股份有限公司
+    quote_check: unreachable
+    title: 長佳智能115年第2季合併財務報告
+    url: https://financialfilings.com/filings/ever-fortune-ai-co-ltd/interim-quarterly-report/2026/60578685/
+  tw.6841#e19:
+    locator: 關係人交易／營業收入／臺南市立安南醫院列，本期累計，單位新臺幣仟元
+    published_date: '2026-08-14'
+    publisher: 長佳智能股份有限公司
+    quote_check: unreachable
+    title: 長佳智能115年第2季合併財務報告
+    url: https://financialfilings.com/filings/ever-fortune-ai-co-ltd/interim-quarterly-report/2026/60578685/
+  tw.6841#e20:
+    locator: 關係人交易／營業收入／亞洲大學附屬醫院列，本年度，單位新臺幣仟元
     published_date: '2026-03-31'
     publisher: 長佳智能股份有限公司
+    quote_check: unreachable
+    title: 長佳智能114年第4季合併財務報告
+    url: https://financialfilings.com/filings/ever-fortune-ai-co-ltd/annual-report/2026/60568437/
+  tw.6841#e21:
+    locator: 重大或有負債及未認列之合約承諾第2項
+    published_date: '2026-08-14'
+    publisher: 長佳智能股份有限公司
+    quote_check: unreachable
+    title: 長佳智能115年第2季合併財務報告
+    url: https://financialfilings.com/filings/ever-fortune-ai-co-ltd/interim-quarterly-report/2026/60578685/
+  tw.6841#e22:
+    locator: 重大或有負債及未認列之合約承諾第3項
+    published_date: '2026-08-14'
+    publisher: 長佳智能股份有限公司
+    quote_check: unreachable
+    title: 長佳智能115年第2季合併財務報告
+    url: https://financialfilings.com/filings/ever-fortune-ai-co-ltd/interim-quarterly-report/2026/60578685/
+  tw.6841#e23:
+    locator: 重大或有負債及未認列之合約承諾第8項
+    published_date: '2026-08-14'
+    publisher: 長佳智能股份有限公司
+    quote_check: unreachable
+    title: 長佳智能115年第2季合併財務報告
+    url: https://financialfilings.com/filings/ever-fortune-ai-co-ltd/interim-quarterly-report/2026/60578685/
+  tw.6841#e24:
+    locator: 重大或有負債及未認列之合約承諾第9項
+    published_date: '2026-08-14'
+    publisher: 長佳智能股份有限公司
+    quote_check: unreachable
+    title: 長佳智能115年第2季合併財務報告
+    url: https://financialfilings.com/filings/ever-fortune-ai-co-ltd/interim-quarterly-report/2026/60578685/
+  tw.6841#e25:
+    locator: 第2頁／衛部醫器製字第007977號
+    published_date: null
+    publisher: 衛生福利部食品藥物管理署
+    quote_check: not_found
+    title: 食藥署109～113年核准之人工智慧／機器學習醫療器材許可證（國產）
+    url: https://www.fda.gov.tw/tc/includes/GetFile.ashx?id=f638751217416032514&type=1#page=2
+  tw.6841#e26:
+    locator: 第22頁／腎臟照護平台
+    published_date: '2024-08-13'
+    publisher: 長佳智能股份有限公司
+    quote_check: unreachable
+    title: 長佳智能法人說明會簡報
+    url: https://www.everfortuneai.com.tw/wp-content/uploads/2024/08/20240813%E6%B3%95%E4%BA%BA%E8%AA%AA%E6%98%8E%E6%9C%83.pdf#page=22
+  tw.6841#e27:
+    locator: 腎病進程預測模型合作說明
+    published_date: '2023-12-27'
+    publisher: Vivance
     quote_check: found
-    title: 重大訊息公告
-    url: https://www.everfortuneai.com.tw/investors/shareholder2
-  tw.6841#e8:
-    locator: 長聯科技產品開發說明
-    published_date: '2025-08-12'
+    title: Vivance AI Models Receive FDA Breakthrough Device Designation
+    url: https://vivance.com/awak-receives-2nd-fda-breakthrough-device-designation
+  tw.6841#e28:
+    locator: 高畫質影像直送雲端　醫學中心會診不延遲
+    published_date: null
+    publisher: 遠傳電信股份有限公司
+    quote_check: found
+    title: 5G遠距會診進偏鄉 智慧醫材判讀同步
+    url: https://enterprise.fetnet.net/content/ebu/tw/epaper/tech/bigdata-ai-iot/5G-telemedicine-remote.html
+  tw.6841#e29:
+    locator: 董事長說明合資分工與場域驗證
+    published_date: '2025-05-07'
+    publisher: 中央社
+    quote_check: found
+    title: 長佳智能醫療照護機器人拚明年底取證 量產無時間表
+    url: https://www.cna.com.tw/news/afe/202505070297.aspx
+  tw.6841#e30:
+    locator: 內文首段／共同研發
+    published_date: '2026-08-25'
+    publisher: 中國醫藥大學附設醫院
+    quote_check: found
+    title: 中醫大附醫與長聯科技照護機器人愛寶
+    url: https://www.cmuh.cmu.edu.tw/NewsInfo/NewsArticle?no=10131
+  tw.6841#e31:
+    locator: 第二段，設立日及2026年10月底股權
+    published_date: '2026-12-01'
+    publisher: 財訊快報
+    quote_check: found
+    title: 長聯科技（7986）送件申請登興櫃
+    url: https://fnc.ebc.net.tw/fncnews/else/223905
+  tw.6841#e32:
+    locator: 列入合併財務報表之子公司／註2
+    published_date: '2026-08-14'
+    publisher: 長佳智能股份有限公司
+    quote_check: unreachable
+    title: 長佳智能115年第2季合併財務報告
+    url: https://financialfilings.com/filings/ever-fortune-ai-co-ltd/interim-quarterly-report/2026/60578685/
+  tw.6841#e33:
+    locator: 公司基本資料及董監事資料，長佳智能持股數與已發行股份總數
+    published_date: null
+    publisher: 經濟部
+    quote_check: found
+    title: 長穎科技股份有限公司商工登記
+    url: https://findbiz.nat.gov.tw/fts/company/94242662
+  tw.6841#e34:
+    locator: 被投資公司資訊／長穎科技投資偉裕生技列，期末持股51.00%
+    published_date: '2026-08-14'
+    publisher: 長佳智能股份有限公司
+    quote_check: unreachable
+    title: 長佳智能115年第2季合併財務報告
+    url: https://financialfilings.com/filings/ever-fortune-ai-co-ltd/interim-quarterly-report/2026/60578685/
+  tw.6841#e35:
+    locator: 被投資公司資訊／偉裕生技投資康健生活國際列，期末持股100.00%
+    published_date: '2026-08-14'
+    publisher: 長佳智能股份有限公司
+    quote_check: unreachable
+    title: 長佳智能115年第2季合併財務報告
+    url: https://financialfilings.com/filings/ever-fortune-ai-co-ltd/interim-quarterly-report/2026/60578685/
+  tw.6841#e36:
+    locator: 2025-03-27董事會
+    published_date: null
     publisher: 長佳智能股份有限公司
     quote_check: found
-    title: 長佳智能×群聯電子×中國醫成立「長聯科技」引爆AI醫療機器人新紀元！
-    url: https://www.everfortuneai.com.tw/news/companyDetail?news_id=019e23ef-9b46-740f-863e-3f96ee0b38fd
-  tw.6841#e8b:
-    locator: 創新亮點
-    published_date: '2025-08-12'
+    title: 董事會重要決議事項
+    url: https://www.everfortuneai.com.tw/investors/board_of_directors5
+  tw.6841#e37:
+    locator: 第一段
+    published_date: '2025-09-26'
     publisher: 長佳智能股份有限公司
     quote_check: found
-    title: 長佳智能×群聯電子×中國醫成立「長聯科技」引爆AI醫療機器人新紀元！
-    url: https://www.everfortuneai.com.tw/news/companyDetail?news_id=019e23ef-9b46-740f-863e-3f96ee0b38fd
+    title: 台灣首款「生成式AI照護型機器人 愛寶 」亮相！
+    url: https://www.everfortuneai.com.tw/news/companyDetail?news_id=019e23e9-cf77-7a9a-878e-2d7f2420a850
+  tw.6841#e38:
+    locator: 近一年台灣生醫健康新創募資案例／長聯科技
+    published_date: '2026-09-30'
+    publisher: 經濟部中小及新創企業署FINDIT
+    quote_check: found
+    title: 2026年臺灣新創投資趨勢年報－健康醫療篇
+    url: https://findit.sme.gov.tw/tw/Res/2703
+  tw.6841#e39:
+    locator: 重大訊息第1至6項及第14項
+    published_date: '2026-03-31'
+    publisher: 長佳智能股份有限公司，MoneyDJ轉載重大訊息
+    quote_check: found
+    title: 長佳智能董事會決議通過現金增資子公司長聯科技
+    url: https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=795c0c8a-d702-4dc6-9130-fbf614b2019c&c=MB00
+  tw.6841#e40:
+    locator: 2025年亮點案件／磐石醫藥生技
+    published_date: '2026-09-30'
+    publisher: 經濟部中小及新創企業署FINDIT
+    quote_check: found
+    title: 2026年臺灣新創投資趨勢年報－健康醫療篇
+    url: https://findit.sme.gov.tw/tw/Res/2703
+  tw.6841#e41:
+    locator: 關係人交易／取得其他資產／聖安生醫股份有限公司，2025年度無形資產取得價款，單位新臺幣仟元
+    published_date: '2026-03-31'
+    publisher: 長佳智能股份有限公司
+    quote_check: unreachable
+    title: 長佳智能114年第4季合併財務報告
+    url: https://financialfilings.com/filings/ever-fortune-ai-co-ltd/annual-report/2026/60568437/

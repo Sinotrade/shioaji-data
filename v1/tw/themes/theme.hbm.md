@@ -34,5 +34,5 @@
 | [3443](../companies/3443.md) | 創意 | HBM4E IP導入AI ASIC |
 | [3661](../companies/3661.md) | 世芯-KY | HBM3整合設計 |
 | [3706](../companies/3706.md) | 神達 | 支援配備HBM3E的AMD Instinct MI350P加速卡 |
-| [8096](../companies/8096.md) | 擎亞 | AI晶片與HPC應用的HBM記憶體通路 |
+| [8096](../companies/8096.md) | 擎亞 | AI與高效能運算用HBM通路 |
 

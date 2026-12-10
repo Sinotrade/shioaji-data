@@ -14,9 +14,9 @@ industry:
   l2: health.pharma
   l2_name: 製藥與生技
   l2_name_en: Pharmaceuticals & Biotech
-  l3: bio.new_drug
-  l3_name: 新藥研發
-  l3_name_en: New Drug Development
+  l3: bio.cdmo
+  l3_name: 生技代工（CDMO）
+  l3_name_en: Biologics CDMO
 chain: chain.biotech
 chain_stage:
   agreement: both
@@ -26,46 +26,169 @@ chain_stage:
   stage_name: 製造與代工
   tier: midstream
 primary_chain_position: midstream
-summary_short: 主要收入來自流感疫苗，另提供破傷風疫苗、生物製劑代工及無菌充填服務。
-summary_long: 國光生的疫苗產品包括安定伏三價與四價流感疫苗，以及用於預防破傷風的明礬沉澱破傷風類毒素疫苗。2024年度營收中，流感疫苗系列占82.40%，非流感疫苗系列占17.60%；公司另提供生物製劑CDMO及專業無菌充填服務。依2025年第三季合併財報，國光生直接持有安特羅生技50.26%及艾格司100%股權，並透過艾格司間接控制夲牧生技；海外間接子公司ENIMMUNE-RMT則由安特羅全資持有。
+summary_short: 銷售自有流感與破傷風疫苗，並提供生物製劑委託開發暨製造服務。
+summary_long: 國光生技銷售自有流感疫苗與破傷風疫苗，並提供生物製劑委託開發暨製造服務。2026年前8月，委託開發暨製造業務占營收67%。同年度疾管署公費標準型流感疫苗確定採購量中，國光得標315萬8,450劑，占47.5%。海外代工包括賽諾菲集團旗下Protein Sciences委託的Flublok流感疫苗充填，以及韓國SCD委託的眼科生物相似藥開發與生產。國光也為子公司安特羅製造安拓伏腸病毒71型疫苗，並於2026年11月與安特羅及台宇生醫宣布共同開發雙價腸病毒疫苗。
 segments:
 - evidence_ids:
-  - e1
-  id: seg_influenza
+  - e01
+  - e02
+  id: cdmo
+  name: 生物製劑委託開發暨製造（CDMO）
+  period: 2026-01至2026-08
+  revenue_share_pct: 67
+- evidence_ids:
+  - e03
+  - e05
+  id: influenza
   name: 流感疫苗系列
-  period: '2024'
+  period: 2024年度
   revenue_share_pct: 82.4
 - evidence_ids:
-  - e1
-  id: seg_non_influenza
+  - e04
+  id: non_influenza
   name: 非流感疫苗系列
-  period: '2024'
+  period: 2024年度
   revenue_share_pct: 17.6
 relations:
-  subsidiaries:
-  - as_of: '2025-09-30'
+  competitors:
+  - as_of: '2026-05-12'
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 由安特羅全資持有的間接子公司
+    detail: 臺灣公費標準型三價流感疫苗
     details:
-    - 由安特羅全資持有的間接子公司
-    edge: e5328fd392062
+    - 臺灣公費標準型三價流感疫苗
+    edge: e0ef2c73848fc
     evidence_level: primary
-    id: org.enimmune-rmt-biotech-pte-ltd
-    name: ENIMMUNE-RMT BIOTECH PTE. LTD.
+    id: tw.4105
+    name: 東洋
     ranking_basis: unranked
     share_basis: null
     share_pct: null
     weight: 1
+  - as_of: '2026-05-12'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 臺灣公費標準型三價流感疫苗
+    details:
+    - 臺灣公費標準型三價流感疫苗
+    edge: ed7a67326f19e
+    evidence_level: primary
+    id: tw.6547
+    name: 高端疫苗
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  customers:
+  - as_of: 2025-03
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 藥品無菌充填代工
+    details:
+    - 藥品無菌充填代工
+    edge: e88637f747d9f
+    evidence_level: primary
+    id: org.techdow-pharmaceutical
+    name: 天道醫藥有限公司
+    ranking_basis: disclosed
+    share_basis: revenue
+    share_pct: 82.05
+    weight: 1
+  - as_of: 2024-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: Flublok流感疫苗委託充填
+    details:
+    - Flublok流感疫苗委託充填
+    edge: efbfafce12355
+    evidence_level: primary
+    id: org.protein-sciences
+    name: Protein Sciences Corporation
+    ranking_basis: disclosed
+    share_basis: revenue
+    share_pct: 24.21
+    weight: 1
+  - as_of: 2025-03
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 年報列示銷貨客戶
+    details:
+    - 年報列示銷貨客戶
+    edge: e04cc8fc1bd8f
+    evidence_level: primary
+    id: org.zuellig-pharma-taiwan
+    name: 裕利股份有限公司
+    ranking_basis: disclosed
+    share_basis: revenue
+    share_pct: 15.69
+    weight: 1
+  - as_of: '2025-09-08'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 眼科生物相似藥委託開發與生產
+    details:
+    - 眼科生物相似藥委託開發與生產
+    edge: e7c6cb78731bd
+    evidence_level: primary
+    id: kr.000250
+    name: Sam Chun Dang Pharm. Co., Ltd
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-05-12'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 公費標準型三價流感疫苗
+    details:
+    - 公費標準型三價流感疫苗
+    edge: e857fbd207398
+    evidence_level: primary
+    id: org.taiwan-cdc
+    name: 衛生福利部疾病管制署
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  partners:
+  - as_of: '2025-06-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 四價流感疫苗中國大陸獨家經銷終止
+    details:
+    - 四價流感疫苗中國大陸獨家經銷終止
+    edge: e7a5486af0abc
+    evidence_level: primary
+    id: hk.2197
+    name: Clover Biopharmaceuticals, Ltd.
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-11-25'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 雙價腸病毒疫苗共同開發
+    details:
+    - 雙價腸病毒疫苗共同開發
+    edge: ed8ca964f746d
+    evidence_level: media
+    id: org.taiu-biomed
+    name: 台宇生醫股份有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  subsidiaries:
   - as_of: '2025-09-30'
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 透過艾格司間接控制的子公司
+    detail: 動物疫苗間接子公司
     details:
-    - 透過艾格司間接控制的子公司
-    edge: eb0d883a31854
+    - 動物疫苗間接子公司
+    edge: e5e793bc4e862
     evidence_level: primary
-    id: org.夲牧生物科技股份有限公司
+    id: org.animmune
     name: 夲牧生物科技股份有限公司
     ranking_basis: unranked
     share_basis: null
@@ -74,13 +197,27 @@ relations:
   - as_of: '2025-09-30'
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 直接持股50.26%的子公司
+    detail: 畜牧業子公司
     details:
-    - 直接持股50.26%的子公司
-    edge: e30f387861f57
+    - 畜牧業子公司
+    edge: ea4cb9bec206e
     evidence_level: primary
-    id: org.安特羅生物科技股份有限公司
-    name: 安特羅生物科技股份有限公司
+    id: org.eggs-corporation
+    name: 艾格司農業科技股份有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2025-06-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 新加坡間接子公司減資後轉為安特羅全資持有
+    details:
+    - 新加坡間接子公司減資後轉為安特羅全資持有
+    edge: e3f8c21113fdc
+    evidence_level: primary
+    id: org.enimmune-rmt-biotech
+    name: ENIMMUNE-RMT BIOTECH PTE. LTD.
     ranking_basis: unranked
     share_basis: null
     share_pct: null
@@ -88,92 +225,371 @@ relations:
   - as_of: '2025-09-30'
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 直接持股100%的子公司
+    detail: 人用疫苗與生技業務
     details:
-    - 直接持股100%的子公司
-    edge: e1a5d8a1791f2
+    - 人用疫苗與生技業務
+    edge: e40b92976a7d7
     evidence_level: primary
-    id: org.艾格司農業科技股份有限公司
-    name: 艾格司農業科技股份有限公司
+    id: tw.6564
+    name: 安特羅生物科技股份有限公司
     ranking_basis: unranked
     share_basis: null
     share_pct: null
     weight: 1
+  suppliers:
+  - as_of: 2025-03
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 生產用原料採購
+    details:
+    - 生產用原料採購
+    edge: e75f5fa513a9d
+    evidence_level: primary
+    id: org.baofu-farm
+    name: 保富潔淨牧場
+    ranking_basis: disclosed
+    share_basis: purchases
+    share_pct: 37.37
+    weight: 1
+  - as_of: 2025-03
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 生產用原料採購
+    details:
+    - 生產用原料採購
+    edge: e1a50e82f127a
+    evidence_level: primary
+    id: org.jingshan-enterprise
+    name: 菁山企業
+    ranking_basis: disclosed
+    share_basis: purchases
+    share_pct: 29.62
+    weight: 1
+  - as_of: 2024-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 針筒及相關耗材
+    details:
+    - 針筒及相關耗材
+    edge: efa68420433a8
+    evidence_level: primary
+    id: org.bd-holdings-taiwan-branch
+    name: 新加坡商必帝股份有限公司台灣分公司
+    ranking_basis: disclosed
+    share_basis: purchases
+    share_pct: 23.88
+    weight: 1
+  - as_of: 2024-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 年報列示進貨廠商
+    details:
+    - 年報列示進貨廠商
+    edge: ea42fec37e541
+    evidence_level: primary
+    id: org.碧迪
+    name: 碧迪
+    ranking_basis: disclosed
+    share_basis: purchases
+    share_pct: 23.16
+    weight: 1
+  transactions:
+  - amount: 新台幣86,294仟元
+    as_of: '2024-05-27'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 認購子公司現金增資
+    details:
+    - 認購子公司現金增資
+    edge: e95bb87a57567
+    event_date: '2024-05-27'
+    events:
+    - amount: 新台幣86,294仟元
+      detail: 認購子公司現金增資
+      event_date: '2024-05-27'
+    evidence_level: primary
+    id: tw.6564
+    name: 安特羅生物科技股份有限公司
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+unresolved_mentions:
+- 2025年上半年第二條充填線設備供應商
+- 2025年12月法說所述新蛋白質疫苗CDMO專案的歐美客戶
+- 年報以「碧迪」列示的供應商完整法律名稱
 website: http://www.adimmune.com.tw/
 tax_id: '33259508'
 incorporated: '1965-12-22'
 listed: '2012-05-03'
-as_of: '2026-10-18'
+as_of: '2026-11-27'
 confidence: ai_cross_checked
 has_research: true
 evidence:
-  tw.4142#e1:
-    locator: 第72頁，營業比重表；欄位依序為2023年及2024年營業收入與比重
+  tw.4142#e01:
+    locator: 正文，發言人說明前8月業務占比段落
+    published_date: '2026-09-16'
+    publisher: 中央社
+    quote_check: found
+    title: 國光生技：CDMO訂單年增5成　今年拚轉虧為盈
+    url: https://www.cna.com.tw/news/afe/202609160336.aspx
+  tw.4142#e02:
+    locator: 一站式服務
+    published_date: null
+    publisher: 國光生物科技股份有限公司
+    quote_check: found
+    title: CDMO
+    url: https://www.adimmune.com.tw/tw/cdmo
+  tw.4142#e03:
+    locator: 第72頁，營業比重，流感疫苗系列列
     published_date: '2025-05-31'
     publisher: 國光生物科技股份有限公司
     quote_check: found
-    title: 國光生物科技股份有限公司113年度年報
-    url: https://www.adimmune.com.tw/uploads/images/investors/financial/1_114%E5%B9%B4%E8%82%A1%E6%9D%B1%E6%9C%83(113%E5%B9%B4%E5%B9%B4%E5%A0%B1).pdf
+    title: 一一三年度年報
+    url: https://www.adimmune.com.tw/uploads/images/investors/financial/1_114%E5%B9%B4%E8%82%A1%E6%9D%B1%E6%9C%83%28113%E5%B9%B4%E5%B9%B4%E5%A0%B1%29.pdf
+  tw.4142#e04:
+    locator: 第72頁，營業比重，非流感疫苗系列列
+    published_date: '2025-05-31'
+    publisher: 國光生物科技股份有限公司
+    quote_check: found
+    title: 一一三年度年報
+    url: https://www.adimmune.com.tw/uploads/images/investors/financial/1_114%E5%B9%B4%E8%82%A1%E6%9D%B1%E6%9C%83%28113%E5%B9%B4%E5%B9%B4%E5%A0%B1%29.pdf
+  tw.4142#e05:
+    locator: 第72頁，營業比重表註①
+    published_date: '2025-05-31'
+    publisher: 國光生物科技股份有限公司
+    quote_check: found
+    title: 一一三年度年報
+    url: https://www.adimmune.com.tw/uploads/images/investors/financial/1_114%E5%B9%B4%E8%82%A1%E6%9D%B1%E6%9C%83%28113%E5%B9%B4%E5%B9%B4%E5%A0%B1%29.pdf
+  tw.4142#e06:
+    locator: 已上市產品，安定伏三價產品項目
+    published_date: null
+    publisher: 國光生物科技股份有限公司
+    quote_check: found
+    title: 產品介紹
+    url: https://www.adimmune.com.tw/tw/product/article
+  tw.4142#e07:
+    locator: 已上市產品，安定伏四價產品項目
+    published_date: null
+    publisher: 國光生物科技股份有限公司
+    quote_check: found
+    title: 產品介紹
+    url: https://www.adimmune.com.tw/tw/product/article
+  tw.4142#e08:
+    locator: 已上市產品，破傷風產品項目
+    published_date: null
+    publisher: 國光生物科技股份有限公司
+    quote_check: found
+    title: 產品介紹
+    url: https://www.adimmune.com.tw/tw/product/article
+  tw.4142#e09:
+    locator: 國光生技新劑型破傷風疫苗報導
+    published_date: '2026-07-14'
+    publisher: 國光生物科技股份有限公司
+    quote_check: found
+    title: 新聞集錦
+    url: https://www.adimmune.com.tw/tw/news/article
   tw.4142#e10:
-    locator: 第14頁，附註四（三），投資公司與子公司對照表
-    published_date: '2025-11-12'
+    locator: 正文，安特羅腸病毒疫苗段落
+    published_date: '2025-12-10'
     publisher: 國光生物科技股份有限公司
     quote_check: found
-    title: 國光生物科技股份有限公司及子公司114年第三季合併財務報告
-    url: https://www.adimmune.com.tw/uploads/images/investors/financial/國光114年第三季財務報告(合併).pdf
-  tw.4142#e2:
-    locator: 產品名稱
+    title: CDMO及技術轉移 國光生技加速國際化帶動成長
+    url: https://www.adimmune.com.tw/tw/news/detail/cdmo%E5%8F%8A%E6%8A%80%E8%A1%93%E8%BD%89%E7%A7%BB_%E5%9C%8B%E5%85%89%E7%94%9F%E6%8A%80%E5%8A%A0%E9%80%9F%E5%9C%8B%E9%9A%9B%E5%8C%96%E5%B8%B6%E5%8B%95%E6%88%90%E9%95%B7
+  tw.4142#e11:
+    locator: 首頁，Trade Name及Applicant
     published_date: null
-    publisher: 國光生物科技股份有限公司
+    publisher: 衛生福利部食品藥物管理署
     quote_check: found
-    title: 安定伏裂解型流感疫苗
-    url: https://www.adimmune.com.tw/tw/product/detail/三價流感疫苗
-  tw.4142#e3:
-    locator: 產品名稱及主成分欄
-    published_date: null
-    publisher: 國光生物科技股份有限公司
+    title: EnVAX-A71 Assessment Report
+    url: https://www.fda.gov.tw/tc/includes/GetFile.ashx?cid=42959&id=f638168088767225421
+  tw.4142#e12:
+    locator: 正文第3段，標準型流感疫苗確定採購量
+    published_date: '2026-05-12'
+    publisher: 衛生福利部疾病管制署
     quote_check: found
-    title: 安定伏裂解型四價流感疫苗
-    url: https://www.adimmune.com.tw/tw/product/detail/_安定伏_裂解型四價流感疫苗
-  tw.4142#e4:
-    locator: 產品名稱及用途
-    published_date: null
-    publisher: 國光生物科技股份有限公司
-    quote_check: found
-    title: TETANUS TOXOID ALUM PRECIPITATED “KUO KWANG“
-    url: https://www.adimmune.com.tw/en/product/detail/tetanus_toxoid_alum_precipitated__kuo_kwang_
-  tw.4142#e5:
-    locator: 第2頁，CDMO業務
+    title: 疾管署說明115年度公費三價流感疫苗採購作業及評選結果
+    url: https://www.cdc.gov.tw/Category/ListContent/Hh094B49-DRwe2RR4eFfrQ?uaId=j-KtNcO8cxZZruI8TF3cTA
+  tw.4142#e13:
+    locator: 第100頁，主要銷貨客戶，113年欄
     published_date: '2025-05-31'
     publisher: 國光生物科技股份有限公司
     quote_check: found
-    title: 國光生物科技股份有限公司113年度年報
-    url: https://www.adimmune.com.tw/uploads/images/investors/financial/1_114%E5%B9%B4%E8%82%A1%E6%9D%B1%E6%9C%83(113%E5%B9%B4%E5%B9%B4%E5%A0%B1).pdf
-  tw.4142#e6:
-    locator: 第2頁，策略合作方面
+    title: 一一三年度年報
+    url: https://www.adimmune.com.tw/uploads/images/investors/financial/1_114%E5%B9%B4%E8%82%A1%E6%9D%B1%E6%9C%83%28113%E5%B9%B4%E5%B9%B4%E5%A0%B1%29.pdf
+  tw.4142#e14:
+    locator: 正文第2段，Protein Sciences合作生產
+    published_date: '2025-09-08'
+    publisher: 國光生物科技股份有限公司
+    quote_check: found
+    title: 國際合作暢旺 國外廠商相繼派遣關鍵團隊進駐國光廠區
+    url: https://www.adimmune.com.tw/tw/news/detail/%E5%9C%8B%E9%9A%9B%E5%90%88%E4%BD%9C%E6%9A%A2%E6%97%BA__%E5%9C%8B%E5%A4%96%E5%BB%A0%E5%95%86%E7%9B%B8%E7%B9%BC%E6%B4%BE%E9%81%A3%E9%97%9C%E9%8D%B5%E5%9C%98%E9%9A%8A%E9%80%B2%E9%A7%90%E5%9C%8B%E5%85%89%E5%BB%A0%E5%8D%80
+  tw.4142#e15:
+    locator: 第100頁，主要銷貨客戶，114年度截至3月31日止欄
     published_date: '2025-05-31'
     publisher: 國光生物科技股份有限公司
     quote_check: found
-    title: 國光生物科技股份有限公司113年度年報
-    url: https://www.adimmune.com.tw/uploads/images/investors/financial/1_114%E5%B9%B4%E8%82%A1%E6%9D%B1%E6%9C%83(113%E5%B9%B4%E5%B9%B4%E5%A0%B1).pdf
-  tw.4142#e7:
-    locator: 第14頁，附註四（三），列入合併財務報告之子公司
+    title: 一一三年度年報
+    url: https://www.adimmune.com.tw/uploads/images/investors/financial/1_114%E5%B9%B4%E8%82%A1%E6%9D%B1%E6%9C%83%28113%E5%B9%B4%E5%B9%B4%E5%A0%B1%29.pdf
+  tw.4142#e16:
+    locator: 第32頁，CDMO業務方面
+    published_date: null
+    publisher: 行政院國家發展基金管理會
+    quote_check: found
+    title: 國光生物科技股份有限公司營運及資金運用計畫
+    url: https://ppg.ly.gov.tw/ppg/download/agenda1/02/agendaAnnex/11/04/08/1104081331.pdf
+  tw.4142#e17:
+    locator: 第2頁，致股東報告書，CDMO業務
+    published_date: '2025-05-31'
+    publisher: 國光生物科技股份有限公司
+    quote_check: found
+    title: 一一三年度年報
+    url: https://www.adimmune.com.tw/uploads/images/investors/financial/1_114%E5%B9%B4%E8%82%A1%E6%9D%B1%E6%9C%83%28113%E5%B9%B4%E5%B9%B4%E5%A0%B1%29.pdf
+  tw.4142#e18:
+    locator: 第4頁，公司基本資料及合作夥伴
+    published_date: null
+    publisher: 國光生物科技股份有限公司
+    quote_check: found
+    title: 2024年12月法人說明會簡報
+    url: https://www.adimmune.com.tw/uploads/images/investors/corporate/%E6%B3%95%E8%AA%AA%E6%9C%83_241203%E4%B8%AD%E6%96%87%20finalized250224%E4%BF%AE%E8%A8%82.pdf
+  tw.4142#e19:
+    locator: 正文第3段，韓國客戶
+    published_date: '2025-09-08'
+    publisher: 國光生物科技股份有限公司
+    quote_check: found
+    title: 國際合作暢旺 國外廠商相繼派遣關鍵團隊進駐國光廠區
+    url: https://www.adimmune.com.tw/tw/news/detail/%E5%9C%8B%E9%9A%9B%E5%90%88%E4%BD%9C%E6%9A%A2%E6%97%BA__%E5%9C%8B%E5%A4%96%E5%BB%A0%E5%95%86%E7%9B%B8%E7%B9%BC%E6%B4%BE%E9%81%A3%E9%97%9C%E9%8D%B5%E5%9C%98%E9%9A%8A%E9%80%B2%E9%A7%90%E5%9C%8B%E5%85%89%E5%BB%A0%E5%8D%80
+  tw.4142#e20:
+    locator: 第100頁，主要銷貨客戶，114年度截至3月31日止欄
+    published_date: '2025-05-31'
+    publisher: 國光生物科技股份有限公司
+    quote_check: found
+    title: 一一三年度年報
+    url: https://www.adimmune.com.tw/uploads/images/investors/financial/1_114%E5%B9%B4%E8%82%A1%E6%9D%B1%E6%9C%83%28113%E5%B9%B4%E5%B9%B4%E5%A0%B1%29.pdf
+  tw.4142#e21:
+    locator: 第99頁，主要進貨廠商，113年欄
+    published_date: '2025-05-31'
+    publisher: 國光生物科技股份有限公司
+    quote_check: found
+    title: 一一三年度年報
+    url: https://www.adimmune.com.tw/uploads/images/investors/financial/1_114%E5%B9%B4%E8%82%A1%E6%9D%B1%E6%9C%83%28113%E5%B9%B4%E5%B9%B4%E5%A0%B1%29.pdf
+  tw.4142#e22:
+    locator: 重要契約，2022至2024年供貨協議
+    published_date: null
+    publisher: 國光生物科技股份有限公司
+    quote_check: found
+    title: 一一一年度年報
+    url: https://www.adimmune.com.tw/uploads/images/banner/ADIM112.pdf
+  tw.4142#e23:
+    locator: 第99頁，主要進貨廠商，113年欄
+    published_date: '2025-05-31'
+    publisher: 國光生物科技股份有限公司
+    quote_check: found
+    title: 一一三年度年報
+    url: https://www.adimmune.com.tw/uploads/images/investors/financial/1_114%E5%B9%B4%E8%82%A1%E6%9D%B1%E6%9C%83%28113%E5%B9%B4%E5%B9%B4%E5%A0%B1%29.pdf
+  tw.4142#e24:
+    locator: 第99頁，主要進貨廠商，114年度截至3月31日止欄
+    published_date: '2025-05-31'
+    publisher: 國光生物科技股份有限公司
+    quote_check: found
+    title: 一一三年度年報
+    url: https://www.adimmune.com.tw/uploads/images/investors/financial/1_114%E5%B9%B4%E8%82%A1%E6%9D%B1%E6%9C%83%28113%E5%B9%B4%E5%B9%B4%E5%A0%B1%29.pdf
+  tw.4142#e25:
+    locator: 第108頁，重要契約，供貨合約當事人
+    published_date: '2025-05-31'
+    publisher: 國光生物科技股份有限公司
+    quote_check: found
+    title: 一一三年度年報
+    url: https://www.adimmune.com.tw/uploads/images/investors/financial/1_114%E5%B9%B4%E8%82%A1%E6%9D%B1%E6%9C%83%28113%E5%B9%B4%E5%B9%B4%E5%A0%B1%29.pdf
+  tw.4142#e26:
+    locator: 第99頁，主要進貨廠商，114年度截至3月31日止欄
+    published_date: '2025-05-31'
+    publisher: 國光生物科技股份有限公司
+    quote_check: found
+    title: 一一三年度年報
+    url: https://www.adimmune.com.tw/uploads/images/investors/financial/1_114%E5%B9%B4%E8%82%A1%E6%9D%B1%E6%9C%83%28113%E5%B9%B4%E5%B9%B4%E5%A0%B1%29.pdf
+  tw.4142#e27:
+    locator: 第108頁，重要契約，供貨合約當事人及起訖日期
+    published_date: '2025-05-31'
+    publisher: 國光生物科技股份有限公司
+    quote_check: found
+    title: 一一三年度年報
+    url: https://www.adimmune.com.tw/uploads/images/investors/financial/1_114%E5%B9%B4%E8%82%A1%E6%9D%B1%E6%9C%83%28113%E5%B9%B4%E5%B9%B4%E5%A0%B1%29.pdf
+  tw.4142#e28:
+    locator: 正文第3段，標準型流感疫苗決標廠商
+    published_date: '2026-05-12'
+    publisher: 衛生福利部疾病管制署
+    quote_check: found
+    title: 疾管署說明115年度公費三價流感疫苗採購作業及評選結果
+    url: https://www.cdc.gov.tw/Category/ListContent/Hh094B49-DRwe2RR4eFfrQ?uaId=j-KtNcO8cxZZruI8TF3cTA
+  tw.4142#e29:
+    locator: 第1頁，終止通知與生效日
+    published_date: '2025-06-16'
+    publisher: Clover Biopharmaceuticals, Ltd.
+    quote_check: found
+    title: Voluntary Announcement — Termination of Cooperation with Adimmune
+    url: https://www1.hkexnews.hk/listedco/listconews/sehk/2025/0616/2025061600011.pdf
+  tw.4142#e30:
+    locator: 首段，三方開發公告
+    published_date: '2026-11-25'
+    publisher: 中央社
+    quote_check: found
+    title: 國光攜安特羅、台宇　開發雙價腸病毒疫苗
+    url: https://www.cna.com.tw/news/afe/202611250172.aspx
+  tw.4142#e31:
+    locator: 第14頁，附註四（三）2，安特羅列
     published_date: '2025-11-12'
     publisher: 國光生物科技股份有限公司
     quote_check: found
-    title: 國光生物科技股份有限公司及子公司114年第三季合併財務報告
-    url: https://www.adimmune.com.tw/uploads/images/investors/financial/國光114年第三季財務報告(合併).pdf
-  tw.4142#e8:
-    locator: 第14頁，附註四（三），列入合併財務報告之子公司
+    title: 民國114年及113年第三季合併財務報告暨會計師核閱報告
+    url: https://www.adimmune.com.tw/uploads/images/investors/financial/%E5%9C%8B%E5%85%89114%E5%B9%B4%E7%AC%AC%E4%B8%89%E5%AD%A3%E8%B2%A1%E5%8B%99%E5%A0%B1%E5%91%8A%28%E5%90%88%E4%BD%B5%29.pdf
+  tw.4142#e32:
+    locator: 第14頁，附註四（三）2，列入合併財務報告之子公司，艾格司列
     published_date: '2025-11-12'
     publisher: 國光生物科技股份有限公司
     quote_check: found
-    title: 國光生物科技股份有限公司及子公司114年第三季合併財務報告
-    url: https://www.adimmune.com.tw/uploads/images/investors/financial/國光114年第三季財務報告(合併).pdf
-  tw.4142#e9:
-    locator: 第14頁，附註四（三），投資公司與子公司對照表
+    title: 民國114年及113年第三季合併財務報告暨會計師核閱報告
+    url: https://www.adimmune.com.tw/uploads/images/investors/financial/%E5%9C%8B%E5%85%89114%E5%B9%B4%E7%AC%AC%E4%B8%89%E5%AD%A3%E8%B2%A1%E5%8B%99%E5%A0%B1%E5%91%8A%28%E5%90%88%E4%BD%B5%29.pdf
+  tw.4142#e33:
+    locator: 第14頁，附註四（三）2，投資公司艾格司及子公司夲牧列
     published_date: '2025-11-12'
     publisher: 國光生物科技股份有限公司
     quote_check: found
-    title: 國光生物科技股份有限公司及子公司114年第三季合併財務報告
-    url: https://www.adimmune.com.tw/uploads/images/investors/financial/國光114年第三季財務報告(合併).pdf
+    title: 民國114年及113年第三季合併財務報告暨會計師核閱報告
+    url: https://www.adimmune.com.tw/uploads/images/investors/financial/%E5%9C%8B%E5%85%89114%E5%B9%B4%E7%AC%AC%E4%B8%89%E5%AD%A3%E8%B2%A1%E5%8B%99%E5%A0%B1%E5%91%8A%28%E5%90%88%E4%BD%B5%29.pdf
+  tw.4142#e34:
+    locator: 公司簡介
+    published_date: null
+    publisher: 經濟部中小及新創企業署臺灣新創資訊平台
+    quote_check: found
+    title: 夲牧生物科技股份有限公司
+    url: https://findit.sme.gov.tw/tw/Startup/S016QjlqU05SWVptcGtQQzhNQUxPUT09/Basic
+  tw.4142#e35:
+    locator: 第15頁，附註四（三）2註（3），減資完成後持股
+    published_date: '2025-11-12'
+    publisher: 國光生物科技股份有限公司
+    quote_check: found
+    title: 民國114年及113年第三季合併財務報告暨會計師核閱報告
+    url: https://www.adimmune.com.tw/uploads/images/investors/financial/%E5%9C%8B%E5%85%89114%E5%B9%B4%E7%AC%AC%E4%B8%89%E5%AD%A3%E8%B2%A1%E5%8B%99%E5%A0%B1%E5%91%8A%28%E5%90%88%E4%BD%B5%29.pdf
+  tw.4142#e36:
+    locator: 重大訊息全文，第3項減資金額
+    published_date: '2025-05-14'
+    publisher: 環球生技月刊
+    quote_check: found
+    title: 安特羅(6564)：ENIMMUNE-RMT BIOTECH董事會通過辦理現金減資45%
+    url: https://news.gbimonthly.com/tw/invest/show.php?kind=21&num=77051
+  tw.4142#e37:
+    locator: 第14頁，附註四（三）2註（1），安特羅現金增資
+    published_date: '2025-11-12'
+    publisher: 國光生物科技股份有限公司
+    quote_check: found
+    title: 民國114年及113年第三季合併財務報告暨會計師核閱報告
+    url: https://www.adimmune.com.tw/uploads/images/investors/financial/%E5%9C%8B%E5%85%89114%E5%B9%B4%E7%AC%AC%E4%B8%89%E5%AD%A3%E8%B2%A1%E5%8B%99%E5%A0%B1%E5%91%8A%28%E5%90%88%E4%BD%B5%29.pdf
+  tw.4142#e38:
+    locator: 正文第2段，第二條充填線設備採購
+    published_date: '2025-08-08'
+    publisher: 國光生物科技股份有限公司
+    quote_check: found
+    title: 國光生技提升技術門檻 再增新代工新量能
+    url: https://www.adimmune.com.tw/tw/news/detail/%E5%9C%8B%E5%85%89%E7%94%9F%E6%8A%80%E6%8F%90%E5%8D%87%E6%8A%80%E8%A1%93%E9%96%80%E6%AA%BB_%E5%86%8D%E5%A2%9E%E6%96%B0%E4%BB%A3%E5%B7%A5%E6%96%B0%E9%87%8F%E8%83%BD

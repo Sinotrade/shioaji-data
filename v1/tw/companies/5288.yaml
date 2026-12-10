@@ -26,47 +26,240 @@ chain_stage:
   stage_name: 汽車零組件與模組
   tier: midstream
 primary_chain_position: midstream
-summary_short: 製造汽機車、休閒車輛金屬零組件及醫療器材。
-summary_long: 豐祥-KY透過集團子公司製造汽機車金屬零組件、休閒車輛零件及醫療器材，產品涵蓋車架、車身、前叉與病床等。2025年營收以機車類45.81%為最大來源，其次為休閒車輛類41.03%，醫療器材類占6.99%，其他占6.17%。集團具備沖壓、焊接與電鍍等金屬加工能力，台灣及越南生產子公司分別為豐祥金屬與越南第一精密。公司並已量產電動機車相關產品，業務延伸至電動車結構零組件。
+summary_short: 以機車與休閒車輛金屬零件代工為主，另製造汽車零件與醫療器材。
+summary_long: 豐祥-KY以金屬零組件代工為主。2025年機車類占合併營收45.81%，休閒車輛類占41.03%，醫療器材類占6.99%。越南第一精密的製程涵蓋沖壓、焊接與電鍍，供應本田、山葉及Polaris等客戶。機車產品包括前叉及車架，休閒車輛產品涵蓋重型機車與雪車零件，醫療器材包括病床、病人吊架及介護床。2026年9月公司表示，AI伺服器相關業務已開始出貨，並協助系統廠開發機殼。
 segments:
 - evidence_ids:
-  - e2
-  id: seg_motorcycle
-  name: 機車類
+  - e01
+  id: motorcycle
+  name: 機車零組件
   period: '2025'
   revenue_share_pct: 45.81
 - evidence_ids:
-  - e3
-  id: seg_recreational
-  name: 休閒車輛類
+  - e01
+  id: leisure
+  name: 休閒車輛零組件
   period: '2025'
   revenue_share_pct: 41.03
 - evidence_ids:
-  - e4
-  id: seg_medical
-  name: 醫療器材類
+  - e01
+  id: medical
+  name: 醫療器材
   period: '2025'
   revenue_share_pct: 6.99
 - evidence_ids:
-  - e5
-  id: seg_other
+  - e01
+  id: other
   name: 其他
   period: '2025'
   revenue_share_pct: 6.17
+- evidence_ids:
+  - e05
+  id: automotive
+  name: 汽車零組件
+  period: 2026-Q2
+  revenue_share_pct: 2.13
 main_theme: theme.ev
 themes:
 - also: []
   stage: parts
   theme: theme.ev
   tier: midstream
+- also: []
+  stage: components
+  theme: theme.ai_server
+  tier: midstream
 relations:
-  subsidiaries:
-  - as_of: '2026-06-30'
+  customers:
+  - as_of: 2025-12
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 直接持有的美國子公司
+    detail: 機車與休閒車輛零件
     details:
-    - 直接持有的美國子公司
+    - 機車與休閒車輛零件
+    edge: e643cc1fa1607
+    evidence_level: primary
+    id: jp.7267
+    name: Honda
+    ranking_basis: disclosed
+    share_basis: revenue
+    share_pct: 29.95
+    weight: 1
+  - as_of: 2025-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 休閒車輛零組件
+    details:
+    - 休閒車輛零組件
+    edge: ee6e97aae5cff
+    evidence_level: primary
+    id: us.PII
+    name: POLARIS
+    ranking_basis: disclosed
+    share_basis: revenue
+    share_pct: 18.91
+    weight: 1
+  - as_of: 2025-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 機車零組件
+    details:
+    - 機車零組件
+    edge: ed3d176407063
+    evidence_level: primary
+    id: eu.PIA
+    name: PIAGGIO
+    ranking_basis: disclosed
+    share_basis: revenue
+    share_pct: 6.17
+    weight: 1
+  - as_of: 2026-03
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 汽車零組件
+    details:
+    - 汽車零組件
+    edge: ef46fa34ce0f1
+    evidence_level: primary
+    id: jp.7203
+    name: Toyota
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2026-03
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 機車零組件
+    details:
+    - 機車零組件
+    edge: e08763287af32
+    evidence_level: primary
+    id: jp.7272
+    name: YAMAHA
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2026-03
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 重型機車零件
+    details:
+    - 重型機車零件
+    edge: e42ecce040017
+    evidence_level: primary
+    id: org.ducati-motor-holding
+    name: Ducati
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2026-03
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 醫療輔具
+    details:
+    - 醫療輔具
+    edge: e6a86bff46d76
+    evidence_level: primary
+    id: org.france-bed
+    name: FranceBed
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2026-03
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 醫療器材與輔具
+    details:
+    - 醫療器材與輔具
+    edge: e0363b4c4ed40
+    evidence_level: primary
+    id: org.invacare
+    name: Invacare
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2026-09
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 越南第一精密銷貨
+    details:
+    - 越南第一精密銷貨
+    edge: e99cf92bd5331
+    evidence_level: primary
+    id: org.northstar-precision-vietnam
+    name: Northstar Precision (Vietnam) Company Limited
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2026-09
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 越南第一精密銷貨
+    details:
+    - 越南第一精密銷貨
+    edge: e80bf7a732d7f
+    evidence_level: primary
+    id: org.vietnam-lioho-machine-works
+    name: Vietnam Lioho Machine Works Co., Ltd.
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2026-07
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 電動機車零組件外包訂單
+    details:
+    - 電動機車零組件外包訂單
+    edge: ec518b77125af
+    evidence_level: media
+    id: org.vinfast
+    name: VinFast
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2026-03
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 汽車零組件
+    details:
+    - 汽車零組件
+    edge: ea3a94596fffd
+    evidence_level: primary
+    id: us.F
+    name: Ford Motor Company
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2026-07
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 重型機車零件訂單
+    details:
+    - 重型機車零件訂單
+    edge: eb92d9ee64423
+    evidence_level: media
+    id: us.HOG
+    name: Harley-Davidson
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  subsidiaries:
+  - as_of: 2026-09
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 美國進出口及倉儲物流
+    details:
+    - 美國進出口及倉儲物流
     edge: e8ce6441d63f8
     evidence_level: primary
     id: org.eurocharm-america
@@ -75,12 +268,12 @@ relations:
     share_basis: null
     share_pct: null
     weight: 1
-  - as_of: '2026-06-30'
+  - as_of: 2026-09
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 直接持有的投資控股子公司
+    detail: 英屬維京群島投資控股
     details:
-    - 直接持有的投資控股子公司
+    - 英屬維京群島投資控股
     edge: ec55e9ea60005
     evidence_level: primary
     id: org.eurocharm-innovation-bvi
@@ -89,166 +282,615 @@ relations:
     share_basis: null
     share_pct: null
     weight: 1
-  - as_of: '2025-12-31'
+  - as_of: 2026-09
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 集團台灣製造子公司
+    detail: 香港進出口貿易
     details:
-    - 集團台灣製造子公司
-    edge: e87572d8a00af
+    - 香港進出口貿易
+    edge: eaa273616680b
     evidence_level: primary
-    id: org.eurocharm-taiwan
+    id: org.eurocharm-innovation-hk
+    name: Eurocharm Innovation (HK) Co., Limited
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2026-09
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 臺灣汽機車零件與醫療器材製造
+    details:
+    - 臺灣汽機車零件與醫療器材製造
+    edge: e037f5dcfca2f
+    evidence_level: primary
+    id: org.eurocharm-metal
     name: 豐祥金屬工業股份有限公司
     ranking_basis: unranked
     share_basis: null
     share_pct: null
     weight: 1
-  - as_of: '2025-12-31'
+  - as_of: 2026-09
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 集團越南製造子公司
+    detail: 越南塑膠浸塑及加工
     details:
-    - 集團越南製造子公司
-    edge: e742a7d0d45a9
+    - 越南塑膠浸塑及加工
+    edge: ef6ced0954e26
     evidence_level: primary
-    id: org.vietnam-precision-industrial-no1
+    id: org.vietnam-eurocharm-ways-plastics
+    name: Vietnam Eurocharm Ways Plastics Company Limited
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2026-09
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 越南汽機車零件與醫療器材製造
+    details:
+    - 越南汽機車零件與醫療器材製造
+    edge: e4faa4c3d4ee1
+    evidence_level: primary
+    id: org.vpic1
     name: Vietnam Precision Industrial No.1 Co., Ltd.
     ranking_basis: unranked
     share_basis: null
     share_pct: null
     weight: 1
-  - as_of: '2026-06-30'
+  suppliers:
+  - as_of: 2025-12
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 直接持有的投資控股子公司
+    detail: 集團進貨
     details:
-    - 直接持有的投資控股子公司
-    edge: e2c44be44cb39
+    - 集團進貨
+    edge: edbe1b420fe69
     evidence_level: primary
-    id: org.zhangu-technology
-    name: Zhangu Technology Co., Ltd.
+    id: org.honda-trading
+    name: Honda Trading
+    ranking_basis: disclosed
+    share_basis: purchases
+    share_pct: 14.52
+    weight: 1
+  - as_of: 2026-09
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 越南第一精密關係人進貨
+    details:
+    - 越南第一精密關係人進貨
+    edge: e1d270b035bf1
+    evidence_level: primary
+    id: org.vietnam-king-duan-industrial
+    name: Vietnam King Duan Industrial Co., Ltd.
+    ranking_basis: disclosed
+    share_basis: purchases
+    share_pct: 8.33
+    weight: 1
+  - as_of: 2025-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 鐵捲與鐵板
+    details:
+    - 鐵捲與鐵板
+    edge: ecf8b930a0fba
+    evidence_level: primary
+    id: org.smc
+    name: SMC
     ranking_basis: unranked
     share_basis: null
     share_pct: null
     weight: 1
+  - as_of: 2025-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 鐵捲與鐵板
+    details:
+    - 鐵捲與鐵板
+    edge: edddcadc958a8
+    evidence_level: primary
+    id: org.vntec
+    name: VNTEC
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2025-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 鐵捲、鐵板、鐵管與鐵棒
+    details:
+    - 鐵捲、鐵板、鐵管與鐵棒
+    edge: eadaf32371fb5
+    evidence_level: primary
+    id: org.vulcan-steel
+    name: 世全鋼鐵
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2025-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 鐵管與鐵棒
+    details:
+    - 鐵管與鐵棒
+    edge: ec8439bfd60f1
+    evidence_level: primary
+    id: org.新永成
+    name: 新永成
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2025-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 鐵捲與鐵板
+    details:
+    - 鐵捲與鐵板
+    edge: e8822e064e379
+    evidence_level: primary
+    id: org.河內鋼鐵
+    name: 河內鋼鐵
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2025-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 鐵捲與鐵板
+    details:
+    - 鐵捲與鐵板
+    edge: efe1e2ab678d5
+    evidence_level: primary
+    id: org.越南中貿
+    name: 越南中貿
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  transactions:
+  - amount: 新臺幣1億1,406.5萬元
+    as_of: 2025-01
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 投資美國全資資產租賃公司
+    details:
+    - 投資美國全資資產租賃公司
+    edge: ef92e202fa62f
+    event_date: null
+    events:
+    - amount: 新臺幣1億1,406.5萬元
+      detail: 投資美國全資資產租賃公司
+      event_date: null
+    evidence_level: primary
+    id: org.ecm-asset-management
+    name: ECM Asset Management LLC
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: 上限500萬美元
+    as_of: 2026-10
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 投資設立越南電子子公司
+    details:
+    - 投資設立越南電子子公司
+    edge: e2006a436ad1a
+    event_date: '2026-03-12'
+    events:
+    - amount: 上限500萬美元
+      detail: 投資設立越南電子子公司
+      event_date: '2026-03-12'
+    evidence_level: primary
+    id: org.eurocharm-electronic-vietnam
+    name: Eurocharm Electronic (Vietnam) Co., Ltd.
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: 745萬美元
+    as_of: 2025-10
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 取得美國南卡羅來納州廠房與土地
+    details:
+    - 取得美國南卡羅來納州廠房與土地
+    edge: ec0588bb3ebcd
+    event_date: '2025-03-06'
+    events:
+    - amount: 745萬美元
+      detail: 取得美國南卡羅來納州廠房與土地
+      event_date: '2025-03-06'
+    evidence_level: primary
+    id: org.gbca-owner
+    name: GBCA OWNER, LLC
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: 新臺幣2,000萬元
+    as_of: 2025-05
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 按持股比例認購現金增資
+    details:
+    - 按持股比例認購現金增資
+    edge: e95dbda126244
+    event_date: null
+    events:
+    - amount: 新臺幣2,000萬元
+      detail: 按持股比例認購現金增資
+      event_date: null
+    evidence_level: primary
+    id: org.guangxin-venture-capital
+    name: 廣信創業投資股份有限公司
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: 原計畫上限2,300萬美元
+    as_of: '2026-08-04'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 取消擬取得越南土地使用權及建物
+    details:
+    - 取消擬取得越南土地使用權及建物
+    edge: e6a129bbabb69
+    event_date: '2026-08-04'
+    events:
+    - amount: 原計畫上限2,300萬美元
+      detail: 取消擬取得越南土地使用權及建物
+      event_date: '2026-08-04'
+    evidence_level: primary
+    id: org.polaris-vietnam
+    name: Polaris Vietnam Co., Ltd.
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: 新臺幣3,763,834元（未稅）
+    as_of: '2026-07-17'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 承租新莊房屋取得使用權資產
+    details:
+    - 承租新莊房屋取得使用權資產
+    edge: e14a71ece9bae
+    event_date: '2026-07-17'
+    events:
+    - amount: 新臺幣3,763,834元（未稅）
+      detail: 承租新莊房屋取得使用權資產
+      event_date: '2026-07-17'
+    evidence_level: primary
+    id: org.shen-yuan-metal
+    name: 伸原金屬股份有限公司
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: 美金100萬元
+    as_of: 2024-05
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 合資公司出資
+    details:
+    - 合資公司出資
+    edge: ea78f309cc81d
+    event_date: null
+    events:
+    - amount: 美金100萬元
+      detail: 合資公司出資
+      event_date: null
+    evidence_level: primary
+    id: org.treasure-zone-developments
+    name: Treasure Zone Developments Limited
+    ranking_basis: unranked
+    role: party
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: 美金100萬元
+    as_of: 2025-01
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 投資英屬維京群島全資子公司
+    details:
+    - 投資英屬維京群島全資子公司
+    edge: e6b5f9a7ebd6f
+    event_date: null
+    events:
+    - amount: 美金100萬元
+      detail: 投資英屬維京群島全資子公司
+      event_date: null
+    evidence_level: primary
+    id: org.zhangu-technology
+    name: Zhangu Technology Co., Ltd.
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+unresolved_mentions:
+- AI伺服器機殼及相關機構件的系統廠客戶
+- 年報以甲、乙、丙、丁、戊代稱的主要銷貨客戶
+- 年報所列供應鋼材與鋁錠的A公司之子公司
+- 年報所列供應鋁錠的Yamaha之子公司
+- 越南百善二工業區六廠二期新建案中僅披露為非關係人的交易相對人
 website: www.eurocharm.com.tw
 tax_id: '38582821'
 incorporated: '2011-07-18'
 listed: '2014-09-25'
 foreign_registration: KY 開曼群島
-as_of: '2026-10-18'
+as_of: '2026-11-26'
 confidence: ai_cross_checked
 has_research: true
 evidence:
+  tw.5288#e01:
+    locator: 第74頁，營業比重，2025年度欄
+    published_date: '2026-05-08'
+    publisher: 開曼商豐祥控股股份有限公司
+    quote_check: found
+    title: 2025年度年報
+    url: https://www.eurocharm.com.tw/wp-content/uploads/2026/05/%E8%82%A1%E6%9D%B1%E6%9C%83%E5%B9%B4%E5%A0%B1%E4%B8%AD%E6%96%8720260529-cleaned.pdf
+  tw.5288#e02:
+    locator: 研究開發，越南VPIC1段落
+    published_date: null
+    publisher: 豐祥集團
+    quote_check: found
+    title: 研究開發
+    url: https://www.eurocharm.com.tw/capabilities/product-innovation/
+  tw.5288#e03:
+    locator: 第74頁，目前之商品項目
+    published_date: '2026-05-08'
+    publisher: 開曼商豐祥控股股份有限公司
+    quote_check: found
+    title: 2025年度年報
+    url: https://www.eurocharm.com.tw/wp-content/uploads/2026/05/%E8%82%A1%E6%9D%B1%E6%9C%83%E5%B9%B4%E5%A0%B1%E4%B8%AD%E6%96%8720260529-cleaned.pdf
+  tw.5288#e04:
+    locator: 商業模式及主要產品
+    published_date: null
+    publisher: 豐祥集團
+    quote_check: found
+    title: 商業模式
+    url: https://www.eurocharm.com.tw/%E4%B8%BB%E9%A0%81/%E6%B0%B8%E7%BA%8C%E5%95%86%E6%A5%AD%E6%A8%A1%E5%BC%8F/
+  tw.5288#e05:
+    locator: 第22頁，產品組合，2026第二季欄
+    published_date: '2026-09-29'
+    publisher: 開曼商豐祥控股股份有限公司
+    quote_check: found
+    title: 2026年9月29日法人說明會簡報
+    url: https://www.eurocharm.com.tw/wp-content/uploads/2026/10/%E8%B1%90%E7%A5%A5%E7%B0%A1%E5%A0%B1-_%E6%B3%95%E8%AA%AA%E6%9C%83_20260929_%E4%B8%AD%E6%96%87_final.pdf
+  tw.5288#e06:
+    locator: 溫室氣體排放量，越南VPIC1說明
+    published_date: null
+    publisher: 豐祥集團
+    quote_check: found
+    title: 溫室氣體管理
+    url: https://www.eurocharm.com.tw/esg/%E7%92%B0%E5%A2%83%E6%B0%B8%E7%BA%8C/%E6%BA%AB%E5%AE%A4%E6%B0%A3%E9%AB%94/
+  tw.5288#e07:
+    locator: 產品責任，越南VPIC1客戶與品質管理
+    published_date: null
+    publisher: 豐祥集團
+    quote_check: found
+    title: 產品責任
+    url: https://www.eurocharm.com.tw/%E7%94%A2%E5%93%81%E8%B2%AC%E4%BB%BB/
+  tw.5288#e08:
+    locator: 第21頁，客戶結構，2025年度欄
+    published_date: '2026-09-29'
+    publisher: 開曼商豐祥控股股份有限公司
+    quote_check: found
+    title: 2026年9月29日法人說明會簡報
+    url: https://www.eurocharm.com.tw/wp-content/uploads/2026/10/%E8%B1%90%E7%A5%A5%E7%B0%A1%E5%A0%B1-_%E6%B3%95%E8%AA%AA%E6%9C%83_20260929_%E4%B8%AD%E6%96%87_final.pdf
+  tw.5288#e09:
+    locator: 第3段，北美休閒車零件出貨
+    published_date: '2026-07-22'
+    publisher: 經濟日報
+    quote_check: found
+    title: 豐祥三引擎催動營運
+    url: https://money.udn.com/money/story/5710/9644736
   tw.5288#e10:
-    locator: 焊接技術
-    published_date: null
-    publisher: Eurocharm Group 豐祥集團
+    locator: 各產品線客戶段落
+    published_date: '2026-03-31'
+    publisher: 中央社
     quote_check: found
-    title: 焊接
-    url: https://www.eurocharm.com.tw/capabilities/welding/
+    title: 豐祥電子產品少量出貨　今年整體業績看增布局美國
+    url: https://www.cna.com.tw/news/afe/202603310294.aspx
   tw.5288#e11:
-    locator: 電鍍技術
-    published_date: null
-    publisher: Eurocharm Group 豐祥集團
+    locator: 北美車款及出貨段落
+    published_date: '2026-08-05'
+    publisher: 工商時報，工研院產業情報網刊載
     quote_check: found
-    title: 電鍍
-    url: https://www.eurocharm.com.tw/capabilities/plating/
+    title: 豐祥擁雙題材 H1靚
+    url: https://ieknet.iek.org.tw/ieknews/news_open.aspx?nsl_id=206647aae3e74fe9a273f0273dc93330
   tw.5288#e12:
-    locator: 第2頁，電動機車與休閒車輛
-    published_date: '2026-03-31'
-    publisher: 開曼商豐祥控股股份有限公司；FinancialFilings公開鏡像
-    quote_check: unreachable
-    title: 2025年度年報
-    url: https://financialfilings.com/filings/eurocharm-5288/annual-report/2026/48055331/
+    locator: 越南市場段落
+    published_date: '2026-07-23'
+    publisher: MoneyDJ理財網
+    quote_check: found
+    title: 豐祥-KY北美新單放量，越南電動機車需求增溫
+    url: https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=c915482f-c75f-486f-8881-c9313b5d4ef5
   tw.5288#e13:
-    locator: 附註4(3) Basis of consolidation，投資公司與子公司表
-    published_date: '2026-08-17'
-    publisher: Eurocharm Holdings Co., Ltd.；FinancialFilings公開鏡像
-    quote_check: unreachable
-    title: 2026年第二季合併財務報告
-    url: https://financialfilings.com/filings/eurocharm-5288/interim-quarterly-report/2026/56432402/
+    locator: 第72頁，附表五，VPIC1與Northstar Precision交易列
+    published_date: '2026-11-05'
+    publisher: 開曼商豐祥控股股份有限公司
+    quote_check: found
+    title: 2026年第三季合併財務報告
+    url: https://www.eurocharm.com.tw/wp-content/uploads/2026/11/%E9%96%8B%E6%9B%BC%E5%95%86%E8%B1%90%E7%A5%A5%E6%8E%A7%E8%82%A1115%E7%AC%AC%E4%B8%89%E5%AD%A3%E5%A0%B1T-IFRS%E5%90%88%E4%BD%B5.pdf
   tw.5288#e14:
-    locator: 附註4(3) Basis of consolidation，投資公司與子公司表
-    published_date: '2026-08-17'
-    publisher: Eurocharm Holdings Co., Ltd.；FinancialFilings公開鏡像
-    quote_check: unreachable
-    title: 2026年第二季合併財務報告
-    url: https://financialfilings.com/filings/eurocharm-5288/interim-quarterly-report/2026/56432402/
+    locator: 第72頁，附表五，Vietnam King Duan進貨列及Vietnam Lioho銷貨列
+    published_date: '2026-11-05'
+    publisher: 開曼商豐祥控股股份有限公司
+    quote_check: found
+    title: 2026年第三季合併財務報告
+    url: https://www.eurocharm.com.tw/wp-content/uploads/2026/11/%E9%96%8B%E6%9B%BC%E5%95%86%E8%B1%90%E7%A5%A5%E6%8E%A7%E8%82%A1115%E7%AC%AC%E4%B8%89%E5%AD%A3%E5%A0%B1T-IFRS%E5%90%88%E4%BD%B5.pdf
   tw.5288#e15:
-    locator: 附註4(3) Basis of consolidation，投資公司與子公司表
-    published_date: '2026-08-17'
-    publisher: Eurocharm Holdings Co., Ltd.；FinancialFilings公開鏡像
-    quote_check: unreachable
-    title: 2026年第二季合併財務報告
-    url: https://financialfilings.com/filings/eurocharm-5288/interim-quarterly-report/2026/56432402/
+    locator: 第88頁，主要供應商資料，2025年度欄
+    published_date: '2026-05-08'
+    publisher: 開曼商豐祥控股股份有限公司
+    quote_check: found
+    title: 2025年度年報
+    url: https://www.eurocharm.com.tw/wp-content/uploads/2026/05/%E8%82%A1%E6%9D%B1%E6%9C%83%E5%B9%B4%E5%A0%B1%E4%B8%AD%E6%96%8720260529-cleaned.pdf
   tw.5288#e16:
-    locator: 公司及工廠地址電話；第129頁合併子公司表
-    published_date: '2026-03-31'
-    publisher: 開曼商豐祥控股股份有限公司；FinancialFilings公開鏡像
-    quote_check: unreachable
+    locator: 第88頁，主要原料之供應狀況，鐵捲／鐵板列
+    published_date: '2026-05-08'
+    publisher: 開曼商豐祥控股股份有限公司
+    quote_check: found
     title: 2025年度年報
-    url: https://financialfilings.com/filings/eurocharm-5288/annual-report/2026/48055331/
+    url: https://www.eurocharm.com.tw/wp-content/uploads/2026/05/%E8%82%A1%E6%9D%B1%E6%9C%83%E5%B9%B4%E5%A0%B1%E4%B8%AD%E6%96%8720260529-cleaned.pdf
   tw.5288#e17:
-    locator: 公司及工廠地址電話；第129頁合併子公司表
-    published_date: '2026-03-31'
-    publisher: 開曼商豐祥控股股份有限公司；FinancialFilings公開鏡像
-    quote_check: unreachable
-    title: 2025年度年報
-    url: https://financialfilings.com/filings/eurocharm-5288/annual-report/2026/48055331/
-  tw.5288#e2:
-    locator: 第74頁，營業比重表，機車類2025年度欄
-    published_date: '2026-03-31'
-    publisher: 開曼商豐祥控股股份有限公司；FinancialFilings公開鏡像
-    quote_check: unreachable
-    title: 2025年度年報
-    url: https://financialfilings.com/filings/eurocharm-5288/annual-report/2026/48055331/
-  tw.5288#e3:
-    locator: 第74頁，營業比重表，休閒車輛類2025年度欄
-    published_date: '2026-03-31'
-    publisher: 開曼商豐祥控股股份有限公司；FinancialFilings公開鏡像
-    quote_check: unreachable
-    title: 2025年度年報
-    url: https://financialfilings.com/filings/eurocharm-5288/annual-report/2026/48055331/
-  tw.5288#e4:
-    locator: 第74頁，營業比重表，醫療器材類2025年度欄
-    published_date: '2026-03-31'
-    publisher: 開曼商豐祥控股股份有限公司；FinancialFilings公開鏡像
-    quote_check: unreachable
-    title: 2025年度年報
-    url: https://financialfilings.com/filings/eurocharm-5288/annual-report/2026/48055331/
-  tw.5288#e5:
-    locator: 第74頁，營業比重表，其他2025年度欄
-    published_date: '2026-03-31'
-    publisher: 開曼商豐祥控股股份有限公司；FinancialFilings公開鏡像
-    quote_check: unreachable
-    title: 2025年度年報
-    url: https://financialfilings.com/filings/eurocharm-5288/annual-report/2026/48055331/
-  tw.5288#e6:
-    locator: 主要產品／機車類
-    published_date: null
-    publisher: Eurocharm Group 豐祥集團
+    locator: 第88頁，主要原料之供應狀況，鐵管／鐵棒列
+    published_date: '2026-05-08'
+    publisher: 開曼商豐祥控股股份有限公司
     quote_check: found
-    title: 商業模式
-    url: https://www.eurocharm.com.tw/%E4%B8%BB%E9%A0%81/%E6%B0%B8%E7%BA%8C%E5%95%86%E6%A5%AD%E6%A8%A1%E5%BC%8F/
-  tw.5288#e7:
-    locator: 主要產品／汽車類
-    published_date: null
-    publisher: Eurocharm Group 豐祥集團
+    title: 2025年度年報
+    url: https://www.eurocharm.com.tw/wp-content/uploads/2026/05/%E8%82%A1%E6%9D%B1%E6%9C%83%E5%B9%B4%E5%A0%B1%E4%B8%AD%E6%96%8720260529-cleaned.pdf
+  tw.5288#e18:
+    locator: 第2頁，致股東報告書，電動機車與休閒車輛
+    published_date: '2026-05-08'
+    publisher: 開曼商豐祥控股股份有限公司
     quote_check: found
-    title: 商業模式
-    url: https://www.eurocharm.com.tw/%E4%B8%BB%E9%A0%81/%E6%B0%B8%E7%BA%8C%E5%95%86%E6%A5%AD%E6%A8%A1%E5%BC%8F/
-  tw.5288#e8:
-    locator: 主要產品／休閒車類
-    published_date: null
-    publisher: Eurocharm Group 豐祥集團
+    title: 2025年度年報
+    url: https://www.eurocharm.com.tw/wp-content/uploads/2026/05/%E8%82%A1%E6%9D%B1%E6%9C%83%E5%B9%B4%E5%A0%B1%E4%B8%AD%E6%96%8720260529-cleaned.pdf
+  tw.5288#e19:
+    locator: 公司發言人說明AI伺服器出貨及機殼開發的兩段
+    published_date: '2026-09-30'
+    publisher: 經濟日報
     quote_check: found
-    title: 商業模式
-    url: https://www.eurocharm.com.tw/%E4%B8%BB%E9%A0%81/%E6%B0%B8%E7%BA%8C%E5%95%86%E6%A5%AD%E6%A8%A1%E5%BC%8F/
-  tw.5288#e9:
-    locator: 主要產品／醫療器材類
-    published_date: null
-    publisher: Eurocharm Group 豐祥集團
+    title: 豐祥今年營收成長可期
+    url: https://money.udn.com/money/story/5710/9784174
+  tw.5288#e20:
+    locator: 第14頁，合併概況，開曼豐祥直接持股表
+    published_date: '2026-11-05'
+    publisher: 開曼商豐祥控股股份有限公司
     quote_check: found
-    title: 商業模式
-    url: https://www.eurocharm.com.tw/%E4%B8%BB%E9%A0%81/%E6%B0%B8%E7%BA%8C%E5%95%86%E6%A5%AD%E6%A8%A1%E5%BC%8F/
+    title: 2026年第三季合併財務報告
+    url: https://www.eurocharm.com.tw/wp-content/uploads/2026/11/%E9%96%8B%E6%9B%BC%E5%95%86%E8%B1%90%E7%A5%A5%E6%8E%A7%E8%82%A1115%E7%AC%AC%E4%B8%89%E5%AD%A3%E5%A0%B1T-IFRS%E5%90%88%E4%BD%B5.pdf
+  tw.5288#e21:
+    locator: 第15頁，合併概況，間接持股表
+    published_date: '2026-11-05'
+    publisher: 開曼商豐祥控股股份有限公司
+    quote_check: found
+    title: 2026年第三季合併財務報告
+    url: https://www.eurocharm.com.tw/wp-content/uploads/2026/11/%E9%96%8B%E6%9B%BC%E5%95%86%E8%B1%90%E7%A5%A5%E6%8E%A7%E8%82%A1115%E7%AC%AC%E4%B8%89%E5%AD%A3%E5%A0%B1T-IFRS%E5%90%88%E4%BD%B5.pdf
+  tw.5288#e22:
+    locator: 重大訊息第2至5項
+    published_date: '2026-03-12'
+    publisher: 開曼商豐祥控股股份有限公司，MoneyDJ轉載
+    quote_check: found
+    title: 代從屬公司豐祥金屬工業股份有限公司公告投資設立越南子公司案
+    url: https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=e909f173-cf7a-46a2-a5c3-aa2539cb747b
+  tw.5288#e23:
+    locator: 第69頁，附表三，Vietnam Eurocharm Ways Plastics持股列
+    published_date: '2026-11-05'
+    publisher: 開曼商豐祥控股股份有限公司
+    quote_check: found
+    title: 2026年第三季合併財務報告
+    url: https://www.eurocharm.com.tw/wp-content/uploads/2026/11/%E9%96%8B%E6%9B%BC%E5%95%86%E8%B1%90%E7%A5%A5%E6%8E%A7%E8%82%A1115%E7%AC%AC%E4%B8%89%E5%AD%A3%E5%A0%B1T-IFRS%E5%90%88%E4%BD%B5.pdf
+  tw.5288#e24:
+    locator: 第45頁，附註六第8項，採用權益法之投資
+    published_date: '2026-03-12'
+    publisher: 開曼商豐祥控股股份有限公司
+    quote_check: found
+    title: 2025年度合併財務報告
+    url: https://www.eurocharm.com.tw/wp-content/uploads/2026/03/%E9%96%8B%E6%9B%BC%E5%95%86%E8%B1%90%E7%A5%A5%E6%8E%A7%E8%82%A1114%E5%B9%B4%E5%A0%B1T-IFRS%E5%90%88%E4%BD%B5.pdf
+  tw.5288#e25:
+    locator: 第15頁，合併概況註1
+    published_date: '2026-11-05'
+    publisher: 開曼商豐祥控股股份有限公司
+    quote_check: found
+    title: 2026年第三季合併財務報告
+    url: https://www.eurocharm.com.tw/wp-content/uploads/2026/11/%E9%96%8B%E6%9B%BC%E5%95%86%E8%B1%90%E7%A5%A5%E6%8E%A7%E8%82%A1115%E7%AC%AC%E4%B8%89%E5%AD%A3%E5%A0%B1T-IFRS%E5%90%88%E4%BD%B5.pdf
+  tw.5288#e26:
+    locator: 第130頁，合併財務報表附註，合併概況註2
+    published_date: '2026-05-08'
+    publisher: 開曼商豐祥控股股份有限公司
+    quote_check: found
+    title: 2025年度年報
+    url: https://www.eurocharm.com.tw/wp-content/uploads/2026/05/%E8%82%A1%E6%9D%B1%E6%9C%83%E5%B9%B4%E5%A0%B1%E4%B8%AD%E6%96%8720260529-cleaned.pdf
+  tw.5288#e27:
+    locator: 重大訊息主旨及第1至4、24項
+    published_date: '2025-03-06'
+    publisher: 開曼商豐祥控股股份有限公司，鉅亨網轉載
+    quote_check: found
+    title: 豐祥-KY公告ECM Asset Management LLC擬取得不動產
+    url: https://news.cnyes.com/news/id/5886285
+  tw.5288#e28:
+    locator: Industrial，Eurocharm Group交易條目
+    published_date: '2025-10-22'
+    publisher: Colliers South Carolina，Who's On The Move刊載
+    quote_check: found
+    title: 'Colliers Dealmakers: Recent purchases, sales, leases and investments in Columbia'
+    url: https://whosonthemove.com/colliers-dealmakers-recent-purchases-sales-leases-and-investments-in-columbia/
+  tw.5288#e29:
+    locator: 第3頁，公司沿革
+    published_date: '2026-09-29'
+    publisher: 開曼商豐祥控股股份有限公司
+    quote_check: found
+    title: 2026年9月29日法人說明會簡報
+    url: https://www.eurocharm.com.tw/wp-content/uploads/2026/10/%E8%B1%90%E7%A5%A5%E7%B0%A1%E5%A0%B1-_%E6%B3%95%E8%AA%AA%E6%9C%83_20260929_%E4%B8%AD%E6%96%87_final.pdf
+  tw.5288#e30:
+    locator: 第44頁，附註六第7項，未上市櫃股權投資
+    published_date: '2026-03-12'
+    publisher: 開曼商豐祥控股股份有限公司
+    quote_check: found
+    title: 2025年度合併財務報告
+    url: https://www.eurocharm.com.tw/wp-content/uploads/2026/03/%E9%96%8B%E6%9B%BC%E5%95%86%E8%B1%90%E7%A5%A5%E6%8E%A7%E8%82%A1114%E5%B9%B4%E5%A0%B1T-IFRS%E5%90%88%E4%BD%B5.pdf
+  tw.5288#e31:
+    locator: 第192頁，重大之期後事項
+    published_date: '2026-05-08'
+    publisher: 開曼商豐祥控股股份有限公司
+    quote_check: found
+    title: 2025年度年報
+    url: https://www.eurocharm.com.tw/wp-content/uploads/2026/05/%E8%82%A1%E6%9D%B1%E6%9C%83%E5%B9%B4%E5%A0%B1%E4%B8%AD%E6%96%8720260529-cleaned.pdf
+  tw.5288#e32:
+    locator: 稅籍2500786995，發給日期欄
+    published_date: null
+    publisher: Thư Viện Pháp Luật
+    quote_check: unreachable
+    title: Eurocharm Electronic Vietnam Company Limited稅籍資料
+    url: https://thuvienphapluat.vn/ma-so-thue/cong-ty-tnhh-eurocharm-electronic-viet-nam-mst-2500786995.html
+  tw.5288#e33:
+    locator: 重大訊息第1至6項
+    published_date: '2026-03-12'
+    publisher: 開曼商豐祥控股股份有限公司，MoneyDJ轉載
+    quote_check: found
+    title: 豐祥-KY從屬公司擬取得越南土地使用權及建築物
+    url: https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=6f90532a-c9ab-4add-ab57-8ccfbeeead63
+  tw.5288#e34:
+    locator: 重大訊息第5、6、30項
+    published_date: '2026-08-04'
+    publisher: 開曼商豐祥控股股份有限公司，鉅亨網轉載
+    quote_check: found
+    title: 豐祥-KY補充公告取消越南土地使用權及建築物投資計畫
+    url: https://news.cnyes.com/news/print/6559238
+  tw.5288#e35:
+    locator: 重大訊息主旨及第3、5、6項
+    published_date: '2026-08-04'
+    publisher: 開曼商豐祥控股股份有限公司，Goodinfo轉載
+    quote_check: unreachable
+    title: 代重要子公司VPIC1公告越南百善二工業區六廠二期廠房新建案
+    url: https://goodinfo.tw/tw/StockAnnounceDetail.asp?CLAIM_TIME=2026%2F08%2F04+17%3A24%3A22&STOCK_ID=5288&SUBJECT=%E4%BB%A3%E9%87%8D%E8%A6%81%E5%AD%90%E5%85%AC%E5%8F%B8VPIC1%E5%85%AC%E5%91%8A%E8%91%A3%E4%BA%8B%E6%9C%83%E6%B1%BA%E8%AD%B0%E6%8A%95%E8%B3%87%E8%B6%8A%E5%8D%97%E7%99%BE%E5%96%84%E4%BA%8C%E5%B7%A5%E6%A5%AD%E5%8D%80%E5%85%AD%E5%BB%A0%E4%BA%8C%E6%9C%9F%E5%BB%A0%E6%88%BF%E6%96%B0%E5%BB%BA%E4%BA%8B%E5%AE%9C
+  tw.5288#e36:
+    locator: 重大訊息第3、5、6項
+    published_date: '2026-07-17'
+    publisher: 開曼商豐祥控股股份有限公司，第一銀行轉載
+    quote_check: found
+    title: 代孫公司豐祥金屬工業股份有限公司公告向關係人取得使用權資產
+    url: https://wealth.firstbank.com.tw/investment-tips/trend-insight/news/news-detail?id=%7B698E35ED-518D-4CFF-86C7-12623D24FADE%7D
+  tw.5288#e37:
+    locator: 第191頁，合併財務報表附註七，關係人交易第14項
+    published_date: '2026-05-08'
+    publisher: 開曼商豐祥控股股份有限公司
+    quote_check: found
+    title: 2025年度年報
+    url: https://www.eurocharm.com.tw/wp-content/uploads/2026/05/%E8%82%A1%E6%9D%B1%E6%9C%83%E5%B9%B4%E5%A0%B1%E4%B8%AD%E6%96%8720260529-cleaned.pdf

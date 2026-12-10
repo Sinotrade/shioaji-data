@@ -17,19 +17,19 @@ industry:
   l3: sw.it_services
   l3_name: 系統整合與資訊服務
   l3_name_en: System Integration & IT Services
-primary_chain_position: not_applicable
-summary_short: 以系統整合、電腦設備銷售及維護服務為主要收入來源。
-summary_long: 凌群主要提供系統整合、電腦設備銷售與維護服務。2025年度系統整合及電腦設備銷售占營業比重76%，設備維護占24%。產品包括自行研發的Ayuda智慧服務機器人、NETCenter資訊架構監控管理平台，以及內嵌企業知識庫的NeuroChain生成式AI解決方案。公司亦提供資料中心規劃、建置與服務，業務涵蓋機器人整機與資料中心建置應用。旗下直接持股子公司包括美商Casemaker、網美科技、凌群資訊、凌群電腦（泰國）、可取科技管理及Syscom International。
+primary_chain_position: downstream
+summary_short: 以資訊系統整合與電腦設備銷售為主，並提供設備維護與資料中心維運。
+summary_long: 凌群以資訊系統整合與設備銷售為主要業務，兩者合計占2025年年報所列營業比重76%，電腦設備維護占24%。服務涵蓋系統規劃、建置與維護，也承作資料中心規劃及營運支援。公司曾協助臺灣證券交易所完成交易主機升級與機房搬遷，也曾為中華電信導入網路資安方案。自研產品包括DBMaker關聯式資料庫、NETCenter Advanced監控平台與Ayuda智慧服務型機器人。2026年，凌群與日本CIJ簽署引進Syscom Cubi技術的合作協議，並參與福衛八號衛星操控與資料系統工作。
 segments:
 - evidence_ids:
-  - e1
-  id: seg.integration_sales
+  - e01
+  id: integration
   name: 系統整合及電腦設備銷售
   period: '2025'
   revenue_share_pct: 76
 - evidence_ids:
-  - e1
-  id: seg.maintenance
+  - e01
+  id: maintenance
   name: 電腦設備維護
   period: '2025'
   revenue_share_pct: 24
@@ -40,11 +40,76 @@ themes:
   theme: theme.robotics
   tier: downstream
 - also: []
+  stage: equipment
+  theme: theme.5g
+  tier: midstream
+- also: []
   stage: operation
   theme: theme.data_center
   tier: downstream
+- also: []
+  stage: service
+  theme: theme.leo_satellite
+  tier: downstream
 relations:
+  competitors:
+  - as_of: 2025-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 金融、醫療與電子資料交換系統整合
+    details:
+    - 金融、醫療與電子資料交換系統整合
+    edge: e2b5df0376910
+    evidence_level: primary
+    id: tw.2468
+    name: 華經
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
   customers:
+  - as_of: '2026-05-29'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 台北核心路由器及交換器汰換
+    details:
+    - 台北核心路由器及交換器汰換
+    edge: e8a41a747be13
+    evidence_level: primary
+    id: org.twnch
+    name: 財團法人台灣票據交換所
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2016-07
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 交易主機升級與機房搬遷
+    details:
+    - 交易主機升級與機房搬遷
+    edge: e292dbb8187f9
+    evidence_level: primary
+    id: org.twse
+    name: 台灣證券交易所
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2025-05
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: Radware網路入侵偵測方案
+    details:
+    - Radware網路入侵偵測方案
+    edge: e2f4680f678fd
+    evidence_level: primary
+    id: tw.2412
+    name: 中華電
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
   - as_of: '2025-12-31'
     confidence: ai_cross_checked
     counterparty_shares: []
@@ -59,27 +124,84 @@ relations:
     share_basis: null
     share_pct: null
     weight: 1
-  subsidiaries:
-  - as_of: '2025-12-31'
+  partners:
+  - as_of: '2026-10-20'
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 直接持股子公司
+    detail: Syscom Cubi日本市場技術合作
     details:
-    - 直接持股子公司
-    edge: e35298122431c
+    - Syscom Cubi日本市場技術合作
+    edge: ec0bdff72e9df
     evidence_level: primary
-    id: org.casemaker
-    name: 美商 Casemaker Inc.
+    id: jp.4826
+    name: 株式会社CIJ
     ranking_basis: unranked
     share_basis: null
     share_pct: null
     weight: 1
-  - as_of: '2025-12-31'
+  - as_of: 2024-12
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 直接持股子公司
+    detail: AMiS智慧用藥解決方案
     details:
-    - 直接持股子公司
+    - AMiS智慧用藥解決方案
+    edge: e2e7d37d6d28c
+    evidence_level: primary
+    id: tw.2395
+    name: 研華
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2025-10
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 行動智慧護理機器人
+    details:
+    - 行動智慧護理機器人
+    edge: e3566929a7148
+    evidence_level: primary
+    id: tw.3019
+    name: 亞光
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-01-15'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 沉浸式AI視訊協作示範場域
+    details:
+    - 沉浸式AI視訊協作示範場域
+    edge: eb9b9369b7927
+    evidence_level: primary
+    id: us.CSCO
+    name: Cisco
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  subsidiaries:
+  - as_of: '2026-06-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 美國軟硬體銷售子公司
+    details:
+    - 美國軟硬體銷售子公司
+    edge: e35298122431c
+    evidence_level: primary
+    id: org.casemaker
+    name: Casemaker Inc.
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2026-06
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 顧問服務及教育訓練子公司
+    details:
+    - 顧問服務及教育訓練子公司
     edge: e0e43b8a062ac
     evidence_level: primary
     id: org.coach-technology-management
@@ -88,12 +210,12 @@ relations:
     share_basis: null
     share_pct: null
     weight: 1
-  - as_of: '2025-12-31'
+  - as_of: '2026-06-30'
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 直接持股子公司
+    detail: 臺灣資訊軟體與設備服務子公司
     details:
-    - 直接持股子公司
+    - 臺灣資訊軟體與設備服務子公司
     edge: ee00429694150
     evidence_level: primary
     id: org.netmaker-technology
@@ -102,12 +224,26 @@ relations:
     share_basis: null
     share_pct: null
     weight: 1
-  - as_of: '2025-12-31'
+  - as_of: '2026-06-30'
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 直接持股子公司
+    detail: 深圳間接子公司
     details:
-    - 直接持股子公司
+    - 深圳間接子公司
+    edge: ec9565c38f2ac
+    evidence_level: primary
+    id: org.syscom-computer-shenzhen
+    name: 凌群電腦(深圳)有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-06-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 泰國軟體開發與維護子公司
+    details:
+    - 泰國軟體開發與維護子公司
     edge: ea442b6ac779a
     evidence_level: primary
     id: org.syscom-computer-thailand
@@ -116,12 +252,12 @@ relations:
     share_basis: null
     share_pct: null
     weight: 1
-  - as_of: '2025-12-31'
+  - as_of: '2026-06-30'
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 直接持股子公司
+    detail: 臺灣電腦軟硬體銷售子公司
     details:
-    - 直接持股子公司
+    - 臺灣電腦軟硬體銷售子公司
     edge: ed73fbd81b554
     evidence_level: primary
     id: org.syscom-information-engineering
@@ -130,109 +266,640 @@ relations:
     share_basis: null
     share_pct: null
     weight: 1
-  - as_of: '2025-12-31'
+  - as_of: '2026-06-30'
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 直接持股子公司
+    detail: 開曼群島投資子公司
     details:
-    - 直接持股子公司
-    edge: ec376962449f3
+    - 開曼群島投資子公司
+    edge: e1301fc38956a
     evidence_level: primary
-    id: org.syscom-international
-    name: Syscom International Inc.
+    id: org.syscom-international-cayman
+    name: SYSCOM INTERNATIONAL INC.
     ranking_basis: unranked
     share_basis: null
     share_pct: null
     weight: 1
+  - as_of: '2026-06-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 西安間接子公司
+    details:
+    - 西安間接子公司
+    edge: eb7114d8c635f
+    evidence_level: primary
+    id: org.xian-linan-computer
+    name: 西安凌安電腦有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  suppliers:
+  - as_of: 2024-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 年報列示的主要進貨廠商
+    details:
+    - 年報列示的主要進貨廠商
+    edge: e33c7752e1ee7
+    evidence_level: primary
+    id: tw.6112
+    name: 邁達特
+    ranking_basis: disclosed
+    share_basis: purchases
+    share_pct: 15.62
+    weight: 1
+  - as_of: 2025-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 年報列示的主要進貨廠商
+    details:
+    - 年報列示的主要進貨廠商
+    edge: e775d563d8c41
+    evidence_level: primary
+    id: tw.3029
+    name: 零壹
+    ranking_basis: disclosed
+    share_basis: purchases
+    share_pct: 13.39
+    weight: 1
+  - as_of: 2025-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 年報列示的主要進貨廠商
+    details:
+    - 年報列示的主要進貨廠商
+    edge: ee0fcb80cfdcb
+    evidence_level: primary
+    id: org.unicomp-information
+    name: 聯達
+    ranking_basis: disclosed
+    share_basis: purchases
+    share_pct: 13.19
+    weight: 1
+  - as_of: 2024-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: HPE伺服器與設備經銷
+    details:
+    - HPE伺服器與設備經銷
+    edge: e4550e7532ace
+    evidence_level: primary
+    id: us.HPE
+    name: Hewlett Packard Enterprise
+    ranking_basis: disclosed
+    share_basis: purchases
+    share_pct: 12.48
+    weight: 1
+  - as_of: 2026-05
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: Google Cloud雲端服務經銷與導入
+    details:
+    - Google Cloud雲端服務經銷與導入
+    edge: e8d5a14ad94bf
+    evidence_level: primary
+    id: org.google-cloud
+    name: Google Cloud
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2025-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: VMware虛擬化平台與授權經銷
+    details:
+    - VMware虛擬化平台與授權經銷
+    edge: ec0c7fa3b5203
+    evidence_level: primary
+    id: org.vmware
+    name: VMware
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2025-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 網路設備與統合通訊產品經銷
+    details:
+    - 網路設備與統合通訊產品經銷
+    edge: e8f6a3d0607ad
+    evidence_level: primary
+    id: us.CSCO
+    name: Cisco
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2025-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: Dell EMC主機運算產品經銷
+    details:
+    - Dell EMC主機運算產品經銷
+    edge: e604820c47f49
+    evidence_level: primary
+    id: us.DELL
+    name: Dell
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2026-05
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: Microsoft軟體授權及Azure雲端服務經銷
+    details:
+    - Microsoft軟體授權及Azure雲端服務經銷
+    edge: e63723b069182
+    evidence_level: primary
+    id: us.MSFT
+    name: Microsoft
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2007-09
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: Oracle TimesTen資料庫嵌入授權
+    details:
+    - Oracle TimesTen資料庫嵌入授權
+    edge: efec09ac40b1b
+    evidence_level: media
+    id: us.ORCL
+    name: Oracle
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  transactions:
+  - amount: 新臺幣68,291仟元
+    as_of: '2026-06-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 峨眉街辦公室續租及使用權資產取得
+    details:
+    - 峨眉街辦公室續租及使用權資產取得
+    edge: ea62863879633
+    event_date: '2025-11-11'
+    events:
+    - amount: 新臺幣68,291仟元
+      detail: 峨眉街辦公室續租及使用權資產取得
+      event_date: '2025-11-11'
+    evidence_level: primary
+    id: org.chuan-gao-investment
+    name: 創高投資股份有限公司
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: 新臺幣51,296仟元
+    as_of: '2026-06-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 峨眉街辦公室續租及使用權資產取得
+    details:
+    - 峨眉街辦公室續租及使用權資產取得
+    edge: e6fda71d53275
+    event_date: '2025-11-11'
+    events:
+    - amount: 新臺幣51,296仟元
+      detail: 峨眉街辦公室續租及使用權資產取得
+      event_date: '2025-11-11'
+    evidence_level: primary
+    id: org.furly-investment
+    name: 富爾利投資股份有限公司
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: 美金785萬元
+    as_of: 2025-11
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 間接現金增資深圳子公司
+    details:
+    - 間接現金增資深圳子公司
+    edge: e531a1ae5800c
+    event_date: '2025-08-11'
+    events:
+    - amount: 美金785萬元
+      detail: 間接現金增資深圳子公司
+      event_date: '2025-08-11'
+    evidence_level: primary
+    id: org.syscom-computer-shenzhen
+    name: 凌群電腦(深圳)有限公司
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: 美金130萬元
+    as_of: 2024-02
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 間接認購西安凌安現金增資
+    details:
+    - 間接認購西安凌安現金增資
+    edge: e960d04eee640
+    event_date: null
+    events:
+    - amount: 美金130萬元
+      detail: 間接認購西安凌安現金增資
+      event_date: null
+    evidence_level: primary
+    id: org.xian-linan-computer
+    name: 西安凌安電腦有限公司
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+unresolved_mentions:
+- 2025年年報以甲客戶列示的2025年度銷售對象
+- 2025年年報以乙客戶列示的2024年度銷售對象
+- 2025年11月董事會通過設立的美國亞利桑那州子公司之正式名稱
 website: https://www.syscom.com.tw
 tax_id: 04967550
 incorporated: '1975-07-17'
 listed: '2001-05-22'
-as_of: '2026-10-20'
+as_of: '2026-12-03'
 confidence: ai_cross_checked
 has_research: true
 evidence:
-  tw.2453#e1:
-    locator: 印刷頁95，114年度主要產品及營業比重
+  tw.2453#e01:
+    locator: PDF第99頁，114年度主要產品及營業比重
     published_date: '2026-04-13'
     publisher: 凌群電腦股份有限公司
     quote_check: found
-    title: 凌群電腦股份有限公司114年度年報
-    url: https://www.syscom.com.tw/investor/20160111/%E5%B9%B4%E5%A0%B1-114.pdf
+    title: 114年度凌群股東會年報
+    url: https://www.syscom.com.tw/investor/20160111/%E5%B9%B4%E5%A0%B1-114.pdf#page=99
+  tw.2453#e02:
+    locator: PDF第99頁，公司目前之商品（服務）項目
+    published_date: '2026-04-13'
+    publisher: 凌群電腦股份有限公司
+    quote_check: found
+    title: 114年度凌群股東會年報
+    url: https://www.syscom.com.tw/investor/20160111/%E5%B9%B4%E5%A0%B1-114.pdf#page=99
+  tw.2453#e03:
+    locator: PDF第102頁，產業上、中、下游之關聯性
+    published_date: '2026-04-13'
+    publisher: 凌群電腦股份有限公司
+    quote_check: found
+    title: 114年度凌群股東會年報
+    url: https://www.syscom.com.tw/investor/20160111/%E5%B9%B4%E5%A0%B1-114.pdf#page=102
+  tw.2453#e04:
+    locator: 雲端科技方案內容
+    published_date: null
+    publisher: 凌群電腦股份有限公司
+    quote_check: found
+    title: 凌群雲端運算服務與雲端科技整合解決方案
+    url: https://www.syscom.com.tw/Products_Solution_Detail.aspx?id=93
+  tw.2453#e05:
+    locator: 凌群整合能力
+    published_date: null
+    publisher: 凌群電腦股份有限公司
+    quote_check: found
+    title: Cisco數據中心解決方案
+    url: https://www.syscom.com.tw/Products_Agent_Detail.aspx?id=27
+  tw.2453#e06:
+    locator: 智慧電腦人計畫
+    published_date: '2026-02-05'
+    publisher: 凌群電腦股份有限公司
+    quote_check: found
+    title: 員工效率飆近六倍、機器人協作減少九成人力
+    url: https://www.syscom.com.tw/ePaper_New_Content.aspx?EPID=340&TableName=sgEPArticle&id=1136
+  tw.2453#e07:
+    locator: 簽約記者會及技術引進
+    published_date: '2026-10-20'
+    publisher: 凌群電腦股份有限公司
+    quote_check: found
+    title: 2026 AIoT展 凌羣攜手日本CIJ簽署智慧電腦人戰略合作
+    url: https://www.syscom.com.tw/News_Release_Detail.aspx?id=287
+  tw.2453#e08:
+    locator: 自主研發產品段落
+    published_date: '2026-01-05'
+    publisher: 凌群電腦股份有限公司
+    quote_check: found
+    title: 凌群電子報第339期
+    url: https://www.syscom.com.tw/ePaper_New_Content.aspx?EPID=339&TableName=sgEPArticle&id=1132
+  tw.2453#e09:
+    locator: 產品介紹首段
+    published_date: '2025-12-05'
+    publisher: 凌群電腦股份有限公司
+    quote_check: found
+    title: Multi-Agent突破！凌群Ayuda機器人以自然語言理解特色 獲2026台灣精品獎肯定
+    url: https://www.syscom.com.tw/ePaper_New_Content.aspx?EPID=338&TableName=sgEPArticle&id=1130
   tw.2453#e10:
-    locator: 印刷頁89，轉投資事業持股表，本公司投資欄
-    published_date: '2026-04-13'
-    publisher: 凌群電腦股份有限公司
-    quote_check: found
-    title: 凌群電腦股份有限公司114年度年報
-    url: https://www.syscom.com.tw/investor/20160111/%E5%B9%B4%E5%A0%B1-114.pdf
-  tw.2453#e11:
-    locator: 印刷頁89，轉投資事業持股表，本公司投資欄
-    published_date: '2026-04-13'
-    publisher: 凌群電腦股份有限公司
-    quote_check: found
-    title: 凌群電腦股份有限公司114年度年報
-    url: https://www.syscom.com.tw/investor/20160111/%E5%B9%B4%E5%A0%B1-114.pdf
-  tw.2453#e12:
-    locator: 印刷頁89，轉投資事業持股表，本公司投資欄
-    published_date: '2026-04-13'
-    publisher: 凌群電腦股份有限公司
-    quote_check: found
-    title: 凌群電腦股份有限公司114年度年報
-    url: https://www.syscom.com.tw/investor/20160111/%E5%B9%B4%E5%A0%B1-114.pdf
-  tw.2453#e2:
-    locator: 印刷頁95，公司目前之商品（服務）項目
-    published_date: '2026-04-13'
-    publisher: 凌群電腦股份有限公司
-    quote_check: found
-    title: 凌群電腦股份有限公司114年度年報
-    url: https://www.syscom.com.tw/investor/20160111/%E5%B9%B4%E5%A0%B1-114.pdf
-  tw.2453#e3:
-    locator: 企業應用，產品介紹末段
+    locator: 服務介紹首段
     published_date: null
     publisher: 凌群電腦股份有限公司
     quote_check: found
-    title: 商用服務型機器人-AYUDA
-    url: https://www.syscom.com.tw/Products_Solution_Detail.aspx?id=177
-  tw.2453#e4:
-    locator: 第14頁，IT監控管理中心
-    published_date: '2026-03-31'
-    publisher: 凌群電腦股份有限公司
-    quote_check: found
-    title: 115年法人說明會
-    url: https://www.syscom.com.tw/Attach/CorpCH_15.pdf
-  tw.2453#e5:
-    locator: 第15頁，生成式AI解決方案
-    published_date: '2026-03-31'
-    publisher: 凌群電腦股份有限公司
-    quote_check: found
-    title: 115年法人說明會
-    url: https://www.syscom.com.tw/Attach/CorpCH_15.pdf
-  tw.2453#e6:
-    locator: 雲端服務首段
-    published_date: null
-    publisher: 凌群電腦股份有限公司
-    quote_check: found
-    title: 專業服務：雲端服務
+    title: 凌群雲端服務
     url: https://www.syscom.com.tw/PRO_Cloud.aspx
-  tw.2453#e7:
-    locator: 印刷頁89，轉投資事業持股表，本公司投資欄
+  tw.2453#e11:
+    locator: 衛生福利部機房維運案例
+    published_date: null
+    publisher: 凌群電腦股份有限公司
+    quote_check: found
+    title: 資訊委外維運服務
+    url: https://www.syscom.com.tw/Products_Solution_Detail.aspx?id=59
+  tw.2453#e12:
+    locator: 蘇花路廊專案網路架構
+    published_date: '2022-12-05'
+    publisher: 凌群電腦股份有限公司
+    quote_check: found
+    title: 凌群電子報第302期，蘇花路廊5G智慧交通專案
+    url: https://www.syscom.com.tw/ePaper_New_Content.aspx?EPID=302&TableName=sgEPArticle&id=927
+  tw.2453#e13:
+    locator: 2023至2024年交通部補助計畫與應用成果
+    published_date: null
+    publisher: 凌群電腦股份有限公司
+    quote_check: found
+    title: 凌群電子報第326期，蘇花路廊智慧交通
+    url: https://www.syscom.com.tw/ePaper_New_Content.aspx?EPID=326&TableName=sgEPArticle&id=1050
+  tw.2453#e14:
+    locator: 福衛八號軌道及操控工作
+    published_date: '2026-01-05'
+    publisher: 凌群電腦股份有限公司
+    quote_check: found
+    title: 福衛八號「齊柏林衛星」升空，凌群電腦助力操控與影像系統
+    url: https://www.syscom.com.tw/ePaper_New_Content.aspx?EPID=339&TableName=sgEPArticle&id=1133
+  tw.2453#e15:
+    locator: 衛星操控團隊與資料系統
+    published_date: '2026-01-05'
+    publisher: 凌群電腦股份有限公司
+    quote_check: found
+    title: 福衛八號「齊柏林衛星」升空，凌群電腦助力操控與影像系統
+    url: https://www.syscom.com.tw/ePaper_New_Content.aspx?EPID=339&TableName=sgEPArticle&id=1133
+  tw.2453#e16:
+    locator: PDF第127頁，重要契約
     published_date: '2026-04-13'
     publisher: 凌群電腦股份有限公司
     quote_check: found
-    title: 凌群電腦股份有限公司114年度年報
-    url: https://www.syscom.com.tw/investor/20160111/%E5%B9%B4%E5%A0%B1-114.pdf
-  tw.2453#e8:
-    locator: 印刷頁89，轉投資事業持股表，本公司投資欄
+    title: 114年度凌群股東會年報
+    url: https://www.syscom.com.tw/investor/20160111/%E5%B9%B4%E5%A0%B1-114.pdf#page=127
+  tw.2453#e17:
+    locator: 網路設備代理業務
+    published_date: null
+    publisher: 凌群電腦股份有限公司
+    quote_check: found
+    title: Cisco代理產品
+    url: https://www.syscom.com.tw/Products_Agent_Detail.aspx?id=52
+  tw.2453#e18:
+    locator: PDF第120頁，113及114年度主要進貨廠商
     published_date: '2026-04-13'
     publisher: 凌群電腦股份有限公司
     quote_check: found
-    title: 凌群電腦股份有限公司114年度年報
-    url: https://www.syscom.com.tw/investor/20160111/%E5%B9%B4%E5%A0%B1-114.pdf
-  tw.2453#e9:
-    locator: 印刷頁89，轉投資事業持股表，本公司投資欄
+    title: 114年度凌群股東會年報
+    url: https://www.syscom.com.tw/investor/20160111/%E5%B9%B4%E5%A0%B1-114.pdf#page=120
+  tw.2453#e19:
+    locator: HPE經銷與伺服器產品
+    published_date: null
+    publisher: 凌群電腦股份有限公司
+    quote_check: found
+    title: HPE代理產品
+    url: https://www.syscom.com.tw/Products_Agent_Detail.aspx?id=5
+  tw.2453#e20:
+    locator: 第7頁，國際大廠代理經銷，主機運算
+    published_date: null
+    publisher: 凌群電腦股份有限公司
+    quote_check: not_found
+    title: 凌群電腦法人說明會簡報
+    url: https://www.syscom.com.tw/Attach/CorpCH_10.pdf#page=7
+  tw.2453#e21:
+    locator: PDF第127頁，重要契約
     published_date: '2026-04-13'
     publisher: 凌群電腦股份有限公司
     quote_check: found
-    title: 凌群電腦股份有限公司114年度年報
-    url: https://www.syscom.com.tw/investor/20160111/%E5%B9%B4%E5%A0%B1-114.pdf
+    title: 114年度凌群股東會年報
+    url: https://www.syscom.com.tw/investor/20160111/%E5%B9%B4%E5%A0%B1-114.pdf#page=127
+  tw.2453#e22:
+    locator: 共同供應契約1150202-021，Microsoft品項
+    published_date: null
+    publisher: 凌群電腦股份有限公司
+    quote_check: found
+    title: 數位發展部數位產業署雲端服務標(案號:1150202)
+    url: https://www.syscom.com.tw/PRO_Joint_Detail_new.aspx?tp=92
+  tw.2453#e23:
+    locator: 凌群嵌入式授權案例
+    published_date: '2007-09-03'
+    publisher: iThome
+    quote_check: found
+    title: 甲骨文來臺拓展合作開發商
+    url: https://www.ithome.com.tw/news/45131
+  tw.2453#e24:
+    locator: VMware段落
+    published_date: null
+    publisher: 凌群電腦股份有限公司
+    quote_check: found
+    title: 凌群雲端運算服務與雲端科技整合解決方案
+    url: https://www.syscom.com.tw/Products_Solution_Detail.aspx?id=93
+  tw.2453#e25:
+    locator: Google Cloud合作資格及導入服務
+    published_date: '2023-05-05'
+    publisher: 凌群電腦股份有限公司
+    quote_check: found
+    title: 金管會鬆綁上雲法規 凌群助力金融業上雲
+    url: https://www.syscom.com.tw/ePaper_New_Content.aspx?EPID=307&TableName=sgEPArticle&id=955
+  tw.2453#e26:
+    locator: 共同供應契約1150202-021，Google Cloud品項
+    published_date: null
+    publisher: 凌群電腦股份有限公司
+    quote_check: found
+    title: 數位發展部數位產業署雲端服務標(案號:1150202)
+    url: https://www.syscom.com.tw/PRO_Joint_Detail_new.aspx?tp=92
+  tw.2453#e27:
+    locator: PDF第113頁，主要進貨廠商英文名稱
+    published_date: '2026-04-13'
+    publisher: 凌群電腦股份有限公司
+    quote_check: found
+    title: 2025 Annual Report
+    url: https://www.syscom.com.tw/investor/20160111/%E5%B9%B4%E5%A0%B1(%E8%8B%B1)-114.pdf#page=113
+  tw.2453#e28:
+    locator: 交易主機升級與駐點團隊
+    published_date: '2016-07-01'
+    publisher: 凌群電腦股份有限公司
+    quote_check: found
+    title: 台灣證券交易所順利完成機房搬遷 凌群電腦駐點團隊表現亮眼
+    url: https://www.syscom.com.tw/ePaper_New_Content.aspx?EPID=225&TableName=sgEPArticle&id=553
+  tw.2453#e29:
+    locator: 資訊中心搬遷段落
+    published_date: '2016-07-01'
+    publisher: 凌群電腦股份有限公司
+    quote_check: found
+    title: 台灣證券交易所順利完成機房搬遷 凌群電腦駐點團隊表現亮眼
+    url: https://www.syscom.com.tw/ePaper_New_Content.aspx?EPID=225&TableName=sgEPArticle&id=553
+  tw.2453#e30:
+    locator: 國內導入案例
+    published_date: null
+    publisher: 凌群電腦股份有限公司
+    quote_check: found
+    title: Radware代理產品與方案
+    url: https://www.syscom.com.tw/Products_Agent_Detail.aspx?id=40
+  tw.2453#e31:
+    locator: 註1，出席供應商及合作廠商
+    published_date: '2025-05-06'
+    publisher: 中華電信股份有限公司
+    quote_check: found
+    title: 中華電信HiNet迎向30週年
+    url: https://www.cht.com.tw/zh-tw/home/cht/messages/2025/0506-1340
+  tw.2453#e32:
+    locator: 決標公告主旨
+    published_date: '2026-05-29'
+    publisher: 財團法人台灣票據交換所
+    quote_check: found
+    title: 115年台北核心路由器及交換器汰舊換新決標公告
+    url: https://www.twnch.org.tw/purchase/115/1150529_115%E5%B9%B4%E5%8F%B0%E5%8C%97%E6%A0%B8%E5%BF%83%E8%B7%AF%E7%94%B1%E5%99%A8%E5%8F%8A%E4%BA%A4%E6%8F%9B%E5%99%A8%E6%B1%B0%E8%88%8A%E6%8F%9B%E6%96%B0%E6%B1%BA%E6%A8%99.html
+  tw.2453#e33:
+    locator: 第十一項，得標廠商名稱
+    published_date: '2026-05-29'
+    publisher: 財團法人台灣票據交換所
+    quote_check: found
+    title: 115年台北核心路由器及交換器汰舊換新決標公告
+    url: https://www.twnch.org.tw/purchase/115/1150529_115%E5%B9%B4%E5%8F%B0%E5%8C%97%E6%A0%B8%E5%BF%83%E8%B7%AF%E7%94%B1%E5%99%A8%E5%8F%8A%E4%BA%A4%E6%8F%9B%E5%99%A8%E6%B1%B0%E8%88%8A%E6%8F%9B%E6%96%B0%E6%B1%BA%E6%A8%99.html
+  tw.2453#e34:
+    locator: PDF第56頁，競爭情形，競爭對手表的凌群電腦列
+    published_date: null
+    publisher: 華經資訊企業股份有限公司
+    quote_check: found
+    title: 華經資訊年報
+    url: https://fis.com.tw/wp-content/uploads/2023/06/1120526-%E8%8F%AF%E7%B6%93%E5%B9%B4%E5%A0%B1final.pdf#page=56
+  tw.2453#e35:
+    locator: 2025年10月22日新聞發布
+    published_date: '2025-10-22'
+    publisher: 凌群電腦股份有限公司
+    quote_check: found
+    title: 「打造AI護理新戰力，跨界合作再升級」凌群攜手亞洲光學打造百分之百 MIT 智慧護理機器人
+    url: https://www.syscom.com.tw/News_Release.aspx
+  tw.2453#e36:
+    locator: 2024年12月5日新聞發布
+    published_date: '2024-12-05'
+    publisher: 凌群電腦股份有限公司
+    quote_check: found
+    title: 凌群‧研華雙強合作 以「AMiS智慧用藥解決方案」強化病患安全保障
+    url: https://www.syscom.com.tw/News_Release.aspx
+  tw.2453#e37:
+    locator: 啟用新聞稿首段
+    published_date: '2026-01-15'
+    publisher: 凌群電腦股份有限公司
+    quote_check: found
+    title: 凌群攜手思科打造全台首座劇院級沈浸式 AI視訊會議體驗中心
+    url: https://www.syscom.com.tw/News_Release_Detail.aspx?id=279
+  tw.2453#e38:
+    locator: PDF第93頁，轉投資事業持股
+    published_date: '2026-04-13'
+    publisher: 凌群電腦股份有限公司
+    quote_check: found
+    title: 114年度凌群股東會年報
+    url: https://www.syscom.com.tw/investor/20160111/%E5%B9%B4%E5%A0%B1-114.pdf#page=93
+  tw.2453#e39:
+    locator: 第41頁，網美科技轉投資列
+    published_date: null
+    publisher: 凌群電腦股份有限公司
+    quote_check: found
+    title: 2026年第二季合併財務報告英文版
+    url: https://www.syscom.com.tw/investor/20160111/115%E5%B9%B4%E7%AC%AC%E4%BA%8C%E5%AD%A3%E8%8B%B1%E6%96%87%E8%B2%A1%E5%A0%B1(%E5%90%88%E4%BD%B5).pdf#page=41
+  tw.2453#e40:
+    locator: 第41頁，凌群資訊轉投資列
+    published_date: null
+    publisher: 凌群電腦股份有限公司
+    quote_check: found
+    title: 2026年第二季合併財務報告英文版
+    url: https://www.syscom.com.tw/investor/20160111/115%E5%B9%B4%E7%AC%AC%E4%BA%8C%E5%AD%A3%E8%8B%B1%E6%96%87%E8%B2%A1%E5%A0%B1(%E5%90%88%E4%BD%B5).pdf#page=41
+  tw.2453#e41:
+    locator: 可取科技管理股份有限公司
+    published_date: null
+    publisher: 凌群電腦股份有限公司
+    quote_check: found
+    title: 凌群電腦關係企業
+    url: https://www.syscom.com.tw/Related.aspx
+  tw.2453#e42:
+    locator: 第16頁，納入合併財報之子公司，泰國公司列
+    published_date: null
+    publisher: 凌群電腦股份有限公司
+    quote_check: found
+    title: 2026年第二季合併財務報告英文版
+    url: https://www.syscom.com.tw/investor/20160111/115%E5%B9%B4%E7%AC%AC%E4%BA%8C%E5%AD%A3%E8%8B%B1%E6%96%87%E8%B2%A1%E5%A0%B1(%E5%90%88%E4%BD%B5).pdf#page=16
+  tw.2453#e43:
+    locator: 第16頁，納入合併財報之子公司，Casemaker列
+    published_date: null
+    publisher: 凌群電腦股份有限公司
+    quote_check: found
+    title: 2026年第二季合併財務報告英文版
+    url: https://www.syscom.com.tw/investor/20160111/115%E5%B9%B4%E7%AC%AC%E4%BA%8C%E5%AD%A3%E8%8B%B1%E6%96%87%E8%B2%A1%E5%A0%B1(%E5%90%88%E4%BD%B5).pdf#page=16
+  tw.2453#e44:
+    locator: 第41頁，SYSCOM INTERNATIONAL INC.轉投資列
+    published_date: null
+    publisher: 凌群電腦股份有限公司
+    quote_check: found
+    title: 2026年第二季合併財務報告英文版
+    url: https://www.syscom.com.tw/investor/20160111/115%E5%B9%B4%E7%AC%AC%E4%BA%8C%E5%AD%A3%E8%8B%B1%E6%96%87%E8%B2%A1%E5%A0%B1(%E5%90%88%E4%BD%B5).pdf#page=41
+  tw.2453#e45:
+    locator: 第16至17頁，納入合併財報之子公司與附註E
+    published_date: null
+    publisher: 凌群電腦股份有限公司
+    quote_check: found
+    title: 2026年第二季合併財務報告英文版
+    url: https://www.syscom.com.tw/investor/20160111/115%E5%B9%B4%E7%AC%AC%E4%BA%8C%E5%AD%A3%E8%8B%B1%E6%96%87%E8%B2%A1%E5%A0%B1(%E5%90%88%E4%BD%B5).pdf#page=17
+  tw.2453#e46:
+    locator: PDF第130頁，最近年度轉投資政策及損益
+    published_date: '2026-04-13'
+    publisher: 凌群電腦股份有限公司
+    quote_check: found
+    title: 114年度凌群股東會年報
+    url: https://www.syscom.com.tw/investor/20160111/%E5%B9%B4%E5%A0%B1-114.pdf#page=130
+  tw.2453#e47:
+    locator: 第27頁，子公司表及附註B，西安凌安現金增資
+    published_date: null
+    publisher: 凌群電腦股份有限公司
+    quote_check: found
+    title: 2025年合併財務報告英文版
+    url: https://www.syscom.com.tw/investor/20160111/114%E5%B9%B4%E5%BA%A6%E8%8B%B1%E6%96%87%E8%B2%A1%E5%A0%B1(%E5%90%88%E4%BD%B5).pdf#page=27
+  tw.2453#e48:
+    locator: 轉載重大訊息第5至6項，投資金額及被投資公司
+    published_date: '2025-08-11'
+    publisher: 非凡新聞
+    quote_check: found
+    title: 公告董事會通過間接對大陸投資案
+    url: https://news.ustv.com.tw/companynews/157334
+  tw.2453#e49:
+    locator: PDF第90頁，114年8月11日董事會決議
+    published_date: '2026-04-13'
+    publisher: 凌群電腦股份有限公司
+    quote_check: found
+    title: 114年度凌群股東會年報
+    url: https://www.syscom.com.tw/investor/20160111/%E5%B9%B4%E5%A0%B1-114.pdf#page=90
+  tw.2453#e50:
+    locator: PDF第36頁，董事利害關係迴避及辦公室續租對象
+    published_date: '2026-04-13'
+    publisher: 凌群電腦股份有限公司
+    quote_check: found
+    title: 114年度凌群股東會年報
+    url: https://www.syscom.com.tw/investor/20160111/%E5%B9%B4%E5%A0%B1-114.pdf#page=36
+  tw.2453#e51:
+    locator: PDF第90頁，114年11月11日董事會決議
+    published_date: '2026-04-13'
+    publisher: 凌群電腦股份有限公司
+    quote_check: found
+    title: 114年度凌群股東會年報
+    url: https://www.syscom.com.tw/investor/20160111/%E5%B9%B4%E5%A0%B1-114.pdf#page=90
+  tw.2453#e52:
+    locator: 第33頁，關係人租賃協議，2026年上半年新增使用權資產，單位為新臺幣仟元
+    published_date: null
+    publisher: 凌群電腦股份有限公司
+    quote_check: found
+    title: 2026年第二季合併財務報告英文版
+    url: https://www.syscom.com.tw/investor/20160111/115%E5%B9%B4%E7%AC%AC%E4%BA%8C%E5%AD%A3%E8%8B%B1%E6%96%87%E8%B2%A1%E5%A0%B1(%E5%90%88%E4%BD%B5).pdf#page=33
+  tw.2453#e53:
+    locator: PDF第85頁，2025年11月11日董事會決議
+    published_date: '2026-04-13'
+    publisher: 凌群電腦股份有限公司
+    quote_check: found
+    title: 2025 Annual Report
+    url: https://www.syscom.com.tw/investor/20160111/%E5%B9%B4%E5%A0%B1(%E8%8B%B1)-114.pdf#page=85

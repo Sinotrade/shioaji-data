@@ -25,85 +25,131 @@ chain_stage:
   stage: rnd
   stage_name: 研發與原料
   tier: upstream
-primary_chain_position: upstream
-summary_short: 研發、製造及銷售人用原料藥，另經營賦形劑及動物用藥。
-summary_long: 生泰以人用西藥原料藥的研發、製造及銷售為主要業務，產品涵蓋肌肉鬆弛、局部麻醉、中樞神經、呼吸、消化及心臟血管等用途，另經營賦形劑及動物用藥。2025年營收以肌肉鬆弛劑原料藥占26.29%最高，中樞神經系統劑占19.18%，局部麻醉劑占11.46%，呼吸系統劑占10.83%；賦形劑占6.66%，動物用藥占1.02%。生達化學製藥官網將生泰列為子公司。
+primary_chain_position: midstream
+summary_short: 以化學合成製造及銷售西藥原料藥為主，另銷售賦形劑與動物用藥。
+summary_long: 生泰以化學合成方式製造及銷售人用西藥原料藥，也銷售賦形劑與動物用藥。2025年肌肉鬆弛劑與中樞神經系統原料藥分別占營收26.29%及19.18%，局部麻醉劑與呼吸系統原料藥各占11.46%及10.83%。2026年前三季，日本占公司銷售額42%，為最大銷售市場。生泰與母公司生達化學製藥合作開發GFH，並供應原料藥，由生達製成製劑外銷日本。生泰也為Transo-Pharm Handels-GmbH代工腎上腺素及酒石酸氫腎上腺素原料藥。
 segments:
 - evidence_ids:
-  - e3
-  id: seg_muscle
+  - e_muscle
+  id: muscle
   name: 肌肉鬆弛劑原料藥
   period: '2025'
   revenue_share_pct: 26.29
 - evidence_ids:
-  - e3
-  id: seg_cns
-  name: 中樞神經系統劑
+  - e_cns
+  id: cns
+  name: 中樞神經系統劑原料藥
   period: '2025'
   revenue_share_pct: 19.18
 - evidence_ids:
-  - e3
-  id: seg_anesthetic
+  - e_anesthetic
+  id: anesthetic
   name: 局部麻醉劑原料藥
   period: '2025'
   revenue_share_pct: 11.46
 - evidence_ids:
-  - e3
-  id: seg_respiratory
+  - e_respiratory
+  id: respiratory
   name: 呼吸系統劑原料藥
   period: '2025'
   revenue_share_pct: 10.83
 - evidence_ids:
-  - e4
-  id: seg_digestive
-  name: 消化系統劑原料藥
-  period: '2025'
-  revenue_share_pct: 6.42
-- evidence_ids:
-  - e4
-  id: seg_cardiovascular
+  - e_cardiovascular
+  id: cardiovascular
   name: 心臟血管劑原料藥
   period: '2025'
   revenue_share_pct: 6.45
 - evidence_ids:
-  - e4
-  id: seg_chemotherapy
+  - e_digestive
+  id: digestive
+  name: 消化系統劑原料藥
+  period: '2025'
+  revenue_share_pct: 6.42
+- evidence_ids:
+  - e_chemotherapy
+  id: chemotherapy
   name: 化學治療原料藥
   period: '2025'
   revenue_share_pct: 4.04
 - evidence_ids:
-  - e4
-  id: seg_analgesic
+  - e_analgesic
+  id: analgesic
   name: 消炎解熱鎮痛劑原料藥
   period: '2025'
   revenue_share_pct: 0.68
 - evidence_ids:
-  - e4
-  id: seg_excipient
+  - e_excipients
+  id: excipients
   name: 賦形劑
   period: '2025'
   revenue_share_pct: 6.66
 - evidence_ids:
-  - e4
-  id: seg_veterinary
+  - e_veterinary
+  id: veterinary
   name: 動物用藥
   period: '2025'
   revenue_share_pct: 1.02
 - evidence_ids:
-  - e4
-  id: seg_other
+  - e_other
+  id: other
   name: 其他
   period: '2025'
   revenue_share_pct: 6.97
 relations:
-  parents:
-  - as_of: 2026-10
+  competitors:
+  - as_of: '2025-12-31'
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 納入合併財務報告的子公司
+    detail: 原料藥製造及外銷市場
     details:
-    - 納入合併財務報告的子公司
-    - 母公司關係
+    - 原料藥製造及外銷市場
+    - 原料藥製造與銷售
+    edge: e05b3bdbedd58
+    evidence_level: primary
+    id: tw.4746
+    name: 台耀
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 2
+  customers:
+  - as_of: '2026-11-13'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 原料藥供應
+    details:
+    - 原料藥供應
+    - GFH原料藥供應
+    edge: eb93165cfc80a
+    evidence_level: primary
+    id: tw.1720
+    name: 生達
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 2
+  - as_of: 2026-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 腎上腺素及酒石酸氫腎上腺素原料藥委託製造
+    details:
+    - 腎上腺素及酒石酸氫腎上腺素原料藥委託製造
+    edge: ee8254aac821c
+    evidence_level: primary
+    id: org.transo-pharm-handels
+    name: Transo-Pharm Handels-GmbH
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  parents:
+  - as_of: '2026-09-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 原料藥製造子公司
+    details:
+    - 原料藥製造子公司
+    - 具實質控制力的母公司
     edge: eb933a0fcd9e0
     evidence_level: primary
     id: tw.1720
@@ -112,39 +158,434 @@ relations:
     share_basis: null
     share_pct: null
     weight: 2
+  partners:
+  - as_of: '2026-11-13'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: CTT原料藥製程改善與自動化
+    details:
+    - CTT原料藥製程改善與自動化
+    edge: ecdab45567544
+    evidence_level: primary
+    id: org.dcb
+    name: 財團法人生物技術開發中心
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2025-12-31'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 特殊原料藥研發及連續式製程
+    details:
+    - 特殊原料藥研發及連續式製程
+    edge: ef0d4a4048d8b
+    evidence_level: primary
+    id: org.itri
+    name: 工業技術研究院
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2020-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 合作開發EPR及EPT
+    details:
+    - 合作開發EPR及EPT
+    edge: ec1086f747144
+    evidence_level: primary
+    id: org.transo-pharm-handels
+    name: Transo-Pharm Handels-GmbH
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-11-13'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 共同開發GFH
+    details:
+    - 共同開發GFH
+    edge: e4eb515609f1d
+    evidence_level: primary
+    id: tw.1720
+    name: 生達
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  suppliers:
+  - as_of: '2026-03-31'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 原料代理及供應
+    details:
+    - 原料代理及供應
+    edge: ea5896cb6e9ad
+    evidence_level: primary
+    id: org.t-cbc-taiwan
+    name: 台灣希比希股份有限公司
+    ranking_basis: disclosed
+    share_basis: purchases
+    share_pct: 22.72
+    weight: 1
+  - as_of: '2025-12-31'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 進貨供應
+    details:
+    - 進貨供應
+    edge: e3c26c921d65b
+    evidence_level: primary
+    id: org.zerochem
+    name: Zerochem
+    ranking_basis: disclosed
+    share_basis: purchases
+    share_pct: 9.17
+    weight: 1
+  transactions:
+  - amount: 新臺幣1,067.8萬元
+    as_of: 2026-05
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 受讓生泰持有的怡發科技股權
+    details:
+    - 受讓生泰持有的怡發科技股權
+    - 提前終止倉庫建物租約及處分使用權資產
+    - 出售所持怡發科技股份有限公司全部股權
+    edge: e9c5184be7431
+    event_date: '2025-10-01'
+    events:
+    - amount: null
+      detail: 提前終止倉庫建物租約及處分使用權資產
+      event_date: '2025-10-01'
+    - amount: null
+      detail: 受讓生泰持有的怡發科技股權
+      event_date: null
+    - amount: 新臺幣1,067.8萬元
+      detail: 出售所持怡發科技股份有限公司全部股權
+      event_date: null
+    evidence_level: primary
+    id: tw.1720
+    name: 生達
+    ranking_basis: unranked
+    role: seller
+    share_basis: null
+    share_pct: null
+    weight: 2
+  - amount: 新臺幣173.2萬元
+    as_of: 2024-09
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 關聯企業清算退回股款
+    details:
+    - 關聯企業清算退回股款
+    edge: ef1db154bd40f
+    event_date: null
+    events:
+    - amount: 新臺幣173.2萬元
+      detail: 關聯企業清算退回股款
+      event_date: null
+    evidence_level: primary
+    id: org.cnh-technologies
+    name: CNH TECHNOLOGIES, INC.
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+unresolved_mentions:
+- 2025年年報以甲公司、乙公司及丙公司列示的主要銷貨客戶
+- 年報中與生泰進行委託製造合作、個別案名及對象未揭露的德國與日本客戶
+- 與生泰合作研發過動症用藥的未具名日本藥廠
+- 財報以兄弟公司合計揭露商品銷售的個別買方
+- 2024年新營購地案的非關係自然人賣方
 website: https://www.syn-tech.com.tw
 tax_id: '72197621'
 incorporated: '1982-11-09'
 listed: '2005-10-19'
-as_of: '2026-10-23'
+as_of: '2026-12-03'
 confidence: ai_cross_checked
 has_research: true
 evidence:
-  tw.1777#e2:
-    locator: 專業製藥 品質卓越
+  tw.1777#e_advpharma_buyer:
+    locator: 第41頁，附註六（17）E，2026年5月集團投資架構調整
+    published_date: '2026-09-30'
+    publisher: 生達化學製藥股份有限公司
+    quote_check: unreachable
+    title: 生達化學製藥股份有限公司及子公司115年第二季合併財務報告英文版
+    url: https://financialfilings.com/filings/scpc-1720/interim-quarterly-report/2026/64535514/
+  tw.1777#e_advpharma_sale:
+    locator: 第30頁，附註七（二）第5項，出售金融資產，處分價款單位新臺幣仟元
+    published_date: '2026-08-06'
+    publisher: 生泰合成工業股份有限公司
+    quote_check: found
+    title: 生泰合成工業股份有限公司115年第二季財務報告
+    url: https://cdn.financialreports.eu/financialreports/media/filings/73117/2026/RNS/73117_rns_2026-08-12_c4c5218e-fe12-47f6-9ffe-96d817621db7.pdf#page=30
+  tw.1777#e_analgesic:
+    locator: 第92頁，114年所營業務之營業比重續表
+    published_date: '2026-04-28'
+    publisher: 生泰合成工業股份有限公司
+    quote_check: found
+    title: 生泰合成工業股份有限公司一一四年度年報
+    url: https://www.syn-tech.com.tw/tw/doc/%E8%82%A1%E6%9D%B1%E6%9C%83%E5%B9%B4%E5%A0%B1.pdf#page=97
+  tw.1777#e_anesthetic:
+    locator: 第91頁，114年所營業務之營業比重
+    published_date: '2026-04-28'
+    publisher: 生泰合成工業股份有限公司
+    quote_check: found
+    title: 生泰合成工業股份有限公司一一四年度年報
+    url: https://www.syn-tech.com.tw/tw/doc/%E8%82%A1%E6%9D%B1%E6%9C%83%E5%B9%B4%E5%A0%B1.pdf#page=96
+  tw.1777#e_api_peers:
+    locator: 第95頁，產品之各種競爭情形
+    published_date: '2026-04-28'
+    publisher: 生泰合成工業股份有限公司
+    quote_check: found
+    title: 生泰合成工業股份有限公司一一四年度年報
+    url: https://www.syn-tech.com.tw/tw/doc/%E8%82%A1%E6%9D%B1%E6%9C%83%E5%B9%B4%E5%A0%B1.pdf#page=100
+  tw.1777#e_cardiovascular:
+    locator: 第92頁，114年所營業務之營業比重續表
+    published_date: '2026-04-28'
+    publisher: 生泰合成工業股份有限公司
+    quote_check: found
+    title: 生泰合成工業股份有限公司一一四年度年報
+    url: https://www.syn-tech.com.tw/tw/doc/%E8%82%A1%E6%9D%B1%E6%9C%83%E5%B9%B4%E5%A0%B1.pdf#page=97
+  tw.1777#e_chemotherapy:
+    locator: 第92頁，114年所營業務之營業比重續表
+    published_date: '2026-04-28'
+    publisher: 生泰合成工業股份有限公司
+    quote_check: found
+    title: 生泰合成工業股份有限公司一一四年度年報
+    url: https://www.syn-tech.com.tw/tw/doc/%E8%82%A1%E6%9D%B1%E6%9C%83%E5%B9%B4%E5%A0%B1.pdf#page=97
+  tw.1777#e_cnh_liquidation:
+    locator: 第17頁，附註六（六）採用權益法之投資，金額單位新臺幣仟元
+    published_date: '2024-11-04'
+    publisher: 生泰合成工業股份有限公司
+    quote_check: unreachable
+    title: 生泰合成工業股份有限公司113年第三季財務報告
+    url: https://www.syn-tech.tw/doc/%E8%B2%A1%E5%A0%B1113Q3.pdf#page=17
+  tw.1777#e_cnh_stake:
+    locator: 第17頁，附註六（六）採用權益法之投資
+    published_date: '2024-11-04'
+    publisher: 生泰合成工業股份有限公司
+    quote_check: unreachable
+    title: 生泰合成工業股份有限公司113年第三季財務報告
+    url: https://www.syn-tech.tw/doc/%E8%B2%A1%E5%A0%B1113Q3.pdf#page=17
+  tw.1777#e_cns:
+    locator: 第91頁，114年所營業務之營業比重
+    published_date: '2026-04-28'
+    publisher: 生泰合成工業股份有限公司
+    quote_check: found
+    title: 生泰合成工業股份有限公司一一四年度年報
+    url: https://www.syn-tech.com.tw/tw/doc/%E8%82%A1%E6%9D%B1%E6%9C%83%E5%B9%B4%E5%A0%B1.pdf#page=96
+  tw.1777#e_company:
+    locator: 首頁公司介紹
     published_date: null
     publisher: 生泰合成工業股份有限公司
     quote_check: found
-    title: 生泰合成工業股份有限公司官網首頁
+    title: 生泰合成工業股份有限公司
     url: https://www.syn-tech.com.tw/tw/
-  tw.1777#e3:
-    locator: 第91頁，114年所營業務之營業比重；金額單位為新台幣仟元
+  tw.1777#e_dcb:
+    locator: 第18頁，製程自動化
+    published_date: '2026-11-13'
+    publisher: 生泰合成工業股份有限公司
+    quote_check: found
+    title: 生泰合成2026年11月13日法人說明會簡報英文版
+    url: https://www.syn-tech.com.tw/tw/doc/%E7%94%9F%E6%B3%B0%E6%B3%95%E8%AA%AA%E6%9C%83202602-%E8%8B%B1%E6%96%87.pdf#page=18
+  tw.1777#e_digestive:
+    locator: 第92頁，114年所營業務之營業比重續表
     published_date: '2026-04-28'
     publisher: 生泰合成工業股份有限公司
     quote_check: found
     title: 生泰合成工業股份有限公司一一四年度年報
-    url: https://www.syn-tech.com.tw/tw/doc/%E8%82%A1%E6%9D%B1%E6%9C%83%E5%B9%B4%E5%A0%B1.pdf
-  tw.1777#e4:
-    locator: 第92頁，114年所營業務之營業比重續表；金額單位為新台幣仟元
+    url: https://www.syn-tech.com.tw/tw/doc/%E8%82%A1%E6%9D%B1%E6%9C%83%E5%B9%B4%E5%A0%B1.pdf#page=97
+  tw.1777#e_excipients:
+    locator: 第92頁，114年所營業務之營業比重續表
     published_date: '2026-04-28'
     publisher: 生泰合成工業股份有限公司
     quote_check: found
     title: 生泰合成工業股份有限公司一一四年度年報
-    url: https://www.syn-tech.com.tw/tw/doc/%E8%82%A1%E6%9D%B1%E6%9C%83%E5%B9%B4%E5%A0%B1.pdf
-  tw.1777#e5:
-    locator: 溫室氣體及能源管理／能源消耗及用電密集度統計
+    url: https://www.syn-tech.com.tw/tw/doc/%E8%82%A1%E6%9D%B1%E6%9C%83%E5%B9%B4%E5%A0%B1.pdf#page=97
+  tw.1777#e_formosa:
+    locator: 第48頁，產品之競爭情形及同業對照表，1777生泰工業
+    published_date: '2020-02-26'
+    publisher: 台耀化學股份有限公司
+    quote_check: unreachable
+    title: 台耀化學股份有限公司現金增資公開說明書
+    url: https://www.entrust.com.tw/upload/entrust/otherInfo/202002_4746_B12_20200317_163630.pdf#page=55
+  tw.1777#e_gfh_partner:
+    locator: 第79頁，原料藥產業現況
     published_date: null
+    publisher: 經濟部
+    quote_check: found
+    title: 2025生技產業白皮書
+    url: https://ccd.nat.gov.tw/biopharm/images/2025/2025%20Biotechnology%20Industry%20in%20TaiwanV1001.pdf#page=108
+  tw.1777#e_gfh_supply:
+    locator: 第19頁，未來發展策略與公司展望Ⅱ，GFH
+    published_date: '2026-11-13'
+    publisher: 生泰合成工業股份有限公司
+    quote_check: found
+    title: 生泰合成2026年11月13日法人說明會簡報
+    url: https://www.syn-tech.com.tw/tw/doc/%E7%94%9F%E6%B3%B0%E6%B3%95%E8%AA%AA%E6%9C%83202602-%E4%B8%AD%E6%96%87.pdf#page=19
+  tw.1777#e_itri:
+    locator: 第3頁，研究發展狀況
+    published_date: '2026-04-28'
+    publisher: 生泰合成工業股份有限公司
+    quote_check: found
+    title: 生泰合成工業股份有限公司一一四年度年報
+    url: https://www.syn-tech.com.tw/tw/doc/%E8%82%A1%E6%9D%B1%E6%9C%83%E5%B9%B4%E5%A0%B1.pdf#page=8
+  tw.1777#e_itri_process:
+    locator: 第123頁，科技改變及產業變化
+    published_date: '2026-04-28'
+    publisher: 生泰合成工業股份有限公司
+    quote_check: found
+    title: 生泰合成工業股份有限公司一一四年度年報
+    url: https://www.syn-tech.com.tw/tw/doc/%E8%82%A1%E6%9D%B1%E6%9C%83%E5%B9%B4%E5%A0%B1.pdf#page=128
+  tw.1777#e_japan:
+    locator: 第13頁，2026年前三季銷售地區比重
+    published_date: '2026-11-13'
+    publisher: 生泰合成工業股份有限公司
+    quote_check: found
+    title: 生泰合成2026年11月13日法人說明會簡報英文版
+    url: https://www.syn-tech.com.tw/tw/doc/%E7%94%9F%E6%B3%B0%E6%B3%95%E8%AA%AA%E6%9C%83202602-%E8%8B%B1%E6%96%87.pdf#page=13
+  tw.1777#e_land_filing:
+    locator: MoneyDJ轉載公開資訊觀測站重大訊息，第1至4項
+    published_date: '2024-11-04'
+    publisher: 生泰合成工業股份有限公司
+    quote_check: found
+    title: 生泰董事會通過臺南市新營區新卯舍段購地案，計1.28億元
+    url: https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=bad8ea72-881c-4a43-b910-1ffff5a0ac9a
+  tw.1777#e_land_report:
+    locator: 第119頁，最近年度重大資本支出對財務業務之影響
+    published_date: '2026-04-28'
+    publisher: 生泰合成工業股份有限公司
+    quote_check: found
+    title: 生泰合成工業股份有限公司一一四年度年報
+    url: https://www.syn-tech.com.tw/tw/doc/%E8%82%A1%E6%9D%B1%E6%9C%83%E5%B9%B4%E5%A0%B1.pdf#page=124
+  tw.1777#e_lease_asset:
+    locator: MoneyDJ轉載公開資訊觀測站重大訊息，第5項
+    published_date: '2025-10-01'
+    publisher: 生泰合成工業股份有限公司
+    quote_check: found
+    title: 生泰公告處分不動產使用權資產（提前終止租約）
+    url: https://www.moneydj.com/KMDJ/news/newsviewer.aspx?a=b8c6cc8d-7418-4eae-96c7-cddc5fcd367c
+  tw.1777#e_lease_counterparty:
+    locator: MoneyDJ轉載公開資訊觀測站重大訊息，第6項
+    published_date: '2025-10-01'
+    publisher: 生泰合成工業股份有限公司
+    quote_check: found
+    title: 生泰公告處分不動產使用權資產（提前終止租約）
+    url: https://www.moneydj.com/KMDJ/news/newsviewer.aspx?a=b8c6cc8d-7418-4eae-96c7-cddc5fcd367c
+  tw.1777#e_lease_terms:
+    locator: MoneyDJ轉載公開資訊觀測站重大訊息，第1至5項
+    published_date: '2025-10-01'
+    publisher: 生泰合成工業股份有限公司
+    quote_check: found
+    title: 生泰公告處分不動產使用權資產（提前終止租約）
+    url: https://www.moneydj.com/KMDJ/news/newsviewer.aspx?a=b8c6cc8d-7418-4eae-96c7-cddc5fcd367c
+  tw.1777#e_muscle:
+    locator: 第91頁，114年所營業務之營業比重
+    published_date: '2026-04-28'
+    publisher: 生泰合成工業股份有限公司
+    quote_check: found
+    title: 生泰合成工業股份有限公司一一四年度年報
+    url: https://www.syn-tech.com.tw/tw/doc/%E8%82%A1%E6%9D%B1%E6%9C%83%E5%B9%B4%E5%A0%B1.pdf#page=96
+  tw.1777#e_other:
+    locator: 第92頁，114年所營業務之營業比重續表
+    published_date: '2026-04-28'
+    publisher: 生泰合成工業股份有限公司
+    quote_check: found
+    title: 生泰合成工業股份有限公司一一四年度年報
+    url: https://www.syn-tech.com.tw/tw/doc/%E8%82%A1%E6%9D%B1%E6%9C%83%E5%B9%B4%E5%A0%B1.pdf#page=97
+  tw.1777#e_parent:
+    locator: 第11頁，附註一公司沿革
+    published_date: '2026-11-05'
+    publisher: 生泰合成工業股份有限公司
+    quote_check: found
+    title: 生泰合成工業股份有限公司115年第三季財務報告
+    url: https://cdn.financialreports.eu/financialreports/media/filings/73117/2026/RNS/73117_rns_2026-11-11_4a178854-ebd7-407c-a114-49a2e6b0e00e.pdf#page=11
+  tw.1777#e_parent_control:
+    locator: 附表四第2頁，註2
+    published_date: '2026-05-12'
     publisher: 生達化學製藥股份有限公司
     quote_check: found
-    title: 環境保護－生達化學製藥
-    url: https://www.standard.com.tw/esg-protect.php
+    title: 生達化學製藥股份有限公司及子公司115年第一季合併財務報告
+    url: https://www.standard.com.tw/_upload/files/%E7%94%9F%E9%81%94115Q1%E5%90%88%E4%BD%B5%E8%B2%A1%E5%A0%B1%E9%9B%BB%E5%AD%90%E6%9B%B8.pdf#page=63
+  tw.1777#e_parent_sales:
+    locator: 第28頁，附註七關係人交易，銷貨收入，115年及114年前三季
+    published_date: '2026-11-05'
+    publisher: 生泰合成工業股份有限公司
+    quote_check: found
+    title: 生泰合成工業股份有限公司115年第三季財務報告
+    url: https://cdn.financialreports.eu/financialreports/media/filings/73117/2026/RNS/73117_rns_2026-11-11_4a178854-ebd7-407c-a114-49a2e6b0e00e.pdf#page=28
+  tw.1777#e_respiratory:
+    locator: 第91頁，114年所營業務之營業比重
+    published_date: '2026-04-28'
+    publisher: 生泰合成工業股份有限公司
+    quote_check: found
+    title: 生泰合成工業股份有限公司一一四年度年報
+    url: https://www.syn-tech.com.tw/tw/doc/%E8%82%A1%E6%9D%B1%E6%9C%83%E5%B9%B4%E5%A0%B1.pdf#page=96
+  tw.1777#e_synthesis:
+    locator: 第102頁，主要產品之產製過程
+    published_date: '2026-04-28'
+    publisher: 生泰合成工業股份有限公司
+    quote_check: found
+    title: 生泰合成工業股份有限公司一一四年度年報
+    url: https://www.syn-tech.com.tw/tw/doc/%E8%82%A1%E6%9D%B1%E6%9C%83%E5%B9%B4%E5%A0%B1.pdf#page=107
+  tw.1777#e_tcbc:
+    locator: 第103頁，進貨供應商名稱，T-CBC列
+    published_date: '2026-04-28'
+    publisher: 生泰合成工業股份有限公司
+    quote_check: found
+    title: 生泰合成工業股份有限公司一一四年度年報
+    url: https://www.syn-tech.com.tw/tw/doc/%E8%82%A1%E6%9D%B1%E6%9C%83%E5%B9%B4%E5%A0%B1.pdf#page=108
+  tw.1777#e_tcbc_name:
+    locator: 首頁，公司名稱
+    published_date: null
+    publisher: 台灣希比希股份有限公司
+    quote_check: found
+    title: 台灣希比希股份有限公司
+    url: https://www.t-cbc.com.tw/
+  tw.1777#e_transo_base:
+    locator: 產品資料，CMO / Manufacturer
+    published_date: null
+    publisher: Transo-Pharm Handels-GmbH
+    quote_check: found
+    title: Epinephrine Base - Product Sheet
+    url: https://www.transopharm.com/epinephrine-base.html
+  tw.1777#e_transo_history:
+    locator: 民國109年，第3項
+    published_date: null
+    publisher: 生泰合成工業股份有限公司
+    quote_check: found
+    title: 公司沿革
+    url: https://www.syn-tech.com.tw/tw/1/1-3.html
+  tw.1777#e_transo_letter:
+    locator: 客戶公告正文第一段
+    published_date: '2021-06-25'
+    publisher: Transo-Pharm Handels-GmbH
+    quote_check: found
+    title: 'Update: Fire at Syn-Tech in Taiwan'
+    url: https://www.transopharm.com/blog/update-fire-at-syn-tech-in-taiwan
+  tw.1777#e_transo_salt:
+    locator: 產品資料，CMO / Manufacturer
+    published_date: null
+    publisher: Transo-Pharm Handels-GmbH
+    quote_check: found
+    title: Epinephrine Bitartrate - Product Sheet
+    url: https://www.transopharm.com/epinephrine-bitartrate.html
+  tw.1777#e_veterinary:
+    locator: 第92頁，114年所營業務之營業比重續表
+    published_date: '2026-04-28'
+    publisher: 生泰合成工業股份有限公司
+    quote_check: found
+    title: 生泰合成工業股份有限公司一一四年度年報
+    url: https://www.syn-tech.com.tw/tw/doc/%E8%82%A1%E6%9D%B1%E6%9C%83%E5%B9%B4%E5%A0%B1.pdf#page=97
+  tw.1777#e_zerochem:
+    locator: 第103頁，進貨供應商名稱，114年度欄
+    published_date: '2026-04-28'
+    publisher: 生泰合成工業股份有限公司
+    quote_check: found
+    title: 生泰合成工業股份有限公司一一四年度年報
+    url: https://www.syn-tech.com.tw/tw/doc/%E8%82%A1%E6%9D%B1%E6%9C%83%E5%B9%B4%E5%A0%B1.pdf#page=108

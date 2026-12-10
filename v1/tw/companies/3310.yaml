@@ -29,33 +29,123 @@ chain_stage:
   stage_name: 汽車零組件與模組
   tier: midstream
 primary_chain_position: midstream
-summary_short: 製造車用精密沖壓零組件與導線架，並經營建案開發銷售。
-summary_long: 佳穎製造車用精密沖壓零組件，產品涵蓋端子、排針及機構件；官網表示車用零組件占營收五成以上，但未註明統計期間。光電產品為發光二極體導線架，包括不可見光、單色、雙色與全彩支架，應用於車燈、感應器及光耦等領域。公司亦開發0.35毫米微小間距沖壓技術，對應5G及穿戴裝置連接器需求。除電子零組件外，也經營建案開發與銷售；子公司佳鼎精密從事導線架業務。
+summary_short: 以精密沖壓車用端子為主，另有導線架及建案開發銷售收入。
+summary_long: 佳穎以精密模具開發及金屬沖壓製造車用電子零組件，也生產連接器端子與發光二極體導線架。2026年前三季，電子與營建分別占合併營收56.47%與43.53%，車用產品占電子部門營收82.86%。車用產品包括含氧感知器端子及電動車匯流排，具名客戶包括博世與TE Connectivity。旗下佳鼎精密的觀音廠生產光耦合器與功率半導體導線架。營建事業開發與銷售建案，2025年董事會決議與亞昕國際共同投資興建新北市林口區力行段住宅案。
 segments:
 - evidence_ids:
-  - e1
-  id: seg_auto
-  name: 車用零組件
-  period: null
-  revenue_share_pct: null
-main_theme: theme.5g
+  - e01
+  id: electronics
+  name: 電子部門
+  period: 2026-01至2026-09
+  revenue_share_pct: 56.47
+- evidence_ids:
+  - e02
+  id: construction
+  name: 營建部門
+  period: 2026-01至2026-09
+  revenue_share_pct: 43.53
+main_theme: theme.ev
 themes:
+- also: []
+  stage: parts
+  theme: theme.ev
+  tier: midstream
+- also: []
+  stage: components
+  theme: theme.robotics
+  tier: upstream
+- also: []
+  stage: components
+  theme: theme.ai_server
+  tier: midstream
 - also: []
   stage: components
   theme: theme.5g
   tier: upstream
 relations:
-  subsidiaries:
-  - as_of: 2026-10
+  competitors:
+  - as_of: 2025-06
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 導線架製造子公司
+    detail: 精密金屬零件沖壓
     details:
-    - 導線架製造子公司
-    edge: ec3f4fc44c060
+    - 精密金屬零件沖壓
+    edge: e0a23cb5a0dec
     evidence_level: primary
-    id: org.佳鼎精密股份有限公司
+    id: tw.2476
+    name: 鉅祥
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  customers:
+  - as_of: '2026-11-26'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 車用精密沖壓零組件
+    details:
+    - 車用精密沖壓零組件
+    edge: e14a8ecd37624
+    evidence_level: primary
+    id: org.bosch
+    name: Bosch
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2016-11
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 光電領域歷史客戶
+    details:
+    - 光電領域歷史客戶
+    edge: e2dd95e071270
+    evidence_level: primary
+    id: org.everlight-electronics-china
+    name: 億光電子(中國)有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-11-26'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 車用連接器相關沖壓零件
+    details:
+    - 車用連接器相關沖壓零件
+    edge: e9116c5f9ac40
+    evidence_level: primary
+    id: us.TEL
+    name: TE Connectivity
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  subsidiaries:
+  - as_of: '2026-11-26'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 觀音導線架子公司
+    details:
+    - 觀音導線架子公司
+    edge: e025964ce202b
+    evidence_level: primary
+    id: org.chialding-precision
     name: 佳鼎精密股份有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-11-26'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 昆山車用零組件製造子公司
+    details:
+    - 昆山車用零組件製造子公司
+    edge: e66e683857037
+    evidence_level: primary
+    id: org.kunshan-jinji-precision
+    name: 昆山晉基精密機械模具有限公司
     ranking_basis: unranked
     share_basis: null
     share_pct: null
@@ -65,14 +155,15 @@ relations:
     as_of: '2025-05-06'
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 林口力行段共同投資興建
+    detail: 新北市林口區力行段共同投資興建
     details:
+    - 新北市林口區力行段共同投資興建
     - 林口力行段共同投資興建
     edge: e5c550a89df19
     event_date: '2025-05-06'
     events:
     - amount: null
-      detail: 林口力行段共同投資興建
+      detail: 新北市林口區力行段共同投資興建
       event_date: '2025-05-06'
     evidence_level: primary
     id: tw.5213
@@ -81,68 +172,325 @@ relations:
     role: party
     share_basis: null
     share_pct: null
+    weight: 2
+  - amount: null
+    as_of: '2018-05-18'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 歷史合資設立昆山車用零組件公司
+    details:
+    - 歷史合資設立昆山車用零組件公司
+    edge: e7c8fc7b7ef8d
+    event_date: '2018-05-18'
+    events:
+    - amount: null
+      detail: 歷史合資設立昆山車用零組件公司
+      event_date: '2018-05-18'
+    evidence_level: primary
+    id: org.cy-precision
+    name: 成易精密工業股份有限公司
+    ranking_basis: unranked
+    role: party
+    share_basis: null
+    share_pct: null
     weight: 1
+  - amount: 新台幣317,597仟元
+    as_of: '2016-11-10'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 歷史收購晉碁精密股權
+    details:
+    - 歷史收購晉碁精密股權
+    edge: ed77aac9363f0
+    event_date: '2016-11-10'
+    events:
+    - amount: 新台幣317,597仟元
+      detail: 歷史收購晉碁精密股權
+      event_date: '2016-11-10'
+    evidence_level: primary
+    id: org.jinji-precision
+    name: 晉碁精密股份有限公司
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: 新台幣6,538萬元
+    as_of: '2025-11-07'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 出售亞昕敦南預售房地及車位
+    details:
+    - 出售亞昕敦南預售房地及車位
+    edge: ee2badd8f148e
+    event_date: '2025-11-07'
+    events:
+    - amount: 新台幣6,538萬元
+      detail: 出售亞昕敦南預售房地及車位
+      event_date: '2025-11-07'
+    evidence_level: primary
+    id: org.江慶鐘
+    name: 江慶鐘
+    ranking_basis: unranked
+    role: seller
+    share_basis: null
+    share_pct: null
+    weight: 1
+unresolved_mentions:
+- 法說會提及的美系高階機器人客戶
+- 與佳穎共同開發控制板連接器的國內大廠
+- 與佳穎共同開發各式發光二極體導線架的未具名客戶
+- 公開說明書另列的歷史客戶「億光(蘇州)」，採購法人全名待核
 website: www.chialin.com.tw
 tax_id: '22948084'
 incorporated: '1988-06-20'
 listed: '2008-06-27'
-as_of: '2026-10-20'
+as_of: '2026-12-03'
 confidence: ai_cross_checked
 has_research: true
 evidence:
-  tw.3310#e1:
-    locator: 車用電子正文
+  tw.3310#e01:
+    locator: 第18頁，2026年前三季部門營收表，電子
+    published_date: '2026-11-26'
+    publisher: 佳穎精密企業股份有限公司
+    quote_check: found
+    title: 2026 Investor Meeting
+    url: https://mopsov.twse.com.tw/server-java/FileDownLoad?fileName=331020261126E002.pdf&filePath=%2Fhome%2Fhtml%2Fnas%2FSTR%2F&functionName=t100sb02_1&step=9
+  tw.3310#e02:
+    locator: 第18頁，2026年前三季部門營收表，營建
+    published_date: '2026-11-26'
+    publisher: 佳穎精密企業股份有限公司
+    quote_check: found
+    title: 2026 Investor Meeting
+    url: https://mopsov.twse.com.tw/server-java/FileDownLoad?fileName=331020261126E002.pdf&filePath=%2Fhome%2Fhtml%2Fnas%2FSTR%2F&functionName=t100sb02_1&step=9
+  tw.3310#e03:
+    locator: 第19頁，電子事業部產品組合
+    published_date: '2026-11-26'
+    publisher: 佳穎精密企業股份有限公司
+    quote_check: found
+    title: 2026 Investor Meeting
+    url: https://mopsov.twse.com.tw/server-java/FileDownLoad?fileName=331020261126E002.pdf&filePath=%2Fhome%2Fhtml%2Fnas%2FSTR%2F&functionName=t100sb02_1&step=9
+  tw.3310#e04:
+    locator: 第3頁，主要產品
+    published_date: '2025-11-21'
+    publisher: 佳穎精密企業股份有限公司
+    quote_check: unreachable
+    title: 佳穎精密2025投資人簡報
+    url: https://www.nstock.tw/api/v2/stock-financial-report/report?type=0&url=https%3A%2F%2Fmopsov.twse.com.tw%2Fnas%2FSTR%2F331020251121M002.pdf#page=3
+  tw.3310#e05:
+    locator: 第3頁，主要產品
+    published_date: '2025-11-21'
+    publisher: 佳穎精密企業股份有限公司
+    quote_check: unreachable
+    title: 佳穎精密2025投資人簡報
+    url: https://www.nstock.tw/api/v2/stock-financial-report/report?type=0&url=https%3A%2F%2Fmopsov.twse.com.tw%2Fnas%2FSTR%2F331020251121M002.pdf#page=3
+  tw.3310#e06:
+    locator: 營收分布，114年度產品組合，車用電子列
+    published_date: null
+    publisher: 樹懶生活
+    quote_check: found
+    title: 佳穎（3310）年報查詢
+    url: https://treelazy.com/stock/3310
+  tw.3310#e07:
+    locator: 歷史沿革，1992年
     published_date: null
     publisher: 佳穎精密企業股份有限公司
     quote_check: found
-    title: 車用電子
-    url: https://www.chialin.com.tw/article.php?lang=tw&tb=8
-  tw.3310#e2:
-    locator: 產品分類標題：排針、端子、機構件
-    published_date: null
-    publisher: 佳穎精密企業股份有限公司
-    quote_check: not_found
-    title: 車用電子
-    url: https://www.chialin.com.tw/article.php?lang=tw&tb=8
-  tw.3310#e3:
-    locator: 頁尾產品項目
-    published_date: null
-    publisher: 佳穎精密企業股份有限公司
-    quote_check: found
-    title: 車用電子
-    url: https://www.chialin.com.tw/article.php?lang=tw&tb=8
-  tw.3310#e4:
-    locator: 光電產品正文
+    title: 關於佳穎
+    url: https://www.chialin.com.tw/article.php?lang=tw&tb=1
+  tw.3310#e08:
+    locator: 產品及應用，光電產品
     published_date: null
     publisher: 佳穎精密企業股份有限公司
     quote_check: found
     title: 光電產品
-    url: https://www.chialin.com.tw/article_d.php?id=126&lang=tw&tb=8
-  tw.3310#e5:
+    url: https://www.chialin.com.tw/article.php?id=126&lang=tw&tb=8
+  tw.3310#e09:
+    locator: 複合模具
+    published_date: null
+    publisher: 佳穎精密企業股份有限公司
+    quote_check: found
+    title: 模具技術
+    url: https://www.chialin.com.tw/article.php?lang=tw&tb=2
+  tw.3310#e10:
+    locator: 經營理念與事業簡介
+    published_date: null
+    publisher: 佳穎精密企業股份有限公司
+    quote_check: found
+    title: 關於佳穎
+    url: https://www.chialin.com.tw/article.php?lang=tw&tb=1
+  tw.3310#e11:
+    locator: 第6頁，車用業務轉型歷程
+    published_date: '2026-11-26'
+    publisher: 佳穎精密企業股份有限公司
+    quote_check: found
+    title: 2026 Investor Meeting
+    url: https://mopsov.twse.com.tw/server-java/FileDownLoad?fileName=331020261126E002.pdf&filePath=%2Fhome%2Fhtml%2Fnas%2FSTR%2F&functionName=t100sb02_1&step=9
+  tw.3310#e12:
+    locator: 總經理說明車用客戶訂單
+    published_date: '2026-11-26'
+    publisher: 理財周刊
+    quote_check: found
+    title: 十年磨一劍，佳穎車用成長已兌現，未來AI成長曲線更勁爆
+    url: https://www.moneyweekly.com.tw/ArticleData/Info/Article/265271
+  tw.3310#e13:
+    locator: PDF第106頁，承銷商說明，佳穎與晉碁的客戶
+    published_date: null
+    publisher: 佳穎精密企業股份有限公司
+    quote_check: found
+    title: 佳穎精密企業股份有限公司國內第一次有擔保轉換公司債公開說明書
+    url: https://www.fbs.com.tw/wcm/new_web/trade/trade_20200910_730051/20200911-1.pdf#page=106
+  tw.3310#e14:
+    locator: PDF第106頁，承銷商說明，收購晉碁前的主要客戶
+    published_date: null
+    publisher: 佳穎精密企業股份有限公司
+    quote_check: found
+    title: 佳穎精密企業股份有限公司國內第一次有擔保轉換公司債公開說明書
+    url: https://www.fbs.com.tw/wcm/new_web/trade/trade_20200910_730051/20200911-1.pdf#page=106
+  tw.3310#e15:
+    locator: 合併財務報告附註，子公司及業務性質表
+    published_date: null
+    publisher: 億光電子工業股份有限公司
+    quote_check: unreachable
+    title: 億光電子工業股份有限公司及子公司2026年第二季合併財務報告
+    url: https://financialfilings.com/filings/everlight-2393/interim-quarterly-report/2026/66374970/
+  tw.3310#e16:
+    locator: PDF第88頁，市場分析，產品之市場佔有率
+    published_date: null
+    publisher: 鉅祥企業股份有限公司
+    quote_check: found
+    title: 鉅祥企業股份有限公司113年度年報
+    url: https://www.gshank.info/uploads/images/2025/GS_2025_Shareholder_AnnualReport_CH.pdf#page=88
+  tw.3310#e17:
+    locator: 說明第2點，接受資金貸與的公司及其關係
+    published_date: '2026-11-03'
+    publisher: 公開資訊觀測站（GeneOnline轉載）
+    quote_check: found
+    title: 佳穎公告本公司資金貸與達公開發行公司資金貸與及背書保證處理準則規定
+    url: https://geneonline.news/%E4%BD%B3%E7%A9%8E-3310-%E5%85%AC%E5%91%8A%E6%9C%AC%E5%85%AC%E5%8F%B8%E8%B3%87%E9%87%91%E8%B2%B8%E8%88%87%E9%81%94%E3%80%8C%E5%85%AC%E9%96%8B%E7%99%BC%E8%A1%8C%E5%85%AC%E5%8F%B8%E8%B3%87-2/
+  tw.3310#e18:
+    locator: 歷史沿革，佳鼎精密
+    published_date: null
+    publisher: 佳穎精密企業股份有限公司
+    quote_check: found
+    title: 關於佳穎
+    url: https://www.chialin.com.tw/article.php?lang=tw&tb=1
+  tw.3310#e19:
+    locator: 佳穎三座生產廠區及產品
+    published_date: '2026-11-26'
+    publisher: 理財周刊
+    quote_check: found
+    title: 十年磨一劍，佳穎車用成長已兌現，未來AI成長曲線更勁爆
+    url: https://www.moneyweekly.com.tw/ArticleData/Info/Article/265271
+  tw.3310#e20:
+    locator: 公告第5點，發生緣由
+    published_date: '2020-02-14'
+    publisher: 公開資訊觀測站（鉅亨網轉載）
+    quote_check: found
+    title: 佳穎：代大陸子公司公告取得復工核准通知
+    url: https://m.cnyes.com/news/id/4443583
+  tw.3310#e21:
+    locator: PDF第107頁，承銷商說明，昆山車用端子分工
+    published_date: null
+    publisher: 佳穎精密企業股份有限公司
+    quote_check: found
+    title: 佳穎精密企業股份有限公司國內第一次有擔保轉換公司債公開說明書
+    url: https://www.fbs.com.tw/wcm/new_web/trade/trade_20200910_730051/20200911-1.pdf#page=107
+  tw.3310#e22:
+    locator: 佳穎重大訊息第5至6點
+    published_date: '2025-05-07'
+    publisher: 公開資訊觀測站（MoneyDJ轉載）
+    quote_check: found
+    title: 佳穎董事會決議與亞昕簽訂新北市林口區力行段共同投資興建契約書
+    url: https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=799d8397-c15d-4b6a-b638-e74fdf37da5a
+  tw.3310#e23:
+    locator: 亞昕重大訊息第6點，出資分配比例
+    published_date: '2025-05-06'
+    publisher: 公開資訊觀測站（MoneyDJ轉載）
+    quote_check: found
+    title: 亞昕擬與佳穎共同投資興建新北市林口區力行段904、905、906地號土地
+    url: https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=831f0233-16d7-499f-b1d1-95cc8c44b0a8
+  tw.3310#e24:
+    locator: 重大訊息第1至5點，標的、董事會日期及金額
+    published_date: '2025-11-07'
+    publisher: 公開資訊觀測站（MoneyDJ轉載）
+    quote_check: found
+    title: 佳穎出售北市大安區學府段「亞昕敦南」建案1戶及1車位，交易總金額6538萬元
+    url: https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=b8545145-0353-46d4-b200-1bb38fa7cc80
+  tw.3310#e25:
+    locator: 重大訊息第6點，交易相對人及關係
+    published_date: '2025-11-07'
+    publisher: 公開資訊觀測站（MoneyDJ轉載）
+    quote_check: found
+    title: 佳穎出售北市大安區學府段「亞昕敦南」建案1戶及1車位，交易總金額6538萬元
+    url: https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=b8545145-0353-46d4-b200-1bb38fa7cc80
+  tw.3310#e26:
+    locator: 首段，董事會收購決議
+    published_date: '2016-11-10'
+    publisher: 中央通訊社（蕃新聞轉載）
+    quote_check: found
+    title: 佳穎精密收購晉碁精密 強化汽車零部件
+    url: https://n.yam.com/Article/20161110966990
+  tw.3310#e27:
+    locator: PDF第106頁，承銷商說明，晉碁股權收購金額
+    published_date: null
+    publisher: 佳穎精密企業股份有限公司
+    quote_check: found
+    title: 佳穎精密企業股份有限公司國內第一次有擔保轉換公司債公開說明書
+    url: https://www.fbs.com.tw/wcm/new_web/trade/trade_20200910_730051/20200911-1.pdf#page=106
+  tw.3310#e28:
+    locator: 重大訊息，簡述原公告申報內容
+    published_date: '2018-10-05'
+    publisher: 公開資訊觀測站（MoneyDJ轉載）
+    quote_check: found
+    title: 佳穎：與子公司晉碁精密、晉盛投資之合併案，合併基準日變更為10/31
+    url: https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=6eabc53d-ff60-4a8e-bbcb-eba0c9b655bf
+  tw.3310#e29:
+    locator: 公司沿革，2018年
+    published_date: null
+    publisher: 成易精密工業股份有限公司
+    quote_check: not_found
+    title: 關於成易
+    url: https://www.cyterminal.com.tw/about_us
+  tw.3310#e30:
+    locator: 報導首段，合資簽約
+    published_date: '2018-05-18'
+    publisher: MoneyDJ理財網
+    quote_check: found
+    title: 佳穎攜手成易精密，搶攻大陸車用連接器市場
+    url: https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=%7B35bb5414-40b6-43b8-9f17-f0c1818a6208%7D
+  tw.3310#e31:
+    locator: 第6頁，公司概況，AI伺服器產品
+    published_date: '2026-11-26'
+    publisher: 佳穎精密企業股份有限公司
+    quote_check: found
+    title: 2026 Investor Meeting
+    url: https://mopsov.twse.com.tw/server-java/FileDownLoad?fileName=331020261126E002.pdf&filePath=%2Fhome%2Fhtml%2Fnas%2FSTR%2F&functionName=t100sb02_1&step=9
+  tw.3310#e32:
+    locator: 法說會報導，AI相關產品開發
+    published_date: '2026-11-26'
+    publisher: 理財周刊
+    quote_check: found
+    title: 十年磨一劍，佳穎車用成長已兌現，未來AI成長曲線更勁爆
+    url: https://www.moneyweekly.com.tw/ArticleData/Info/Article/265271
+  tw.3310#e33:
+    locator: 第19頁，電子事業部核心產品線，工業應用
+    published_date: '2026-11-26'
+    publisher: 佳穎精密企業股份有限公司
+    quote_check: found
+    title: 2026 Investor Meeting
+    url: https://mopsov.twse.com.tw/server-java/FileDownLoad?fileName=331020261126E002.pdf&filePath=%2Fhome%2Fhtml%2Fnas%2FSTR%2F&functionName=t100sb02_1&step=9
+  tw.3310#e34:
+    locator: 法說會報導，機器人應用
+    published_date: '2026-11-26'
+    publisher: 理財周刊
+    quote_check: found
+    title: 十年磨一劍，佳穎車用成長已兌現，未來AI成長曲線更勁爆
+    url: https://www.moneyweekly.com.tw/ArticleData/Info/Article/265271
+  tw.3310#e35:
     locator: 微小間距
     published_date: null
     publisher: 佳穎精密企業股份有限公司
     quote_check: found
     title: 模具技術
-    url: https://www.chialin.com.tw/article_d.php?id=90&lang=tw&tb=2
-  tw.3310#e6:
-    locator: 公司介紹
-    published_date: null
-    publisher: 佳穎精密企業股份有限公司
-    quote_check: found
-    title: 關於佳穎
-    url: https://www.chialin.com.tw/article.php?lang=tw&tb=1
-  tw.3310#e7:
-    locator: 歷史沿革：2023年
-    published_date: null
-    publisher: 佳穎精密企業股份有限公司
-    quote_check: found
-    title: 關於佳穎
-    url: https://www.chialin.com.tw/article.php?lang=tw&tb=1
-  tw.3310#e8:
-    locator: 公司據點
-    published_date: null
-    publisher: 佳穎精密企業股份有限公司
-    quote_check: found
-    title: 關於佳穎
-    url: https://www.chialin.com.tw/article.php?lang=tw&tb=1
+    url: https://www.chialin.com.tw/article.php?lang=tw&tb=2

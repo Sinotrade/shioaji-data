@@ -18,29 +18,45 @@ industry:
   l3_name: 連接器與線材
   l3_name_en: Connectors & Cables
 primary_chain_position: midstream
-summary_short: 以連接器與連接線製造銷售為主，產品涵蓋工控、車用及高速網通。
-summary_long: 詮欣以連接器及連接線的設計、生產與銷售為主要業務，產品應用涵蓋工業電腦、消費性電子、車用輔助駕駛及高速網路通訊。2025年營收組成為電子接頭53%、線材44%、其他3%。高速網通產品包括主動光纜與光收發模組，官方型錄列有200G至1.6T的AI叢集連接方案。車用產品包含FAKRA、Mini FAKRA及HSD連接器與線束。另提供800G以上交換器使用的CPO連接器與Cage散熱模組，並有應用於機器人訊號傳輸的連接產品。
+summary_short: 設計製造連接器與線材，主要應用於工業電腦、車用電子與網通設備。
+summary_long: 詮欣設計、製造與銷售連接器及線材，製程涵蓋產品設計、模具製造、組裝與品質控管。2025年電子接頭占營收53%，線材占44%。按應用區分，2026年上半年工業電腦約占41%，為最大應用，車用占33%，通訊占17%。工控產品包括防水M12與USB Type-C，車用產品包括FAKRA與車用乙太網路連接器，網通產品涵蓋OSFP高速連接器及MPO光纖產品。詮欣也供應高速交換器用CPO連接器與Cage散熱模組。
 segments:
 - evidence_ids:
-  - e2
-  id: seg_connector
+  - e02
+  id: connectors
   name: 電子接頭
   period: '2025'
   revenue_share_pct: 53
 - evidence_ids:
-  - e2
-  id: seg_cable
+  - e03
+  id: cables
   name: 線材
   period: '2025'
   revenue_share_pct: 44
 - evidence_ids:
-  - e2
-  id: seg_other
-  name: 其他
-  period: '2025'
-  revenue_share_pct: 3
-main_theme: theme.robotics
+  - e05
+  id: ipc
+  name: 工業電腦應用
+  period: 2026H1
+  revenue_share_pct: 41
+- evidence_ids:
+  - e05
+  id: automotive
+  name: 車用應用
+  period: 2026H1
+  revenue_share_pct: 33
+- evidence_ids:
+  - e05
+  id: telecom
+  name: 通訊應用
+  period: 2026H1
+  revenue_share_pct: 17
+main_theme: theme.ev
 themes:
+- also: []
+  stage: parts
+  theme: theme.ev
+  tier: midstream
 - also: []
   stage: components
   theme: theme.robotics
@@ -50,184 +66,539 @@ themes:
   theme: theme.ai_server
   tier: midstream
 - also: []
+  stage: it
+  theme: theme.data_center
+  tier: midstream
+- also: []
+  stage: modules
+  theme: theme.liquid_cooling
+  tier: midstream
+- also: []
   stage: components
   theme: theme.cpo
   tier: upstream
 relations:
-  subsidiaries:
-  - as_of: '2026-06-30'
+  competitors:
+  - as_of: 2026-03
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 直接持有並納入合併的子公司
+    detail: 電子連接器與電子連接線
     details:
-    - 直接持有並納入合併的子公司
-    edge: e9d320bd995e6
+    - 電子連接器與電子連接線
+    edge: eebcafd6da8b8
     evidence_level: primary
-    id: org.ah-international-co-ltd
+    id: tw.2317
+    name: 鴻海
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2026-03
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 電子連接器與電子連接線
+    details:
+    - 電子連接器與電子連接線
+    edge: e30f72be02ab5
+    evidence_level: primary
+    id: tw.2392
+    name: 正崴
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2026-03
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 電子連接器與電子連接線
+    details:
+    - 電子連接器與電子連接線
+    edge: eb16a7dbc6362
+    evidence_level: primary
+    id: tw.3533
+    name: 嘉澤
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2026-03
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 電子連接器與電子連接線
+    details:
+    - 電子連接器與電子連接線
+    edge: e036ee93d8e56
+    evidence_level: primary
+    id: tw.3665
+    name: 貿聯-KY
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2026-03
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 電子連接器與電子連接線
+    details:
+    - 電子連接器與電子連接線
+    edge: e45d4bcf65d1d
+    evidence_level: primary
+    id: tw.3689
+    name: 湧德
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  customers:
+  - as_of: '2026-10-01'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 車用天線產品
+    details:
+    - 車用天線產品
+    edge: e9de3ca547e74
+    evidence_level: media
+    id: org.continental
+    name: Continental
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2025-12-24'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 車用產品供應
+    details:
+    - 車用產品供應
+    edge: e0462e418ad9a
+    evidence_level: media
+    id: tw.2317
+    name: 鴻海
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2024-12-02'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 電動車ADAS主板連接器
+    details:
+    - 電動車ADAS主板連接器
+    edge: e0b589e6dbfda
+    evidence_level: media
+    id: us.TSLA
+    name: Tesla
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  partners:
+  - as_of: 2018-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: CF Express 2.0介面共同開發
+    details:
+    - CF Express 2.0介面共同開發
+    edge: e033fa19a344d
+    evidence_level: primary
+    id: org.compactflash-association
+    name: CompactFlash Association
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2025-07
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 日本工業展共同參展
+    details:
+    - 日本工業展共同參展
+    edge: e2273add3d852
+    evidence_level: primary
+    id: org.nikken-kiki
+    name: 日研機器株式会社
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  subsidiaries:
+  - as_of: 2026-06
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 英屬維京群島全資投資子公司
+    details:
+    - 英屬維京群島全資投資子公司
+    edge: e74e32cc5ff2a
+    evidence_level: primary
+    id: org.ah-international
     name: A&H INTERNATIONAL CO.,LTD.
     ranking_basis: unranked
     share_basis: null
     share_pct: null
     weight: 1
-  - as_of: '2026-06-30'
+  - as_of: 2025-12
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 直接持有並納入合併的子公司
+    detail: 泰國全資電子零組件子公司
     details:
-    - 直接持有並納入合併的子公司
-    edge: ece417b4e309d
-    evidence_level: primary
-    id: org.chant-sincere-technology
-    name: CHANT SINCERE TECHNOLOGY CO., LTD.
-    ranking_basis: unranked
-    share_basis: null
-    share_pct: null
-    weight: 1
-  - as_of: '2026-06-30'
-    confidence: ai_cross_checked
-    counterparty_shares: []
-    detail: 直接持有並納入合併的泰國子公司
-    details:
-    - 直接持有並納入合併的泰國子公司
+    - 泰國全資電子零組件子公司
     edge: e45e60c4eda0c
     evidence_level: primary
     id: org.chant-sincere-thailand
-    name: CHANT SINCERE (THAILAND) CO.,LTD.
+    name: CHANT SINCERE (THAILAND) CO., LTD.
     ranking_basis: unranked
     share_basis: null
     share_pct: null
     weight: 1
-  - as_of: '2026-06-30'
+  - as_of: 2026-06
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 直接持有並納入合併的子公司
+    detail: 導線接頭及連接器子公司
     details:
-    - 直接持有並納入合併的子公司
-    edge: e1dce0cddcda6
+    - 導線接頭及連接器子公司
+    edge: edb80acb5446f
     evidence_level: primary
-    id: org.david-electronics-taiwan
+    id: org.david-electronics-tw
     name: 大衛電子股份有限公司
     ranking_basis: unranked
     share_basis: null
     share_pct: null
     weight: 1
-  - as_of: '2026-06-30'
+  - as_of: 2026-06
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 直接持有並納入合併的子公司
+    detail: 台灣全資投資子公司
     details:
-    - 直接持有並納入合併的子公司
-    edge: ea6dc6248e2dc
+    - 台灣全資投資子公司
+    edge: e8b5f97ee9107
     evidence_level: primary
-    id: org.ding-jia-investment
+    id: org.dingjia-investment
     name: 鼎佳投資股份有限公司
     ranking_basis: unranked
     share_basis: null
     share_pct: null
     weight: 1
+  - as_of: 2026-06
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 經A&H持有的電子零組件製造子公司
+    details:
+    - 經A&H持有的電子零組件製造子公司
+    edge: e9236b8006fe8
+    evidence_level: primary
+    id: org.dongguan-quanrong-electronics
+    name: 東莞詮榮電子有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  suppliers:
+  - as_of: 2026-06
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 集團內電子零組件供應
+    details:
+    - 集團內電子零組件供應
+    edge: ed069d88e89e6
+    evidence_level: primary
+    id: org.david-electronics-tw
+    name: 大衛電子股份有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2026-06
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 集團內電子零組件供應
+    details:
+    - 集團內電子零組件供應
+    edge: e33f49578883a
+    evidence_level: primary
+    id: org.dongguan-quanrong-electronics
+    name: 東莞詮榮電子有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  transactions:
+  - amount: 新台幣3億元（董事會核准上限）
+    as_of: 2024-11
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 泰國子公司設立與設廠投資案
+    details:
+    - 泰國子公司設立與設廠投資案
+    edge: e6d75f6e40055
+    event_date: '2024-09-05'
+    events:
+    - amount: 新台幣3億元（董事會核准上限）
+      detail: 泰國子公司設立與設廠投資案
+      event_date: '2024-09-05'
+    evidence_level: primary
+    id: org.chant-sincere-thailand
+    name: CHANT SINCERE (THAILAND) CO., LTD.
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+unresolved_mentions:
+- 採購800G單通道OSFP連接器的兩家美系客戶
+- 採購CPO交換器用零組件的美系光通訊客戶
+- 與詮欣討論OCP液冷方案的兩家美國客戶
+- 與詮欣合作的美國機器人客戶
+- 採用車內USB充電產品的歐系客戶
 website: http://www.coxoc.com.tw
 tax_id: '22115625'
 incorporated: '1986-04-24'
 listed: '2008-01-21'
-as_of: '2026-10-20'
+as_of: '2026-12-03'
 confidence: ai_cross_checked
 has_research: true
 evidence:
-  tw.6205#e1:
-    locator: 公司介紹首段
+  tw.6205#e01:
+    locator: 第1頁，公司基本資料
+    published_date: '2026-11-02'
+    publisher: 臺灣證券交易所
+    quote_check: found
+    title: 詮欣股份有限公司個股資訊
+    url: https://www.twse.com.tw/pdf/ch/6205_ch.pdf#page=1
+  tw.6205#e02:
+    locator: PDF第68頁，營業比重
     published_date: null
     publisher: 詮欣股份有限公司
     quote_check: found
-    title: 公司介紹
-    url: https://www.coxoc.com.tw/about/company/
-  tw.6205#e10:
-    locator: 財報第14頁，附註四（三）2，列入合併財務報告之子公司表
-    published_date: '2026-08-05'
-    publisher: 詮欣股份有限公司
-    quote_check: found
-    title: 詮欣股份有限公司及子公司115年第二季合併財務報告
-    url: https://www.coxoc.com.tw/wp-content/uploads/115%E5%B9%B4%E7%AC%AC%E4%BA%8C%E5%AD%A3%E5%90%88%E4%BD%B5%E8%B2%A1%E5%8B%99%E5%A0%B1%E5%91%8A.pdf
-  tw.6205#e11:
-    locator: 財報第14頁，附註四（三）2，列入合併財務報告之子公司表
-    published_date: '2026-08-05'
-    publisher: 詮欣股份有限公司
-    quote_check: found
-    title: 詮欣股份有限公司及子公司115年第二季合併財務報告
-    url: https://www.coxoc.com.tw/wp-content/uploads/115%E5%B9%B4%E7%AC%AC%E4%BA%8C%E5%AD%A3%E5%90%88%E4%BD%B5%E8%B2%A1%E5%8B%99%E5%A0%B1%E5%91%8A.pdf
-  tw.6205#e12:
-    locator: 財報第14頁，附註四（三）2，列入合併財務報告之子公司表
-    published_date: '2026-08-05'
-    publisher: 詮欣股份有限公司
-    quote_check: found
-    title: 詮欣股份有限公司及子公司115年第二季合併財務報告
-    url: https://www.coxoc.com.tw/wp-content/uploads/115%E5%B9%B4%E7%AC%AC%E4%BA%8C%E5%AD%A3%E5%90%88%E4%BD%B5%E8%B2%A1%E5%8B%99%E5%A0%B1%E5%91%8A.pdf
-  tw.6205#e13:
-    locator: 財報第14頁，附註四（三）2，列入合併財務報告之子公司表
-    published_date: '2026-08-05'
-    publisher: 詮欣股份有限公司
-    quote_check: found
-    title: 詮欣股份有限公司及子公司115年第二季合併財務報告
-    url: https://www.coxoc.com.tw/wp-content/uploads/115%E5%B9%B4%E7%AC%AC%E4%BA%8C%E5%AD%A3%E5%90%88%E4%BD%B5%E8%B2%A1%E5%8B%99%E5%A0%B1%E5%91%8A.pdf
-  tw.6205#e14:
-    locator: 財報第14頁，附註四（三）2，列入合併財務報告之子公司表
-    published_date: '2026-08-05'
-    publisher: 詮欣股份有限公司
-    quote_check: found
-    title: 詮欣股份有限公司及子公司115年第二季合併財務報告
-    url: https://www.coxoc.com.tw/wp-content/uploads/115%E5%B9%B4%E7%AC%AC%E4%BA%8C%E5%AD%A3%E5%90%88%E4%BD%B5%E8%B2%A1%E5%8B%99%E5%A0%B1%E5%91%8A.pdf
-  tw.6205#e2:
-    locator: 第65頁，營業比重，114年度
-    published_date: '2026-03-30'
-    publisher: 詮欣股份有限公司
-    quote_check: found
-    title: 詮欣股份有限公司一一四年度年報
-    url: https://www.coxoc.com.tw/wp-content/uploads/114%E5%B9%B4%E8%A9%AE%E6%AC%A3%E5%B9%B4%E5%A0%B1.pdf
-  tw.6205#e3:
-    locator: 產品應用說明
+    title: 詮欣股份有限公司114年年報
+    url: https://www.coxoc.com.tw/wp-content/uploads/114%E5%B9%B4%E8%A9%AE%E6%AC%A3%E5%B9%B4%E5%A0%B1.pdf#page=68
+  tw.6205#e03:
+    locator: PDF第68頁，營業比重
     published_date: null
     publisher: 詮欣股份有限公司
     quote_check: found
-    title: 公司介紹
-    url: https://www.coxoc.com.tw/about/company/
-  tw.6205#e4:
-    locator: 第66頁，輔助駕駛連接器／線產品表
-    published_date: '2026-03-30'
-    publisher: 詮欣股份有限公司
-    quote_check: found
-    title: 詮欣股份有限公司一一四年度年報
-    url: https://www.coxoc.com.tw/wp-content/uploads/114%E5%B9%B4%E8%A9%AE%E6%AC%A3%E5%B9%B4%E5%A0%B1.pdf
-  tw.6205#e5:
-    locator: PDF第3頁，AI叢集高速連接方案
+    title: 詮欣股份有限公司114年年報
+    url: https://www.coxoc.com.tw/wp-content/uploads/114%E5%B9%B4%E8%A9%AE%E6%AC%A3%E5%B9%B4%E5%A0%B1.pdf#page=68
+  tw.6205#e04:
+    locator: 第19頁，2.1公司簡介
     published_date: null
     publisher: 詮欣股份有限公司
     quote_check: found
-    title: AI-Ready High-Speed Network Solutions
-    url: https://www.coxoc.com.tw/wp-content/uploads/AI-Ready-High-Speed-Network-Solutions-2025.pdf
-  tw.6205#e6:
-    locator: PDF第3頁，產品速率
+    title: 詮欣股份有限公司2024永續報告書
+    url: https://www.coxoc.com.tw/wp-content/uploads/2024%E6%B0%B8%E7%BA%8C%E5%A0%B1%E5%91%8A%E6%9B%B8%E5%AE%8C%E6%88%90%E7%89%88.pdf#page=19
+  tw.6205#e05:
+    locator: 正文，2026年上半年營收組合
+    published_date: '2026-08-14'
+    publisher: 時報新聞（富聯網刊載）
+    quote_check: found
+    title: 《電零組》車用業務出頭 詮欣H2>H1 毛利率拚重返40%
+    url: https://ww2.money-link.com.tw/RealtimeNews/NewsContent.aspx?pu=News_0002_3&sn=6271520001
+  tw.6205#e06:
+    locator: 正文，工控展品
     published_date: null
     publisher: 詮欣股份有限公司
     quote_check: found
-    title: AI-Ready High-Speed Network Solutions
-    url: https://www.coxoc.com.tw/wp-content/uploads/AI-Ready-High-Speed-Network-Solutions-2025.pdf
-  tw.6205#e7:
-    locator: 長期計劃，光纖連接器
+    title: Manufacturing World 2024
+    url: https://www.coxoc.com.tw/manufacturing-world-2024/
+  tw.6205#e07:
+    locator: 正文，網通展品
+    published_date: null
+    publisher: 詮欣股份有限公司
+    quote_check: found
+    title: Manufacturing World 2024
+    url: https://www.coxoc.com.tw/manufacturing-world-2024/
+  tw.6205#e08:
+    locator: 展出產品
+    published_date: '2026-08-28'
+    publisher: 詮欣股份有限公司
+    quote_check: found
+    title: electronica 2026
+    url: https://www.coxoc.com.tw/electronica-2026/
+  tw.6205#e09:
+    locator: 正文，光纖產品
     published_date: null
     publisher: 詮欣股份有限公司
     quote_check: found
     title: 發展策略
     url: https://www.coxoc.com.tw/about/strategy/
-  tw.6205#e8:
-    locator: 記者曾仁凱報導，正文首段
+  tw.6205#e10:
+    locator: 正文，吳連溪說明CPO產品
     published_date: '2025-12-24'
-    publisher: 中央通訊社
+    publisher: 中央社
     quote_check: found
     title: 詮欣打進CPO供應鏈　明年營收拚雙位數成長
     url: https://www.cna.com.tw/news/afe/202512240154.aspx
-  tw.6205#e9:
-    locator: 第66頁，機器人產品分類之產品用途
-    published_date: '2026-03-30'
+  tw.6205#e11:
+    locator: 正文，記憶卡連接產品
+    published_date: null
     publisher: 詮欣股份有限公司
     quote_check: found
-    title: 詮欣股份有限公司一一四年度年報
-    url: https://www.coxoc.com.tw/wp-content/uploads/114%E5%B9%B4%E8%A9%AE%E6%AC%A3%E5%B9%B4%E5%A0%B1.pdf
+    title: 發展策略
+    url: https://www.coxoc.com.tw/about/strategy/
+  tw.6205#e12:
+    locator: 正文首段
+    published_date: '2026-04-14'
+    publisher: MoneyDJ理財網
+    quote_check: found
+    title: 詮欣800G產品逐步放量；獲國際客戶新專案訂單
+    url: https://www.moneydj.com/KMDJ/news/newsviewer.aspx?a=d36e103d-ad99-471e-8a5d-8c9112131ead
+  tw.6205#e13:
+    locator: 正文，AI高速傳輸
+    published_date: '2026-08-14'
+    publisher: 時報新聞（富聯網刊載）
+    quote_check: found
+    title: 《電零組》車用業務出頭 詮欣H2>H1 毛利率拚重返40%
+    url: https://ww2.money-link.com.tw/RealtimeNews/NewsContent.aspx?pu=News_0002_3&sn=6271520001
+  tw.6205#e14:
+    locator: 正文，光通訊產品
+    published_date: '2026-10-01'
+    publisher: 時報新聞（富聯網刊載）
+    quote_check: found
+    title: 《電零組》詮欣光通訊XPO解決方案將認證 2027年營運拚雙位數成長
+    url: https://ww2.money-link.com.tw/RealtimeNews/NewsContent.aspx?pu=News_0002_5&sn=6317331001
+  tw.6205#e15:
+    locator: PDF第68頁，公司目前之商品及服務項目
+    published_date: null
+    publisher: 詮欣股份有限公司
+    quote_check: found
+    title: 詮欣股份有限公司114年年報
+    url: https://www.coxoc.com.tw/wp-content/uploads/114%E5%B9%B4%E8%A9%AE%E6%AC%A3%E5%B9%B4%E5%A0%B1.pdf#page=68
+  tw.6205#e16:
+    locator: 正文，詮欣說明XPO模組
+    published_date: '2026-08-14'
+    publisher: 時報新聞（富聯網刊載）
+    quote_check: found
+    title: 《電零組》車用業務出頭 詮欣H2>H1 毛利率拚重返40%
+    url: https://ww2.money-link.com.tw/RealtimeNews/NewsContent.aspx?pu=News_0002_3&sn=6271520001
+  tw.6205#e17:
+    locator: 正文，客戶液冷方案
+    published_date: '2026-08-13'
+    publisher: MoneyDJ理財網
+    quote_check: found
+    title: 詮欣下半年營收逐季走揚；加速高速傳輸整合發展
+    url: https://m.moneydj.com/f1a.aspx?a=1877148c-a2e0-48ae-ade3-ed200d916c97&c=MB06
+  tw.6205#e18:
+    locator: 正文，特斯拉供應關係
+    published_date: '2024-12-02'
+    publisher: MoneyDJ理財網
+    quote_check: found
+    title: 詮欣泰國建廠加速/產能比拚三成；林口土地潛利可期
+    url: https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=096a0358-ccc7-4be6-9ab9-5dc4068a1f59
+  tw.6205#e19:
+    locator: 正文首段，ADAS訂單
+    published_date: '2024-12-02'
+    publisher: MoneyDJ理財網
+    quote_check: found
+    title: 詮欣泰國建廠加速/產能比拚三成；林口土地潛利可期
+    url: https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=096a0358-ccc7-4be6-9ab9-5dc4068a1f59
+  tw.6205#e20:
+    locator: 正文，機器人應用
+    published_date: '2026-08-14'
+    publisher: 時報新聞（富聯網刊載）
+    quote_check: found
+    title: 《電零組》車用業務出頭 詮欣H2>H1 毛利率拚重返40%
+    url: https://ww2.money-link.com.tw/RealtimeNews/NewsContent.aspx?pu=News_0002_3&sn=6271520001
+  tw.6205#e21:
+    locator: 正文，車用客戶
+    published_date: '2025-12-24'
+    publisher: 中央社
+    quote_check: found
+    title: 詮欣打進CPO供應鏈　明年營收拚雙位數成長
+    url: https://www.cna.com.tw/news/afe/202512240154.aspx
+  tw.6205#e22:
+    locator: 正文，吳連溪說明車用客戶
+    published_date: '2026-10-01'
+    publisher: 時報新聞（富聯網刊載）
+    quote_check: found
+    title: 《電零組》詮欣光通訊XPO解決方案將認證 2027年營運拚雙位數成長
+    url: https://ww2.money-link.com.tw/RealtimeNews/NewsContent.aspx?pu=News_0002_5&sn=6317331001
+  tw.6205#e23:
+    locator: PDF第52頁，附表三，母子公司間重大交易
+    published_date: '2026-08-05'
+    publisher: 詮欣股份有限公司
+    quote_check: found
+    title: 詮欣股份有限公司及子公司115年第二季合併財務報告
+    url: https://www.coxoc.com.tw/wp-content/uploads/115%E5%B9%B4%E7%AC%AC%E4%BA%8C%E5%AD%A3%E5%90%88%E4%BD%B5%E8%B2%A1%E5%8B%99%E5%A0%B1%E5%91%8A.pdf#page=52
+  tw.6205#e24:
+    locator: PDF第52頁，附表三，母子公司間重大交易
+    published_date: '2026-08-05'
+    publisher: 詮欣股份有限公司
+    quote_check: found
+    title: 詮欣股份有限公司及子公司115年第二季合併財務報告
+    url: https://www.coxoc.com.tw/wp-content/uploads/115%E5%B9%B4%E7%AC%AC%E4%BA%8C%E5%AD%A3%E5%90%88%E4%BD%B5%E8%B2%A1%E5%8B%99%E5%A0%B1%E5%91%8A.pdf#page=52
+  tw.6205#e25:
+    locator: PDF第53頁，附表四，大衛電子列
+    published_date: '2026-08-05'
+    publisher: 詮欣股份有限公司
+    quote_check: not_found
+    title: 詮欣股份有限公司及子公司115年第二季合併財務報告
+    url: https://www.coxoc.com.tw/wp-content/uploads/115%E5%B9%B4%E7%AC%AC%E4%BA%8C%E5%AD%A3%E5%90%88%E4%BD%B5%E8%B2%A1%E5%8B%99%E5%A0%B1%E5%91%8A.pdf#page=53
+  tw.6205#e26:
+    locator: PDF第74頁，產品競爭情形
+    published_date: null
+    publisher: 詮欣股份有限公司
+    quote_check: found
+    title: 詮欣股份有限公司114年年報
+    url: https://www.coxoc.com.tw/wp-content/uploads/114%E5%B9%B4%E8%A9%AE%E6%AC%A3%E5%B9%B4%E5%A0%B1.pdf#page=74
+  tw.6205#e27:
+    locator: 正文首段
+    published_date: null
+    publisher: 詮欣股份有限公司
+    quote_check: found
+    title: Manufacturing World 2025
+    url: https://www.coxoc.com.tw/2025-industrial-odm-ems-expo/
+  tw.6205#e28:
+    locator: 正文，記憶卡連接產品
+    published_date: null
+    publisher: 詮欣股份有限公司
+    quote_check: found
+    title: 發展策略
+    url: https://www.coxoc.com.tw/about/strategy/
+  tw.6205#e29:
+    locator: PDF第13頁，合併子公司附表註2
+    published_date: null
+    publisher: 詮欣股份有限公司
+    quote_check: found
+    title: Chant Sincere Co., Ltd. and Subsidiaries 2025 Q3 Consolidated Financial Statements
+    url: https://www.coxoc.com.tw/wp-content/uploads/2025-Q3-Consolidated-Financial-Statements.pdf#page=13
+  tw.6205#e30:
+    locator: PDF第64頁，附表四，泰國子公司列
+    published_date: '2026-03-04'
+    publisher: 詮欣股份有限公司
+    quote_check: found
+    title: 詮欣股份有限公司及子公司114年度合併財務報告
+    url: https://www.coxoc.com.tw/wp-content/uploads/114%E5%B9%B4%E7%AC%AC%E5%9B%9B%E5%AD%A3%E5%90%88%E4%BD%B5%E8%B2%A1%E5%8B%99%E5%A0%B1%E5%91%8A.pdf#page=64
+  tw.6205#e31:
+    locator: PDF第53頁，附表四，A&H列
+    published_date: '2026-08-05'
+    publisher: 詮欣股份有限公司
+    quote_check: found
+    title: 詮欣股份有限公司及子公司115年第二季合併財務報告
+    url: https://www.coxoc.com.tw/wp-content/uploads/115%E5%B9%B4%E7%AC%AC%E4%BA%8C%E5%AD%A3%E5%90%88%E4%BD%B5%E8%B2%A1%E5%8B%99%E5%A0%B1%E5%91%8A.pdf#page=53
+  tw.6205#e32:
+    locator: PDF第14頁，列入合併財務報告之子公司
+    published_date: '2026-08-05'
+    publisher: 詮欣股份有限公司
+    quote_check: found
+    title: 詮欣股份有限公司及子公司115年第二季合併財務報告
+    url: https://www.coxoc.com.tw/wp-content/uploads/115%E5%B9%B4%E7%AC%AC%E4%BA%8C%E5%AD%A3%E5%90%88%E4%BD%B5%E8%B2%A1%E5%8B%99%E5%A0%B1%E5%91%8A.pdf#page=14
+  tw.6205#e33:
+    locator: PDF第53頁，附表四，鼎佳投資列
+    published_date: '2026-08-05'
+    publisher: 詮欣股份有限公司
+    quote_check: found
+    title: 詮欣股份有限公司及子公司115年第二季合併財務報告
+    url: https://www.coxoc.com.tw/wp-content/uploads/115%E5%B9%B4%E7%AC%AC%E4%BA%8C%E5%AD%A3%E5%90%88%E4%BD%B5%E8%B2%A1%E5%8B%99%E5%A0%B1%E5%91%8A.pdf#page=53
+  tw.6205#e34:
+    locator: 重大訊息說明第2項
+    published_date: '2024-09-05'
+    publisher: 詮欣股份有限公司（MoneyDJ刊載公開資訊觀測站重大訊息）
+    quote_check: found
+    title: 詮欣董事會通過泰國設廠投資案，預計上限3億元
+    url: https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=0727cc8a-31f2-428c-b54e-17072d49da70
+  tw.6205#e35:
+    locator: 正文，泰國新廠
+    published_date: '2025-05-28'
+    publisher: MoneyDJ理財網
+    quote_check: found
+    title: 詮欣續看好車用/網通今年增長；泰國廠投資放緩
+    url: https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=4ba3c1de-89cd-4a2f-afa9-2fda1ceb8bd6

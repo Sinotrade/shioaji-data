@@ -26,23 +26,35 @@ chain_stage:
   stage_name: 汽車零組件與模組
   tier: midstream
 primary_chain_position: midstream
-summary_short: 主要製造汽車安全零組件，另經營展示架家用品及伺服器冷卻歧管。
-summary_long: 劍麟以汽車安全零組件為主要業務，產品包括安全氣囊充氣殼體、預縮式安全帶管件與電子轉向系統零配件。2026年上半年，汽車零件事業群占合併營收84.23%，展示架家用品事業群占15.77%；展示架產品包含客製化與複合材料展示架及衣架。年報另將AI伺服器冷卻歧管列為現有商品，用於分配與回收冷卻液，對應AI伺服器及液冷零件題材。集團透過Transtat間接持有浙江劍麟與湖州劍力。
+summary_short: 以安全氣囊殼體、安全帶導管等汽車零件為主要營收，另銷售展示架並生產AI伺服器液冷歧管。
+summary_long: 劍麟以精密金屬加工製造汽車零配件，2025年占合併營收84.82%，產品包括側邊、簾式與膝部安全氣囊充氣器殼體、預縮式安全帶精密導管及齒輪，以及電子輔助轉向系統零件。展示架業務占15.18%，涵蓋零售展示架與衣架的設計、製造及銷售。波蘭全資子公司製造及銷售汽車安全零配件，德國全資子公司 Cortec GmbH 銷售衣架與展示架。劍麟也開發用於分配及回收冷卻液的AI伺服器歧管，南投二廠的相關加工產線於2026年第二季投入生產。
 segments:
 - evidence_ids:
-  - e2
-  id: seg_auto
-  name: 汽車零件事業群
-  period: 2026年上半年
-  revenue_share_pct: 84.23
+  - e02
+  id: automotive
+  name: 汽車零配件
+  period: '2025'
+  revenue_share_pct: 84.82
 - evidence_ids:
-  - e2
-  id: seg_display
-  name: 展示架家用品事業群
-  period: 2026年上半年
-  revenue_share_pct: 15.77
-main_theme: theme.ai_server
+  - e03
+  - e07
+  id: display
+  name: 展示架與衣架
+  period: '2025'
+  revenue_share_pct: 15.18
+- evidence_ids:
+  - e08
+  - e09
+  id: server_thermal
+  name: 伺服器散熱零組件
+  period: null
+  revenue_share_pct: null
+main_theme: theme.ev
 themes:
+- also: []
+  stage: parts
+  theme: theme.ev
+  tier: midstream
 - also: []
   stage: components
   theme: theme.ai_server
@@ -52,41 +64,126 @@ themes:
   theme: theme.liquid_cooling
   tier: upstream
 relations:
-  subsidiaries:
-  - as_of: '2025-12-31'
+  customers:
+  - as_of: 2016-12
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 直接子公司
+    detail: 汽車安全氣囊零組件
     details:
-    - 直接子公司
-    edge: e2d57b0ca1194
+    - 汽車安全氣囊零組件
+    edge: eb4089aff493b
     evidence_level: primary
-    id: org.cortec
+    id: us.ALV
+    name: Autoliv 集團
+    ranking_basis: disclosed
+    share_basis: revenue
+    share_pct: 27.85
+    weight: 1
+  - as_of: 2019-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 展示架、衣架及家用品業務
+    details:
+    - 展示架、衣架及家用品業務
+    edge: ec99e638857df
+    evidence_level: primary
+    id: org.daiso
+    name: Daiso
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2015-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 零售展示架與衣架
+    details:
+    - 零售展示架與衣架
+    edge: ef61af35453a5
+    evidence_level: primary
+    id: org.h-m
+    name: H&M
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-10-26'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 汽車零件出貨
+    details:
+    - 汽車零件出貨
+    edge: e5df81c17f87a
+    evidence_level: primary
+    id: org.joyson-safety-systems-acquisition
+    name: Joyson Safety Systems Acquisition LLC
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2019-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 展示架、衣架及家用品業務
+    details:
+    - 展示架、衣架及家用品業務
+    edge: e1166c09a0458
+    evidence_level: primary
+    id: org.uniqlo
+    name: UNIQLO
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2018-12-07'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 鋼材及專用管件供應
+    details:
+    - 鋼材及專用管件供應
+    edge: e47e8ec397d3b
+    evidence_level: primary
+    id: org.zf-friedrichshafen
+    name: ZF
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  subsidiaries:
+  - as_of: '2026-09-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 德國衣架與展示架銷售
+    details:
+    - 德國衣架與展示架銷售
+    edge: ed5a087be0b2c
+    evidence_level: primary
+    id: org.cortec-gmbh
     name: Cortec GmbH
     ranking_basis: unranked
     share_basis: null
     share_pct: null
     weight: 1
-  - as_of: '2026-06-30'
+  - as_of: '2026-09-30'
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 透過Transtat間接持有的子公司
+    detail: 湖州汽車安全零配件產銷
     details:
-    - 透過Transtat間接持有的子公司
-    edge: e7ca47357a71f
+    - 湖州汽車安全零配件產銷
+    edge: e2233908fc7bf
     evidence_level: primary
-    id: org.huzhou-jianli
+    id: org.huzhou-iron-force-metal-products
     name: 湖州劍力金屬製品有限公司
     ranking_basis: unranked
     share_basis: null
     share_pct: null
     weight: 1
-  - as_of: '2026-06-30'
+  - as_of: '2026-09-30'
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 直接子公司
+    detail: 波蘭汽車安全零配件產銷
     details:
-    - 直接子公司
+    - 波蘭汽車安全零配件產銷
     edge: ebd80471c38f8
     evidence_level: primary
     id: org.iron-force-poland
@@ -95,12 +192,12 @@ relations:
     share_basis: null
     share_pct: null
     weight: 1
-  - as_of: '2026-06-30'
+  - as_of: '2026-09-30'
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 直接子公司
+    detail: 香港投資控股公司
     details:
-    - 直接子公司
+    - 香港投資控股公司
     edge: e9c049c27fbfd
     evidence_level: primary
     id: org.transtat-investment
@@ -109,109 +206,389 @@ relations:
     share_basis: null
     share_pct: null
     weight: 1
-  - as_of: '2026-06-30'
+  - as_of: '2026-09-30'
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 透過Transtat間接持有的子公司
+    detail: 浙江金屬製品業務
     details:
-    - 透過Transtat間接持有的子公司
-    edge: ec4bd24e0d0e0
+    - 浙江金屬製品業務
+    edge: e6033f485c6ac
     evidence_level: primary
-    id: org.zhejiang-iron-force
+    id: org.zhejiang-iron-force-metal-products
     name: 浙江劍麟金屬製品有限公司
     ranking_basis: unranked
     share_basis: null
     share_pct: null
     weight: 1
+  suppliers:
+  - as_of: 2016-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 無縫鋼管
+    details:
+    - 無縫鋼管
+    edge: ef083ad05ce48
+    evidence_level: primary
+    id: org.benteler
+    name: Benteler
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2016-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 碳鋼管
+    details:
+    - 碳鋼管
+    edge: e5c463a731776
+    evidence_level: primary
+    id: org.sumitomo-pipe-and-tube
+    name: Sumitomo Pipe & Tube Co., LTD.
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2016-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 無縫鋼管
+    details:
+    - 無縫鋼管
+    edge: e14638966cc47
+    evidence_level: primary
+    id: us.TS
+    name: Tenaris
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  transactions:
+  - amount: 人民幣45,355,753元
+    as_of: '2024-09-14'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 浙江孫公司廠區徵收補償
+    details:
+    - 浙江孫公司廠區徵收補償
+    edge: e453dfbfd7544
+    event_date: '2024-09-14'
+    events:
+    - amount: 人民幣45,355,753元
+      detail: 浙江孫公司廠區徵收補償
+      event_date: '2024-09-14'
+    evidence_level: primary
+    id: org.deqing-luoshe-town-government
+    name: 德清縣洛舍鎮人民政府
+    ranking_basis: unranked
+    role: seller
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: 美金2,336,702.14元
+    as_of: 2025-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 全資子公司減資退回股本
+    details:
+    - 全資子公司減資退回股本
+    edge: eb65089f5b867
+    event_date: '2025-12-19'
+    events:
+    - amount: 美金2,336,702.14元
+      detail: 全資子公司減資退回股本
+      event_date: '2025-12-19'
+    evidence_level: primary
+    id: org.transtat-investment
+    name: Transtat Investment Ltd.
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: null
+    as_of: 2025-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 浙江孫公司減資退回股本
+    details:
+    - 浙江孫公司減資退回股本
+    edge: e1f9a48d0427e
+    event_date: null
+    events:
+    - amount: null
+      detail: 浙江孫公司減資退回股本
+      event_date: null
+    evidence_level: primary
+    id: org.zhejiang-iron-force-metal-products
+    name: 浙江劍麟金屬製品有限公司
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+unresolved_mentions:
+- 2025年報主要銷貨客戶集團A及集團B（e38）
+- 2025年報無縫鋼管供應商甲公司、乙公司及丙公司（e39）
+- AI伺服器液冷案的台系模組廠及系統商（e40）
+- 南投新廠區出租方（e33、e34）
 website: https://www.irf.biz/
 tax_id: 04359789
 incorporated: '1977-04-27'
 listed: '2013-11-25'
-as_of: '2026-10-20'
+as_of: '2026-12-03'
 confidence: ai_cross_checked
 has_research: true
 evidence:
+  tw.2228#e02:
+    locator: PDF第90頁，主要產品之營業比重，113及114年度
+    published_date: '2026-05-07'
+    publisher: 劍麟股份有限公司
+    quote_check: found
+    title: 劍麟114年度股東會年報
+    url: https://www.irf.biz/download/%E5%8A%8D%E9%BA%9F114%E5%B9%B4%E8%82%A1%E6%9D%B1%E6%9C%83%E5%B9%B4%E5%A0%B1.pdf#page=90
+  tw.2228#e03:
+    locator: PDF第90頁，主要產品之營業比重，113及114年度
+    published_date: '2026-05-07'
+    publisher: 劍麟股份有限公司
+    quote_check: found
+    title: 劍麟114年度股東會年報
+    url: https://www.irf.biz/download/%E5%8A%8D%E9%BA%9F114%E5%B9%B4%E8%82%A1%E6%9D%B1%E6%9C%83%E5%B9%B4%E5%A0%B1.pdf#page=90
+  tw.2228#e04:
+    locator: 台灣，產品項目
+    published_date: null
+    publisher: 劍麟股份有限公司
+    quote_check: found
+    title: 汽車零配件
+    url: https://www.irf.biz/1_autoparts.html
+  tw.2228#e05:
+    locator: 內文，汽車安全零組件產品
+    published_date: '2026-08-10'
+    publisher: 經濟日報
+    quote_check: found
+    title: 劍麟營收／7月達4.32億元持穩 布局車用、AI 散熱雙引擎
+    url: https://money.udn.com/money/story/5710/9682448
+  tw.2228#e06:
+    locator: PDF第116頁，主要產品之重要用途，安全帶及轉向系統相鄰兩列
+    published_date: '2026-05-07'
+    publisher: 劍麟股份有限公司
+    quote_check: found
+    title: 劍麟114年度股東會年報
+    url: https://www.irf.biz/download/%E5%8A%8D%E9%BA%9F114%E5%B9%B4%E8%82%A1%E6%9D%B1%E6%9C%83%E5%B9%B4%E5%A0%B1.pdf#page=116
+  tw.2228#e07:
+    locator: 台灣，產品及服務項目
+    published_date: null
+    publisher: 劍麟股份有限公司
+    quote_check: found
+    title: 展示架
+    url: https://www.irf.biz/1_displayhouseware.html
+  tw.2228#e08:
+    locator: PDF第116頁，主要產品之重要用途
+    published_date: '2026-05-07'
+    publisher: 劍麟股份有限公司
+    quote_check: found
+    title: 劍麟114年度股東會年報
+    url: https://www.irf.biz/download/%E5%8A%8D%E9%BA%9F114%E5%B9%B4%E8%82%A1%E6%9D%B1%E6%9C%83%E5%B9%B4%E5%A0%B1.pdf#page=116
+  tw.2228#e09:
+    locator: 內文，股東會說明散熱歧管及南投二廠進度
+    published_date: '2026-05-29'
+    publisher: MoneyDJ理財網
+    quote_check: found
+    title: 劍麟通過每股配息4.5元；布局伺服器散熱拚動能
+    url: https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=40e34735-469b-475b-9a47-4c61946c3e7a&c=MB07
   tw.2228#e10:
-    locator: 印刷頁79，本公司投資及綜合投資持股表
-    published_date: '2026-02-28'
+    locator: PDF第116頁，百貨展示架、衣架用途
+    published_date: '2026-05-07'
     publisher: 劍麟股份有限公司
     quote_check: found
-    title: 114年度年報
-    url: https://www.irf.biz/download/%E5%8A%8D%E9%BA%9F114%E5%B9%B4%E8%82%A1%E6%9D%B1%E6%9C%83%E5%B9%B4%E5%A0%B1.pdf
+    title: 劍麟114年度股東會年報
+    url: https://www.irf.biz/download/%E5%8A%8D%E9%BA%9F114%E5%B9%B4%E8%82%A1%E6%9D%B1%E6%9C%83%E5%B9%B4%E5%A0%B1.pdf#page=116
   tw.2228#e11:
-    locator: 第12頁，列入合併財務報告之子公司；投資公司名稱及子公司名稱欄
+    locator: PDF第77頁，產品研發
     published_date: null
     publisher: 劍麟股份有限公司
     quote_check: found
-    title: 115年第二季合併財務報告
-    url: https://www.irf.biz/download/115%E5%B9%B4%E5%8A%8D%E9%BA%9F%E8%82%A1%E4%BB%BD%E6%9C%89%E9%99%90%E5%85%AC%E5%8F%B8%E7%AC%AC%E4%BA%8C%E5%AD%A3_%E5%90%88%E4%BD%B5.pdf
+    title: IRON FORCE 2024 Sustainability Report
+    url: https://www.irf.biz/download/2024%20ESG%20Report(En).pdf#page=77
   tw.2228#e12:
-    locator: 第12頁，列入合併財務報告之子公司；Transtat投資項下
-    published_date: null
+    locator: PDF第116頁，IGBT熱管理模組用途
+    published_date: '2026-05-07'
     publisher: 劍麟股份有限公司
     quote_check: found
-    title: 115年第二季合併財務報告
-    url: https://www.irf.biz/download/115%E5%B9%B4%E5%8A%8D%E9%BA%9F%E8%82%A1%E4%BB%BD%E6%9C%89%E9%99%90%E5%85%AC%E5%8F%B8%E7%AC%AC%E4%BA%8C%E5%AD%A3_%E5%90%88%E4%BD%B5.pdf
+    title: 劍麟114年度股東會年報
+    url: https://www.irf.biz/download/%E5%8A%8D%E9%BA%9F114%E5%B9%B4%E8%82%A1%E6%9D%B1%E6%9C%83%E5%B9%B4%E5%A0%B1.pdf#page=116
   tw.2228#e13:
-    locator: 第12頁，列入合併財務報告之子公司；Transtat投資項下
+    locator: 內文，車用散熱及伺服器散熱布局
+    published_date: '2025-04-16'
+    publisher: 中央社
+    quote_check: found
+    title: 劍麟調高配息至9元創新高 攻AI伺服器液冷商機
+    url: https://www.cna.com.tw/news/afe/202504160254.aspx
+  tw.2228#e14:
+    locator: PDF第10頁，114年度營業報告書，研究發展狀況
     published_date: null
     publisher: 劍麟股份有限公司
     quote_check: found
-    title: 115年第二季合併財務報告
-    url: https://www.irf.biz/download/115%E5%B9%B4%E5%8A%8D%E9%BA%9F%E8%82%A1%E4%BB%BD%E6%9C%89%E9%99%90%E5%85%AC%E5%8F%B8%E7%AC%AC%E4%BA%8C%E5%AD%A3_%E5%90%88%E4%BD%B5.pdf
-  tw.2228#e2:
-    locator: 第10頁，集團事業群營業收入分析；2026 1H欄
-    published_date: '2026-08-19'
-    publisher: 劍麟股份有限公司
-    quote_check: found
-    title: 115年第二季財務成果及未來展望
-    url: https://www.irf.biz/download/IRF%20%E6%B3%95%E8%AA%AA%E6%9C%83%E6%AA%94%E6%A1%88%20260819-1.pdf
-  tw.2228#e3:
-    locator: 台灣產品清單
+    title: 劍麟115年股東會議事手冊
+    url: https://www.irf.biz/download/%E5%8A%8D%E9%BA%9F115%E5%B9%B4%E8%82%A1%E6%9D%B1%E6%9C%83%E8%AD%B0%E4%BA%8B%E6%89%8B%E5%86%8A.pdf#page=10
+  tw.2228#e15:
+    locator: PDF第89頁，主要銷貨客戶名單，105年度欄
     published_date: null
     publisher: 劍麟股份有限公司
     quote_check: found
-    title: 汽車零配件
-    url: https://www.irf.biz/1_autoparts.html
-  tw.2228#e4:
-    locator: 台灣產品清單
+    title: 劍麟105年度股東會年報
+    url: https://www.irf.biz/download/R0604001321%E5%8A%8D%E9%BA%9F%E5%B9%B4%E5%A0%B1.pdf#page=89
+  tw.2228#e16:
+    locator: PDF第80頁，市場與產銷概況，汽車零件銷售對象
+    published_date: '2016-03-31'
+    publisher: 劍麟股份有限公司
+    quote_check: found
+    title: 劍麟104年度股東會年報
+    url: https://www.irf.biz/download/104%E5%B9%B4%E5%8A%8D%E9%BA%9F%E8%82%A1%E6%9D%B1%E6%9C%83%E5%B9%B4%E5%A0%B1.pdf#page=80
+  tw.2228#e17:
+    locator: PDF第2頁，Produktionsmaterial獎項
+    published_date: '2018-12-07'
+    publisher: ZF Friedrichshafen AG
+    quote_check: unreachable
+    title: ZF供應商獎新聞稿
+    url: https://press.zf.com/press/media/de/press_media/press_document/2018/releases_2/tx2018_12_07_zf_pi_supplier_awards_eng.pdf#page=2
+  tw.2228#e18:
+    locator: 美國海關紀錄，2025-11-18 的 Supplier 與 Customer 欄
+    published_date: null
+    publisher: S&P Global Panjiva
+    quote_check: found
+    title: Joyson Safety Systems Acquisition Buyer Report
+    url: https://panjiva.com/Joyson-Safety-Systems-Acquisition/46792044
+  tw.2228#e19:
+    locator: 提單 EGLDKAOSAT269004，出貨人、收貨人及貨物欄
+    published_date: null
+    publisher: ImportInfo
+    quote_check: unreachable
+    title: Joyson Safety Systems Acquisition L U.S. Import Activity
+    url: https://www.importinfo.com/joyson-safety-systems-acquisition-l
+  tw.2228#e20:
+    locator: PDF第52頁，Definitions，JSS LLC
+    published_date: '2025-10-28'
+    publisher: 寧波均勝電子股份有限公司
+    quote_check: found
+    title: Ningbo Joyson Electronic Corp. Global Offering
+    url: https://www.hkexnews.hk/listedco/listconews/sehk/2025/1028/2025102800057.pdf#page=52
+  tw.2228#e21:
+    locator: PDF第82頁，展家事業主要客戶
+    published_date: '2016-03-31'
+    publisher: 劍麟股份有限公司
+    quote_check: found
+    title: 劍麟104年度股東會年報
+    url: https://www.irf.biz/download/104%E5%B9%B4%E5%8A%8D%E9%BA%9F%E8%82%A1%E6%9D%B1%E6%9C%83%E5%B9%B4%E5%A0%B1.pdf#page=82
+  tw.2228#e22:
+    locator: PDF第76頁，目前商品項目，百貨展示架、衣架、家用品的銷售對象
+    published_date: '2020-04-30'
+    publisher: 劍麟股份有限公司
+    quote_check: found
+    title: 劍麟108年度股東會年報
+    url: https://www.irf.biz/download/108%E5%B9%B4%E5%8A%8D%E9%BA%9F%E8%82%A1%E6%9D%B1%E6%9C%83%E5%B9%B4%E5%A0%B1.pdf#page=76
+  tw.2228#e23:
+    locator: PDF第88頁，主要原料供應狀況
     published_date: null
     publisher: 劍麟股份有限公司
     quote_check: found
-    title: 汽車零配件
-    url: https://www.irf.biz/1_autoparts.html
-  tw.2228#e5:
-    locator: 產品標題
-    published_date: null
-    publisher: 劍麟汽車零件事業部
-    quote_check: found
-    title: 轉向機構零配件
-    url: https://apd.irf.biz/product_3.html
-  tw.2228#e6:
-    locator: 台灣產品清單
+    title: 劍麟105年度股東會年報
+    url: https://www.irf.biz/download/R0604001321%E5%8A%8D%E9%BA%9F%E5%B9%B4%E5%A0%B1.pdf#page=88
+  tw.2228#e24:
+    locator: PDF第88頁，主要原料供應狀況
     published_date: null
     publisher: 劍麟股份有限公司
     quote_check: found
-    title: 展示架
-    url: https://www.irf.biz/1_displayhouseware.html
-  tw.2228#e7:
-    locator: 德國產品清單
+    title: 劍麟105年度股東會年報
+    url: https://www.irf.biz/download/R0604001321%E5%8A%8D%E9%BA%9F%E5%B9%B4%E5%A0%B1.pdf#page=88
+  tw.2228#e25:
+    locator: PDF第47頁，附表五，被投資公司
+    published_date: '2026-11-16'
+    publisher: 劍麟股份有限公司
+    quote_check: found
+    title: 劍麟115年第三季合併財務報告
+    url: https://www.irf.biz/download/115%E5%B9%B4%E5%8A%8D%E9%BA%9F%E8%82%A1%E4%BB%BD%E6%9C%89%E9%99%90%E5%85%AC%E5%8F%B8%E7%AC%AC%E4%B8%89%E5%AD%A3_%E5%90%88%E4%BD%B5.pdf#page=47
+  tw.2228#e26:
+    locator: PDF第12頁，列入合併財務報告之子公司
+    published_date: '2026-11-16'
+    publisher: 劍麟股份有限公司
+    quote_check: found
+    title: 劍麟115年第三季合併財務報告
+    url: https://www.irf.biz/download/115%E5%B9%B4%E5%8A%8D%E9%BA%9F%E8%82%A1%E4%BB%BD%E6%9C%89%E9%99%90%E5%85%AC%E5%8F%B8%E7%AC%AC%E4%B8%89%E5%AD%A3_%E5%90%88%E4%BD%B5.pdf#page=12
+  tw.2228#e27:
+    locator: PDF第47頁，附表五，被投資公司所在地、業務及持股
+    published_date: '2026-11-16'
+    publisher: 劍麟股份有限公司
+    quote_check: found
+    title: 劍麟115年第三季合併財務報告
+    url: https://www.irf.biz/download/115%E5%B9%B4%E5%8A%8D%E9%BA%9F%E8%82%A1%E4%BB%BD%E6%9C%89%E9%99%90%E5%85%AC%E5%8F%B8%E7%AC%AC%E4%B8%89%E5%AD%A3_%E5%90%88%E4%BD%B5.pdf#page=47
+  tw.2228#e28:
+    locator: 2019年沿革
     published_date: null
     publisher: 劍麟股份有限公司
     quote_check: found
-    title: 展示架
-    url: https://www.irf.biz/1_displayhouseware.html
-  tw.2228#e8:
-    locator: 印刷頁87，目前商品項目（O）
-    published_date: '2026-02-28'
+    title: 公司沿革
+    url: https://www.irf.biz/1_milestones.html
+  tw.2228#e29:
+    locator: PDF第12頁，列入合併財務報告之子公司，湖州劍力列
+    published_date: '2026-11-16'
     publisher: 劍麟股份有限公司
     quote_check: found
-    title: 114年度年報
-    url: https://www.irf.biz/download/%E5%8A%8D%E9%BA%9F114%E5%B9%B4%E8%82%A1%E6%9D%B1%E6%9C%83%E5%B9%B4%E5%A0%B1.pdf
-  tw.2228#e9:
-    locator: 第12頁，列入合併財務報告之子公司；投資公司名稱及子公司名稱欄
+    title: 劍麟115年第三季合併財務報告
+    url: https://www.irf.biz/download/115%E5%B9%B4%E5%8A%8D%E9%BA%9F%E8%82%A1%E4%BB%BD%E6%9C%89%E9%99%90%E5%85%AC%E5%8F%B8%E7%AC%AC%E4%B8%89%E5%AD%A3_%E5%90%88%E4%BD%B5.pdf#page=12
+  tw.2228#e30:
+    locator: PDF第12頁，列入合併財務報告之子公司，浙江劍麟列
+    published_date: '2026-11-16'
+    publisher: 劍麟股份有限公司
+    quote_check: found
+    title: 劍麟115年第三季合併財務報告
+    url: https://www.irf.biz/download/115%E5%B9%B4%E5%8A%8D%E9%BA%9F%E8%82%A1%E4%BB%BD%E6%9C%89%E9%99%90%E5%85%AC%E5%8F%B8%E7%AC%AC%E4%B8%89%E5%AD%A3_%E5%90%88%E4%BD%B5.pdf#page=12
+  tw.2228#e31:
+    locator: PDF第51頁，處分不動產附表及註2
     published_date: null
     publisher: 劍麟股份有限公司
     quote_check: found
-    title: 115年第二季合併財務報告
-    url: https://www.irf.biz/download/115%E5%B9%B4%E5%8A%8D%E9%BA%9F%E8%82%A1%E4%BB%BD%E6%9C%89%E9%99%90%E5%85%AC%E5%8F%B8%E7%AC%AC%E4%BA%8C%E5%AD%A3_%E5%90%88%E4%BD%B5.pdf
+    title: 劍麟113年第三季合併財務報告
+    url: https://www.irf.biz/download/113Q3%E5%8A%8D%E9%BA%9F%E5%90%88%E4%BD%B5%E8%B2%A1%E5%A0%B1.pdf#page=51
+  tw.2228#e32:
+    locator: 公開資訊觀測站重大訊息全文轉載，第2至4項及第24項
+    published_date: '2024-09-15'
+    publisher: MoneyDJ理財網
+    quote_check: found
+    title: 劍麟孫公司簽訂土地使用權及廠房徵收補償協議，預計處分利益約3045萬人民幣
+    url: https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=671de756-9b7f-4b60-982b-3e7b3957dbad
+  tw.2228#e33:
+    locator: 內文，南投新廠區取得方式
+    published_date: '2025-04-16'
+    publisher: 中央社
+    quote_check: found
+    title: 劍麟調高配息至9元創新高 攻AI伺服器液冷商機
+    url: https://www.cna.com.tw/news/afe/202504160254.aspx
+  tw.2228#e34:
+    locator: PDF第127頁，財務狀況變動說明
+    published_date: '2026-05-07'
+    publisher: 劍麟股份有限公司
+    quote_check: found
+    title: 劍麟114年度股東會年報
+    url: https://www.irf.biz/download/%E5%8A%8D%E9%BA%9F114%E5%B9%B4%E8%82%A1%E6%9D%B1%E6%9C%83%E5%B9%B4%E5%A0%B1.pdf#page=127
+  tw.2228#e35:
+    locator: 公開資訊觀測站重大訊息全文轉載，第1至3項
+    published_date: '2025-12-19'
+    publisher: MoneyDJ理財網
+    quote_check: found
+    title: 劍麟 代子公司Transtat Investment Ltd.公告董事會通過減資退回股本案
+    url: https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=49330245-dcdc-404b-95b8-d1b9474e7450
+  tw.2228#e36:
+    locator: PDF第59頁，附表五註3，Transtat減資
+    published_date: '2026-03-06'
+    publisher: 劍麟股份有限公司
+    quote_check: found
+    title: 劍麟114年度合併財務報告
+    url: https://www.irf.biz/download/114%E5%B9%B4%E5%8A%8D%E9%BA%9F%E8%82%A1%E4%BB%BD%E6%9C%89%E9%99%90%E5%85%AC%E5%8F%B8Q4_IFRSs%E5%90%88%E4%BD%B5%E8%B2%A1%E5%A0%B1.pdf#page=59
+  tw.2228#e37:
+    locator: PDF第48頁，附表六，浙江劍麟減資及退回款項
+    published_date: '2026-11-16'
+    publisher: 劍麟股份有限公司
+    quote_check: found
+    title: 劍麟115年第三季合併財務報告
+    url: https://www.irf.biz/download/115%E5%B9%B4%E5%8A%8D%E9%BA%9F%E8%82%A1%E4%BB%BD%E6%9C%89%E9%99%90%E5%85%AC%E5%8F%B8%E7%AC%AC%E4%B8%89%E5%AD%A3_%E5%90%88%E4%BD%B5.pdf#page=48

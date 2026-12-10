@@ -17,17 +17,46 @@ industry:
   l3: comp.connector
   l3_name: 連接器與線材
   l3_name_en: Connectors & Cables
-chain: chain.server
-chain_stage:
-  agreement: both
-  also: []
-  reason: 提供伺服器記憶體插槽與高速連接器，屬連接零組件。
-  stage: components
-  stage_name: 板卡、電源、散熱、機構件
-  tier: midstream
 primary_chain_position: upstream
-summary_short: 設計、製造及銷售記憶體插槽、高速連接器與微型沖壓件。
-summary_long: 優群主要從事電子零組件與連接器的設計、製造及銷售，產品包括DDR SO-DIMM與Long DIMM記憶體插槽、M.2、USB Type-C連接器及微型沖壓件。壓接式記憶體連接器涵蓋LPDDR5 CAMM2與LP5 SOCAMM2，後者應用於高效能運算及AI伺服器。公司另提供資料中心、伺服器與儲存裝置使用的高速、高密度連接方案。官網列示上海皇澤電子、昆山宏澤電子及遂寧良澤科技為子公司。
+summary_short: 設計製造筆電與伺服器連接器，主力產品為SO-DIMM與M.2，另銷售微型沖壓件。
+summary_long: 優群設計、製造及銷售高速連接器與微型沖壓件，2025年筆電應用占銷售額65.7%。以產品系列計，SO-DIMM記憶體插槽占37.0%，M.2連接器占28.2%，其後為Long-DIMM、USB Type-C與Metal Bar。Long-DIMM涵蓋桌機用U-DIMM與伺服器用R-DIMM，具名客戶包括美超微、Meta與Google。LPDDR5 CAMM2已對筆電客戶量產出貨，微型沖壓件曾導入蘋果iPhone 15系列。越南興安全資子公司的廠房於2025年第四季投產，量產DDR5 SO-DIMM與M.2連接器。
+segments:
+- evidence_ids:
+  - e02
+  id: so_dimm
+  name: SO-DIMM記憶體插槽
+  period: '2025'
+  revenue_share_pct: 37.0
+- evidence_ids:
+  - e02
+  id: m2
+  name: M.2連接器
+  period: '2025'
+  revenue_share_pct: 28.2
+- evidence_ids:
+  - e02
+  id: long_dimm
+  name: Long-DIMM記憶體插槽
+  period: '2025'
+  revenue_share_pct: 11.4
+- evidence_ids:
+  - e02
+  id: type_c
+  name: USB Type-C連接器
+  period: '2025'
+  revenue_share_pct: 10.4
+- evidence_ids:
+  - e02
+  id: metal_bar
+  name: Metal Bar微型沖壓件
+  period: '2025'
+  revenue_share_pct: 8.7
+- evidence_ids:
+  - e02
+  id: other
+  name: 其他產品
+  period: '2025'
+  revenue_share_pct: 4.4
 main_theme: theme.ai_server
 themes:
 - also: []
@@ -35,128 +64,654 @@ themes:
   theme: theme.ai_server
   tier: midstream
 - also: []
+  stage: components
+  theme: theme.5g
+  tier: upstream
+- also: []
+  stage: components
+  theme: theme.apple
+  tier: upstream
+- also: []
   stage: it
   theme: theme.data_center
   tier: midstream
+- also: []
+  stage: components
+  theme: theme.nvidia
+  tier: midstream
 relations:
-  subsidiaries:
-  - as_of: '2026-10-18'
+  competitors:
+  - as_of: 2020-01
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 官網明列之子公司
+    detail: 伺服器用表面黏著型Long-DIMM插槽
     details:
-    - 官網明列之子公司
-    edge: ec430db984b44
-    evidence_level: primary
-    id: org.上海皇澤電子有限公司
-    name: 上海皇澤電子有限公司
+    - 伺服器用表面黏著型Long-DIMM插槽
+    edge: eb4e178d7b5c1
+    evidence_level: media
+    id: tw.3533
+    name: 嘉澤
     ranking_basis: unranked
     share_basis: null
     share_pct: null
     weight: 1
-  - as_of: '2026-10-18'
+  customers:
+  - as_of: 2026-11
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 官網明列之子公司
+    detail: 雲端伺服器用R-DIMM插槽
     details:
-    - 官網明列之子公司
-    edge: e498ccaea7031
+    - 雲端伺服器用R-DIMM插槽
+    edge: e835236549594
+    evidence_level: media
+    id: org.google
+    name: Google LLC
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2025-08
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 桌機用DDR5 Long-DIMM連接器
+    details:
+    - 桌機用DDR5 Long-DIMM連接器
+    edge: e6d34d25dea5b
+    evidence_level: media
+    id: tw.2357
+    name: 華碩
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2025-08
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 桌機用DDR5 Long-DIMM連接器
+    details:
+    - 桌機用DDR5 Long-DIMM連接器
+    edge: e27e9b892ee8e
+    evidence_level: media
+    id: tw.2376
+    name: 技嘉
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2019-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 桌機用表面黏著型Long-DIMM連接器
+    details:
+    - 桌機用表面黏著型Long-DIMM連接器
+    edge: ec4eb08241816
     evidence_level: primary
-    id: org.昆山宏澤電子有限公司
+    id: tw.3231
+    name: 緯創
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2025-08
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 桌機用DDR5 Long-DIMM連接器
+    details:
+    - 桌機用DDR5 Long-DIMM連接器
+    edge: e929e372f9bdd
+    evidence_level: media
+    id: tw.3515
+    name: 華擎
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2023-06
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: iPhone 15系列微型沖壓件
+    details:
+    - iPhone 15系列微型沖壓件
+    edge: ef0592c377eab
+    evidence_level: media
+    id: us.AAPL
+    name: Apple
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2025-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 連接器供應與策略供應商評鑑
+    details:
+    - 連接器供應與策略供應商評鑑
+    edge: ee6b00e7674aa
+    evidence_level: primary
+    id: us.HPQ
+    name: HP
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2026-11
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 雲端伺服器用Long-DIMM連接器
+    details:
+    - 雲端伺服器用Long-DIMM連接器
+    edge: e15655fb35dc2
+    evidence_level: media
+    id: us.META
+    name: Meta
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2025-08
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: AI伺服器用DDR5 Long-DIMM插槽
+    details:
+    - AI伺服器用DDR5 Long-DIMM插槽
+    edge: e5db9694eae4b
+    evidence_level: media
+    id: us.SMCI
+    name: Supermicro
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  partners:
+  - as_of: 2026-11
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: DDR5與LPDDR5 CAMM2共同開發
+    details:
+    - DDR5與LPDDR5 CAMM2共同開發
+    edge: ecb67be8bf90d
+    evidence_level: primary
+    id: us.INTC
+    name: Intel
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2026-03
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: AI伺服器用SOCAMM與LP-CAMM共同開發
+    details:
+    - AI伺服器用SOCAMM與LP-CAMM共同開發
+    edge: ee81f84571f6f
+    evidence_level: media
+    id: us.NVDA
+    name: NVIDIA
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  subsidiaries:
+  - as_of: '2026-04-22'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 荷蘭全資子公司及註銷案
+    details:
+    - 荷蘭全資子公司及註銷案
+    edge: e146393486eba
+    evidence_level: primary
+    id: org.argosy-international-bv
+    name: Argosy International B.V.
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2026-04
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 美國全資子公司
+    details:
+    - 美國全資子公司
+    edge: e886990b9cc78
+    evidence_level: primary
+    id: org.argosy-technology-usa
+    name: Argosy Technology Inc.
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2026-04
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 越南興安全資製造子公司
+    details:
+    - 越南興安全資製造子公司
+    edge: eff2adb1c5e5d
+    evidence_level: primary
+    id: org.argosy-technology-vietnam
+    name: Argosy Technology (Vietnam) Co., Ltd.
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2026-04
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 連接器與連接線銷售子公司
+    details:
+    - 連接器與連接線銷售子公司
+    edge: e76df69ebc978
+    evidence_level: primary
+    id: org.global-saber-electronics
+    name: Global Saber Electronics Co., Ltd.
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2026-04
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 江蘇昆山連接器製造
+    details:
+    - 江蘇昆山連接器製造
+    edge: e302885002535
+    evidence_level: primary
+    id: org.kunshan-linktek
     name: 昆山宏澤電子有限公司
     ranking_basis: unranked
     share_basis: null
     share_pct: null
     weight: 1
-  - as_of: '2026-10-18'
+  - as_of: '2026-04-13'
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 官網明列之子公司
+    detail: 投資昆山宏澤與遂寧良澤的控股公司
     details:
-    - 官網明列之子公司
-    edge: ef02d5c6cb12c
+    - 投資昆山宏澤與遂寧良澤的控股公司
+    edge: e71572b9b8b10
     evidence_level: primary
-    id: org.遂寧良澤科技有限公司
+    id: org.rotec-limited
+    name: Rotec Limited
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2026-04
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 上海電子材料買賣子公司
+    details:
+    - 上海電子材料買賣子公司
+    edge: e0fb09fe3e04e
+    evidence_level: primary
+    id: org.shanghai-global-saber
+    name: 上海皇澤電子有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2026-04
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 四川遂寧連接器製造及電鍍
+    details:
+    - 四川遂寧連接器製造及電鍍
+    edge: e3984470e8f1b
+    evidence_level: primary
+    id: org.suining-linktek
     name: 遂寧良澤科技有限公司
     ranking_basis: unranked
     share_basis: null
     share_pct: null
     weight: 1
+  transactions:
+  - amount: 美金300萬元
+    as_of: '2025-07-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 越南子公司現金增資
+    details:
+    - 越南子公司現金增資
+    edge: ef0125e96a897
+    event_date: '2025-07-30'
+    events:
+    - amount: 美金300萬元
+      detail: 越南子公司現金增資
+      event_date: '2025-07-30'
+    evidence_level: primary
+    id: org.argosy-technology-vietnam
+    name: Argosy Technology (Vietnam) Co., Ltd.
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: 越南盾113,860,000,000 整
+    as_of: '2024-11-11'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 越南子公司興安廠土建工程發包
+    details:
+    - 越南子公司興安廠土建工程發包
+    edge: ea724cd12a26b
+    event_date: '2024-11-11'
+    events:
+    - amount: 越南盾113,860,000,000 整
+      detail: 越南子公司興安廠土建工程發包
+      event_date: '2024-11-11'
+    evidence_level: primary
+    id: org.visicons
+    name: VISICONS建築與投資股份有限公司
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: 新台幣50,000,000元整
+    as_of: '2026-11-04'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 取得益創四創投股份
+    details:
+    - 取得益創四創投股份
+    edge: ef1b7396e2333
+    event_date: '2026-11-04'
+    events:
+    - amount: 新台幣50,000,000元整
+      detail: 取得益創四創投股份
+      event_date: '2026-11-04'
+    evidence_level: primary
+    id: org.yichuang-four-venture-capital
+    name: 益創四創業投資股份有限公司
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+unresolved_mentions:
+- 2025年年報主要供應商A公司與B公司
+- 2025年年報揭露的主要銷貨客戶D公司、H公司與U公司
+- 2024年首季接受LPDDR5 CAMM2量產出貨的未具名筆電客戶
+- 優群荷蘭子公司Almere不動產案的未具名買方
+- 2025年法說所述微型沖壓件的未具名美系筆電客戶
 website: argosytw.com
 tax_id: '22575850'
 incorporated: '1987-08-05'
 listed: '2004-04-30'
-as_of: '2026-10-18'
+as_of: '2026-11-27'
 confidence: ai_cross_checked
 has_research: true
 evidence:
-  tw.3217#e1:
-    locator: 企業簡介
+  tw.3217#e01:
+    locator: PDF第66頁，主要產（商）品之營業比重
+    published_date: '2026-04-20'
+    publisher: 優群科技股份有限公司
+    quote_check: unreachable
+    title: 優群科技股份有限公司一一四年度年報
+    url: https://doc.twse.com.tw/pdf/2025_3217_20260611F04_20261127_014636.pdf
+  tw.3217#e02:
+    locator: PDF第25頁，產品系列銷售分析，2025 Result圖表
+    published_date: '2026-11-18'
+    publisher: 優群科技股份有限公司
+    quote_check: found
+    title: 優群科技2026年11月18日法人說明會簡報
+    url: https://mopsov.twse.com.tw/nas/STR/321720261118M001.pdf
+  tw.3217#e03:
+    locator: PDF第25頁，產業別銷售分析，2025 Result圖表
+    published_date: '2026-11-18'
+    publisher: 優群科技股份有限公司
+    quote_check: found
+    title: 優群科技2026年11月18日法人說明會簡報
+    url: https://mopsov.twse.com.tw/nas/STR/321720261118M001.pdf
+  tw.3217#e04:
+    locator: 產品介紹
     published_date: null
     publisher: 優群科技股份有限公司
     quote_check: found
-    title: 優群簡介
-    url: https://argosytw.com/tw/about-us/argosy-profile/
+    title: 產品介紹｜優群科技｜DDR5連接器製造廠
+    url: https://argosytw.com/tw/products/
+  tw.3217#e05:
+    locator: PDF第15頁，M.2 Gen 4/5 & M.2-1A 系列
+    published_date: '2026-11-18'
+    publisher: 優群科技股份有限公司
+    quote_check: found
+    title: 優群科技2026年11月18日法人說明會簡報
+    url: https://mopsov.twse.com.tw/nas/STR/321720261118M001.pdf
+  tw.3217#e06:
+    locator: Long-DIMM產品段
+    published_date: '2025-08-11'
+    publisher: 經濟日報
+    quote_check: unreachable
+    title: 優群法說會／下半年業績兩位數成長 AI 新增美系 CSP 客戶
+    url: https://money.udn.com/money/amp/story/5612/8931868
+  tw.3217#e07:
+    locator: 新聞標題
+    published_date: '2026-04-28'
+    publisher: 優群科技股份有限公司
+    quote_check: found
+    title: Type-C 連接技術再進化： Thunderbolt 5、USB4 Gen 3 TID 與 7A 高電流驗證成果
+    url: https://argosytw.com/tw/news/typec-thunderbot5-usb4-tid-7amp-power-solution/
+  tw.3217#e08:
+    locator: 微型沖壓件段
+    published_date: '2023-11-08'
+    publisher: 自由財經
+    quote_check: found
+    title: 優群Q4估衰退1成 明年目標雙位數成長
+    url: https://ec.ltn.com.tw/article/breakingnews/4484055
+  tw.3217#e09:
+    locator: CAMM2開發與量產準備
+    published_date: '2024-04-10'
+    publisher: 優群科技股份有限公司
+    quote_check: found
+    title: LPDDR5 CAMM2 連接器介紹
+    url: https://argosytw.com/tw/news/lpddr5_camm2_intro/
   tw.3217#e10:
-    locator: 經營團隊，總經理劉興義介紹
+    locator: 總經理說明LPDDR5 CAMM2出貨
+    published_date: '2024-03-22'
+    publisher: 自由財經
+    quote_check: found
+    title: 優群微型沖壓件擴大利基 獲美系客戶新手機全面導入
+    url: https://ec.ltn.com.tw/article/breakingnews/4616472
+  tw.3217#e11:
+    locator: 展出產品與應用
+    published_date: '2025-09-24'
+    publisher: 優群科技股份有限公司
+    quote_check: found
+    title: 感謝您蒞臨2025年開放數據中心大會(ODCC)優群科技展位
+    url: https://argosytw.com/tw/news/thanks-for-visiting-argosy-odcc-2025/
+  tw.3217#e12:
+    locator: Long DIMM表面黏著製程採用段
+    published_date: '2020-01-10'
+    publisher: MoneyDJ理財網
+    quote_check: found
+    title: 大啖伺服器商機，優群今年Long DIMM可望突起
+    url: https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=%7B286b016b-0cd0-42fd-ba9a-c55377bbc322%7D
+  tw.3217#e13:
+    locator: 2017年與2025年里程碑
     published_date: null
     publisher: 優群科技股份有限公司
     quote_check: found
-    title: 優群簡介
-    url: https://argosytw.com/tw/about-us/argosy-profile/
-  tw.3217#e2:
-    locator: 產品清單
+    title: 里程碑
+    url: https://argosytw.com/tw/about-us/milestones/
+  tw.3217#e14:
+    locator: 首段
+    published_date: '2023-06-06'
+    publisher: 中央社
+    quote_check: found
+    title: 成為美超微AI伺服器供應鏈 優群：下半年展望樂觀
+    url: https://www.cna.com.tw/news/afe/202306060135.aspx
+  tw.3217#e15:
+    locator: Long-DIMM具名客戶段
+    published_date: '2025-08-11'
+    publisher: 經濟日報
+    quote_check: unreachable
+    title: 優群法說會／下半年業績兩位數成長 AI 新增美系 CSP 客戶
+    url: https://money.udn.com/money/amp/story/5612/8931868
+  tw.3217#e16:
+    locator: 首段
+    published_date: '2026-11-18'
+    publisher: 經濟日報
+    quote_check: found
+    title: 優群法說會／CSP 伺服器帶動 拚明年兩位數成長
+    url: https://money.udn.com/money/amp/story/5612/9887131
+  tw.3217#e17:
+    locator: 雲端服務供應商客戶段
+    published_date: '2026-04-22'
+    publisher: 經濟日報
+    quote_check: found
+    title: 優群搭上記憶體熱潮
+    url: https://udn.com/news/story/7253/9458273
+  tw.3217#e18:
+    locator: PDF第8頁，客戶認同與推薦，2018至2025年欄
+    published_date: '2026-11-18'
+    publisher: 優群科技股份有限公司
+    quote_check: found
+    title: 優群科技2026年11月18日法人說明會簡報
+    url: https://mopsov.twse.com.tw/nas/STR/321720261118M001.pdf
+  tw.3217#e19:
+    locator: 首段及法說Metal BAR說明
+    published_date: '2023-06-19'
+    publisher: 自由財經
+    quote_check: found
+    title: 優群微型沖壓件導入iPhone 15 下半年出貨Meta
+    url: https://ec.ltn.com.tw/article/breakingnews/4338701
+  tw.3217#e20:
+    locator: 首段，DDR5 Long DIMM
+    published_date: '2023-06-19'
+    publisher: 自由財經
+    quote_check: found
+    title: 優群微型沖壓件導入iPhone 15 下半年出貨Meta
+    url: https://ec.ltn.com.tw/article/breakingnews/4338701
+  tw.3217#e21:
+    locator: PDF第13頁，DDR4/5 SO-DIMM系列
+    published_date: '2026-11-18'
+    publisher: 優群科技股份有限公司
+    quote_check: found
+    title: 優群科技2026年11月18日法人說明會簡報
+    url: https://mopsov.twse.com.tw/nas/STR/321720261118M001.pdf
+  tw.3217#e22:
+    locator: 總經理說明新產品開發
+    published_date: '2026-03-11'
+    publisher: 經濟日報
+    quote_check: found
+    title: 優群法說會／今年兩位數成長再創新高 DDR5 DIMM 等兩大部門業績爆發
+    url: https://money.udn.com/money/amp/story/5612/9373837
+  tw.3217#e23:
+    locator: 優群、嘉澤產品認證及伺服器代工廠認證段
+    published_date: '2020-01-16'
+    publisher: MoneyDJ理財網
+    quote_check: found
+    title: 《DJ在線》伺服器回春，連接元件廠擁技術者出線
+    url: https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=8c25ab63-71a0-4984-bf64-5e5f9d04ad37
+  tw.3217#e24:
+    locator: 市場應用，電信
     published_date: null
     publisher: 優群科技股份有限公司
     quote_check: found
-    title: DDR SODIMM產品目錄
-    url: https://argosytw.com/tw/product-category/ddr-sodimm/
-  tw.3217#e3:
-    locator: DDR5 LONG DIMM產品清單
+    title: Telecom
+    url: https://argosytw.com/tw/market-application/telecom/
+  tw.3217#e25:
+    locator: PDF第60頁，轉投資事業綜合持股表及註2
+    published_date: '2026-04-20'
+    publisher: 優群科技股份有限公司
+    quote_check: unreachable
+    title: 優群科技股份有限公司一一四年度年報
+    url: https://doc.twse.com.tw/pdf/2025_3217_20260611F04_20261127_014636.pdf
+  tw.3217#e26:
+    locator: 說明第1、3、5、6、17項
+    published_date: '2025-07-30'
+    publisher: 優群科技股份有限公司，MoneyDJ轉載公開資訊觀測站重大訊息
+    quote_check: found
+    title: 優群 公告本公司董事會決議現金增資越南子公司
+    url: https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=3aa034e7-b655-4cfc-9099-a00a7870f33f
+  tw.3217#e27:
+    locator: PDF第10頁，越南興安廠一期規劃
+    published_date: '2026-11-18'
+    publisher: 優群科技股份有限公司
+    quote_check: found
+    title: 優群科技2026年11月18日法人說明會簡報
+    url: https://mopsov.twse.com.tw/nas/STR/321720261118M001.pdf
+  tw.3217#e28:
+    locator: PDF第60、89頁，昆山宏澤持股與營運
+    published_date: '2026-04-20'
+    publisher: 優群科技股份有限公司
+    quote_check: unreachable
+    title: 優群科技股份有限公司一一四年度年報
+    url: https://doc.twse.com.tw/pdf/2025_3217_20260611F04_20261127_014636.pdf
+  tw.3217#e29:
+    locator: 優群遂寧廠
     published_date: null
     publisher: 優群科技股份有限公司
     quote_check: found
-    title: DDR DIMM產品目錄
-    url: https://argosytw.com/tw/product-category/ddr-dimm/
-  tw.3217#e4:
-    locator: 產品清單
-    published_date: null
+    title: 全球據點
+    url: https://argosytw.com/tw/about-us/global-locations/
+  tw.3217#e30:
+    locator: PDF第60、89頁，轉投資綜合持股表及轉投資事業經營績效
+    published_date: '2026-04-20'
     publisher: 優群科技股份有限公司
-    quote_check: found
-    title: M.2 / NGFF產品目錄
-    url: https://argosytw.com/tw/product-category/m2-gen5-connectors/
-  tw.3217#e5:
-    locator: Thunderbolt 4與USB4產品清單
-    published_date: null
+    quote_check: unreachable
+    title: 優群科技股份有限公司一一四年度年報
+    url: https://doc.twse.com.tw/pdf/2025_3217_20260611F04_20261127_014636.pdf
+  tw.3217#e31:
+    locator: PDF第89頁，轉投資事業經營績效
+    published_date: '2026-04-20'
     publisher: 優群科技股份有限公司
+    quote_check: unreachable
+    title: 優群科技股份有限公司一一四年度年報
+    url: https://doc.twse.com.tw/pdf/2025_3217_20260611F04_20261127_014636.pdf
+  tw.3217#e32:
+    locator: 發生緣由第九項
+    published_date: '2026-04-22'
+    publisher: 優群科技股份有限公司，鉅亨網轉載公開資訊觀測站重大訊息
     quote_check: found
-    title: TYPE-C產品目錄
-    url: https://argosytw.com/tw/product-category/type-c/
-  tw.3217#e6:
-    locator: PDF第6頁，1-2 公司產品
-    published_date: null
-    publisher: 優群科技股份有限公司
+    title: 優群:公告本公司董事會重要決議
+    url: https://news.cnyes.com/news/id/6429216
+  tw.3217#e33:
+    locator: 公告主旨及說明第1至4項
+    published_date: '2024-11-12'
+    publisher: 優群科技股份有限公司，MoneyDJ轉載公開資訊觀測站重大訊息
     quote_check: found
-    title: 2025年度永續報告書
-    url: https://argosytw.com/wp-content/uploads/2025/06/%E5%84%AA%E7%BE%A4%E7%A7%91%E6%8A%80_2025%E5%B9%B4%E5%BA%A6%E6%B0%B8%E7%BA%8C%E5%A0%B1%E5%91%8A%E6%9B%B8.pdf
-  tw.3217#e7:
-    locator: PDF第14頁，Compression Attached Connectors
-    published_date: '2026-08-12'
-    publisher: 優群科技股份有限公司
+    title: 優群：ARGOSY Technology(VIETNAM)廠房興建工程發包案，契約總額1138.6億越南盾
+    url: https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=c15ae20c-d1bc-4ec4-b943-2437590c7847
+  tw.3217#e34:
+    locator: 公告主旨及說明第1至2項
+    published_date: '2024-11-12'
+    publisher: 優群科技股份有限公司，MoneyDJ轉載公開資訊觀測站重大訊息
     quote_check: found
-    title: 優群科技2026年8月12日法人說明會簡報
-    url: https://mopsov.twse.com.tw/nas/STR/321720260811M001.pdf
-  tw.3217#e8:
-    locator: Cloud Computing說明
-    published_date: null
-    publisher: 優群科技股份有限公司
+    title: 優群：ARGOSY Technology(VIETNAM)廠房興建工程發包案，契約總額1138.6億越南盾
+    url: https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=c15ae20c-d1bc-4ec4-b943-2437590c7847
+  tw.3217#e35:
+    locator: 標題
+    published_date: '2025-07-31'
+    publisher: MoneyDJ理財網
     quote_check: found
-    title: Cloud Computing市場應用
-    url: https://argosytw.com/tw/market-application/cloud-computing/
-  tw.3217#e9:
-    locator: PDF第18頁，微型沖壓件系列
-    published_date: '2026-08-12'
-    publisher: 優群科技股份有限公司
+    title: 優群董事會決議現增越南子公司300萬美元，用於購置設備及充實營運資金
+    url: https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=d5f244ff-7f0b-4715-a3b9-0c3e338bf029
+  tw.3217#e36:
+    locator: 公告主旨及說明第1至2項
+    published_date: '2025-08-05'
+    publisher: 優群科技股份有限公司，MoneyDJ轉載公開資訊觀測站重大訊息
     quote_check: found
-    title: 優群科技2026年8月12日法人說明會簡報
-    url: https://mopsov.twse.com.tw/nas/STR/321720260811M001.pdf
+    title: 優群 代荷蘭子公司公告擬出售當地不動產事宜
+    url: https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=ba969562-eeb9-4883-bd03-5b842f355907
+  tw.3217#e37:
+    locator: 說明第5至6項
+    published_date: '2025-08-05'
+    publisher: 優群科技股份有限公司，MoneyDJ轉載公開資訊觀測站重大訊息
+    quote_check: found
+    title: 優群 代荷蘭子公司公告擬出售當地不動產事宜
+    url: https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=ba969562-eeb9-4883-bd03-5b842f355907
+  tw.3217#e38:
+    locator: 說明第1至3項
+    published_date: '2026-11-04'
+    publisher: 優群科技股份有限公司，公開資訊觀測站
+    quote_check: found
+    title: 公告本公司取得創投基金
+    url: https://mopsov.twse.com.tw/mops/web/ajax_t05st01?TYPEK=otc&co_id=3217&firstin=1&inpuType=co_id&off=1&queryName=co_id&seq_no=5&spoke_date=20261104&spoke_time=202303&step=2
+  tw.3217#e39:
+    locator: 說明第5項
+    published_date: '2026-11-04'
+    publisher: 優群科技股份有限公司，公開資訊觀測站
+    quote_check: found
+    title: 公告本公司取得創投基金
+    url: https://mopsov.twse.com.tw/mops/web/ajax_t05st01?TYPEK=otc&co_id=3217&firstin=1&inpuType=co_id&off=1&queryName=co_id&seq_no=5&spoke_date=20261104&spoke_time=202303&step=2

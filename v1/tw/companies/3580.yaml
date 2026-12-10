@@ -26,27 +26,21 @@ chain_stage:
   stage_name: 設備與廠務
   tier: upstream
 primary_chain_position: upstream
-summary_short: 以真空濺鍍與電漿蝕刻設備銷售為主，另提供鍍膜代工服務。
-summary_long: 友威科技以真空濺鍍與電漿蝕刻設備銷售為主要業務，另提供鍍膜代工服務。2025年度設備占營收74.67%，代工及其他占25.33%。設備產品包括先進封裝鈦銅種子層濺鍍系統及乾式電漿蝕刻設備，可用於UBM、RDL與ABF材料處理，並提供CoWoS先進製程所需設備及FOPLP製程設備。2026年報導明確指出公司供應群創面板級封裝設備；台積電列於公司歷史客戶里程碑，日月光投控則於2022年報導列為半導體封測終端客戶，後兩項關係保留歷史時點與揭露範圍。
+summary_short: 以真空濺鍍與乾式電漿蝕刻設備為主要收入，另提供真空鍍膜代工。
+summary_long: 友威科技製造與銷售真空濺鍍及乾式電漿蝕刻設備，另提供真空鍍膜代工。2025年設備占營收74.67%，代工及其他占25.33%，同年前三季半導體設備占營收65%。設備應用涵蓋CoWoS載板端、高階ABF載板與扇出型面板級封裝，產品包括鈦銅種子層濺鍍機及電漿除膠渣設備。群創採用友威科的蝕刻與濺鍍設備處理重佈線層。台中大雅新總部於2026年第三季啟用。馬來西亞全資子公司於2024年設立，從事真空濺鍍設備售後服務及設備零組件買賣。
 segments:
 - evidence_ids:
-  - e1
-  id: seg_equipment
+  - e01
+  id: equipment
   name: 設備
   period: '2025'
   revenue_share_pct: 74.67
 - evidence_ids:
-  - e2
-  id: seg_coating_other
+  - e01
+  id: coating_other
   name: 代工及其他
   period: '2025'
   revenue_share_pct: 25.33
-- evidence_ids:
-  - e3
-  id: seg_semiconductor_2024
-  name: 半導體設備（歷史應用別，與設備部門重疊）
-  period: '2024'
-  revenue_share_pct: 70
 main_theme: theme.cowos
 themes:
 - also: []
@@ -58,15 +52,44 @@ themes:
   theme: theme.abf
   tier: upstream
 relations:
-  customers:
-  - as_of: '2022-11-23'
+  competitors:
+  - as_of: '2025-10-13'
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 歷史客戶紀錄；未據此認定當期CoWoS直接採購
+    detail: 乾式電漿蝕刻設備
     details:
-    - 歷史客戶紀錄；未據此認定當期CoWoS直接採購
+    - 乾式電漿蝕刻設備
+    edge: e91295c13c3e7
+    evidence_level: primary
+    id: tw.7730
+    name: 暉盛-創
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  customers:
+  - as_of: '2018-11-19'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: NPL薄膜銅濺鍍歷史客戶
+    details:
+    - NPL薄膜銅濺鍍歷史客戶
+    edge: ec8221dd087a0
+    evidence_level: primary
+    id: org.ase-semiconductor
+    name: 日月光半導體製造(股)公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2026-05
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 半導體設備客戶與CoWoS供應鏈
+    details:
+    - 半導體設備客戶與CoWoS供應鏈
     edge: e72d4e7972569
-    evidence_level: other
+    evidence_level: primary
     id: tw.2330
     name: 台積電
     ranking_basis: unranked
@@ -76,125 +99,429 @@ relations:
   - as_of: '2026-05-18'
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: FOPLP濺鍍及電漿蝕刻設備
+    detail: FOPLP重佈線層製程設備
     details:
-    - FOPLP濺鍍及電漿蝕刻設備
+    - FOPLP重佈線層製程設備
     edge: e3c84182abcfc
-    evidence_level: other
+    evidence_level: media
     id: tw.3481
     name: 群創
     ranking_basis: unranked
     share_basis: null
     share_pct: null
     weight: 1
-  - as_of: '2022-12-21'
+  subsidiaries:
+  - as_of: 2026-03
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 半導體封測終端客戶（集團層級）
+    detail: 重慶間接全資鍍膜代工子公司
     details:
-    - 半導體封測終端客戶（集團層級）
-    edge: e480cbb8b7d19
-    evidence_level: other
-    id: tw.3711
-    name: 日月光投控
+    - 重慶間接全資鍍膜代工子公司
+    edge: e87b921fdbbc4
+    evidence_level: primary
+    id: org.chongqing-guangwei
+    name: 重慶光威科技有限公司
     ranking_basis: unranked
     share_basis: null
     share_pct: null
     weight: 1
+  - as_of: 2026-03
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 昆山間接全資子公司解散清算
+    details:
+    - 昆山間接全資子公司解散清算
+    edge: ed26151ed6932
+    evidence_level: primary
+    id: org.dewei-electronics-kunshan
+    name: 德威電子（昆山）有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2025-07-01'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 原全資子公司解散清算
+    details:
+    - 原全資子公司解散清算
+    edge: e941a1f2a1efa
+    evidence_level: primary
+    id: org.dexson-limited
+    name: Dexson Limited
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2026-03
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 全資投資控股子公司
+    details:
+    - 全資投資控股子公司
+    edge: ea484340c9f96
+    evidence_level: primary
+    id: org.elite-power-investments
+    name: Elite Power Investments Ltd.
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2026-03
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 深圳間接全資子公司
+    details:
+    - 深圳間接全資子公司
+    edge: ebb5ab271c39f
+    evidence_level: primary
+    id: org.uvat-shenzhen
+    name: 友威科技（深圳）有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2026-03
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 馬來西亞全資設備售服子公司
+    details:
+    - 馬來西亞全資設備售服子公司
+    edge: e93e9467bf329
+    evidence_level: primary
+    id: org.uvat-technology-malaysia
+    name: Uvat Technology Malaysia Sdn. Bhd.
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  transactions:
+  - amount: null
+    as_of: 2026-09
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 台中大雅自地委建廠辦土建工程
+    details:
+    - 台中大雅自地委建廠辦土建工程
+    edge: e36df9a8267d2
+    event_date: '2024-08-08'
+    events:
+    - amount: null
+      detail: 台中大雅自地委建廠辦土建工程
+      event_date: '2024-08-08'
+    evidence_level: primary
+    id: org.damao-construction
+    name: 達茂營造股份有限公司
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: null
+    as_of: '2024-08-08'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 台中大雅自地委建廠辦機電工程
+    details:
+    - 台中大雅自地委建廠辦機電工程
+    edge: e59d7128845d7
+    event_date: '2024-08-08'
+    events:
+    - amount: null
+      detail: 台中大雅自地委建廠辦機電工程
+      event_date: '2024-08-08'
+    evidence_level: primary
+    id: org.mingjiang-engineering
+    name: 明將工程有限公司
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: 新台幣30,000仟元
+    as_of: 2025-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 創投公司策略性股權投資
+    details:
+    - 創投公司策略性股權投資
+    edge: e2d76c5b4d43d
+    event_date: '2025-11-13'
+    events:
+    - amount: 新台幣30,000仟元
+      detail: 創投公司策略性股權投資
+      event_date: '2025-11-13'
+    evidence_level: primary
+    id: org.phoenix-vii-venture-capital
+    name: 鳳凰柒創新創業投資股份有限公司
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: 新台幣14,000仟元
+    as_of: 2025-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 半導體供應鏈聯盟策略入股
+    details:
+    - 半導體供應鏈聯盟策略入股
+    edge: ee686422f33b0
+    event_date: '2025-03-04'
+    events:
+    - amount: 新台幣14,000仟元
+      detail: 半導體供應鏈聯盟策略入股
+      event_date: '2025-03-04'
+    evidence_level: primary
+    id: org.tss-ii
+    name: 德鑫貳半導體控股股份有限公司
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
 unresolved_mentions:
-- 年報以A、B、C代號揭露的設備客戶，未揭露名稱，不對應任何具名公司。
-- 年報以D、E代號揭露的自動化模組及靶材供應商，未揭露名稱。
-- 台系封測廠與國際車用IDM的FOPLP客戶，相關報導未具名。
-- 日月光投控集團內實際採購設備的子公司，所引用報導未指出。
+- 2025年年報以A、B、C代稱的設備客戶
+- 2025年年報以E代稱的進貨廠商
+- 2026年9月法說會提及已交付FOPLP設備的未具名日本廠商
+- 2025年12月法說後報導所稱已量產交貨的未具名CoWoS載板端客戶
+- 官網里程碑所稱採用FOPLP與晶片內埋設備的中國H集團
 website: www.uvat.com
 tax_id: '80072814'
 incorporated: '2002-11-04'
 listed: '2010-07-09'
-as_of: '2026-10-13'
+as_of: '2026-12-03'
 confidence: ai_cross_checked
 has_research: true
 evidence:
-  tw.3580#e1:
-    locator: 印刷頁73／PDF第76頁，主要商品及營業比重；欄序為113年度、114年度
+  tw.3580#e01:
+    locator: 第72頁，主要商品及營業比重
     published_date: '2026-05-12'
     publisher: 友威科技股份有限公司
     quote_check: found
-    title: 友威科技股份有限公司114年度年報
-    url: https://www.uvat.com/assets/file/Stockhloder/115/11503.pdf
+    title: 友威科技一一四年度年報
+    url: https://www.uvat.com/assets/file/Stockhloder/115/11503.pdf#page=76
+  tw.3580#e02:
+    locator: 第20頁，2022至2025年第三季產品占比趨勢
+    published_date: '2025-12-24'
+    publisher: 友威科技股份有限公司
+    quote_check: found
+    title: 友威科技營運簡報
+    url: https://www.uvat.com/assets/file/StockService/20251224.pdf#page=20
+  tw.3580#e03:
+    locator: 鈦銅種子層鍍膜
+    published_date: null
+    publisher: 友威科技股份有限公司
+    quote_check: found
+    title: 半導體產業應用
+    url: https://www.uvat.com/EquimentSemi.html
+  tw.3580#e04:
+    locator: 鈦銅種子層鍍膜，先進封裝製程
+    published_date: null
+    publisher: 友威科技股份有限公司
+    quote_check: found
+    title: 半導體產業應用
+    url: https://www.uvat.com/EquimentSemi.html
+  tw.3580#e05:
+    locator: 立式電漿蝕刻設備
+    published_date: null
+    publisher: 友威科技股份有限公司
+    quote_check: found
+    title: 友威科技股份有限公司官網
+    url: https://www.uvat.com/
+  tw.3580#e06:
+    locator: 水平式電漿蝕刻設備，設備特色
+    published_date: null
+    publisher: 友威科技股份有限公司
+    quote_check: found
+    title: 半導體產業應用
+    url: https://www.uvat.com/EquimentSemi.html
+  tw.3580#e07:
+    locator: 第10頁，公司沿革
+    published_date: '2026-05-13'
+    publisher: 友威科技股份有限公司
+    quote_check: found
+    title: 友威科技及子公司115年第一季合併財務報告
+    url: https://www.uvat.com/assets/file/FinanceInfo/2026Q1.pdf#page=10
+  tw.3580#e08:
+    locator: SDC表面裝飾鍍膜
+    published_date: null
+    publisher: 友威科技股份有限公司
+    quote_check: found
+    title: 外觀鍍膜
+    url: https://www.uvat.com/OEMExterior.html
+  tw.3580#e09:
+    locator: 第21頁，FOPLP及CoWoS占比趨勢
+    published_date: '2025-12-24'
+    publisher: 友威科技股份有限公司
+    quote_check: found
+    title: 友威科技營運簡報
+    url: https://www.uvat.com/assets/file/StockService/20251224.pdf#page=21
   tw.3580#e10:
-    locator: 第6頁，里程碑
-    published_date: '2022-11-23'
-    publisher: 友威科技股份有限公司
+    locator: 內文第三段，公司揭露的設備用途
+    published_date: '2025-12-26'
+    publisher: 財訊快報
     quote_check: found
-    title: 友威科技營運簡報
-    url: https://www.uvat.com/assets/file/StockService/20221123.pdf
+    title: 友威科主攻CoWoS中oS設備，本季起與客戶洽談第二期訂單
+    url: https://ww2.money-link.com.tw/RealtimeNews/NewsContent.aspx?PU=0009&SN=2303040002
   tw.3580#e11:
-    locator: 新聞內文，台灣半導體封測與載板終端客戶段落
-    published_date: '2022-12-21'
-    publisher: MoneyDJ理財網
+    locator: 水平式電漿蝕刻設備，電漿減薄技術
+    published_date: null
+    publisher: 友威科技股份有限公司
     quote_check: found
-    title: 友威科明年半導體增；ABF、FOPLP續洽新單
-    url: https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=e1a17c65-e345-48b7-85fa-ef2816ff45ae
+    title: 半導體產業應用
+    url: https://www.uvat.com/EquimentSemi.html
   tw.3580#e12:
-    locator: 第17頁，IC載板產業應用／內埋晶片製程
-    published_date: '2022-11-23'
-    publisher: 友威科技股份有限公司
-    quote_check: found
-    title: 友威科技營運簡報
-    url: https://www.uvat.com/assets/file/StockService/20221123.pdf
-  tw.3580#e2:
-    locator: 印刷頁73／PDF第76頁，主要商品及營業比重；欄序為113年度、114年度
-    published_date: '2026-05-12'
-    publisher: 友威科技股份有限公司
-    quote_check: found
-    title: 友威科技股份有限公司114年度年報
-    url: https://www.uvat.com/assets/file/Stockhloder/115/11503.pdf
-  tw.3580#e3:
-    locator: 新聞內文，2025年展望段；去年指2024年
-    published_date: '2025-04-22'
-    publisher: MoneyDJ理財網
-    quote_check: found
-    title: 友威科Q2營收估回升，全年拚持穩表現
-    url: https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=cddf7a35-4017-49eb-8541-9335a8337bc5
-  tw.3580#e4:
-    locator: 印刷頁3／PDF第6頁，研究發展狀況，CoWoS蝕刻設備段落
-    published_date: '2026-05-12'
-    publisher: 友威科技股份有限公司
-    quote_check: found
-    title: 友威科技股份有限公司114年度年報
-    url: https://www.uvat.com/assets/file/Stockhloder/115/11503.pdf
-  tw.3580#e5:
-    locator: 第5頁，關於友威／服務項目
-    published_date: '2022-11-23'
-    publisher: 友威科技股份有限公司
-    quote_check: found
-    title: 友威科技營運簡報
-    url: https://www.uvat.com/assets/file/StockService/20221123.pdf
-  tw.3580#e6:
-    locator: 鈦銅種子層鍍膜／產品說明／先進封裝製程
+    locator: 2023年
     published_date: null
     publisher: 友威科技股份有限公司
     quote_check: found
-    title: 設備服務：半導體產業（封裝、載板）
-    url: https://www.uvat.com/equimentsemi.html
-  tw.3580#e7:
-    locator: 乾式微等離子設備／產品說明
+    title: 重要里程碑
+    url: https://www.uvat.com/aboutmilestone.html
+  tw.3580#e13:
+    locator: 客戶與技術應用段落
     published_date: null
-    publisher: 友威科技股份有限公司
+    publisher: 經濟部國家產業創新獎
     quote_check: found
-    title: 設備服務：電漿蝕刻應用
-    url: https://www.uvat.com/equimentplasma.html
-  tw.3580#e8:
-    locator: 新聞內文，友威科供應群創及RDL設備應用段落
+    title: 友威科技股份有限公司
+    url: https://service.moea.gov.tw/EE514/tw/niia/290-7639.html
+  tw.3580#e14:
+    locator: 友威科供應關係段落
     published_date: '2026-05-18'
     publisher: 經濟日報
     quote_check: found
     title: 國際大廠在面板級封裝部署重兵 東捷、友威科神助攻
-    url: https://money.udn.com/money/amp/story/5612/9508736
-  tw.3580#e9:
+    url: https://udn.com/news/story/7240/9508736
+  tw.3580#e15:
+    locator: 同段，群創設備使用情形
+    published_date: '2026-05-18'
+    publisher: 經濟日報
+    quote_check: found
+    title: 國際大廠在面板級封裝部署重兵 東捷、友威科神助攻
+    url: https://udn.com/news/story/7240/9508736
+  tw.3580#e16:
     locator: 第12頁，客戶里程碑
-    published_date: '2019-12-03'
+    published_date: '2018-11-19'
     publisher: 友威科技股份有限公司
     quote_check: found
-    title: 友威科技法說會簡報
-    url: https://www.uvat.com/assets/file/StockService/20191203.pdf
+    title: 友威科技2018年11月19日法人說明會
+    url: https://www.uvat.com/assets/file/StockService/20181119.pdf#page=12
+  tw.3580#e17:
+    locator: 公司治理說明
+    published_date: null
+    publisher: 日月光半導體製造股份有限公司
+    quote_check: found
+    title: 公司治理
+    url: https://ase.aseglobal.com/ch/about-ase/corporate-governance/
+  tw.3580#e20:
+    locator: 公告說明第3項，契約相對人
+    published_date: '2024-08-08'
+    publisher: 友威科技股份有限公司，雲投資轉載公開資訊觀測站公告
+    quote_check: found
+    title: 友威科公告本公司台中大雅自地委建廠辦工程相關事宜
+    url: https://winvest.tw/News/Detail/26660
+  tw.3580#e21:
+    locator: 公告說明第4項，契約主要內容。個別工程分工見友威科技一一四年度年報第97頁。
+    published_date: '2024-08-08'
+    publisher: 友威科技股份有限公司，雲投資轉載公開資訊觀測站公告
+    quote_check: found
+    title: 友威科公告本公司台中大雅自地委建廠辦工程相關事宜
+    url: https://winvest.tw/News/Detail/26660
+  tw.3580#e22:
+    locator: 產能段落
+    published_date: '2026-11-16'
+    publisher: MoneyDJ理財網
+    quote_check: found
+    title: 友威科明年營收拚雙位數成長；半導體業務貢獻續增
+    url: https://m.moneydj.com/f1a.aspx?a=b0e4c069-d218-4023-8376-1b9bcace3c33&c=MB00
+  tw.3580#e23:
+    locator: 114年3月4日的德鑫貳投資及Dexson清算案，114年11月13日的鳳凰柒投資案
+    published_date: null
+    publisher: 友威科技股份有限公司
+    quote_check: found
+    title: 董事會重要決議事項
+    url: https://www.uvat.com/stockholdermeeting4.html
+  tw.3580#e24:
+    locator: 第18頁，權益工具投資
+    published_date: '2025-08-13'
+    publisher: 友威科技股份有限公司
+    quote_check: found
+    title: 友威科技及子公司114年第二季合併財務報告
+    url: https://www.uvat.com/assets/file/FinanceInfo/2025Q2.pdf#page=18
+  tw.3580#e25:
+    locator: 第102頁，策略性股權投資說明
+    published_date: '2026-05-12'
+    publisher: 友威科技股份有限公司
+    quote_check: found
+    title: 友威科技一一四年度年報
+    url: https://www.uvat.com/assets/file/Stockhloder/115/11503.pdf#page=106
+  tw.3580#e26:
+    locator: 聯盟合作範圍
+    published_date: null
+    publisher: 友威科技股份有限公司
+    quote_check: found
+    title: 友威科技加入德鑫貳半導體控股公司
+    url: https://www.uvat.com/TSS.html
+  tw.3580#e27:
+    locator: 第102頁，策略性股權投資說明
+    published_date: '2026-05-12'
+    publisher: 友威科技股份有限公司
+    quote_check: found
+    title: 友威科技一一四年度年報
+    url: https://www.uvat.com/assets/file/Stockhloder/115/11503.pdf#page=106
+  tw.3580#e28:
+    locator: 第30頁，子公司附註1
+    published_date: '2025-03-04'
+    publisher: 友威科技股份有限公司
+    quote_check: found
+    title: 友威科技及子公司113及112年度合併財務報告
+    url: https://www.uvat.com/assets/file/FinanceInfo/2024Q4.pdf#page=30
+  tw.3580#e29:
+    locator: 第10頁，公司沿革及持股組織圖
+    published_date: '2026-05-13'
+    publisher: 友威科技股份有限公司
+    quote_check: found
+    title: 友威科技及子公司115年第一季合併財務報告
+    url: https://www.uvat.com/assets/file/FinanceInfo/2026Q1.pdf#page=10
+  tw.3580#e30:
+    locator: 第42頁，附表三，Uvat Malaysia列
+    published_date: '2026-05-13'
+    publisher: 友威科技股份有限公司
+    quote_check: found
+    title: 友威科技及子公司115年第一季合併財務報告
+    url: https://www.uvat.com/assets/file/FinanceInfo/2026Q1.pdf#page=42
+  tw.3580#e31:
+    locator: 第30頁，列入合併財務報告之子公司。另見115年第一季財報第10頁持股圖。
+    published_date: '2025-03-04'
+    publisher: 友威科技股份有限公司
+    quote_check: found
+    title: 友威科技及子公司113及112年度合併財務報告
+    url: https://www.uvat.com/assets/file/FinanceInfo/2024Q4.pdf#page=30
+  tw.3580#e32:
+    locator: 集團成員，中國深圳廠
+    published_date: null
+    publisher: 友威科技股份有限公司
+    quote_check: found
+    title: 公司簡介
+    url: https://www.uvat.com/about.html
+  tw.3580#e33:
+    locator: 第30頁，友威深圳轉投資列
+    published_date: '2025-03-04'
+    publisher: 友威科技股份有限公司
+    quote_check: found
+    title: 友威科技及子公司113及112年度合併財務報告
+    url: https://www.uvat.com/assets/file/FinanceInfo/2024Q4.pdf#page=30
+  tw.3580#e34:
+    locator: 第10頁，持股組織圖附註1，德威昆山
+    published_date: '2026-05-13'
+    publisher: 友威科技股份有限公司
+    quote_check: found
+    title: 友威科技及子公司115年第一季合併財務報告
+    url: https://www.uvat.com/assets/file/FinanceInfo/2026Q1.pdf#page=10
+  tw.3580#e35:
+    locator: 第10頁，持股組織圖附註2，Dexson
+    published_date: '2026-05-13'
+    publisher: 友威科技股份有限公司
+    quote_check: found
+    title: 友威科技及子公司115年第一季合併財務報告
+    url: https://www.uvat.com/assets/file/FinanceInfo/2026Q1.pdf#page=10

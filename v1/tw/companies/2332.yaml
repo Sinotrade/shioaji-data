@@ -26,51 +26,244 @@ chain_stage:
   stage_name: 網通設備與系統
   tier: downstream
 primary_chain_position: downstream
-summary_short: 以D-Link品牌銷售交換器、無線與寬頻網通設備及雲端應用。
-summary_long: 友訊以D-Link自有品牌銷售網路產品，產品包括交換器、無線接取點與路由器、5G/LTE行動網路分享器、攝影機及mydlink雲端應用。2026年第二季，交換器與資安產品占營收72%，無線與物聯網占10%，行動與寬頻占13%，其他占5%。交換器涵蓋企業、工業與雲端網管用途，並有DQS-5000-56ZS微型資料中心交換器。合併子公司包括持股41.58%的友勁科技及全資持有的D-Link Systems；友訊與友勁另於2026年6月設立友訊機器人。
+summary_short: 以D-Link品牌銷售交換器、無線網路及行動寬頻設備，交換器為最大營收來源。
+summary_long: 友訊以D-Link自有品牌銷售網通設備，品牌產品委託供應商生產。2025年交換器占合併營收39.32%，為最大產品類別，行動及寬頻網路占11.45%，無線及物聯網產品占11.36%。產品包括Wi-Fi 7路由器、5G用戶端設備及資料中心交換器，並以Nuclias Unity集中管理企業交換器與無線基地台。2026年前三季，友勁與鑫永洋分別占友訊個體進貨32%及14%。友訊取得SpaceX的Starlink地面站交換器訂單，並在2026年設立友訊機器人，布局陪伴及照護應用。
 segments:
 - evidence_ids:
-  - e7
-  id: seg_switch_security
-  name: 交換器與資安產品
-  period: 2026-Q2
-  revenue_share_pct: 72
+  - e03
+  id: switch
+  name: 交換器產品
+  period: 2025年度合併
+  revenue_share_pct: 39.32
 - evidence_ids:
-  - e8
-  id: seg_wireless_iot
-  name: 無線與物聯網產品
-  period: 2026-Q2
-  revenue_share_pct: 10
+  - e03
+  id: wireless_iot
+  name: 無線產品及物聯網產品
+  period: 2025年度合併
+  revenue_share_pct: 11.36
 - evidence_ids:
-  - e9
-  id: seg_mobile_broadband
-  name: 行動與寬頻產品
-  period: 2026-Q2
-  revenue_share_pct: 13
+  - e03
+  id: mobile_broadband
+  name: 行動及寬頻網路產品
+  period: 2025年度合併
+  revenue_share_pct: 11.45
 - evidence_ids:
-  - e10
-  id: seg_others
+  - e03
+  id: others
   name: 其他產品
-  period: 2026-Q2
-  revenue_share_pct: 5
-main_theme: theme.5g
+  period: 2025年度合併
+  revenue_share_pct: 37.87
+main_theme: theme.robotics
 themes:
 - also: []
-  stage: equipment
+  stage: system
+  theme: theme.robotics
+  tier: downstream
+- also: []
+  stage: devices
   theme: theme.5g
-  tier: midstream
+  tier: downstream
 - also: []
   stage: it
   theme: theme.data_center
   tier: midstream
+- also: []
+  stage: equipment
+  theme: theme.leo_satellite
+  tier: midstream
 relations:
-  subsidiaries:
-  - as_of: '2026-06-30'
+  competitors:
+  - as_of: 2026-07
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 持股41.58%的合併子公司
+    detail: 家用Wi-Fi路由器及網狀網路
     details:
-    - 持股41.58%的合併子公司
+    - 家用Wi-Fi路由器及網狀網路
+    edge: e289c88eb0fe7
+    evidence_level: primary
+    id: jp.6701
+    name: NEC Corporation
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  customers:
+  - as_of: '2026-07-23'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: Starlink地面接收站網路交換器
+    details:
+    - Starlink地面接收站網路交換器
+    edge: e3ccb8f1184f4
+    evidence_level: primary
+    id: us.SPCX
+    name: SpaceX
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  partners:
+  - as_of: '2020-12-23'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 台灣網通與資安產品代理
+    details:
+    - 台灣網通與資安產品代理
+    edge: e204cc91969ee
+    evidence_level: primary
+    id: org.juniper-networks
+    name: Juniper Networks
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2017-08-15'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 中東及非洲工業網通通路合作
+    details:
+    - 中東及非洲工業網通通路合作
+    edge: eb83cf774f531
+    evidence_level: primary
+    id: org.moxa
+    name: Moxa
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2026-06
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 日本OpenRoaming公共Wi-Fi
+    details:
+    - 日本OpenRoaming公共Wi-Fi
+    edge: e5a914ca458db
+    evidence_level: primary
+    id: org.ntt-broadband-platform
+    name: NTTブロードバンドプラットフォーム株式会社
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2026-09
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 巴西醫療場域照護機器人合作
+    details:
+    - 巴西醫療場域照護機器人合作
+    edge: e060fb44c4c84
+    evidence_level: primary
+    id: org.spdm
+    name: SPDM
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2026-09
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 巴西醫療場域照護機器人合作
+    details:
+    - 巴西醫療場域照護機器人合作
+    edge: e5ee4afab1c64
+    evidence_level: primary
+    id: org.wg-medical-group
+    name: WG Medical Group
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2024-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 交換器晶片應用與產品開發
+    details:
+    - 交換器晶片應用與產品開發
+    edge: ebb123fce28f3
+    evidence_level: primary
+    id: tw.2379
+    name: 瑞昱
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2026-11
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: Wi-Fi路由器晶片應用與共同開發
+    details:
+    - Wi-Fi路由器晶片應用與共同開發
+    edge: e060233c2db04
+    evidence_level: primary
+    id: tw.2454
+    name: 聯發科
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-07-22'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: AI資安治理及機器人管理防護
+    details:
+    - AI資安治理及機器人管理防護
+    edge: e8285add4ef38
+    evidence_level: primary
+    id: tw.7823
+    name: 奧義賽博-KY創
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2017-09-01'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: Apple HomeKit整合與零售通路
+    details:
+    - Apple HomeKit整合與零售通路
+    edge: e1522fd2645c3
+    evidence_level: primary
+    id: us.AAPL
+    name: Apple
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2024-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 交換器產品開發
+    details:
+    - 交換器產品開發
+    edge: ef20386d5b36a
+    evidence_level: primary
+    id: us.AVGO
+    name: Broadcom
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2017-05-18'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: mydlink與Google Assistant相容合作
+    details:
+    - mydlink與Google Assistant相容合作
+    edge: e0deb980bce4c
+    evidence_level: primary
+    id: us.GOOGL
+    name: Alphabet
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  subsidiaries:
+  - as_of: '2026-09-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 網通設備製造子公司
+    details:
+    - 網通設備製造子公司
     - 母公司
     edge: ee022685b5727
     evidence_level: primary
@@ -80,12 +273,82 @@ relations:
     share_basis: null
     share_pct: null
     weight: 2
-  - as_of: '2026-06-30'
+  - as_of: '2026-10-02'
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 與友勁共同持有的新設合併子公司
+    detail: 友勁設立之間接子公司
     details:
-    - 與友勁共同持有的新設合併子公司
+    - 友勁設立之間接子公司
+    edge: ecabd11655759
+    evidence_level: primary
+    id: org.cameo-autonomous-vehicles
+    name: 友勁自動載具股份有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-09-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 歐洲銷售及售後服務
+    details:
+    - 歐洲銷售及售後服務
+    edge: e76340122e304
+    evidence_level: primary
+    id: org.d-link-europe
+    name: D-Link (Europe) Ltd.
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-09-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 印度銷售及售後服務
+    details:
+    - 印度銷售及售後服務
+    edge: e4a87ad456786
+    evidence_level: primary
+    id: org.d-link-india-limited
+    name: D-Link (India) Limited
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-09-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 日本銷售及售後服務
+    details:
+    - 日本銷售及售後服務
+    edge: e99ab297d3422
+    evidence_level: primary
+    id: org.d-link-japan
+    name: D-Link Japan K.K.
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-09-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 中東及非洲銷售與售後服務
+    details:
+    - 中東及非洲銷售與售後服務
+    edge: ee2adccb3b218
+    evidence_level: primary
+    id: org.d-link-middle-east
+    name: D-Link Middle East FZE
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-09-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 陪伴及照護機器人子公司
+    details:
+    - 陪伴及照護機器人子公司
     edge: e9353db0aae57
     evidence_level: primary
     id: org.d-link-robotics
@@ -94,12 +357,12 @@ relations:
     share_basis: null
     share_pct: null
     weight: 1
-  - as_of: '2026-06-30'
+  - as_of: '2026-09-30'
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 全資銷售及售後服務子公司
+    detail: 美國銷售及售後服務
     details:
-    - 全資銷售及售後服務子公司
+    - 美國銷售及售後服務
     edge: e30b2df540f1a
     evidence_level: primary
     id: org.d-link-systems
@@ -109,6 +372,62 @@ relations:
     share_pct: null
     weight: 1
   suppliers:
+  - as_of: 2026-09
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 網通設備供應與製造
+    details:
+    - 網通設備供應與製造
+    edge: eadb54d89481a
+    evidence_level: primary
+    id: tw.6142
+    name: 友勁
+    ranking_basis: disclosed
+    share_basis: purchases
+    share_pct: 32
+    weight: 1
+  - as_of: 2026-09
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 網通設備供應
+    details:
+    - 網通設備供應
+    edge: e7d5f21beb079
+    evidence_level: primary
+    id: tw.6241
+    name: 鑫永洋
+    ranking_basis: disclosed
+    share_basis: purchases
+    share_pct: 14
+    weight: 1
+  - as_of: 2026-09
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 關係人商品進貨
+    details:
+    - 關係人商品進貨
+    edge: ee85500c11cdd
+    evidence_level: primary
+    id: org.永洋科技股份有限公司
+    name: 永洋科技股份有限公司
+    ranking_basis: disclosed
+    share_basis: purchases
+    share_pct: 4
+    weight: 1
+  - as_of: '2024-02-01'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 電源供應業務
+    details:
+    - 電源供應業務
+    edge: e78bdd13202d7
+    evidence_level: media
+    id: tw.3078
+    name: 僑威
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
   - as_of: '2020-11-18'
     confidence: ai_cross_checked
     counterparty_shares: []
@@ -123,116 +442,685 @@ relations:
     share_basis: null
     share_pct: null
     weight: 1
+  transactions:
+  - amount: null
+    as_of: 2026-07
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 取得D-Link (Deutschland) GmbH股權
+    details:
+    - 取得D-Link (Deutschland) GmbH股權
+    - 取得D-Link France SARL股權
+    - 取得D-Link Iberia SL股權
+    edge: e8caf9a62a29e
+    event_date: null
+    events:
+    - amount: null
+      detail: 取得D-Link (Deutschland) GmbH股權
+      event_date: null
+    evidence_level: primary
+    id: org.d-link-europe
+    name: D-Link (Europe) Ltd.
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: 新台幣5,046千元（美金157千元）
+    as_of: 2024-04
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 新增轉投資印尼子公司
+    details:
+    - 新增轉投資印尼子公司
+    edge: e430e3064e41f
+    event_date: null
+    events:
+    - amount: 新台幣5,046千元（美金157千元）
+      detail: 新增轉投資印尼子公司
+      event_date: null
+    evidence_level: primary
+    id: org.d-link-indonesia
+    name: PT DLink System Indonesia
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: null
+    as_of: '2025-09-26'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 義大利子公司重組與增資
+    details:
+    - 義大利子公司重組與增資
+    edge: edb5714f8584f
+    event_date: null
+    events:
+    - amount: null
+      detail: 義大利子公司重組與增資
+      event_date: null
+    evidence_level: primary
+    id: org.d-link-mediterraneo
+    name: D-Link Mediterraneo SRL
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: 新台幣2,000萬元
+    as_of: '2026-06-08'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 出資設立機器人子公司
+    details:
+    - 出資設立機器人子公司
+    edge: ea68a49a5e7e8
+    event_date: null
+    events:
+    - amount: 新台幣2,000萬元
+      detail: 出資設立機器人子公司
+      event_date: null
+    evidence_level: primary
+    id: org.d-link-robotics
+    name: 友訊機器人股份有限公司
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: 新台幣500,041千元
+    as_of: 2025-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 合併集團取得國票金普通股
+    details:
+    - 合併集團取得國票金普通股
+    edge: e1cd986f65944
+    event_date: null
+    events:
+    - amount: 新台幣500,041千元
+      detail: 合併集團取得國票金普通股
+      event_date: null
+    evidence_level: primary
+    id: tw.2889
+    name: 國票金
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: 新台幣49,700千元
+    as_of: '2025-02-10'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 認購鴻翊國際私募普通股
+    details:
+    - 認購鴻翊國際私募普通股
+    edge: e8cf4ce31033f
+    event_date: '2024-12-10'
+    events:
+    - amount: 新台幣49,700千元
+      detail: 認購鴻翊國際私募普通股
+      event_date: '2024-12-10'
+    evidence_level: primary
+    id: tw.3521
+    name: 台鋼建設
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: 新台幣11,585,570元（調整案承租方未稅使用權資產）
+    as_of: 2024-06
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 內湖辦公室出租與租賃區域調整
+    details:
+    - 內湖辦公室出租與租賃區域調整
+    edge: e9bf920dfad5c
+    event_date: '2024-05-24'
+    events:
+    - amount: 新台幣11,585,570元（調整案承租方未稅使用權資產）
+      detail: 內湖辦公室出租與租賃區域調整
+      event_date: '2024-05-24'
+    evidence_level: primary
+    id: tw.4903
+    name: 聯光通
+    ranking_basis: unranked
+    role: seller
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: 新台幣185,961千元
+    as_of: 2025-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 合併集團取得榮剛普通股
+    details:
+    - 合併集團取得榮剛普通股
+    edge: ea40f736308e7
+    event_date: null
+    events:
+    - amount: 新台幣185,961千元
+      detail: 合併集團取得榮剛普通股
+      event_date: null
+    evidence_level: primary
+    id: tw.5009
+    name: 榮剛
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: 新台幣24,800千元（承租方使用權資產）
+    as_of: '2025-02-25'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 出租台北內湖辦公室
+    details:
+    - 出租台北內湖辦公室
+    edge: eb14e22e2b9d5
+    event_date: '2024-12-18'
+    events:
+    - amount: 新台幣24,800千元（承租方使用權資產）
+      detail: 出租台北內湖辦公室
+      event_date: '2024-12-18'
+    evidence_level: primary
+    id: tw.6142
+    name: 友勁
+    ranking_basis: unranked
+    role: seller
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: 新台幣170,000,000元
+    as_of: '2026-09-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 認購私募普通股
+    details:
+    - 認購私募普通股
+    edge: e36b90cf489c1
+    event_date: '2026-07-09'
+    events:
+    - amount: 新台幣170,000,000元
+      detail: 認購私募普通股
+      event_date: '2026-07-09'
+    evidence_level: primary
+    id: tw.6241
+    name: 鑫永洋
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: 新台幣2,890,109元（承租方未稅使用權資產）
+    as_of: '2024-08-09'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 出租台北內湖辦公室予當時的易通展
+    details:
+    - 出租台北內湖辦公室予當時的易通展
+    edge: e3d7b5c41cb7d
+    event_date: '2024-08-09'
+    events:
+    - amount: 新台幣2,890,109元（承租方未稅使用權資產）
+      detail: 出租台北內湖辦公室予當時的易通展
+      event_date: '2024-08-09'
+    evidence_level: primary
+    id: tw.6241
+    name: 鑫永洋
+    ranking_basis: unranked
+    role: seller
+    share_basis: null
+    share_pct: null
+    weight: 1
+unresolved_mentions:
+- 2025年報代號A公司，約占當年合併銷貨淨額10%
+- 2025年報代號壬公司、癸公司、甲卯公司，分別約占當年合併進貨14%、12%、…
+- 中東5G CPE及5G ODU專案未具名客戶
+- 印度企業級無線基地台訂單未具名客戶
+- 德國4G固定無線接取專案寬頻電信營運商
 website: https://company.dlink.com/zh-hant
 tax_id: '22099189'
 incorporated: '1987-06-20'
 listed: '1994-10-17'
-as_of: '2026-10-18'
+as_of: '2026-11-27'
 confidence: ai_cross_checked
 has_research: true
 evidence:
-  tw.2332#e1:
-    locator: 公司基本資料：公司名稱、股票代號、主要業務
+  tw.2332#e01:
+    locator: 第1頁，公司基本資料
     published_date: null
-    publisher: 友訊科技股份有限公司
+    publisher: 臺灣證券交易所
     quote_check: found
-    title: D-Link投資人關係－公司基本資料
-    url: https://ir-cloud.com/taiwan/2332/irwebsite_c/index.php?mod=profile
-  tw.2332#e10:
-    locator: PDF第8頁，營收產品別；Others列、最右欄2Q26
-    published_date: '2026-09-23'
-    publisher: 友訊科技股份有限公司
-    quote_check: not_found
-    title: 友訊科技2026 Q2法說會
-    url: https://www.ir-cloud.com/taiwan/2332/events/158/CH/2026_Q2_%E6%B3%95%E8%AA%AA%E6%9C%83_CH_B2lB3FUCI2Bm.pdf
-  tw.2332#e11:
-    locator: 財報第10頁，列入合併財務報告之子公司；115.6.30欄
-    published_date: '2026-08-12'
-    publisher: 友訊科技股份有限公司
-    quote_check: found
-    title: 友訊科技股份有限公司及子公司115年度第二季合併財務報告
-    url: https://www.ir-cloud.com/taiwan/2332/financial/169/CH/202602_2332_AI1_20260813_093947_jaBJDabQTlF1.pdf
-  tw.2332#e12:
-    locator: 財報第10頁，列入合併財務報告之子公司；115.6.30欄
-    published_date: '2026-08-12'
-    publisher: 友訊科技股份有限公司
-    quote_check: found
-    title: 友訊科技股份有限公司及子公司115年度第二季合併財務報告
-    url: https://www.ir-cloud.com/taiwan/2332/financial/169/CH/202602_2332_AI1_20260813_093947_jaBJDabQTlF1.pdf
-  tw.2332#e13:
-    locator: 財報第11頁，列入合併財務報告之子公司
-    published_date: '2026-08-12'
-    publisher: 友訊科技股份有限公司
-    quote_check: found
-    title: 友訊科技股份有限公司及子公司115年度第二季合併財務報告
-    url: https://www.ir-cloud.com/taiwan/2332/financial/169/CH/202602_2332_AI1_20260813_093947_jaBJDabQTlF1.pdf
-  tw.2332#e14:
-    locator: 年報第3頁，產品發展狀況－商業產品線－交換機
+    title: 臺灣證券交易所個股資訊：2332
+    url: https://wwwc.twse.com.tw/pdf/ch/2332_ch.pdf
+  tw.2332#e03:
+    locator: 第113頁，主要產品之營業比重，本公司及合併公司欄
     published_date: null
-    publisher: 友訊科技股份有限公司
+    publisher: 友訊科技
     quote_check: found
-    title: 友訊科技114年度年報（修正版）
+    title: 友訊科技114年度年報修正版
     url: https://www.ir-cloud.com/taiwan/2332/annual/2025/CH/%28%E4%BF%AE%E6%AD%A3%E7%89%88%29%E5%8F%8B%E8%A8%8A114%E5%B9%B4%E5%A0%B1_CN_%281150826%29_HuhuJfNBpBLF.pdf
+  tw.2332#e04:
+    locator: 供應商工廠製造區域
+    published_date: null
+    publisher: 友訊科技
+    quote_check: found
+    title: 供應鏈管理
+    url: https://company.dlink.com/zh-hant/esg/supply-chain-management
+  tw.2332#e05:
+    locator: 第1頁，各產品線營收
+    published_date: '2026-11-11'
+    publisher: 友訊科技
+    quote_check: found
+    title: 友訊115年第三季度營運成果說明
+    url: https://www.ir-cloud.com/taiwan/2332/financial/170/CH/%E5%8F%8B%E8%A8%8A%E8%B2%A1%E5%A0%B1%E8%AA%AA%E6%98%8E%E7%A8%BF_3Q26_7BBum5L7fibp.pdf
+  tw.2332#e06:
+    locator: 產品組合圖下方附註
+    published_date: '2026-11-11'
+    publisher: 友訊科技
+    quote_check: found
+    title: 友訊115年第三季度營運成果說明
+    url: https://www.ir-cloud.com/taiwan/2332/financial/170/CH/%E5%8F%8B%E8%A8%8A%E8%B2%A1%E5%A0%B1%E8%AA%AA%E6%98%8E%E7%A8%BF_3Q26_7BBum5L7fibp.pdf
+  tw.2332#e07:
+    locator: 產品新聞首段
+    published_date: '2025-08-07'
+    publisher: D-Link Corporation
+    quote_check: found
+    title: D-Link Unveils Next-Generation Wi-Fi 7 Routers to Redefine Home and Small Business Networking
+    url: https://company.dlink.com/en/newsroom/d-link-unveils-next-generation-wi-fi-7-routers-to-redefine-home-and-small-business-networking/
+  tw.2332#e08:
+    locator: G572產品介紹
+    published_date: '2026-03-05'
+    publisher: D-Link Corporation
+    quote_check: found
+    title: D-Link Makes Wi-Fi 7 Practical for Modern Homes and Flexible Broadband Access
+    url: https://company.dlink.com/en/newsroom/d-link-makes-wi-fi-7-practical-for-modern-homes-and-flexible-broadband-access/
+  tw.2332#e09:
+    locator: 發布首段，平台支援範圍
+    published_date: '2026-04-02'
+    publisher: D-Link Corporation
+    quote_check: found
+    title: Nuclias Unity Powers Scalable, Unified Cloud Control for Enterprise Networks
+    url: https://company.dlink.com/en/newsroom/nuclias-unity-powers-scalable-unified-cloud-control-for-enterprise-networks/
+  tw.2332#e11:
+    locator: 產品介紹首段
+    published_date: null
+    publisher: D-Link Corporation
+    quote_check: found
+    title: DCS-100 D-ViewCam
+    url: https://www.dlink.com/en/products/dcs-100-dviewcam
+  tw.2332#e12:
+    locator: Ordering Information，DQS-5000-56ZS
+    published_date: null
+    publisher: D-Link Corporation
+    quote_check: found
+    title: DQS-5000-56ZS Datasheet
+    url: https://www.dlink.com/en/-/media/product-pages/dqs/dqs-5000-56zs/dqs500056zsa1datasheetv101ww.pdf
+  tw.2332#e13:
+    locator: 第16張，中東5G ODU專案
+    published_date: '2026-09-23'
+    publisher: 友訊科技
+    quote_check: found
+    title: 友訊科技2026年第二季法人說明會簡報
+    url: https://www.ir-cloud.com/taiwan/2332/events/158/CH/2026_Q2_%E6%B3%95%E8%AA%AA%E6%9C%83_CH_B2lB3FUCI2Bm.pdf
+  tw.2332#e14:
+    locator: 王逸芯報導，執行長說明供應方式
+    published_date: '2026-07-23'
+    publisher: 時報新聞
+    quote_check: found
+    title: 友訊低軌衛星布局報捷 直供SpaceX、訂單延續至明年
+    url: https://ww2.money-link.com.tw/RealtimeNews/NewsContent.aspx?PU=0010&SN=6247206001
   tw.2332#e15:
-    locator: 財報第11頁，友訊機器人子公司說明欄
-    published_date: '2026-08-12'
-    publisher: 友訊科技股份有限公司
+    locator: 末段，Starlink訂單
+    published_date: '2026-07-22'
+    publisher: 經濟日報
     quote_check: found
-    title: 友訊科技股份有限公司及子公司115年度第二季合併財務報告
-    url: https://www.ir-cloud.com/taiwan/2332/financial/169/CH/202602_2332_AI1_20260813_093947_jaBJDabQTlF1.pdf
-  tw.2332#e2:
-    locator: 產品的多樣性－交換器
-    published_date: null
-    publisher: 友訊科技股份有限公司
+    title: 友訊攻機器人 兩大優勢
+    url: https://money.udn.com/money/story/5710/9644794?from=edn_newestlist_cate_side
+  tw.2332#e16:
+    locator: 第19張，友訊機器人與巴西SPDM醫療照護專案，合作夥伴
+    published_date: '2026-09-23'
+    publisher: 友訊科技
     quote_check: found
-    title: 產品與服務
-    url: https://company.dlink.com/zh-hant/productandservice/
-  tw.2332#e3:
-    locator: 產品的多樣性－無線網路產品
+    title: 友訊科技2026年第二季法人說明會簡報
+    url: https://www.ir-cloud.com/taiwan/2332/events/158/CH/2026_Q2_%E6%B3%95%E8%AA%AA%E6%9C%83_CH_B2lB3FUCI2Bm.pdf
+  tw.2332#e17:
+    locator: 首段，子公司業務及應用範圍
+    published_date: '2026-07-22'
+    publisher: 中央社
+    quote_check: found
+    title: 友訊成立機器人公司 張家瑞：期盼累計出貨逾10萬台
+    url: https://www.cna.com.tw/news/afe/202607220322.aspx
+  tw.2332#e18:
+    locator: 第88頁，3.4研究發展與創新，Backhaul Network Solution
     published_date: null
-    publisher: 友訊科技股份有限公司
+    publisher: D-Link Corporation
+    quote_check: unreachable
+    title: D-Link 2024 Sustainability Report
+    url: https://www.dlink-jp.com/company/pdf/D-Link_ESG_Report_2024_EN.pdf.pdf
+  tw.2332#e19:
+    locator: D-Link設備調查，Chipsets used in D-Link equipment，DGS-1016C列
+    published_date: null
+    publisher: 立陶宛國防部國家網路安全中心
+    quote_check: unreachable
+    title: 2018–2019 Cyber Security Reports and Analyses
+    url: https://kam.lt/wp-content/uploads/2022/03/nksc-2018-2019-report-and-analyses.pdf
+  tw.2332#e20:
+    locator: 聯發科新聞稿首段
+    published_date: '2012-05-03'
+    publisher: MediaTek Inc.
+    quote_check: found
+    title: MediaTek and D-Link Partner to Deliver High Performance Wi-Fi Cloud Routers
+    url: https://www.prnewswire.com/news-releases/mediatek-and-d-link-partner-to-deliver-high-performance-wi-fi-cloud-routers-149960715.html
+  tw.2332#e21:
+    locator: Connectivity devices powered by MediaTek，D-Link產品卡
+    published_date: null
+    publisher: 聯發科技
+    quote_check: found
+    title: MediaTek Broadband Wi-Fi Products
+    url: https://www.mediatek.com/products/networking-and-connectivity/broadband-wifi
+  tw.2332#e22:
+    locator: 第58頁，與關係人進銷貨之金額達規定門檻，友訊個體向友勁進貨列
+    published_date: '2026-11-11'
+    publisher: 友訊科技
+    quote_check: found
+    title: 友訊115年度第三季合併財務報告
+    url: https://www.ir-cloud.com/taiwan/2332/financial/170/CH/202603_2332_AI1_20261111_173858_hQUaBtetHpfa.pdf
+  tw.2332#e23:
+    locator: 重大訊息第6項，選定交易對象原因
+    published_date: '2021-02-02'
+    publisher: 友訊科技公告，MoneyDJ轉載
+    quote_check: found
+    title: 友訊董事會決議參與認購友勁科技私募普通股
+    url: https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=df0cb45b-eff6-4bc0-9957-142d305f1fcb
+  tw.2332#e24:
+    locator: 第10頁，列入合併財務報告之子公司
+    published_date: '2026-11-11'
+    publisher: 友訊科技
+    quote_check: found
+    title: 友訊115年度第三季合併財務報告
+    url: https://www.ir-cloud.com/taiwan/2332/financial/170/CH/202603_2332_AI1_20261111_173858_hQUaBtetHpfa.pdf
+  tw.2332#e25:
+    locator: 第50頁，關係人名稱及關係，鑫永洋與永洋列
+    published_date: '2026-11-11'
+    publisher: 友訊科技
+    quote_check: found
+    title: 友訊115年度第三季合併財務報告
+    url: https://www.ir-cloud.com/taiwan/2332/financial/170/CH/202603_2332_AI1_20261111_173858_hQUaBtetHpfa.pdf
+  tw.2332#e26:
+    locator: 第58頁，與關係人進銷貨之金額達規定門檻，友訊個體向鑫永洋進貨列
+    published_date: '2026-11-11'
+    publisher: 友訊科技
+    quote_check: found
+    title: 友訊115年度第三季合併財務報告
+    url: https://www.ir-cloud.com/taiwan/2332/financial/170/CH/202603_2332_AI1_20261111_173858_hQUaBtetHpfa.pdf
+  tw.2332#e27:
+    locator: 關係人交易、營業收入，商品銷售友訊列
+    published_date: '2026-02-02'
+    publisher: 鑫永洋科技
     quote_check: not_found
-    title: 產品與服務
-    url: https://company.dlink.com/zh-hant/productandservice/
-  tw.2332#e4:
-    locator: 產品的多樣性－寬頻網路產品
+    title: 鑫永洋科技114年度個別財務報表
+    url: https://www.amigo.com.tw/wp-content/uploads/2026/04/114%E5%B9%B4%E5%BA%A6%E7%AC%AC%E5%9B%9B%E5%AD%A3%E8%B2%A1%E5%8B%99%E5%A0%B1%E8%A1%A8.pdf
+  tw.2332#e28:
+    locator: 第58頁，與關係人進銷貨之金額達規定門檻，友訊個體向永洋進貨列
+    published_date: '2026-11-11'
+    publisher: 友訊科技
+    quote_check: found
+    title: 友訊115年度第三季合併財務報告
+    url: https://www.ir-cloud.com/taiwan/2332/financial/170/CH/202603_2332_AI1_20261111_173858_hQUaBtetHpfa.pdf
+  tw.2332#e29:
+    locator: 新聞稿第一段
+    published_date: '2020-12-23'
+    publisher: 友訊科技
+    quote_check: found
+    title: D-Link 友訊科技宣佈正式取得 Juniper Networks 台灣代理權
+    url: https://company.dlink.com/zh-hant/newsroom/juniper-networks
+  tw.2332#e30:
+    locator: 標題與副標題，MEA通路合作
+    published_date: '2017-08-15'
+    publisher: D-Link Middle East and Africa
+    quote_check: not_found
+    title: D-Link, Moxa Tie-Up To Offer Industrial Networking Solutions
+    url: https://www.dlinkmea.com/index.php/site/articledetails?id=63
+  tw.2332#e31:
+    locator: 友訊新聞稿首段
+    published_date: '2017-05-18'
+    publisher: D-Link Corporation
+    quote_check: found
+    title: D-Link Partners with Google to Provide Products that are Compatible with the Google Assistant
+    url: https://www.prnewswire.com/news-releases/d-link-partners-with-google-to-provide-products-that-are-compatible-with-the-google-assistant-300459820.html
+  tw.2332#e32:
+    locator: Omna 180 Cam HD通路段落
+    published_date: '2017-09-01'
+    publisher: D-Link Corporation
+    quote_check: found
+    title: D-Link Omna App Improved with New Features
+    url: https://www.dlink.com/en/press-centre/press-releases/2017/september/01/d_link_omna_app_improved_with_new_features
+  tw.2332#e33:
+    locator: 封面，註冊人及交易代號
+    published_date: '2026-10-20'
+    publisher: 美國證券交易委員會
+    quote_check: unreachable
+    title: Space Exploration Technologies Corp. Form 8-K
+    url: https://www.sec.gov/Archives/edgar/data/1181412/000162828026066482/spcx-20261020.htm
+  tw.2332#e34:
+    locator: 海外專案，日本公共Wi-Fi段落
+    published_date: '2026-06-17'
+    publisher: 友訊科技
+    quote_check: found
+    title: D-Link 友訊科技 2026年第一季法人說明會
+    url: https://company.dlink.com/zh-hant/newsroom/d-link-2026-first-corporate-briefing/
+  tw.2332#e35:
+    locator: 新聞稿標題及雙方首發應用段落
+    published_date: '2026-07-22'
+    publisher: 奧義賽博科技
+    quote_check: found
+    title: 奧義賽博-KY攜手友訊 簽署全球戰略合作協議
+    url: https://www.cycraft.com/news/dlink-20260722
+  tw.2332#e36:
+    locator: NEC Aterm產品線及具名競爭品牌段落
+    published_date: '2026-07-05'
+    publisher: 經濟日報
+    quote_check: found
+    title: 路由器等網通產品要漲價了 NEC開第一槍最高漲65% 友訊表態將跟進
+    url: https://money.udn.com/money/story/11162/9608587?from=edn_related_storybottom
+  tw.2332#e37:
+    locator: 第11頁，列入合併財務報告之子公司
+    published_date: '2026-11-11'
+    publisher: 友訊科技
+    quote_check: found
+    title: 友訊115年度第三季合併財務報告
+    url: https://www.ir-cloud.com/taiwan/2332/financial/170/CH/202603_2332_AI1_20261111_173858_hQUaBtetHpfa.pdf
+  tw.2332#e38:
+    locator: General information about company，NSE Symbol
+    published_date: '2026-08-01'
+    publisher: 印度國家證券交易所
+    quote_check: found
+    title: D-Link (India) Limited Integrated Filing — IndAS
+    url: https://nsearchives.nseindia.com/corporate/ixbrl/INTEGRATED_FILING_INDAS_181457_01082026144104_iXBRL_WEB.html
+  tw.2332#e39:
+    locator: 第10頁，列入合併財務報告之子公司
+    published_date: '2026-11-11'
+    publisher: 友訊科技
+    quote_check: found
+    title: 友訊115年度第三季合併財務報告
+    url: https://www.ir-cloud.com/taiwan/2332/financial/170/CH/202603_2332_AI1_20261111_173858_hQUaBtetHpfa.pdf
+  tw.2332#e40:
+    locator: 第10頁，列入合併財務報告之子公司
+    published_date: '2026-11-11'
+    publisher: 友訊科技
+    quote_check: found
+    title: 友訊115年度第三季合併財務報告
+    url: https://www.ir-cloud.com/taiwan/2332/financial/170/CH/202603_2332_AI1_20261111_173858_hQUaBtetHpfa.pdf
+  tw.2332#e41:
+    locator: 第10頁，列入合併財務報告之子公司
+    published_date: '2026-11-11'
+    publisher: 友訊科技
+    quote_check: found
+    title: 友訊115年度第三季合併財務報告
+    url: https://www.ir-cloud.com/taiwan/2332/financial/170/CH/202603_2332_AI1_20261111_173858_hQUaBtetHpfa.pdf
+  tw.2332#e42:
+    locator: 第11頁，列入合併財務報告之子公司
+    published_date: '2026-11-11'
+    publisher: 友訊科技
+    quote_check: found
+    title: 友訊115年度第三季合併財務報告
+    url: https://www.ir-cloud.com/taiwan/2332/financial/170/CH/202603_2332_AI1_20261111_173858_hQUaBtetHpfa.pdf
+  tw.2332#e43:
+    locator: 核准設立日期及實收資本額
     published_date: null
-    publisher: 友訊科技股份有限公司
+    publisher: 經濟部商業發展署
+    quote_check: unreachable
+    title: 友訊機器人股份有限公司商工登記
+    url: https://findbiz.nat.gov.tw/fts/company/62124152
+  tw.2332#e44:
+    locator: 第12頁，合併權益，第61頁，個體原始投資及持股
+    published_date: '2026-11-11'
+    publisher: 友訊科技
     quote_check: found
-    title: 產品與服務
-    url: https://company.dlink.com/zh-hant/productandservice/
-  tw.2332#e5:
-    locator: 產品的多樣性－數位家庭設備
+    title: 友訊115年度第三季合併財務報告
+    url: https://www.ir-cloud.com/taiwan/2332/financial/170/CH/202603_2332_AI1_20261111_173858_hQUaBtetHpfa.pdf
+  tw.2332#e45:
+    locator: 第1頁，事實發生日與第3項交易價量
+    published_date: '2026-07-09'
+    publisher: 友訊科技
+    quote_check: found
+    title: Announcement Regarding the Company's Subscription to the Private Placement of Common Shares of AMIGO Technology Inc.
+    url: https://www.ir-cloud.com/taiwan/2332/announce/303/EN/%E8%8B%B1%E6%96%87_337UYFM3HAy9.pdf
+  tw.2332#e46:
+    locator: 第14頁，增資完成日及合併集團持股
+    published_date: '2026-11-11'
+    publisher: 友訊科技
+    quote_check: found
+    title: 友訊115年度第三季合併財務報告
+    url: https://www.ir-cloud.com/taiwan/2332/financial/170/CH/202603_2332_AI1_20261111_173858_hQUaBtetHpfa.pdf
+  tw.2332#e47:
+    locator: 第58頁，關係人進銷貨附註2，第61頁，友訊個體期末持股比例
+    published_date: '2026-11-11'
+    publisher: 友訊科技
+    quote_check: found
+    title: 友訊115年度第三季合併財務報告
+    url: https://www.ir-cloud.com/taiwan/2332/financial/170/CH/202603_2332_AI1_20261111_173858_hQUaBtetHpfa.pdf
+  tw.2332#e48:
+    locator: 財務報告附註，金融資產，參與台鋼建設私募事項
+    published_date: '2026-03-10'
+    publisher: 友訊科技
+    quote_check: found
+    title: 友訊114年度個體財務報告
+    url: https://www.ir-cloud.com/taiwan/2332/financial/167/CH/202504_2332_AI3_20260310_181206_4lcftAHf8PpJ.pdf
+  tw.2332#e49:
+    locator: 財務報告附註，採用權益法之投資，第8項
+    published_date: '2026-03-10'
+    publisher: 友訊科技
+    quote_check: found
+    title: 友訊114年度個體財務報告
+    url: https://www.ir-cloud.com/taiwan/2332/financial/167/CH/202504_2332_AI3_20260310_181206_4lcftAHf8PpJ.pdf
+  tw.2332#e50:
+    locator: 轉投資事業相關資訊，D-Link Deutschland列
+    published_date: '2026-03-10'
+    publisher: 友訊科技
+    quote_check: found
+    title: 友訊114年度個體財務報告
+    url: https://www.ir-cloud.com/taiwan/2332/financial/167/CH/202504_2332_AI3_20260310_181206_4lcftAHf8PpJ.pdf
+  tw.2332#e51:
+    locator: 第11頁，D-Link France股權取得說明
+    published_date: '2026-11-11'
+    publisher: 友訊科技
+    quote_check: found
+    title: 友訊115年度第三季合併財務報告
+    url: https://www.ir-cloud.com/taiwan/2332/financial/170/CH/202603_2332_AI1_20261111_173858_hQUaBtetHpfa.pdf
+  tw.2332#e52:
+    locator: 第11頁，D-Link Iberia股權取得說明
+    published_date: '2026-11-11'
+    publisher: 友訊科技
+    quote_check: found
+    title: 友訊115年度第三季合併財務報告
+    url: https://www.ir-cloud.com/taiwan/2332/financial/170/CH/202603_2332_AI1_20261111_173858_hQUaBtetHpfa.pdf
+  tw.2332#e53:
+    locator: 第54頁，十一、重大之期後事項
     published_date: null
-    publisher: 友訊科技股份有限公司
+    publisher: 友勁科技
     quote_check: found
-    title: 產品與服務
-    url: https://company.dlink.com/zh-hant/productandservice/
-  tw.2332#e6:
-    locator: 產品的多樣性－雲端應用產品解決方案
+    title: 友勁科技113年度合併財務報告
+    url: https://www.cameo.com.tw/wp-content/uploads/2025/03/%40%E5%8F%8B%E5%8B%81113Q4-%E5%90%88%E4%BD%B5%E5%A0%B1%E5%91%8A_%E7%94%A8%E5%8D%B0.pdf
+  tw.2332#e54:
+    locator: 第12頁，關係人間取得使用權資產表
     published_date: null
-    publisher: 友訊科技股份有限公司
+    publisher: 易通展科技
     quote_check: found
-    title: 產品與服務
-    url: https://company.dlink.com/zh-hant/productandservice/
-  tw.2332#e7:
-    locator: PDF第8頁，營收產品別；最右欄2Q26
-    published_date: '2026-09-23'
-    publisher: 友訊科技股份有限公司
+    title: 易通展科技114年度股東常會議事手冊
+    url: https://www.amigo.com.tw/wp-content/uploads/2025/06/114%E5%B9%B4%E5%BA%A6%E8%82%A1%E6%9D%B1%E5%B8%B8%E6%9C%83%E8%AD%B0%E4%BA%8B%E6%89%8B%E5%86%8A.pdf
+  tw.2332#e55:
+    locator: 關係人交易，租賃
+    published_date: null
+    publisher: 聯合光纖通信
     quote_check: found
-    title: 友訊科技2026 Q2法說會
-    url: https://www.ir-cloud.com/taiwan/2332/events/158/CH/2026_Q2_%E6%B3%95%E8%AA%AA%E6%9C%83_CH_B2lB3FUCI2Bm.pdf
-  tw.2332#e8:
-    locator: PDF第8頁，營收產品別；最右欄2Q26
-    published_date: '2026-09-23'
-    publisher: 友訊科技股份有限公司
+    title: 聯合光纖通信113年第二季個體財務報告
+    url: https://www.ufoc.com.tw/file/download/1194/2024Q2-CHT.pdf
+  tw.2332#e56:
+    locator: 重大訊息第3至5項，租賃使用權資產總額及交易相對人
+    published_date: '2024-05-24'
+    publisher: 聯合光纖通信公告，鉅亨網轉載
     quote_check: found
-    title: 友訊科技2026 Q2法說會
-    url: https://www.ir-cloud.com/taiwan/2332/events/158/CH/2026_Q2_%E6%B3%95%E8%AA%AA%E6%9C%83_CH_B2lB3FUCI2Bm.pdf
-  tw.2332#e9:
-    locator: PDF第8頁，營收產品別；最右欄2Q26
-    published_date: '2026-09-23'
-    publisher: 友訊科技股份有限公司
+    title: 聯光通：調整本公司台北辦事處區域案
+    url: https://news.cnyes.com/news/id/5574376
+  tw.2332#e57:
+    locator: 第12頁，合併範圍附註2
+    published_date: '2026-11-11'
+    publisher: 友訊科技
     quote_check: found
-    title: 友訊科技2026 Q2法說會
-    url: https://www.ir-cloud.com/taiwan/2332/events/158/CH/2026_Q2_%E6%B3%95%E8%AA%AA%E6%9C%83_CH_B2lB3FUCI2Bm.pdf
+    title: 友訊115年度第三季合併財務報告
+    url: https://www.ir-cloud.com/taiwan/2332/financial/170/CH/202603_2332_AI1_20261111_173858_hQUaBtetHpfa.pdf
+  tw.2332#e58:
+    locator: 第321筆，統一編號61985836
+    published_date: null
+    publisher: 經濟部商業發展署
+    quote_check: found
+    title: 115年10月公司設立登記清冊
+    url: https://serv.gcis.nat.gov.tw/pub/cmpy/reportAction.do?fileName=11510ALS.pdf&method=report&reportClass=cmpy&subPath=11510
+  tw.2332#e59:
+    locator: 第30頁，金融資產，國票金投資
+    published_date: '2026-03-10'
+    publisher: 友訊科技
+    quote_check: found
+    title: 友訊114年度合併財務報告
+    url: https://www.ir-cloud.com/taiwan/2332/financial/167/CH/202504_2332_AI1_20260310_181032_NEi92n2hLJya.pdf
+  tw.2332#e60:
+    locator: 第15頁，金融資產，國票金部分處分
+    published_date: '2026-11-11'
+    publisher: 友訊科技
+    quote_check: found
+    title: 友訊115年度第三季合併財務報告
+    url: https://www.ir-cloud.com/taiwan/2332/financial/170/CH/202603_2332_AI1_20261111_173858_hQUaBtetHpfa.pdf
+  tw.2332#e61:
+    locator: 第30頁，金融資產，榮剛投資
+    published_date: '2026-03-10'
+    publisher: 友訊科技
+    quote_check: found
+    title: 友訊114年度合併財務報告
+    url: https://www.ir-cloud.com/taiwan/2332/financial/167/CH/202504_2332_AI1_20260310_181032_NEi92n2hLJya.pdf
+  tw.2332#e62:
+    locator: 第15頁，金融資產，榮剛部分處分
+    published_date: '2026-11-11'
+    publisher: 友訊科技
+    quote_check: found
+    title: 友訊115年度第三季合併財務報告
+    url: https://www.ir-cloud.com/taiwan/2332/financial/170/CH/202603_2332_AI1_20261111_173858_hQUaBtetHpfa.pdf
+  tw.2332#e63:
+    locator: 合併基礎附註，D-Link Mediterraneo股權重組
+    published_date: null
+    publisher: D-Link Corporation
+    quote_check: found
+    title: D-Link Consolidated Financial Statements for the Third Quarter of 2025
+    url: https://www.ir-cloud.com/taiwan/2332/financial/166/EN/202503_2332_AIA_20260128_093256_pTBeRHJ6DFnj.pdf
+  tw.2332#e64:
+    locator: 第11頁，列入合併財務報告之子公司
+    published_date: '2026-11-11'
+    publisher: 友訊科技
+    quote_check: found
+    title: 友訊115年度第三季合併財務報告
+    url: https://www.ir-cloud.com/taiwan/2332/financial/170/CH/202603_2332_AI1_20261111_173858_hQUaBtetHpfa.pdf

@@ -17,43 +17,153 @@ industry:
   l3: dist.components
   l3_name: 電子零組件通路
   l3_name_en: Electronic Components Distribution
-primary_chain_position: downstream
-summary_short: 透過子公司經營電子產品製造與通路、精密塑膠及電動工具零組件。
-summary_long: 能率創新透過子公司經營電子產品製造與通路、電動工具與粉末冶金、精密塑膠零組件及金屬加工。2024年電子產品製造及通路占營收38.59%，為最大項目；電動工具及粉末冶金占32.42%，精密塑膠零組件占27.03%。主要子公司包括毅金精密、IKKA-KY、能率網通及宏羚，其中IKKA-KY為集團孫公司。機器人業務由毅金精密製造平價消費型機器手臂。母公司為能率國際，最終控制者為佳美投資。
+primary_chain_position: not_applicable
+summary_short: 營收以電子零組件通路及製造為首，另有精密塑膠件與電動工具零件。
+summary_long: 能率創新經營電子零組件通路、精密塑膠件及電動工具零件製造。2026年前三季合併營收約新台幣68.42億元，其中電子零組件通路事業群占42.45%，精密塑膠占34.46%，電動工具及粉末冶金占22.03%。子公司第一化成生產車用精密塑膠射出件及模組，銷售客戶包括住友電裝與AISIN，Toyota及Honda為終端應用車廠。子公司能率網通銷售事務機及電子零組件，毅金精密生產協作型機器手臂。能率創新另透過子公司Gold Market參與投資Mantis Robotics。
 segments:
 - evidence_ids:
-  - e1
-  id: seg_electronics
-  name: 電子產品製造及通路
-  period: '2024'
-  revenue_share_pct: 38.59
+  - e02
+  - e03
+  id: electronics
+  name: 電子零組件通路事業群
+  period: 2026年前三季
+  revenue_share_pct: 42.45
 - evidence_ids:
-  - e1
-  id: seg_tools
-  name: 電動手工具及粉末冶金
-  period: '2024'
-  revenue_share_pct: 32.42
+  - e02
+  - e06
+  id: precision_plastics
+  name: 精密塑膠事業群
+  period: 2026年前三季
+  revenue_share_pct: 34.46
 - evidence_ids:
-  - e1
-  id: seg_plastics
-  name: 精密塑膠零組件
-  period: '2024'
-  revenue_share_pct: 27.03
+  - e02
+  - e07
+  id: tools_powder
+  name: 電動工具及粉末冶金事業群
+  period: 2026年前三季
+  revenue_share_pct: 22.03
 - evidence_ids:
-  - e1
-  id: seg_metal
-  name: 金屬加工產品及塑膠製品
-  period: '2024'
-  revenue_share_pct: 1.96
-main_theme: theme.robotics
+  - e02
+  - e08
+  id: metal_plastics
+  name: 金屬及塑膠事業群
+  period: 2026年前三季
+  revenue_share_pct: 1.05
+main_theme: theme.ev
 themes:
 - also: []
+  stage: parts
+  theme: theme.ev
+  tier: midstream
+- also:
+  - stage: components
+    tier: upstream
   stage: system
   theme: theme.robotics
   tier: downstream
 relations:
-  parents:
+  customers:
   - as_of: '2025-12-31'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 能率網通的銷貨客戶
+    details:
+    - 能率網通的銷貨客戶
+    edge: ebb3edf3517d5
+    evidence_level: primary
+    id: org.avx
+    name: AVX
+    ranking_basis: disclosed
+    share_basis: revenue
+    share_pct: 30.81
+    weight: 1
+  - as_of: '2025-03-25'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 第一化成控股的車用零組件客戶
+    details:
+    - 第一化成控股的車用零組件客戶
+    edge: e8302e7094355
+    evidence_level: primary
+    id: org.sumitomo-wiring-systems
+    name: 住友電裝株式會社
+    ranking_basis: disclosed
+    share_basis: revenue
+    share_pct: 28
+    weight: 1
+  - as_of: '2025-03-25'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 第一化成控股的車用零組件客戶
+    details:
+    - 第一化成控股的車用零組件客戶
+    edge: ead2437e72e1f
+    evidence_level: primary
+    id: jp.7259
+    name: AISIN
+    ranking_basis: disclosed
+    share_basis: revenue
+    share_pct: 18
+    weight: 1
+  - as_of: '2024-12-31'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 電動工具及粉末冶金事業客戶
+    details:
+    - 電動工具及粉末冶金事業客戶
+    edge: e613e4737f000
+    evidence_level: primary
+    id: jp.6586
+    name: Makita
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2013-05-02'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 歷史數位相機機殼客戶
+    details:
+    - 歷史數位相機機殼客戶
+    edge: ea392b0be024d
+    evidence_level: primary
+    id: jp.7731
+    name: Nikon
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-11-13'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 歷史相機機殼客戶
+    details:
+    - 歷史相機機殼客戶
+    - 深圳禮興的精密齒輪客戶
+    edge: ee7771633cbef
+    evidence_level: primary
+    id: jp.7751
+    name: Canon
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2024-12-31'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 電動工具傳動器齒輪箱
+    details:
+    - 電動工具傳動器齒輪箱
+    edge: e9f99018219ad
+    evidence_level: primary
+    id: org.robert-bosch
+    name: Robert Bosch GmbH
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  parents:
+  - as_of: '2026-09-30'
     confidence: ai_cross_checked
     counterparty_shares: []
     detail: 母公司
@@ -67,27 +177,42 @@ relations:
     share_basis: null
     share_pct: null
     weight: 1
-  - as_of: '2025-12-31'
+  - as_of: '2026-09-30'
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 最終控制者
+    detail: 最終母公司
     details:
-    - 最終控制者
-    edge: e2144d4b56884
+    - 最終母公司
+    edge: ec0099d4fe0ec
     evidence_level: primary
-    id: org.jia-mei-investment
+    id: org.jiamei-investment
     name: 佳美投資股份有限公司
     ranking_basis: unranked
     share_basis: null
     share_pct: null
     weight: 1
-  subsidiaries:
-  - as_of: '2025-12-31'
+  partners:
+  - as_of: '2025-12-04'
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 主要製造及通路子公司
+    detail: 機器人在亞洲部分地區的銷售代理
     details:
-    - 主要製造及通路子公司
+    - 機器人在亞洲部分地區的銷售代理
+    edge: eb62591870a96
+    evidence_level: primary
+    id: org.mantis-robotics
+    name: Mantis Robotics
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  subsidiaries:
+  - as_of: '2026-09-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 事務機及電子零組件子公司
+    details:
+    - 事務機及電子零組件子公司
     - 具控制力之母公司
     edge: efb83a8dc4f73
     evidence_level: primary
@@ -97,26 +222,54 @@ relations:
     share_basis: null
     share_pct: null
     weight: 2
-  - as_of: 2025-12
+  - as_of: '2026-09-30'
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 主要製造子公司
+    detail: 光學器具及精密模具子公司
     details:
-    - 主要製造子公司
-    edge: e7e285b5ec51c
+    - 光學器具及精密模具子公司
+    edge: ec09faa406736
     evidence_level: primary
-    id: org.jbon
+    id: org.avy-industrial
+    name: 應華工業股份有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-09-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 冶金及機械零組件子公司
+    details:
+    - 冶金及機械零組件子公司
+    edge: e307a648fef16
+    evidence_level: primary
+    id: org.jbon-international
+    name: 捷邦國際科技股份有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-09-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 電動工具與協作型機器手臂子公司
+    details:
+    - 電動工具與協作型機器手臂子公司
+    edge: e2650af577da4
+    evidence_level: primary
+    id: org.yi-jin-precision
     name: 毅金精密股份有限公司
     ranking_basis: unranked
     share_basis: null
     share_pct: null
     weight: 1
-  - as_of: '2025-12-31'
+  - as_of: '2026-09-30'
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: IKKA-KY為納入合併報表的孫公司
+    detail: 精密塑膠製造子公司
     details:
-    - IKKA-KY為納入合併報表的孫公司
+    - 精密塑膠製造子公司
     edge: e524c2c4ee9ac
     evidence_level: primary
     id: tw.2250
@@ -125,12 +278,26 @@ relations:
     share_basis: null
     share_pct: null
     weight: 1
-  - as_of: 2025-12
+  - as_of: '2026-09-30'
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 主要通路子公司
+    detail: 透過能率網通納入合併的子公司
     details:
-    - 主要通路子公司
+    - 透過能率網通納入合併的子公司
+    edge: ee07be73a3eca
+    evidence_level: primary
+    id: tw.5348
+    name: 正能量智能
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-09-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 電腦周邊耗材通路子公司
+    details:
+    - 電腦周邊耗材通路子公司
     edge: edd1e944298ae
     evidence_level: primary
     id: tw.7885
@@ -139,88 +306,708 @@ relations:
     share_basis: null
     share_pct: null
     weight: 1
+  suppliers:
+  - as_of: '2025-12-31'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 能率網通的被動元件供應商
+    details:
+    - 能率網通的被動元件供應商
+    edge: e79a01fa419a8
+    evidence_level: primary
+    id: tw.6173
+    name: 信昌電
+    ranking_basis: disclosed
+    share_basis: purchases
+    share_pct: 32.77
+    weight: 1
+  transactions:
+  - amount: 新臺幣191,920,702元
+    as_of: '2026-11-18'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 宏羚擬收購佳能國際OA事業群
+    details:
+    - 宏羚擬收購佳能國際OA事業群
+    edge: e4fbd51347c96
+    event_date: '2026-10-30'
+    events:
+    - amount: 新臺幣191,920,702元
+      detail: 宏羚擬收購佳能國際OA事業群
+      event_date: '2026-10-30'
+    evidence_level: primary
+    id: org.ability-corporation-taiwan
+    name: 佳能國際股份有限公司
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: 新台幣468,000,000元
+    as_of: 2026-01
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 精視資產管理取得五股土地及廠房
+    details:
+    - 精視資產管理取得五股土地及廠房
+    edge: eab150a337c22
+    event_date: '2025-10-28'
+    events:
+    - amount: 新台幣468,000,000元
+      detail: 精視資產管理取得五股土地及廠房
+      event_date: '2025-10-28'
+    evidence_level: primary
+    id: org.hnfh-asset-management
+    name: 華南金資產管理股份有限公司
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: 新台幣3,500萬元
+    as_of: '2025-09-22'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 能率網通認購愛能視增資取得控制
+    details:
+    - 能率網通認購愛能視增資取得控制
+    edge: e12480a034a2c
+    event_date: null
+    events:
+    - amount: 新台幣3,500萬元
+      detail: 能率網通認購愛能視增資取得控制
+      event_date: null
+    evidence_level: primary
+    id: org.ilens
+    name: 愛能視股份有限公司
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: null
+    as_of: '2024-05-01'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 毅金精密吸收合併捷邦精密
+    details:
+    - 毅金精密吸收合併捷邦精密
+    edge: e3ecb726c7658
+    event_date: null
+    events:
+    - amount: null
+      detail: 毅金精密吸收合併捷邦精密
+      event_date: null
+    evidence_level: primary
+    id: org.jbon-precision
+    name: 捷邦精密股份有限公司
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: 新台幣2,135.6萬元
+    as_of: '2024-12-31'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 宏羚處分佳能國際股權予佳美投資
+    details:
+    - 宏羚處分佳能國際股權予佳美投資
+    edge: e69eec61a7623
+    event_date: '2024-03-18'
+    events:
+    - amount: 新台幣2,135.6萬元
+      detail: 宏羚處分佳能國際股權予佳美投資
+      event_date: '2024-03-18'
+    evidence_level: primary
+    id: org.jiamei-investment
+    name: 佳美投資股份有限公司
+    ranking_basis: unranked
+    role: seller
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: 新台幣2.2億元
+    as_of: '2024-06-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 透過能鼎取得策略持股
+    details:
+    - 透過能鼎取得策略持股
+    edge: ecf25f232ac51
+    event_date: null
+    events:
+    - amount: 新台幣2.2億元
+      detail: 透過能鼎取得策略持股
+      event_date: null
+    evidence_level: primary
+    id: org.jiawang-capital
+    name: 佳旺資本股份有限公司
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: 新台幣3,000萬元
+    as_of: '2026-02-26'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 能率網通出資設立資產管理子公司
+    details:
+    - 能率網通出資設立資產管理子公司
+    - 精能光學取得五股廠房使用權資產
+    edge: e39e12be8a250
+    event_date: '2026-02-26'
+    events:
+    - amount: 新台幣88,209,468元
+      detail: 精能光學取得五股廠房使用權資產
+      event_date: '2026-02-26'
+    - amount: 新台幣3,000萬元
+      detail: 能率網通出資設立資產管理子公司
+      event_date: null
+    evidence_level: primary
+    id: org.jingshi-asset-management
+    name: 精視資產管理股份有限公司
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: 美金1元
+    as_of: '2025-11-01'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 香港第一化成取得Shine Trade股權
+    details:
+    - 香港第一化成取得Shine Trade股權
+    edge: e480950198890
+    event_date: null
+    events:
+    - amount: 美金1元
+      detail: 香港第一化成取得Shine Trade股權
+      event_date: null
+    evidence_level: primary
+    id: org.li-xing-plastics
+    name: 禮興塑膠有限公司
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: null
+    as_of: '2025-12-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 參與AI軟體公司A輪募資
+    details:
+    - 參與AI軟體公司A輪募資
+    edge: efa47953dab85
+    event_date: '2025-12-30'
+    events:
+    - amount: null
+      detail: 參與AI軟體公司A輪募資
+      event_date: '2025-12-30'
+    evidence_level: primary
+    id: org.linker-vision
+    name: 鑫蘊林科股份有限公司
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: null
+    as_of: '2025-12-31'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 透過Gold Market參與股權投資
+    details:
+    - 透過Gold Market參與股權投資
+    edge: e2b4c8fed3c1d
+    event_date: '2025-03-04'
+    events:
+    - amount: null
+      detail: 透過Gold Market參與股權投資
+      event_date: '2025-03-04'
+    evidence_level: primary
+    id: org.mantis-robotics
+    name: Mantis Robotics
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: 美金3,538,278元及美金8,981,572元
+    as_of: '2026-09-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 毅金精密受讓三家境外公司股權案
+    details:
+    - 毅金精密受讓三家境外公司股權案
+    edge: e87486bce5585
+    event_date: '2026-08-12'
+    events:
+    - amount: 美金3,538,278元及美金8,981,572元
+      detail: 毅金精密受讓三家境外公司股權案
+      event_date: '2026-08-12'
+    evidence_level: primary
+    id: org.phoenix-place-holdings
+    name: Phoenix Place Holdings Limited
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: 不超過新臺幣135,000仟元
+    as_of: '2026-11-13'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 第一化成控股決議認購毅金精密新股
+    details:
+    - 第一化成控股決議認購毅金精密新股
+    edge: e8a993556f311
+    event_date: '2026-08-12'
+    events:
+    - amount: 不超過新臺幣135,000仟元
+      detail: 第一化成控股決議認購毅金精密新股
+      event_date: '2026-08-12'
+    evidence_level: primary
+    id: org.yi-jin-precision
+    name: 毅金精密股份有限公司
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: 新台幣9,610.1萬元
+    as_of: '2024-12-31'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 宏羚處分佳能國際股權予佳能企業
+    details:
+    - 宏羚處分佳能國際股權予佳能企業
+    edge: e3ff374f847e2
+    event_date: '2024-03-18'
+    events:
+    - amount: 新台幣9,610.1萬元
+      detail: 宏羚處分佳能國際股權予佳能企業
+      event_date: '2024-03-18'
+    evidence_level: primary
+    id: tw.2374
+    name: 佳能
+    ranking_basis: unranked
+    role: seller
+    share_basis: null
+    share_pct: null
+    weight: 1
+unresolved_mentions:
+- 合併財報以SU公司、BO公司列示的重要銷貨客戶
+- 2024年度年報以A公司列示的銷貨客戶
+- 能率網通旗下深圳禮興於2026年放量出貨的中國機器人業者
+- 能率網通具名列為AVX的銷貨客戶之完整法人名稱
 website: www.avy.com.tw
 tax_id: '84901089'
 incorporated: '1994-12-29'
 listed: '1999-06-14'
-as_of: '2026-10-20'
+as_of: '2026-12-03'
 confidence: ai_cross_checked
 has_research: true
 evidence:
-  tw.5392#e1:
-    locator: 第60頁，主要產品之營業比重：113年度
+  tw.5392#e01:
+    locator: 公司基本資料、公司名稱沿革
     published_date: null
+    publisher: 經濟部商業發展署
+    quote_check: found
+    title: 能率創新股份有限公司商工登記公示資料
+    url: https://findbiz.nat.gov.tw/fts/company/84901089
+  tw.5392#e02:
+    locator: 第77頁，附註十四，2026年前三季部門收入
+    published_date: '2026-11-13'
     publisher: 能率創新股份有限公司
     quote_check: found
-    title: 能率創新113年度年報
-    url: https://www.avy.com.tw/download/shareholders_meeting/2025-3.pdf
+    title: 2026年第三季合併財務報告
+    url: https://www.avy.com.tw/download/finance_report/2026-3.pdf#page=77
+  tw.5392#e03:
+    locator: 第76頁，附註十四，部門業務
+    published_date: '2026-11-13'
+    publisher: 能率創新股份有限公司
+    quote_check: found
+    title: 2026年第三季合併財務報告
+    url: https://www.avy.com.tw/download/finance_report/2026-3.pdf#page=76
+  tw.5392#e04:
+    locator: 第94頁，附註十四，產品別收入
+    published_date: '2026-03-26'
+    publisher: 能率創新股份有限公司
+    quote_check: found
+    title: 2025年度合併財務報告
+    url: https://www.avy.com.tw/download/finance_report/2025-4.pdf#page=94
+  tw.5392#e05:
+    locator: 第16頁，附註四，能率網通列
+    published_date: '2026-11-13'
+    publisher: 能率創新股份有限公司
+    quote_check: found
+    title: 2026年第三季合併財務報告
+    url: https://www.avy.com.tw/download/finance_report/2026-3.pdf#page=16
+  tw.5392#e06:
+    locator: 關於第一化成，主要產品
+    published_date: null
+    publisher: 第一化成控股（開曼）股份有限公司
+    quote_check: found
+    title: 公司介紹
+    url: https://www.ikka.com.tw/msg/message-Company-Profile.html
+  tw.5392#e07:
+    locator: 第76頁，附註十四，部門業務
+    published_date: '2026-11-13'
+    publisher: 能率創新股份有限公司
+    quote_check: found
+    title: 2026年第三季合併財務報告
+    url: https://www.avy.com.tw/download/finance_report/2026-3.pdf#page=76
+  tw.5392#e08:
+    locator: 第76頁，附註十四，部門業務
+    published_date: '2026-11-13'
+    publisher: 能率創新股份有限公司
+    quote_check: found
+    title: 2026年第三季合併財務報告
+    url: https://www.avy.com.tw/download/finance_report/2026-3.pdf#page=76
+  tw.5392#e09:
+    locator: 第56頁，附註七，母公司與最終控制者
+    published_date: '2026-11-13'
+    publisher: 能率創新股份有限公司
+    quote_check: found
+    title: 2026年第三季合併財務報告
+    url: https://www.avy.com.tw/download/finance_report/2026-3.pdf#page=56
   tw.5392#e10:
-    locator: 第60頁，公司目前之商品（服務）項目
-    published_date: null
+    locator: 第16頁，附註四，IKKA Holdings列
+    published_date: '2026-11-13'
     publisher: 能率創新股份有限公司
     quote_check: found
-    title: 能率創新113年度年報
-    url: https://www.avy.com.tw/download/shareholders_meeting/2025-3.pdf
+    title: 2026年第三季合併財務報告
+    url: https://www.avy.com.tw/download/finance_report/2026-3.pdf#page=16
   tw.5392#e11:
+    locator: 第5頁，重要子公司
+    published_date: '2025-12-04'
+    publisher: 能率創新股份有限公司
+    quote_check: found
+    title: 能率創新2025年12月法人說明會簡報
+    url: https://www.avy.com.tw/download/legal_seminars/2025zh.pdf#page=5
+  tw.5392#e12:
+    locator: 第16頁，附註四，宏羚列
+    published_date: '2026-11-13'
+    publisher: 能率創新股份有限公司
+    quote_check: found
+    title: 2026年第三季合併財務報告
+    url: https://www.avy.com.tw/download/finance_report/2026-3.pdf#page=16
+  tw.5392#e13:
+    locator: 第6頁，會計師核閱報告，其他事項
+    published_date: '2026-11-13'
+    publisher: 能率創新股份有限公司
+    quote_check: found
+    title: 2026年第三季合併財務報告
+    url: https://www.avy.com.tw/download/finance_report/2026-3.pdf#page=6
+  tw.5392#e14:
+    locator: 第87頁，附表七，捷邦國際列
+    published_date: '2026-11-13'
+    publisher: 能率創新股份有限公司
+    quote_check: found
+    title: 2026年第三季合併財務報告
+    url: https://www.avy.com.tw/download/finance_report/2026-3.pdf#page=87
+  tw.5392#e15:
+    locator: 第16頁，附註四，應華工業列
+    published_date: '2026-11-13'
+    publisher: 能率創新股份有限公司
+    quote_check: found
+    title: 2026年第三季合併財務報告
+    url: https://www.avy.com.tw/download/finance_report/2026-3.pdf#page=16
+  tw.5392#e16:
+    locator: 印刷頁73，市場及產銷概況
+    published_date: '2025-05-19'
+    publisher: 能率創新股份有限公司
+    quote_check: found
+    title: 能率創新2024年度年報
+    url: https://www.avy.com.tw/download/shareholders_meeting/2025-3.pdf
+  tw.5392#e17:
+    locator: 第17頁，附註四，日本第一化成列
+    published_date: '2026-11-13'
+    publisher: 能率創新股份有限公司
+    quote_check: found
+    title: 2026年第三季合併財務報告
+    url: https://www.avy.com.tw/download/finance_report/2026-3.pdf#page=17
+  tw.5392#e18:
+    locator: 印刷頁73，電動手工具及粉末冶金業務市場概況
+    published_date: '2025-05-19'
+    publisher: 能率創新股份有限公司
+    quote_check: found
+    title: 能率創新2024年度年報
+    url: https://www.avy.com.tw/download/shareholders_meeting/2025-3.pdf
+  tw.5392#e19:
+    locator: 電子零組件應用
+    published_date: null
+    publisher: 能率創新股份有限公司
+    quote_check: found
+    title: 產品應用
+    url: https://www.avy.com.tw/application.html
+  tw.5392#e20:
     locator: 第10頁，機器人事業發展
-    published_date: null
+    published_date: '2025-12-04'
     publisher: 能率創新股份有限公司
     quote_check: found
-    title: 能率創新2025年法人說明會簡報
-    url: https://www.avy.com.tw/download/legal_seminars/2025zh.pdf
-  tw.5392#e2:
-    locator: 第94頁，產品別資訊，114年度欄
-    published_date: null
+    title: 能率創新2025年12月法人說明會簡報
+    url: https://www.avy.com.tw/download/legal_seminars/2025zh.pdf#page=10
+  tw.5392#e21:
+    locator: 毅金精密協作機器手臂段落
+    published_date: '2026-08-13'
+    publisher: 中央社
+    quote_check: found
+    title: 能率創新：布局機器人、車用兩大成長引擎
+    url: https://www.cna.com.tw/news/afe/202608130341.aspx
+  tw.5392#e22:
+    locator: 深圳禮興供應關係段落
+    published_date: '2026-11-13'
+    publisher: 中央社
+    quote_check: found
+    title: 能率創新前3季每股賺0.63元　推進智慧零組件公司併購
+    url: https://www.cna.com.tw/news/afe/202611130256.aspx
+  tw.5392#e23:
+    locator: 第18頁，附註四，正能量智能列
+    published_date: '2026-11-13'
     publisher: 能率創新股份有限公司
     quote_check: found
-    title: 能率創新114年度及113年度合併財務報告
-    url: https://www.avy.com.tw/download/finance_report/2025-4.pdf
-  tw.5392#e3:
-    locator: 第5頁，公司基本資料／重要子公司
+    title: 2026年第三季合併財務報告
+    url: https://www.avy.com.tw/download/finance_report/2026-3.pdf#page=18
+  tw.5392#e24:
+    locator: 第12頁，主要客戶別營收結構圖，住友電裝及AISIN標籤
+    published_date: '2025-03-25'
+    publisher: 第一化成控股（開曼）股份有限公司
+    quote_check: found
+    title: 第一化成控股2025年3月25日法人說明會簡報
+    url: https://www.ikka.com.tw/proimages/pdf/2025/2025.03.25_IKKA%28KY%29_%E6%B3%95%E4%BA%BA%E8%AA%AA%E6%98%8E%E6%9C%83%E6%9C%83%E7%B0%A1%E5%A0%B1%E8%B3%87%E6%96%99-%E4%B8%AD%E6%96%87.pdf#page=12
+  tw.5392#e25:
+    locator: PDF第119頁，銷售集中風險
     published_date: null
+    publisher: 第一化成控股（開曼）股份有限公司
+    quote_check: found
+    title: 第一化成控股公開說明書
+    url: https://www.ikka.com.tw/proimages/com/Shareholders/2023-0921-annual_report.pdf#page=119
+  tw.5392#e26:
+    locator: PDF第119頁，銷售集中風險
+    published_date: null
+    publisher: 第一化成控股（開曼）股份有限公司
+    quote_check: found
+    title: 第一化成控股公開說明書
+    url: https://www.ikka.com.tw/proimages/com/Shareholders/2023-0921-annual_report.pdf#page=119
+  tw.5392#e27:
+    locator: PDF第45頁，市場及產銷概況
+    published_date: null
+    publisher: 捷邦國際科技股份有限公司
+    quote_check: found
+    title: 捷邦國際科技公開說明書
+    url: https://www.twfhcsec.com.tw/fileredirect.aspx?Path=%2Fdoclib6%2F%E6%AA%94%E6%A1%88%2F%E5%85%AC%E9%96%8B%E8%AA%AA%E6%98%8E%E6%9B%B8-1566%E6%8D%B7%E9%82%A6.pdf#page=45
+  tw.5392#e28:
+    locator: 機殼業務段落
+    published_date: '2013-05-02'
+    publisher: MoneyDJ理財網
+    quote_check: found
+    title: 應華發展相機鏡頭環，已打入兩大日系品牌廠
+    url: https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=d9355e7a-a5bf-4e4e-921c-d6d0664fc730
+  tw.5392#e29:
+    locator: 數位相機代工及應華客戶段落，MoneyDJ轉載
+    published_date: null
+    publisher: 先探投資周刊
+    quote_check: found
+    title: 台商回台押很大　資產已經出現新價值
+    url: https://www.moneydj.com/Z/ZC/ZC1/ZC1Z/ZC1Z.djhtm?a=189A2BE2-D0A6-429C-A9C9-960F612A8CF9
+  tw.5392#e30:
+    locator: 相機鏡頭環段落
+    published_date: '2013-05-02'
+    publisher: MoneyDJ理財網
+    quote_check: found
+    title: 應華發展相機鏡頭環，已打入兩大日系品牌廠
+    url: https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=d9355e7a-a5bf-4e4e-921c-d6d0664fc730
+  tw.5392#e31:
+    locator: 印刷頁58，主要原料之供應狀況
+    published_date: '2026-06-08'
+    publisher: 能率網通股份有限公司
+    quote_check: unreachable
+    title: 能率網通2025年度年報
+    url: https://financialfilings.com/filings/abico-netcom-co-ltd/annual-report/2026/49213367/
+  tw.5392#e32:
+    locator: 印刷頁59，百分之十以上進貨供應商名單
+    published_date: '2026-06-08'
+    publisher: 能率網通股份有限公司
+    quote_check: found
+    title: 能率網通2025年度年報
+    url: https://cdn.financialreports.eu/financialreports/media/filings/72757/2026/RNS/72757_rns_2026-07-09_4be32cad-0002-4838-8802-8dcb8376baa4.pdf#page=63
+  tw.5392#e33:
+    locator: 印刷頁59，百分之十以上銷貨客戶名單
+    published_date: '2026-06-08'
+    publisher: 能率網通股份有限公司
+    quote_check: found
+    title: 能率網通2025年度年報
+    url: https://cdn.financialreports.eu/financialreports/media/filings/72757/2026/RNS/72757_rns_2026-07-09_4be32cad-0002-4838-8802-8dcb8376baa4.pdf#page=63
+  tw.5392#e34:
+    locator: 第10頁，製造與代理美國機器人
+    published_date: '2025-12-04'
     publisher: 能率創新股份有限公司
     quote_check: found
-    title: 能率創新2025年法人說明會簡報
-    url: https://www.avy.com.tw/download/legal_seminars/2025zh.pdf
-  tw.5392#e4:
-    locator: 第56頁，附註六（十五）
-    published_date: null
+    title: 能率創新2025年12月法人說明會簡報
+    url: https://www.avy.com.tw/download/legal_seminars/2025zh.pdf#page=10
+  tw.5392#e35:
+    locator: 首段，亞洲銷售代理權
+    published_date: '2025-12-04'
+    publisher: 中央社
+    quote_check: found
+    title: 能率集團：擬銷售美系機器人　布局歐日機器人市場
+    url: https://www.cna.com.tw/news/afe/202512040285.aspx
+  tw.5392#e36:
+    locator: 第98頁，附表三，期末持有之重大有價證券
+    published_date: '2026-03-26'
     publisher: 能率創新股份有限公司
     quote_check: found
-    title: 能率創新114年度及113年度合併財務報告
-    url: https://www.avy.com.tw/download/finance_report/2025-4.pdf
-  tw.5392#e5:
-    locator: 第77頁，附註七（一）母公司與最終控制者
-    published_date: null
+    title: 2025年度合併財務報告
+    url: https://www.avy.com.tw/download/finance_report/2025-4.pdf#page=98
+  tw.5392#e37:
+    locator: 首段，元大證券轉載
+    published_date: '2025-03-06'
+    publisher: 工商時報
+    quote_check: not_found
+    title: 擁抱機器人 能率集團閃金光
+    url: https://www.yuanta.com.tw/eYuanta/Securities/News/GetAPItem?Type=StockHotNews&id=202503060080939
+  tw.5392#e38:
+    locator: 第九案，鑫蘊林科獲投資訊
+    published_date: '2026-02-06'
+    publisher: 臺灣新創資訊平台FINDIT
+    quote_check: found
+    title: 臺灣新創獲投觀測：2025年11-12月臺灣新創募資亮點一次看
+    url: https://findit.sme.gov.tw/tw/Res/2540
+  tw.5392#e39:
+    locator: 首段，募資金額及領投方
+    published_date: '2025-12-31'
+    publisher: Linker Vision
+    quote_check: found
+    title: Linker Vision Raises US$35 Million Series-A to Accelerate Global AI Ecosystem
+    url: https://www.linkervision.com/post/linker-vision-raises-us-35-million-series-a-to-accelerate-global-ai-ecosystem
+  tw.5392#e40:
+    locator: 第51頁，附註六，採用權益法之投資
+    published_date: '2025-03-24'
     publisher: 能率創新股份有限公司
     quote_check: found
-    title: 能率創新114年度及113年度合併財務報告
-    url: https://www.avy.com.tw/download/finance_report/2025-4.pdf
-  tw.5392#e6:
-    locator: 第77頁，附註七（一）母公司與最終控制者
-    published_date: null
+    title: 2024年度合併財務報告
+    url: https://www.avy.com.tw/download/finance_report/2024-4.pdf#page=51
+  tw.5392#e41:
+    locator: 第88頁，附表七，能鼎投資佳旺資本列
+    published_date: '2026-11-13'
     publisher: 能率創新股份有限公司
     quote_check: found
-    title: 能率創新114年度及113年度合併財務報告
-    url: https://www.avy.com.tw/download/finance_report/2025-4.pdf
-  tw.5392#e7:
-    locator: 第60頁，公司目前之商品（服務）項目
-    published_date: null
+    title: 2026年第三季合併財務報告
+    url: https://www.avy.com.tw/download/finance_report/2026-3.pdf#page=88
+  tw.5392#e42:
+    locator: 第29頁，附註四註13
+    published_date: '2025-03-24'
     publisher: 能率創新股份有限公司
     quote_check: found
-    title: 能率創新113年度年報
-    url: https://www.avy.com.tw/download/shareholders_meeting/2025-3.pdf
-  tw.5392#e8:
-    locator: 第81頁，主要產品用途
-    published_date: null
+    title: 2024年度合併財務報告
+    url: https://www.avy.com.tw/download/finance_report/2024-4.pdf#page=29
+  tw.5392#e43:
+    locator: 第29頁，附註四註16
+    published_date: '2025-03-24'
     publisher: 能率創新股份有限公司
     quote_check: found
-    title: 能率創新113年度年報
-    url: https://www.avy.com.tw/download/shareholders_meeting/2025-3.pdf
-  tw.5392#e9:
-    locator: 第81頁，主要產品用途
-    published_date: null
+    title: 2024年度合併財務報告
+    url: https://www.avy.com.tw/download/finance_report/2024-4.pdf#page=29
+  tw.5392#e44:
+    locator: 第79頁，附註七，佳美投資受讓列
+    published_date: '2026-03-26'
     publisher: 能率創新股份有限公司
     quote_check: found
-    title: 能率創新113年度年報
-    url: https://www.avy.com.tw/download/shareholders_meeting/2025-3.pdf
+    title: 2025年度合併財務報告
+    url: https://www.avy.com.tw/download/finance_report/2025-4.pdf#page=79
+  tw.5392#e45:
+    locator: 第79頁，附註七，佳能企業受讓列
+    published_date: '2026-03-26'
+    publisher: 能率創新股份有限公司
+    quote_check: found
+    title: 2025年度合併財務報告
+    url: https://www.avy.com.tw/download/finance_report/2025-4.pdf#page=79
+  tw.5392#e46:
+    locator: 合併基礎，愛能視增資註記
+    published_date: null
+    publisher: 能率網通股份有限公司
+    quote_check: unreachable
+    title: 能率網通2025年度合併財務報告
+    url: https://financialfilings.com/filings/abico-netcom-co-ltd/annual-report/2026/49212873/
+  tw.5392#e47:
+    locator: 第20頁，附註四註7
+    published_date: '2026-11-13'
+    publisher: 能率創新股份有限公司
+    quote_check: found
+    title: 2026年第三季合併財務報告
+    url: https://www.avy.com.tw/download/finance_report/2026-3.pdf#page=20
+  tw.5392#e48:
+    locator: 第21頁，附註四註8
+    published_date: '2026-11-13'
+    publisher: 能率創新股份有限公司
+    quote_check: found
+    title: 2026年第三季合併財務報告
+    url: https://www.avy.com.tw/download/finance_report/2026-3.pdf#page=21
+  tw.5392#e49:
+    locator: 公開資訊觀測站重大訊息第1至6項，鉅亨網轉載
+    published_date: '2025-10-28'
+    publisher: 能率網通股份有限公司
+    quote_check: found
+    title: 能率網通代子公司精視資產管理公告取得不動產
+    url: https://m.cnyes.com/news/id/6207329
+  tw.5392#e50:
+    locator: 公開資訊觀測站重大訊息第1至7項，鉅亨網轉載
+    published_date: '2026-02-26'
+    publisher: 能率網通股份有限公司
+    quote_check: found
+    title: 能率網通代重要子公司精能光學公告向關係人取得不動產使用權資產
+    url: https://news.cnyes.com/news/id/6355502
+  tw.5392#e51:
+    locator: 第55頁，附註六，企業合併
+    published_date: '2026-11-13'
+    publisher: 能率創新股份有限公司
+    quote_check: found
+    title: 2026年第三季合併財務報告
+    url: https://www.avy.com.tw/download/finance_report/2026-3.pdf#page=55
+  tw.5392#e52:
+    locator: 關於第一化成，Shine Trade收購
+    published_date: null
+    publisher: 第一化成控股（開曼）股份有限公司
+    quote_check: found
+    title: 公司介紹
+    url: https://www.ikka.com.tw/msg/message-Company-Profile.html
+  tw.5392#e53:
+    locator: 公開資訊觀測站重大訊息第1至3項及第15項，PChome轉載
+    published_date: '2026-08-12'
+    publisher: 能率創新股份有限公司
+    quote_check: not_found
+    title: 能率代重要子公司毅金精密公告受讓股權
+    url: https://stock.pchome.com.tw/m/news/cat2/20260812/9700005392202608122.html
+  tw.5392#e54:
+    locator: 第88頁，附表七，Phoenix Place持股
+    published_date: '2026-11-13'
+    publisher: 能率創新股份有限公司
+    quote_check: found
+    title: 2026年第三季合併財務報告
+    url: https://www.avy.com.tw/download/finance_report/2026-3.pdf#page=88
+  tw.5392#e55:
+    locator: 第62頁，附註十一，重大期後事項
+    published_date: '2026-11-13'
+    publisher: 能率創新股份有限公司
+    quote_check: found
+    title: 2026年第三季合併財務報告
+    url: https://www.avy.com.tw/download/finance_report/2026-3.pdf#page=62
+  tw.5392#e56:
+    locator: 公開資訊觀測站重大訊息，交易對象及收購價款，MoneyDJ轉載
+    published_date: '2026-10-30'
+    publisher: 宏羚股份有限公司
+    quote_check: found
+    title: 宏羚董事會決議通過擬以發行新股及現金收購佳能國際OA事業群
+    url: https://m.moneydj.com/f1a.aspx?a=2ae12a33-9975-48ae-bfad-42aed04b31cc&c=MB00
+  tw.5392#e57:
+    locator: 公開資訊觀測站重大訊息第5項，非凡新聞轉載
+    published_date: '2026-11-18'
+    publisher: 宏羚股份有限公司
+    quote_check: found
+    title: 宏羚股東臨時會決議通過收購佳能國際OA事業群案
+    url: https://news.ustv.com.tw/companynews/272396

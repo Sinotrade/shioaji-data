@@ -17,25 +17,25 @@ industry:
   l3: comp.connector
   l3_name: 連接器與線材
   l3_name_en: Connectors & Cables
-primary_chain_position: midstream
-summary_short: 主要製造與銷售電源線組，以及插座、插頭與轉接頭。
-summary_long: 維熹主要製造與銷售電源線組，2025年資訊及電機電器類電源線組占營收93.18%，插座、插頭、轉接頭及組合類占5.45%，其他產品占1.37%。公司也針對低軌衛星、電動車及AI伺服器等領域開發電源線與周邊產品。集團的直接製造子公司包括Well Shin Industries Corp.與Well Shin Electronic Vietnam Co., Ltd.，兩者業務均涵蓋電線電纜與電子零組件製造。
+primary_chain_position: not_applicable
+summary_short: 主要製造銷售家電、資訊及機電設備用電源線組，並供應插座、插頭、轉接頭及線束。
+summary_long: 維熹主要製造及銷售電源線組。2025年資訊及電機電器類電源線組占營收93.18%，插座、插頭、轉接頭及組合類占5.45%，其他占1.37%。2025年前三季，家電是最大應用類別，占銷售43.84%。公司也供應低軌衛星地面接收設備用線材，並於2026年股東會說明已向中國大陸客戶出貨AI伺服器大電流電源線。生產據點方面，維熹直接投資設立越南子公司，美國全資子公司則經董事會核准以1,980萬美元購置德州達拉斯廠房。
 segments:
 - evidence_ids:
-  - e2
-  id: seg_power_cord
+  - e_rev_cord
+  id: power_cord_sets
   name: 資訊及電機電器類電源線組
   period: '2025'
   revenue_share_pct: 93.18
 - evidence_ids:
-  - e2
-  id: seg_plugs
+  - e_rev_plug
+  id: plugs_sockets_adapters
   name: 插座、插頭、轉接頭、組合類
   period: '2025'
   revenue_share_pct: 5.45
 - evidence_ids:
-  - e2
-  id: seg_other
+  - e_rev_other
+  id: other
   name: 其他
   period: '2025'
   revenue_share_pct: 1.37
@@ -51,16 +51,198 @@ themes:
   tier: midstream
 - also: []
   stage: components
+  theme: theme.apple
+  tier: upstream
+- also: []
+  stage: parts
+  theme: theme.tesla
+  tier: midstream
+- also: []
+  stage: equipment
+  theme: theme.data_center
+  tier: upstream
+- also: []
+  stage: components
   theme: theme.leo_satellite
   tier: upstream
 relations:
-  subsidiaries:
-  - as_of: '2026-06-30'
+  customers:
+  - as_of: '2017-03-02'
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 直接製造子公司
+    detail: 家電外部電源線、內部配線
     details:
-    - 直接製造子公司
+    - 家電外部電源線、內部配線
+    edge: e92d6a3dbdeda
+    evidence_level: primary
+    id: org.ge-appliances
+    name: GE Appliances
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2017-11-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 智慧家庭裝置電源線
+    details:
+    - 智慧家庭裝置電源線
+    edge: e517ae8f6c92e
+    evidence_level: media
+    id: org.google
+    name: Google LLC
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-09-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 關係人銷貨
+    details:
+    - 關係人銷貨
+    edge: e0a22de08a9ad
+    evidence_level: primary
+    id: tw.2392
+    name: 正崴
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2017-09-01'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 旅行轉接套件的交流電源插頭轉接頭
+    details:
+    - 旅行轉接套件的交流電源插頭轉接頭
+    edge: e33340ab687e7
+    evidence_level: primary
+    id: us.AAPL
+    name: Apple
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2024-10-22'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: Starlink地面接收端電源線與線束
+    details:
+    - Starlink地面接收端電源線與線束
+    edge: e2566cc0d5334
+    evidence_level: primary
+    id: us.SPCX
+    name: SpaceX
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2013-08-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 車用充電電源線
+    details:
+    - 車用充電電源線
+    edge: e77dae040a4ac
+    evidence_level: media
+    id: us.TSLA
+    name: Tesla
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2017-03-02'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 家電外部電源線
+    details:
+    - 家電外部電源線
+    edge: ee080bc99e40f
+    evidence_level: media
+    id: us.WHR
+    name: 惠而浦
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  partners:
+  - as_of: 2026-02
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 電源線產品通路
+    details:
+    - 電源線產品通路
+    edge: e09bae7291bbc
+    evidence_level: primary
+    id: org.quail-electronics
+    name: Quail Electronics
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  subsidiaries:
+  - as_of: '2026-09-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 美國倉儲租賃子公司
+    details:
+    - 美國倉儲租賃子公司
+    edge: e53b9dc16920a
+    evidence_level: primary
+    id: org.cisko-llc
+    name: Cisko LLC.
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-09-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 美國電源線及電子材料銷售子公司
+    details:
+    - 美國電源線及電子材料銷售子公司
+    edge: e29cc83299ba5
+    evidence_level: primary
+    id: org.conntek-integrated-solutions
+    name: Conntek Integrated Solutions Inc.
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-09-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 東莞電線電纜及電子零組件製造
+    details:
+    - 東莞電線電纜及電子零組件製造
+    edge: e8a628ba0b262
+    evidence_level: primary
+    id: org.dongguan-well-shin-electronic-products
+    name: 東莞維升電子製品有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-09-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 昆山電線電纜及電子零組件製造
+    details:
+    - 昆山電線電纜及電子零組件製造
+    edge: e3393eff32e9f
+    evidence_level: primary
+    id: org.well-shin-electronic-kunshan
+    name: 維爾斯電子(昆山)有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-09-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 越南線材及電子零組件製造子公司
+    details:
+    - 越南線材及電子零組件製造子公司
     edge: e9d88b022c893
     evidence_level: primary
     id: org.well-shin-electronic-vietnam
@@ -69,12 +251,12 @@ relations:
     share_basis: null
     share_pct: null
     weight: 1
-  - as_of: '2026-06-30'
+  - as_of: '2026-09-30'
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 直接製造子公司
+    detail: 美國線材及電子零組件製造子公司
     details:
-    - 直接製造子公司
+    - 美國線材及電子零組件製造子公司
     edge: e9274ecbcadef
     evidence_level: primary
     id: org.well-shin-industries
@@ -83,39 +265,544 @@ relations:
     share_basis: null
     share_pct: null
     weight: 1
+  suppliers:
+  - as_of: '2025-12-31'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 銅條
+    details:
+    - 銅條
+    edge: e47ee593c60aa
+    evidence_level: primary
+    id: org.ningbo-shimao-copper-industry
+    name: Ningbo Shimao Copper Industry Co., LTD.
+    ranking_basis: disclosed
+    share_basis: purchases
+    share_pct: 28.0
+    weight: 1
+  - as_of: '2025-12-31'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 銅條
+    details:
+    - 銅條
+    edge: eaae3361df6d3
+    evidence_level: primary
+    id: org.nanjing-walsin-metal
+    name: Nanjing Walsin Metal Co., Ltd
+    ranking_basis: disclosed
+    share_basis: purchases
+    share_pct: 11.0
+    weight: 1
+  - as_of: '2025-12-31'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: PVC粉
+    details:
+    - PVC粉
+    edge: e3b40bc2b86f3
+    evidence_level: primary
+    id: org.westlake-huasu-suzhou
+    name: Westlake Huasu Suzhou Co., LTD.
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  transactions:
+  - amount: 美金19,800,000元
+    as_of: '2025-03-06'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 美國德州達拉斯廠房及辦公場所
+    details:
+    - 美國德州達拉斯廠房及辦公場所
+    edge: eb0af0e770c08
+    event_date: '2025-03-06'
+    events:
+    - amount: 美金19,800,000元
+      detail: 美國德州達拉斯廠房及辦公場所
+      event_date: '2025-03-06'
+    evidence_level: primary
+    id: org.2301-commerce-owner
+    name: 2301 Commerce Owner, LLC
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: 約美金630萬（含稅）
+    as_of: '2024-10-25'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 越南峴港和慶工業區土地使用權
+    details:
+    - 越南峴港和慶工業區土地使用權
+    edge: e10909fd4986e
+    event_date: '2024-10-25'
+    events:
+    - amount: 約美金630萬（含稅）
+      detail: 越南峴港和慶工業區土地使用權
+      event_date: '2024-10-25'
+    evidence_level: primary
+    id: org.jun-de-investment-promotion
+    name: 俊德投資促進股份公司
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: 預計美金1,050萬元
+    as_of: '2025-04-14'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 直接投資設立越南子公司
+    details:
+    - 直接投資設立越南子公司
+    edge: e33f95d3a0c44
+    event_date: '2024-10-09'
+    events:
+    - amount: 預計美金1,050萬元
+      detail: 直接投資設立越南子公司
+      event_date: '2024-10-09'
+    evidence_level: primary
+    id: org.well-shin-electronic-vietnam
+    name: Well Shin Electronic Vietnam Co., Ltd.
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: 擬提高投資總額至美金3,000萬元
+    as_of: '2025-03-06'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 提高美國子公司投資總額案
+    details:
+    - 提高美國子公司投資總額案
+    edge: ecb8507c5aa33
+    event_date: null
+    events:
+    - amount: 擬提高投資總額至美金3,000萬元
+      detail: 提高美國子公司投資總額案
+      event_date: null
+    evidence_level: primary
+    id: org.well-shin-industries
+    name: Well Shin Industries Corp.
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: 新台幣5,756仟元
+    as_of: '2025-09-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 彰化建物租賃使用權資產
+    details:
+    - 彰化建物租賃使用權資產
+    edge: e4f89a2deb191
+    event_date: '2025-07-16'
+    events:
+    - amount: 新台幣5,756仟元
+      detail: 彰化建物租賃使用權資產
+      event_date: '2025-07-16'
+    evidence_level: primary
+    id: org.黃壹蘋
+    name: 黃壹蘋
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+unresolved_mentions:
+- 2025年年報代號SH0011的客戶，占當年銷貨淨額19%。
+- 已出貨的中國大陸AI伺服器雲端客戶。
+- 透過ODM廠送樣驗證的美系AI伺服器客戶。
+- 中國大陸大型風電及儲能客戶。
+- 中壢土地、汐止廠房及CISKO不動產處分案的未具名交易相對人。
 website: www.wellshin.com.tw
 tax_id: '80272361'
 incorporated: '2002-09-03'
 listed: '2007-09-20'
-as_of: '2026-10-23'
+as_of: '2026-12-03'
 confidence: ai_cross_checked
 has_research: true
 evidence:
-  tw.3501#e2:
-    locator: 印刷頁67，主要產品之營業比重
+  tw.3501#e_ai_shipping:
+    locator: 公司發言人說明出貨及驗證狀態
+    published_date: '2026-06-23'
+    publisher: 經濟日報
+    quote_check: found
+    title: 維熹股東會／AI 伺服器大電流已出貨 明年 AI 營收倍數成長
+    url: https://money.udn.com/money/amp/story/5612/9582921
+  tw.3501#e_apple_interview:
+    locator: 董事長發言
+    published_date: '2017-09-01'
+    publisher: 自由時報
+    quote_check: found
+    title: 續接蘋果訂單 維熹下半年看好
+    url: https://ec.ltn.com.tw/article/paper/1131537
+  tw.3501#e_apple_recall:
+    locator: Affected products → Companies。Apple Inc.為Distributor，維熹列為Manufacturer之一
+    published_date: '2019-06-05'
+    publisher: Health Canada
+    quote_check: found
+    title: Apple three-prong AC wall plug adapters included in the Apple World Travel Adapter Kit recalled due to risk of electric shock
+    url: https://recalls-rappels.canada.ca/en/alert-recall/apple-three-prong-ac-wall-plug-adapters-included-apple-world-travel-adapter-kit
+  tw.3501#e_cisko_california:
+    locator: 公司治理報告，2025年5月9日及2026年3月12日董事會報告事項
+    published_date: '2026-04-30'
+    publisher: 維熹科技股份有限公司
+    quote_check: unreachable
+    title: Well Shin Technology Co., Ltd. 2025 Annual Report
+    url: https://financialfilings.com/filings/well-shin-3501/annual-report/2026/48573869/
+  tw.3501#e_cisko_kentucky:
+    locator: 公司治理報告，2025年8月12日董事會報告事項
+    published_date: '2026-04-30'
+    publisher: 維熹科技股份有限公司
+    quote_check: unreachable
+    title: Well Shin Technology Co., Ltd. 2025 Annual Report
+    url: https://financialfilings.com/filings/well-shin-3501/annual-report/2026/48573869/
+  tw.3501#e_cisko_ownership:
+    locator: 第15頁，列入合併財務報告之子公司，Wise Giant持股100%列
+    published_date: '2026-11-12'
+    publisher: 維熹科技股份有限公司
+    quote_check: unreachable
+    title: 維熹科技115年第三季合併財務報告
+    url: https://financialfilings.com/filings/well-shin-3501/interim-quarterly-report/2026/76136659/
+  tw.3501#e_conntek_ownership:
+    locator: 第15頁，列入合併財務報告之子公司，Wise Giant持股100%列
+    published_date: '2026-11-12'
+    publisher: 維熹科技股份有限公司
+    quote_check: unreachable
+    title: 維熹科技115年第三季合併財務報告
+    url: https://financialfilings.com/filings/well-shin-3501/interim-quarterly-report/2026/76136659/
+  tw.3501#e_copper:
+    locator: PDF第88頁，主要原料供應狀況，該列包含寧波世茂及南京華新
     published_date: '2026-04-30'
     publisher: 維熹科技股份有限公司
     quote_check: found
-    title: 維熹科技股份有限公司114年度年報
-    url: https://www.wellshin.com.tw/UserFiles/files/投資人專區/3-1%20股東資訊-%20公司年報/114年年報.pdf
-  tw.3501#e3:
-    locator: 印刷頁1，經營概況及策略執行
+    title: Well Shin Technology Co., Ltd. 2025 Annual Report
+    url: https://cdn.financialreports.eu/financialreports/media/filings/52332/2026/RNS/52332_rns_2026-06-26_86493c3f-ea44-4953-8255-723af7a94b65.pdf#page=88
+  tw.3501#e_dallas_board:
+    locator: 重大訊息主旨及第1、21項
+    published_date: '2025-03-06'
+    publisher: 維熹科技股份有限公司（鉅亨網轉載）
+    quote_check: found
+    title: 董事會通過美國子公司WELL SHIN INDUSTRIES CORP.購置美國廠房
+    url: https://news.cnyes.com/news/id/5885952
+  tw.3501#e_dallas_price:
+    locator: 重大訊息第3項，交易金額
+    published_date: '2025-03-06'
+    publisher: 維熹科技股份有限公司（鉅亨網轉載）
+    quote_check: found
+    title: 董事會通過美國子公司WELL SHIN INDUSTRIES CORP.購置美國廠房
+    url: https://news.cnyes.com/news/id/5885952
+  tw.3501#e_dallas_seller:
+    locator: 重大訊息第4項，交易相對人
+    published_date: '2025-03-06'
+    publisher: 維熹科技股份有限公司（鉅亨網轉載）
+    quote_check: found
+    title: 董事會通過美國子公司WELL SHIN INDUSTRIES CORP.購置美國廠房
+    url: https://news.cnyes.com/news/id/5885952
+  tw.3501#e_dc_app:
+    locator: 維熹簡報內容，產品類別及應用，通路貿易類列
+    published_date: '2025-12-03'
+    publisher: FinmoConf
+    quote_check: found
+    title: 維熹2025Q4法人說明會
+    url: https://finmoconf.diveinvest.net/presentation/69303903bab52fb5c8d603e1
+  tw.3501#e_dc_interview:
+    locator: 董事長說明客戶產品需求段
+    published_date: '2017-09-01'
+    publisher: 自由時報
+    quote_check: found
+    title: 續接蘋果訂單 維熹下半年看好
+    url: https://ec.ltn.com.tw/article/paper/1131537
+  tw.3501#e_dongguan_ownership:
+    locator: 第14頁，列入合併財務報告之子公司，PCDT及東莞維升持股各100%列
+    published_date: '2026-11-12'
+    publisher: 維熹科技股份有限公司
+    quote_check: unreachable
+    title: 維熹科技115年第三季合併財務報告
+    url: https://financialfilings.com/filings/well-shin-3501/interim-quarterly-report/2026/76136659/
+  tw.3501#e_ev:
+    locator: WS-420產品項目
+    published_date: null
+    publisher: 維熹科技股份有限公司
+    quote_check: found
+    title: EV 電動車連接器
+    url: https://www.wellshin.com.tw/m/mod/product/index.php?REQUEST_ID=4dae209baac8dd65d87eb19319e460e7a1fda3bf0eaa230d78b70f1b779cea24
+  tw.3501#e_foxlink_control:
+    locator: 採用權益法之投資，維熹股權與控制之判斷
+    published_date: null
+    publisher: 正崴精密工業股份有限公司
+    quote_check: unreachable
+    title: 正崴精密工業股份有限公司115年第二季合併財務報告
+    url: https://financialfilings.com/filings/foxlink-2392/interim-quarterly-report/2026/66866365/
+  tw.3501#e_foxlink_sales:
+    locator: 第34頁，七、關係人交易，1.營業收入，兩年度前九月比較
+    published_date: '2026-11-12'
+    publisher: 維熹科技股份有限公司
+    quote_check: found
+    title: 維熹科技股份有限公司及子公司民國115年及114年第三季合併財務報告
+    url: https://cdn.financialreports.eu/financialreports/media/filings/52332/2026/RNS/52332_rns_2026-11-12_affdf1e0-665a-47e5-92d9-695df51aa413.pdf#page=34
+  tw.3501#e_ge_detail:
+    locator: 家電客戶段
+    published_date: '2017-03-02'
+    publisher: MoneyDJ理財網
+    quote_check: found
+    title: 代工/品牌雙斬獲，維熹今年營收拚兩位數增
+    url: https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=%7B1f285398-34c4-41b3-ac82-06e5efacf390%7D
+  tw.3501#e_ge_press:
+    locator: Complete List of Award Winners，Productivity
+    published_date: '2016-05-03'
+    publisher: GE Appliances
+    quote_check: found
+    title: GE Appliances Recognizes its Top Suppliers During the 2016 Presidents’ Council Summit
+    url: https://pressroom.geappliances.com/news/ge-appliances-recognizes-its-top-suppliers-during-the-2016-presidents-council-summit
+  tw.3501#e_google_product:
+    locator: 董事長說明客戶產品需求段
+    published_date: '2017-09-01'
+    publisher: 自由時報
+    quote_check: found
+    title: 續接蘋果訂單 維熹下半年看好
+    url: https://ec.ltn.com.tw/article/paper/1131537
+  tw.3501#e_home_harness:
+    locator: 發言人說明家電線束段
+    published_date: '2024-06-25'
+    publisher: 自由時報
+    quote_check: found
+    title: 維熹低軌衛星貢獻優於預期 上調全年獲利增幅
+    url: https://ec.ltn.com.tw/article/breakingnews/4715917
+  tw.3501#e_home_share:
+    locator: PDF第20頁，五年度銷售分析，2025Q1-Q3家電類柱
+    published_date: '2025-12-03'
+    publisher: 維熹科技股份有限公司
+    quote_check: not_found
+    title: 維熹科技2025年法人說明會簡報
+    url: https://mopsov.twse.com.tw/nas/STR/350120251203M001.pdf#page=20
+  tw.3501#e_kunshan_ownership:
+    locator: 第14頁，列入合併財務報告之子公司，GHT持股100%列
+    published_date: '2026-11-12'
+    publisher: 維熹科技股份有限公司
+    quote_check: unreachable
+    title: 維熹科技115年第三季合併財務報告
+    url: https://financialfilings.com/filings/well-shin-3501/interim-quarterly-report/2026/76136659/
+  tw.3501#e_lease:
+    locator: 第35頁，關係人交易，黃壹蘋租賃及取得使用權資產表
+    published_date: '2026-11-12'
+    publisher: 維熹科技股份有限公司
+    quote_check: unreachable
+    title: 維熹科技115年第三季合併財務報告
+    url: https://financialfilings.com/filings/well-shin-3501/interim-quarterly-report/2026/76136659/
+  tw.3501#e_lease_announcement:
+    locator: 2025年7月16日公司公告條目
+    published_date: null
+    publisher: FinancialFilings
+    quote_check: unreachable
+    title: Well Shin Technology Co., Ltd. 2025 filings
+    url: https://financialfilings.com/companies/well-shin-3501/2025/
+  tw.3501#e_leo_annual:
+    locator: 致股東報告書，113年度營業結果
+    published_date: '2025-04-30'
+    publisher: 維熹科技股份有限公司
+    quote_check: found
+    title: 維熹科技一百一十三年度年報
+    url: https://www.wellshin.com.tw/UserFiles/files/%E6%8A%95%E8%B3%87%E4%BA%BA%E5%B0%88%E5%8D%80/3-1%20%E8%82%A1%E6%9D%B1%E8%B3%87%E8%A8%8A-%20%E5%85%AC%E5%8F%B8%E5%B9%B4%E5%A0%B1/113%E5%B9%B4%E5%B9%B4%E5%A0%B1%28%E4%B8%AD%E6%96%87%29.pdf#page=5
+  tw.3501#e_mirror:
+    locator: 專訪首段
+    published_date: '2017-11-30'
+    publisher: 鏡週刊
+    quote_check: found
+    title: 〖維熹專訪番外篇〗國內連接器線大廠 七年級生2代嶄露頭角
+    url: https://www.mirrormedia.mg/story/20171123bus018
+  tw.3501#e_nanjing:
+    locator: PDF第89頁，主要進貨廠商，2025年Nanjing Walsin列，金額及占全年進貨淨額百分比
     published_date: '2026-04-30'
     publisher: 維熹科技股份有限公司
     quote_check: found
-    title: 維熹科技股份有限公司114年度年報
-    url: https://www.wellshin.com.tw/UserFiles/files/投資人專區/3-1%20股東資訊-%20公司年報/114年年報.pdf
-  tw.3501#e4:
-    locator: 印刷頁69，產業上、中、下游之關聯性
+    title: Well Shin Technology Co., Ltd. 2025 Annual Report
+    url: https://cdn.financialreports.eu/financialreports/media/filings/52332/2026/RNS/52332_rns_2026-06-26_86493c3f-ea44-4953-8255-723af7a94b65.pdf#page=89
+  tw.3501#e_ningbo:
+    locator: PDF第89頁，主要進貨廠商，2025年Ningbo Shimao列，金額及占全年進貨淨額百分比
     published_date: '2026-04-30'
     publisher: 維熹科技股份有限公司
     quote_check: found
-    title: 維熹科技股份有限公司114年度年報
-    url: https://www.wellshin.com.tw/UserFiles/files/投資人專區/3-1%20股東資訊-%20公司年報/114年年報.pdf
-  tw.3501#e5:
-    locator: 印刷頁14，附註四（三）列入合併財務報告之子公司；投資公司、子公司及業務性質欄
-    published_date: '2026-08-11'
+    title: Well Shin Technology Co., Ltd. 2025 Annual Report
+    url: https://cdn.financialreports.eu/financialreports/media/filings/52332/2026/RNS/52332_rns_2026-06-26_86493c3f-ea44-4953-8255-723af7a94b65.pdf#page=89
+  tw.3501#e_pvc:
+    locator: PDF第88頁，主要原料供應狀況，PVC powder列首家供應商
+    published_date: '2026-04-30'
     publisher: 維熹科技股份有限公司
     quote_check: found
-    title: 維熹科技股份有限公司及子公司115年第二季合併財務報告
-    url: https://www.wellshin.com.tw/UserFiles/files/投資人專區/1-1%20財務資訊%20-財務報告/維熹115Q2財報(電子書).pdf
+    title: Well Shin Technology Co., Ltd. 2025 Annual Report
+    url: https://cdn.financialreports.eu/financialreports/media/filings/52332/2026/RNS/52332_rns_2026-06-26_86493c3f-ea44-4953-8255-723af7a94b65.pdf#page=88
+  tw.3501#e_quail_declaration:
+    locator: 第1頁，電源線產品合規聲明首段
+    published_date: null
+    publisher: Quail Electronics
+    quote_check: found
+    title: Declaration of REACH Compliance
+    url: https://www.quail.com/content/Quail/pdf/REACH_Statement.pdf
+  tw.3501#e_quail_strategy:
+    locator: 維熹簡報內容，集團廠區介紹
+    published_date: '2025-12-03'
+    publisher: FinmoConf
+    quote_check: found
+    title: 維熹2025Q4法人說明會
+    url: https://finmoconf.diveinvest.net/presentation/69303903bab52fb5c8d603e1
+  tw.3501#e_rev_cord:
+    locator: PDF第74頁，主要產品營業比重，資訊及電機電器類電源線組列
+    published_date: '2026-04-30'
+    publisher: 維熹科技股份有限公司
+    quote_check: found
+    title: Well Shin Technology Co., Ltd. 2025 Annual Report
+    url: https://cdn.financialreports.eu/financialreports/media/filings/52332/2026/RNS/52332_rns_2026-06-26_86493c3f-ea44-4953-8255-723af7a94b65.pdf#page=74
+  tw.3501#e_rev_other:
+    locator: PDF第74頁，主要產品營業比重
+    published_date: '2026-04-30'
+    publisher: 維熹科技股份有限公司
+    quote_check: found
+    title: Well Shin Technology Co., Ltd. 2025 Annual Report
+    url: https://cdn.financialreports.eu/financialreports/media/filings/52332/2026/RNS/52332_rns_2026-06-26_86493c3f-ea44-4953-8255-723af7a94b65.pdf#page=74
+  tw.3501#e_rev_plug:
+    locator: PDF第74頁，主要產品營業比重，插座、插頭、轉接頭、組合類列
+    published_date: '2026-04-30'
+    publisher: 維熹科技股份有限公司
+    quote_check: found
+    title: Well Shin Technology Co., Ltd. 2025 Annual Report
+    url: https://cdn.financialreports.eu/financialreports/media/filings/52332/2026/RNS/52332_rns_2026-06-26_86493c3f-ea44-4953-8255-723af7a94b65.pdf#page=74
+  tw.3501#e_space_delivery:
+    locator: 維熹Q2營收樂觀；陸續漲價毛利率拚好轉
+    published_date: '2021-06-08'
+    publisher: 台灣電子連接產業協會
+    quote_check: found
+    title: 電子連接產業20210608新聞
+    url: https://www.e-teca.org.tw/contentcategoriesnews-page592
+  tw.3501#e_space_order:
+    locator: 內文第2段
+    published_date: '2021-01-14'
+    publisher: MoneyDJ理財網
+    quote_check: found
+    title: 維熹今年營收估重回成長；車用/航太寄望深
+    url: https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=14c6c9b2-e0ba-441d-9faa-6a3acc9a1f49
+  tw.3501#e_space_ticker:
+    locator: Frequently Asked Questions，公開上市交易市場及代號
+    published_date: null
+    publisher: Space Exploration Technologies Corp.
+    quote_check: not_found
+    title: SpaceX FAQs and Contact
+    url: https://ir.spacex.com/faqs-and-contact/
+  tw.3501#e_starlink:
+    locator: 內文第2段，星鏈供應商出貨
+    published_date: '2024-10-22'
+    publisher: 科技新報（MoneyDJ授權轉載）
+    quote_check: found
+    title: 低軌衛星繁星齊發，線材受惠廠一覽
+    url: https://technews.tw/2024/10/22/leo-demand-increases-taiwan-supply-chain-wire-rods-benefit/
+  tw.3501#e_terminal:
+    locator: 零組件類，成型插頭類端子
+    published_date: null
+    publisher: 維熹科技股份有限公司
+    quote_check: found
+    title: WS-001 組合式火線端子
+    url: https://www.wellshin.com.tw/mod/product/index.php?REQUEST_ID=246dfb750606ad892550bde28048718e4d48a9f3ffd6099d1964c7318bde4d0c
+  tw.3501#e_tesla:
+    locator: 工研院產科國際所轉載，內文首段
+    published_date: '2013-08-30'
+    publisher: 工商時報
+    quote_check: found
+    title: 維熹、信邦 卡位供應鏈
+    url: https://ieknet.iek.org.tw/ieknews/news_open.aspx?nsl_id=19b1128423904e18ba2d26d3258d52ce
+  tw.3501#e_tesla_map:
+    locator: 第7頁，EV Charging，Well Shin Technology Co., Ltd.條目
+    published_date: null
+    publisher: MEET TAIWAN
+    quote_check: not_found
+    title: Taiwan Smart Vehicle Supply Chain Map
+    url: https://service.meettaiwan.com/gpa/media/attachments/51f80c2f-5c81-4bcd-a37c-991b34388510/TAIWAN_EV_CHARGING_VENDORS.pdf#page=7
+  tw.3501#e_twse:
+    locator: 第1頁，公司基本資料
+    published_date: '2026-11-02'
+    publisher: 臺灣證券交易所
+    quote_check: found
+    title: 維熹科技股份有限公司個股資訊
+    url: https://www.twse.com.tw/pdf/ch/3501_ch.pdf
+  tw.3501#e_twse_plug:
+    locator: 第1頁，公司基本資料
+    published_date: '2026-11-02'
+    publisher: 臺灣證券交易所
+    quote_check: found
+    title: 維熹科技股份有限公司個股資訊
+    url: https://www.twse.com.tw/pdf/ch/3501_ch.pdf
+  tw.3501#e_us_invest:
+    locator: 2025年3月6日董事會討論事項，WELL SHIN INDUSTRIES CORP.投資案
+    published_date: '2025-04-30'
+    publisher: 維熹科技股份有限公司
+    quote_check: found
+    title: 維熹科技一百一十三年度年報
+    url: https://www.wellshin.com.tw/UserFiles/files/%E6%8A%95%E8%B3%87%E4%BA%BA%E5%B0%88%E5%8D%80/3-1%20%E8%82%A1%E6%9D%B1%E8%B3%87%E8%A8%8A-%20%E5%85%AC%E5%8F%B8%E5%B9%B4%E5%A0%B1/113%E5%B9%B4%E5%B9%B4%E5%A0%B1%28%E4%B8%AD%E6%96%87%29.pdf#page=57
+  tw.3501#e_us_ownership:
+    locator: 第14頁，列入合併財務報告之子公司，維熹直接持股100%列
+    published_date: '2026-11-12'
+    publisher: 維熹科技股份有限公司
+    quote_check: unreachable
+    title: 維熹科技115年第三季合併財務報告
+    url: https://financialfilings.com/filings/well-shin-3501/interim-quarterly-report/2026/76136659/
+  tw.3501#e_vietnam_invest:
+    locator: 2024年10月9日審計委員會及董事會紀錄
+    published_date: '2025-04-30'
+    publisher: 維熹科技股份有限公司
+    quote_check: found
+    title: 維熹科技一百一十三年度年報
+    url: https://www.wellshin.com.tw/UserFiles/files/%E6%8A%95%E8%B3%87%E4%BA%BA%E5%B0%88%E5%8D%80/3-1%20%E8%82%A1%E6%9D%B1%E8%B3%87%E8%A8%8A-%20%E5%85%AC%E5%8F%B8%E5%B9%B4%E5%A0%B1/113%E5%B9%B4%E5%B9%B4%E5%A0%B1%28%E4%B8%AD%E6%96%87%29.pdf#page=29
+  tw.3501#e_vn_established:
+    locator: 第15頁，附註四（三）2，註3
+    published_date: '2026-11-12'
+    publisher: 維熹科技股份有限公司
+    quote_check: unreachable
+    title: 維熹科技115年第三季合併財務報告
+    url: https://financialfilings.com/filings/well-shin-3501/interim-quarterly-report/2026/76136659/
+  tw.3501#e_vn_land:
+    locator: 重大訊息，主旨及第1至3項
+    published_date: '2024-10-25'
+    publisher: 維熹科技股份有限公司（雲投資轉載）
+    quote_check: found
+    title: 維熹 (3501) 代未成立之越南子公司公告取得土地使用權
+    url: https://winvest.tw/News/Detail/37975
+  tw.3501#e_vn_ownership:
+    locator: 第14頁，列入合併財務報告之子公司，維熹直接持股100%列
+    published_date: '2026-11-12'
+    publisher: 維熹科技股份有限公司
+    quote_check: unreachable
+    title: 維熹科技115年第三季合併財務報告
+    url: https://financialfilings.com/filings/well-shin-3501/interim-quarterly-report/2026/76136659/
+  tw.3501#e_vn_seller:
+    locator: 重大訊息第4項，交易相對人
+    published_date: '2024-10-25'
+    publisher: 維熹科技股份有限公司（雲投資轉載）
+    quote_check: found
+    title: 維熹 (3501) 代未成立之越南子公司公告取得土地使用權
+    url: https://winvest.tw/News/Detail/37975
+  tw.3501#e_whirlpool:
+    locator: 家電客戶段
+    published_date: '2017-03-02'
+    publisher: MoneyDJ理財網
+    quote_check: found
+    title: 代工/品牌雙斬獲，維熹今年營收拚兩位數增
+    url: https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=%7B1f285398-34c4-41b3-ac82-06e5efacf390%7D
+  tw.3501#e_xizhi:
+    locator: 2025年3月6日董事會報告事項
+    published_date: '2025-04-30'
+    publisher: 維熹科技股份有限公司
+    quote_check: found
+    title: 維熹科技一百一十三年度年報
+    url: https://www.wellshin.com.tw/UserFiles/files/%E6%8A%95%E8%B3%87%E4%BA%BA%E5%B0%88%E5%8D%80/3-1%20%E8%82%A1%E6%9D%B1%E8%B3%87%E8%A8%8A-%20%E5%85%AC%E5%8F%B8%E5%B9%B4%E5%A0%B1/113%E5%B9%B4%E5%B9%B4%E5%A0%B1%28%E4%B8%AD%E6%96%87%29.pdf#page=57
+  tw.3501#e_zhongli:
+    locator: 2024年7月5日董事會報告事項
+    published_date: '2025-04-30'
+    publisher: 維熹科技股份有限公司
+    quote_check: found
+    title: 維熹科技一百一十三年度年報
+    url: https://www.wellshin.com.tw/UserFiles/files/%E6%8A%95%E8%B3%87%E4%BA%BA%E5%B0%88%E5%8D%80/3-1%20%E8%82%A1%E6%9D%B1%E8%B3%87%E8%A8%8A-%20%E5%85%AC%E5%8F%B8%E5%B9%B4%E5%A0%B1/113%E5%B9%B4%E5%B9%B4%E5%A0%B1%28%E4%B8%AD%E6%96%87%29.pdf#page=55

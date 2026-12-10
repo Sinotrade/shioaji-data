@@ -26,82 +26,328 @@ chain_stage:
   stage_name: IP 與 IC 設計
   tier: upstream
 primary_chain_position: upstream
-summary_short: 設計與銷售工業、USB及嵌入式乙太網路、I/O橋接與UART晶片。
-summary_long: 亞信電子以工業與嵌入式網路、介面橋接晶片設計為主要業務。產品涵蓋USB轉乙太網路控制晶片、EtherCAT控制晶片與微控制器、TSN網路卡、Non-PCI／SPI嵌入式乙太網路晶片，以及PCIe／USB介面橋接器與UART收發器。AX88279A提供USB 3.2轉2.5G乙太網路連接；AX58400則結合EtherCAT通訊與雙核心控制，公司明列其人形機器人及靈巧手應用。2024年高速網路及輸出入控制晶片占營收100%，年報未進一步拆分各產品線占比。
+summary_short: 設計及銷售工業與嵌入式乙太網路、USB乙太網路及輸出入橋接晶片。
+summary_long: 亞信電子以無晶圓廠模式設計網路與介面晶片，2025年高速網路控制晶片約占合併營收99.85%。產品包括用於工業自動化的EtherCAT控制晶片與TSN網路卡，以及USB轉乙太網路、嵌入式乙太網路、輸出入橋接、串列收發器及USB KVM單晶片。亞信與聯發科技合作，將AX88179B晶片及驅動程式整合進Genio 510物聯網開發套件。2026年前三季，達發科技占亞信總進貨的51%。亞信全資持有美國研發子公司Zywyn Corporation。
 segments:
 - evidence_ids:
-  - e8
-  id: seg_network_io
-  name: 高速網路／輸出入控制晶片
-  period: '2024'
-  revenue_share_pct: 100
+  - e03
+  - e05
+  id: network_io_ic
+  name: 高速網路與輸出入控制晶片
+  period: '2025'
+  revenue_share_pct: 99.85
 main_theme: theme.robotics
 themes:
 - also: []
   stage: control
   theme: theme.robotics
   tier: midstream
+- also: []
+  stage: components
+  theme: theme.5g
+  tier: upstream
+relations:
+  competitors:
+  - as_of: 2026-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 超高速USB轉Gigabit乙太網路控制晶片
+    details:
+    - 超高速USB轉Gigabit乙太網路控制晶片
+    edge: e3433feee9993
+    evidence_level: primary
+    id: us.MCHP
+    name: Microchip Technology
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  partners:
+  - as_of: 2026-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: STM32連網設計與EtherCAT控制器整合
+    details:
+    - STM32連網設計與EtherCAT控制器整合
+    edge: e67270e47952c
+    evidence_level: primary
+    id: ch.STM
+    name: STMicroelectronics
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2026-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: EtherCAT整合方案設計服務
+    details:
+    - EtherCAT整合方案設計服務
+    edge: e502cb9728236
+    evidence_level: primary
+    id: org.nextw
+    name: 訊成科技
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2025-05-19'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: Genio 510物聯網開發套件整合
+    details:
+    - Genio 510物聯網開發套件整合
+    edge: ef6913faa027a
+    evidence_level: primary
+    id: tw.2454
+    name: 聯發科
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2023-07-18'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: TSN工業電腦開發平台
+    details:
+    - TSN工業電腦開發平台
+    edge: e061947c9007e
+    evidence_level: primary
+    id: tw.3479
+    name: 安勤
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  subsidiaries:
+  - as_of: '2026-09-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 美國全資研發子公司
+    details:
+    - 美國全資研發子公司
+    edge: e4d36cff9e3e1
+    evidence_level: primary
+    id: org.zywyn
+    name: Zywyn Corporation
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  suppliers:
+  - as_of: '2026-09-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 晶片相關商品採購
+    details:
+    - 晶片相關商品採購
+    edge: eeea0f1e9696b
+    evidence_level: primary
+    id: tw.6526
+    name: 達發
+    ranking_basis: disclosed
+    share_basis: purchases
+    share_pct: 51
+    weight: 1
+  - as_of: '2024-12-31'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 晶片原料供應
+    details:
+    - 晶片原料供應
+    edge: eba469c8d04e8
+    evidence_level: primary
+    id: tw.3035
+    name: 智原
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2024-12-31'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 晶片原料供應
+    details:
+    - 晶片原料供應
+    edge: ed07fec654aab
+    evidence_level: primary
+    id: tw.3707
+    name: 漢磊
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+unresolved_mentions:
+- 2025年合併財報中的A客戶
+- 2025年合併財報中的B客戶
+- 年報以代號揭露的B廠商
+- 合併財報所述合作開發案的受託公司
 website: https://www.asix.com.tw
 tax_id: '84149435'
 incorporated: '1995-05-12'
 listed: '2009-11-24'
-as_of: '2026-10-20'
+as_of: '2026-12-03'
 confidence: ai_cross_checked
 has_research: true
 evidence:
-  tw.3169#e1:
-    locator: 公司簡介首段
+  tw.3169#e02:
+    locator: Biodiversity Management
     published_date: null
     publisher: 亞信電子股份有限公司
     quote_check: found
-    title: 關於亞信
-    url: https://www.asix.com.tw/tw/about
-  tw.3169#e2:
-    locator: 產品簡介首段
+    title: Environment
+    url: https://www.asix.com.tw/en/esg/Environment
+  tw.3169#e03:
+    locator: 附註六（十四）客戶合約之收入
+    published_date: '2026-02-25'
+    publisher: 亞信電子股份有限公司
+    quote_check: found
+    title: 亞信電子股份有限公司及子公司民國114年度與113年度合併財務報告
+    url: https://www.asix.com.tw/download/eyJpdiI6IkppdGZkZVYwMkY2Z2VkZEZSMWphUXc9PSIsInZhbHVlIjoiM3FzcFJKOXlXMGRZRytVTEVpclVrUT09IiwibWFjIjoiMGQyOWE4ZDg3MTZlMjdkZTM3ZDZlMWFlODdjNWU1NzgyMGU3MTc5ODM3MDI3NzM1NjNkODUyNzc4YjEzMWQ0ZiIsInRhZyI6IiJ9
+  tw.3169#e04:
+    locator: 第18頁，附註六（十四）客戶合約之收入
+    published_date: '2026-10-30'
+    publisher: 亞信電子股份有限公司
+    quote_check: found
+    title: 亞信電子2026年第三季合併財務報告
+    url: https://www.asix.com.tw/download/eyJpdiI6Ii9oWGxLS0dpOWZ1cFZxUDEzNE5DbVE9PSIsInZhbHVlIjoiU2lNMS93S2VmSzBzSjdPakNPVTRDUT09IiwibWFjIjoiODgwNDFkZjQ4OTViOTk1MGExZjFkZWY3ODdkMDM3YWI4ZDA1NTczZjE4NWVhNTY1MDlkNjkyNzliMTRmNmEyOCIsInRhZyI6IiJ9#page=18
+  tw.3169#e05:
+    locator: 第34頁，營業比重
     published_date: null
     publisher: 亞信電子股份有限公司
     quote_check: found
-    title: 工業乙太網路晶片
-    url: https://www.asix.com.tw/tw/product/IndustrialEthernet
-  tw.3169#e3:
-    locator: 新聞摘要
-    published_date: '2025-12-11'
+    title: 亞信電子2024年年報
+    url: https://www.asix.com.tw/download/eyJpdiI6Ikd4ZENwUzVMc1Nabkp2K205cWlpOEE9PSIsInZhbHVlIjoiaEtyZ1h0MXBHRUhaSitFem5iT21pZz09IiwibWFjIjoiYzA5YWI4N2NjNDMwNjFhNDZmNjE4ZjI3Y2FiOTlhZTZjOTM5MzhmNWVjMTRmMzEwMmFmYjJkYTk4M2E0NmRiMSIsInRhZyI6IiJ9#page=38
+  tw.3169#e06:
+    locator: 工業物聯網應用
+    published_date: null
+    publisher: 亞信電子股份有限公司
+    quote_check: not_found
+    title: 工業物聯網應用
+    url: https://www.asix.com.tw/tw/application/IndustrialIoT
+  tw.3169#e07:
+    locator: 新聞稿副標
+    published_date: '2025-10-08'
     publisher: 亞信電子股份有限公司
     quote_check: found
-    title: 亞信電子推出AX88279A，強化智慧連網與邊緣運算技術應用
-    url: https://www.asix.com.tw/tw/news/News/ASIX_Launches_AX88279A_for_SmartNetworking_and_EdgeComputing
-  tw.3169#e4:
-    locator: 圖二說明
+    title: 亞信電子推出新一代AX58101 EtherCAT子設備控制器
+    url: https://www.asix.com.tw/tw/news/News/ASIX_Launches_AX58101_EtherCAT_SubDevice_Controller
+  tw.3169#e08:
+    locator: 產品標題
+    published_date: null
+    publisher: 亞信電子股份有限公司
+    quote_check: found
+    title: AX88179B 免驅動 USB 3.2 轉 Gigabit 乙太網路控制晶片
+    url: https://www.asix.com.tw/tw/product/USBEthernet/Super-Speed_USB_Ethernet/AX88179B
+  tw.3169#e09:
+    locator: 產品標題
+    published_date: null
+    publisher: 亞信電子股份有限公司
+    quote_check: found
+    title: AX88279A 免驅動 USB 3.2 轉 2.5G 乙太網路控制晶片
+    url: https://www.asix.com.tw/tw/product/USBEthernet/Super-Speed_USB_Ethernet/AX88279A
+  tw.3169#e10:
+    locator: 嵌入式乙太網路晶片
+    published_date: null
+    publisher: 亞信電子股份有限公司
+    quote_check: found
+    title: 產品介紹
+    url: https://www.asix.com.tw/tw/product
+  tw.3169#e11:
+    locator: I/O介面橋接晶片解決方案
+    published_date: null
+    publisher: 亞信電子股份有限公司
+    quote_check: found
+    title: I/O 介面晶片
+    url: https://www.asix.com.tw/tw/product/Interface
+  tw.3169#e12:
+    locator: UART收發器
+    published_date: null
+    publisher: 亞信電子股份有限公司
+    quote_check: found
+    title: 產品介紹
+    url: https://www.asix.com.tw/tw/product
+  tw.3169#e13:
+    locator: 微控制器
+    published_date: null
+    publisher: 亞信電子股份有限公司
+    quote_check: found
+    title: 產品介紹
+    url: https://www.asix.com.tw/tw/product
+  tw.3169#e14:
+    locator: 第27頁，附註十三（一）第4項，關係人進銷貨
+    published_date: '2026-10-30'
+    publisher: 亞信電子股份有限公司
+    quote_check: found
+    title: 亞信電子2026年第三季合併財務報告
+    url: https://www.asix.com.tw/download/eyJpdiI6Ii9oWGxLS0dpOWZ1cFZxUDEzNE5DbVE9PSIsInZhbHVlIjoiU2lNMS93S2VmSzBzSjdPakNPVTRDUT09IiwibWFjIjoiODgwNDFkZjQ4OTViOTk1MGExZjFkZWY3ODdkMDM3YWI4ZDA1NTczZjE4NWVhNTY1MDlkNjkyNzliMTRmNmEyOCIsInRhZyI6IiJ9#page=27
+  tw.3169#e15:
+    locator: 第42頁，主要原料之供應狀況
+    published_date: null
+    publisher: 亞信電子股份有限公司
+    quote_check: found
+    title: 亞信電子2024年年報
+    url: https://www.asix.com.tw/download/eyJpdiI6Ikd4ZENwUzVMc1Nabkp2K205cWlpOEE9PSIsInZhbHVlIjoiaEtyZ1h0MXBHRUhaSitFem5iT21pZz09IiwibWFjIjoiYzA5YWI4N2NjNDMwNjFhNDZmNjE4ZjI3Y2FiOTlhZTZjOTM5MzhmNWVjMTRmMzEwMmFmYjJkYTk4M2E0NmRiMSIsInRhZyI6IiJ9#page=46
+  tw.3169#e16:
+    locator: 第28頁，附註十三（二）轉投資事業相關資訊
+    published_date: '2026-10-30'
+    publisher: 亞信電子股份有限公司
+    quote_check: found
+    title: 亞信電子2026年第三季合併財務報告
+    url: https://www.asix.com.tw/download/eyJpdiI6Ii9oWGxLS0dpOWZ1cFZxUDEzNE5DbVE9PSIsInZhbHVlIjoiU2lNMS93S2VmSzBzSjdPakNPVTRDUT09IiwibWFjIjoiODgwNDFkZjQ4OTViOTk1MGExZjFkZWY3ODdkMDM3YWI4ZDA1NTczZjE4NWVhNTY1MDlkNjkyNzliMTRmNmEyOCIsInRhZyI6IiJ9#page=28
+  tw.3169#e17:
+    locator: 新聞稿第一段
+    published_date: '2025-05-19'
+    publisher: 亞信電子股份有限公司
+    quote_check: found
+    title: 亞信電子與聯發科技攜手打造AIoT新未來
+    url: https://asix.com.tw/tw/news/News/ASIX_and_MediaTek_Collaborate_to_Shape_the_Future_of_AIoT
+  tw.3169#e18:
+    locator: Partner program，Overview
+    published_date: null
+    publisher: STMicroelectronics
+    quote_check: unreachable
+    title: ASIX Electronics
+    url: https://www.st.com/content/st_com/en/partner/partner-program/partnerpage/ASIX-Electronics.html
+  tw.3169#e19:
+    locator: 簡介
+    published_date: null
+    publisher: 亞信電子股份有限公司
+    quote_check: found
+    title: AX58400 EtherCAT從站雙核微控制器
+    url: https://asix.com.tw/tw/product/IndustrialEthernet/EtherCAT/AX58400
+  tw.3169#e20:
+    locator: 訊成科技策略投資及技術合作段落
+    published_date: null
+    publisher: 亞信電子股份有限公司
+    quote_check: found
+    title: 社會參與
+    url: https://www.asix.com.tw/tw/esg/Social
+  tw.3169#e21:
+    locator: 共同開發平台段落
+    published_date: '2023-07-18'
+    publisher: 亞信電子股份有限公司
+    quote_check: found
+    title: 亞信電子與安勤科技攜手共創TSN技術新浪潮
+    url: https://www.asix.com.tw/tw/news/News/ASIX_and_Avalue_Shape_TSN_Technology_Future_Together
+  tw.3169#e22:
+    locator: 產品頁資料表標題
+    published_date: null
+    publisher: Microchip Technology Inc.
+    quote_check: unreachable
+    title: LAN7800
+    url: https://www.microchip.com/en-us/product/LAN7800
+  tw.3169#e23:
+    locator: AX58400應用段落標題
     published_date: '2025-12-30'
     publisher: 亞信電子股份有限公司
     quote_check: found
     title: 人形機器人肢體通訊與驅動的最佳技術方案
     url: https://www.asix.com.tw/tw/news/News/Best_Communication_and_Drive_Solutions_for_Humanoid_Robots
-  tw.3169#e5:
-    locator: 嵌入式乙太網路晶片簡介
+  tw.3169#e24:
+    locator: 簡介，應用項目
     published_date: null
     publisher: 亞信電子股份有限公司
     quote_check: found
-    title: 嵌入式乙太網路晶片
-    url: https://www.asix.com.tw/tw/product/EmbeddedEthernet
-  tw.3169#e6:
-    locator: I/O介面橋接晶片簡介
-    published_date: null
-    publisher: 亞信電子股份有限公司
-    quote_check: found
-    title: I/O介面晶片
-    url: https://www.asix.com.tw/tw/product/Interface
-  tw.3169#e7:
-    locator: UART收發器簡介首段
-    published_date: null
-    publisher: 亞信電子股份有限公司
-    quote_check: found
-    title: UART收發器
-    url: https://www.asix.com.tw/tw/product/UART_Transceivers
-  tw.3169#e8:
-    locator: 印刷第34頁（PDF第38頁），營業比重
-    published_date: '2025-03-15'
-    publisher: 亞信電子股份有限公司
-    quote_check: found
-    title: 亞信電子股份有限公司一一三年度年報
-    url: https://www.asix.com.tw/download/eyJpdiI6Ikp2R0tpVWtlRFJnZ09vN3paNXFFSXc9PSIsInZhbHVlIjoiZ3R0YnlyemNsVDBZWE5QVXBoYXJ3Zz09IiwibWFjIjoiYmFiOWUwN2JlYTY4YTdhNzIyMjk0NmUzMjM2YjgzZWE2Y2VlMGUwZDcwMjljZmViMDkyNDNmODM4MzM3ZGE3ZiJ9
+    title: AX88279A 免驅動 USB 3.2 轉 2.5G 乙太網路控制晶片
+    url: https://www.asix.com.tw/tw/product/USBEthernet/Super-Speed_USB_Ethernet/AX88279A

@@ -11,12 +11,12 @@ industry:
   l1: tech
   l1_name: 科技
   l1_name_en: Technology
-  l2: tech.semi
-  l2_name: 半導體
-  l2_name_en: Semiconductors
-  l3: semi.distribution
-  l3_name: IC 通路
-  l3_name_en: IC Distribution
+  l2: tech.distribution
+  l2_name: 電子通路
+  l2_name_en: Electronics Distribution
+  l3: dist.components
+  l3_name: 電子零組件通路
+  l3_name_en: Electronic Components Distribution
 chain: chain.semiconductor
 chain_stage:
   agreement: both
@@ -26,54 +26,66 @@ chain_stage:
   stage_name: IC 通路與模組
   tier: downstream
 primary_chain_position: downstream
-summary_short: 以半導體元件、液晶面板代理經銷及設計導入服務為主要業務。
-summary_long: 豐藝以半導體元件及液晶面板代理經銷為主，提供產品設計導入與技術支援。2025年合併營收中，線性／分散式元件占34.28%，影像處理IC占27.30%，特定應用晶片占13.52%，特定應用暨液晶面板相關產品占19.52%，其他產品占5.38%。代理產品亦涵蓋網通與RF相關元件，應用包括5G通訊。子公司勁豐電子從事人機介面與嵌入式控制系統研發製造，提供醫療顯示、健身器材控制及工業觸控等客製化方案。
+summary_short: 代理經銷半導體與電子零組件，收入以線性元件、影像處理IC及面板相關產品為主。
+summary_long: 豐藝以電子零組件代理經銷為主要業務，產品涵蓋線性／分散式元件、影像處理IC、液晶面板相關產品及特定應用晶片。2025年合併營收中，線性／分散式元件占34.28%，影像處理IC占27.30%，特定應用暨液晶面板相關產品占19.52%。代理來源包括NVIDIA、友達、Parade、Silergy與Diodes，NVIDIA產品線涵蓋InfiniBand與Ethernet交換器、網卡及DPU。公司於2025年受訪表示，NVIDIA將GB200及後續平台改由OEM整機銷售，影響部分網通零件代理業務。集團另持有電子製造子公司勁豐及資訊軟體服務子公司汎定科技；2025年1月，豐藝母公司以現金961.5萬元參與博世科智能增資。
 segments:
 - evidence_ids:
-  - e3
+  - e1
   id: seg_linear
   name: 線性／分散式元件
-  period: 2025年度
+  period: '2025'
   revenue_share_pct: 34.28
 - evidence_ids:
-  - e3
+  - e1
   id: seg_image
   name: 影像處理IC
-  period: 2025年度
+  period: '2025'
   revenue_share_pct: 27.3
 - evidence_ids:
-  - e3
-  id: seg_display
+  - e1
+  id: seg_panel
   name: 特定應用暨液晶面板相關產品
-  period: 2025年度
+  period: '2025'
   revenue_share_pct: 19.52
 - evidence_ids:
-  - e3
+  - e1
   id: seg_asic
   name: 特定應用晶片
-  period: 2025年度
+  period: '2025'
   revenue_share_pct: 13.52
 - evidence_ids:
-  - e3
-  - e4
+  - e1
   id: seg_other
-  name: 其他產品
-  period: 2025年度
+  name: 其他
+  period: '2025'
   revenue_share_pct: 5.38
-main_theme: theme.5g
-themes:
-- also: []
-  stage: components
-  theme: theme.5g
-  tier: upstream
 relations:
+  customers:
+  - as_of: 2025-12
+    confidence: ai_cross_checked
+    counterparty_shares:
+    - as_of: 2025-12
+      basis: purchases
+      of: tw.6577
+      pct: 11.44
+    detail: 面板採購與零組件通路
+    details:
+    - 面板採購與零組件通路
+    edge: ed3f349f8f5b5
+    evidence_level: primary
+    id: tw.6577
+    name: 勁豐
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
   subsidiaries:
   - as_of: '2026-03-31'
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 直接持股66.21%的子公司；人機介面與嵌入式控制系統
+    detail: 電子製造子公司
     details:
-    - 直接持股66.21%的子公司；人機介面與嵌入式控制系統
+    - 電子製造子公司
     - 母公司
     edge: e524d851fa40c
     evidence_level: primary
@@ -83,12 +95,12 @@ relations:
     share_basis: null
     share_pct: null
     weight: 2
-  - as_of: '2026-03-28'
+  - as_of: '2026-03-31'
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 直接持股100%的子公司
+    detail: 資訊軟體服務子公司
     details:
-    - 直接持股100%的子公司
+    - 資訊軟體服務子公司
     edge: ef8f8195ac6c2
     evidence_level: primary
     id: org.findingstech
@@ -97,88 +109,243 @@ relations:
     share_basis: null
     share_pct: null
     weight: 1
-  - as_of: '2026-03-28'
+  suppliers:
+  - as_of: '2026-10-28'
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 直接持股90%的子公司
+    detail: TFT-LCD液晶面板代理
     details:
-    - 直接持股90%的子公司
-    edge: e0e9d62725f93
+    - TFT-LCD液晶面板代理
+    edge: eabdcd36c17e0
     evidence_level: primary
-    id: org.富經行股份有限公司
-    name: 富經行股份有限公司
+    id: tw.2409
+    name: 友達
     ranking_basis: unranked
     share_basis: null
     share_pct: null
     weight: 1
+  - as_of: '2026-10-28'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: DisplayPort／HDMI影像介面元件代理
+    details:
+    - DisplayPort／HDMI影像介面元件代理
+    edge: e321d4f19a98d
+    evidence_level: primary
+    id: tw.4966
+    name: 譜瑞-KY
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-10-28'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 類比電源與電源管理IC代理
+    details:
+    - 類比電源與電源管理IC代理
+    edge: eb27fa75ebaa7
+    evidence_level: primary
+    id: tw.6415
+    name: 矽力*-KY
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2025-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 商品銷售及維修服務
+    details:
+    - 商品銷售及維修服務
+    edge: e286ac9bcad13
+    evidence_level: primary
+    id: tw.6577
+    name: 勁豐
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-10-28'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 分離式半導體元件代理
+    details:
+    - 分離式半導體元件代理
+    edge: e161ae5d10ae5
+    evidence_level: primary
+    id: us.DIOD
+    name: Diodes Incorporated
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2025-11-18'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 網通產品供應與代理經銷
+    details:
+    - 網通產品供應與代理經銷
+    edge: ea523acf651c6
+    evidence_level: primary
+    id: us.NVDA
+    name: NVIDIA
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  transactions:
+  - amount: 新台幣9,615仟元
+    as_of: 2025-01
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 2025年1月參與現金增資
+    details:
+    - 2025年1月參與現金增資
+    edge: eb0582f3d8b5b
+    event_date: null
+    events:
+    - amount: 新台幣9,615仟元
+      detail: 2025年1月參與現金增資
+      event_date: null
+    evidence_level: primary
+    id: org.博世科智能股份有限公司
+    name: 博世科智能股份有限公司
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: 新臺幣11,459仟元
+    as_of: '2025-01-01'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 承租青埔廠一樓並取得使用權資產
+    details:
+    - 承租青埔廠一樓並取得使用權資產
+    edge: e9fcd2680e630
+    event_date: null
+    events:
+    - amount: 新臺幣11,459仟元
+      detail: 承租青埔廠一樓並取得使用權資產
+      event_date: null
+    evidence_level: primary
+    id: tw.6577
+    name: 勁豐
+    ranking_basis: unranked
+    role: seller
+    share_basis: null
+    share_pct: null
+    weight: 1
+unresolved_mentions:
+- 自動化：候選僅列應用領域，未揭露可核實的具名客戶。
+- 資料中心：候選未提供具名交易對象，未據此建立客戶關係。
+- 工業電腦、網通及伺服器：屬應用領域或客群泛稱，未識別個別採購公司。
+- 2025年年報主要供應商以A、B、C、D代號揭露，無法將進貨占比對應至具名代理…
+- 2025年年報主要銷貨客戶以A、B、C、D代號揭露，未推定其公司身分。
 website: https://www.promate.com.tw/
 tax_id: '22151585'
 incorporated: '1986-05-26'
 listed: '2004-05-24'
-as_of: '2026-10-18'
+as_of: '2026-11-26'
 confidence: ai_cross_checked
 has_research: true
 evidence:
   tw.6189#e1:
-    locator: 正文首段
-    published_date: '2025-12-05'
-    publisher: 豐藝電子
+    locator: 印刷頁76，PDF第80頁，營業比重表；欄位為項目、營業收入及營業比重
+    published_date: '2026-03-31'
+    publisher: 豐藝電子股份有限公司
     quote_check: found
-    title: 豐藝電子與勁豐電子正式通過 ISO 50001 能源管理系統國際驗證
-    url: https://www.promate.com.tw/news-20251205/
-  tw.6189#e2:
-    locator: ABOUT PROMATE第三段
+    title: 豐藝電子股份有限公司一一四年度年報
+    url: https://www.promate.com.tw/wp-content/uploads/%E8%B1%90%E8%97%9D%E5%B9%B4%E5%A0%B1%E5%8D%B0%E8%A3%BD%E7%94%A8V2-%E5%8D%B0%E5%BE%8C%E4%BF%AE.pdf
+  tw.6189#e10:
+    locator: 印刷頁24，PDF第24頁，附註十三，列入合併財務報告之子公司；第一欄為投資公司
     published_date: null
-    publisher: 豐藝電子
+    publisher: 豐藝電子股份有限公司
     quote_check: found
-    title: 關於豐藝集團
-    url: https://www.promate.com.tw/about/
+    title: 豐藝電子及子公司2026年第1季合併財務報告
+    url: https://www.promate.com.tw/wp-content/uploads/2026Q1_6189_%E4%B8%AD%E6%96%87.pdf
+  tw.6189#e11:
+    locator: 印刷頁24，PDF第24頁，附註十三，豐藝電子直接投資子公司清單，汎定科技列
+    published_date: null
+    publisher: 豐藝電子股份有限公司
+    quote_check: found
+    title: 豐藝電子及子公司2026年第1季合併財務報告
+    url: https://www.promate.com.tw/wp-content/uploads/2026Q1_6189_%E4%B8%AD%E6%96%87.pdf
+  tw.6189#e12:
+    locator: 印刷頁36，PDF第36頁，附註十一（二）投資關聯企業
+    published_date: null
+    publisher: 豐藝電子股份有限公司
+    quote_check: found
+    title: 豐藝電子股份有限公司2025年度個體財務報告
+    url: https://www.promate.com.tw/wp-content/uploads/202504_6189_%E5%80%8B%E9%AB%94.pdf
+  tw.6189#e13:
+    locator: 印刷頁79，PDF第83頁，技術及研發概況
+    published_date: '2026-03-31'
+    publisher: 豐藝電子股份有限公司
+    quote_check: found
+    title: 豐藝電子股份有限公司一一四年度年報
+    url: https://www.promate.com.tw/wp-content/uploads/%E8%B1%90%E8%97%9D%E5%B9%B4%E5%A0%B1%E5%8D%B0%E8%A3%BD%E7%94%A8V2-%E5%8D%B0%E5%BE%8C%E4%BF%AE.pdf
+  tw.6189#e14:
+    locator: 汎定科技介紹後，第3段
+    published_date: '2025-09-29'
+    publisher: 豐藝電子股份有限公司
+    quote_check: found
+    title: 聚焦智慧醫療，豐藝集團子公司汎定科技藉NVIDIA新創計畫挹助
+    url: https://www.promate.com.tw/news-20250929/
+  tw.6189#e2:
+    locator: 印刷頁98，PDF第103頁，Company competition niche／Complete product line portfolio
+    published_date: '2025-03-31'
+    publisher: 豐藝電子股份有限公司
+    quote_check: found
+    title: Promate Electronic Co., Ltd. 2024 Annual Report
+    url: https://www.promate.com.tw/wp-content/uploads/%E8%B1%90%E8%97%9D113%E5%B9%B4%E8%82%A1%E6%9D%B1%E6%9C%83%E5%B9%B4%E5%A0%B1-20250425_EN.pdf
   tw.6189#e3:
-    locator: 印刷第76頁／PDF第80頁，114年度主要產品營業比重表
-    published_date: '2026-03-31'
-    publisher: 豐藝電子
+    locator: 代理產品線／NVIDIA Networking／產品線
+    published_date: null
+    publisher: 豐藝電子股份有限公司
     quote_check: found
-    title: 豐藝電子股份有限公司一一四年度年報
-    url: https://www.promate.com.tw/wp-content/uploads/%E8%B1%90%E8%97%9D%E5%B9%B4%E5%A0%B1%E5%8D%B0%E8%A3%BD%E7%94%A8V2-%E5%8D%B0%E5%BE%8C%E4%BF%AE.pdf
+    title: NVIDIA Networking－豐藝電子代理產品線
+    url: https://www.promate.com.tw/linecard/nvidia-networking/
   tw.6189#e4:
-    locator: 印刷第76頁／PDF第80頁，營業比重表註解
-    published_date: '2026-03-31'
-    publisher: 豐藝電子
+    locator: 周佩宇報導，首段公司說明
+    published_date: '2025-11-18'
+    publisher: MoneyDJ新聞
     quote_check: found
-    title: 豐藝電子股份有限公司一一四年度年報
-    url: https://www.promate.com.tw/wp-content/uploads/%E8%B1%90%E8%97%9D%E5%B9%B4%E5%A0%B1%E5%8D%B0%E8%A3%BD%E7%94%A8V2-%E5%8D%B0%E5%BE%8C%E4%BF%AE.pdf
+    title: 豐藝導入新代理線/AI產品，力拚穩健成長
+    url: https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=9b681955-89f6-4e7e-bdf4-d8f26e4996d0
   tw.6189#e5:
-    locator: 第7頁，營收組合產品分類
-    published_date: '2025-11-17'
-    publisher: 豐藝電子
+    locator: 簡介，第2段
+    published_date: null
+    publisher: 豐藝電子股份有限公司
     quote_check: found
-    title: 豐藝電子2025年法人說明會
-    url: https://www.promate.com.tw/wp-content/uploads/PMT_%E6%B3%95%E8%AA%AA%E6%9C%83_%E4%B8%AD%E6%96%87_202514%E4%B8%8A%E5%82%B3.pdf
+    title: AUO－豐藝電子代理產品線
+    url: https://www.promate.com.tw/linecard/auo/
   tw.6189#e6:
-    locator: 印刷第66頁／PDF第70頁，115年3月28日轉投資事業持股表；本公司投資欄
-    published_date: '2026-03-31'
-    publisher: 豐藝電子
-    quote_check: not_found
-    title: 豐藝電子股份有限公司一一四年度年報
-    url: https://www.promate.com.tw/wp-content/uploads/%E8%B1%90%E8%97%9D%E5%B9%B4%E5%A0%B1%E5%8D%B0%E8%A3%BD%E7%94%A8V2-%E5%8D%B0%E5%BE%8C%E4%BF%AE.pdf
+    locator: 技術應用
+    published_date: null
+    publisher: 豐藝電子股份有限公司
+    quote_check: found
+    title: Parade－豐藝電子代理產品線
+    url: https://www.promate.com.tw/linecard/parade/
   tw.6189#e7:
-    locator: 關於豐藝電子與勁豐電子／勁豐電子
-    published_date: '2025-12-05'
-    publisher: 豐藝電子
+    locator: Product Lines／Analog Power Products
+    published_date: null
+    publisher: 豐藝電子股份有限公司
     quote_check: found
-    title: 豐藝電子與勁豐電子正式通過 ISO 50001 能源管理系統國際驗證
-    url: https://www.promate.com.tw/news-20251205/
+    title: Silergy－Promate Electronic Line Card
+    url: https://www.promate.com.tw/en/linecard/silergy/
   tw.6189#e8:
-    locator: 關於豐藝電子與勁豐電子／豐藝電子
-    published_date: '2025-12-05'
-    publisher: 豐藝電子
+    locator: Product Lines & Applications／Discrete components
+    published_date: null
+    publisher: 豐藝電子股份有限公司
     quote_check: found
-    title: 豐藝電子與勁豐電子正式通過 ISO 50001 能源管理系統國際驗證
-    url: https://www.promate.com.tw/news-20251205/
+    title: DIODES－Promate Electronic Line Card
+    url: https://www.promate.com.tw/en/linecard/diodes/
   tw.6189#e9:
-    locator: 關於豐藝電子與勁豐電子／豐藝電子
-    published_date: '2025-12-05'
-    publisher: 豐藝電子
+    locator: PDF第3頁，臨時動議第2題，杜懷琪總經理回覆
+    published_date: null
+    publisher: 豐藝電子股份有限公司
     quote_check: found
-    title: 豐藝電子與勁豐電子正式通過 ISO 50001 能源管理系統國際驗證
-    url: https://www.promate.com.tw/news-20251205/
+    title: 豐藝電子113年度股東會議事錄
+    url: https://www.promate.com.tw/wp-content/uploads/%E8%B1%90%E8%97%9D113%E5%B9%B4%E5%BA%A6-%E8%82%A1%E6%9D%B1%E6%9C%83%E8%AD%B0%E4%BA%8B%E9%8C%84%E5%A5%97%E5%8D%B0%E7%89%88-WY-%E5%BB%BA%E8%AD%B0%E4%BF%AE%E6%AD%A3.pdf

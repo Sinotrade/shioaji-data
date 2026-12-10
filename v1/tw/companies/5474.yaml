@@ -18,17 +18,17 @@ industry:
   l3_name: 周邊與輸入裝置
   l3_name_en: Peripherals & Input Devices
 primary_chain_position: midstream
-summary_short: 聰泰以影像擷取、視訊轉換與影音串流設備為主，另提供邊緣AI平台及軟體。
-summary_long: 聰泰以影像擷取卡、擷取盒、視訊轉換器及影音串流編碼器為主要產品，支援 PCIe、M.2、USB 與 AV over IP 等介面。2024 年視訊產品占營收 99.84%，其他業務占 0.16%。影像產品應用於廣播、工控、教育、安防、交通及醫療。另提供 Pandora 邊緣 AI 運算平台，整合 Jetson Orin 系列模組，並以 NexVDO SDK 提供擷取、錄影、串流與 AI 分析工具。機器人平台涵蓋運算與感測整合，官網亦列有無人機巡檢及路徑規劃應用。
+summary_short: 以影像擷取卡、視訊轉換及影音串流設備為主，另提供邊緣AI平台與攝影機代工。
+summary_long: 聰泰的核心業務是專業影音硬體，2024年視訊產品占營收99.84%。產品包括最高支援8K60或4K120的影像擷取卡、4K視訊轉換器及支援多種網路協定的串流編解碼器，另承接專業攝影機代工。公司採用NVIDIA Jetson打造Pandora邊緣運算平台，搭配自有NexVDO開發套件，提供影像擷取、錄製、串流及AI分析功能。聰泰也推出供機器人使用的Arc運算平台，與中保科共同開發民用無人機系統，並與鴻海合作推出Co-Doctor AI醫療方案。
 segments:
 - evidence_ids:
-  - e1
+  - e02
   id: video
   name: 視訊產品
   period: '2024'
   revenue_share_pct: 99.84
 - evidence_ids:
-  - e1
+  - e02
   id: other
   name: 其他
   period: '2024'
@@ -43,13 +43,50 @@ themes:
   stage: modules
   theme: theme.drone
   tier: midstream
+- also:
+  - stage: components
+    tier: midstream
+  stage: system
+  theme: theme.nvidia
+  tier: downstream
 relations:
+  competitors:
+  - as_of: 2026-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: Jetson Thor機器人邊緣AI平台
+    details:
+    - Jetson Thor機器人邊緣AI平台
+    edge: ed1d7bbd768fc
+    evidence_level: primary
+    id: tw.6166
+    name: 凌華
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  customers:
+  - as_of: 2019-03
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 影像擷取卡採購
+    details:
+    - 影像擷取卡採購
+    edge: e018ba781b25f
+    evidence_level: primary
+    id: tw.6680
+    name: 鑫創電子
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
   partners:
   - as_of: '2024-03-18'
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 動態追蹤雲端AI無人機系統開發
+    detail: 民用雲端無人機系統共同開發
     details:
+    - 民用雲端無人機系統共同開發
     - 動態追蹤雲端AI無人機系統開發
     edge: e276ec3ac1bca
     evidence_level: primary
@@ -58,68 +95,242 @@ relations:
     ranking_basis: unranked
     share_basis: null
     share_pct: null
+    weight: 2
+  - as_of: 2026-06
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: Co-Doctor AI智慧醫療方案
+    details:
+    - Co-Doctor AI智慧醫療方案
+    edge: e690faeaefdb2
+    evidence_level: primary
+    id: tw.2317
+    name: 鴻海
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
     weight: 1
+  - as_of: '2023-04-13'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 遠距醫療影像與智慧巴士系統整合
+    details:
+    - 遠距醫療影像與智慧巴士系統整合
+    edge: eaa6fa51156b5
+    evidence_level: media
+    id: tw.2395
+    name: 研華
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2026-11
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: Jetson邊緣運算系統及Holoscan感測器橋接
+    details:
+    - Jetson邊緣運算系統及Holoscan感測器橋接
+    edge: eca6a279436cc
+    evidence_level: primary
+    id: us.NVDA
+    name: NVIDIA
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  suppliers:
+  - as_of: 2025-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: Core與Celeron處理器
+    details:
+    - Core與Celeron處理器
+    edge: e669cc773f97b
+    evidence_level: primary
+    id: us.INTC
+    name: Intel
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2025-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: Jetson邊緣AI運算模組
+    details:
+    - Jetson邊緣AI運算模組
+    edge: e4fe20cad1c1d
+    evidence_level: primary
+    id: us.NVDA
+    name: NVIDIA
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+unresolved_mentions:
+- 113年度年報的主要銷貨客戶A與B
+- 113年度年報的主要供應商A與B
+- 2025年股東會所述的歐美人形機器人客戶
+- 2026年11月法說所述的服務型機器人合作建商集團
 website: https://www.yuan.com.tw
 tax_id: '23902678'
 incorporated: '1990-10-01'
 listed: '2001-03-20'
-as_of: '2026-10-20'
+as_of: '2026-12-03'
 confidence: ai_cross_checked
 has_research: true
 evidence:
-  tw.5474#e1:
-    locator: 第91頁，目前之主要產品及營業比重
+  tw.5474#e02:
+    locator: 第91頁，主要產品及營業比重表
     published_date: '2025-05-20'
     publisher: 聰泰科技開發股份有限公司
     quote_check: found
-    title: 聰泰科技開發股份有限公司一一三年度年報
-    url: https://www.yuan.com.tw/investor/down-load-annual-reports?id=71
-  tw.5474#e2:
-    locator: 公司概況產品介紹
-    published_date: null
+    title: 聰泰科技一一三年度年報
+    url: https://www.yuan.com.tw/zh-tw/investor/down-load-annual-reports?id=71#page=95
+  tw.5474#e03:
+    locator: 第78頁，產品服務介紹
+    published_date: 2026-08
     publisher: 聰泰科技開發股份有限公司
     quote_check: found
-    title: 公司概況 Fundamentals
-    url: https://www.yuan.com.tw/zh-tw/investor/fundamentals
-  tw.5474#e3:
-    locator: 產品應用領域
-    published_date: null
+    title: 聰泰科技2025年永續報告書
+    url: https://www.yuan.com.tw/files/esg/2025%E5%B9%B4%E8%81%B0%E6%B3%B0%E7%A7%91%E6%8A%80%E6%B0%B8%E7%BA%8C%E5%A0%B1%E5%91%8A%E6%9B%B8.pdf#page=81
+  tw.5474#e04:
+    locator: 第79頁，產品服務介紹
+    published_date: 2026-08
+    publisher: 聰泰科技開發股份有限公司
+    quote_check: not_found
+    title: 聰泰科技2025年永續報告書
+    url: https://www.yuan.com.tw/files/esg/2025%E5%B9%B4%E8%81%B0%E6%B3%B0%E7%A7%91%E6%8A%80%E6%B0%B8%E7%BA%8C%E5%A0%B1%E5%91%8A%E6%9B%B8.pdf#page=82
+  tw.5474#e05:
+    locator: 第20頁，上下游關聯之上游產業
+    published_date: 2026-08
     publisher: 聰泰科技開發股份有限公司
     quote_check: found
-    title: 公司概況 Fundamentals
-    url: https://www.yuan.com.tw/zh-tw/investor/fundamentals
-  tw.5474#e4:
-    locator: 產品介紹首段；發布日見官網產品新聞索引
-    published_date: '2024-11-19'
+    title: 聰泰科技2025年永續報告書
+    url: https://www.yuan.com.tw/files/esg/2025%E5%B9%B4%E8%81%B0%E6%B3%B0%E7%A7%91%E6%8A%80%E6%B0%B8%E7%BA%8C%E5%A0%B1%E5%91%8A%E6%9B%B8.pdf#page=23
+  tw.5474#e06:
+    locator: 正文第二段，主要營收產品
+    published_date: '2024-08-30'
+    publisher: MoneyDJ理財網
+    quote_check: found
+    title: 聰泰AI工業電腦專案拚明年逐步發酵
+    url: https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=9de2a8f3-1ff3-44a0-b982-5adbd87751ae
+  tw.5474#e07:
+    locator: 第92頁，產業上下游之關聯性及中游位置圖
+    published_date: '2025-05-20'
     publisher: 聰泰科技開發股份有限公司
     quote_check: found
-    title: Discover Generative AI at the Edge with Pandora
-    url: https://www.yuan.com.tw/newscontent/156
-  tw.5474#e5:
+    title: 聰泰科技一一三年度年報
+    url: https://www.yuan.com.tw/zh-tw/investor/down-load-annual-reports?id=71#page=96
+  tw.5474#e08:
+    locator: 首段，法說會產品與出貨說明
+    published_date: '2025-08-26'
+    publisher: MoneyDJ理財網
+    quote_check: found
+    title: 聰泰邊緣計算見倍增動能，進一步攻無人載具
+    url: https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=04cf3fd5-7df0-4542-a39a-8c7dceb74626
+  tw.5474#e09:
     locator: Discover Generative AI at the Edge
     published_date: null
     publisher: 聰泰科技開發股份有限公司
     quote_check: found
     title: Pandora
     url: https://www.yuan.com.tw/pandora
-  tw.5474#e6:
-    locator: Build Professional Video AI Solutions with NexVDO SDK
+  tw.5474#e10:
+    locator: NexVDO SDK介紹
     published_date: null
     publisher: 聰泰科技開發股份有限公司
     quote_check: found
-    title: Pandora
-    url: https://www.yuan.com.tw/pandora
-  tw.5474#e7:
-    locator: 產品介紹首段與Key Features；發布日見官網產品新聞索引
-    published_date: '2025-12-29'
+    title: Platform
+    url: https://www.yuan.com.tw/zh-tw/product-list/77
+  tw.5474#e11:
+    locator: 首段，平台產品營收排序
+    published_date: '2026-11-18'
+    publisher: MoneyDJ理財網
+    quote_check: found
+    title: 聰泰拓機器人市場，攜建商擴大應用
+    url: https://5850web.moneydj.com/z/zf/zufzVIP_A72F7EDD-F325-4F79-AD7E-FFB50DD8A4B9_E_.djhtm
+  tw.5474#e12:
+    locator: SmartNVR功能介紹
+    published_date: '2026-11-03'
     publisher: 聰泰科技開發股份有限公司
     quote_check: found
-    title: YUAN Unveils High-Performance Robotic Edge-AI Platform ARC6N0 T5X powered by NVIDIA Jetson Thor
-    url: https://www.yuan.com.tw/newscontent/212
-  tw.5474#e8:
-    locator: Target Applications & Robotic Forms；發布日見官網Robot & Drone索引
-    published_date: '2026-07-17'
+    title: 聰泰於 Smart City Expo World Congress 2026 展示跨鏡頭影像搜尋系統
+    url: https://www.yuan.com.tw/zh-tw/newscontent/359
+  tw.5474#e13:
+    locator: Jetson Thor systems and ecosystem partners
+    published_date: '2026-01-05'
+    publisher: NVIDIA Corporation
+    quote_check: found
+    title: NVIDIA Releases New Physical AI Models as Global Partners Unveil Next-Generation Robots
+    url: https://nvidianews.nvidia.com/news/nvidia-releases-new-physical-ai-models-as-global-partners-unveil-next-generation-robots
+  tw.5474#e14:
+    locator: 正文第二段，平台處理器
+    published_date: null
     publisher: 聰泰科技開發股份有限公司
     quote_check: found
-    title: 'YUAN Robotics Platform: Full-Stack Hardware & NexVDO SDK'
-    url: https://www.yuan.com.tw/newscontent/351
+    title: 聰泰科技攜手 Intel® 共創 SC6T0 AI+ 智慧影像處理平台
+    url: https://www.yuan.com.tw/zh-tw/newscontent/66
+  tw.5474#e15:
+    locator: Deeply Integrated with NVIDIA Holoscan Ecosystem for Edge-to-Cloud Unity
+    published_date: null
+    publisher: 聰泰科技開發股份有限公司
+    quote_check: found
+    title: YUAN Launches Holoscan Sensor Bridge for Ultra-Low Latency Edge AI
+    url: https://www.yuan.com.tw/newscontent/290
+  tw.5474#e16:
+    locator: 正文末段，DVP與QCAP合作
+    published_date: '2020-09-17'
+    publisher: 工商時報，生技醫療產業策進會轉載
+    quote_check: found
+    title: 研華攜手聰泰 合攻AI遠距醫療
+    url: https://ibmi.taiwan-healthcare.org/zh/news_detail.php?REFDOCID=0qgs2wc9lvfvpsun&REFDOCTYPID=0o4dd9ctwhtyumw0
+  tw.5474#e17:
+    locator: 研華與夥伴發展智慧巴士方案段落
+    published_date: '2023-04-13'
+    publisher: 中央通訊社
+    quote_check: found
+    title: 研華與7產業夥伴合作 展出智慧車聯網解決方案
+    url: https://www.cna.com.tw/news/ait/202304130031.aspx
+  tw.5474#e18:
+    locator: Arc系列產品介紹首段
+    published_date: null
+    publisher: 聰泰科技開發股份有限公司
+    quote_check: found
+    title: Arc
+    url: https://www.yuan.com.tw/zh-tw/product-info/125
+  tw.5474#e19:
+    locator: 發布內容，DLAP-700產品組合
+    published_date: '2026-03-17'
+    publisher: 凌華科技股份有限公司
+    quote_check: found
+    title: 凌華科技推出搭載 NVIDIA Jetson Thor 與 NVIDIA IGX Thor 的次世代邊緣 AI 平台
+    url: https://www.adlinktech.com/tw/News_26031609104283910
+  tw.5474#e20:
+    locator: PDF第470頁，進貨來源及主要供應商之聰泰科技項
+    published_date: '2020-02-21'
+    publisher: 鑫創電子股份有限公司
+    quote_check: not_found
+    title: 鑫創電子股份有限公司上櫃公開說明書
+    url: https://project.emega.com.tw/project/6680.pdf#page=470
+  tw.5474#e21:
+    locator: 第16頁，雲端AI無人機
+    published_date: '2024-03-28'
+    publisher: 中興保全科技股份有限公司
+    quote_check: found
+    title: 中保科技法人說明會簡報
+    url: https://www.secom.com.tw/archives/download.html?id=302#page=16
+  tw.5474#e22:
+    locator: 合作說明，機載運算平台
+    published_date: null
+    publisher: 聰泰科技開發股份有限公司
+    quote_check: found
+    title: 中保科技與聰泰科技聯手打造台灣首創一體化動態追蹤雲端無人機系統
+    url: https://www.yuan.com.tw/zh-tw/newscontent/123
+  tw.5474#e23:
+    locator: 智慧醫療，AI輔助臨床智慧與手術影像平台
+    published_date: null
+    publisher: 聰泰科技開發股份有限公司
+    quote_check: found
+    title: 聰泰科技於 COMPUTEX 2026 展現智慧應用與機器人生態系統的未來藍圖
+    url: https://www.yuan.com.tw/zh-tw/newscontent/337

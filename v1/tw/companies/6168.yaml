@@ -17,211 +17,887 @@ industry:
   l3: disp.led
   l3_name: LED 與 Micro／Mini LED
   l3_name_en: LED & Micro/Mini LED
-chain: chain.semiconductor
+chain: chain.display
 chain_stage:
   agreement: both
-  also: []
-  reason: SMD LED占營收99.51%，研究明示以發光二極體封裝及測試對應封測階段。
-  stage: osat
-  stage_name: 封裝測試
-  tier: downstream
-primary_chain_position: downstream
-summary_short: 以SMD LED設計、製造與封裝為主要營收來源。
-summary_long: 宏齊以表面黏著型發光二極體為主要產品，從事設計、製造與封裝，應用於背光、指示、電競、照明及感測。2025年度營收中，SMD LED占99.51%，工程收入占0.49%。官網另列有紅外線LED、COB顯示方案、光耦合器與CSP LED等產品。公司設有Mini LED與Micro LED新創開發部，負責產品開發及生產製程，相關封裝業務歸入Mini／Micro LED題材。旗下子公司包括宏鉑科技、宏興光電與星彩顯示。
+  also:
+  - stage: device
+    stage_name: 終端產品
+    tier: downstream
+  - stage: panel
+    stage_name: 面板與模組
+    tier: midstream
+  reason: SMD LED 封裝元件占營收99.51%，屬上游零組件；另提供顯示模組、面板及LED一體機。
+  stage: materials
+  stage_name: 玻璃、光學膜、驅動 IC
+  tier: upstream
+primary_chain_position: upstream
+summary_short: 主要靠表面黏著型 LED 封裝產品銷售，另有工程收入。
+summary_long: 宏齊以表面黏著型發光二極體的封裝設計、製造、測試與銷售為主。2025 年合併營收中，年報列示 SMD LED 占 99.51%，工程收入占 0.49%。產品涵蓋紅外線感測元件、車用 Mini LED 封裝、RGB+IC 元件及 LED 顯示屏。宏齊曾與工研院共同開發 Micro LED 顯示面板，並與追風科技整合成 AR 智慧眼鏡。富采光電與 OSRAM 列於年報的主要供應商名單，三元色視創則列於 2026 年前三季關係人營業收入明細。
 segments:
 - evidence_ids:
-  - e3
-  id: seg_smd_led
+  - e03
+  id: smd_led
   name: 表面黏著型發光二極體（SMD LED）
   period: '2025'
   revenue_share_pct: 99.51
 - evidence_ids:
-  - e3
-  id: seg_engineering
+  - e04
+  id: engineering
   name: 工程收入
   period: '2025'
   revenue_share_pct: 0.49
-main_theme: theme.mini_led
+main_theme: theme.drone
 themes:
 - also: []
+  stage: components
+  theme: theme.drone
+  tier: upstream
+- also:
+  - stage: display
+    tier: downstream
   stage: packaging
   theme: theme.mini_led
   tier: midstream
+- also: []
+  stage: module
+  theme: theme.vcsel
+  tier: downstream
 relations:
+  competitors:
+  - as_of: 2026-06
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: LED 封裝與可見光 SMD LED
+    details:
+    - LED 封裝與可見光 SMD LED
+    edge: e5ea6f2a14636
+    evidence_level: primary
+    id: tw.2301
+    name: 光寶科
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2026-06
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: SMD LED 封裝
+    details:
+    - SMD LED 封裝
+    edge: e06c5fd52664e
+    evidence_level: primary
+    id: tw.2393
+    name: 億光
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2026-06
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 表面黏著型 LED 封裝
+    details:
+    - 表面黏著型 LED 封裝
+    edge: ed0b37434ae9d
+    evidence_level: primary
+    id: tw.3031
+    name: 佰鴻
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2026-06
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: SMD LED 封裝
+    details:
+    - SMD LED 封裝
+    edge: edf54b16f1ddc
+    evidence_level: primary
+    id: tw.3437
+    name: 榮創
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  customers:
+  - as_of: '2026-09-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 關係人營業收入
+    details:
+    - 關係人營業收入
+    - 辦公室及廠房租賃
+    edge: eb824e56f4f7d
+    evidence_level: primary
+    id: tw.6261
+    name: 久元
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 2
+  - as_of: 2026-06
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 年報具名的 OEM 客戶
+    details:
+    - 年報具名的 OEM 客戶
+    edge: e74e790966f40
+    evidence_level: primary
+    id: org.osram-opto-semiconductors
+    name: Osram
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-09-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 關聯企業營業收入
+    details:
+    - 關聯企業營業收入
+    edge: e7da3af121c0f
+    evidence_level: primary
+    id: org.tricolor-visual
+    name: 三元色視創股份有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2026-06
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 年報具名的 OEM 客戶
+    details:
+    - 年報具名的 OEM 客戶
+    edge: e5f47ffe32573
+    evidence_level: primary
+    id: us.AVGO
+    name: Broadcom
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  partners:
+  - as_of: '2025-05-14'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 日本 LED 顯示產品獨家通路
+    details:
+    - 日本 LED 顯示產品獨家通路
+    edge: ed72fa4eb43e1
+    evidence_level: primary
+    id: jp.3719
+    name: AIストーム株式会社
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2024-12-04'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: Micro LED 顯示面板共同開發
+    details:
+    - Micro LED 顯示面板共同開發
+    edge: e6b1b94e1d58f
+    evidence_level: primary
+    id: org.itri
+    name: 工業技術研究院
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2024-12-04'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: Micro LED AR 眼鏡整合
+    details:
+    - Micro LED AR 眼鏡整合
+    edge: e24b43b81f2e1
+    evidence_level: primary
+    id: org.tronfuture-ar
+    name: 追風科技股份有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-09-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 白光專利授權
+    details:
+    - 白光專利授權
+    edge: edb5cca12b250
+    evidence_level: primary
+    id: org.德商歐司朗公司
+    name: 德商歐司朗公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
   subsidiaries:
-  - as_of: '2025-12-31'
+  - as_of: '2026-09-30'
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 直接持股100%的子公司
+    detail: 電子零組件產銷子公司
     details:
-    - 直接持股100%的子公司
-    edge: e004bfe250848
+    - 電子零組件產銷子公司
+    edge: efd36009c9b68
     evidence_level: primary
-    id: org.harvatek-international-usa-corp
-    name: Harvatek International (USA) Corp.
-    ranking_basis: unranked
-    share_basis: null
-    share_pct: null
-    weight: 1
-  - as_of: '2025-12-31'
-    confidence: ai_cross_checked
-    counterparty_shares: []
-    detail: 直接持股100%的子公司
-    details:
-    - 直接持股100%的子公司
-    edge: e072b85ace486
-    evidence_level: primary
-    id: org.honor-light-limited
-    name: HONOR LIGHT LIMITED
-    ranking_basis: unranked
-    share_basis: null
-    share_pct: null
-    weight: 1
-  - as_of: '2025-12-31'
-    confidence: ai_cross_checked
-    counterparty_shares: []
-    detail: 直接持股70%的子公司
-    details:
-    - 直接持股70%的子公司
-    edge: ea7040075115a
-    evidence_level: primary
-    id: org.宏興光電股份有限公司
-    name: 宏興光電股份有限公司
-    ranking_basis: unranked
-    share_basis: null
-    share_pct: null
-    weight: 1
-  - as_of: '2025-12-31'
-    confidence: ai_cross_checked
-    counterparty_shares: []
-    detail: 直接持股92.55%的子公司
-    details:
-    - 直接持股92.55%的子公司
-    edge: edd75d899da3e
-    evidence_level: primary
-    id: org.宏鉑科技股份有限公司
+    id: org.consentek
     name: 宏鉑科技股份有限公司
     ranking_basis: unranked
     share_basis: null
     share_pct: null
     weight: 1
-  - as_of: '2025-12-31'
+  - as_of: '2026-09-30'
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 直接持股63.13%的子公司
+    detail: 廣州電子零組件產銷子公司
     details:
-    - 直接持股63.13%的子公司
-    edge: e4930da437063
+    - 廣州電子零組件產銷子公司
+    edge: e6a6c122a233e
     evidence_level: primary
-    id: org.星彩顯示股份有限公司
+    id: org.guangzhou-hongqi-electronics
+    name: 廣州鴻齊電子有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-09-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 美國電子零組件銷售子公司
+    details:
+    - 美國電子零組件銷售子公司
+    edge: eae455ee80472
+    evidence_level: primary
+    id: org.harvatek-international-usa
+    name: Harvatek International (USA) Corp.
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-09-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 具實質控制力的投資子公司
+    details:
+    - 具實質控制力的投資子公司
+    edge: e970e334d197f
+    evidence_level: primary
+    id: org.hong-cheng-investment
+    name: 宏正投資股份有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-09-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 電子零組件產銷子公司
+    details:
+    - 電子零組件產銷子公司
+    edge: e789fc7b66701
+    evidence_level: primary
+    id: org.hong-xing-optoelectronics
+    name: 宏興光電股份有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-09-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 全資投資子公司
+    details:
+    - 全資投資子公司
+    edge: e8917b5aaa913
+    evidence_level: primary
+    id: org.honor-light
+    name: HONOR LIGHT LIMITED
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-09-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 原合併子公司因現金增資轉列關聯企業
+    details:
+    - 原合併子公司因現金增資轉列關聯企業
+    edge: ee5972ce5b37f
+    evidence_level: primary
+    id: org.jingzhida-optoelectronics
+    name: 晶智達光電股份有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-09-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 電子零組件產銷子公司
+    details:
+    - 電子零組件產銷子公司
+    edge: eae794ca534cf
+    evidence_level: primary
+    id: org.xingcai-display
     name: 星彩顯示股份有限公司
     ranking_basis: unranked
     share_basis: null
     share_pct: null
     weight: 1
+  - as_of: '2026-09-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 廈門電子零組件產銷子公司
+    details:
+    - 廈門電子零組件產銷子公司
+    edge: e9ab26f249d3f
+    evidence_level: primary
+    id: org.youngtek-xiamen-electronics
+    name: 廈門久元電子有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  suppliers:
+  - as_of: '2026-03-31'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 主要原料進貨
+    details:
+    - 主要原料進貨
+    edge: e04ccf9b25003
+    evidence_level: primary
+    id: org.ennostar-corporation
+    name: Ennostar Corporation
+    ranking_basis: disclosed
+    share_basis: purchases
+    share_pct: 17.53
+    weight: 1
+  - as_of: 2024-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 2024 年主要原料進貨
+    details:
+    - 2024 年主要原料進貨
+    edge: e4954ffd444be
+    evidence_level: primary
+    id: org.subtron-technology
+    name: 旭德科技股份有限公司
+    ranking_basis: disclosed
+    share_basis: purchases
+    share_pct: 15.39
+    weight: 1
+  - as_of: '2026-03-31'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 主要原料進貨
+    details:
+    - 主要原料進貨
+    edge: ec9cc58c17491
+    evidence_level: primary
+    id: org.諾華國際
+    name: 諾華國際
+    ranking_basis: disclosed
+    share_basis: purchases
+    share_pct: 11.55
+    weight: 1
+  - as_of: '2026-03-31'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 主要原料進貨
+    details:
+    - 主要原料進貨
+    edge: eb8f1527b93b9
+    evidence_level: primary
+    id: org.osram
+    name: OSRAM(歐司朗)
+    ranking_basis: disclosed
+    share_basis: purchases
+    share_pct: 10.13
+    weight: 1
+  - as_of: '2025-12-31'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 刺固機及設備採購
+    details:
+    - 刺固機及設備採購
+    edge: e16540297de17
+    evidence_level: primary
+    id: tw.6261
+    name: 久元
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  transactions:
+  - amount: 美元31.6萬元
+    as_of: '2026-03-31'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 刺固機設備
+    details:
+    - 刺固機設備
+    - 處分廈門久元電子100%股權
+    edge: e2fc6e724a0e1
+    event_date: '2024-03-14'
+    events:
+    - amount: 美元31.6萬元
+      detail: 處分廈門久元電子100%股權
+      event_date: '2024-03-14'
+    - amount: null
+      detail: 刺固機設備
+      event_date: null
+    evidence_level: primary
+    id: tw.6261
+    name: 久元
+    ranking_basis: unranked
+    role: party
+    share_basis: null
+    share_pct: null
+    weight: 2
+  - amount: null
+    as_of: '2025-11-07'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 董事會追認投資
+    details:
+    - 董事會追認投資
+    edge: ebf7b4fdb5b0b
+    event_date: null
+    events:
+    - amount: null
+      detail: 董事會追認投資
+      event_date: null
+    evidence_level: primary
+    id: org.ark-semiconductor
+    name: ARK SEMICONDUCTOR INC.
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: null
+    as_of: 2025-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 集團內轉讓宏鉑科技股權
+    details:
+    - 集團內轉讓宏鉑科技股權
+    edge: e68d52e7195ad
+    event_date: null
+    events:
+    - amount: null
+      detail: 集團內轉讓宏鉑科技股權
+      event_date: null
+    evidence_level: primary
+    id: org.hong-cheng-investment
+    name: 宏正投資股份有限公司
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: 新台幣2,800萬元
+    as_of: '2024-03-06'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 取得齊旺照明全部股權
+    details:
+    - 取得齊旺照明全部股權
+    edge: e3161c44edf32
+    event_date: null
+    events:
+    - amount: 新台幣2,800萬元
+      detail: 取得齊旺照明全部股權
+      event_date: null
+    evidence_level: primary
+    id: org.ownway-tech
+    name: 齊旺照明有限公司
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: 美金316仟元
+    as_of: '2024-11-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 間接收購廈門久元電子全部股權
+    details:
+    - 間接收購廈門久元電子全部股權
+    edge: e354517cd95c9
+    event_date: '2024-03-14'
+    events:
+    - amount: 美金316仟元
+      detail: 間接收購廈門久元電子全部股權
+      event_date: '2024-03-14'
+    evidence_level: primary
+    id: org.ytec-hong-kong-global
+    name: YTEC (Hong Kong) Global Limited
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: 新台幣39.8萬元
+    as_of: '2025-09-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 處分不動產、廠房及設備類資產
+    details:
+    - 處分不動產、廠房及設備類資產
+    edge: ea9923c6d912e
+    event_date: null
+    events:
+    - amount: 新台幣39.8萬元
+      detail: 處分不動產、廠房及設備類資產
+      event_date: null
+    evidence_level: primary
+    id: tw.6261
+    name: 久元
+    ranking_basis: unranked
+    role: seller
+    share_basis: null
+    share_pct: null
+    weight: 1
+unresolved_mentions:
+- 2025 年度年報以「A 客戶」列示的主要銷貨客戶
+- 2024 年 11 月齊旺照明股權的未具名受讓方
+- 2026 年 8 月出售宏鉑科技股權的未具名少數股東
+- 宏齊年報以「諾華國際」簡稱列示的 2026 年第一季供應商
+- 宏齊年報採購表以「OSRAM」簡稱列示的採購法人
 website: www.harvatek.com
 tax_id: '89358419'
 incorporated: '1995-03-21'
 listed: '2003-08-25'
-as_of: '2026-10-20'
+as_of: '2026-12-03'
 confidence: ai_cross_checked
 has_research: true
 evidence:
+  tw.6168#e02:
+    locator: 第 1 頁，公司基本資料
+    published_date: null
+    publisher: 臺灣證券交易所
+    quote_check: found
+    title: 宏齊科技股份有限公司個股資訊
+    url: https://www.twse.com.tw/pdf/ch/6168_ch.pdf#page=1
+  tw.6168#e03:
+    locator: 印刷頁 49，2025 年主要產品營業比重
+    published_date: '2026-06-01'
+    publisher: 宏齊科技股份有限公司
+    quote_check: found
+    title: 宏齊科技 114 年度年報
+    url: https://cdn.financialreports.eu/financialreports/media/filings/52518/2026/RNS/52518_rns_2026-06-01_31d96461-d731-477c-91ad-019e08e510e7.pdf#page=52
+  tw.6168#e04:
+    locator: 印刷頁 49，2025 年主要產品營業比重
+    published_date: '2026-06-01'
+    publisher: 宏齊科技股份有限公司
+    quote_check: found
+    title: 宏齊科技 114 年度年報
+    url: https://cdn.financialreports.eu/financialreports/media/filings/52518/2026/RNS/52518_rns_2026-06-01_31d96461-d731-477c-91ad-019e08e510e7.pdf#page=52
+  tw.6168#e05:
+    locator: 第 7 頁，關於宏齊
+    published_date: null
+    publisher: 宏齊科技股份有限公司
+    quote_check: found
+    title: 宏齊科技 2024 企業永續報告書
+    url: https://www.harvatek.com.tw/pdf/589781/2024%E5%B9%B4%E6%B0%B8%E7%BA%8C%E5%A0%B1%E5%91%8A%E6%9B%B8.pdf#page=7
+  tw.6168#e06:
+    locator: 產品介紹
+    published_date: null
+    publisher: 宏齊科技股份有限公司
+    quote_check: found
+    title: 首頁資料
+    url: https://www.harvatek.com.tw/data-349582
+  tw.6168#e07:
+    locator: 產品介紹
+    published_date: null
+    publisher: 宏齊科技股份有限公司
+    quote_check: found
+    title: 首頁資料
+    url: https://www.harvatek.com.tw/data-349582
+  tw.6168#e08:
+    locator: 印刷頁 1，致股東報告書
+    published_date: '2026-06-01'
+    publisher: 宏齊科技股份有限公司
+    quote_check: unreachable
+    title: 宏齊科技 114 年度年報
+    url: https://financialfilings.com/filings/harvatek-corpor-6168/annual-report/2026/47916929/
+  tw.6168#e09:
+    locator: COB 顯示屏方案技術優勢
+    published_date: null
+    publisher: 宏齊科技股份有限公司
+    quote_check: found
+    title: COB
+    url: https://www.harvatek.com.tw/cobsidian-series
   tw.6168#e10:
-    locator: 組織部門主要職責表／Micro LED新創開發部
-    published_date: null
-    publisher: Harvatek Corporation
-    quote_check: found
-    title: Business operations of each major department
-    url: https://www.harvatek.com/business-operations-of-each-major-department
+    locator: 印刷頁 1，致股東報告書
+    published_date: '2026-06-01'
+    publisher: 宏齊科技股份有限公司
+    quote_check: unreachable
+    title: 宏齊科技 114 年度年報
+    url: https://financialfilings.com/filings/harvatek-corpor-6168/annual-report/2026/47916929/
   tw.6168#e11:
-    locator: 第45頁／114年12月31日本公司投資持股表；第68頁子公司組織圖
-    published_date: '2026-06-01'
+    locator: SMD 產品類別
+    published_date: null
     publisher: 宏齊科技股份有限公司
-    quote_check: found
-    title: 宏齊科技股份有限公司114年度年報
-    url: https://cdn.financialreports.eu/financialreports/media/filings/52518/2026/RNS/52518_rns_2026-06-01_31d96461-d731-477c-91ad-019e08e510e7.pdf
+    quote_check: not_found
+    title: SMD 產品目錄
+    url: https://www.harvatek.com.tw/smd
   tw.6168#e12:
-    locator: 第45頁／114年12月31日本公司投資持股表；第68頁子公司組織圖
+    locator: 印刷頁 49，計劃開發之新商品
     published_date: '2026-06-01'
     publisher: 宏齊科技股份有限公司
     quote_check: found
-    title: 宏齊科技股份有限公司114年度年報
-    url: https://cdn.financialreports.eu/financialreports/media/filings/52518/2026/RNS/52518_rns_2026-06-01_31d96461-d731-477c-91ad-019e08e510e7.pdf
+    title: 宏齊科技 114 年度年報
+    url: https://cdn.financialreports.eu/financialreports/media/filings/52518/2026/RNS/52518_rns_2026-06-01_31d96461-d731-477c-91ad-019e08e510e7.pdf#page=52
   tw.6168#e13:
-    locator: 第45頁／114年12月31日本公司投資持股表；第68頁子公司組織圖
-    published_date: '2026-06-01'
-    publisher: 宏齊科技股份有限公司
+    locator: 宏齊董事長說明合作分工
+    published_date: '2024-12-04'
+    publisher: 工業技術研究院
     quote_check: found
-    title: 宏齊科技股份有限公司114年度年報
-    url: https://cdn.financialreports.eu/financialreports/media/filings/52518/2026/RNS/52518_rns_2026-06-01_31d96461-d731-477c-91ad-019e08e510e7.pdf
+    title: 戶外也可戴！工研院發表國內首支Micro LED AR眼鏡
+    url: https://www.itri.org.tw/ListStyle.aspx?DisplayStyle=01_content&MGID=113120410051946058&MmmID=1036276263153520257&SiteID=1
   tw.6168#e14:
-    locator: 第45頁／114年12月31日本公司投資持股表；第68頁子公司組織圖
-    published_date: '2026-06-01'
-    publisher: 宏齊科技股份有限公司
+    locator: 宏齊 VCSEL 應用段落
+    published_date: '2025-12-07'
+    publisher: 鉅亨網
     quote_check: found
-    title: 宏齊科技股份有限公司114年度年報
-    url: https://cdn.financialreports.eu/financialreports/media/filings/52518/2026/RNS/52518_rns_2026-06-01_31d96461-d731-477c-91ad-019e08e510e7.pdf
+    title: LED廠搶灘無人機新藍海 宏齊、弘凱、佰鴻技術到位挹注營運新動能
+    url: https://news.cnyes.com/news/print/6263097
   tw.6168#e15:
-    locator: 第45頁／114年12月31日本公司投資持股表；第68頁子公司組織圖
+    locator: 印刷頁 54，市場占有率與主要競爭對手
+    published_date: '2026-06-01'
+    publisher: 宏齊科技股份有限公司
+    quote_check: unreachable
+    title: 宏齊科技 114 年度年報
+    url: https://financialfilings.com/filings/harvatek-corpor-6168/annual-report/2026/47916929/
+  tw.6168#e16:
+    locator: 印刷頁 112，SMD 貼片式 LED 的主要競爭對手欄
+    published_date: null
+    publisher: 億光電子工業股份有限公司
+    quote_check: found
+    title: 億光電子 113 年度年報
+    url: https://www.everlight.com/wp-content/uploads/2025/08/2024annualreport_TCH.pdf#page=116
+  tw.6168#e17:
+    locator: 關於榮創
+    published_date: null
+    publisher: 榮創能源科技股份有限公司
+    quote_check: found
+    title: 榮創能源科技股份有限公司
+    url: https://www.aot.com.tw/
+  tw.6168#e18:
+    locator: 營運概況，可見光 LED 產品
+    published_date: null
+    publisher: 光寶科技股份有限公司
+    quote_check: unreachable
+    title: 光寶科技 114 年度年報
+    url: https://financialfilings.com/filings/ltc-2301/annual-report/2026/39933723/
+  tw.6168#e19:
+    locator: 印刷頁 56，主要供應商名單第 1 列，依序為 2024 年、2025 年及 2026 年第一季
     published_date: '2026-06-01'
     publisher: 宏齊科技股份有限公司
     quote_check: found
-    title: 宏齊科技股份有限公司114年度年報
-    url: https://cdn.financialreports.eu/financialreports/media/filings/52518/2026/RNS/52518_rns_2026-06-01_31d96461-d731-477c-91ad-019e08e510e7.pdf
-  tw.6168#e2:
-    locator: 關於宏齊／SMD LED技術介紹
+    title: 宏齊科技 114 年度年報
+    url: https://cdn.financialreports.eu/financialreports/media/filings/52518/2026/RNS/52518_rns_2026-06-01_31d96461-d731-477c-91ad-019e08e510e7.pdf#page=59
+  tw.6168#e20:
+    locator: 2016 至 2025 年
     published_date: null
-    publisher: 宏齊科技股份有限公司
+    publisher: 富采光電股份有限公司
     quote_check: found
-    title: 關於宏齊科技
-    url: https://www.harvatek.com.tw/company
-  tw.6168#e3:
-    locator: 第49頁／肆、營運概況／114年度營業比重
+    title: 公司沿革
+    url: https://www.ennostar.com/history
+  tw.6168#e21:
+    locator: 印刷頁 56，主要供應商名單第 2 列
     published_date: '2026-06-01'
     publisher: 宏齊科技股份有限公司
     quote_check: found
-    title: 宏齊科技股份有限公司114年度年報
-    url: https://cdn.financialreports.eu/financialreports/media/filings/52518/2026/RNS/52518_rns_2026-06-01_31d96461-d731-477c-91ad-019e08e510e7.pdf
-  tw.6168#e4:
-    locator: 第54頁／市場分析
+    title: 宏齊科技 114 年度年報
+    url: https://cdn.financialreports.eu/financialreports/media/filings/52518/2026/RNS/52518_rns_2026-06-01_31d96461-d731-477c-91ad-019e08e510e7.pdf#page=59
+  tw.6168#e22:
+    locator: 印刷頁 56，主要供應商名單第 3 列
     published_date: '2026-06-01'
     publisher: 宏齊科技股份有限公司
     quote_check: found
-    title: 宏齊科技股份有限公司114年度年報
-    url: https://cdn.financialreports.eu/financialreports/media/filings/52518/2026/RNS/52518_rns_2026-06-01_31d96461-d731-477c-91ad-019e08e510e7.pdf
-  tw.6168#e5:
-    locator: 產品分類／Infrared LED
-    published_date: null
-    publisher: Harvatek Corporation
+    title: 宏齊科技 114 年度年報
+    url: https://cdn.financialreports.eu/financialreports/media/filings/52518/2026/RNS/52518_rns_2026-06-01_31d96461-d731-477c-91ad-019e08e510e7.pdf#page=59
+  tw.6168#e23:
+    locator: 印刷頁 55，嚴格控管的產品品質
+    published_date: '2026-06-01'
+    publisher: 宏齊科技股份有限公司
+    quote_check: unreachable
+    title: 宏齊科技 114 年度年報
+    url: https://financialfilings.com/filings/harvatek-corpor-6168/annual-report/2026/47916929/
+  tw.6168#e24:
+    locator: 第 45 頁，附註三十（二）營業收入，三元色視創列
+    published_date: '2026-11-11'
+    publisher: 宏齊科技股份有限公司
     quote_check: found
-    title: Products - Harvatek Corporation
-    url: https://www.harvatek.com/products
-  tw.6168#e6:
-    locator: COB產品介紹
-    published_date: null
-    publisher: Harvatek Corporation
+    title: 宏齊科技 115 年第三季合併財務報告
+    url: https://cdn.financialreports.eu/financialreports/media/filings/52518/2026/RNS/52518_rns_2026-11-11_20557c23-1e6b-459d-a882-ee186ae92647.pdf#page=45
+  tw.6168#e25:
+    locator: 第 45 頁，附註三十（二）營業收入，久元電子列
+    published_date: '2026-11-11'
+    publisher: 宏齊科技股份有限公司
     quote_check: found
-    title: Products - Harvatek Corporation
-    url: https://www.harvatek.com/products
-  tw.6168#e7:
-    locator: 產品分類／OptoCoupler
-    published_date: null
-    publisher: Harvatek Corporation
+    title: 宏齊科技 115 年第三季合併財務報告
+    url: https://cdn.financialreports.eu/financialreports/media/filings/52518/2026/RNS/52518_rns_2026-11-11_20557c23-1e6b-459d-a882-ee186ae92647.pdf#page=45
+  tw.6168#e26:
+    locator: 第 46 頁，關係人長期應付票據
+    published_date: '2026-11-11'
+    publisher: 宏齊科技股份有限公司
+    quote_check: unreachable
+    title: 宏齊科技 115 年第三季合併財務報告
+    url: https://financialfilings.com/filings/harvatek-corpor-6168/interim-quarterly-report/2026/76128721/#:~:text=155%2C000
+  tw.6168#e27:
+    locator: 追風科技說明合作分工
+    published_date: '2024-12-04'
+    publisher: 工業技術研究院
     quote_check: found
-    title: Products - Harvatek Corporation
-    url: https://www.harvatek.com/products
-  tw.6168#e8:
-    locator: 產品分類／CSP LED
-    published_date: null
-    publisher: Harvatek Corporation
+    title: 戶外也可戴！工研院發表國內首支Micro LED AR眼鏡
+    url: https://www.itri.org.tw/ListStyle.aspx?DisplayStyle=01_content&MGID=113120410051946058&MmmID=1036276263153520257&SiteID=1
+  tw.6168#e28:
+    locator: 第 13 頁，數位看板業務
+    published_date: '2025-05-14'
+    publisher: AIストーム株式会社
     quote_check: found
-    title: Products - Harvatek Corporation
-    url: https://www.harvatek.com/products
-  tw.6168#e9:
-    locator: 組織部門主要職責表／Mini LED新創開發部
-    published_date: null
-    publisher: Harvatek Corporation
+    title: 2025年12月期 第1四半期 決算説明資料
+    url: https://production-mkdd-news.s3.ap-northeast-1.amazonaws.com/urn%3Anewsml%3Atdnet.info%3A20250514552210/140120250514552210.pdf#page=13
+  tw.6168#e29:
+    locator: 第 49 頁，附註三二
+    published_date: '2026-11-11'
+    publisher: 宏齊科技股份有限公司
+    quote_check: unreachable
+    title: 宏齊科技 115 年第三季合併財務報告
+    url: https://financialfilings.com/filings/harvatek-corpor-6168/interim-quarterly-report/2026/76128721/
+  tw.6168#e30:
+    locator: 第 22 頁，附註十二，宏齊直接持股的美國銷售子公司
+    published_date: '2026-11-11'
+    publisher: 宏齊科技股份有限公司
+    quote_check: unreachable
+    title: 宏齊科技 115 年第三季合併財務報告
+    url: https://financialfilings.com/filings/harvatek-corpor-6168/interim-quarterly-report/2026/76128721/
+  tw.6168#e31:
+    locator: 第 22 頁，附註十二，宏齊直接持股 100% 的投資子公司
+    published_date: '2026-11-11'
+    publisher: 宏齊科技股份有限公司
+    quote_check: unreachable
+    title: 宏齊科技 115 年第三季合併財務報告
+    url: https://financialfilings.com/filings/harvatek-corpor-6168/interim-quarterly-report/2026/76128721/
+  tw.6168#e32:
+    locator: 第 22 頁，附註十二註 1
+    published_date: '2026-11-11'
+    publisher: 宏齊科技股份有限公司
+    quote_check: unreachable
+    title: 宏齊科技 115 年第三季合併財務報告
+    url: https://financialfilings.com/filings/harvatek-corpor-6168/interim-quarterly-report/2026/76128721/
+  tw.6168#e33:
+    locator: 第 22 頁，附註十二，宏興光電列
+    published_date: '2026-11-11'
+    publisher: 宏齊科技股份有限公司
     quote_check: found
-    title: Business operations of each major department
-    url: https://www.harvatek.com/business-operations-of-each-major-department
+    title: 宏齊科技 115 年第三季合併財務報告
+    url: https://cdn.financialreports.eu/financialreports/media/filings/52518/2026/RNS/52518_rns_2026-11-11_20557c23-1e6b-459d-a882-ee186ae92647.pdf#page=22
+  tw.6168#e34:
+    locator: 第 22 頁，附註十二，宏鉑科技列
+    published_date: '2026-11-11'
+    publisher: 宏齊科技股份有限公司
+    quote_check: found
+    title: 宏齊科技 115 年第三季合併財務報告
+    url: https://cdn.financialreports.eu/financialreports/media/filings/52518/2026/RNS/52518_rns_2026-11-11_20557c23-1e6b-459d-a882-ee186ae92647.pdf#page=22
+  tw.6168#e35:
+    locator: 第 22 頁，附註十二，星彩顯示列
+    published_date: '2026-11-11'
+    publisher: 宏齊科技股份有限公司
+    quote_check: found
+    title: 宏齊科技 115 年第三季合併財務報告
+    url: https://cdn.financialreports.eu/financialreports/media/filings/52518/2026/RNS/52518_rns_2026-11-11_20557c23-1e6b-459d-a882-ee186ae92647.pdf#page=22
+  tw.6168#e36:
+    locator: 第 22 頁，附註十二，HONOR LIGHT LIMITED 持股 100% 的廣州產銷子公司
+    published_date: '2026-11-11'
+    publisher: 宏齊科技股份有限公司
+    quote_check: unreachable
+    title: 宏齊科技 115 年第三季合併財務報告
+    url: https://financialfilings.com/filings/harvatek-corpor-6168/interim-quarterly-report/2026/76128721/
+  tw.6168#e37:
+    locator: 第 22 頁，附註十二，HONOR LIGHT LIMITED 持股 100% 的廈門子公司
+    published_date: '2026-11-11'
+    publisher: 宏齊科技股份有限公司
+    quote_check: unreachable
+    title: 宏齊科技 115 年第三季合併財務報告
+    url: https://financialfilings.com/filings/harvatek-corpor-6168/interim-quarterly-report/2026/76128721/
+  tw.6168#e38:
+    locator: 第 22 頁，附註十二註 3
+    published_date: '2026-11-11'
+    publisher: 宏齊科技股份有限公司
+    quote_check: unreachable
+    title: 宏齊科技 115 年第三季合併財務報告
+    url: https://financialfilings.com/filings/harvatek-corpor-6168/interim-quarterly-report/2026/76128721/
+  tw.6168#e39:
+    locator: 第 49 頁，附註三三，重大之期後事項
+    published_date: '2026-11-11'
+    publisher: 宏齊科技股份有限公司
+    quote_check: unreachable
+    title: 宏齊科技 115 年第三季合併財務報告
+    url: https://financialfilings.com/filings/harvatek-corpor-6168/interim-quarterly-report/2026/76128721/
+  tw.6168#e40:
+    locator: 第 56 頁，附註二八（一）收購子公司，齊旺照明列
+    published_date: null
+    publisher: 宏齊科技股份有限公司
+    quote_check: found
+    title: 宏齊科技 113 年度合併財務報告
+    url: https://www.harvatek.com.tw/pdf/604771/2024Q4.pdf#page=56
+  tw.6168#e41:
+    locator: 第 36 頁，附註十二註 4
+    published_date: '2026-03-30'
+    publisher: 宏齊科技股份有限公司
+    quote_check: found
+    title: 宏齊科技 114 年度合併財務報告
+    url: https://www.harvatek.com.tw/pdf/654971/2025Q4.pdf#page=36
+  tw.6168#e42:
+    locator: 第 56 頁，附註二九（一），處分齊旺照明收取之對價，單位為新台幣仟元
+    published_date: '2026-03-30'
+    publisher: 宏齊科技股份有限公司
+    quote_check: not_found
+    title: 宏齊科技 114 年度合併財務報告
+    url: https://www.harvatek.com.tw/pdf/654971/2025Q4.pdf#page=56
+  tw.6168#e43:
+    locator: 第 5 頁，YTEC (HONG KONG) GLOBAL LIMITED 出售廈門久元議案
+    published_date: null
+    publisher: 久元電子股份有限公司
+    quote_check: not_found
+    title: 久元電子第十一屆第十五次董事會議事錄
+    url: https://www.ytec.com.tw/investor/directors/download/Kvk/%E7%AC%AC%E5%8D%81%E4%B8%80%E5%B1%86%E7%AC%AC15%E6%AC%A1%E8%91%A3%E4%BA%8B%E6%9C%83.pdf#page=5
+  tw.6168#e44:
+    locator: 第 56 頁，附註二八（一）收購子公司，廈門久元列
+    published_date: null
+    publisher: 宏齊科技股份有限公司
+    quote_check: found
+    title: 宏齊科技 113 年度合併財務報告
+    url: https://www.harvatek.com.tw/pdf/604771/2024Q4.pdf#page=56
+  tw.6168#e45:
+    locator: 第 22 頁，附註十二註 2
+    published_date: '2026-11-11'
+    publisher: 宏齊科技股份有限公司
+    quote_check: unreachable
+    title: 宏齊科技 115 年第三季合併財務報告
+    url: https://financialfilings.com/filings/harvatek-corpor-6168/interim-quarterly-report/2026/76128721/
+  tw.6168#e46:
+    locator: 2025 年 11 月 7 日董事會
+    published_date: null
+    publisher: 宏齊科技股份有限公司
+    quote_check: found
+    title: 114 年董事會重要決議
+    url: https://www.harvatek.com.tw/data-351538
+  tw.6168#e47:
+    locator: 第 47 頁，附註三十（八），久元電子列，單位為新台幣仟元
+    published_date: '2026-11-11'
+    publisher: 宏齊科技股份有限公司
+    quote_check: found
+    title: 宏齊科技 115 年第三季合併財務報告
+    url: https://cdn.financialreports.eu/financialreports/media/filings/52518/2026/RNS/52518_rns_2026-11-11_20557c23-1e6b-459d-a882-ee186ae92647.pdf#page=47

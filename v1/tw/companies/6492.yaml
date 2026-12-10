@@ -26,74 +26,370 @@ chain_stage:
   stage_name: 研發與原料
   tier: upstream
 primary_chain_position: upstream
-summary_short: 以小分子抗癌新藥研發為核心，已揭露營收來自技術諮詢勞務。
-summary_long: 生華科主要開發小分子抗癌新藥，兩項核心候選藥物為Pidnarulex（CX-5461）與Silmitasertib（CX-4945），前者為G-四鏈體穩定劑，後者為蛋白激酶CK2抑制劑。依2024年度年報，新藥仍在研發階段，尚無商業化生產銷售；當年度營收主要來自提供技術建議及諮詢服務，勞務收入為新台幣100萬元。截至該年報刊印日，公司持有Senhwa Biosciences Corporation百分之百股份。
+summary_short: 開發小分子抗癌候選藥，2025 年營收來自技術與臨床諮詢。
+summary_long: 生華科以小分子抗癌新藥的臨床開發為主。2025 年合併營收為新台幣 107 萬元，來自諮詢勞務，其中汎球生物藥劑研發貢獻 75 萬元，候選藥物尚未帶來銷售收入。Pidnarulex（CX-5461）的晚期實體腫瘤單藥 Phase 1b 擴增試驗已完成收案，另有美國國家癌症研究所贊助的試驗，以及與 BeOne Medicines 合作的聯合用藥試驗。Silmitasertib（CX-4945）已完成晚期基底細胞癌一期及劑量擴增試驗報告，並與賓州州立大學附設兒童醫院及兒癌研究聯盟合作研究復發或難治性兒童實體腫瘤。
 segments:
 - evidence_ids:
-  - e3
-  - e4
-  id: technical_consulting
-  name: 技術建議及諮詢服務勞務收入
-  period: '2024'
+  - e02
+  - e04
+  - e05
+  id: consulting
+  name: 技術與臨床諮詢勞務
+  period: '2025'
+  revenue_share_pct: 100
+- evidence_ids:
+  - e01
+  - e02
+  - e06
+  - e07
+  id: oncology_rnd
+  name: 小分子抗癌新藥研發
+  period: '2025'
   revenue_share_pct: null
 relations:
-  subsidiaries:
-  - as_of: '2025-04-30'
+  customers:
+  - as_of: '2025-12-31'
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 全資子公司
+    detail: 藥品製程管制與研發諮詢
     details:
-    - 全資子公司
+    - 藥品製程管制與研發諮詢
+    edge: ec9dc219d4a1f
+    evidence_level: primary
+    id: org.panlabs-biologics
+    name: 汎球生物藥劑研發股份有限公司
+    ranking_basis: disclosed
+    share_basis: revenue
+    share_pct: 70
+    weight: 1
+  partners:
+  - as_of: '2024-11-06'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: CX-4945 兒癌臨床研究
+    details:
+    - CX-4945 兒癌臨床研究
+    edge: ef8319d0b0681
+    evidence_level: primary
+    id: org.beat-childhood-cancer-research-consortium
+    name: Beat Childhood Cancer Research Consortium
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2025-11-12'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: E.V.A. Select 抗癌藥物檢測合作
+    details:
+    - E.V.A. Select 抗癌藥物檢測合作
+    edge: e1641485c2acd
+    evidence_level: primary
+    id: org.cancerfree-biotech
+    name: 精拓生技股份有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-03-03'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: CX-4945 的 AI 分析及轉譯研究試點
+    details:
+    - CX-4945 的 AI 分析及轉譯研究試點
+    edge: eb9ebe8bfde43
+    evidence_level: primary
+    id: org.celltype
+    name: CellType
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-09-07'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: NCI-NExT 五年臨床研究合作
+    details:
+    - NCI-NExT 五年臨床研究合作
+    edge: e028335d01183
+    evidence_level: primary
+    id: org.national-cancer-institute
+    name: 美國國家癌症研究所（NCI）
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-03-27'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: CX-4945 髓母細胞瘤臨床試驗
+    details:
+    - CX-4945 髓母細胞瘤臨床試驗
+    edge: eea130c3552e7
+    evidence_level: primary
+    id: org.pediatric-brain-tumor-consortium
+    name: Pediatric Brain Tumor Consortium
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2024-11-06'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: CX-4945 兒童及年輕成人實體腫瘤試驗
+    details:
+    - CX-4945 兒童及年輕成人實體腫瘤試驗
+    edge: ede2ece583d2e
+    evidence_level: primary
+    id: org.penn-state-health-childrens-hospital
+    name: Penn State Health Children’s Hospital
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2025-12-11'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: CX-5461 與 tislelizumab 聯合試驗及供藥
+    details:
+    - CX-5461 與 tislelizumab 聯合試驗及供藥
+    edge: e7c1f4e5f4243
+    evidence_level: primary
+    id: us.ONC
+    name: BeOne Medicines Ltd.
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  subsidiaries:
+  - as_of: '2026-03-31'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 美國全資臨床開發子公司
+    details:
+    - 美國全資臨床開發子公司
     edge: eae9f3710ea56
     evidence_level: primary
     id: org.senhwa-biosciences-corporation
-    name: Senhwa Biosciences Corporation
+    name: SenHwa Biosciences Corporation
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  suppliers:
+  - as_of: '2025-12-31'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 新藥開發相關供應服務
+    details:
+    - 新藥開發相關供應服務
+    edge: e5d090b0e8272
+    evidence_level: primary
+    id: org.icon-clinical-research-limited
+    name: ICON Clinical Research Limited
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2025-12-31'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 集團內臨床試驗技術服務
+    details:
+    - 集團內臨床試驗技術服務
+    edge: e9367a2266ece
+    evidence_level: primary
+    id: org.senhwa-biosciences-corporation
+    name: SenHwa Biosciences Corporation
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2025-12-31'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 新藥開發相關供應服務
+    details:
+    - 新藥開發相關供應服務
+    edge: ec99728453a02
+    evidence_level: primary
+    id: org.zuellig-pharma
+    name: Zuellig Pharma
     ranking_basis: unranked
     share_basis: null
     share_pct: null
     weight: 1
 unresolved_mentions:
-- 某國內生物科技公司：年報未具名揭露的技術建議及諮詢服務對象。
+- 公開說明書以 B 公司代稱的臨床諮詢客戶，2025 年占營收 30%，2026…
+- 2025 年永續報告所列其餘六家未具名的產品相關受評供應商。
+- 2026 年現金增資的個別認購人。
+- 與 GEM Global Yield LLC SCS 簽訂股份購買協議的既有股…
 website: http://www.senhwabio.com
 tax_id: '54021973'
 incorporated: '2012-11-16'
 listed: '2017-04-24'
-as_of: '2026-10-23'
+as_of: '2026-12-03'
 confidence: ai_cross_checked
 has_research: true
 evidence:
-  tw.6492#e1:
-    locator: 第56頁，營運概況／目前商品及服務項目
-    published_date: '2025-04-30'
+  tw.6492#e01:
+    locator: PDF 第 49 頁，一、公司之經營，營業內容
+    published_date: null
     publisher: 生華生物科技股份有限公司
     quote_check: found
-    title: 生華生物科技股份有限公司113年度年報
-    url: https://www.senhwabio.com/uploads/annual_report/stackholder_book/19/2024_6492_20250625F04.pdf
-  tw.6492#e2:
-    locator: 第3頁，研究發展狀況／Silmitasertib
-    published_date: '2025-04-30'
+    title: 生華生物科技股份有限公司現金增資公開說明書
+    url: https://www.senhwabio.com/uploads/prospectu/file/17/115-6492-Prospectus-temp.pdf#page=49
+  tw.6492#e02:
+    locator: 第 1 頁，致股東報告書，114 年度營業成果。合併營業收入總額另列於第 111 頁
+    published_date: '2026-05-11'
+    publisher: 生華生物科技股份有限公司
+    quote_check: unreachable
+    title: 生華生物科技股份有限公司一一四年度年報
+    url: https://financialfilings.com/filings/company-785/annual-report/2026/48052979/
+  tw.6492#e03:
+    locator: 第 32 頁，附註七第 1 項及第 2 項 A。Panlabs Biologics Inc. 勞務收入列為 2025 年 750 仟元、2024 年 1,000 仟元
+    published_date: '2026-03-20'
     publisher: 生華生物科技股份有限公司
     quote_check: found
-    title: 生華生物科技股份有限公司113年度年報
-    url: https://www.senhwabio.com/uploads/annual_report/stackholder_book/19/2024_6492_20250625F04.pdf
-  tw.6492#e3:
-    locator: 第56頁，營運概況／營業比重
-    published_date: '2025-04-30'
+    title: Senhwa Biosciences, Inc. Parent Company Only Financial Statements for 2025 and 2024
+    url: https://www.senhwabio.com/uploads/report/file/120/SH114Q4-idv-EN.pdf.pdf#page=32
+  tw.6492#e04:
+    locator: PDF 第 93 頁，最近二年度主要銷貨客戶。114 年關係企業 A 公司為 750 仟元、70.00%，B 公司為 320 仟元、30.00%。115 年第一季 B 公司為 240 仟元、100.00%
+    published_date: null
     publisher: 生華生物科技股份有限公司
     quote_check: found
-    title: 生華生物科技股份有限公司113年度年報
-    url: https://www.senhwabio.com/uploads/annual_report/stackholder_book/19/2024_6492_20250625F04.pdf
-  tw.6492#e4:
-    locator: 第1頁，113年度營業成果
-    published_date: '2025-04-30'
+    title: 生華生物科技股份有限公司現金增資公開說明書
+    url: https://www.senhwabio.com/uploads/prospectu/file/17/115-6492-Prospectus-temp.pdf#page=93
+  tw.6492#e05:
+    locator: 第 2 頁，第四案，113 年度關係人交易報告案
+    published_date: null
+    publisher: 生華生物科技股份有限公司
+    quote_check: not_found
+    title: 生華生物科技股份有限公司 114 年股東常會議事錄
+    url: https://www.senhwabio.com/uploads/annual_report/agenda/20/2025_6492_20250625F05.pdf#page=2
+  tw.6492#e06:
+    locator: 首段
+    published_date: '2026-08-25'
     publisher: 生華生物科技股份有限公司
     quote_check: found
-    title: 生華生物科技股份有限公司113年度年報
-    url: https://www.senhwabio.com/uploads/annual_report/stackholder_book/19/2024_6492_20250625F04.pdf
-  tw.6492#e5:
-    locator: 第100頁，關係企業相關資料
-    published_date: '2025-04-30'
+    title: 生華科CX-5461 Phase 1b試驗完成收案 進入數據分析預計明年首季完成CSR
+    url: https://www.senhwabio.com/tw/news/20260825
+  tw.6492#e07:
+    locator: Silmitasertib 基底細胞癌列，Compound 及 Platform 欄
+    published_date: null
     publisher: 生華生物科技股份有限公司
     quote_check: found
-    title: 生華生物科技股份有限公司113年度年報
-    url: https://www.senhwabio.com/uploads/annual_report/stackholder_book/19/2024_6492_20250625F04.pdf
+    title: Product Pipeline
+    url: https://www.senhwabio.com/phases
+  tw.6492#e08:
+    locator: 首段
+    published_date: '2026-09-07'
+    publisher: 生華生物科技股份有限公司
+    quote_check: found
+    title: 美NCI計畫支持 生華科CX-5461聯用國際重磅PD-1完成首例收案
+    url: https://www.senhwabio.com/tw/news/20260907
+  tw.6492#e09:
+    locator: 第 1 頁，說明
+    published_date: '2025-04-02'
+    publisher: 生華生物科技股份有限公司
+    quote_check: found
+    title: 生華科 Silmitasertib 基底細胞癌臨床試驗報告重大訊息
+    url: https://www.senhwabio.com/uploads/important_notice/file/167/MOPSNEWS-EN-6492-20250402.pdf#page=1
+  tw.6492#e10:
+    locator: 第 35 頁，附表三，被投資公司 SenHwa Biosciences Corporation，期末持股比率 100%
+    published_date: '2026-05-12'
+    publisher: 生華生物科技股份有限公司
+    quote_check: not_found
+    title: 生華生物科技股份有限公司及子公司 115 年第一季合併財務報告
+    url: https://www.senhwabio.com/uploads/report/file/122/SH115Q1.pdf#page=35
+  tw.6492#e11:
+    locator: PDF 第 148 頁，最近年度轉投資政策與獲利或虧損說明
+    published_date: null
+    publisher: 生華生物科技股份有限公司
+    quote_check: found
+    title: 生華生物科技股份有限公司現金增資公開說明書
+    url: https://www.senhwabio.com/uploads/prospectu/file/17/115-6492-Prospectus-temp.pdf#page=148
+  tw.6492#e12:
+    locator: 第 50 頁，4.6 永續供應鏈，2025 年執行成果
+    published_date: '2026-08-14'
+    publisher: 生華生物科技股份有限公司
+    quote_check: found
+    title: 生華生物科技 2025 永續報告書
+    url: https://www.senhwabio.com/uploads/sustainability_report/file/6/Senhwabio_2025_Sustainability_Report.pdf#page=51
+  tw.6492#e13:
+    locator: 第 1 頁，說明第 5 項第 1 款
+    published_date: '2025-12-11'
+    publisher: 生華生物科技股份有限公司
+    quote_check: not_found
+    title: 生華科與 BeOne Medicines 簽署國際臨床合作協議重大訊息
+    url: https://www.senhwabio.com/uploads/important_notice/file/183/MOPSNEWS-6492-TW-20251211.pdf#page=1
+  tw.6492#e14:
+    locator: 封面，正式名稱及上市代號
+    published_date: '2026-04-14'
+    publisher: BeOne Medicines Ltd.
+    quote_check: not_found
+    title: BeOne Medicines Ltd. 2025 年度報告
+    url: https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0414/2026041401059_c.pdf#page=1
+  tw.6492#e15:
+    locator: 第 1 頁，說明第 5 項第 1 款
+    published_date: '2023-03-02'
+    publisher: 生華生物科技股份有限公司
+    quote_check: found
+    title: 生華科與美國國家癌症研究所簽署五年合作協議重大訊息
+    url: https://www.senhwabio.com/uploads/important_notice/file/130/MOPSNEWS-6492-20230302.pdf#page=1
+  tw.6492#e16:
+    locator: 首段與第二段，NCI 10716 試驗
+    published_date: '2026-09-07'
+    publisher: 生華生物科技股份有限公司
+    quote_check: found
+    title: First Patient Dosed in Senhwa’s International Study Pairing CX-5461 with PD-1 Inhibitor, Marking a Key Advance for MSS Colorectal Cancer
+    url: https://www.senhwabio.com/en/news/20260907
+  tw.6492#e17:
+    locator: 首段
+    published_date: '2025-11-12'
+    publisher: 生華生物科技股份有限公司
+    quote_check: found
+    title: 生華科攜手精拓生技 打造精準腫瘤分身加速新藥開發
+    url: https://www.senhwabio.com/tw/news/20251112
+  tw.6492#e18:
+    locator: 公司基本資料，公司名稱
+    published_date: null
+    publisher: 經濟部商業發展署
+    quote_check: found
+    title: 精拓生技股份有限公司商工登記公示資料
+    url: https://findbiz.nat.gov.tw/fts/company/50902715
+  tw.6492#e19:
+    locator: 第 1 頁，說明第 5 項第 2 款，合作目的、範圍及 III(D)
+    published_date: '2026-03-03'
+    publisher: 生華生物科技股份有限公司
+    quote_check: found
+    title: Senhwa signs strategic MOU with YC-backed AI-driven biomedical company CellType
+    url: https://www.senhwabio.com/uploads/important_notice/file/188/MOPSNEWS-6492-EN-20260303.pdf#page=1
+  tw.6492#e20:
+    locator: 首段，試驗執行機構
+    published_date: '2024-07-11'
+    publisher: 生華生物科技股份有限公司
+    quote_check: found
+    title: Senhwa Biosciences Announces IND Submission to US FDA for the Phase I/II study of Silmitasertib in combination with chemotherapy in children and young adults with relapsed refractory solid tumors
+    url: https://www.senhwabio.com/en/news/20240711
+  tw.6492#e21:
+    locator: 第 1 頁，說明第 1 款
+    published_date: '2024-11-06'
+    publisher: 生華生物科技股份有限公司
+    quote_check: found
+    title: Senhwa announces first patient enrolled in the Phase I/II study of Silmitasertib in children and young adults with relapsed refractory solid tumors
+    url: https://www.senhwabio.com/uploads/important_notice/file/161/MOPSNEWS-6492-20241106-EN.pdf#page=1
+  tw.6492#e22:
+    locator: 第 1 頁，主旨及說明第 1 款
+    published_date: '2026-03-27'
+    publisher: 生華生物科技股份有限公司
+    quote_check: found
+    title: Senhwa announces termination of PBTC’s Phase 1/2 clinical trial of CX-4945 for Medulloblastoma
+    url: https://www.senhwabio.com/uploads/important_notice/file/192/MOPSNEWS-6492-EN-20260327.pdf#page=1
+  tw.6492#e23:
+    locator: 轉載公開資訊觀測站重大訊息，說明第 6 項第 1 款
+    published_date: '2026-08-18'
+    publisher: 鉅亨網
+    quote_check: found
+    title: 生華科：公告本公司現金增資收足股款暨增資基準日
+    url: https://news.cnyes.com/news/id/6580539

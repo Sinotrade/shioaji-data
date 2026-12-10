@@ -26,45 +26,171 @@ chain_stage:
   stage_name: null
   tier: null
 primary_chain_position: midstream
-summary_short: 以整流二極體製造與銷售為主，提供橋式整流器、MOSFET及碳化矽元件。
-summary_long: 麗正以整流二極體製造與銷售為主要業務，產品包括橋式整流器、TVS 瞬態電壓抑制二極體及 MOSFET，另提供碳化矽蕭特基二極體。2025年度營業比重以半導體業95.63%為主，醫療器材業0.98%，其他業務3.39%。集團直接子公司包括麗正電子（中國）、美國銷售公司、聚鼎興業與上海麗正達，並透過麗正電子（中國）持有浙江麗正電子。碳化矽產品已公布具體型號與規格，可歸入碳化矽元件題材。
+summary_short: 以製造及銷售整流二極體等功率半導體為主，另有租賃、醫療器材及酒品收入。
+summary_long: 麗正以垂直整合方式製造及銷售整流二極體，產品包括橋式整流器、蕭特基二極體及碳化矽功率元件，應用涵蓋家電、通訊設備、電腦、儲能及新能源汽車。2025年半導體業務占合併營收95.63%，其餘來自不動產租賃、醫療器材及酒品。浙江麗正電子負責生產及銷售整流器等電子元件，美國子公司負責電子元件銷售。聚鼎興業經營醫療器材及酒品，並擔任土城廠房都更案的實施者。麗正於2025年出資新台幣5,500萬元參與聚鼎興業增資。
 segments:
 - evidence_ids:
-  - e2
-  id: seg_semiconductor
-  name: 半導體業
+  - e01
+  - e02
+  - e03
+  id: electronics
+  name: 電子部門（整流二極體等分離式半導體）
   period: '2025'
   revenue_share_pct: 95.63
 - evidence_ids:
-  - e2
-  id: seg_medical
-  name: 醫療器材業
+  - e03
+  id: property
+  name: 不動產投資部門
+  period: '2025'
+  revenue_share_pct: 2.68
+- evidence_ids:
+  - e02
+  - e03
+  id: medical
+  name: 醫療器材部門
   period: '2025'
   revenue_share_pct: 0.98
 - evidence_ids:
-  - e2
-  id: seg_other
-  name: 其他業務
+  - e03
+  id: liquor
+  name: 酒品買賣部門
   period: '2025'
-  revenue_share_pct: 3.39
-main_theme: theme.sic
+  revenue_share_pct: 0.7
+main_theme: theme.ev
 themes:
+- also: []
+  stage: materials
+  theme: theme.ev
+  tier: upstream
 - also: []
   stage: devices
   theme: theme.sic
   tier: midstream
 relations:
-  subsidiaries:
+  competitors:
+  - as_of: 2026-04
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 中高功率元件
+    details:
+    - 中高功率元件
+    edge: e51fcb3cb85dc
+    evidence_level: primary
+    id: eu.IFX
+    name: Infineon Technologies AG
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2026-04
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 小訊號元件
+    details:
+    - 小訊號元件
+    edge: e3a00a2954b3a
+    evidence_level: primary
+    id: jp.6963
+    name: ROHM
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2026-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 橋式與快速恢復整流器
+    details:
+    - 橋式與快速恢復整流器
+    edge: eb4d004043fc3
+    evidence_level: primary
+    id: tw.2434
+    name: 統懋
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2026-08
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 整流二極體
+    details:
+    - 整流二極體
+    edge: e1c019da7fe22
+    evidence_level: primary
+    id: tw.2481
+    name: 強茂
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2026-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 整流及蕭特基二極體
+    details:
+    - 整流及蕭特基二極體
+    edge: e141993171b8c
+    evidence_level: primary
+    id: tw.3675
+    name: 德微
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2026-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 功率整流器與蕭特基二極體
+    details:
+    - 功率整流器與蕭特基二極體
+    edge: e509c64e8bb48
+    evidence_level: primary
+    id: tw.5425
+    name: 台半
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2026-04
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 小訊號元件
+    details:
+    - 小訊號元件
+    edge: e20ee612069e4
+    evidence_level: primary
+    id: us.ON
+    name: onsemi
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2026-04
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 中高功率元件
+    details:
+    - 中高功率元件
+    edge: e4bd7bcb4fc1f
+    evidence_level: primary
+    id: us.VSH
+    name: Vishay
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  customers:
   - as_of: '2025-12-31'
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 直接子公司；菸酒批發及醫療器材製造銷售
+    detail: 集團內委託製造及服務
     details:
-    - 直接子公司；菸酒批發及醫療器材製造銷售
-    edge: ea108deb54227
+    - 集團內委託製造及服務
+    edge: efa747490170d
     evidence_level: primary
-    id: org.juding-xingye
-    name: 聚鼎興業(股)公司
+    id: org.chu-ting
+    name: 聚鼎興業股份有限公司
     ranking_basis: unranked
     share_basis: null
     share_pct: null
@@ -72,9 +198,81 @@ relations:
   - as_of: '2025-12-31'
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 直接子公司；銷售整流器等電子元件
+    detail: 集團內電子元件銷售
     details:
-    - 直接子公司；銷售整流器等電子元件
+    - 集團內電子元件銷售
+    edge: e8ff0c6b30f65
+    evidence_level: primary
+    id: org.rectron-china
+    name: 麗正電子(中國)有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2025-12-31'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 集團內美國銷售子公司進貨
+    details:
+    - 集團內美國銷售子公司進貨
+    edge: eeaa567396d50
+    evidence_level: primary
+    id: org.rectron-electronic-enterprises
+    name: Rectron Electronic Enterprises Inc.
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2025-12-31'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 集團內電子元件銷售
+    details:
+    - 集團內電子元件銷售
+    edge: e6eeb2f63b951
+    evidence_level: primary
+    id: org.zhejiang-rectron
+    name: 浙江麗正電子有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  partners:
+  - as_of: 2026-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 美國子公司的電子元件銷售通路
+    details:
+    - 美國子公司的電子元件銷售通路
+    edge: e3e2f6b830f30
+    evidence_level: primary
+    id: org.digikey
+    name: DigiKey
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  subsidiaries:
+  - as_of: 2026-07
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 醫療器材、酒品及土城都更
+    details:
+    - 醫療器材、酒品及土城都更
+    edge: e4164962e3f51
+    evidence_level: primary
+    id: org.chu-ting
+    name: 聚鼎興業股份有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2025-12-31'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 整流器與電子元件銷售
+    details:
+    - 整流器與電子元件銷售
     edge: e7f43353889f5
     evidence_level: primary
     id: org.rectron-china
@@ -86,13 +284,13 @@ relations:
   - as_of: '2025-12-31'
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 美國直接子公司；銷售整流器等電子元件
+    detail: 美國整流器與電子元件銷售
     details:
-    - 美國直接子公司；銷售整流器等電子元件
+    - 美國整流器與電子元件銷售
     edge: e671696f03988
     evidence_level: primary
     id: org.rectron-electronic-enterprises
-    name: Rectron Electronic Enterprises Inc. (USA)
+    name: Rectron Electronic Enterprises Inc.
     ranking_basis: unranked
     share_basis: null
     share_pct: null
@@ -100,9 +298,9 @@ relations:
   - as_of: '2025-12-31'
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 直接子公司；銷售整流器等電子元件
+    detail: 整流器與電子元件銷售
     details:
-    - 直接子公司；銷售整流器等電子元件
+    - 整流器與電子元件銷售
     edge: e94fd18283e7e
     evidence_level: primary
     id: org.shanghai-rectron-da
@@ -114,78 +312,369 @@ relations:
   - as_of: '2025-12-31'
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 透過麗正電子(中國)有限公司持有的間接子公司
+    detail: 整流器與電子元件製造及銷售
     details:
-    - 透過麗正電子(中國)有限公司持有的間接子公司
-    edge: e5169149f6307
+    - 整流器與電子元件製造及銷售
+    edge: e742a53241558
     evidence_level: primary
-    id: org.zhejiang-rectron-electronic
+    id: org.zhejiang-rectron
     name: 浙江麗正電子有限公司
     ranking_basis: unranked
     share_basis: null
     share_pct: null
     weight: 1
+  suppliers:
+  - as_of: '2025-12-31'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 集團內電子元件進貨
+    details:
+    - 集團內電子元件進貨
+    edge: ec6243adebf7e
+    evidence_level: primary
+    id: org.rectron-china
+    name: 麗正電子(中國)有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  transactions:
+  - amount: 新台幣55,000千元
+    as_of: '2026-07-08'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 土城沛陂段145地號合建分屋
+    details:
+    - 土城沛陂段145地號合建分屋
+    - 參與子公司增資
+    edge: ec40243f9b305
+    event_date: '2024-01-10'
+    events:
+    - amount: 新台幣55,000千元
+      detail: 參與子公司增資
+      event_date: '2025-03-11'
+    - amount: null
+      detail: 土城沛陂段145地號合建分屋
+      event_date: '2024-01-10'
+    evidence_level: primary
+    id: org.chu-ting
+    name: 聚鼎興業股份有限公司
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: 人民幣1,000千元（計畫金額）
+    as_of: '2025-12-31'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 核准全資投資上海麗正達
+    details:
+    - 核准全資投資上海麗正達
+    edge: eb6bad634a713
+    event_date: '2025-08-14'
+    events:
+    - amount: 人民幣1,000千元（計畫金額）
+      detail: 核准全資投資上海麗正達
+      event_date: '2025-08-14'
+    evidence_level: primary
+    id: org.shanghai-rectron-da
+    name: 上海麗正達實業有限公司
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+unresolved_mentions:
+- 2025年年報以T14及T21稱呼主要銷貨客戶，2024年另列T18，2026…
+- 2025年年報以Z35、Z30及T11稱呼主要供應商，未揭露正式名稱及各自供應…
+- 2016年年報以T1稱呼一家矽晶片原片供應商，未揭露其正式名稱。
+- 浙江麗正電子於2024年購置嘉善廠房的出售方，以及2025年嘉善惠民街道土地使…
 website: www.rectron.com.tw
 tax_id: 04982433
 incorporated: '1976-01-23'
 listed: '1985-01-15'
-as_of: '2026-10-20'
+as_of: '2026-12-03'
 confidence: ai_cross_checked
 has_research: true
 evidence:
-  tw.2302#e1:
-    locator: 關於麗正／公司簡介，主要業務段落
+  tw.2302#e01:
+    locator: 公司簡介，第二段
     published_date: null
     publisher: 麗正國際科技股份有限公司
     quote_check: found
     title: 公司簡介
     url: https://rt.rectron.com.tw/web/about/about.jsp?cp_id=CP1669704762315
-  tw.2302#e2:
-    locator: 印刷第54頁／PDF第58頁，肆、營運概況，一、業務內容（B）
-    published_date: null
+  tw.2302#e02:
+    locator: 第54頁，營業比重
+    published_date: '2026-04-27'
     publisher: 麗正國際科技股份有限公司
     quote_check: found
-    title: 114年度年報（上冊）
-    url: https://rt.rectron.com.tw/uploads/download/tw/R1504001148%E9%BA%97%E6%AD%A3%E5%9C%8B%E9%9A%9B%E5%B9%B4%E5%A0%B1(%E4%B8%8A).pdf
-  tw.2302#e3:
-    locator: 產品介紹／橋式整流器，產品規格表
-    published_date: null
-    publisher: 麗正國際科技股份有限公司
-    quote_check: found
-    title: 橋式整流器產品目錄
-    url: https://rt.rectron.com.tw/web/product/bridge_rectifiers.jsp?npage=1
-  tw.2302#e4:
-    locator: 產品介紹／TVS二極管，產品規格表
-    published_date: null
-    publisher: 麗正國際科技股份有限公司
-    quote_check: found
-    title: TVS二極管產品目錄
-    url: https://rt.rectron.com.tw/web/product/tvs_diodes.jsp?npage=1
-  tw.2302#e5:
-    locator: 產品介紹／MOSFET，產品規格表及Polarity欄
-    published_date: null
-    publisher: 麗正國際科技股份有限公司
-    quote_check: found
-    title: MOSFET產品目錄
-    url: https://rt.rectron.com.tw/web/product/mosfet.jsp?npage=1
-  tw.2302#e6:
-    locator: 產品介紹／碳化矽肖特基，SC4S06510A等型號規格表
-    published_date: null
-    publisher: 麗正國際科技股份有限公司
-    quote_check: found
-    title: 碳化矽蕭特基產品目錄
-    url: https://rt.rectron.com.tw/web/product/silicon_carbide_schottky.jsp?npage=1
-  tw.2302#e7:
-    locator: 第1頁，產品名稱與Maximum Ratings；文件修訂標記2025-12
-    published_date: null
-    publisher: 麗正國際科技股份有限公司
-    quote_check: found
-    title: SC4S06510A產品規格書
-    url: https://rt.rectron.com.tw/uploads/silicon_carbide_schottky/sc4s06510a.pdf
-  tw.2302#e8:
-    locator: 印刷第12頁／PDF第16頁，附註四（三）2子公司表；投資公司、子公司名稱及業務性質各欄
+    title: 114年度年報
+    url: https://rt.rectron.com.tw/uploads/download/tw/R1504001148%E9%BA%97%E6%AD%A3%E5%9C%8B%E9%9A%9B%E5%B9%B4%E5%A0%B1%28%E4%B8%8A%29.pdf#page=58
+  tw.2302#e03:
+    locator: 第38頁，附註六（十四）114年度收入細分，合計列。各欄依序為電子、不動產投資、醫療器材、酒品買賣及合計，單位為新台幣千元
     published_date: '2026-03-11'
     publisher: 麗正國際科技股份有限公司
     quote_check: found
-    title: 114年度合併財務報告暨會計師查核報告
-    url: https://rt.rectron.com.tw/uploads/quarter_revenue/tw/%E9%BA%97%E6%AD%A3_114Q4_%E5%90%88%E4%BD%B5_%E9%9B%BB%E5%AD%90%E6%9B%B8.pdf
+    title: 114年度合併財務報告
+    url: https://rt.rectron.com.tw/uploads/quarter_revenue/tw/%E9%BA%97%E6%AD%A3_114Q4_%E5%90%88%E4%BD%B5_%E9%9B%BB%E5%AD%90%E6%9B%B8.pdf#page=42
+  tw.2302#e04:
+    locator: 第54頁，目前產品項目，橋式、快速恢復及蕭特基整流器
+    published_date: '2026-04-27'
+    publisher: 麗正國際科技股份有限公司
+    quote_check: found
+    title: 114年度年報
+    url: https://rt.rectron.com.tw/uploads/download/tw/R1504001148%E9%BA%97%E6%AD%A3%E5%9C%8B%E9%9A%9B%E5%B9%B4%E5%A0%B1%28%E4%B8%8A%29.pdf#page=58
+  tw.2302#e05:
+    locator: 第59頁，主要產品用途
+    published_date: '2026-04-27'
+    publisher: 麗正國際科技股份有限公司
+    quote_check: found
+    title: 114年度年報
+    url: https://rt.rectron.com.tw/uploads/download/tw/R1504001148%E9%BA%97%E6%AD%A3%E5%9C%8B%E9%9A%9B%E5%B9%B4%E5%A0%B1%28%E4%B8%8A%29.pdf#page=63
+  tw.2302#e06:
+    locator: 第55頁，產製過程
+    published_date: null
+    publisher: 麗正國際科技股份有限公司
+    quote_check: found
+    title: 105年度年報
+    url: https://rt.rectron.com.tw/uploads/download/tw/%E9%BA%97%E6%AD%A3105%E5%B9%B4%E5%A0%B1.pdf#page=59
+  tw.2302#e07:
+    locator: 第55頁，主要供應商資料註2（2）
+    published_date: null
+    publisher: 麗正國際科技股份有限公司
+    quote_check: found
+    title: 105年度年報
+    url: https://rt.rectron.com.tw/uploads/download/tw/%E9%BA%97%E6%AD%A3105%E5%B9%B4%E5%A0%B1.pdf#page=59
+  tw.2302#e08:
+    locator: 第57頁，開發成功之技術或產品
+    published_date: '2026-04-27'
+    publisher: 麗正國際科技股份有限公司
+    quote_check: found
+    title: 114年度年報
+    url: https://rt.rectron.com.tw/uploads/download/tw/R1504001148%E9%BA%97%E6%AD%A3%E5%9C%8B%E9%9A%9B%E5%B9%B4%E5%A0%B1%28%E4%B8%8A%29.pdf#page=61
+  tw.2302#e09:
+    locator: 第55頁，目前產品項目的三代半導體
+    published_date: '2026-04-27'
+    publisher: 麗正國際科技股份有限公司
+    quote_check: found
+    title: 114年度年報
+    url: https://rt.rectron.com.tw/uploads/download/tw/R1504001148%E9%BA%97%E6%AD%A3%E5%9C%8B%E9%9A%9B%E5%B9%B4%E5%A0%B1%28%E4%B8%8A%29.pdf#page=59
+  tw.2302#e10:
+    locator: 第1頁，產品標題
+    published_date: null
+    publisher: 麗正國際科技股份有限公司
+    quote_check: not_found
+    title: SC3S06510A規格書
+    url: https://rt.rectron.com.tw/uploads/silicon_carbide_schottky/sc3s06510a.pdf#page=1
+  tw.2302#e11:
+    locator: 第56頁，開發成功之技術或產品
+    published_date: '2026-04-27'
+    publisher: 麗正國際科技股份有限公司
+    quote_check: found
+    title: 114年度年報
+    url: https://rt.rectron.com.tw/uploads/download/tw/R1504001148%E9%BA%97%E6%AD%A3%E5%9C%8B%E9%9A%9B%E5%B9%B4%E5%A0%B1%28%E4%B8%8A%29.pdf#page=60
+  tw.2302#e12:
+    locator: 第35頁，競爭情形
+    published_date: null
+    publisher: 麗正國際科技股份有限公司
+    quote_check: unreachable
+    title: 99年度年報
+    url: https://rt.rectron.com.tw/uploads/download/tw/%E9%BA%97%E6%AD%A399%E5%B9%B4%E5%A0%B1.pdf#page=39
+  tw.2302#e13:
+    locator: 公司產品組合
+    published_date: null
+    publisher: 台灣半導體股份有限公司
+    quote_check: found
+    title: 公司簡介
+    url: https://taiwansemi.com/zh_tw/company-profile/
+  tw.2302#e14:
+    locator: 詹文雄談強茂同業競爭
+    published_date: '2026-08-11'
+    publisher: 今周刊
+    quote_check: found
+    title: 強茂「555計畫」押注AI與車用，挑戰世界級大廠
+    url: https://www.businesstoday.com.tw/article/category/183015/post/202608110025/
+  tw.2302#e15:
+    locator: 主要業務
+    published_date: null
+    publisher: 強茂股份有限公司
+    quote_check: found
+    title: 公司簡介
+    url: https://www.panjit.com.tw/tw/About/Panjit
+  tw.2302#e16:
+    locator: 橋式整流器與整流器件產品分類
+    published_date: null
+    publisher: 統懋半導體股份有限公司
+    quote_check: found
+    title: 產品介紹
+    url: https://www.mospec.com.tw/products.htm
+  tw.2302#e17:
+    locator: 產品之競爭情形，國內二極體同業
+    published_date: null
+    publisher: 德微科技股份有限公司
+    quote_check: found
+    title: 98年度年報
+    url: https://www.eris.com.tw/UploadImgs/ShareholderMeetingService/%E5%B9%B4%E5%A0%B1/2009ar.pdf#page=52
+  tw.2302#e18:
+    locator: 業務範疇
+    published_date: null
+    publisher: 德微科技股份有限公司
+    quote_check: found
+    title: 關於德微
+    url: https://www.eris.com.tw/about.php
+  tw.2302#e19:
+    locator: 第58頁，主要競爭對手
+    published_date: '2026-04-27'
+    publisher: 麗正國際科技股份有限公司
+    quote_check: found
+    title: 114年度年報
+    url: https://rt.rectron.com.tw/uploads/download/tw/R1504001148%E9%BA%97%E6%AD%A3%E5%9C%8B%E9%9A%9B%E5%B9%B4%E5%A0%B1%28%E4%B8%8A%29.pdf#page=62
+  tw.2302#e20:
+    locator: 第12頁，附註四（三）合併子公司表，麗正中國列。投資公司為本公司，持股100%
+    published_date: '2026-03-11'
+    publisher: 麗正國際科技股份有限公司
+    quote_check: found
+    title: 114年度合併財務報告
+    url: https://rt.rectron.com.tw/uploads/quarter_revenue/tw/%E9%BA%97%E6%AD%A3_114Q4_%E5%90%88%E4%BD%B5_%E9%9B%BB%E5%AD%90%E6%9B%B8.pdf#page=16
+  tw.2302#e21:
+    locator: 第12頁，附註四（三）合併子公司表，浙江麗正電子有限公司列。投資公司為麗正中國，持股100%
+    published_date: '2026-03-11'
+    publisher: 麗正國際科技股份有限公司
+    quote_check: found
+    title: 114年度合併財務報告
+    url: https://rt.rectron.com.tw/uploads/quarter_revenue/tw/%E9%BA%97%E6%AD%A3_114Q4_%E5%90%88%E4%BD%B5_%E9%9B%BB%E5%AD%90%E6%9B%B8.pdf#page=16
+  tw.2302#e22:
+    locator: 第12頁，附註四（三）合併子公司表，REEI列。投資公司為本公司，持股100%
+    published_date: '2026-03-11'
+    publisher: 麗正國際科技股份有限公司
+    quote_check: found
+    title: 114年度合併財務報告
+    url: https://rt.rectron.com.tw/uploads/quarter_revenue/tw/%E9%BA%97%E6%AD%A3_114Q4_%E5%90%88%E4%BD%B5_%E9%9B%BB%E5%AD%90%E6%9B%B8.pdf#page=16
+  tw.2302#e23:
+    locator: 第12頁，附註四（三）合併子公司表，聚鼎興業列。投資公司為本公司，持股100%
+    published_date: '2026-03-11'
+    publisher: 麗正國際科技股份有限公司
+    quote_check: found
+    title: 114年度合併財務報告
+    url: https://rt.rectron.com.tw/uploads/quarter_revenue/tw/%E9%BA%97%E6%AD%A3_114Q4_%E5%90%88%E4%BD%B5_%E9%9B%BB%E5%AD%90%E6%9B%B8.pdf#page=16
+  tw.2302#e24:
+    locator: 沛陂段145地號都更案，實施者
+    published_date: null
+    publisher: 麗正國際科技股份有限公司
+    quote_check: found
+    title: 麗正土城區都更公告事項
+    url: https://rt.rectron.com.tw/web/information/information2.jsp?cp_id=CP1719908063423
+  tw.2302#e25:
+    locator: 第12頁，附註四（三）合併子公司表，上海麗正達列。投資公司為本公司，持股100%
+    published_date: '2026-03-11'
+    publisher: 麗正國際科技股份有限公司
+    quote_check: found
+    title: 114年度合併財務報告
+    url: https://rt.rectron.com.tw/uploads/quarter_revenue/tw/%E9%BA%97%E6%AD%A3_114Q4_%E5%90%88%E4%BD%B5_%E9%9B%BB%E5%AD%90%E6%9B%B8.pdf#page=16
+  tw.2302#e26:
+    locator: 第43頁，附註七（二）2，麗正中國2025年進貨額398,276千元
+    published_date: '2026-03-11'
+    publisher: 麗正國際科技股份有限公司
+    quote_check: found
+    title: 114年度個體財務報告
+    url: https://rt.rectron.com.tw/uploads/annual_reports/tw/%E9%BA%97%E6%AD%A3_114Q4_%E5%80%8B%E9%AB%94_%E9%9B%BB%E5%AD%90%E6%9B%B8.pdf#page=47
+  tw.2302#e27:
+    locator: 第42頁，附註七（二）1，麗正中國、REEI及浙江麗正的114年度銷售金額
+    published_date: '2026-03-11'
+    publisher: 麗正國際科技股份有限公司
+    quote_check: found
+    title: 114年度個體財務報告
+    url: https://rt.rectron.com.tw/uploads/annual_reports/tw/%E9%BA%97%E6%AD%A3_114Q4_%E5%80%8B%E9%AB%94_%E9%9B%BB%E5%AD%90%E6%9B%B8.pdf#page=46
+  tw.2302#e28:
+    locator: 第44頁，附註七（二）6（2）
+    published_date: '2026-03-11'
+    publisher: 麗正國際科技股份有限公司
+    quote_check: found
+    title: 114年度個體財務報告
+    url: https://rt.rectron.com.tw/uploads/annual_reports/tw/%E9%BA%97%E6%AD%A3_114Q4_%E5%80%8B%E9%AB%94_%E9%9B%BB%E5%AD%90%E6%9B%B8.pdf#page=48
+  tw.2302#e29:
+    locator: 商品頁標題，Rectron USA橋式整流器
+    published_date: null
+    publisher: DigiKey
+    quote_check: unreachable
+    title: RB157 Rectron USA | Bridge Rectifiers | DigiKey Marketplace
+    url: https://www.digikey.com/en/products/detail/rectron-usa/RB157/13404463
+  tw.2302#e30:
+    locator: 第51頁，取得不動產交易表及註一
+    published_date: '2025-03-11'
+    publisher: 麗正國際科技股份有限公司
+    quote_check: found
+    title: 113年度合併財務報告
+    url: https://rt.rectron.com.tw/uploads/quarter_revenue/tw/274030_113Q4_%E5%90%88%E4%BD%B5_%E5%AE%8C%E7%A8%BF%E8%B2%A1%E5%A0%B1_IMSv1-%E9%9B%BB%E5%AD%90%E6%9B%B8_IMSv1.pdf#page=55
+  tw.2302#e31:
+    locator: 公開資訊觀測站重大訊息公告轉載，第4項
+    published_date: '2024-01-10'
+    publisher: MoneyDJ理財網
+    quote_check: found
+    title: 麗正董事會通過擬與聚鼎興業就新北市土城區沛陂段145地號土地簽定合建契約
+    url: https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=2d682a7f-e2e3-4e58-be64-a79745ba41ed
+  tw.2302#e32:
+    locator: 公告主旨，新北府城更字第11545571992號
+    published_date: '2026-07-07'
+    publisher: 新北市政府都市更新處
+    quote_check: found
+    title: 土城區沛陂段145地號都市更新事業及權利變換計畫核定公告
+    url: https://www.uro.ntpc.gov.tw/Announce/Detail/5eca30c9-4702-43de-a584-22050b5037b9
+  tw.2302#e33:
+    locator: 公開資訊觀測站重大訊息公告轉載，主旨及事實發生日
+    published_date: '2024-05-09'
+    publisher: MoneyDJ理財網
+    quote_check: found
+    title: 麗正：浙江麗正電子董事會通過購置廠房案
+    url: https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=ecce5ef8-d539-4264-acc0-d40667d38e3e
+  tw.2302#e34:
+    locator: 第49頁，附註九（二），浙江麗正電子廠房購置
+    published_date: '2026-03-11'
+    publisher: 麗正國際科技股份有限公司
+    quote_check: found
+    title: 114年度合併財務報告
+    url: https://rt.rectron.com.tw/uploads/quarter_revenue/tw/%E9%BA%97%E6%AD%A3_114Q4_%E5%90%88%E4%BD%B5_%E9%9B%BB%E5%AD%90%E6%9B%B8.pdf#page=53
+  tw.2302#e35:
+    locator: 第28頁，附註六（六）使用權資產第1項
+    published_date: '2026-03-11'
+    publisher: 麗正國際科技股份有限公司
+    quote_check: not_found
+    title: 114年度合併財務報告
+    url: https://rt.rectron.com.tw/uploads/quarter_revenue/tw/%E9%BA%97%E6%AD%A3_114Q4_%E5%90%88%E4%BD%B5_%E9%9B%BB%E5%AD%90%E6%9B%B8.pdf#page=32
+  tw.2302#e36:
+    locator: 第47頁，董事會重要決議事項，2025年3月11日
+    published_date: '2026-04-27'
+    publisher: 麗正國際科技股份有限公司
+    quote_check: found
+    title: 114年度年報
+    url: https://rt.rectron.com.tw/uploads/download/tw/R1504001148%E9%BA%97%E6%AD%A3%E5%9C%8B%E9%9A%9B%E5%B9%B4%E5%A0%B1%28%E4%B8%8A%29.pdf#page=51
+  tw.2302#e37:
+    locator: 第44頁，附註七（二）6（4）
+    published_date: '2026-03-11'
+    publisher: 麗正國際科技股份有限公司
+    quote_check: found
+    title: 114年度個體財務報告
+    url: https://rt.rectron.com.tw/uploads/annual_reports/tw/%E9%BA%97%E6%AD%A3_114Q4_%E5%80%8B%E9%AB%94_%E9%9B%BB%E5%AD%90%E6%9B%B8.pdf#page=48
+  tw.2302#e38:
+    locator: 114年審計委員會運作情形，2025年8月14日議案及董事會決議欄
+    published_date: null
+    publisher: 麗正國際科技股份有限公司
+    quote_check: found
+    title: 公司治理架構
+    url: https://rt.rectron.com.tw/web/information/information2.jsp?cp_id=CP1675233878196
+  tw.2302#e39:
+    locator: 第32頁，重大之期後事項
+    published_date: '2025-08-14'
+    publisher: 麗正國際科技股份有限公司
+    quote_check: found
+    title: 114年第二季合併財務報告
+    url: https://rt.rectron.com.tw/uploads/quarter_revenue/tw/274030_114Q2_%E5%90%88%E4%BD%B5_%E5%AE%8C%E7%A8%BF%E8%B2%A1%E5%A0%B1_IMSv1-%E9%9B%BB%E5%AD%90%E6%9B%B8_IMSv1.pdf#page=34
+  tw.2302#e40:
+    locator: 第24頁，採用權益法之投資
+    published_date: '2026-03-11'
+    publisher: 麗正國際科技股份有限公司
+    quote_check: found
+    title: 114年度個體財務報告
+    url: https://rt.rectron.com.tw/uploads/annual_reports/tw/%E9%BA%97%E6%AD%A3_114Q4_%E5%80%8B%E9%AB%94_%E9%9B%BB%E5%AD%90%E6%9B%B8.pdf#page=28

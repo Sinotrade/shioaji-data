@@ -8,15 +8,15 @@ industry:
   l0_code: '20'
   l0_name: 其他業
   l0_name_en: Others
-  l1: tech
-  l1_name: 科技
-  l1_name_en: Technology
-  l2: tech.semi
-  l2_name: 半導體
-  l2_name_en: Semiconductors
-  l3: semi.materials
-  l3_name: 半導體材料與耗材
-  l3_name_en: Semiconductor Materials & Consumables
+  l1: materials
+  l1_name: 原物料
+  l1_name_en: Materials
+  l2: mat.metals
+  l2_name: 金屬
+  l2_name_en: Metals
+  l3: metal.fasteners
+  l3_name: 螺絲螺帽與金屬製品
+  l3_name_en: Fasteners & Metal Products
 chain: chain.semiconductor
 chain_stage:
   agreement: both
@@ -26,124 +26,692 @@ chain_stage:
   stage_name: 設備與廠務
   tier: upstream
 primary_chain_position: upstream
-summary_short: 製造半導體潔淨級管配件、閥件及化工級不鏽鋼管件，並提供廠務服務。
-summary_long: 大甲永和以潔淨級與化工級管配件製造為核心，2025年潔淨級管配件占合併營收39.21%，廠務服務占34.23%，不鏽鋼焊接管配件占25.41%，其他占1.15%。潔淨級產品包括半導體廠務氣體與化學品供應系統零組件、膜片閥及球閥，另製作VMB／VMP。化工級產品包括彎頭、三通、漸縮管、管帽與管節。主要子公司包括持股66.68%的大川研科技，以及持股100%的安徽大甲管材。
+summary_short: 製造半導體潔淨級與化工級不鏽鋼管配件，並透過子公司提供廠務服務。
+summary_long: 大甲以不鏽鋼管配件製造為主。2025年合併營收中，潔淨級管配件占39.21%，廠務服務占34.23%，不鏽鋼焊接管配件占25.41%。潔淨級產品包括管材、微接頭與閥件，用於半導體及光電廠的製程流體輸送，台積電與日月光列在公司揭露的客戶名單。化工級焊接管件用於石化、造船、食品與造紙等工業管線。子公司大川研科技提供氣體配管、測試及廠務管理。大甲另與金屬工業研究發展中心合作開發先進鍍膜用前驅物氣化模組。
 segments:
 - evidence_ids:
-  - e1
-  id: seg_clean
+  - e01
+  id: clean_fittings
   name: 潔淨級管配件
   period: '2025'
   revenue_share_pct: 39.21
 - evidence_ids:
-  - e1
-  id: seg_facility
+  - e02
+  id: facility_services
   name: 廠務服務
   period: '2025'
   revenue_share_pct: 34.23
 - evidence_ids:
-  - e1
-  id: seg_chemical
+  - e03
+  id: welded_fittings
   name: 不鏽鋼焊接管配件
   period: '2025'
   revenue_share_pct: 25.41
 - evidence_ids:
-  - e1
-  id: seg_other
+  - e04
+  id: other
   name: 其他
   period: '2025'
   revenue_share_pct: 1.15
+main_theme: theme.data_center
+themes:
+- also: []
+  stage: equipment
+  theme: theme.data_center
+  tier: upstream
 relations:
-  subsidiaries:
-  - as_of: '2026-06-16'
+  competitors:
+  - as_of: 2025-12
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 持股100%的中國地區子公司
+    detail: 半導體廠務用潔淨管與管配件
     details:
-    - 持股100%的中國地區子公司
-    edge: e82af69cb8caf
+    - 半導體廠務用潔淨管與管配件
+    - 半導體建廠潔淨管道
+    edge: e9f3466949703
     evidence_level: primary
-    id: org.anhui-dajia-pipe
+    id: tw.5013
+    name: 強新
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 2
+  customers:
+  - as_of: 2026-10
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 工業氣體用潔淨級管配件
+    details:
+    - 工業氣體用潔淨級管配件
+    edge: e9b55c1dac8cd
+    evidence_level: primary
+    id: org.air-liquide-far-eastern
+    name: 亞東工業氣體股份有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2026-10
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 工業氣體用潔淨級管配件
+    details:
+    - 工業氣體用潔淨級管配件
+    edge: e72f202bfaa36
+    evidence_level: primary
+    id: org.air-products-san-fu
+    name: 三福氣體股份有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2026-10
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 化工級不鏽鋼管配件
+    details:
+    - 化工級不鏽鋼管配件
+    edge: e56dc89d59d54
+    evidence_level: primary
+    id: org.chang-chun-petrochemical
+    name: 長春石油化學股份有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2026-10
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 化工級不鏽鋼管配件
+    details:
+    - 化工級不鏽鋼管配件
+    edge: e21b78b19f443
+    evidence_level: primary
+    id: org.cpc-taiwan
+    name: 台灣中油股份有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2026-10
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 工業氣體用潔淨級管配件
+    details:
+    - 工業氣體用潔淨級管配件
+    edge: ed3560c69fc1a
+    evidence_level: primary
+    id: org.linde-lienhwa
+    name: 聯華林德氣體工業股份有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2026-10
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 半導體潔淨級管配件
+    details:
+    - 半導體潔淨級管配件
+    edge: ee95bc92c9624
+    evidence_level: primary
+    id: org.日月光
+    name: 日月光
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2026-10
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 化工級不鏽鋼管配件
+    details:
+    - 化工級不鏽鋼管配件
+    edge: e1455b9a64fe8
+    evidence_level: primary
+    id: tw.1301
+    name: 台塑
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2026-10
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 化工級不鏽鋼管配件
+    details:
+    - 化工級不鏽鋼管配件
+    edge: e6304c715870b
+    evidence_level: primary
+    id: tw.1314
+    name: 中石化
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2026-10
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 化工級不鏽鋼管配件
+    details:
+    - 化工級不鏽鋼管配件
+    edge: e4f94e282bc70
+    evidence_level: primary
+    id: tw.1904
+    name: 正隆
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2026-10
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 半導體廠務潔淨級管配件
+    details:
+    - 半導體廠務潔淨級管配件
+    edge: eb216ac6a2606
+    evidence_level: primary
+    id: tw.2330
+    name: 台積電
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2016-12-31'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 過往材料往來，實際採購品項未載
+    details:
+    - 過往材料往來，實際採購品項未載
+    edge: edd9efd3add7f
+    evidence_level: primary
+    id: tw.3402
+    name: 漢科
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2026-10
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 化工級不鏽鋼管配件
+    details:
+    - 化工級不鏽鋼管配件
+    edge: e221ae6096250
+    evidence_level: primary
+    id: tw.9933
+    name: 中鼎
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  partners:
+  - as_of: '2023-12-13'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 日本不鏽鋼管件代工、業務開拓及交互持股合作
+    details:
+    - 日本不鏽鋼管件代工、業務開拓及交互持股合作
+    edge: e08a1f53a0bfb
+    evidence_level: primary
+    id: jp.3442
+    name: 株式会社ＭＩＥコーポレーション
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2026-10
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 合作開發 ALD 鍍膜用前驅物氣化供應模組
+    details:
+    - 合作開發 ALD 鍍膜用前驅物氣化供應模組
+    edge: e343cba8099de
+    evidence_level: primary
+    id: org.mirdc
+    name: 財團法人金屬工業研究發展中心
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  subsidiaries:
+  - as_of: 2026-10
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 中國大陸管材生產子公司
+    details:
+    - 中國大陸管材生產子公司
+    edge: e3d2b846935e3
+    evidence_level: primary
+    id: org.anhui-daja
     name: 安徽大甲管材有限公司
     ranking_basis: unranked
     share_basis: null
     share_pct: null
     weight: 1
-  - as_of: '2026-06-16'
+  - as_of: 2026-09
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 持股66.68%的重要子公司
+    detail: 直接持有的投資子公司
     details:
-    - 持股66.68%的重要子公司
-    edge: e44f4481cc690
+    - 直接持有的投資子公司
+    edge: e166b942bfe0c
     evidence_level: primary
-    id: org.dachuan-research-technology
-    name: 大川研科技股份有限公司
+    id: org.mate-enterprises
+    name: MATE ENTERPRISES LTD.
     ranking_basis: unranked
     share_basis: null
     share_pct: null
     weight: 1
+  suppliers:
+  - as_of: 2025-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 不鏽鋼管及鋼板經銷
+    details:
+    - 不鏽鋼管及鋼板經銷
+    edge: ea0c434c1cb47
+    evidence_level: primary
+    id: tw.2034
+    name: 允強
+    ranking_basis: disclosed
+    share_basis: purchases
+    share_pct: 42.75
+    weight: 1
+  - as_of: 2025-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 年報列名的進貨供應商
+    details:
+    - 年報列名的進貨供應商
+    edge: eeaf81e55cc53
+    evidence_level: primary
+    id: org.上海科純
+    name: 上海科純
+    ranking_basis: disclosed
+    share_basis: purchases
+    share_pct: 11.75
+    weight: 1
+  - as_of: 2026-03
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 不鏽鋼管
+    details:
+    - 不鏽鋼管
+    edge: ebadef899a8f9
+    evidence_level: primary
+    id: tw.2030
+    name: 彰源
+    ranking_basis: disclosed
+    share_basis: purchases
+    share_pct: 11.14
+    weight: 1
+  - as_of: 2025-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 潔淨級微接頭用精煉不鏽鋼棒材
+    details:
+    - 潔淨級微接頭用精煉不鏽鋼棒材
+    edge: e91c087bb82ec
+    evidence_level: primary
+    id: tw.1605
+    name: 華新
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2025-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 化工級焊接管配件用鋼板，經銷供應
+    details:
+    - 化工級焊接管配件用鋼板，經銷供應
+    edge: ebf9a3fa371fa
+    evidence_level: primary
+    id: tw.9957
+    name: 燁聯鋼鐵股份有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  transactions:
+  - amount: 新台幣5,350萬元
+    as_of: 2025-04
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 買回既有子公司33.33%股權
+    details:
+    - 買回既有子公司33.33%股權
+    - 放棄子公司現增認購，持股稀釋至66.68%
+    edge: e342b5ee4be24
+    event_date: '2024-11-08'
+    events:
+    - amount: 新台幣83,049,934元
+      detail: 放棄子公司現增認購，持股稀釋至66.68%
+      event_date: '2024-12-16'
+    - amount: 新台幣5,350萬元
+      detail: 買回既有子公司33.33%股權
+      event_date: '2024-11-08'
+    evidence_level: primary
+    id: org.daikawakenn-technology
+    name: 大川研科技股份有限公司
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: null
+    as_of: 2024-06
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 放棄參與堂庭現增，持股稀釋至13%
+    details:
+    - 放棄參與堂庭現增，持股稀釋至13%
+    edge: e08ee715450c6
+    event_date: null
+    events:
+    - amount: null
+      detail: 放棄參與堂庭現增，持股稀釋至13%
+      event_date: null
+    evidence_level: primary
+    id: org.tangteng-inspection-technology
+    name: 堂庭檢驗科技股份有限公司
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+unresolved_mentions:
+- 2025年度年報以代號揭露的客戶 A6、A1，以及2026年第一季以代號揭露的…
+- 年報所稱美國及日本市場的主要庫存商。
+- 承包台積電海外建廠並向大甲採購管路材料的工程公司。
+- 與大甲共同開發氫能管配件的日本客戶。
+- 2026年大川研現金增資的其他認購人。
 website: http://www.yhmco.com.tw/
 tax_id: '56615319'
 incorporated: '1977-08-19'
 listed: '2007-08-01'
-as_of: '2026-10-20'
+as_of: '2026-12-03'
 confidence: ai_cross_checked
 has_research: true
 evidence:
-  tw.2221#e1:
-    locator: 第50頁，營業比重，114年度金額及營收比重表
+  tw.2221#e01:
+    locator: PDF第51頁，營業比重
     published_date: '2026-06-16'
     publisher: 大甲永和機械工業股份有限公司
     quote_check: found
-    title: 大甲永和機械工業股份有限公司114年度年報
-    url: https://www.yhmco.com.tw/investor/annual-reports/114-annual-report.pdf
-  tw.2221#e2:
-    locator: 主要經營業務，第4項
+    title: 大甲永和機械114年度年報
+    url: https://www.yhmco.com.tw/investor/shareholder/115/114-annual-report.pdf#page=51
+  tw.2221#e02:
+    locator: PDF第51頁，營業比重
+    published_date: '2026-06-16'
+    publisher: 大甲永和機械工業股份有限公司
+    quote_check: found
+    title: 大甲永和機械114年度年報
+    url: https://www.yhmco.com.tw/investor/shareholder/115/114-annual-report.pdf#page=51
+  tw.2221#e03:
+    locator: PDF第51頁，營業比重
+    published_date: '2026-06-16'
+    publisher: 大甲永和機械工業股份有限公司
+    quote_check: found
+    title: 大甲永和機械114年度年報
+    url: https://www.yhmco.com.tw/investor/shareholder/115/114-annual-report.pdf#page=51
+  tw.2221#e04:
+    locator: PDF第51頁，營業比重
+    published_date: '2026-06-16'
+    publisher: 大甲永和機械工業股份有限公司
+    quote_check: found
+    title: 大甲永和機械114年度年報
+    url: https://www.yhmco.com.tw/investor/shareholder/115/114-annual-report.pdf#page=51
+  tw.2221#e05:
+    locator: 主要經營業務
     published_date: null
     publisher: 大甲永和機械工業股份有限公司
     quote_check: found
     title: 公司基本資料
     url: https://www.yhmco.com.tw/investor/fundamentals.php
-  tw.2221#e3:
-    locator: 產品和服務，第2項
+  tw.2221#e06:
+    locator: 超潔淨元件
     published_date: null
     publisher: 大甲永和機械工業股份有限公司
     quote_check: found
-    title: 關於DAJA
-    url: https://www.yhmco.com.tw/daja/daja.php
-  tw.2221#e4:
-    locator: DAJA超潔淨元件，產品標題
+    title: DAJA 超潔淨元件製造
+    url: https://www.yhmco.com.tw/daja/daja-uhp.php
+  tw.2221#e07:
+    locator: 管套式儀控用管配件
     published_date: null
     publisher: 大甲永和機械工業股份有限公司
     quote_check: found
-    title: 球閥
-    url: https://www.yhmco.com.tw/daja/diaphragmvalve-ballvalve.php
-  tw.2221#e5:
-    locator: 主要產品
+    title: DAJA 超潔淨元件製造
+    url: https://www.yhmco.com.tw/daja/daja-uhp.php
+  tw.2221#e08:
+    locator: 主要經營業務第5項
     published_date: null
     publisher: 大甲永和機械工業股份有限公司
     quote_check: found
-    title: 關於YHMCO
-    url: https://www.yhmco.com.tw/pipe-fitting/yhmco.php
-  tw.2221#e6:
-    locator: 產品特點，客製化生產
+    title: 公司基本資料
+    url: https://www.yhmco.com.tw/investor/fundamentals.php
+  tw.2221#e09:
+    locator: 第8頁，潔淨級事業部國內主要客戶
     published_date: null
     publisher: 大甲永和機械工業股份有限公司
     quote_check: found
-    title: VMB／VMP
-    url: https://www.yhmco.com.tw/daja/vmb-vmp.php
-  tw.2221#e7:
-    locator: 第5頁，致股東報告書
+    title: 2026年10月法人說明會簡報
+    url: https://www.yhmco.com.tw/news/download/news-20261027.pdf#page=8
+  tw.2221#e10:
+    locator: 第8頁，化工級事業部產品應用市場及國內主要客戶
+    published_date: null
+    publisher: 大甲永和機械工業股份有限公司
+    quote_check: not_found
+    title: 2026年10月法人說明會簡報
+    url: https://www.yhmco.com.tw/news/download/news-20261027.pdf#page=8
+  tw.2221#e11:
+    locator: PDF第70頁，主要原料供應狀況，化工級
     published_date: '2026-06-16'
     publisher: 大甲永和機械工業股份有限公司
     quote_check: found
-    title: 大甲永和機械工業股份有限公司114年度年報
-    url: https://www.yhmco.com.tw/investor/annual-reports/114-annual-report.pdf
-  tw.2221#e8:
-    locator: 第5頁，致股東報告書
+    title: 大甲永和機械114年度年報
+    url: https://www.yhmco.com.tw/investor/shareholder/115/114-annual-report.pdf#page=70
+  tw.2221#e12:
+    locator: 投影片第9頁，大川研科技產品與服務
+    published_date: '2025-12-23'
+    publisher: 大甲永和機械工業股份有限公司
+    quote_check: found
+    title: 114年12月23日法人說明會簡報
+    url: https://www.yhmco.com.tw/news/download/news-20251223.pdf#page=11
+  tw.2221#e13:
+    locator: 第11頁，大川研科技專業配管工程實績
+    published_date: null
+    publisher: 大甲永和機械工業股份有限公司
+    quote_check: not_found
+    title: 2026年10月法人說明會簡報
+    url: https://www.yhmco.com.tw/news/download/news-20261027.pdf#page=11
+  tw.2221#e14:
+    locator: 第11頁，大川研科技 TGCM 運轉實績
+    published_date: null
+    publisher: 大甲永和機械工業股份有限公司
+    quote_check: not_found
+    title: 2026年10月法人說明會簡報
+    url: https://www.yhmco.com.tw/news/download/news-20261027.pdf#page=11
+  tw.2221#e15:
+    locator: 主要客戶及供應商
+    published_date: null
+    publisher: 鄧白氏台灣分公司
+    quote_check: found
+    title: 大甲永和機械工業股份有限公司 D-U-N-S 認證檔案
+    url: https://dunscertified.dnb.com.tw/DUNSCertifiedProfile/DCP656206828
+  tw.2221#e16:
+    locator: PDF第70頁，主要原料供應狀況，潔淨級
     published_date: '2026-06-16'
     publisher: 大甲永和機械工業股份有限公司
     quote_check: found
-    title: 大甲永和機械工業股份有限公司114年度年報
-    url: https://www.yhmco.com.tw/investor/annual-reports/114-annual-report.pdf
+    title: 大甲永和機械114年度年報
+    url: https://www.yhmco.com.tw/investor/shareholder/115/114-annual-report.pdf#page=70
+  tw.2221#e17:
+    locator: 主要客戶及供應商
+    published_date: null
+    publisher: 鄧白氏台灣分公司
+    quote_check: found
+    title: 大甲永和機械工業股份有限公司 D-U-N-S 認證檔案
+    url: https://dunscertified.dnb.com.tw/DUNSCertifiedProfile/DCP656206828
+  tw.2221#e18:
+    locator: PDF第71頁，主要供應商資料，114年
+    published_date: '2026-06-16'
+    publisher: 大甲永和機械工業股份有限公司
+    quote_check: found
+    title: 大甲永和機械114年度年報
+    url: https://www.yhmco.com.tw/investor/shareholder/115/114-annual-report.pdf#page=71
+  tw.2221#e19:
+    locator: PDF第71頁，主要供應商資料，114年及115年第一季
+    published_date: '2026-06-16'
+    publisher: 大甲永和機械工業股份有限公司
+    quote_check: found
+    title: 大甲永和機械114年度年報
+    url: https://www.yhmco.com.tw/investor/shareholder/115/114-annual-report.pdf#page=71
+  tw.2221#e20:
+    locator: 第23頁，先進鍍膜用前驅物氣化模組
+    published_date: null
+    publisher: 大甲永和機械工業股份有限公司
+    quote_check: found
+    title: 2026年10月法人說明會簡報
+    url: https://www.yhmco.com.tw/news/download/news-20261027.pdf#page=23
+  tw.2221#e21:
+    locator: 正文首段
+    published_date: '2026-04-21'
+    publisher: 經濟日報
+    quote_check: found
+    title: 大甲永和跨足先進封裝
+    url: https://udn.com/news/story/7254/9453357
+  tw.2221#e22:
+    locator: 第20頁，氫能特殊規格管件市場開發時程，115年
+    published_date: null
+    publisher: 大甲永和機械工業股份有限公司
+    quote_check: found
+    title: 2026年10月法人說明會簡報
+    url: https://www.yhmco.com.tw/news/download/news-20261027.pdf#page=20
+  tw.2221#e23:
+    locator: 總經理說明化工級市場與美國資料中心
+    published_date: null
+    publisher: 財報狗
+    quote_check: unreachable
+    title: 大甲 2026 Q2 法說會逐字稿
+    url: https://statementdog.com/analysis/2221/earnings-calls/116
+  tw.2221#e24:
+    locator: 正文末段
+    published_date: '2026-04-21'
+    publisher: 經濟日報
+    quote_check: found
+    title: 大甲永和跨足先進封裝
+    url: https://udn.com/news/story/7254/9453357
+  tw.2221#e25:
+    locator: 問答，產能利用率與海外設廠規劃
+    published_date: null
+    publisher: 財報狗
+    quote_check: unreachable
+    title: 大甲 2026 Q2 法說會逐字稿
+    url: https://statementdog.com/analysis/2221/earnings-calls/116
+  tw.2221#e26:
+    locator: PDF第55頁，潔淨級產品發展歷程
+    published_date: '2026-06-16'
+    publisher: 大甲永和機械工業股份有限公司
+    quote_check: found
+    title: 大甲永和機械114年度年報
+    url: https://www.yhmco.com.tw/investor/shareholder/115/114-annual-report.pdf#page=55
+  tw.2221#e27:
+    locator: 第6頁，台灣強新二廠產品及銷售方向
+    published_date: '2025-12-04'
+    publisher: 強新工業股份有限公司
+    quote_check: found
+    title: 強新工業法人說明會簡報
+    url: https://www.newbest.com.tw/download/20251204%E7%B7%9A%E4%B8%8A%E6%B3%95%E8%AA%AA%E6%9C%83%28%E5%BC%B7%E6%96%B0%205013%29-%E4%B8%AD%E6%96%87%E7%89%88.pdf#page=6
+  tw.2221#e28:
+    locator: 首頁，資本及業務合作
+    published_date: null
+    publisher: 大甲永和機械工業股份有限公司
+    quote_check: found
+    title: 大甲永和機械官網
+    url: https://www.yhmco.com.tw/index.php
+  tw.2221#e29:
+    locator: 正文前兩段，交互持股及代工
+    published_date: '2023-12-15'
+    publisher: MoneyDJ理財網
+    quote_check: found
+    title: 大甲與日商MIE深化合作，拓日不鏽鋼管市場
+    url: https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=cb6f40da-3291-4a37-bdcf-d2d92f493e02
+  tw.2221#e30:
+    locator: 第2頁，子公司及大陸投資
+    published_date: null
+    publisher: 大甲永和機械工業股份有限公司
+    quote_check: not_found
+    title: 大甲永和第十五次董事會會議紀錄
+    url: https://www.yhmco.com.tw/investor/board-of-directors/112-15BM.pdf#page=2
+  tw.2221#e31:
+    locator: 第7頁，發展歷程
+    published_date: null
+    publisher: 大甲永和機械工業股份有限公司
+    quote_check: not_found
+    title: 2026年10月法人說明會簡報
+    url: https://www.yhmco.com.tw/news/download/news-20261027.pdf#page=7
+  tw.2221#e33:
+    locator: 93年03月
+    published_date: null
+    publisher: 大甲永和機械工業股份有限公司
+    quote_check: found
+    title: 重大記事
+    url: https://www.yhmco.com.tw/aboutus/history-im.php
+  tw.2221#e34:
+    locator: PDF第69頁，潔淨級產品發展趨勢及競爭情形
+    published_date: null
+    publisher: 大甲永和機械工業股份有限公司
+    quote_check: found
+    title: 大甲永和機械106年度年報
+    url: https://www.yhmco.com.tw/investor/shareholder/107/106-annual-report.pdf#page=69
+  tw.2221#e36:
+    locator: PDF第70頁，主要原料供應狀況，化工級鋼管
+    published_date: '2026-06-16'
+    publisher: 大甲永和機械工業股份有限公司
+    quote_check: found
+    title: 大甲永和機械114年度年報
+    url: https://www.yhmco.com.tw/investor/shareholder/115/114-annual-report.pdf#page=70
+  tw.2221#e37:
+    locator: 第7頁，第六案，新增轉投資案
+    published_date: '2024-11-11'
+    publisher: 大甲永和機械工業股份有限公司
+    quote_check: not_found
+    title: 大甲永和第八次董事會會議紀錄
+    url: https://www.yhmco.com.tw/investor/board-of-directors/112-08BM.pdf#page=7
+  tw.2221#e38:
+    locator: 第8頁，第六案，簽約日
+    published_date: '2024-11-11'
+    publisher: 大甲永和機械工業股份有限公司
+    quote_check: not_found
+    title: 大甲永和第八次董事會會議紀錄
+    url: https://www.yhmco.com.tw/investor/board-of-directors/112-08BM.pdf#page=8
+  tw.2221#e39:
+    locator: 第17頁，附註十一，子公司
+    published_date: null
+    publisher: 大甲永和機械工業股份有限公司
+    quote_check: found
+    title: 大甲永和機械及子公司114年第二季合併財務報告
+    url: https://www.yhmco.com.tw/investor/financial-reports/114/114-Q2-merger.pdf#page=17
+  tw.2221#e40:
+    locator: 第1頁，大川研增資及放棄認股案
+    published_date: '2024-12-16'
+    publisher: 大甲永和機械工業股份有限公司
+    quote_check: not_found
+    title: 大甲永和第九次董事會會議紀錄
+    url: https://www.yhmco.com.tw/investor/board-of-directors/112-09BM.pdf#page=1
+  tw.2221#e41:
+    locator: 第4項，特定人姓名及認購股數
+    published_date: '2025-02-24'
+    publisher: 公開資訊觀測站重大訊息，MoneyDJ轉載
+    quote_check: found
+    title: 代重要子公司大川研科技公告現增案洽特定人認購
+    url: https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=2be12622-0dba-4d1d-8f84-f715df8fec8c
+  tw.2221#e45:
+    locator: 第31頁，投資關聯企業，堂庭公司
+    published_date: null
+    publisher: 大甲永和機械工業股份有限公司
+    quote_check: found
+    title: 大甲永和機械及子公司113年度合併財務報告
+    url: https://www.yhmco.com.tw/investor/financial-reports/113/113-Q4-merger.pdf#page=31

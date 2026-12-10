@@ -17,39 +17,63 @@ industry:
   l3: sw.internet
   l3_name: 網路平台與電子商務
   l3_name_en: Internet Platforms & E-commerce
-chain: chain.finance
-chain_stage:
-  agreement: both
-  also: []
-  reason: 第三方支付為最大收入部門，以金流代收付及收取服務手續費為主，屬金融服務。
-  stage: na
-  stage_name: 金融服務
-  tier: not_applicable
-primary_chain_position: not_applicable
-summary_short: 提供第三方支付、金物流代收付及電子發票等服務，收取服務費。
-summary_long: 綠界科技以第三方支付及金物流代收付服務為主，依賣家身分收取服務手續費；金流工具涵蓋信用卡、銀行轉帳、超商代收、行動支付與無卡分期。公司另提供超商取貨、宅配與低溫配送整合、電子發票加值服務、ECTicket票券發行管理及企業網站資安檢測。2026年上半年，第三方支付部門對外收入為9.2197億元，廣告營運部門為1,280.5萬元。母公司為茂為歐買尬，並控制綠界大數據及其子公司福利免費開店平台。
+primary_chain_position: midstream
+summary_short: 向商家提供第三方支付與物流代收付並收取手續費，另提供電子發票及門市收款服務。
+summary_long: 綠界科技以第三方支付及物流代收付手續費為主要收入來源，2025年全方位金物流服務占合併營收94.60%。公司為商家串接信用卡、網路ATM、超商繳費及門市收款，也提供超商取貨、宅配、電子發票與ECShop簡易賣場。裕富數位資融提供無卡分期，綠界負責推廣與串接，另與同集團的歐付寶合作提供TWQR及微信支付收款通路。母公司為茂為歐買尬，旗下子公司綠界大數據營運CashBack返多多，並與SHOPLINE合作導入零售商家。
 segments:
 - evidence_ids:
-  - e10
-  id: seg_payment
-  name: 第三方支付部門
-  period: 2026年上半年
-  revenue_share_pct: null
+  - e02
+  - e05
+  id: payment_logistics
+  name: 全方位金物流服務
+  period: '2025'
+  revenue_share_pct: 94.6
 - evidence_ids:
-  - e10
-  id: seg_advertising
-  name: 廣告營運部門
-  period: 2026年上半年
-  revenue_share_pct: null
+  - e02
+  - e06
+  id: other
+  name: 其他營業收入
+  period: '2025'
+  revenue_share_pct: 5.4
 relations:
+  competitors:
+  - as_of: '2026-11-05'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 電商第三方支付
+    details:
+    - 電商第三方支付
+    edge: e5ee8968b938a
+    evidence_level: primary
+    id: org.91app-taiwan
+    name: 九易宇軒股份有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  customers:
+  - as_of: 2026-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 網站付款服務
+    details:
+    - 網站付款服務
+    edge: e7e3c95218ad3
+    evidence_level: primary
+    id: org.哩賀美甲
+    name: 哩賀美甲
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
   parents:
-  - as_of: '2026-06-30'
+  - as_of: '2026-04-07'
     confidence: ai_cross_checked
     counterparty_shares: []
     detail: 納入合併報表的第三方支付子公司
     details:
     - 納入合併報表的第三方支付子公司
-    - 母公司及最終母公司
+    - 母公司
     edge: e810161985587
     evidence_level: primary
     id: tw.3687
@@ -59,6 +83,34 @@ relations:
     share_pct: null
     weight: 2
   partners:
+  - as_of: 2026-01
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: CashBack返多多零售系統合作
+    details:
+    - CashBack返多多零售系統合作
+    edge: e638565590316
+    evidence_level: primary
+    id: org.shopline-taiwan
+    name: 商線科技股份有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2026-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 裕富無卡分期推廣與串接
+    details:
+    - 裕富無卡分期推廣與串接
+    edge: ef7fa7d54103f
+    evidence_level: primary
+    id: org.urich
+    name: 裕富數位資融股份有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
   - as_of: '2025-10-07'
     confidence: ai_cross_checked
     counterparty_shares: []
@@ -73,13 +125,55 @@ relations:
     share_basis: null
     share_pct: null
     weight: 1
+  - as_of: 2026-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 物流建單技術串接
+    details:
+    - 物流建單技術串接
+    edge: e0d10ab903e09
+    evidence_level: primary
+    id: tw.6741
+    name: 91APP*-KY
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2026-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: TWQR及微信支付推廣與介接
+    details:
+    - TWQR及微信支付推廣與介接
+    edge: eb7c6d5bd07dd
+    evidence_level: primary
+    id: tw.6878
+    name: 歐付寶電子支付股份有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2024-10
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 線上分期策略聯盟
+    details:
+    - 線上分期策略聯盟
+    edge: ea6c17dfb3d83
+    evidence_level: primary
+    id: tw.9941
+    name: 裕融
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
   subsidiaries:
   - as_of: '2026-06-30'
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 直接控制之子公司
+    detail: 資料處理與返利平台子公司
     details:
-    - 直接控制之子公司
+    - 資料處理與返利平台子公司
     edge: e9983b8df535c
     evidence_level: primary
     id: org.ecpay-big-data
@@ -91,106 +185,680 @@ relations:
   - as_of: '2026-06-30'
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 透過綠界大數據控制之間接子公司
+    detail: 間接子公司
     details:
-    - 透過綠界大數據控制之間接子公司
-    edge: eb6db14a7ec79
+    - 間接子公司
+    edge: e9b738af0e3aa
     evidence_level: primary
-    id: org.fuli-free-shop-platform
+    id: org.freestore
     name: 福利免費開店平台股份有限公司
     ranking_basis: unranked
     share_basis: null
     share_pct: null
     weight: 1
+  suppliers:
+  - as_of: 2026-06
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 信用卡收單
+    details:
+    - 信用卡收單
+    edge: e8302d0f8e4d6
+    evidence_level: primary
+    id: org.cathay-united-bank
+    name: 國泰世華商業銀行股份有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2026-06
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 信用卡收單
+    details:
+    - 信用卡收單
+    edge: e668a88e3609f
+    evidence_level: primary
+    id: org.esun-bank
+    name: 玉山商業銀行股份有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2026-06
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 超商取貨及配送
+    details:
+    - 超商取貨及配送
+    edge: e308e9c226630
+    evidence_level: primary
+    id: org.hi-life
+    name: 萊爾富國際股份有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2026-06
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 信用卡收單與閘道介接
+    details:
+    - 信用卡收單與閘道介接
+    edge: e3ef067472130
+    evidence_level: primary
+    id: org.nccc
+    name: 財團法人聯合信用卡處理中心
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2026-06
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 7-ELEVEN超商取貨物流
+    details:
+    - 7-ELEVEN超商取貨物流
+    edge: e2047def09c21
+    evidence_level: primary
+    id: org.presco
+    name: 統一數網股份有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2026-06
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 全家超商取貨物流
+    details:
+    - 全家超商取貨物流
+    edge: ecee62ef718fb
+    evidence_level: primary
+    id: org.ri-yi
+    name: 日翊文化行銷股份有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2026-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 黑貓宅急便宅配
+    details:
+    - 黑貓宅急便宅配
+    edge: eda9a0833c4be
+    evidence_level: primary
+    id: org.t-cat
+    name: 統一速達股份有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  transactions:
+  - amount: 新台幣21,676,036元
+    as_of: '2024-12-23'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 出租南港辦公空間予子公司
+    details:
+    - 出租南港辦公空間予子公司
+    - 出租南港會議室及設備予子公司
+    edge: e060db041311e
+    event_date: '2024-12-03'
+    events:
+    - amount: 新台幣2,606,485元
+      detail: 出租南港會議室及設備予子公司
+      event_date: '2024-12-23'
+    - amount: 新台幣21,676,036元
+      detail: 出租南港辦公空間予子公司
+      event_date: '2024-12-03'
+    evidence_level: primary
+    id: org.ecpay-big-data
+    name: 綠界大數據應用科技股份有限公司
+    ranking_basis: unranked
+    role: seller
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: 新台幣1,670萬元
+    as_of: '2024-04-08'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 認購子公司現金增資
+    details:
+    - 認購子公司現金增資
+    edge: efaf2f79535a4
+    event_date: null
+    events:
+    - amount: 新台幣1,670萬元
+      detail: 認購子公司現金增資
+      event_date: null
+    evidence_level: primary
+    id: org.ecpay-big-data
+    name: 綠界大數據應用科技股份有限公司
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: 新台幣250萬元
+    as_of: '2024-04-17'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 子公司投資設立福利免費開店平台
+    details:
+    - 子公司投資設立福利免費開店平台
+    - 子公司參與福利免費開店平台增資
+    edge: e86c2dd266978
+    event_date: null
+    events:
+    - amount: 新台幣250萬元
+      detail: 子公司投資設立福利免費開店平台
+      event_date: null
+    - amount: 新台幣1,450萬元
+      detail: 子公司參與福利免費開店平台增資
+      event_date: null
+    evidence_level: primary
+    id: org.freestore
+    name: 福利免費開店平台股份有限公司
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: 新台幣3,285萬7,000元
+    as_of: '2024-06-01'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 子公司收購廣告營運部門
+    details:
+    - 子公司收購廣告營運部門
+    edge: e860b81b40251
+    event_date: '2024-04-10'
+    events:
+    - amount: 新台幣3,285萬7,000元
+      detail: 子公司收購廣告營運部門
+      event_date: '2024-04-10'
+    evidence_level: primary
+    id: org.ruiqi-technology
+    name: 銳齊科技有限公司
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: 新台幣5,834,718元
+    as_of: '2024-11-05'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 承租南港辦公空間
+    details:
+    - 承租南港辦公空間
+    edge: e4ea25b65e170
+    event_date: '2024-11-05'
+    events:
+    - amount: 新台幣5,834,718元
+      detail: 承租南港辦公空間
+      event_date: '2024-11-05'
+    evidence_level: primary
+    id: tw.3687
+    name: 歐買尬
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: 新台幣7,547,429元
+    as_of: '2024-12-26'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 出租南港辦公空間予母公司
+    details:
+    - 出租南港辦公空間予母公司
+    edge: e5afeae334359
+    event_date: '2024-12-26'
+    events:
+    - amount: 新台幣7,547,429元
+      detail: 出租南港辦公空間予母公司
+      event_date: '2024-12-26'
+    evidence_level: primary
+    id: tw.3687
+    name: 歐買尬
+    ranking_basis: unranked
+    role: seller
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: 新台幣1,071,150仟元
+    as_of: 2024-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 購置南港辦公不動產
+    details:
+    - 購置南港辦公不動產
+    edge: ef908e24f3f61
+    event_date: '2022-02-22'
+    events:
+    - amount: 新台幣1,071,150仟元
+      detail: 購置南港辦公不動產
+      event_date: '2022-02-22'
+    evidence_level: primary
+    id: tw.5522
+    name: 遠雄
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: 新台幣9,454,865元（含稅）
+    as_of: '2024-12-24'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 出租南港辦公空間予歐付寶
+    details:
+    - 出租南港辦公空間予歐付寶
+    edge: ee85ae1ca853a
+    event_date: '2024-12-24'
+    events:
+    - amount: 新台幣9,454,865元（含稅）
+      detail: 出租南港辦公空間予歐付寶
+      event_date: '2024-12-24'
+    evidence_level: primary
+    id: tw.6878
+    name: 歐付寶電子支付股份有限公司
+    ranking_basis: unranked
+    role: seller
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: null
+    as_of: '2025-12-31'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 分批出售轉投資持股
+    details:
+    - 分批出售轉投資持股
+    edge: e0ff400ceba4f
+    event_date: '2025-07-09'
+    events:
+    - amount: null
+      detail: 分批出售轉投資持股
+      event_date: '2025-07-09'
+    evidence_level: primary
+    id: tw.7819
+    name: 精誠金融
+    ranking_basis: unranked
+    role: seller
+    share_basis: null
+    share_pct: null
+    weight: 1
+unresolved_mentions:
+- 2025年度年報以A至F廠商代稱的主要供應商
+- 與綠界長期合作但年報未逐一具名的國內外開店系統及平台商
+- 2025年綠界分批出售精誠金融科技股票的市場買方
 website: https://www.ecpay.com.tw/
 tax_id: '97025978'
 incorporated: '1996-06-04'
 listed: '2022-03-15'
-as_of: '2026-10-20'
+as_of: '2026-12-03'
 confidence: ai_cross_checked
 has_research: true
 evidence:
-  tw.6763#e1:
-    locator: 公司名稱、統一編號及股票代號欄
+  tw.6763#e01:
+    locator: 公司介紹
+    published_date: null
+    publisher: 證券櫃檯買賣中心
+    quote_check: found
+    title: 櫃買中心電子報178：綠界科技
+    url: https://www.tpex.org.tw/epaper/monthly/nweb/tpex178/newstar_2.html
+  tw.6763#e02:
+    locator: 第72頁，營業比重表
     published_date: null
     publisher: 綠界科技股份有限公司
     quote_check: found
-    title: 公司基本資料
-    url: https://corp.ecpay.com.tw/company_info/
+    title: 綠界科技114年度年報
+    url: https://corp.ecpay.com.tw/wp-content/uploads/2026/06/%E7%B6%A0%E7%95%8C-115%E5%B9%B4%E5%BA%A6-%E5%B9%B4%E5%A0%B1.pdf#page=73
+  tw.6763#e03:
+    locator: 產業鏈簡介
+    published_date: null
+    publisher: 證券櫃檯買賣中心
+    quote_check: found
+    title: 電子商務產業鏈簡介
+    url: https://ic.tpex.org.tw/introduce.php?ic=R300
+  tw.6763#e04:
+    locator: 第73頁，產業之上、中、下游之關聯性
+    published_date: null
+    publisher: 綠界科技股份有限公司
+    quote_check: found
+    title: 綠界科技114年度年報
+    url: https://corp.ecpay.com.tw/wp-content/uploads/2026/06/%E7%B6%A0%E7%95%8C-115%E5%B9%B4%E5%BA%A6-%E5%B9%B4%E5%A0%B1.pdf#page=74
+  tw.6763#e05:
+    locator: 第47頁，附註二五收入
+    published_date: '2026-03-05'
+    publisher: 綠界科技股份有限公司
+    quote_check: found
+    title: 綠界科技114年度合併財務報告
+    url: https://corp.ecpay.com.tw/wp-content/uploads/2026/03/%E8%B2%A1%E5%8B%99%E5%A0%B1%E8%A1%A8%E5%90%88%E4%BD%B5.pdf#page=47
+  tw.6763#e06:
+    locator: 第13頁，公司沿革
+    published_date: '2026-03-05'
+    publisher: 綠界科技股份有限公司
+    quote_check: found
+    title: 綠界科技114年度個體財務報告
+    url: https://corp.ecpay.com.tw/wp-content/uploads/2026/03/%E8%B2%A1%E5%8B%99%E5%A0%B1%E8%A1%A8%E5%85%AC%E5%8F%B8.pdf#page=13
+  tw.6763#e07:
+    locator: 全方位金流
+    published_date: null
+    publisher: 綠界科技股份有限公司
+    quote_check: found
+    title: ECPay Developers API技術文件
+    url: https://developers.ecpay.com.tw/
+  tw.6763#e08:
+    locator: 服務說明及合作收單銀行，名單含聯合信用卡處理中心
+    published_date: null
+    publisher: 綠界科技股份有限公司
+    quote_check: found
+    title: 綠界新型閘道
+    url: https://www.ecpay.com.tw/Activities/GatewayIntro
+  tw.6763#e09:
+    locator: 簡介及各物流類型比較表
+    published_date: null
+    publisher: 綠界科技股份有限公司
+    quote_check: found
+    title: 物流整合API技術文件
+    url: https://developers.ecpay.com.tw/7380/
   tw.6763#e10:
-    locator: 第44頁，附註三五，115年上半年部門收入；欄序為第三方支付、廣告營運、其他、調整及銷除、總計，單位為新台幣仟元
-    published_date: '2026-08-07'
-    publisher: 綠界科技股份有限公司
-    quote_check: found
-    title: 民國115及114年第2季合併財務報告暨會計師核閱報告
-    url: https://corp.ecpay.com.tw/wp-content/uploads/2026/08/115Q2%E8%B2%A1%E5%A0%B1.pdf
-  tw.6763#e11:
-    locator: 第39頁，附註三一（一）關係人名稱及其關係
-    published_date: '2026-08-07'
-    publisher: 綠界科技股份有限公司
-    quote_check: found
-    title: 民國115及114年第2季合併財務報告暨會計師核閱報告
-    url: https://corp.ecpay.com.tw/wp-content/uploads/2026/08/115Q2%E8%B2%A1%E5%A0%B1.pdf
-  tw.6763#e12:
-    locator: 第19頁，附註十一，列入合併財務報告之子公司及持股比例
-    published_date: '2026-08-07'
-    publisher: 綠界科技股份有限公司
-    quote_check: found
-    title: 民國115及114年第2季合併財務報告暨會計師核閱報告
-    url: https://corp.ecpay.com.tw/wp-content/uploads/2026/08/115Q2%E8%B2%A1%E5%A0%B1.pdf
-  tw.6763#e2:
-    locator: 綠界金流服務介紹
-    published_date: null
-    publisher: 綠界科技股份有限公司
-    quote_check: found
-    title: 綠界金流
-    url: https://www.ecpay.com.tw/Business/payment_standard
-  tw.6763#e3:
-    locator: 手續費及代收撥款
-    published_date: null
-    publisher: 綠界科技股份有限公司
-    quote_check: found
-    title: 綠界金流
-    url: https://www.ecpay.com.tw/Business/payment_standard
-  tw.6763#e4:
-    locator: 常見問題／廠商端／賣家申請問題Q6
-    published_date: null
-    publisher: 綠界科技股份有限公司
-    quote_check: found
-    title: 裕富無卡分期
-    url: https://www.ecpay.com.tw/Intro/URichIntro
-  tw.6763#e5:
-    locator: 服務條款第1點
-    published_date: null
-    publisher: 綠界科技股份有限公司
-    quote_check: found
-    title: 裕富無卡分期
-    url: https://www.ecpay.com.tw/Intro/URichIntro
-  tw.6763#e6:
-    locator: 服務介紹
+    locator: 超商大宗寄倉服務
     published_date: null
     publisher: 綠界科技股份有限公司
     quote_check: found
     title: 全方位物流服務、物流整合串接
-    url: https://www.ecpay.com.tw/IntroTransport
-  tw.6763#e7:
-    locator: 電子發票系統／API支援
+    url: https://www.ecpay.com.tw/IntroTransport/Index
+  tw.6763#e11:
+    locator: 電子發票加值中心，發票存證
     published_date: null
     publisher: 綠界科技股份有限公司
     quote_check: found
     title: 電子發票整合平台
     url: https://www.ecpay.com.tw/Business/invoice
-  tw.6763#e8:
-    locator: 技術串接
+  tw.6763#e12:
+    locator: 綠界有線／無線刷卡機功能
     published_date: null
     publisher: 綠界科技股份有限公司
     quote_check: found
-    title: ECTicket服務介紹
-    url: https://ecticket.ecpay.com.tw/Intro
-  tw.6763#e9:
-    locator: 常見問題／網頁弱點掃描和滲透測試有什麼區別
+    title: 有線/無線刷卡機，支援超過20間銀行分期！
+    url: https://support.ecpay.com.tw/24875/
+  tw.6763#e13:
+    locator: 常見問題
     published_date: null
     publisher: 綠界科技股份有限公司
     quote_check: found
-    title: 企業網站資安檢測服務
-    url: https://www.ecpay.com.tw/Intro/ESecurityIntro
+    title: ECShop 網路開店輕鬆開始
+    url: https://cashier.ecpay.com.tw/
+  tw.6763#e14:
+    locator: 使用說明第1、2點
+    published_date: null
+    publisher: 綠界科技股份有限公司
+    quote_check: found
+    title: 裕富無卡分期
+    url: https://www.ecpay.com.tw/Intro/URichIntro
+  tw.6763#e15:
+    locator: 第92頁，重要契約，國泰世華列
+    published_date: null
+    publisher: 綠界科技股份有限公司
+    quote_check: found
+    title: 綠界科技114年度年報
+    url: https://corp.ecpay.com.tw/wp-content/uploads/2026/06/%E7%B6%A0%E7%95%8C-115%E5%B9%B4%E5%BA%A6-%E5%B9%B4%E5%A0%B1.pdf#page=93
+  tw.6763#e16:
+    locator: 第92頁，重要契約，玉山銀行列
+    published_date: null
+    publisher: 綠界科技股份有限公司
+    quote_check: found
+    title: 綠界科技114年度年報
+    url: https://corp.ecpay.com.tw/wp-content/uploads/2026/06/%E7%B6%A0%E7%95%8C-115%E5%B9%B4%E5%BA%A6-%E5%B9%B4%E5%A0%B1.pdf#page=93
+  tw.6763#e17:
+    locator: 第92頁，重要契約，聯合信用卡中心列
+    published_date: null
+    publisher: 綠界科技股份有限公司
+    quote_check: found
+    title: 綠界科技114年度年報
+    url: https://corp.ecpay.com.tw/wp-content/uploads/2026/06/%E7%B6%A0%E7%95%8C-115%E5%B9%B4%E5%BA%A6-%E5%B9%B4%E5%A0%B1.pdf#page=93
+  tw.6763#e18:
+    locator: 第92頁，重要契約，統一數網列
+    published_date: null
+    publisher: 綠界科技股份有限公司
+    quote_check: found
+    title: 綠界科技114年度年報
+    url: https://corp.ecpay.com.tw/wp-content/uploads/2026/06/%E7%B6%A0%E7%95%8C-115%E5%B9%B4%E5%BA%A6-%E5%B9%B4%E5%A0%B1.pdf#page=93
+  tw.6763#e19:
+    locator: 第92頁，重要契約，日翊文化行銷列
+    published_date: null
+    publisher: 綠界科技股份有限公司
+    quote_check: found
+    title: 綠界科技114年度年報
+    url: https://corp.ecpay.com.tw/wp-content/uploads/2026/06/%E7%B6%A0%E7%95%8C-115%E5%B9%B4%E5%BA%A6-%E5%B9%B4%E5%A0%B1.pdf#page=93
+  tw.6763#e20:
+    locator: 第5頁，物流中心交貨
+    published_date: null
+    publisher: 綠界科技股份有限公司
+    quote_check: unreachable
+    title: 綠界物流進退貨規範手冊：全家超商大宗寄倉超商取貨
+    url: https://www.ecpay.com.tw/Content/files/ecpay_028.pdf#page=5
+  tw.6763#e21:
+    locator: 第92頁，重要契約，萊爾富國際超商物流列
+    published_date: null
+    publisher: 綠界科技股份有限公司
+    quote_check: found
+    title: 綠界科技114年度年報
+    url: https://corp.ecpay.com.tw/wp-content/uploads/2026/06/%E7%B6%A0%E7%95%8C-115%E5%B9%B4%E5%BA%A6-%E5%B9%B4%E5%A0%B1.pdf#page=93
+  tw.6763#e22:
+    locator: 第93頁，重要契約，統一速達列
+    published_date: null
+    publisher: 綠界科技股份有限公司
+    quote_check: found
+    title: 綠界科技114年度年報
+    url: https://corp.ecpay.com.tw/wp-content/uploads/2026/06/%E7%B6%A0%E7%95%8C-115%E5%B9%B4%E5%BA%A6-%E5%B9%B4%E5%A0%B1.pdf#page=94
+  tw.6763#e23:
+    locator: 上線說明
+    published_date: '2025-06-26'
+    publisher: 綠界科技股份有限公司
+    quote_check: found
+    title: 黑貓宅配「貨到付款」服務正式上線
+    url: https://www.ecpay.com.tw/announcement/DetailAnnouncement?nID=5776
+  tw.6763#e24:
+    locator: 服務說明首段
+    published_date: '2024-10-01'
+    publisher: 綠界科技股份有限公司
+    quote_check: found
+    title: 申辦裕富無卡分期
+    url: https://www.ecpay.com.tw/Announcement/DetailAnnouncement?nID=5162
+  tw.6763#e25:
+    locator: 合作公告首段
+    published_date: null
+    publisher: 綠界科技股份有限公司
+    quote_check: found
+    title: 《裕融企業》與《綠界科技》達成換股協議 跨界合作
+    url: https://corp.ecpay.com.tw/%E8%A3%95%E8%9E%8D%E4%BC%81%E6%A5%AD%E8%88%87%E7%B6%A0%E7%95%8C%E7%A7%91%E6%8A%80%E9%81%94%E6%88%90%E6%8F%9B%E8%82%A1%E5%8D%94%E8%AD%B0%E8%B7%A8%E7%95%8C%E5%90%88%E4%BD%9C/
+  tw.6763#e26:
+    locator: 服務使用辦法第1點
+    published_date: null
+    publisher: 綠界科技股份有限公司
+    quote_check: found
+    title: 歐付寶TWQR／微信支付
+    url: https://www.ecpay.com.tw/Intro/TWQRIntro
+  tw.6763#e27:
+    locator: 第59頁，關係人交易
+    published_date: '2026-03-05'
+    publisher: 綠界科技股份有限公司
+    quote_check: found
+    title: 綠界科技114年度合併財務報告
+    url: https://corp.ecpay.com.tw/wp-content/uploads/2026/03/%E8%B2%A1%E5%8B%99%E5%A0%B1%E8%A1%A8%E5%90%88%E4%BD%B5.pdf#page=59
+  tw.6763#e28:
+    locator: 服務公告首段
+    published_date: '2023-06-07'
+    publisher: 歐付寶電子支付股份有限公司
+    quote_check: found
+    title: 歐付寶TWQR，一碼在手共用所有電子支付
+    url: https://www.opay.tw/Announcement/DetailAnnouncement?nID=3468
+  tw.6763#e29:
+    locator: 聯盟記者會與平台營運說明
+    published_date: '2026-01-08'
+    publisher: 綠界科技股份有限公司
+    quote_check: found
+    title: Cashback返多多跨流量返利聯盟公告
+    url: https://www.ecpay.com.tw/announcement/DetailAnnouncement?nID=5994
+  tw.6763#e30:
+    locator: 聯盟加入公告
+    published_date: '2026-01-12'
+    publisher: SHOPLINE
+    quote_check: found
+    title: SHOPLINE攜手CashBack返多多啟動消費轉單新模式
+    url: https://blog.shopline.tw/shopline-cashback/
+  tw.6763#e31:
+    locator: 服務商比較導言
+    published_date: '2026-11-05'
+    publisher: 91APP
+    quote_check: found
+    title: 2026 線上開店金流怎麼選？6 家金流服務商比較與挑選指南
+    url: https://91app.com/blog/online-store-payment-providers/
+  tw.6763#e32:
+    locator: 個人資料蒐集聲明
+    published_date: null
+    publisher: 九易宇軒股份有限公司
+    quote_check: found
+    title: 91APP Payments隱私權條款
+    url: https://91app.com/en/legal/91app-payments-privacy/
+  tw.6763#e33:
+    locator: 付款方式
+    published_date: null
+    publisher: 哩賀美甲
+    quote_check: found
+    title: 哩賀美甲服務條款
+    url: https://let-her.online/terms/
+  tw.6763#e34:
+    locator: 115年4月7日主要股東名單
+    published_date: null
+    publisher: 綠界科技股份有限公司
+    quote_check: found
+    title: 股權結構
+    url: https://corp.ecpay.com.tw/shareholding_structure/
+  tw.6763#e35:
+    locator: 第19頁，合併財務報告編製主體及持股表
+    published_date: '2026-08-07'
+    publisher: 綠界科技股份有限公司
+    quote_check: found
+    title: 綠界科技115年第二季合併財務報告
+    url: https://corp.ecpay.com.tw/wp-content/uploads/2026/08/115Q2%E8%B2%A1%E5%A0%B1.pdf#page=19
+  tw.6763#e36:
+    locator: 第32至33頁，合併財務報告編製主體，福利免費開店平台沿革
+    published_date: '2026-03-05'
+    publisher: 綠界科技股份有限公司
+    quote_check: found
+    title: 綠界科技114年度合併財務報告
+    url: https://corp.ecpay.com.tw/wp-content/uploads/2026/03/%E8%B2%A1%E5%8B%99%E5%A0%B1%E8%A1%A8%E5%90%88%E4%BD%B5.pdf#page=32
+  tw.6763#e37:
+    locator: 第31頁，採用權益法之投資，子公司增資
+    published_date: '2026-03-05'
+    publisher: 綠界科技股份有限公司
+    quote_check: found
+    title: 綠界科技114年度個體財務報告
+    url: https://corp.ecpay.com.tw/wp-content/uploads/2026/03/%E8%B2%A1%E5%8B%99%E5%A0%B1%E8%A1%A8%E5%85%AC%E5%8F%B8.pdf#page=31
+  tw.6763#e38:
+    locator: 第52頁，與非控制權益之交易
+    published_date: '2025-03-12'
+    publisher: 綠界科技股份有限公司
+    quote_check: found
+    title: 綠界科技113年度合併財務報告
+    url: https://corp.ecpay.com.tw/wp-content/uploads/2025/04/%E7%B6%A0%E7%95%8C113%E5%B9%B4%E5%BA%A6%E7%AC%AC%E5%9B%9B%E5%AD%A3%E8%B2%A1%E5%8B%99%E5%A0%B1%E8%A1%A8%E5%90%88%E4%BD%B5.pdf#page=52
+  tw.6763#e39:
+    locator: 第6頁，公司沿革
+    published_date: null
+    publisher: 綠界科技股份有限公司
+    quote_check: found
+    title: 綠界科技2024永續報告書
+    url: https://corp.ecpay.com.tw/wp-content/uploads/2025/08/%E7%B6%A0%E7%95%8C%E7%A7%91%E6%8A%80-2024-ESG%E6%B0%B8%E7%BA%8C%E5%A0%B1%E5%91%8A%E6%9B%B8.pdf#page=6
+  tw.6763#e40:
+    locator: 第53頁，企業合併，收購日及對價
+    published_date: '2026-03-05'
+    publisher: 綠界科技股份有限公司
+    quote_check: found
+    title: 綠界科技114年度合併財務報告
+    url: https://corp.ecpay.com.tw/wp-content/uploads/2026/03/%E8%B2%A1%E5%8B%99%E5%A0%B1%E8%A1%A8%E5%90%88%E4%BD%B5.pdf#page=53
+  tw.6763#e41:
+    locator: 事實發生日
+    published_date: '2024-04-10'
+    publisher: 綠界科技股份有限公司（nStock轉載公告）
+    quote_check: not_found
+    title: 綠界科技取得銳齊科技廣告代銷營運部門公告
+    url: https://www.nstock.tw/news/article_m?id=155122
+  tw.6763#e42:
+    locator: 重大訊息第1至4點
+    published_date: '2024-11-05'
+    publisher: 綠界科技股份有限公司（第一銀行轉載重大訊息）
+    quote_check: found
+    title: 綠界科技向母公司歐買尬取得台北市南港區使用權資產
+    url: https://wealth.firstbank.com.tw/investment-tips/trend-insight/news/news-detail?id=%7B8876914F-DC4B-46C4-92B7-94D9B93B4139%7D
+  tw.6763#e43:
+    locator: 重大訊息第1至4點
+    published_date: '2024-12-04'
+    publisher: 綠界科技股份有限公司（MoneyDJ轉載重大訊息）
+    quote_check: found
+    title: 綠界大數據應用科技取得台北市南港區使用權資產
+    url: https://www.moneydj.com/KMDJ/news/newsviewer.aspx?a=07617762-f82a-4d90-975c-a4ae638c1f76
+  tw.6763#e44:
+    locator: 重大訊息第1至4點
+    published_date: '2024-12-24'
+    publisher: 綠界科技股份有限公司（MoneyDJ轉載重大訊息）
+    quote_check: found
+    title: 綠界大數據應用科技取得台北市南港區成功路一段使用權資產
+    url: https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=b01dbcc0-bfbf-4aba-9586-186fd7232c15
+  tw.6763#e45:
+    locator: 重大訊息第1至4點
+    published_date: '2024-12-25'
+    publisher: 歐付寶電子支付股份有限公司（MoneyDJ轉載重大訊息）
+    quote_check: found
+    title: 歐付寶董事會通過向綠界科技取得臺北市南港區使用權資產（補充）
+    url: https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=cd82b32d-91f8-4c51-b90c-3e1ddb808689
+  tw.6763#e46:
+    locator: 重大訊息第1至4點
+    published_date: '2024-12-26'
+    publisher: 茂為歐買尬數位科技股份有限公司（MoneyDJ轉載重大訊息）
+    quote_check: found
+    title: 歐買尬向綠界科技取得台北市南港區成功路一段使用權資產（更正）
+    url: https://www.moneydj.com/KMDJ/news/newsviewer.aspx?a=a6848934-de38-4cc6-a02a-b18e8e61b8ab
+  tw.6763#e47:
+    locator: 交易相對人與簽約說明
+    published_date: '2022-02-22'
+    publisher: 綠界科技股份有限公司（玉山證券轉載重大訊息）
+    quote_check: found
+    title: 綠界科技向遠雄取得台北市南港區不動產
+    url: https://m.esunsec.com.tw/news/instant-detail.aspx?id=%7B30B5356D-36E5-426C-A2A3-6A52EAA23396%7D
+  tw.6763#e48:
+    locator: 第25頁，預付房地及裝潢款
+    published_date: '2025-11-13'
+    publisher: 綠界科技股份有限公司
+    quote_check: found
+    title: 綠界科技114年第三季合併財務報告
+    url: https://corp.ecpay.com.tw/wp-content/uploads/2025/11/114Q3-IFRS%E5%90%88%E4%BD%B5%E8%B2%A1%E5%8B%99%E5%A0%B1%E5%91%8A.pdf#page=25
+  tw.6763#e49:
+    locator: 114年7月9日董事會議案
+    published_date: null
+    publisher: 綠界科技股份有限公司
+    quote_check: found
+    title: 董事會
+    url: https://corp.ecpay.com.tw/%E8%91%A3%E4%BA%8B%E6%9C%83/
+  tw.6763#e50:
+    locator: 第33頁，投資關聯企業
+    published_date: '2026-03-05'
+    publisher: 綠界科技股份有限公司
+    quote_check: found
+    title: 綠界科技114年度合併財務報告
+    url: https://corp.ecpay.com.tw/wp-content/uploads/2026/03/%E8%B2%A1%E5%8B%99%E5%A0%B1%E8%A1%A8%E5%90%88%E4%BD%B5.pdf#page=33
+  tw.6763#e51:
+    locator: 重大訊息第1至5點及第13點
+    published_date: '2025-09-16'
+    publisher: 綠界科技股份有限公司（MoneyDJ轉載重大訊息）
+    quote_check: found
+    title: 綠界科技9月5日至16日處分精誠金融391張
+    url: https://www.moneydj.com/KMDJ/News/NewsViewer.aspx?a=8290daf9-819c-4c86-aee5-8c3364e41ae5

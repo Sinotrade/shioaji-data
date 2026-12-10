@@ -11,66 +11,225 @@ industry:
   l1: energy
   l1_name: 能源
   l1_name_en: Energy & Utilities
-  l2: energy.green
-  l2_name: 綠能
-  l2_name_en: Renewable Energy
-  l3: green.storage
-  l3_name: 儲能系統
-  l3_name_en: Energy Storage Systems
-primary_chain_position: midstream
-summary_short: 以儲能工程、綠電交易、太陽光電及水處理工程取得收入。
-summary_long: 雲豹能源以儲能工程、綠電交易與太陽光電系統開發等業務取得收入，並經營水處理工程與維運服務。2025年營收以儲能占39%最高，其次為售電32%，水處理9%、維運7%、太陽能5%，其他業務占8%。集團透過子公司台普威能源從事儲能系統整合，由天能綠電提供後續售電服務，涵蓋購電方案、電能轉供與再生能源憑證。另成立子公司雲豹超算，布局AI資料中心供電、營運管理及算力租賃服務。
+  l2: energy.traditional
+  l2_name: 傳統能源
+  l2_name_en: Conventional Energy & Utilities
+  l3: energy.power_gen
+  l3_name: 發電與售電
+  l3_name_en: Power Generation & Retail
+chain: chain.solar
+chain_stage:
+  agreement: both
+  also: []
+  reason: 售電占營收54%為最大業務，電力來源以太陽光電為主，並開發及持有光電案場。
+  stage: system
+  stage_name: 系統與電廠
+  tier: downstream
+primary_chain_position: downstream
+summary_short: 以企業綠電轉供為最大營收來源，另經營太陽光電、儲能工程及水處理。
+summary_long: 雲豹能源2026年前三季合併營收為新台幣51.87億元，售電占54%，是最大營收來源，工程業務占30%。子公司天能綠電向企業提供再生能源轉供及憑證服務，同期轉供量達4.94億度。子公司台普威能源提供電網級電池儲能系統整合、建置及維運，曾得標台電高雄路園變電所儲能工程。雲豹能源開發及持有太陽光電案場，2026年8月公告完成收購貝萊德旗下GIP在台灣的187MW光電案場群。水處理業務由子公司煒盛環科承作，實績包括濱江水資源再生中心統包工程。
 segments:
 - evidence_ids:
-  - e1
+  - e02
+  - e03
+  - e06
+  id: electricity
+  name: 再生能源售電與憑證
+  period: 2026年前三季
+  revenue_share_pct: 54
+- evidence_ids:
+  - e02
+  id: engineering
+  name: 工程業務合計
+  period: 2026年前三季
+  revenue_share_pct: 30
+- evidence_ids:
+  - e38
+  - e05
   id: storage
-  name: 儲能
-  period: '2025'
+  name: 儲能工程
+  period: 2025全年
   revenue_share_pct: 39
 - evidence_ids:
-  - e1
-  id: power_sales
-  name: 售電／電力交易
-  period: '2025'
-  revenue_share_pct: 32
-- evidence_ids:
-  - e1
-  id: water
-  name: 水處理
-  period: '2025'
-  revenue_share_pct: 9
-- evidence_ids:
-  - e1
-  id: maintenance
-  name: 維運
-  period: '2025'
-  revenue_share_pct: 7
-- evidence_ids:
-  - e1
+  - e38
+  - e04
   id: solar
-  name: 太陽能
-  period: '2025'
+  name: 光電與低碳能源工程
+  period: 2025全年
   revenue_share_pct: 5
 - evidence_ids:
-  - e1
-  id: other
-  name: 其他
-  period: '2025'
-  revenue_share_pct: 8
-main_theme: theme.data_center
+  - e38
+  - e07
+  id: water
+  name: 水處理工程
+  period: 2025全年
+  revenue_share_pct: 9
+- evidence_ids:
+  - e38
+  id: om
+  name: 維運
+  period: 2025全年
+  revenue_share_pct: 7
+- evidence_ids:
+  - e33
+  - e34
+  id: datacenter
+  name: 資料中心建置與算力服務
+  period: null
+  revenue_share_pct: null
+- evidence_ids:
+  - e32
+  id: circular
+  name: 廢棄物資源循環
+  period: null
+  revenue_share_pct: null
+main_theme: theme.power_grid
 themes:
+- also: []
+  stage: engineering
+  theme: theme.power_grid
+  tier: downstream
 - also: []
   stage: operation
   theme: theme.data_center
   tier: downstream
 relations:
-  subsidiaries:
-  - as_of: '2026-08-06'
+  customers:
+  - as_of: 2024-12
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 綠電售電子公司
+    detail: 太陽光電統包及營運維護
     details:
-    - 綠電售電子公司
+    - 太陽光電統包及營運維護
+    edge: e3f4b4b397d1e
+    evidence_level: primary
+    id: org.nprime-capital-solar
+    name: 恩富資本太陽能股份有限公司
+    ranking_basis: disclosed
+    share_basis: revenue
+    share_pct: 28
+    weight: 1
+  - as_of: 2024-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 台普威承接儲能工程與調頻標案
+    details:
+    - 台普威承接儲能工程與調頻標案
+    - 向雲豹能源集團購買太陽光電
+    edge: e3109284d365b
+    evidence_level: primary
+    id: org.taipower
+    name: 台灣電力公司
+    ranking_basis: disclosed
+    share_basis: revenue
+    share_pct: 1.79
+    weight: 1
+  - as_of: '2026-03-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 固態氧化物燃料電池示範工程
+    details:
+    - 固態氧化物燃料電池示範工程
+    edge: eebfbac4c3260
+    evidence_level: primary
+    id: org.cpc-taiwan
+    name: 台灣中油股份有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2025-12-05'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 向天能綠電採購再生能源
+    details:
+    - 向天能綠電採購再生能源
+    edge: e8b9e11a3a565
+    evidence_level: primary
+    id: tw.2412
+    name: 中華電
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2022-01-17'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 由天能綠電辦理綠電轉供
+    details:
+    - 由天能綠電辦理綠電轉供
+    edge: e7cd7e20e84bf
+    evidence_level: primary
+    id: tw.2884
+    name: 玉山金
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2025-03-24'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 天能綠電的綠電客戶
+    details:
+    - 天能綠電的綠電客戶
+    edge: e9cc8e0f2804c
+    evidence_level: primary
+    id: tw.3711
+    name: 日月光投控
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  partners:
+  - as_of: '2025-12-09'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 日本電網級儲能開發合作
+    details:
+    - 日本電網級儲能開發合作
+    edge: e6684d2ad275c
+    evidence_level: primary
+    id: jp.1436
+    name: Green Energy & Company Inc.
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2024-12-23'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 泰國綠能案場合資備忘錄
+    details:
+    - 泰國綠能案場合資備忘錄
+    edge: e22a6ea221011
+    evidence_level: primary
+    id: org.espro-noodoe
+    name: ESPRO NOODOE CO., LTD
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-08-10'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 光儲系統導入與長期維運
+    details:
+    - 光儲系統導入與長期維運
+    edge: e5f5b0b823d48
+    evidence_level: primary
+    id: us.FLNC
+    name: Fluence
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  subsidiaries:
+  - as_of: '2026-11-05'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 再生能源售電子公司
+    details:
+    - 再生能源售電子公司
     - 母公司
     edge: ef289c41c85f6
     evidence_level: primary
@@ -80,21 +239,63 @@ relations:
     share_basis: null
     share_pct: null
     weight: 2
-  - as_of: '2026-10-18'
+  - as_of: '2026-04-27'
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: AI資料中心子公司
+    detail: 廚餘及廢棄物循環子公司
     details:
-    - AI資料中心子公司
-    edge: ef6a7faa38dfe
+    - 廚餘及廢棄物循環子公司
+    edge: ec110b79845c4
     evidence_level: primary
-    id: org.leapcloud
-    name: 雲豹超算
+    id: org.howsmart
+    name: 好事循環科技股份有限公司
     ranking_basis: unranked
     share_basis: null
     share_pct: null
     weight: 1
   - as_of: '2026-05-20'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 資料中心與算力子公司
+    details:
+    - 資料中心與算力子公司
+    edge: e0338acd45489
+    evidence_level: primary
+    id: org.jv-supercomputing
+    name: 雲豹超算股份有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-05-12'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 能源投資子公司
+    details:
+    - 能源投資子公司
+    edge: e778e85126e42
+    evidence_level: primary
+    id: org.taifu-yihao-energy
+    name: 台福宜號能源股份有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2025-03-31'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 水處理子公司
+    details:
+    - 水處理子公司
+    edge: e59909ddb8962
+    evidence_level: primary
+    id: org.weisheng-envirotech
+    name: 煒盛環科股份有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-05-26'
     confidence: ai_cross_checked
     counterparty_shares: []
     detail: 儲能系統整合子公司
@@ -103,12 +304,293 @@ relations:
     edge: e98dc3b139ed7
     evidence_level: primary
     id: tw.7921
-    name: 台普威能源
+    name: 台普威能源股份有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  suppliers:
+  - as_of: 2024-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 向天能綠電供應再生電力
+    details:
+    - 向天能綠電供應再生電力
+    edge: eae931fc3a352
+    evidence_level: primary
+    id: org.nprime-capital-solar
+    name: 恩富資本太陽能股份有限公司
+    ranking_basis: disclosed
+    share_basis: purchases
+    share_pct: 65
+    weight: 1
+  - as_of: '2024-05-15'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 供應台普威儲能系統
+    details:
+    - 供應台普威儲能系統
+    edge: e4dc47b098c2c
+    evidence_level: primary
+    id: tw.7816
+    name: 來穎科技股份有限公司
     ranking_basis: unranked
     share_basis: null
     share_pct: null
     weight: 1
   transactions:
+  - amount: null
+    as_of: '2026-06-01'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 台普威簽署澳洲光儲合資合作協議
+    details:
+    - 台普威簽署澳洲光儲合資合作協議
+    edge: e393f69b0fbe3
+    event_date: '2026-06-01'
+    events:
+    - amount: null
+      detail: 台普威簽署澳洲光儲合資合作協議
+      event_date: '2026-06-01'
+    evidence_level: primary
+    id: org.energy-decarb
+    name: Energy Decarb
+    ranking_basis: unranked
+    role: party
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: null
+    as_of: '2026-08-03'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 收購187MW在台營運中光電案場
+    details:
+    - 收購187MW在台營運中光電案場
+    edge: e76d21fa0889d
+    event_date: '2026-05-13'
+    events:
+    - amount: null
+      detail: 收購187MW在台營運中光電案場
+      event_date: '2026-05-13'
+    evidence_level: primary
+    id: org.global-infrastructure-partners
+    name: Global Infrastructure Partners
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: 不高於新台幣685,000仟元
+    as_of: '2026-05-12'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 董事會通過間接取得兆洋100%股權
+    details:
+    - 董事會通過間接取得兆洋100%股權
+    edge: ec1aafaa7d9ce
+    event_date: '2026-05-12'
+    events:
+    - amount: 不高於新台幣685,000仟元
+      detail: 董事會通過間接取得兆洋100%股權
+      event_date: '2026-05-12'
+    evidence_level: primary
+    id: org.grp-ii-taiwan-uk
+    name: GRP II Taiwan UK Limited
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: null
+    as_of: '2024-07-31'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 取得嘉義義竹60MW漁電共生專案
+    details:
+    - 取得嘉義義竹60MW漁電共生專案
+    edge: eff7af3d1c66c
+    event_date: '2024-07-31'
+    events:
+    - amount: null
+      detail: 取得嘉義義竹60MW漁電共生專案
+      event_date: '2024-07-31'
+    evidence_level: primary
+    id: org.gssg-solar-taiwan-1
+    name: GSSG Solar Taiwan 1, LLC
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: 新台幣9,275千元
+    as_of: '2025-08-06'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 取得綠青能源100%股權
+    details:
+    - 取得綠青能源100%股權
+    edge: ea6aa7645f4ec
+    event_date: null
+    events:
+    - amount: 新台幣9,275千元
+      detail: 取得綠青能源100%股權
+      event_date: null
+    evidence_level: primary
+    id: org.luqing-energy
+    name: 綠青能源股份有限公司
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: 新台幣151,023千元
+    as_of: '2025-09-03'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 取得綠順科技100%股權
+    details:
+    - 取得綠順科技100%股權
+    edge: e6ec856d2ebbf
+    event_date: null
+    events:
+    - amount: 新台幣151,023千元
+      detail: 取得綠順科技100%股權
+      event_date: null
+    evidence_level: primary
+    id: org.lushun-technology
+    name: 綠順科技股份有限公司
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: 原案上限新台幣86.5億元
+    as_of: '2025-05-14'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 海能國際股權及債權收購計畫中止
+    details:
+    - 海能國際股權及債權收購計畫中止
+    edge: eb9cce92527e8
+    event_date: '2024-12-16'
+    events:
+    - amount: 原案上限新台幣86.5億元
+      detail: 海能國際股權及債權收購計畫中止
+      event_date: '2024-12-16'
+    evidence_level: primary
+    id: org.macquarie-corporate-holdings
+    name: MACQUARIE CORPORATE HOLDINGS PTY LIMITED
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: 新台幣32,813千元
+    as_of: '2024-11-06'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 台普威取得日本Reens控制權
+    details:
+    - 台普威取得日本Reens控制權
+    edge: e8c1eaab5f66f
+    event_date: null
+    events:
+    - amount: 新台幣32,813千元
+      detail: 台普威取得日本Reens控制權
+      event_date: null
+    evidence_level: primary
+    id: org.reens-japan
+    name: Reens Corporation
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: null
+    as_of: '2024-06-17'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 在菲律賓合資成立SolarX
+    details:
+    - 在菲律賓合資成立SolarX
+    edge: ee88822e0bcdc
+    event_date: '2024-06-17'
+    events:
+    - amount: null
+      detail: 在菲律賓合資成立SolarX
+      event_date: '2024-06-17'
+    evidence_level: primary
+    id: org.solarnrg-philippines
+    name: SolarNRG
+    ranking_basis: unranked
+    role: party
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: 上限新台幣950,000仟元
+    as_of: '2026-03-12'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 擬共同取得雲林北港投資性不動產
+    details:
+    - 擬共同取得雲林北港投資性不動產
+    edge: eedb910274070
+    event_date: '2026-03-12'
+    events:
+    - amount: 上限新台幣950,000仟元
+      detail: 擬共同取得雲林北港投資性不動產
+      event_date: '2026-03-12'
+    evidence_level: primary
+    id: org.taiwan-asset-management
+    name: 台灣金聯資產管理股份有限公司
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: null
+    as_of: '2026-05-07'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 天能綠電收購台灣碳資產電業100%股權
+    details:
+    - 天能綠電收購台灣碳資產電業100%股權
+    edge: eba4650bc190b
+    event_date: '2026-05-07'
+    events:
+    - amount: null
+      detail: 天能綠電收購台灣碳資產電業100%股權
+      event_date: '2026-05-07'
+    evidence_level: primary
+    id: org.taiwan-carbon-asset
+    name: 台灣碳資產股份有限公司
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: 新台幣310,603,875元
+    as_of: '2026-08-11'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 取得南港辦公室及車位使用權資產
+    details:
+    - 取得南港辦公室及車位使用權資產
+    edge: e27ceb197dc11
+    event_date: '2026-08-11'
+    events:
+    - amount: 新台幣310,603,875元
+      detail: 取得南港辦公室及車位使用權資產
+      event_date: '2026-08-11'
+    evidence_level: primary
+    id: org.taiwan-life
+    name: 台灣人壽保險股份有限公司
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
   - amount: 不超過6億元
     as_of: '2026-08-12'
     confidence: ai_cross_checked
@@ -130,67 +612,322 @@ relations:
     share_basis: null
     share_pct: null
     weight: 1
+unresolved_mentions:
+- 天能綠電所稱的印刷電路板產業客戶，該則公告未具名。
+- 114年度年報重要契約表所列天能綠電再生能源電能購售契約對象「A」。
 website: http://www.jv-holding.com/
 tax_id: '42852207'
 incorporated: '2016-02-15'
 listed: '2023-03-14'
-as_of: '2026-10-18'
+as_of: '2026-11-27'
 confidence: ai_cross_checked
 has_research: true
 evidence:
-  tw.6869#e1:
-    locator: 第25頁「雲豹能源概覽」營收組成圖；2025全年：儲能39%、太陽能5%、水處理9%、電力交易32%、維運7%、其他8%
-    published_date: '2026-05-20'
-    publisher: 雲豹能源科技股份有限公司
+  tw.6869#e02:
+    locator: 前三季營運與營收結構
+    published_date: '2026-11-19'
+    publisher: 雲豹能源
     quote_check: found
-    title: 2026年5月20日法人說明會簡報
-    url: https://www.jv-holding.com/upload/044ca8be-6742-4fe0-98b7-c1bdc220a0c7.pdf
-  tw.6869#e2:
-    locator: 儲能業務介紹
+    title: 雲豹能源搶攻AI基建商機 綠電、儲能、AIDC三箭齊發
+    url: https://www.jv-holding.com/newsDetail.aspx?docData_id=618&news_type=1
+  tw.6869#e03:
+    locator: 營運概況，產品發展趨勢，第54頁
     published_date: null
-    publisher: 雲豹能源科技股份有限公司
+    publisher: 天能綠電股份有限公司
     quote_check: found
-    title: 服務內容－儲能
-    url: https://www.jv-holding.com/service_c.aspx
-  tw.6869#e3:
-    locator: 太陽光電業務介紹
+    title: 天能綠電公開說明書
+    url: https://greenet.com.tw/upload/e411666e-2b10-4ed9-a483-a194def9084f.pdf
+  tw.6869#e04:
+    locator: 太陽光電業務與案件實績
     published_date: null
-    publisher: 雲豹能源科技股份有限公司
+    publisher: 雲豹能源
     quote_check: found
-    title: 服務內容－太陽光電
+    title: 服務內容｜太陽光電
     url: https://www.jv-holding.com/service_a.aspx
-  tw.6869#e4:
-    locator: 水處理業務介紹
+  tw.6869#e05:
+    locator: 關於台普威
+    published_date: null
+    publisher: 台普威能源
+    quote_check: found
+    title: 台普威能源｜儲能系統
+    url: https://www.rechargepower.com.tw/
+  tw.6869#e05b:
+    locator: 首段
+    published_date: '2025-12-05'
+    publisher: 天能綠電
+    quote_check: found
+    title: 電信與售電兩大龍頭聯手 中華電信與天能綠電啟動46億度長約
+    url: https://global.greenet.com.tw/newsDetail.aspx?news_id=69&news_type=3
+  tw.6869#e06:
+    locator: 首段及前三季綠電轉供量
+    published_date: '2026-11-05'
+    publisher: 雲豹能源
+    quote_check: found
+    title: 天能綠電前三季營收續創高　搶攻AI時代綠電零售商機
+    url: https://www.jv-holding.com/newsDetail.aspx?docData_id=615&news_type=5
+  tw.6869#e07:
+    locator: 濱江案動土照片說明
+    published_date: '2025-03-31'
+    publisher: 雲豹能源
+    quote_check: found
+    title: 全台最大三級污水處理廠濱江案開工 雲豹能源攜煒盛引領永續新局
+    url: https://www.jv-holding.com/newsDetail.aspx?docData_id=468
+  tw.6869#e08:
+    locator: 首段
+    published_date: '2026-05-26'
+    publisher: 雲豹能源
+    quote_check: found
+    title: 台普威5/27登錄興櫃 挾技術優勢佈局國際 劍指AI算力基礎建設
+    url: https://www.jv-holding.com/newsDetail.aspx?docData_id=573
+  tw.6869#e09:
+    locator: 首段
+    published_date: '2025-12-05'
+    publisher: 中華電信
+    quote_check: found
+    title: 中華電信減碳淨零再邁大步　多元綠電佈局加速邁向2045年淨零目標
+    url: https://www.cht.com.tw/zh-tw/home/cht/messages/2025/1204-1530
+  tw.6869#e10:
+    locator: 重大訊息，主要內容
+    published_date: '2024-05-20'
+    publisher: 公開資訊觀測站，MoneyDJ轉載
+    quote_check: found
+    title: 雲豹能源代天能綠電公告與日月光投控簽署綠電購售合作意向書
+    url: https://www.moneydj.com/KMDJ/news/newsviewer.aspx?a=86887a73-82bd-41e1-8f6b-0c42a1cc953a
+  tw.6869#e11:
+    locator: 第二段，天能綠電具名售電對象
+    published_date: '2025-03-24'
+    publisher: 雲豹能源
+    quote_check: found
+    title: 光電售電龍頭展實力！ 雲豹能源94%售電收入來自民間企業
+    url: https://www.jv-holding.com/newsDetail.aspx?docData_id=465
+  tw.6869#e12:
+    locator: 玉山金控購售電合作段落
+    published_date: '2022-01-17'
+    publisher: 天能綠電
+    quote_check: found
+    title: 雲豹能源子公司天能綠電 助玉山金完成綠電供電
+    url: https://global.greenet.com.tw/newsDetail.aspx?news_id=16
+  tw.6869#e13:
+    locator: 得標與系統安裝段落
+    published_date: '2022-09-08'
+    publisher: 雲豹能源
+    quote_check: found
+    title: 營收衝新高! 雲豹能源子公司台普威建置台電最大儲能案
+    url: https://www.jv-holding.com/newsDetail.aspx?docData_id=202
+  tw.6869#e13b:
+    locator: 第32頁，路園變電所儲能系統
+    published_date: null
+    publisher: 台灣電力公司
+    quote_check: found
+    title: 台電月刊2023年3月號
+    url: https://service.taipower.com.tw/tpcjournal/TPMM/2023/723/files/basic-html/page32.html
+  tw.6869#e14:
+    locator: 首段，售予台電之金額與比率
+    published_date: '2025-03-24'
+    publisher: 雲豹能源
+    quote_check: found
+    title: 光電售電龍頭展實力！ 雲豹能源94%售電收入來自民間企業
+    url: https://www.jv-holding.com/newsDetail.aspx?docData_id=465
+  tw.6869#e15:
+    locator: 案場業務分工
+    published_date: '2024-05-15'
+    publisher: 雲豹能源
+    quote_check: found
+    title: 雲豹能源旗下台普威聯手錸寶建置60MW儲能案場
+    url: https://www.jv-holding.com/newsDetail.aspx?docData_id=398
+  tw.6869#e16:
+    locator: 彰化光儲專案工程及維運段落
+    published_date: '2026-08-10'
+    publisher: 雲豹能源
+    quote_check: found
+    title: 全台最大光儲案攜手和暄綠能、Fluence 台普威EPC工程拚明年Q2商轉
+    url: https://www.jv-holding.com/newsDetail.aspx?docData_id=584
+  tw.6869#e17:
+    locator: 首段，示範案標的與得標金額
+    published_date: '2026-03-30'
+    publisher: 雲豹能源
+    quote_check: found
+    title: 雲豹能源得標中油SOFC示範案 跨足AI時代電力市場布局
+    url: https://www.jv-holding.com/newsDetail.aspx?docData_id=553
+  tw.6869#e18:
+    locator: 首段，收購協議
+    published_date: '2026-05-13'
+    publisher: 雲豹能源
+    quote_check: found
+    title: 雲豹能源向貝萊德收購在台187MW光電案場 擴大綠能領先佈局
+    url: https://www.jv-holding.com/newsDetail.aspx?docData_id=567&news_type=2
+  tw.6869#e19:
+    locator: 首段，交割公告
+    published_date: '2026-08-03'
+    publisher: 雲豹能源
+    quote_check: found
+    title: 雲豹能源拿下國內今年最大光電交易 187MW案場助攻發電量翻倍
+    url: https://www.jv-holding.com/newsDetail.aspx?docData_id=580&news_type=3
+  tw.6869#e20:
+    locator: 重大訊息第1至5項，標的與價款
+    published_date: '2026-03-12'
+    publisher: 公開資訊觀測站，第一銀行轉載
+    quote_check: found
+    title: 雲豹能源公告本公司擬與他公司共同取得不動產
+    url: https://wealth.firstbank.com.tw/investment-tips/trend-insight/news/news-detail?id=%7B0528CEE4-CBC9-48F9-A848-C4892C78359B%7D
+  tw.6869#e20b:
+    locator: 重大訊息第6項，交易相對人
+    published_date: '2026-03-12'
+    publisher: 公開資訊觀測站，第一銀行轉載
+    quote_check: found
+    title: 雲豹能源公告本公司擬與他公司共同取得不動產
+    url: https://wealth.firstbank.com.tw/investment-tips/trend-insight/news/news-detail?id=%7B0528CEE4-CBC9-48F9-A848-C4892C78359B%7D
+  tw.6869#e21:
+    locator: 重大訊息第1、5、6及10項
+    published_date: '2026-08-12'
+    publisher: 公開資訊觀測站，第一銀行轉載
+    quote_check: found
+    title: 雲豹能源董事會通過取得台北市南港區經貿二路使用權資產
+    url: https://wealth.firstbank.com.tw/investment-tips/trend-insight/news/news-detail?id=%7B1ACA955C-4C0F-404C-A951-745B6F956330%7D
+  tw.6869#e22:
+    locator: 重大訊息第5、6及30項
+    published_date: '2026-05-13'
+    publisher: 公開資訊觀測站，MoneyDJ轉載
+    quote_check: found
+    title: 雲豹能源董事會決議間接取得兆洋100%股權，不超過6.85億元
+    url: https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=ccab7edd-a06b-454c-82b7-c5271bb66ae4&c=MB00
+  tw.6869#e23:
+    locator: 首段，董事會決議
+    published_date: '2024-12-16'
+    publisher: 中央通訊社
+    quote_check: found
+    title: 雲豹能源決議以86.5億元為限 取得海能國際26%股權
+    url: https://www.cna.com.tw/news/afe/202412160327.aspx
+  tw.6869#e24:
+    locator: 重大訊息第2至3項，原案及中止原因
+    published_date: '2025-05-14'
+    publisher: 公開資訊觀測站，第一銀行轉載
+    quote_check: found
+    title: 雲豹能源中止透過新設子公司台福宜號能源取得海能國際投資之股權及債權案
+    url: https://wealth.firstbank.com.tw/investment-tips/trend-insight/news/news-detail?id=%7BC62D5FC6-1F51-45CC-9E87-AA45F85A5423%7D
+  tw.6869#e25:
+    locator: 合資架構與營運範圍段落
+    published_date: '2024-06-17'
+    publisher: 雲豹能源
+    quote_check: found
+    title: 插旗菲律賓！ 雲豹能源攜手菲律賓SolarNRG成立太陽能IPP公司
+    url: https://www.jv-holding.com/newsDetail.aspx?docData_id=407
+  tw.6869#e26:
+    locator: 交易對象段落
+    published_date: '2024-07-31'
+    publisher: 雲豹能源
+    quote_check: found
+    title: 漁電實績受肯定！雲豹能源聯手外商打造60MW嘉義漁電共生場域
+    url: https://www.jv-holding.com/newsDetail.aspx?docData_id=414
+  tw.6869#e27:
+    locator: 首段，簽約與合資安排
+    published_date: '2026-06-01'
+    publisher: 雲豹能源
+    quote_check: found
+    title: 台普威結盟澳洲能源重量級團隊Energy Decarb 搶攻光儲兆元商機
+    url: https://www.jv-holding.com/newsDetail.aspx?docData_id=575&news_type=3
+  tw.6869#e28:
+    locator: 首段，交易對象與股權比例
+    published_date: '2026-05-07'
+    publisher: 雲豹能源
+    quote_check: found
+    title: 天能綠電完成售電業股權交易 聯手台灣碳資產擴大綠電版圖
+    url: https://www.jv-holding.com/newsDetail.aspx?docData_id=564
+  tw.6869#e29:
+    locator: Business combinations，Reens Corporation，第50頁
     published_date: null
     publisher: 雲豹能源科技股份有限公司
     quote_check: found
-    title: 服務內容－水處理
-    url: https://www.jv-holding.com/service_d.aspx
-  tw.6869#e5:
-    locator: 如何購買再生能源及憑證：步驟2、步驟3與註記
+    title: J&V Energy Technology Consolidated Financial Statements, March 2025 and 2024
+    url: https://global.jv-holding.com/upload/bd1bbc6e-4da0-4c90-aaa7-2aafa77fc0ff.pdf
+  tw.6869#e30:
+    locator: 日本營運布局段落
+    published_date: '2025-12-09'
+    publisher: 雲豹能源
+    quote_check: found
+    title: 台普威結盟日本GREEN ENERGY 目標2027前共推20座儲能案場
+    url: https://www.jv-holding.com/newsDetail.aspx?docData_id=532
+  tw.6869#e30b:
+    locator: 首段及合作分工段落
+    published_date: '2025-12-09'
+    publisher: 雲豹能源
+    quote_check: found
+    title: 台普威結盟日本GREEN ENERGY 目標2027前共推20座儲能案場
+    url: https://www.jv-holding.com/newsDetail.aspx?docData_id=532
+  tw.6869#e32:
+    locator: 首段，投資及事業範圍
+    published_date: '2026-04-27'
+    publisher: 雲豹能源
+    quote_check: found
+    title: 全球首座！雲豹能源搶攻廚餘循環商機 好事循環打造Fitwel低碳廠
+    url: https://www.jv-holding.com/newsDetail.aspx?docData_id=562
+  tw.6869#e32b:
+    locator: 合併報告編製基礎，列入合併財報之子公司
     published_date: null
     publisher: 雲豹能源科技股份有限公司
     quote_check: found
-    title: 服務內容－售電平台
-    url: https://www.jv-holding.com/service_e.aspx
-  tw.6869#e6:
-    locator: 資料中心業務介紹
-    published_date: null
-    publisher: 雲豹能源科技股份有限公司
-    quote_check: found
-    title: 服務內容－資料中心
-    url: https://www.jv-holding.com/DataCenter.aspx
-  tw.6869#e7:
-    locator: 新聞稿首段
-    published_date: '2026-03-23'
-    publisher: 雲豹能源科技股份有限公司
-    quote_check: found
-    title: 雲豹能源首開集團法說會 主攻分散式創能與永續循環布局
-    url: https://www.jv-holding.com/newsDetail.aspx?docData_id=550&news_type=1
-  tw.6869#e8:
-    locator: 第15頁「策略重心」子公司項目
+    title: 114年度合併財務報告暨會計師查核報告
+    url: https://www.jv-holding.com/upload/a752eb48-6559-456b-9f47-47c3365c32e4.pdf
+  tw.6869#e33:
+    locator: 首段，成立子公司與服務範疇
     published_date: '2026-05-20'
+    publisher: 雲豹能源
+    quote_check: found
+    title: 雲豹能源進軍AIDC成立「雲豹超算」 瞄準AI供電、算力新藍海
+    url: https://www.jv-holding.com/newsDetail.aspx?docData_id=569&news_type=5
+  tw.6869#e34:
+    locator: 資料中心業務段落
+    published_date: '2026-10-14'
+    publisher: 鉅亨網
+    quote_check: found
+    title: 〈智慧能源週〉雲豹能源看好今年營運優於去年 AIDC已開始貢獻營收
+    url: https://anuenews.cnyes.com/news/id/6630363
+  tw.6869#e37:
+    locator: 附註六（七），取得子公司綠青能源
+    published_date: null
     publisher: 雲豹能源科技股份有限公司
     quote_check: found
-    title: 2026年5月20日法人說明會簡報
-    url: https://www.jv-holding.com/upload/044ca8be-6742-4fe0-98b7-c1bdc220a0c7.pdf
+    title: 114年度合併財務報告暨會計師查核報告
+    url: https://www.jv-holding.com/upload/a752eb48-6559-456b-9f47-47c3365c32e4.pdf
+  tw.6869#e38:
+    locator: 2025年營收結構段落
+    published_date: '2026-02-25'
+    publisher: MoneyDJ理財網
+    quote_check: found
+    title: 雲豹能源營收結構與海外布局報導
+    url: https://5850web.moneydj.com/z/zf/zufzVIP_C9DAB7E6-A989-450A-9035-FF496CA175B2_E_.djhtm
+  tw.6869#e39:
+    locator: 附註六（七），取得子公司綠順科技
+    published_date: null
+    publisher: 雲豹能源科技股份有限公司
+    quote_check: found
+    title: 114年度合併財務報告暨會計師查核報告
+    url: https://www.jv-holding.com/upload/a752eb48-6559-456b-9f47-47c3365c32e4.pdf
+  tw.6869#e40:
+    locator: 附註七（二）第1、2項及附表五，恩富關係人交易
+    published_date: null
+    publisher: 雲豹能源科技股份有限公司
+    quote_check: found
+    title: 113年度合併財務報告暨會計師查核報告
+    url: https://www.jv-holding.com/upload/570007b8-460f-4f9a-83c3-592550a88828.pdf
+  tw.6869#e41:
+    locator: 重要契約，第96至97頁，恩富光電與維運合約
+    published_date: '2026-05-18'
+    publisher: 雲豹能源科技股份有限公司
+    quote_check: found
+    title: 114年度股東會年報
+    url: https://www.jv-holding.com/upload/947235c5-ff4e-4bb6-bab0-b3fcb52432fe.pdf
+  tw.6869#e42:
+    locator: 重要契約，第97頁，天能綠電與恩富的再生能源電能購售契約
+    published_date: '2026-05-18'
+    publisher: 雲豹能源科技股份有限公司
+    quote_check: found
+    title: 114年度股東會年報
+    url: https://www.jv-holding.com/upload/947235c5-ff4e-4bb6-bab0-b3fcb52432fe.pdf
+  tw.6869#e43:
+    locator: 首段，合作備忘錄與營運範圍
+    published_date: '2024-12-23'
+    publisher: 雲豹能源
+    quote_check: found
+    title: 強強聯手！雲豹能源攜手ESPRO 搶進泰國綠能商機
+    url: https://www.jv-holding.com/newsDetail.aspx?docData_id=451

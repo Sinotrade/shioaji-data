@@ -29,34 +29,34 @@ chain_stage:
   stage_name: 面板與模組
   tier: midstream
 primary_chain_position: midstream
-summary_short: 以觸控式液晶顯示模組為主，提供工控、船舶、車用及醫療顯示方案。
-summary_long: 眾福科以觸控式液晶顯示器模組、液晶顯示器模組及醫療與工業用顯示器為主要營收來源。2025年觸控模組占營收64.19%，醫療與工業用顯示器占17.81%，液晶模組占8.12%，其他業務占9.88%。公司提供船舶、車用、工控與醫療顯示方案，並具備自有光學貼合產線，另有電動車充電樁顯示器與車規級觸控方案。佳世達為其母公司；鈺緯為具實質控制的子公司，另透過模里西斯子公司持有蘇州製造子公司。
+summary_short: 設計、製造及銷售客製化液晶顯示模組，以觸控模組為主要收入來源。
+summary_long: 眾福科設計、製造及銷售客製化液晶顯示模組，產品用於船舶、工控、特殊車輛與專業醫療。2025年合併營收中，觸控式液晶顯示器模組占64.19%，液晶顯示器模組占8.12%，醫療及工業用顯示器占17.81%。公司以光學貼合與觸控整合開發耐候顯示方案，並推出電動車充電樁人機介面及航海用顯示方案。佳世達是母公司，眾福科亦揭露對其銷貨。蘇州子公司承接模組加工，合併子公司鈺緯科技則推出Mini LED手術顯示器。
 segments:
 - evidence_ids:
-  - e1
-  - e2
-  id: seg_touch
+  - e01
+  - e02
+  id: touch_lcd
   name: 觸控式液晶顯示器模組
   period: '2025'
   revenue_share_pct: 64.19
 - evidence_ids:
-  - e1
-  - e2
-  id: seg_lcd
+  - e01
+  - e03
+  id: lcd
   name: 液晶顯示器模組
   period: '2025'
   revenue_share_pct: 8.12
 - evidence_ids:
-  - e1
-  - e2
-  id: seg_medical_industrial
+  - e01
+  - e04
+  id: medical_industrial
   name: 醫療及工業用顯示器
   period: '2025'
   revenue_share_pct: 17.81
 - evidence_ids:
-  - e1
-  - e2
-  id: seg_other
+  - e01
+  - e05
+  id: other
   name: 其他
   period: '2025'
   revenue_share_pct: 9.88
@@ -66,9 +66,46 @@ themes:
   stage: parts
   theme: theme.ev
   tier: midstream
+- also: []
+  stage: modules
+  theme: theme.drone
+  tier: midstream
+- also: []
+  stage: display
+  theme: theme.mini_led
+  tier: downstream
 relations:
+  customers:
+  - as_of: '2022-12-31'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 歷史關係人銷貨
+    details:
+    - 歷史關係人銷貨
+    edge: e1740344d9fb1
+    evidence_level: primary
+    id: org.qisda-suzhou
+    name: 蘇州佳世達電通有限公司
+    ranking_basis: disclosed
+    share_basis: revenue
+    share_pct: 5.63
+    weight: 1
+  - as_of: '2026-06-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 關係人銷貨
+    details:
+    - 關係人銷貨
+    edge: e948fe20b376d
+    evidence_level: primary
+    id: tw.2352
+    name: 佳世達
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
   parents:
-  - as_of: '2026-03-31'
+  - as_of: '2026-06-30'
     confidence: ai_cross_checked
     counterparty_shares: []
     detail: 母公司
@@ -82,13 +119,28 @@ relations:
     share_basis: null
     share_pct: null
     weight: 1
-  subsidiaries:
-  - as_of: '2026-03-31'
+  partners:
+  - as_of: '2025-12-31'
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 具實質控制的直接子公司
+    detail: 美國奧蘭多代理銷售
     details:
-    - 具實質控制的直接子公司
+    - 美國奧蘭多代理銷售
+    edge: e7e875eabd2bf
+    evidence_level: primary
+    id: org.dmc-components-international
+    name: DMC Components International, LLC
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  subsidiaries:
+  - as_of: '2025-12-31'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 醫療器材與專業顯示器
+    details:
+    - 醫療器材與專業顯示器
     - 直接母公司
     edge: ec05629913ecf
     evidence_level: primary
@@ -98,12 +150,12 @@ relations:
     share_basis: null
     share_pct: null
     weight: 2
-  - as_of: '2026-03-31'
+  - as_of: '2025-12-31'
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 模里西斯投資子公司
+    detail: 全資投資子公司
     details:
-    - 模里西斯投資子公司
+    - 全資投資子公司
     edge: e310be71dd1ae
     evidence_level: primary
     id: org.data-image-mauritius
@@ -112,12 +164,12 @@ relations:
     share_basis: null
     share_pct: null
     weight: 1
-  - as_of: '2026-03-31'
+  - as_of: '2025-12-31'
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 透過模里西斯公司持有的間接製造子公司
+    detail: 間接全資製造子公司
     details:
-    - 透過模里西斯公司持有的間接製造子公司
+    - 間接全資製造子公司
     edge: e9e8a06f19410
     evidence_level: primary
     id: org.data-image-suzhou
@@ -126,74 +178,332 @@ relations:
     share_basis: null
     share_pct: null
     weight: 1
+  suppliers:
+  - as_of: '2022-12-31'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 歷史原料供應
+    details:
+    - 歷史原料供應
+    edge: e45d08bb75191
+    evidence_level: primary
+    id: tw.2409
+    name: 友達
+    ranking_basis: disclosed
+    share_basis: purchases
+    share_pct: 7.26
+    weight: 1
+  - as_of: '2025-12-31'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 關係人進貨
+    details:
+    - 關係人進貨
+    edge: e147980c494a6
+    evidence_level: primary
+    id: org.auo-display-plus
+    name: 達擎股份有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-06-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 液晶顯示模組委外加工
+    details:
+    - 液晶顯示模組委外加工
+    edge: eff9138c2c73d
+    evidence_level: primary
+    id: org.data-image-suzhou
+    name: 眾福科技（蘇州）有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-06-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 關係人進貨及委外加工
+    details:
+    - 關係人進貨及委外加工
+    edge: e768484955e9d
+    evidence_level: primary
+    id: tw.2352
+    name: 佳世達
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  transactions:
+  - amount: 新臺幣1,209.4萬元
+    as_of: 2025-05
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 桃園辦公室及廠房租約續約
+    details:
+    - 桃園辦公室及廠房租約續約
+    edge: e0c07c6cefa67
+    event_date: null
+    events:
+    - amount: 新臺幣1,209.4萬元
+      detail: 桃園辦公室及廠房租約續約
+      event_date: null
+    evidence_level: primary
+    id: tw.2352
+    name: 佳世達
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: null
+    as_of: '2024-12-31'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 母公司增持眾福科股票
+    details:
+    - 母公司增持眾福科股票
+    edge: eb5e692f23002
+    event_date: null
+    events:
+    - amount: null
+      detail: 母公司增持眾福科股票
+      event_date: null
+    evidence_level: primary
+    id: tw.2352
+    name: 佳世達
+    ranking_basis: unranked
+    role: seller
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: 新臺幣1,306萬元
+    as_of: '2024-06-14'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 增持合併子公司股權
+    details:
+    - 增持合併子公司股權
+    edge: eaebdcbd17adb
+    event_date: '2024-06-14'
+    events:
+    - amount: 新臺幣1,306萬元
+      detail: 增持合併子公司股權
+      event_date: '2024-06-14'
+    evidence_level: primary
+    id: tw.4153
+    name: 鈺緯
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+unresolved_mentions:
+- 2025年合併財報以A公司、B公司代稱的主要客戶
+- 2025年個體財報應付帳款明細以甲至己公司代稱的供應商
+- 充電樁及車載顯示方案的未具名客戶
 website: https://www.dataimagecorp.com/tw
 tax_id: '16274722'
 incorporated: '1997-11-22'
 listed: '2024-03-26'
-as_of: '2026-10-23'
+as_of: '2026-12-03'
 confidence: ai_cross_checked
 has_research: true
 evidence:
-  tw.3168#e1:
-    locator: 第80頁，Business proportion，2025年營業收入及比例表
-    published_date: '2026-03-22'
-    publisher: 眾福科技股份有限公司；FinancialFilings轉載
-    quote_check: unreachable
-    title: Data Image Corporation 2025 Annual Report（公司英文年報公開轉載）
-    url: https://financialfilings.com/filings/data-image-3168/annual-report/2026/39934016/
-  tw.3168#e2:
-    locator: 第46頁，附註二四「收入」，114年度及113年度比較表；單位為新台幣仟元
+  tw.3168#e01:
+    locator: 第46頁，附註二四，客戶合約收入之細分
     published_date: '2026-03-02'
     publisher: 眾福科技股份有限公司
     quote_check: found
-    title: 眾福科技股份有限公司及子公司114及113年度合併財務報告
-    url: https://www.dataimagecorp.com/uploads/images/Investor_Relations/Financials/Consolidated_Financial_Statements/2025_Q4_Consolidated_Financial_Statements_TC.pdf
-  tw.3168#e3:
-    locator: Embedded World 2025展覽項目，展期2025年3月11日至13日
+    title: 眾福科技114及113年度合併財務報告
+    url: https://www.dataimagecorp.com/uploads/images/Investor_Relations/Financials/Consolidated_Financial_Statements/2025_Q4_Consolidated_Financial_Statements_TC.pdf#page=46
+  tw.3168#e02:
+    locator: 關於我們，市場概況，產品近3年銷售情形與市場概況，觸控式液晶顯示器模組列
+    published_date: '2026-08-25'
+    publisher: 眾福科技股份有限公司
+    quote_check: unreachable
+    title: 眾福科技2025年度永續報告書
+    url: https://financialfilings.com/filings/data-image-3168/environmental-social-information/2026/73428858/
+  tw.3168#e03:
+    locator: 關於我們，市場概況，產品近3年銷售情形與市場概況，液晶顯示器模組列
+    published_date: '2026-08-25'
+    publisher: 眾福科技股份有限公司
+    quote_check: unreachable
+    title: 眾福科技2025年度永續報告書
+    url: https://financialfilings.com/filings/data-image-3168/environmental-social-information/2026/73428858/
+  tw.3168#e04:
+    locator: 關於我們，市場概況，產品近3年銷售情形與市場概況，醫療及工業用顯示器列
+    published_date: '2026-08-25'
+    publisher: 眾福科技股份有限公司
+    quote_check: unreachable
+    title: 眾福科技2025年度永續報告書
+    url: https://financialfilings.com/filings/data-image-3168/environmental-social-information/2026/73428858/
+  tw.3168#e05:
+    locator: 關於我們，市場概況，產品近3年銷售情形與市場概況，其他列及表下注
+    published_date: '2026-08-25'
+    publisher: 眾福科技股份有限公司
+    quote_check: unreachable
+    title: 眾福科技2025年度永續報告書
+    url: https://financialfilings.com/filings/data-image-3168/environmental-social-information/2026/73428858/
+  tw.3168#e06:
+    locator: 第13頁，附註一，公司沿革
     published_date: null
     publisher: 眾福科技股份有限公司
     quote_check: found
-    title: 眾福科技展覽資訊：Embedded World 2025
-    url: https://www.dataimagecorp.com/tw/news/category/%E5%B1%95%E8%A6%BD
-  tw.3168#e4:
-    locator: 光學貼合設備
+    title: 眾福科技114及113年度個體財務報告
+    url: https://www.dataimagecorp.com/uploads/images/Investor_Relations/Financials/Parent_Company_Only_Financial_Statement/2025_Q4_Parent_Company_Only_Financial_Statements_TC.pdf#page=13
+  tw.3168#e07:
+    locator: 公司與產品介紹
+    published_date: null
+    publisher: 臺灣證券交易所
+    quote_check: found
+    title: 新上市公司：眾福科(3168)
+    url: https://wwwc.twse.com.tw/market_insights/zh/detail/ff8080818d397607018e558e3a990387
+  tw.3168#e08:
+    locator: 第15頁產品發展方向及第17頁工業控制
+    published_date: '2025-11-25'
+    publisher: 眾福科技股份有限公司
+    quote_check: found
+    title: 眾福科技2025年11月25日法人說明會
+    url: https://www.dataimagecorp.com/uploads/images/Investor_Relations/Investor_Conference/Q3_Investor_Conference_TC_20251125.pdf#page=15
+  tw.3168#e09:
+    locator: 新聞稿首段
+    published_date: '2026-03-11'
+    publisher: 眾福科技股份有限公司
+    quote_check: found
+    title: 眾福科首發航海應用FPD-Link強固顯示方案
+    url: https://www.dataimagecorp.com/tw/news/category/0/%E7%9C%BE%E7%A6%8F%E7%A7%91%E9%A6%96%E7%99%BC%E8%88%AA%E6%B5%B7%E6%87%89%E7%94%A8fpd_link%E5%BC%B7%E5%9B%BA%E9%A1%AF%E7%A4%BA%E6%96%B9%E6%A1%88_%E7%AA%81%E7%A0%B4%E9%95%B7%E8%B7%9D%E9%9B%A2%E5%82%B3%E8%BC%B8%E9%99%90%E5%88%B6_%E4%B8%80%E7%B7%9A%E4%B8%B2%E8%81%AF%E9%AB%98%E5%8F%AF%E9%9D%A0%E8%88%AA%E6%B5%B7%E9%A1%AF%E7%A4%BA%E7%B3%BB%E7%B5%B1
+  tw.3168#e10:
+    locator: 附註三十，關係人交易
+    published_date: '2026-08-13'
+    publisher: 眾福科技股份有限公司
+    quote_check: unreachable
+    title: 眾福科技115年第2季合併財務報告
+    url: https://financialfilings.com/filings/data-image-3168/interim-quarterly-report/2026/69181949/
+  tw.3168#e11:
+    locator: 附註三十（二）營業收入，銷貨收入母公司列
+    published_date: '2026-08-13'
+    publisher: 眾福科技股份有限公司
+    quote_check: unreachable
+    title: 眾福科技115年第2季合併財務報告
+    url: https://financialfilings.com/filings/data-image-3168/interim-quarterly-report/2026/69181949/
+  tw.3168#e12:
+    locator: 附註三十（三）進貨及（十）其他關係人交易
+    published_date: '2026-08-13'
+    publisher: 眾福科技股份有限公司
+    quote_check: unreachable
+    title: 眾福科技115年第2季合併財務報告
+    url: https://financialfilings.com/filings/data-image-3168/interim-quarterly-report/2026/69181949/
+  tw.3168#e13:
+    locator: 印刷頁第51頁，主要原料供應狀況及進貨供應商表
+    published_date: '2023-04-17'
+    publisher: 眾福科技股份有限公司
+    quote_check: found
+    title: 眾福科技111年度年報
+    url: https://www.dataimagecorp.com/uploads/images/Investor_Relations/Shareholder_Service/2023/111_Annual_Reports_TC.pdf
+  tw.3168#e14:
+    locator: 第51頁，附註二七（三）進貨，友達光電子公司達擎列
     published_date: null
     publisher: 眾福科技股份有限公司
     quote_check: found
-    title: 光學貼合
-    url: https://www.dataimagecorp.com/tw/technology/category/%E5%85%89%E5%AD%B8%E8%B2%BC%E5%90%88
-  tw.3168#e5:
-    locator: Power2Drive 2026展覽項目，展期2026年6月23日至25日
+    title: 眾福科技114及113年度個體財務報告
+    url: https://www.dataimagecorp.com/uploads/images/Investor_Relations/Financials/Parent_Company_Only_Financial_Statement/2025_Q4_Parent_Company_Only_Financial_Statements_TC.pdf#page=51
+  tw.3168#e15:
+    locator: 印刷頁第51頁，銷貨客戶名稱、金額與比例表，111年度欄
+    published_date: '2023-04-17'
+    publisher: 眾福科技股份有限公司
+    quote_check: found
+    title: 眾福科技111年度年報
+    url: https://www.dataimagecorp.com/uploads/images/Investor_Relations/Shareholder_Service/2023/111_Annual_Reports_TC.pdf
+  tw.3168#e16:
+    locator: 第29頁，採用權益法之投資，投資子公司
     published_date: null
     publisher: 眾福科技股份有限公司
     quote_check: found
-    title: 眾福科技展覽資訊：Power2Drive 2026
-    url: https://www.dataimagecorp.com/tw/news/category/%E5%B1%95%E8%A6%BD
-  tw.3168#e6:
-    locator: 第42頁，附註三十「關係人交易」，關係人名稱及其關係表
-    published_date: '2026-05-05'
+    title: 眾福科技114及113年度個體財務報告
+    url: https://www.dataimagecorp.com/uploads/images/Investor_Relations/Financials/Parent_Company_Only_Financial_Statement/2025_Q4_Parent_Company_Only_Financial_Statements_TC.pdf#page=29
+  tw.3168#e17:
+    locator: 第32頁，附註十二，列入合併財務報告之子公司
+    published_date: '2026-03-02'
     publisher: 眾福科技股份有限公司
     quote_check: found
-    title: 眾福科技股份有限公司及子公司115及114年第1季合併財務報告
-    url: https://www.dataimagecorp.com/uploads/images/Investor_Relations/Financials/Consolidated_Financial_Statements/2026_Q1_Consolidated_Financial_Statements_TC.pdf
-  tw.3168#e7:
-    locator: 第19頁，附註十二「子公司」，說明1
-    published_date: '2026-05-05'
+    title: 眾福科技114及113年度合併財務報告
+    url: https://www.dataimagecorp.com/uploads/images/Investor_Relations/Financials/Consolidated_Financial_Statements/2025_Q4_Consolidated_Financial_Statements_TC.pdf#page=32
+  tw.3168#e18:
+    locator: 附表三，母子公司間業務關係及重要交易往來情形，註2
+    published_date: '2026-08-13'
+    publisher: 眾福科技股份有限公司
+    quote_check: unreachable
+    title: 眾福科技115年第2季合併財務報告
+    url: https://financialfilings.com/filings/data-image-3168/interim-quarterly-report/2026/69181949/
+  tw.3168#e19:
+    locator: 第30頁，投資關聯企業
+    published_date: null
     publisher: 眾福科技股份有限公司
     quote_check: found
-    title: 眾福科技股份有限公司及子公司115及114年第1季合併財務報告
-    url: https://www.dataimagecorp.com/uploads/images/Investor_Relations/Financials/Consolidated_Financial_Statements/2026_Q1_Consolidated_Financial_Statements_TC.pdf
-  tw.3168#e8:
-    locator: 第19頁，列入合併財務報告之子公司表，投資公司為本公司
-    published_date: '2026-05-05'
+    title: 眾福科技114及113年度個體財務報告
+    url: https://www.dataimagecorp.com/uploads/images/Investor_Relations/Financials/Parent_Company_Only_Financial_Statement/2025_Q4_Parent_Company_Only_Financial_Statements_TC.pdf#page=30
+  tw.3168#e20:
+    locator: 第54頁，附註二七（十）其他關係人交易，關聯企業佣金支出
+    published_date: null
     publisher: 眾福科技股份有限公司
     quote_check: found
-    title: 眾福科技股份有限公司及子公司115及114年第1季合併財務報告
-    url: https://www.dataimagecorp.com/uploads/images/Investor_Relations/Financials/Consolidated_Financial_Statements/2026_Q1_Consolidated_Financial_Statements_TC.pdf
-  tw.3168#e9:
-    locator: 第19頁，子公司表，投資公司為Data Image (MAURITIUS) Corporation
-    published_date: '2026-05-05'
+    title: 眾福科技114及113年度個體財務報告
+    url: https://www.dataimagecorp.com/uploads/images/Investor_Relations/Financials/Parent_Company_Only_Financial_Statement/2025_Q4_Parent_Company_Only_Financial_Statements_TC.pdf#page=54
+  tw.3168#e21:
+    locator: 展出亮點
+    published_date: null
     publisher: 眾福科技股份有限公司
     quote_check: found
-    title: 眾福科技股份有限公司及子公司115及114年第1季合併財務報告
-    url: https://www.dataimagecorp.com/uploads/images/Investor_Relations/Financials/Consolidated_Financial_Statements/2026_Q1_Consolidated_Financial_Statements_TC.pdf
+    title: 智慧交通顯示新視界：眾福科技亮相 ACT Expo 2025
+    url: https://www.dataimagecorp.com/tw/news/category/0/_%E6%99%BA%E6%85%A7%E4%BA%A4%E9%80%9A%E9%A1%AF%E7%A4%BA%E6%96%B0%E8%A6%96%E7%95%8C_%E7%9C%BE%E7%A6%8F%E7%A7%91%E6%8A%80%E4%BA%AE%E7%9B%B8_act_expo_2025_
+  tw.3168#e22:
+    locator: 三大旗艦產品，32吋Mini LED手術顯示器
+    published_date: null
+    publisher: 鈺緯科技開發股份有限公司
+    quote_check: found
+    title: 2025台灣醫療科技展-鈺緯科技三十週年新一代旗艦機種成果展示
+    url: https://www.diva.com.tw/zh-tw/news-detail/2025HealthCareEXPO/
+  tw.3168#e23:
+    locator: 展出亮點，強固型地面控制站顯示器解決方案
+    published_date: null
+    publisher: 眾福科技股份有限公司
+    quote_check: found
+    title: Computex 2026
+    url: https://www.dataimagecorp.com/tw/news/category/%E5%B1%95%E8%A6%BD/computex_2026
+  tw.3168#e24:
+    locator: 第53頁，附註二九，與非控制權益之權益交易
+    published_date: '2026-03-02'
+    publisher: 眾福科技股份有限公司
+    quote_check: found
+    title: 眾福科技114及113年度合併財務報告
+    url: https://www.dataimagecorp.com/uploads/images/Investor_Relations/Financials/Consolidated_Financial_Statements/2025_Q4_Consolidated_Financial_Statements_TC.pdf#page=53
+  tw.3168#e25:
+    locator: 第53頁，附註二七（九）承租協議
+    published_date: null
+    publisher: 眾福科技股份有限公司
+    quote_check: found
+    title: 眾福科技114及113年度個體財務報告
+    url: https://www.dataimagecorp.com/uploads/images/Investor_Relations/Financials/Parent_Company_Only_Financial_Statement/2025_Q4_Parent_Company_Only_Financial_Statements_TC.pdf#page=53
+  tw.3168#e26:
+    locator: 第63頁，附註三二（九）承租協議，取得使用權資產
+    published_date: '2026-03-02'
+    publisher: 眾福科技股份有限公司
+    quote_check: found
+    title: 眾福科技114及113年度合併財務報告
+    url: https://www.dataimagecorp.com/uploads/images/Investor_Relations/Financials/Consolidated_Financial_Statements/2025_Q4_Consolidated_Financial_Statements_TC.pdf#page=63
+  tw.3168#e27:
+    locator: 印刷頁第111頁，採用權益法之投資變動明細表，眾福列，單位千股
+    published_date: null
+    publisher: 佳世達科技股份有限公司
+    quote_check: unreachable
+    title: 佳世達113年度個體財務報告
+    url: https://financialfilings.com/filings/qisda-2352/annual-report/2025/33679682/
+  tw.3168#e28:
+    locator: 第8頁，董事資料，佳世達法人董事的選任時及目前持有股數
+    published_date: null
+    publisher: 眾福科技股份有限公司
+    quote_check: found
+    title: 眾福科技113年度年報
+    url: https://www.dataimage.com.tw/uploads/images/Investor_Relations/Shareholder_Service/2025/113_Annual_Reports_TC.pdf#page=8

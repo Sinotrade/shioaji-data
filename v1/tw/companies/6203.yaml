@@ -17,21 +17,29 @@ industry:
   l3: comp.power
   l3_name: 電源供應器與電源管理模組
   l3_name_en: Power Supplies & Power Modules
-primary_chain_position: not_applicable
-summary_short: 以自有品牌及代工業務銷售交換式電源供應器。
-summary_long: 海韻電主要從事交換式電源供應器的研發、設計、製造與銷售，經營自有品牌及客製貼牌代工。2025年電源供應器占營收99.66%，其他業務占0.34%。產品包含個人電腦電源、工業電腦用Flex12V及1U／2U電源，另有MagFlow磁吸串接風扇。公司於2025年6月法說會表示，已開發2200W電源，當時正開發2800至3200W電源，投入AI伺服器與工作站市場。主要海外子公司包括美國Seasonic Electronics及荷蘭Sea Sonic Europe；東莞海韻為間接持有的製造子公司。
+chain: chain.server
+chain_stage:
+  agreement: both
+  also: []
+  reason: 電源供應器占營收99.66%，產品含伺服器用工業電源與CRPS電源，屬電源零組件。
+  stage: components
+  stage_name: 板卡、電源、散熱、機構件
+  tier: midstream
+primary_chain_position: midstream
+summary_short: 研發、製造及銷售交換式電源供應器，經營 Seasonic 自有品牌與 OEM／ODM 代工。
+summary_long: 海韻電研發、製造及銷售交換式電源供應器，以 Seasonic 自有品牌銷售，也為電源品牌商提供 OEM／ODM 客製與貼牌服務。2025 年電源供應器占合併營收 99.66%。消費級產品包括 PRIME、VERTEX、FOCUS 與 CORE 系列，工業電腦用產品則包括 Flex12V 與 1U／2U 機種。公司於 2026 年展示 5,200 瓦 CRPS 伺服器電源，並開始向潛在客戶送樣 PRIME ENTERPRISE 高功率電源。東莞海韻電子有限公司為集團間接持有的製造子公司，負責交換式電源供應器的生產與銷售。
 segments:
 - evidence_ids:
-  - e3
-  id: seg_power
+  - e01
+  id: power
   name: 電源供應器
-  period: '2025'
+  period: 2025年度
   revenue_share_pct: 99.66
 - evidence_ids:
-  - e3
-  id: seg_other
+  - e01
+  id: other
   name: 其他
-  period: '2025'
+  period: 2025年度
   revenue_share_pct: 0.34
 main_theme: theme.ai_server
 themes:
@@ -39,51 +47,352 @@ themes:
   stage: components
   theme: theme.ai_server
   tier: midstream
+- also: []
+  stage: equipment
+  theme: theme.data_center
+  tier: upstream
 relations:
-  subsidiaries:
-  - as_of: '2026-06-30'
+  competitors:
+  - as_of: '2025-12-31'
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 透過Resonic Holdings間接持有的製造子公司
+    detail: 交換式電源供應器
     details:
-    - 透過Resonic Holdings間接持有的製造子公司
-    edge: eb9b476d3a660
+    - 交換式電源供應器
+    edge: ede9f68caa371
     evidence_level: primary
-    id: org.dongguan-sea-sonic-electronics
+    id: tw.2420
+    name: 新巨
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2026-11
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 高階桌機與品牌客製電源
+    details:
+    - 高階桌機與品牌客製電源
+    edge: eac77d44773b5
+    evidence_level: primary
+    id: tw.3078
+    name: 僑威
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2025-12-31'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 電競用個人電腦電源供應器
+    details:
+    - 電競用個人電腦電源供應器
+    edge: ecedf3b6150d5
+    evidence_level: primary
+    id: us.CRSR
+    name: Corsair
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  customers:
+  - as_of: '2026-09-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 集團內部向海韻電子母公司進貨
+    details:
+    - 集團內部向海韻電子母公司進貨
+    edge: e739c22941bff
+    evidence_level: primary
+    id: org.shenzhen-energy-power-electronics
+    name: 深圳源立電子有限公司
+    ranking_basis: disclosed
+    share_basis: revenue
+    share_pct: 27.6
+    weight: 1
+  - as_of: '2025-12-31'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 集團內部向海韻電子母公司進貨
+    details:
+    - 集團內部向海韻電子母公司進貨
+    edge: e1dc9dfd9f745
+    evidence_level: primary
+    id: org.seasonic-electronics-us
+    name: Seasonic Electronics, Inc.
+    ranking_basis: disclosed
+    share_basis: revenue
+    share_pct: 14.05
+    weight: 1
+  - as_of: '2026-09-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 集團內部向海韻電子母公司進貨
+    details:
+    - 集團內部向海韻電子母公司進貨
+    edge: e406b432fce21
+    evidence_level: primary
+    id: org.sea-sonic-europe
+    name: Sea Sonic Europe B.V.
+    ranking_basis: disclosed
+    share_basis: revenue
+    share_pct: 11.97
+    weight: 1
+  - as_of: '2024-12-31'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 2024 年合併集團關係人銷貨
+    details:
+    - 2024 年合併集團關係人銷貨
+    edge: eb999f1c30b9e
+    evidence_level: primary
+    id: org.ekopro-solutions
+    name: 昊博國際服務有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  partners:
+  - as_of: '2024-11-25'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: PRIME TX-1600 聯名電源
+    details:
+    - PRIME TX-1600 聯名電源
+    edge: e9bd7588b3d3e
+    evidence_level: primary
+    id: org.noctua
+    name: Noctua
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2019-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 歷史代工合作，C／E 系列 NP 型號
+    details:
+    - 歷史代工合作，C／E 系列 NP 型號
+    edge: e8cd672fc2222
+    evidence_level: primary
+    id: org.nzxt
+    name: NZXT
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-12-03'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: Revolt 系列電源共同開發
+    details:
+    - Revolt 系列電源共同開發
+    edge: e8dda57c44329
+    evidence_level: primary
+    id: org.phanteks
+    name: Phanteks
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-08-24'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 英國電源產品通路經銷
+    details:
+    - 英國電源產品通路經銷
+    edge: ec9b0914f71af
+    evidence_level: primary
+    id: org.target-components
+    name: Target Components Ltd
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-07-24'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 3DMark GPU 效能測試品牌合作
+    details:
+    - 3DMark GPU 效能測試品牌合作
+    edge: e84a79fc94c15
+    evidence_level: primary
+    id: us.ULS
+    name: UL Solutions
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  subsidiaries:
+  - as_of: '2026-09-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 間接持有的電源製造子公司
+    details:
+    - 間接持有的電源製造子公司
+    edge: e95640d636810
+    evidence_level: primary
+    id: org.dongguan-seasonic-electronics
     name: 東莞海韻電子有限公司
     ranking_basis: unranked
     share_basis: null
     share_pct: null
     weight: 1
-  - as_of: '2026-10-20'
+  - as_of: '2026-09-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 薩摩亞三角貿易子公司
+    details:
+    - 薩摩亞三角貿易子公司
+    edge: e57a5d6b23746
+    evidence_level: primary
+    id: org.full-net-enterprise
+    name: Full Net Enterprise Inc.
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-09-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 直接持有的控股子公司
+    details:
+    - 直接持有的控股子公司
+    edge: e7e1b85570777
+    evidence_level: primary
+    id: org.resonic-holdings
+    name: Resonic Holdings Co., Ltd.
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2025-09-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 原全資子公司解散清算
+    details:
+    - 原全資子公司解散清算
+    edge: ee5e018bbe78a
+    evidence_level: primary
+    id: org.sea-sonic-energy
+    name: 海韻智能股份有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-09-30'
     confidence: ai_cross_checked
     counterparty_shares: []
     detail: 荷蘭子公司
     details:
     - 荷蘭子公司
-    edge: e1ce70f4b3f61
+    edge: e355229a8f242
     evidence_level: primary
-    id: org.sea-sonic-europe-bv
+    id: org.sea-sonic-europe
     name: Sea Sonic Europe B.V.
     ranking_basis: unranked
     share_basis: null
     share_pct: null
     weight: 1
-  - as_of: '2026-10-20'
+  - as_of: '2026-09-30'
     confidence: ai_cross_checked
     counterparty_shares: []
     detail: 美國子公司
     details:
     - 美國子公司
-    edge: e3632abab600f
+    edge: e84d866e64b70
     evidence_level: primary
-    id: org.seasonic-electronics-inc
+    id: org.seasonic-electronics-us
     name: Seasonic Electronics, Inc.
     ranking_basis: unranked
     share_basis: null
     share_pct: null
     weight: 1
+  - as_of: '2026-09-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 間接持有的進出口子公司
+    details:
+    - 間接持有的進出口子公司
+    edge: ed982d2d7d446
+    evidence_level: primary
+    id: org.shenzhen-energy-power-electronics
+    name: 深圳源立電子有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
   suppliers:
+  - as_of: '2026-09-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 集團內部銷貨給海韻電子母公司
+    details:
+    - 集團內部銷貨給海韻電子母公司
+    edge: e2af5122c49c2
+    evidence_level: primary
+    id: org.full-net-enterprise
+    name: Full Net Enterprise Inc.
+    ranking_basis: disclosed
+    share_basis: purchases
+    share_pct: 93.07
+    weight: 1
+  - as_of: '2026-12-03'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 電源供應器用電容
+    details:
+    - 電源供應器用電容
+    edge: ebcd459084359
+    evidence_level: primary
+    id: jp.6996
+    name: Nichicon
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-12-03'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 電源供應器用電容
+    details:
+    - 電源供應器用電容
+    edge: e348ba3991ab5
+    evidence_level: primary
+    id: jp.6997
+    name: Chemi-Con
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-12-03'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 電源供應器用流體動壓軸承風扇
+    details:
+    - 電源供應器用流體動壓軸承風扇
+    edge: e1c2c4762a10c
+    evidence_level: primary
+    id: org.hong-hua
+    name: Hong Hua
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-12-03'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 電源供應器用電容
+    details:
+    - 電源供應器用電容
+    edge: eebff1f9df555
+    evidence_level: primary
+    id: org.rubycon
+    name: Rubycon
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
   - as_of: 2024-12
     confidence: ai_cross_checked
     counterparty_shares: []
@@ -98,67 +407,277 @@ relations:
     share_basis: null
     share_pct: null
     weight: 1
+  transactions:
+  - amount: 新臺幣12,186仟元
+    as_of: 2025-06
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 出售子公司海韻智能的專利權
+    details:
+    - 出售子公司海韻智能的專利權
+    edge: e077dd1488efc
+    event_date: null
+    events:
+    - amount: 新臺幣12,186仟元
+      detail: 出售子公司海韻智能的專利權
+      event_date: null
+    evidence_level: primary
+    id: org.ekopro-solutions
+    name: 昊博國際服務有限公司
+    ranking_basis: unranked
+    role: seller
+    share_basis: null
+    share_pct: null
+    weight: 1
+unresolved_mentions:
+- 2025 年報匿名銷貨客戶 A 公司
+- 2025 年報匿名銷貨客戶 B 公司
+- 2025 年報匿名供應商甲公司
+- 提供客製與貼牌訂單的國內外電源品牌商
+- 2024 年新增的菲律賓電源代工廠
 website: www.seasonic.com
 tax_id: 04329168
 incorporated: '1975-09-19'
 listed: '2002-12-26'
-as_of: '2026-10-23'
+as_of: '2026-12-03'
 confidence: ai_cross_checked
 has_research: true
 evidence:
-  tw.6203#e2:
-    locator: 第81頁，業務範圍
-    published_date: '2026-05-10'
-    publisher: 海韻電子工業股份有限公司
-    quote_check: found
-    title: 海韻電子工業股份有限公司114年度年報
-    url: https://investor.seasonic.com/wp-content/uploads/sites/3/2026/08/2025%E5%B9%B4%E5%A0%B1%E4%B8%AD%E6%96%87.pdf
-  tw.6203#e3:
-    locator: 第81頁，主要產品占營業比重；欄位依序為113年度金額、比重及114年度金額、比重
-    published_date: '2026-05-10'
-    publisher: 海韻電子工業股份有限公司
-    quote_check: found
-    title: 海韻電子工業股份有限公司114年度年報
-    url: https://investor.seasonic.com/wp-content/uploads/sites/3/2026/08/2025%E5%B9%B4%E5%A0%B1%E4%B8%AD%E6%96%87.pdf
-  tw.6203#e4:
-    locator: 第83頁，目前商品，N及P項
-    published_date: '2026-05-10'
-    publisher: 海韻電子工業股份有限公司
-    quote_check: found
-    title: 海韻電子工業股份有限公司114年度年報
-    url: https://investor.seasonic.com/wp-content/uploads/sites/3/2026/08/2025%E5%B9%B4%E5%A0%B1%E4%B8%AD%E6%96%87.pdf
-  tw.6203#e5:
-    locator: PDF第22頁，市場趨勢
-    published_date: '2025-06-06'
-    publisher: 海韻電子工業股份有限公司
-    quote_check: found
-    title: 海韻電子工業股份有限公司2025年6月6日法人說明會簡報
-    url: https://investor.seasonic.com/wp-content/uploads/sites/3/2025/09/2025-0606-earnings-call-slideshow-zh.pdf
-  tw.6203#e6:
-    locator: Daisy Chain Design
+  tw.6203#e01:
+    locator: 第 81 頁，主要產品佔營業比重
     published_date: null
-    publisher: Sea Sonic
+    publisher: 海韻電子工業股份有限公司
     quote_check: found
-    title: Seasonic MagFlow ARGB 120 mm
+    title: 海韻電子工業股份有限公司 114 年度年報
+    url: https://investor.seasonic.com/wp-content/uploads/sites/3/2026/08/2025%E5%B9%B4%E5%A0%B1%E4%B8%AD%E6%96%87.pdf#page=85
+  tw.6203#e02:
+    locator: 關於我們
+    published_date: null
+    publisher: 海韻電子工業股份有限公司
+    quote_check: found
+    title: 關於海韻
+    url: https://investor.seasonic.com/about/
+  tw.6203#e03:
+    locator: 第 81 頁，公司所營業務主要內容
+    published_date: null
+    publisher: 海韻電子工業股份有限公司
+    quote_check: found
+    title: 海韻電子工業股份有限公司 114 年度年報
+    url: https://investor.seasonic.com/wp-content/uploads/sites/3/2026/08/2025%E5%B9%B4%E5%A0%B1%E4%B8%AD%E6%96%87.pdf#page=85
+  tw.6203#e04:
+    locator: 產品介紹
+    published_date: null
+    publisher: Seasonic Industrial
+    quote_check: found
+    title: FLEX SUB
+    url: https://industrial.seasonic.com/product/flex-sub/
+  tw.6203#e05:
+    locator: What updates did Seasonic introduce at Computex 2026?
+    published_date: null
+    publisher: Seasonic
+    quote_check: found
+    title: Seasonic at Computex 2026
+    url: https://seasonic.com/insights/seasonic-updates-at-computex-2026/
+  tw.6203#e06:
+    locator: 常見問題，ATX 3.1 和 PCIe 5.1 機種
+    published_date: null
+    publisher: Seasonic
+    quote_check: found
+    title: 電腦電源供應器
+    url: https://seasonic.com/tw/power-supplies/
+  tw.6203#e07:
+    locator: 第 83 頁，產品 N 至 Q
+    published_date: null
+    publisher: 海韻電子工業股份有限公司
+    quote_check: found
+    title: 海韻電子工業股份有限公司 114 年度年報
+    url: https://investor.seasonic.com/wp-content/uploads/sites/3/2026/08/2025%E5%B9%B4%E5%A0%B1%E4%B8%AD%E6%96%87.pdf#page=87
+  tw.6203#e08:
+    locator: 第 15 頁，PRIME ENTERPRISE
+    published_date: '2026-11-20'
+    publisher: 海韻電子工業股份有限公司
+    quote_check: found
+    title: 海韻電子 2026 年 11 月 20 日法人說明會
+    url: https://investor.seasonic.com/wp-content/uploads/sites/3/2026/11/%E6%B5%B7%E9%9F%BB%E6%B3%95%E8%AA%AA%E6%9C%8320261120%E4%B8%AD%E6%96%87%E7%B0%A1%E5%A0%B1ZH.pdf#page=15
+  tw.6203#e09:
+    locator: 林昕潔報導，首段
+    published_date: '2026-11-24'
+    publisher: MoneyDJ 新聞，台視財經刊載
+    quote_check: found
+    title: 海韻電高功率AI電源啟動送樣，明年推PD充電器
+    url: https://www.ttv.com.tw/finance/view/default.asp?from=587&i=112026241049F9F9FE2150A946CE85D8D4B02AC8F726E928
+  tw.6203#e10:
+    locator: PRIME Enterprise 新機種，TX-1600NV 段落
+    published_date: null
+    publisher: Seasonic
+    quote_check: found
+    title: Seasonic at Computex 2026
+    url: https://seasonic.com/tw/insights/seasonic-updates-at-computex-2026/
+  tw.6203#e11:
+    locator: Key Enhancements in OptiSink 2.0
+    published_date: null
+    publisher: Seasonic
+    quote_check: found
+    title: OptiSink Advanced Thermal Design
+    url: https://seasonic.com/optisink-advanced-thermal-design/
+  tw.6203#e12:
+    locator: 產品介紹
+    published_date: null
+    publisher: Seasonic
+    quote_check: found
+    title: MagFlow ARGB 120 mm
     url: https://seasonic.com/magflow-argb-120mm/
-  tw.6203#e7:
-    locator: 美國子公司
+  tw.6203#e13:
+    locator: 第 46 頁，附表六，Resonic 列
+    published_date: '2026-11-12'
+    publisher: 海韻電子工業股份有限公司
+    quote_check: found
+    title: 海韻電子 2026 年第三季合併財務報告
+    url: https://investor.seasonic.com/wp-content/uploads/sites/3/2026/11/2026-Q3-financial-report-seasonic-and-group.pdf#page=46
+  tw.6203#e14:
+    locator: 第 16 頁，附註十一，母公司直接持股子公司
+    published_date: '2026-11-12'
+    publisher: 海韻電子工業股份有限公司
+    quote_check: found
+    title: 海韻電子 2026 年第三季合併財務報告
+    url: https://investor.seasonic.com/wp-content/uploads/sites/3/2026/11/2026-Q3-financial-report-seasonic-and-group.pdf#page=16
+  tw.6203#e15:
+    locator: 第 46 頁，附表六，Full Net 列
+    published_date: '2026-11-12'
+    publisher: 海韻電子工業股份有限公司
+    quote_check: found
+    title: 海韻電子 2026 年第三季合併財務報告
+    url: https://investor.seasonic.com/wp-content/uploads/sites/3/2026/11/2026-Q3-financial-report-seasonic-and-group.pdf#page=46
+  tw.6203#e16:
+    locator: 第 47 頁，附表七，註六
+    published_date: '2026-11-12'
+    publisher: 海韻電子工業股份有限公司
+    quote_check: found
+    title: 海韻電子 2026 年第三季合併財務報告
+    url: https://investor.seasonic.com/wp-content/uploads/sites/3/2026/11/2026-Q3-financial-report-seasonic-and-group.pdf#page=47
+  tw.6203#e17:
+    locator: 第 16 頁，附註十一，Resonic 投資對象及業務性質
+    published_date: '2026-11-12'
+    publisher: 海韻電子工業股份有限公司
+    quote_check: found
+    title: 海韻電子 2026 年第三季合併財務報告
+    url: https://investor.seasonic.com/wp-content/uploads/sites/3/2026/11/2026-Q3-financial-report-seasonic-and-group.pdf#page=16
+  tw.6203#e18:
+    locator: 第 16 頁，附註十一，子公司持股表
+    published_date: '2026-11-12'
+    publisher: 海韻電子工業股份有限公司
+    quote_check: found
+    title: 海韻電子 2026 年第三季合併財務報告
+    url: https://investor.seasonic.com/wp-content/uploads/sites/3/2026/11/2026-Q3-financial-report-seasonic-and-group.pdf#page=16
+  tw.6203#e19:
+    locator: 第 44 頁，附註二二，處分子公司
+    published_date: '2026-03-11'
+    publisher: 海韻電子工業股份有限公司
+    quote_check: found
+    title: 海韻電子 2025 年度合併財務報告
+    url: https://investor.seasonic.com/wp-content/uploads/sites/3/2026/07/2025-Q4-financial-report-seasonic-and-group.pdf#page=44
+  tw.6203#e20:
+    locator: 第 16 頁，附註十一，表下註記
+    published_date: '2026-11-12'
+    publisher: 海韻電子工業股份有限公司
+    quote_check: found
+    title: 海韻電子 2026 年第三季合併財務報告
+    url: https://investor.seasonic.com/wp-content/uploads/sites/3/2026/11/2026-Q3-financial-report-seasonic-and-group.pdf#page=16
+  tw.6203#e21:
+    locator: 第 20 頁，附註十四，無形資產
     published_date: null
     publisher: 海韻電子工業股份有限公司
     quote_check: found
-    title: 聯絡我們
-    url: https://seasonic.com/tw/contact-us/
-  tw.6203#e8:
-    locator: 歐洲子公司；地址列示荷蘭Berlicum
-    published_date: null
+    title: 海韻電子 2025 年第二季合併財務報告
+    url: https://investor.seasonic.com/wp-content/uploads/sites/3/2025/12/2025-Q2-financial-report-seasonic-and-group.pdf#page=20
+  tw.6203#e22:
+    locator: 第 42 頁，附表三，海韻電子母公司與 Full Net、Sea Sonic Europe、深圳源立進銷貨列
+    published_date: '2026-11-12'
     publisher: 海韻電子工業股份有限公司
     quote_check: found
-    title: 聯絡我們
-    url: https://seasonic.com/tw/contact-us/
-  tw.6203#e9:
-    locator: 第16頁，附註十一子公司；投資公司為Resonic Holdings Co., Ltd.
-    published_date: null
+    title: 海韻電子 2026 年第三季合併財務報告
+    url: https://investor.seasonic.com/wp-content/uploads/sites/3/2026/11/2026-Q3-financial-report-seasonic-and-group.pdf#page=42
+  tw.6203#e23:
+    locator: 第 42 頁，附表三，Sea Sonic Europe 及深圳源立銷貨列。沖銷說明在第 43 頁註一
+    published_date: '2026-11-12'
     publisher: 海韻電子工業股份有限公司
     quote_check: found
-    title: 海韻電子工業股份有限公司及子公司115年第二季合併財務報告
-    url: https://investor.seasonic.com/wp-content/uploads/sites/3/2026/09/2026-Q2-financial-report-seasonic-and-group.pdf
+    title: 海韻電子 2026 年第三季合併財務報告
+    url: https://investor.seasonic.com/wp-content/uploads/sites/3/2026/11/2026-Q3-financial-report-seasonic-and-group.pdf#page=42
+  tw.6203#e24:
+    locator: 第 60 頁，附表三，海韻電子母公司銷貨給美國子公司列
+    published_date: '2026-03-11'
+    publisher: 海韻電子工業股份有限公司
+    quote_check: found
+    title: 海韻電子 2025 年度合併財務報告
+    url: https://investor.seasonic.com/wp-content/uploads/sites/3/2026/07/2025-Q4-financial-report-seasonic-and-group.pdf#page=60
+  tw.6203#e25:
+    locator: 第 45 頁，附表五，母子公司間重大交易
+    published_date: '2026-11-12'
+    publisher: 海韻電子工業股份有限公司
+    quote_check: found
+    title: 海韻電子 2026 年第三季合併財務報告
+    url: https://investor.seasonic.com/wp-content/uploads/sites/3/2026/11/2026-Q3-financial-report-seasonic-and-group.pdf#page=45
+  tw.6203#e26:
+    locator: 第 51 頁，附註二六，關係人名稱及銷貨
+    published_date: '2026-03-11'
+    publisher: 海韻電子工業股份有限公司
+    quote_check: found
+    title: 海韻電子 2025 年度合併財務報告
+    url: https://investor.seasonic.com/wp-content/uploads/sites/3/2026/07/2025-Q4-financial-report-seasonic-and-group.pdf#page=51
+  tw.6203#e27:
+    locator: 電源設計與零組件清單，第三項
+    published_date: null
+    publisher: Seasonic
+    quote_check: found
+    title: Seasonic PSUs are Most Stable Ones in the Industry
+    url: https://seasonic.com/insights/seasonic-psu-the-most-stable-in-the-industry/
+  tw.6203#e28:
+    locator: 電源設計與零組件清單，第一項
+    published_date: null
+    publisher: Seasonic
+    quote_check: found
+    title: Seasonic PSUs are Most Stable Ones in the Industry
+    url: https://seasonic.com/insights/seasonic-psu-the-most-stable-in-the-industry/
+  tw.6203#e29:
+    locator: 新聞稿首段，日期採內文電頭
+    published_date: '2024-11-25'
+    publisher: Seasonic
+    quote_check: found
+    title: Noctua & Seasonic Introduce Ultra-Quiet 1600W Power Supply
+    url: https://seasonic.com/news/noctua-seasonic-introduce-ultra-quiet-1600w-power-supply/
+  tw.6203#e30:
+    locator: Revolt 產品介紹
+    published_date: null
+    publisher: Phanteks
+    quote_check: found
+    title: Phanteks Revolt – 1200 | Black
+    url: https://phanteks.com/product/revolt-1200-black/
+  tw.6203#e31:
+    locator: 第三方替換線材相容性，NP 型號段落
+    published_date: null
+    publisher: NZXT
+    quote_check: found
+    title: NZXT PSU Cable Compatibility
+    url: https://support.nzxt.com/hc/en-us/articles/23511925676059-NZXT-PSU-Cable-Compatibility
+  tw.6203#e32:
+    locator: 經銷公告，首段
+    published_date: '2026-08-24'
+    publisher: Target Components Ltd
+    quote_check: found
+    title: Target Components Appointed Official Seasonic Distributor
+    url: https://www.targetcomponents.co.uk/news/Target-Appointed-Seasonic-Distributor
+  tw.6203#e33:
+    locator: 新聞稿首段及開場畫面說明
+    published_date: '2026-07-24'
+    publisher: Seasonic
+    quote_check: found
+    title: Seasonic Joins the Next Generation of 3DMark
+    url: https://seasonic.com/news/seasonic-joins-the-next-generation-of-3dmark/
+  tw.6203#e34:
+    locator: 第 11 頁，Competitors in the gaming components and systems market
+    published_date: '2026-02-25'
+    publisher: Corsair Gaming, Inc.
+    quote_check: unreachable
+    title: Corsair Gaming, Inc. 2025 Form 10-K
+    url: https://www.sec.gov/Archives/edgar/data/1743759/000119312526067833/crsr-20251231.htm

@@ -18,19 +18,19 @@ industry:
   l3_name: 被動元件
   l3_name_en: Passive Components
 primary_chain_position: midstream
-summary_short: 華容主要製造銷售塑膠薄膜電容器，另經營電子產品代理業務。
-summary_long: 華容以塑膠薄膜電容器製造與銷售為主，另經營電子產品代理業務。2025年薄膜電容器占營收85.31%，其他代理業務占14.69%。主要產品涵蓋金屬化聚酯、金屬化聚丙烯、抗電磁干擾安規及功率薄膜電容器。公司將AI伺服器電源供應器列為核心布局市場，並揭露產品已導入充電樁應用。集團透過華容國際持有華容電子（廣東），從事電子產品製造與買賣；另透過富晨科技持有富佐科技，經營電子產品買賣。
+summary_short: 製造與銷售塑膠薄膜電容器，另經營電子產品代理業務。
+summary_long: 華容製造與銷售塑膠薄膜電容器。2025 年合併營收中，塑膠薄膜電容器占 85.31%，其他代理業務占 14.69%。產品包含金屬化聚酯與聚丙烯薄膜電容、抑制電磁干擾電容及電力電子電容。公司電容已用於 AI 伺服器電源供應器與電動車充電樁，也推出供智慧電表使用的高信賴性薄膜電容。間接子公司華容電子(廣東)有限公司在東莞從事電子產品製造與買賣，集團另透過全資子公司富晨科技股份有限公司經營電子產品買賣。
 segments:
 - evidence_ids:
-  - e1
-  id: seg_film
+  - e01
+  id: film_capacitors
   name: 塑膠薄膜電容器
   period: '2025'
   revenue_share_pct: 85.31
 - evidence_ids:
-  - e1
-  id: seg_agency
-  name: 其他（代理）
+  - e02
+  id: agency
+  name: 其他代理業務
   period: '2025'
   revenue_share_pct: 14.69
 main_theme: theme.ev
@@ -43,167 +43,369 @@ themes:
   stage: components
   theme: theme.ai_server
   tier: midstream
+- also: []
+  stage: components
+  theme: theme.5g
+  tier: upstream
 relations:
+  customers:
+  - as_of: '2022-01-12'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 電源模組用薄膜電容
+    details:
+    - 電源模組用薄膜電容
+    edge: eddf741b52c81
+    evidence_level: media
+    id: tw.2308
+    name: 台達電
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
   subsidiaries:
-  - as_of: '2026-03-31'
+  - as_of: '2026-09-30'
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 透過富晨科技持有51%的電子產品買賣子公司
+    detail: 英屬維京群島投資控股
     details:
-    - 透過富晨科技持有51%的電子產品買賣子公司
-    edge: eadb6fbcdb862
+    - 英屬維京群島投資控股
+    edge: ec34979847fcc
     evidence_level: primary
-    id: org.富佐科技股份有限公司
-    name: 富佐科技股份有限公司
-    ranking_basis: unranked
-    share_basis: null
-    share_pct: null
-    weight: 1
-  - as_of: '2026-03-31'
-    confidence: ai_cross_checked
-    counterparty_shares: []
-    detail: 直接持有100%的電子產品買賣子公司
-    details:
-    - 直接持有100%的電子產品買賣子公司
-    edge: ecb577f0f42c1
-    evidence_level: primary
-    id: org.富晨科技股份有限公司
-    name: 富晨科技股份有限公司
-    ranking_basis: unranked
-    share_basis: null
-    share_pct: null
-    weight: 1
-  - as_of: '2026-03-31'
-    confidence: ai_cross_checked
-    counterparty_shares: []
-    detail: 直接持有100%的投資控股子公司
-    details:
-    - 直接持有100%的投資控股子公司
-    edge: ea332bcacb2dd
-    evidence_level: primary
-    id: org.華容國際股份有限公司
-    name: 華容國際股份有限公司
-    ranking_basis: unranked
-    share_basis: null
-    share_pct: null
-    weight: 1
-  - as_of: '2026-03-31'
-    confidence: ai_cross_checked
-    counterparty_shares: []
-    detail: 透過華容國際持有100%的製造子公司
-    details:
-    - 透過華容國際持有100%的製造子公司
-    edge: e4175c134a421
-    evidence_level: primary
-    id: org.華容電子-廣東-有限公司
-    name: 華容電子(廣東)有限公司
-    ranking_basis: unranked
-    share_basis: null
-    share_pct: null
-    weight: 1
-  - as_of: '2026-03-31'
-    confidence: ai_cross_checked
-    counterparty_shares: []
-    detail: 直接持有100%的投資控股子公司
-    details:
-    - 直接持有100%的投資控股子公司
-    edge: e16ef640d0e6e
-    evidence_level: primary
-    id: org.華容電子有限公司
+    id: org.hua-jung-electronics-bvi
     name: 華容電子有限公司
     ranking_basis: unranked
     share_basis: null
     share_pct: null
     weight: 1
+  - as_of: '2026-09-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 東莞電子產品製造與買賣
+    details:
+    - 東莞電子產品製造與買賣
+    edge: e715c88b6996c
+    evidence_level: primary
+    id: org.hua-jung-electronics-guangdong
+    name: 華容電子(廣東)有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-09-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 開曼投資控股
+    details:
+    - 開曼投資控股
+    edge: e43bcb95a8058
+    evidence_level: primary
+    id: org.hua-jung-international
+    name: 華容國際股份有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-09-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 電子產品買賣
+    details:
+    - 電子產品買賣
+    edge: e5386b0d091f0
+    evidence_level: primary
+    id: org.piconets
+    name: 富晨科技股份有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-09-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 電子產品買賣
+    details:
+    - 電子產品買賣
+    edge: ed16eb40f4d7a
+    evidence_level: primary
+    id: org.wacomo
+    name: 富佐科技股份有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  suppliers:
+  - as_of: '2026-09-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 集團內電子產品供應
+    details:
+    - 集團內電子產品供應
+    edge: e1af154ed0aef
+    evidence_level: primary
+    id: org.hua-jung-electronics-guangdong
+    name: 華容電子(廣東)有限公司
+    ranking_basis: disclosed
+    share_basis: purchases
+    share_pct: 100
+    weight: 1
+  transactions:
+  - amount: 新臺幣3,000萬元
+    as_of: 2024-09
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 認購創投公司股份
+    details:
+    - 認購創投公司股份
+    edge: ef7146164e713
+    event_date: null
+    events:
+    - amount: 新臺幣3,000萬元
+      detail: 認購創投公司股份
+      event_date: null
+    evidence_level: primary
+    id: org.dunpin-innovation-2
+    name: 敦品貳號創新投資股份有限公司
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: 新臺幣5,000萬元
+    as_of: 2026-09
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 認購創投公司股份
+    details:
+    - 認購創投公司股份
+    edge: ee52ec5a5003a
+    event_date: null
+    events:
+    - amount: 新臺幣5,000萬元
+      detail: 認購創投公司股份
+      event_date: null
+    evidence_level: primary
+    id: org.dunpin-innovation-7
+    name: 敦品創新柒號工學電資股份有限公司
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+unresolved_mentions:
+- 華容所述的 AI 電源供應器大廠
+- 經中國代理商取得訂單的中國充電樁車廠
+- 承接充電樁訂單的中國代理商
+- 既有太陽能逆變器客戶
+- 2025 年年報所列匿名客戶 A、B、D
 website: http://www.hjc.com.tw
 tax_id: '76409479'
 incorporated: '1983-04-20'
 listed: '1997-08-28'
-as_of: '2026-10-18'
+as_of: '2026-12-03'
 confidence: ai_cross_checked
 has_research: true
 evidence:
-  tw.5328#e1:
-    locator: 印刷頁66，肆、營運概況／營業比重；PDF第70頁
+  tw.5328#e01:
+    locator: 第 66 頁，營業比重
     published_date: '2026-04-29'
     publisher: 華容股份有限公司
     quote_check: found
-    title: 華容股份有限公司114年度年報
-    url: https://www.hjc.com.tw/doc/Investor/Inv-Governance/Gov-Shareholder/Sha-Report/114AnnualReport.pdf
-  tw.5328#e10:
-    locator: 第11頁，合併財務報表編製主體表，富晨科技列
-    published_date: '2026-05-14'
-    publisher: 華容股份有限公司
-    quote_check: found
-    title: 華容股份有限公司及子公司115年第一季合併財務報告
-    url: https://www.hjc.com.tw/doc/Investor/Inv-Finance/Fin-Reports/115Q1-Consolidated.pdf
-  tw.5328#e11:
-    locator: 第11頁，合併財務報表編製主體表，華容國際投資華容電子（廣東）列
-    published_date: '2026-05-14'
-    publisher: 華容股份有限公司
-    quote_check: found
-    title: 華容股份有限公司及子公司115年第一季合併財務報告
-    url: https://www.hjc.com.tw/doc/Investor/Inv-Finance/Fin-Reports/115Q1-Consolidated.pdf
-  tw.5328#e12:
-    locator: 第11頁，合併財務報表編製主體表，富晨科技投資富佐科技列
-    published_date: '2026-05-14'
-    publisher: 華容股份有限公司
-    quote_check: found
-    title: 華容股份有限公司及子公司115年第一季合併財務報告
-    url: https://www.hjc.com.tw/doc/Investor/Inv-Finance/Fin-Reports/115Q1-Consolidated.pdf
-  tw.5328#e2:
-    locator: 印刷頁69，AI算力成長與電源架構變革；PDF第73頁
+    title: 華容股份有限公司 114 年度年報
+    url: https://www.hjc.com.tw/doc/Investor/Inv-Governance/Gov-Shareholder/Sha-Report/114AnnualReport.pdf#page=70
+  tw.5328#e02:
+    locator: 第 66 頁，營業比重
     published_date: '2026-04-29'
     publisher: 華容股份有限公司
     quote_check: found
-    title: 華容股份有限公司114年度年報
-    url: https://www.hjc.com.tw/doc/Investor/Inv-Governance/Gov-Shareholder/Sha-Report/114AnnualReport.pdf
-  tw.5328#e3:
-    locator: 印刷頁69，電動車與車用電子應用；PDF第73頁
-    published_date: '2026-04-29'
-    publisher: 華容股份有限公司
-    quote_check: found
-    title: 華容股份有限公司114年度年報
-    url: https://www.hjc.com.tw/doc/Investor/Inv-Governance/Gov-Shareholder/Sha-Report/114AnnualReport.pdf
-  tw.5328#e4:
-    locator: 產品頁標題
+    title: 華容股份有限公司 114 年度年報
+    url: https://www.hjc.com.tw/doc/Investor/Inv-Governance/Gov-Shareholder/Sha-Report/114AnnualReport.pdf#page=70
+  tw.5328#e03:
+    locator: 產品分類標題
     published_date: null
     publisher: 華容股份有限公司
     quote_check: not_found
     title: Metallized Polyester Capacitors
     url: https://www.hjc.com.tw/Products/Prod-MPP
-  tw.5328#e5:
-    locator: Products產品分類導覽
+  tw.5328#e04:
+    locator: 產品分類標題
     published_date: null
     publisher: 華容股份有限公司
     quote_check: not_found
-    title: 華容官網產品分類
-    url: https://www.hjc.com.tw/
-  tw.5328#e6:
-    locator: 產品頁標題及Class等級表
+    title: Metallized Polypropylene Capacitors
+    url: https://www.hjc.com.tw/Products/Prod-MPEC
+  tw.5328#e05:
+    locator: 產品分類標題
     published_date: null
     publisher: 華容股份有限公司
     quote_check: not_found
     title: EMI Suppression Capacitors
     url: https://www.hjc.com.tw/Products/Prod-EMI
-  tw.5328#e7:
-    locator: 產品頁標題
+  tw.5328#e06:
+    locator: 產品分類標題
     published_date: null
     publisher: 華容股份有限公司
     quote_check: not_found
     title: Power Film Capacitors
     url: https://www.hjc.com.tw/Products/Prod-PowerFilm
-  tw.5328#e8:
-    locator: 第11頁，合併財務報表編製主體表，華容國際列
-    published_date: '2026-05-14'
+  tw.5328#e07:
+    locator: 正文第 2 段
+    published_date: '2025-08-12'
+    publisher: MoneyDJ 理財網
+    quote_check: found
+    title: 華容布局新應用市場領域，增添營運動能
+    url: https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=8c69491f-997f-4cc9-a84b-68fc12c3d0ff
+  tw.5328#e08:
+    locator: 第 69 頁，AI 電力架構與市場布局
+    published_date: '2026-04-29'
     publisher: 華容股份有限公司
     quote_check: found
-    title: 華容股份有限公司及子公司115年第一季合併財務報告
-    url: https://www.hjc.com.tw/doc/Investor/Inv-Finance/Fin-Reports/115Q1-Consolidated.pdf
-  tw.5328#e9:
-    locator: 第11頁，合併財務報表編製主體表，華容電子列
-    published_date: '2026-05-14'
+    title: 華容股份有限公司 114 年度年報
+    url: https://www.hjc.com.tw/doc/Investor/Inv-Governance/Gov-Shareholder/Sha-Report/114AnnualReport.pdf#page=73
+  tw.5328#e09:
+    locator: 正文第 2 段，公司說明
+    published_date: '2026-06-26'
+    publisher: 自由時報
+    quote_check: found
+    title: 焦點股》華容：薄膜電容發威 連兩日衝漲停
+    url: https://ec.ltn.com.tw/amp/article/breakingnews/5484575
+  tw.5328#e10:
+    locator: 第 69 頁，電動車及車用電子應用
+    published_date: '2026-04-29'
     publisher: 華容股份有限公司
     quote_check: found
-    title: 華容股份有限公司及子公司115年第一季合併財務報告
-    url: https://www.hjc.com.tw/doc/Investor/Inv-Finance/Fin-Reports/115Q1-Consolidated.pdf
+    title: 華容股份有限公司 114 年度年報
+    url: https://www.hjc.com.tw/doc/Investor/Inv-Governance/Gov-Shareholder/Sha-Report/114AnnualReport.pdf#page=73
+  tw.5328#e11:
+    locator: 股東會報導首段
+    published_date: '2018-06-13'
+    publisher: 鉅亨網
+    quote_check: found
+    title: 華容打入中國車廠供應鏈 出貨充電樁電容
+    url: https://news.cnyes.com/news/id/4143274
+  tw.5328#e12:
+    locator: 第 72 頁，未來研發計畫
+    published_date: '2026-04-29'
+    publisher: 華容股份有限公司
+    quote_check: found
+    title: 華容股份有限公司 114 年度年報
+    url: https://www.hjc.com.tw/doc/Investor/Inv-Governance/Gov-Shareholder/Sha-Report/114AnnualReport.pdf#page=76
+  tw.5328#e13:
+    locator: 正文，華容兩岸產品應用別
+    published_date: '2022-01-12'
+    publisher: MoneyDJ 理財網
+    quote_check: found
+    title: 擴產設備全到位Q1訂單已滿，華容成長動能足
+    url: https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=7180bf9f-e958-4087-9810-55082011f390
+  tw.5328#e14:
+    locator: 第 1 頁，公司名稱
+    published_date: null
+    publisher: 臺灣證券交易所
+    quote_check: found
+    title: 臺灣證券交易所個股資訊，2308 台達電
+    url: https://www.twse.com.tw/pdf/ch/2308_ch.pdf#page=1
+  tw.5328#e15:
+    locator: 第 65 頁，附表四，關係人進銷貨
+    published_date: '2026-11-18'
+    publisher: 華容股份有限公司
+    quote_check: found
+    title: 華容股份有限公司及子公司 115 年第三季合併財務報告
+    url: https://www.hjc.com.tw/doc/Investor/Inv-Finance/Fin-Reports/115Q3-Consolidated.pdf#page=65
+  tw.5328#e16:
+    locator: 第 66 頁，附表五，華容國際持股
+    published_date: '2026-11-18'
+    publisher: 華容股份有限公司
+    quote_check: found
+    title: 華容股份有限公司及子公司 115 年第三季合併財務報告
+    url: https://www.hjc.com.tw/doc/Investor/Inv-Finance/Fin-Reports/115Q3-Consolidated.pdf#page=66
+  tw.5328#e17:
+    locator: 第 66 頁，附表五，華容電子持股
+    published_date: '2026-11-18'
+    publisher: 華容股份有限公司
+    quote_check: found
+    title: 華容股份有限公司及子公司 115 年第三季合併財務報告
+    url: https://www.hjc.com.tw/doc/Investor/Inv-Finance/Fin-Reports/115Q3-Consolidated.pdf#page=66
+  tw.5328#e18:
+    locator: 第 13 頁，合併財務報表編製主體，富晨科技
+    published_date: '2026-11-18'
+    publisher: 華容股份有限公司
+    quote_check: found
+    title: 華容股份有限公司及子公司 115 年第三季合併財務報告
+    url: https://www.hjc.com.tw/doc/Investor/Inv-Finance/Fin-Reports/115Q3-Consolidated.pdf#page=13
+  tw.5328#e19:
+    locator: 第 13 頁，合併財務報表編製主體，華容電子廣東
+    published_date: '2026-11-18'
+    publisher: 華容股份有限公司
+    quote_check: found
+    title: 華容股份有限公司及子公司 115 年第三季合併財務報告
+    url: https://www.hjc.com.tw/doc/Investor/Inv-Finance/Fin-Reports/115Q3-Consolidated.pdf#page=13
+  tw.5328#e20:
+    locator: 華容電子廣東，東莞地址
+    published_date: null
+    publisher: 華容股份有限公司
+    quote_check: not_found
+    title: 華容股份有限公司聯絡資訊
+    url: https://www.hjc.com.tw/Contact
+  tw.5328#e21:
+    locator: 第 13 頁，合併財務報表編製主體，富佐科技
+    published_date: '2026-11-18'
+    publisher: 華容股份有限公司
+    quote_check: found
+    title: 華容股份有限公司及子公司 115 年第三季合併財務報告
+    url: https://www.hjc.com.tw/doc/Investor/Inv-Finance/Fin-Reports/115Q3-Consolidated.pdf#page=13
+  tw.5328#e22:
+    locator: 第 31 頁，透過損益按公允價值衡量之金融資產，第 2 款
+    published_date: '2026-11-18'
+    publisher: 華容股份有限公司
+    quote_check: found
+    title: 華容股份有限公司及子公司 115 年第三季合併財務報告
+    url: https://www.hjc.com.tw/doc/Investor/Inv-Finance/Fin-Reports/115Q3-Consolidated.pdf#page=31
+  tw.5328#e23:
+    locator: 公司名稱及董監事資料
+    published_date: null
+    publisher: 經濟部
+    quote_check: found
+    title: 敦品貳號創新投資股份有限公司商工登記
+    url: https://findbiz.nat.gov.tw/fts/company/00058224
+  tw.5328#e24:
+    locator: 第 31 頁，透過損益按公允價值衡量之金融資產，第 3 款
+    published_date: '2026-11-18'
+    publisher: 華容股份有限公司
+    quote_check: found
+    title: 華容股份有限公司及子公司 115 年第三季合併財務報告
+    url: https://www.hjc.com.tw/doc/Investor/Inv-Finance/Fin-Reports/115Q3-Consolidated.pdf#page=31
+  tw.5328#e25:
+    locator: 產業說明，中游
+    published_date: null
+    publisher: 證券櫃檯買賣中心
+    quote_check: found
+    title: 產業價值鏈資訊平台，被動元件產業鏈簡介
+    url: https://ic.tpex.org.tw/introduce.php?ic=J000&stk_code=3313
+  tw.5328#e27:
+    locator: 第 9 頁，公司沿革
+    published_date: '2026-11-18'
+    publisher: 華容股份有限公司
+    quote_check: found
+    title: 華容股份有限公司及子公司 115 年第三季合併財務報告
+    url: https://www.hjc.com.tw/doc/Investor/Inv-Finance/Fin-Reports/115Q3-Consolidated.pdf#page=9
+  tw.5328#e28:
+    locator: 公司里程碑，2011 年
+    published_date: null
+    publisher: 華容股份有限公司
+    quote_check: not_found
+    title: 華容股份有限公司公司簡介
+    url: https://hjc.com.tw/About/About
+  tw.5328#e29:
+    locator: 第 66 頁，附表五註四
+    published_date: '2026-11-18'
+    publisher: 華容股份有限公司
+    quote_check: found
+    title: 華容股份有限公司及子公司 115 年第三季合併財務報告
+    url: https://www.hjc.com.tw/doc/Investor/Inv-Finance/Fin-Reports/115Q3-Consolidated.pdf#page=66
+  tw.5328#e30:
+    locator: 第 64 頁，附表三，華容母公司期末持有之有價證券
+    published_date: '2026-11-18'
+    publisher: 華容股份有限公司
+    quote_check: found
+    title: 華容股份有限公司及子公司 115 年第三季合併財務報告
+    url: https://www.hjc.com.tw/doc/Investor/Inv-Finance/Fin-Reports/115Q3-Consolidated.pdf#page=64

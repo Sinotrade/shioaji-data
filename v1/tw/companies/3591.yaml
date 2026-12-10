@@ -17,48 +17,96 @@ industry:
   l3: disp.led
   l3_name: LED 與 Micro／Mini LED
   l3_name_en: LED & Micro/Mini LED
-primary_chain_position: not_applicable
-summary_short: 以LED照明、車用照明及傳感器元件的設計製造與銷售為主要業務。
-summary_long: 艾笛森主要研發、製造及銷售LED照明、車用照明與傳感器元件。2025年合併營收中，LED照明占47.94%、LED車用產品占46.44%、傳感器元件占4.53%，其他占1.09%。照明與車用產品均涵蓋元件、模組及成品，並提供LDMS照明設計製造整合服務。公司另有支援三維感測、飛行時間與結構光應用的VCSEL產品。集團製造子公司包括艾特光電、東莞艾笛森、揚州艾笛森及揚州艾特。
+primary_chain_position: midstream
+summary_short: 主要銷售一般及車用LED元件、模組與成品，另有光電感測元件。
+summary_long: 艾笛森以LED照明及車用照明為主要收入來源。2025年合併營收中，LED照明占47.94%，車用產品占46.44%，感測器元件占4.53%。照明業務透過LDMS提供客製化設計與製造，涵蓋LED元件、模組與燈具成品。2026年第三季車用產品占合併營收49%，其中模組占車用營收47%，為車用產品線最大項目。感測產品包括可用於掃地機器人碰撞偵測的ITR光電開關。2026年11月，董事會通過由全資子公司艾發投資與宏巍國際合資設立艾斯光學，公告規劃由艾發投資出資新台幣165萬元並持股55%。
 segments:
 - evidence_ids:
-  - e2
-  id: seg_lighting
+  - e03
+  id: lighting
   name: LED照明產品
   period: '2025'
   revenue_share_pct: 47.94
 - evidence_ids:
-  - e2
-  id: seg_automotive
+  - e03
+  id: automotive
   name: LED車用產品
   period: '2025'
   revenue_share_pct: 46.44
 - evidence_ids:
-  - e2
-  id: seg_sensor
-  name: 傳感器元件
+  - e03
+  id: sensing
+  name: 感測器元件
   period: '2025'
   revenue_share_pct: 4.53
 - evidence_ids:
-  - e2
-  id: seg_other
+  - e03
+  id: other
   name: 其他
   period: '2025'
   revenue_share_pct: 1.09
-main_theme: theme.vcsel
+main_theme: theme.ev
 themes:
 - also: []
-  stage: module
-  theme: theme.vcsel
-  tier: downstream
+  stage: parts
+  theme: theme.ev
+  tier: midstream
+- also: []
+  stage: components
+  theme: theme.robotics
+  tier: upstream
 relations:
-  subsidiaries:
-  - as_of: '2026-06-30'
+  competitors:
+  - as_of: 2026-12
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 透過Ledison Opto Corporation持有的製造子公司
+    detail: 車燈用LED封裝元件
     details:
-    - 透過Ledison Opto Corporation持有的製造子公司
+    - 車燈用LED封裝元件
+    edge: e62209fd732a8
+    evidence_level: primary
+    id: tw.2393
+    name: 億光
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  partners:
+  - as_of: 2026-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: LED及光電元件授權通路
+    details:
+    - LED及光電元件授權通路
+    edge: e947aa5eb0da2
+    evidence_level: primary
+    id: org.millennium-semiconductors-india
+    name: Millennium Semiconductors India Private Limited
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  subsidiaries:
+  - as_of: '2026-12-01'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 透過艾發投資控制的光學設計公司
+    details:
+    - 透過艾發投資控制的光學設計公司
+    edge: ef7aeac6a7bb4
+    evidence_level: primary
+    id: org.ais-optics
+    name: 艾斯光學股份有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2026-09
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 光電產品生產及銷售
+    details:
+    - 光電產品生產及銷售
     edge: e1ecaa03dc9bc
     evidence_level: primary
     id: org.dongguan-edison-opto
@@ -67,40 +115,54 @@ relations:
     share_basis: null
     share_pct: null
     weight: 1
-  - as_of: '2026-06-30'
+  - as_of: 2026-09
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 直接持有的光電產品製造子公司
+    detail: 全資投資子公司
     details:
-    - 直接持有的光電產品製造子公司
-    edge: e4aa56ca09e32
+    - 全資投資子公司
+    edge: ef232299ca2ff
     evidence_level: primary
-    id: org.edison-litek-opto-taiwan
+    id: org.edison-investment
+    name: 艾發投資股份有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2026-09
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 車用光電產品生產及銷售
+    details:
+    - 車用光電產品生產及銷售
+    edge: e53867ae1e848
+    evidence_level: primary
+    id: org.edison-litek-opto
     name: 艾特光電股份有限公司
     ranking_basis: unranked
     share_basis: null
     share_pct: null
     weight: 1
-  - as_of: '2026-06-30'
+  - as_of: 2026-09
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 透過Edison-Litek Opto Corporation Limited持有的製造子公司
+    detail: 美國光電產品銷售子公司
     details:
-    - 透過Edison-Litek Opto Corporation Limited持有的製造子公司
-    edge: e0a9b359c3ea5
+    - 美國光電產品銷售子公司
+    edge: ebd26a178c42e
     evidence_level: primary
-    id: org.yangzhou-edison-litek-opto
-    name: 揚州艾特光電有限公司
+    id: org.edison-opto-usa
+    name: Edison Opto USA Corporation
     ranking_basis: unranked
     share_basis: null
     share_pct: null
     weight: 1
-  - as_of: '2026-06-30'
+  - as_of: 2026-09
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 透過Best Opto及Best Led持有的製造子公司
+    detail: 光電產品生產及銷售
     details:
-    - 透過Best Opto及Best Led持有的製造子公司
+    - 光電產品生產及銷售
     edge: eddb9169da728
     evidence_level: primary
     id: org.yangzhou-edison-opto
@@ -109,7 +171,192 @@ relations:
     share_basis: null
     share_pct: null
     weight: 1
+  suppliers:
+  - as_of: 2025-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: LED晶片供應
+    details:
+    - LED晶片供應
+    edge: e297f92b4e7c5
+    evidence_level: primary
+    id: cn.600703
+    name: 三安光電
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2025-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: LED晶片供應
+    details:
+    - LED晶片供應
+    edge: e011c62f7e91a
+    evidence_level: primary
+    id: org.ennostar-corporation
+    name: Ennostar Corporation
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2025-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: LED用螢光粉
+    details:
+    - LED用螢光粉
+    edge: e385830808185
+    evidence_level: primary
+    id: org.intematix
+    name: Intematix
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2025-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: LED用螢光粉
+    details:
+    - LED用螢光粉
+    edge: ed45966dd7515
+    evidence_level: primary
+    id: org.mitsubishi
+    name: Mitsubishi
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2025-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: LED晶片供應
+    details:
+    - LED晶片供應
+    edge: e328e290f5cb0
+    evidence_level: primary
+    id: tw.4956
+    name: 光鋐
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
   transactions:
+  - amount: 新臺幣432,880仟元（含稅）
+    as_of: '2026-09-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 綠意領航一號預售房地
+    details:
+    - 綠意領航一號預售房地
+    - 取得中壢綠意領航一號廠辦
+    edge: e02720a2b0174
+    event_date: '2024-11-11'
+    events:
+    - amount: 新臺幣432,880仟元（含稅）
+      detail: 綠意領航一號預售房地
+      event_date: '2024-11-11'
+    - amount: 新台幣432,880仟元（含稅）
+      detail: 取得中壢綠意領航一號廠辦
+      event_date: '2024-11-11'
+    evidence_level: primary
+    id: tw.2596
+    name: 綠意
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 2
+  - amount: 新台幣91,875仟元
+    as_of: '2026-08-06'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 認購艾特光電2024年現金增資
+    details:
+    - 認購艾特光電2024年現金增資
+    - 擬參與艾特光電2026年現金增資
+    edge: e70b138274623
+    event_date: '2024-09-26'
+    events:
+    - amount: null
+      detail: 擬參與艾特光電2026年現金增資
+      event_date: '2026-08-06'
+    - amount: 新台幣91,875仟元
+      detail: 認購艾特光電2024年現金增資
+      event_date: '2024-09-26'
+    evidence_level: primary
+    id: org.edison-litek-opto
+    name: 艾特光電股份有限公司
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: 新台幣200,000仟元
+    as_of: 2025-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 出售中和廠辦予子公司
+    details:
+    - 出售中和廠辦予子公司
+    edge: e7478d5d3089b
+    event_date: '2025-08-07'
+    events:
+    - amount: 新台幣200,000仟元
+      detail: 出售中和廠辦予子公司
+      event_date: '2025-08-07'
+    evidence_level: primary
+    id: org.edison-litek-opto
+    name: 艾特光電股份有限公司
+    ranking_basis: unranked
+    role: seller
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: USD 1,000仟元
+    as_of: 2026-01
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 艾特光電2025年增持香港子公司
+    details:
+    - 艾特光電2025年增持香港子公司
+    - 艾特光電2026年增持香港子公司
+    edge: e56fe4ec6b24a
+    event_date: null
+    events:
+    - amount: USD 1,000仟元
+      detail: 艾特光電2025年增持香港子公司
+      event_date: null
+    evidence_level: primary
+    id: org.edison-litek-opto-hk
+    name: Edison-Litek Opto Corporation Limited
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: 新台幣165萬元
+    as_of: '2026-11-09'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 艾發投資與宏巍國際合資設立艾斯光學
+    details:
+    - 艾發投資與宏巍國際合資設立艾斯光學
+    edge: e61d1b2382f94
+    event_date: '2026-11-09'
+    events:
+    - amount: 新台幣165萬元
+      detail: 艾發投資與宏巍國際合資設立艾斯光學
+      event_date: '2026-11-09'
+    evidence_level: primary
+    id: org.hongwei-international
+    name: 宏巍國際股份有限公司
+    ranking_basis: unranked
+    role: party
+    share_basis: null
+    share_pct: null
+    weight: 1
   - amount: 新台幣1億6827.8萬元
     as_of: '2025-08-28'
     confidence: ai_cross_checked
@@ -131,67 +378,255 @@ relations:
     share_basis: null
     share_pct: null
     weight: 1
+unresolved_mentions:
+- 年報代號A4003的LED車用一階客戶，2025年占合併銷貨淨額19.94%，…
+- LED照明應用製造商或代理商、其他車用照明廠及光傳輸元件製造商。
+- 其他LED晶粒、支架、螢光粉、PCB基板及IC電子零件供應商。
+- 年報稱為Mitsubishi的螢光粉供應商，法律實體未明。
+- 艾特光電於2026年5月決議投資設立的美國子公司，公告時名稱未定（e31）。
 website: https://www.edison-opto.com.tw/
 tax_id: '12907747'
 incorporated: '2001-10-04'
 listed: '2010-11-12'
-as_of: '2026-10-23'
+as_of: '2026-12-03'
 confidence: ai_cross_checked
 has_research: true
 evidence:
-  tw.3591#e2:
-    locator: 印刷頁98，114年度主要產品及其占合併營收比重
+  tw.3591#e03:
+    locator: 第98頁，主要產品及其佔合併營收比重
+    published_date: '2026-05-04'
+    publisher: 艾笛森光電
+    quote_check: found
+    title: 艾笛森光電114年度年報
+    url: https://www.edison-opto.com.tw/uploads/files/shares/投資人專區/股東會/2026/1150426-艾笛森年報Final.pdf#page=102
+  tw.3591#e04:
+    locator: LDMS照明整合設計服務
     published_date: null
-    publisher: 艾笛森光電股份有限公司
+    publisher: 艾笛森光電
     quote_check: found
-    title: 114年度年報
-    url: https://www.edison-opto.com/uploads/files/shares/投資人專區/股東會/2026/1150426-艾笛森年報Final.pdf
-  tw.3591#e3:
-    locator: PDF第5頁，公司簡介
-    published_date: '2026-08-12'
-    publisher: 艾笛森光電股份有限公司
+    title: 艾笛森光電
+    url: https://www.edison-opto.com.tw/
+  tw.3591#e05:
+    locator: 法說報導，第三季產品組合
+    published_date: '2026-11-12'
+    publisher: MoneyDJ理財網
     quote_check: found
-    title: 2026年8月12日法人說明會簡報
-    url: https://www.edison-opto.com.tw/uploads/files/shares/投資人專區/法人說明會/2026/3591法說會簡報(中文)202608.pdf
-  tw.3591#e4:
-    locator: 公司簡介第二段
+    title: 艾笛森Q3連三季獲利；明年營運看樂觀
+    url: https://www.moneydj.com/KMDJ/news/newsviewer.aspx?a=4c159052-541a-4b9c-b749-8fcbfe68f232
+  tw.3591#e06:
+    locator: 第5頁，公司簡介及主要產品
+    published_date: '2026-11-12'
+    publisher: 艾笛森光電
+    quote_check: found
+    title: 2026年11月12日法人說明會簡報
+    url: https://www.edison-opto.com.tw/uploads/files/shares/投資人專區/法人說明會/2026/3591法說會簡報%28中文%29202609.pdf#page=5
+  tw.3591#e07:
+    locator: 三大核心功能解析，碰撞式偵測
+    published_date: '2026-03-19'
+    publisher: 艾笛森光電
+    quote_check: found
+    title: 掃地機器人——智慧家居市場的增長引擎
+    url: https://www.edison-opto.com.tw/news/articles/Robotic
+  tw.3591#e08:
+    locator: 法說會發言人說明
+    published_date: '2024-11-28'
+    publisher: 工商時報，工研院產科國際所收錄
+    quote_check: found
+    title: 艾笛森網羅團隊 跨足光傳輸
+    url: https://ieknet.iek.org.tw/ieknews/news_open.aspx?nsl_id=fdc94377e57e40fbb57e4a395542c9b2
+  tw.3591#e09:
+    locator: 車用陶瓷LED與應用
     published_date: null
-    publisher: 艾笛森光電股份有限公司
+    publisher: 艾笛森光電
     quote_check: found
-    title: 關於艾笛森
-    url: https://www.edison-opto.com.tw/about
-  tw.3591#e5:
-    locator: 產品介紹
+    title: 車用LED
+    url: https://www.edison-opto.com.tw/products/categories/Automotive-LEDs
+  tw.3591#e10:
+    locator: 第35頁，智慧財產風險因應
+    published_date: '2026-05-04'
+    publisher: 艾笛森光電
+    quote_check: found
+    title: 艾笛森光電114年度年報
+    url: https://www.edison-opto.com.tw/uploads/files/shares/投資人專區/股東會/2026/1150426-艾笛森年報Final.pdf#page=39
+  tw.3591#e11:
+    locator: 第20個PDF頁，轉投資公司更名註記
     published_date: null
-    publisher: 艾笛森光電股份有限公司
+    publisher: 富采控股
     quote_check: found
-    title: RVBH06R2S7806004｜VCSEL
-    url: https://www.edison-opto.com.tw/products/RVBH06R2S7806004
-  tw.3591#e6:
-    locator: 第18頁，附註十二子公司，2026年6月30日持股表
+    title: 富采控股115年股東常會議事手冊
+    url: https://www.ennostar.com/uploads/files/shares/Investors/shareholder/2026%E5%B9%B4%E5%B8%B8%E6%9C%83%E8%AD%B0%E4%BA%8B%E6%89%8B%E5%86%8A.pdf#page=20
+  tw.3591#e12:
+    locator: 第17個PDF頁，公司沿革及股份轉換
     published_date: null
-    publisher: 艾笛森光電股份有限公司
+    publisher: 富采控股
     quote_check: found
-    title: 115年第2季合併財務報告
-    url: https://www.edison-opto.com.tw/uploads/files/shares/投資人專區/財務報告/2026/EOC016A4202602-IFRS合併財務報告-S.pdf
-  tw.3591#e7:
-    locator: 第18頁，附註十二子公司，Ledison及東莞艾笛森列
+    title: 富采控股114年度合併財務報告
+    url: https://www.ennostar.com/uploads/files/shares/Investors/financial-report/114%E5%B9%B4%E5%BA%A6/114Q4%E5%90%88%E4%BD%B5%28%E4%B8%8A%E5%82%B3%E7%89%88%29.pdf#page=17
+  tw.3591#e13:
+    locator: 第19個PDF頁，車頭燈光源及售後市場
     published_date: null
-    publisher: 艾笛森光電股份有限公司
+    publisher: 經濟部產業發展署
     quote_check: found
-    title: 115年第2季合併財務報告
-    url: https://www.edison-opto.com.tw/uploads/files/shares/投資人專區/財務報告/2026/EOC016A4202602-IFRS合併財務報告-S.pdf
-  tw.3591#e8:
-    locator: 第18頁，附註十二子公司，Best Opto、Best Led及揚州艾笛森列
+    title: 車用照明產業研究，國際五大廠ADB與台廠布局
+    url: https://www.ida.gov.tw/ctlr?PRO=filepath.DownloadFile&f=executive&id=19434&t=f#page=19
+  tw.3591#e14:
+    locator: ALFS G Series可見光LED
     published_date: null
-    publisher: 艾笛森光電股份有限公司
+    publisher: 億光電子
     quote_check: found
-    title: 115年第2季合併財務報告
-    url: https://www.edison-opto.com.tw/uploads/files/shares/投資人專區/財務報告/2026/EOC016A4202602-IFRS合併財務報告-S.pdf
-  tw.3591#e9:
-    locator: 第18頁，附註十二子公司，揚州艾特列
+    title: Exterior Lighting/ALFS G Series
+    url: https://www.everlight.com/visible_led/category-automotive_led/exterior_lighting__alfs_g_series-2/
+  tw.3591#e15:
+    locator: Edison產品線授權經銷標題
     published_date: null
-    publisher: 艾笛森光電股份有限公司
+    publisher: Millennium Semiconductors India Private Limited
     quote_check: found
-    title: 115年第2季合併財務報告
-    url: https://www.edison-opto.com.tw/uploads/files/shares/投資人專區/財務報告/2026/EOC016A4202602-IFRS合併財務報告-S.pdf
+    title: 'Millennium Semiconductors: Authorized Edison Distributor'
+    url: https://www.millenniumsemi.com/linecard/edison/
+  tw.3591#e16:
+    locator: 附註，列入合併財務報告之子公司
+    published_date: null
+    publisher: 艾笛森光電，FinancialFilings收錄
+    quote_check: unreachable
+    title: 艾笛森光電115年第三季合併財務報告
+    url: https://financialfilings.com/filings/edison-opto-3591/interim-quarterly-report/2026/76081562/
+  tw.3591#e17:
+    locator: 附註，列入合併財務報告之子公司
+    published_date: null
+    publisher: 艾笛森光電，FinancialFilings收錄
+    quote_check: unreachable
+    title: 艾笛森光電115年第三季合併財務報告
+    url: https://financialfilings.com/filings/edison-opto-3591/interim-quarterly-report/2026/76081562/
+  tw.3591#e18:
+    locator: 附註，列入合併財務報告之子公司
+    published_date: null
+    publisher: 艾笛森光電，FinancialFilings收錄
+    quote_check: unreachable
+    title: 艾笛森光電115年第三季合併財務報告
+    url: https://financialfilings.com/filings/edison-opto-3591/interim-quarterly-report/2026/76081562/
+  tw.3591#e19:
+    locator: 附註，列入合併財務報告之子公司
+    published_date: null
+    publisher: 艾笛森光電，FinancialFilings收錄
+    quote_check: unreachable
+    title: 艾笛森光電115年第三季合併財務報告
+    url: https://financialfilings.com/filings/edison-opto-3591/interim-quarterly-report/2026/76081562/
+  tw.3591#e20:
+    locator: 附註，列入合併財務報告之子公司
+    published_date: null
+    publisher: 艾笛森光電，FinancialFilings收錄
+    quote_check: unreachable
+    title: 艾笛森光電115年第三季合併財務報告
+    url: https://financialfilings.com/filings/edison-opto-3591/interim-quarterly-report/2026/76081562/
+  tw.3591#e22:
+    locator: 第418個PDF頁，重大不動產取得表
+    published_date: null
+    publisher: 艾笛森光電
+    quote_check: found
+    title: 發行國內第四次無擔保轉換公司債公開說明書
+    url: https://www.edison-opto.com.tw/uploads/files/shares/投資人專區/公開說明書/2024年11月-發行國內第四次無擔保轉換公司債.pdf#page=418
+  tw.3591#e23:
+    locator: 第56頁，重大承諾及或有事項
+    published_date: null
+    publisher: 艾笛森光電
+    quote_check: found
+    title: 艾笛森光電114年度個體財務報告
+    url: https://www.edison-opto.com.tw/uploads/files/shares/投資人專區/財務報告/2025/艾笛森114Q4個體財務報告-FINAL%28印%29.pdf#page=56
+  tw.3591#e24:
+    locator: 2026年公司沿革
+    published_date: null
+    publisher: 艾笛森光電
+    quote_check: found
+    title: 艾笛森大事記
+    url: https://www.edison-opto.com.tw/about/history
+  tw.3591#e25:
+    locator: 2025年8月7日第五屆第1次會議
+    published_date: null
+    publisher: 艾笛森光電
+    quote_check: found
+    title: 審計委員會運作
+    url: https://www.edison-opto.com.tw/esg/Governance/Functional-Committees/Audit-Committee
+  tw.3591#e26:
+    locator: 第54頁，關係人交易，處分不動產、廠房及設備
+    published_date: null
+    publisher: 艾笛森光電
+    quote_check: found
+    title: 艾笛森光電114年度個體財務報告
+    url: https://www.edison-opto.com.tw/uploads/files/shares/投資人專區/財務報告/2025/艾笛森114Q4個體財務報告-FINAL%28印%29.pdf#page=55
+  tw.3591#e27:
+    locator: 第72個PDF頁，資金用途及艾特光電現金增資
+    published_date: null
+    publisher: 艾笛森光電
+    quote_check: unreachable
+    title: 艾笛森光電國內第四次無擔保轉換公司債公開說明書
+    url: https://www.edison-opto.com.tw/_i/assets/file/publicspecification/127bba488fa90c1ab1a402efa5344b8d.pdf#page=72
+  tw.3591#e28:
+    locator: 第29個PDF頁，艾特光電現金增資
+    published_date: null
+    publisher: 艾笛森光電
+    quote_check: found
+    title: 艾笛森光電113年度合併財務報告
+    url: https://www.edison-opto.com.tw/uploads/files/shares/投資人專區/財務報告/2024/2024年第四季合併財務報告%28中文%29.pdf#page=29
+  tw.3591#e29:
+    locator: 第32頁，採用權益法之投資，註1
+    published_date: null
+    publisher: 艾笛森光電
+    quote_check: found
+    title: 艾笛森光電114年度個體財務報告
+    url: https://www.edison-opto.com.tw/uploads/files/shares/投資人專區/財務報告/2025/艾笛森114Q4個體財務報告-FINAL%28印%29.pdf#page=32
+  tw.3591#e30:
+    locator: 附註，列入合併財務報告之子公司，註1
+    published_date: null
+    publisher: 艾笛森光電，FinancialFilings收錄
+    quote_check: unreachable
+    title: 艾笛森光電115年第三季合併財務報告
+    url: https://financialfilings.com/filings/edison-opto-3591/interim-quarterly-report/2026/76081562/
+  tw.3591#e31:
+    locator: 公告第1項
+    published_date: '2026-05-28'
+    publisher: 艾笛森光電，MoneyDJ轉載公開資訊觀測站公告
+    quote_check: found
+    title: 代子公司艾特光電公告董事會決議投資設立美國子公司
+    url: https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=874d703d-41a0-4b61-bd81-20fac02c9e02
+  tw.3591#e32:
+    locator: 公告第5項
+    published_date: '2026-05-28'
+    publisher: 艾笛森光電，MoneyDJ轉載公開資訊觀測站公告
+    quote_check: found
+    title: 代子公司艾特光電公告董事會決議投資設立美國子公司
+    url: https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=874d703d-41a0-4b61-bd81-20fac02c9e02
+  tw.3591#e33:
+    locator: 公告第16項，母公司認購安排
+    published_date: '2026-08-06'
+    publisher: 艾笛森光電，MoneyDJ轉載公開資訊觀測站公告
+    quote_check: found
+    title: 子公司艾特光電決議辦理現金增資發行新股
+    url: https://m.moneydj.com/f1a.aspx?a=fa2dcdfc-550b-4ef0-94d9-7c6f8a747d50&c=MB07
+  tw.3591#e34:
+    locator: 公告第6項，交易相對人
+    published_date: '2026-11-09'
+    publisher: 艾笛森光電，MoneyDJ轉載公開資訊觀測站公告
+    quote_check: found
+    title: 公告本公司之子公司設立合資光學公司
+    url: https://6480.moneydj.com/z/zf/zfz/zfzNStk_7F99BDD8-3AEF-433C-A086-C71ADD0D3FB4.djhtm
+  tw.3591#e35:
+    locator: 公告第14項，預計投資金額及持股
+    published_date: '2026-11-09'
+    publisher: 艾笛森光電，MoneyDJ轉載公開資訊觀測站公告
+    quote_check: found
+    title: 公告本公司之子公司設立合資光學公司
+    url: https://6480.moneydj.com/z/zf/zfz/zfzNStk_7F99BDD8-3AEF-433C-A086-C71ADD0D3FB4.djhtm
+  tw.3591#e36:
+    locator: 第78個PDF頁，統一編號84139252
+    published_date: '2026-06-05'
+    publisher: 經濟部商工行政服務入口網
+    quote_check: found
+    title: 115年05月公司變更登記清冊
+    url: https://serv.gcis.nat.gov.tw/pub/cmpy/reportAction.do?fileName=11505ALC.pdf&method=report&reportClass=cmpy&subPath=11505#page=78
+  tw.3591#e37:
+    locator: 公司資料，統一編號62033293及設立日期
+    published_date: null
+    publisher: 公司登記資料查詢網
+    quote_check: found
+    title: 艾斯光學股份有限公司
+    url: https://www.findcompany.com.tw/%E8%89%BE%E6%96%AF%E5%85%89%E5%AD%B8%E8%82%A1%E4%BB%BD%E6%9C%89%E9%99%90%E5%85%AC%E5%8F%B8

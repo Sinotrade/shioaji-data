@@ -26,53 +26,25 @@ chain_stage:
   stage_name: IP 與 IC 設計
   tier: upstream
 primary_chain_position: upstream
-summary_short: 以MOSFET為主，從事功率半導體元件設計、應用服務與銷售。
-summary_long: 博盛半導體以MOSFET功率元件的設計與供應為主要業務，公司揭露本身沒有生產線。產品範圍涵蓋消費性中低壓MOSFET與工業用高壓高功率IGBT，官網亦列有1200V SiC MOSFET，並揭露已開發第一代650V GaN HEMT。另提供DrMOS與SPS產品資訊，其中SPS型號PID3190A標示為工程樣品。依2026年3月法說揭露，2025年應用營收以其他類別33%最高，其次為交換式電源18%及車用16.5%，伺服器占4.5%。
+summary_short: 設計銷售功率MOSFET等功率半導體元件，並提供應用服務。
+summary_long: 博盛半導體設計、開發及銷售以功率MOSFET為主的功率半導體元件，並提供應用服務。公司負責元件設計，晶圓製造與封裝測試委外，成品透過經銷商銷售。2025年功率半導體元件占合併營收100%，其中車規產品占總營收16.5%，應用包括車頭燈、儀表板、空調及馬達。公司推出用於AI伺服器電源管理的熱插拔MOSFET，並已出貨供電源供應器與電池備援系統使用。第三代半導體產品包括碳化矽MOSFET與第一代650V氮化鎵HEMT。
 segments:
 - evidence_ids:
-  - e7
-  id: seg.bms
-  name: 電池管理系統應用
+  - e01
+  id: power_devices
+  name: 功率半導體元件
   period: '2025'
-  revenue_share_pct: 10
-- evidence_ids:
-  - e7
-  id: seg.motor
-  name: 馬達應用
-  period: '2025'
-  revenue_share_pct: 8
-- evidence_ids:
-  - e7
-  id: seg.automotive
-  name: 車用應用
-  period: '2025'
-  revenue_share_pct: 16.5
-- evidence_ids:
-  - e7
-  id: seg.pc
-  name: 個人電腦應用
-  period: '2025'
-  revenue_share_pct: 10
-- evidence_ids:
-  - e7
-  id: seg.smps
-  name: 交換式電源供應器應用
-  period: '2025'
-  revenue_share_pct: 18
-- evidence_ids:
-  - e7
-  id: seg.server
-  name: 伺服器應用
-  period: '2025'
-  revenue_share_pct: 4.5
-- evidence_ids:
-  - e7
-  id: seg.others
-  name: 其他應用
-  period: '2025'
-  revenue_share_pct: 33
-main_theme: theme.sic
+  revenue_share_pct: 100
+main_theme: theme.ev
 themes:
+- also: []
+  stage: materials
+  theme: theme.ev
+  tier: upstream
+- also: []
+  stage: components
+  theme: theme.ai_server
+  tier: midstream
 - also: []
   stage: devices
   theme: theme.sic
@@ -81,62 +53,415 @@ themes:
   stage: devices
   theme: theme.gan
   tier: midstream
+relations:
+  competitors:
+  - as_of: '2025-11-26'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 伺服器電源熱插拔MOSFET
+    details:
+    - 伺服器電源熱插拔MOSFET
+    edge: e7831f909fc98
+    evidence_level: primary
+    id: eu.IFX
+    name: Infineon Technologies AG
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2026-03
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 伺服器電源熱插拔MOSFET
+    details:
+    - 伺服器電源熱插拔MOSFET
+    edge: e007735745dc4
+    evidence_level: primary
+    id: org.nexperia
+    name: Nexperia
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2024-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 功率MOSFET
+    details:
+    - 功率MOSFET
+    edge: e4ffa90ddbd85
+    evidence_level: primary
+    id: tw.3317
+    name: 尼克森
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2024-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 功率MOSFET
+    details:
+    - 功率MOSFET
+    edge: e4e6902c96b97
+    evidence_level: primary
+    id: tw.6435
+    name: 大中
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2024-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: DrMOS
+    details:
+    - DrMOS
+    edge: e93380a7f03b1
+    evidence_level: other
+    id: tw.6719
+    name: 力智
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2024-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 功率MOSFET
+    details:
+    - 功率MOSFET
+    edge: e3eb29de6a562
+    evidence_level: primary
+    id: tw.8261
+    name: 富鼎
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  customers:
+  - as_of: '2024-12-31'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 採購，品項未揭露
+    details:
+    - 採購，品項未揭露
+    edge: eacd985a4c1e3
+    evidence_level: primary
+    id: tw.2481
+    name: 強茂
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2025-12-02'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 採購及代理MOSFET
+    details:
+    - 採購及代理MOSFET
+    edge: efdfef9203184
+    evidence_level: primary
+    id: tw.3114
+    name: 好德
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  partners:
+  - as_of: 2024-10
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: IC開發合作
+    details:
+    - IC開發合作
+    edge: e91beeb2b964f
+    evidence_level: primary
+    id: org.chip-gan-power-semiconductor
+    name: 晶炫半導體股份有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2026-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 功率元件代理
+    details:
+    - 功率元件代理
+    edge: ebb298d57089e
+    evidence_level: primary
+    id: org.hawyang-semiconductor
+    name: 浩陽半導體股份有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2025-12-31'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 博盛產品通路授權
+    details:
+    - 博盛產品通路授權
+    edge: e76ec9d4fd167
+    evidence_level: primary
+    id: org.tw-sunlord-electronics
+    name: 台灣商絡電子有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  subsidiaries:
+  - as_of: '2025-12-31'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 香港全資子公司
+    details:
+    - 香港全資子公司
+    edge: e9869fdf66968
+    evidence_level: primary
+    id: org.potens-semiconductor-hong-kong
+    name: 博盛(香港)半導體股份有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  suppliers:
+  - as_of: '2025-12-31'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 供貨，品項未揭露
+    details:
+    - 供貨，品項未揭露
+    edge: e157cd85b13b9
+    evidence_level: primary
+    id: tw.2434
+    name: 統懋
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2025-03-18'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 竹北建築設計委託及工程承攬
+    details:
+    - 竹北建築設計委託及工程承攬
+    edge: eb35d28a5225e
+    evidence_level: primary
+    id: tw.6139
+    name: 亞翔
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
 unresolved_mentions:
-- 香港子公司：公司永續報告確認其存在，但本次取得的第一手來源未確認正式名稱與持股…
+- 博盛2025年永續報告書所列晶圓代工及封裝測試業者，個別廠商名稱未揭露
+- 博盛2025年永續報告書所列主要客戶中的電子零組件製造商及未具名經銷商
+- 通過博盛車規產品驗證的日本及韓國車用零件廠商
+- 採用博盛MOSFET的AI伺服器電源供應器與電池備援系統客戶
+- 竹北研發中心的可靠度及失效分析儀器供應商
 website: http://www.potens-semi.com
 tax_id: '54808255'
 incorporated: '2014-04-30'
 listed: '2024-12-26'
-as_of: '2026-10-20'
+as_of: '2026-12-03'
 confidence: ai_cross_checked
 has_research: true
 evidence:
-  tw.7712#e1:
-    locator: 公司介紹，產品範圍
-    published_date: null
+  tw.7712#e01:
+    locator: 第8頁，營業比重，2024年及2025年欄
+    published_date: '2026-08-10'
     publisher: 博盛半導體股份有限公司
     quote_check: found
-    title: 關於博盛
-    url: https://potens-semi.com/?action=about
-  tw.7712#e2:
-    locator: 溫室氣體管理之盤查及驗證
-    published_date: null
-    publisher: 博盛半導體股份有限公司
-    quote_check: found
-    title: 環境面－溫室氣體管理
-    url: https://potens-semi.com/?action=esg&id=SJ9AMUJ4L5
-  tw.7712#e3:
+    title: 2025年永續報告書
+    url: https://www.potens-semi.com/framework/upload/files/%E5%8D%9A%E7%9B%9B%E5%8D%8A%E5%B0%8E%E9%AB%942025%E5%B9%B4%E6%B0%B8%E7%BA%8C%E5%A0%B1%E5%91%8A%E6%9B%B8.pdf
+  tw.7712#e02:
     locator: 第7頁，1.1營運概況
     published_date: '2025-08-08'
     publisher: 博盛半導體股份有限公司
     quote_check: found
     title: 2024年永續報告書
-    url: https://potens-semi.com/framework/upload/files/博盛半導體股份有限公司2024年永續報告書.pdf
-  tw.7712#e4:
-    locator: SiC MOSFET產品表，PDX017C120W列；V(BR)DSS欄
+    url: https://www.potens-semi.com/framework/upload/files/%E5%8D%9A%E7%9B%9B%E5%8D%8A%E5%B0%8E%E9%AB%94%E8%82%A1%E4%BB%BD%E6%9C%89%E9%99%90%E5%85%AC%E5%8F%B82024%E5%B9%B4%E6%B0%B8%E7%BA%8C%E5%A0%B1%E5%91%8A%E6%9B%B8.pdf#page=7
+  tw.7712#e03:
+    locator: 第9頁，價值鏈概況
+    published_date: '2026-08-10'
+    publisher: 博盛半導體股份有限公司
+    quote_check: found
+    title: 2025年永續報告書
+    url: https://www.potens-semi.com/framework/upload/files/%E5%8D%9A%E7%9B%9B%E5%8D%8A%E5%B0%8E%E9%AB%942025%E5%B9%B4%E6%B0%B8%E7%BA%8C%E5%A0%B1%E5%91%8A%E6%9B%B8.pdf
+  tw.7712#e04:
+    locator: 第10頁，成功進入全球汽車供應鏈
+    published_date: '2026-03-25'
+    publisher: 博盛半導體股份有限公司
+    quote_check: found
+    title: 2026年3月25日法人說明會
+    url: https://www.potens-semi.com/framework/upload/files/Potens%20%E6%B3%95%E8%AA%AA%E6%9C%83%2020260325.pdf#page=10
+  tw.7712#e05:
+    locator: 內文第1段，推出新功率元件
+    published_date: '2025-10-17'
+    publisher: 經濟日報
+    quote_check: unreachable
+    title: 博盛半導體啟用研發中心、推兩款新元件 搶攻 AI 伺服器電源管理市場
+    url: https://money.udn.com/money/story/5612/9076979
+  tw.7712#e06:
+    locator: 公司沿革，產品開發
+    published_date: '2024-11-27'
+    publisher: 博盛半導體股份有限公司
+    quote_check: found
+    title: 2024年11月27日上櫃前業績發表會
+    url: https://potens-semi.com/framework/upload/files/7712%E5%8D%9A%E7%9B%9B%E4%B8%8A%E6%AB%83%E5%89%8D%E6%A5%AD%E7%B8%BE%E7%99%BC%E8%A1%A8%E6%9C%8320241127.pdf#page=6
+  tw.7712#e07:
+    locator: 第1頁，產品標題
     published_date: null
     publisher: 博盛半導體股份有限公司
     quote_check: found
-    title: 產品介紹－SiC MOSFET
-    url: https://potens-semi.com/?action=product&cid=3FL4DM7R6A
-  tw.7712#e5:
-    locator: 第65至66頁，2024年已成功開發之高效率產品清單
+    title: PDX040C120J 規格書
+    url: https://www.potens-semi.com/upload/product/PDX040C120J.pdf#page=1
+  tw.7712#e08:
+    locator: 第71頁，開發低碳產品，2024年成果及績效
     published_date: '2025-08-08'
     publisher: 博盛半導體股份有限公司
     quote_check: found
     title: 2024年永續報告書
-    url: https://potens-semi.com/framework/upload/files/博盛半導體股份有限公司2024年永續報告書.pdf
-  tw.7712#e6:
-    locator: 產品分類及PID3190A產品列
+    url: https://www.potens-semi.com/framework/upload/files/%E5%8D%9A%E7%9B%9B%E5%8D%8A%E5%B0%8E%E9%AB%94%E8%82%A1%E4%BB%BD%E6%9C%89%E9%99%90%E5%85%AC%E5%8F%B82024%E5%B9%B4%E6%B0%B8%E7%BA%8C%E5%A0%B1%E5%91%8A%E6%9B%B8.pdf#page=71
+  tw.7712#e09:
+    locator: 第19頁，ASEMM模組應用
+    published_date: '2024-11-27'
+    publisher: 博盛半導體股份有限公司
+    quote_check: found
+    title: 2024年11月27日上櫃前業績發表會
+    url: https://potens-semi.com/framework/upload/files/7712%E5%8D%9A%E7%9B%9B%E4%B8%8A%E6%AB%83%E5%89%8D%E6%A5%AD%E7%B8%BE%E7%99%BC%E8%A1%A8%E6%9C%8320241127.pdf#page=19
+  tw.7712#e10:
+    locator: 股東會報導，AI伺服器電源出貨段落
+    published_date: '2026-06-16'
+    publisher: 鉅亨網
+    quote_check: found
+    title: 博盛半導體今年看旺 AI營收占比突破1成
+    url: https://news.cnyes.com/news/id/6501583
+  tw.7712#e11:
+    locator: 第1頁，Applications
     published_date: null
     publisher: 博盛半導體股份有限公司
     quote_check: found
-    title: 產品介紹－DrMOS & SPS
-    url: https://potens-semi.com/?action=product&cid=6Y23KNXDT6
-  tw.7712#e7:
-    locator: PDF第11頁，2025年應用分布圖
-    published_date: '2026-03-25'
+    title: PDX040C120J 規格書
+    url: https://www.potens-semi.com/upload/product/PDX040C120J.pdf#page=1
+  tw.7712#e12:
+    locator: 第54頁，2025年12月31日應收帳款淨額明細表，博盛客戶列摘要為貨款，金額126仟元
+    published_date: null
+    publisher: 統懋半導體股份有限公司
+    quote_check: found
+    title: 統懋半導體股份有限公司民國114年度個體財務報告暨會計師查核報告
+    url: https://www.mospec.com.tw/upload_files/web/investor-financial-reports/114/114-q4-individual.pdf#page=54
+  tw.7712#e13:
+    locator: 第98頁，2022年12月31日應付帳款明細表
+    published_date: '2023-03-10'
+    publisher: 強茂股份有限公司
+    quote_check: found
+    title: 強茂股份有限公司民國111年度及110年度個體財務報告暨會計師查核報告
+    url: https://panjit.com.tw/upload/2023_03_1712/20230317120446n8923kTIa2.pdf#page=98
+  tw.7712#e14:
+    locator: 第99頁，2024年12月31日其他非流動資產明細表
+    published_date: '2025-03-07'
+    publisher: 強茂股份有限公司
+    quote_check: found
+    title: 強茂股份有限公司民國113年度及112年度個體財務報告暨會計師查核報告
+    url: https://panjit.com.tw/upload/2025_03_1212/20250312083622zipm9mx2I2.pdf#page=99
+  tw.7712#e15:
+    locator: 第9頁，主要供應商與產品，博盛半導體列示MOSFET
+    published_date: '2025-12-02'
+    publisher: 好德科技股份有限公司
+    quote_check: not_found
+    title: 好德科技2025年法人說明會簡報
+    url: https://www.howteh.com.tw/assets/pdf/2025/2025%E7%B7%9A%E4%B8%8A%E6%B3%95%E4%BA%BA%E7%B0%A1%E5%A0%B1%E6%AA%94.pdf#page=9
+  tw.7712#e16:
+    locator: Potens產品代理說明
+    published_date: null
+    publisher: 好德科技股份有限公司
+    quote_check: found
+    title: 博盛｜合作夥伴
+    url: https://www.howteh.com.tw/product-partner-potens.html
+  tw.7712#e17:
+    locator: 第17頁，原廠授權表，序號78，博盛半導體
+    published_date: '2026-04-24'
+    publisher: 南京商絡電子股份有限公司
+    quote_check: found
+    title: 南京商絡電子股份有限公司 2025 年年度報告全文
+    url: https://disc.static.szse.cn/download/disc/disk03/finalpage/2026-04-24/6b4c2f11-cd04-40b3-9606-6acb7920224f.PDF#page=17
+  tw.7712#e18:
+    locator: 貼文正文，博盛南港據點及IC開發合作
+    published_date: null
+    publisher: 晶炫半導體股份有限公司
+    quote_check: found
+    title: 晶炫半導體南港商務據點開幕貼文
+    url: https://www.linkedin.com/posts/chip-ganpower_powericdesign-innovation-sustainablefuture-activity-7256515976005869568-pM3j
+  tw.7712#e19:
+    locator: 代理產品公司名，博盛半導體列
+    published_date: null
+    publisher: 浩陽半導體股份有限公司
+    quote_check: found
+    title: 電源零組件產品
+    url: https://www.hawyang-semi.com/menuitem/product/power_components
+  tw.7712#e20:
+    locator: PDF第128頁，重要契約，博盛半導體股份有限公司列
+    published_date: '2025-03-18'
+    publisher: 亞翔工程股份有限公司
+    quote_check: found
+    title: 亞翔工程2024年報
+    url: https://www.lkeng.com.tw/uploads/images/InvestorRelations/shareholders/2025/PartnerRP202503.pdf#page=128
+  tw.7712#e21:
+    locator: 第8頁，關係企業架構及董事會成員，持股圖
+    published_date: '2024-11-27'
+    publisher: 博盛半導體股份有限公司
+    quote_check: not_found
+    title: 2024年11月27日上櫃前業績發表會
+    url: https://potens-semi.com/framework/upload/files/7712%E5%8D%9A%E7%9B%9B%E4%B8%8A%E6%AB%83%E5%89%8D%E6%A5%AD%E7%B8%BE%E7%99%BC%E8%A1%A8%E6%9C%8320241127.pdf#page=8
+  tw.7712#e22:
+    locator: 第4頁，報告邊界範疇
+    published_date: '2026-08-10'
     publisher: 博盛半導體股份有限公司
     quote_check: found
-    title: 2026年3月25日法人說明會簡報
-    url: https://potens-semi.com/framework/upload/files/Potens%20%E6%B3%95%E8%AA%AA%E6%9C%83%2020260325.pdf
+    title: 2025年永續報告書
+    url: https://www.potens-semi.com/framework/upload/files/%E5%8D%9A%E7%9B%9B%E5%8D%8A%E5%B0%8E%E9%AB%942025%E5%B9%B4%E6%B0%B8%E7%BA%8C%E5%A0%B1%E5%91%8A%E6%9B%B8.pdf
+  tw.7712#e23:
+    locator: 熱插拔MOSFET產品與競爭同業段落
+    published_date: '2025-11-26'
+    publisher: 鉅亨網
+    quote_check: found
+    title: 博盛強攻AI伺服器 新款MOSFET明年上半年放量
+    url: https://news.cnyes.com/news/id/6252283
+  tw.7712#e24:
+    locator: 第1頁，摘要，100V產品案例
+    published_date: '2026-03-20'
+    publisher: Nexperia B.V.
+    quote_check: unreachable
+    title: How to pick a hot-swap MOSFET
+    url: https://assets.nexperia.com/documents/application-note/AN90081.pdf#page=1
+  tw.7712#e25:
+    locator: 新聞稿首段，AI伺服器熱插拔與新產品
+    published_date: '2024-11-13'
+    publisher: Infineon Technologies AG
+    quote_check: found
+    title: OptiMOS™ Linear FET 2 MOSFET enables optimal hot-swap and battery protection
+    url: https://www.infineon.com/technology-news/2024/infpss202411-023
+  tw.7712#e26:
+    locator: 第2頁，發行人與已上市櫃同業之本益比之比較情形
+    published_date: null
+    publisher: 證券櫃檯買賣中心
+    quote_check: found
+    title: 博盛半導體股份有限公司興櫃股票櫃檯買賣認購資料
+    url: https://www.tpex.org.tw/storage/emerging_register/2023/11/1699599736_5928_CH_7712.pdf#page=2
+  tw.7712#e27:
+    locator: 台灣功率元件業者布局段落
+    published_date: '2025-07-22'
+    publisher: 工研院產科國際所轉載工商時報
+    quote_check: found
+    title: 功率元件洗牌 富鼎、博盛衝刺
+    url: https://ieknet.iek.org.tw/ieknews/news_open.aspx?nsl_id=df6f684e2a3a4b9dad9d49f2ab10ae81
+  tw.7712#e28:
+    locator: 第3頁，附件二承銷價格計算書，功率半導體採樣同業段落
+    published_date: '2024-12-13'
+    publisher: 兆豐證券股份有限公司等承銷商
+    quote_check: found
+    title: 博盛半導體初次上櫃前公開承銷銷售辦法公告
+    url: https://www.tcfhc-sec.com.tw/Files/FCKImages/20241213_095820%E5%8D%9A%E7%9B%9B-%E9%8A%B7%E5%94%AE%E5%85%AC%E5%91%8A.pdf#page=3

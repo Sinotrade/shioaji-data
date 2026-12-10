@@ -17,31 +17,31 @@ industry:
   l3: aero.defense
   l3_name: 國防與無人機
   l3_name_en: Defense & Drones
-primary_chain_position: downstream
-summary_short: 以軍民用航空器、發動機及零附件維修與航材供應為主。
-summary_long: 亞航以飛機、直升機、發動機及零附件維修，以及航材供應為主要業務，提供軍民用航空器維修服務。2025年營收以零附件自修占42.62%最多，飛機維修占25.68%，委外送修及航材買賣占21.67%，機隊維持及修護補給裝機計價占10.03%。公司已建立無人機組裝與維修能量，相關組裝案於2025年8月完成。亞航為台翔航太工業子公司，另持有美國子公司Air Asia Company Ltd. (USA)全部股權，由該子公司經營物流服務。
+primary_chain_position: midstream
+summary_short: 以軍方及政府航空器維修為主，另提供商用機修護、機隊管理及航材服務。
+summary_long: 亞洲航空提供軍用、政府及商用航空器的維修、翻修與機隊管理。公司官網揭露軍方及政府業務約占年營業額86%。2025年零附件自修占營收42.62%，飛機維修占25.68%，委外送修及航材買賣占21.67%，機隊維持及修護補給裝機計價占10.03%。公司承攬空軍委託經營與空勤總隊機隊維修。商用機業務涵蓋波音737、空中巴士A320系列及支線客機，並為樂桃航空與捷星日本提供機隊維修。亞航也具備無人機組裝及維護能力，台翔航太工業為其母公司。
 segments:
 - evidence_ids:
-  - e3
-  id: seg_parts
-  name: 零附件維修類（自修）
+  - e_segments
+  id: component_mro
+  name: 零附件維修（自修）
   period: '2025'
   revenue_share_pct: 42.62
 - evidence_ids:
-  - e3
-  id: seg_aircraft
+  - e_segments
+  id: aircraft_mro
   name: 飛機維修
   period: '2025'
   revenue_share_pct: 25.68
 - evidence_ids:
-  - e3
-  id: seg_materials
+  - e_segments
+  id: outsourcing_parts
   name: 委外送修及航材買賣
   period: '2025'
   revenue_share_pct: 21.67
 - evidence_ids:
-  - e3
-  id: seg_fleet
+  - e_segments
+  id: fleet_support
   name: 機隊維持及修護補給裝機計價
   period: '2025'
   revenue_share_pct: 10.03
@@ -52,28 +52,325 @@ themes:
   theme: theme.drone
   tier: downstream
 relations:
-  parents:
-  - as_of: 2026-10
+  competitors:
+  - as_of: 2026-04
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 母公司
+    detail: 軍用航空器修護及航材
     details:
-    - 母公司
-    edge: ee7e4b892f49d
+    - 軍用航空器修護及航材
+    edge: ed7e28a82b183
     evidence_level: primary
-    id: org.taiwan-aerospace
+    id: tw.2634
+    name: 漢翔
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2026-04
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 窄體客機機體維修
+    details:
+    - 窄體客機機體維修
+    edge: ea023c34e6eb7
+    evidence_level: primary
+    id: tw.2645
+    name: 長榮航太
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  customers:
+  - as_of: 2026-04
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: ATR 42/72維修
+    details:
+    - ATR 42/72維修
+    edge: ee7faf62127c9
+    evidence_level: primary
+    id: org.japan-air-commuter
+    name: Japan Air Commuter Co., Ltd.
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2026-04
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: B737系列飛機維修
+    details:
+    - B737系列飛機維修
+    edge: e30ef20520a56
+    evidence_level: primary
+    id: org.japan-transocean-air
+    name: Japan Transocean Air Co., Ltd.
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2026-04
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: A320機隊維修
+    details:
+    - A320機隊維修
+    edge: e86eadfe2a594
+    evidence_level: primary
+    id: org.jetstar-airways
+    name: Jetstar Airways Pty Ltd.
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2026-04
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: A320機隊維修
+    details:
+    - A320機隊維修
+    edge: ed02c082b4dbf
+    evidence_level: primary
+    id: org.jetstar-japan
+    name: Jetstar Japan Co., Ltd.
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2026-04
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 無人機承製及維保採購
+    details:
+    - 無人機承製及維保採購
+    edge: e3dd015cbab84
+    evidence_level: primary
+    id: org.ncsist
+    name: 中科院
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2026-04
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: A320及A321機隊維修
+    details:
+    - A320及A321機隊維修
+    edge: e0ce8806c88b9
+    evidence_level: primary
+    id: org.peach-aviation
+    name: Peach Aviation Ltd.
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2026-04
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 空軍委託民間經營及航空器維修
+    details:
+    - 空軍委託民間經營及航空器維修
+    edge: e80185ea3f2df
+    evidence_level: primary
+    id: org.roc-air-force
+    name: 國防部空軍司令部
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2026-04
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 陸軍直升機策略性商維
+    details:
+    - 陸軍直升機策略性商維
+    edge: eb67dff06a772
+    evidence_level: primary
+    id: org.roc-mnd
+    name: 國防部
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2026-04
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: A320及A321機隊維修
+    details:
+    - A320及A321機隊維修
+    edge: e3398ddbdc0e7
+    evidence_level: primary
+    id: org.sun-phu-quoc-airways
+    name: Sun Phu Quoc Airways Ltd.
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2026-04
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: UH-60M機隊管理及BEECH定翼機維修
+    details:
+    - UH-60M機隊管理及BEECH定翼機維修
+    edge: ec6b16150b4b0
+    evidence_level: primary
+    id: org.tw-nasc
+    name: 內政部空中勤務總隊
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2026-04
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: A320及A321地面作業服務
+    details:
+    - A320及A321地面作業服務
+    edge: ed1a827be4ee6
+    evidence_level: primary
+    id: org.vietjet-aviation-joint-stock-company
+    name: Vietjet Aviation Joint Stock Company
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2026-04
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: B737-800地面作業服務
+    details:
+    - B737-800地面作業服務
+    edge: e8da0e545b92a
+    evidence_level: primary
+    id: tw.2610
+    name: 華航
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2026-04
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 標準地面作業服務
+    details:
+    - 標準地面作業服務
+    edge: e8a6ef0aa3ec9
+    evidence_level: primary
+    id: tw.2646
+    name: 星宇航空
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2026-04
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: A320停機線維修
+    details:
+    - A320停機線維修
+    edge: e67f65adba508
+    evidence_level: primary
+    id: tw.6757
+    name: 台灣虎航
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  parents:
+  - as_of: '2025-12-31'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 母公司與最終控制者
+    details:
+    - 母公司與最終控制者
+    edge: ead4e583ad63b
+    evidence_level: primary
+    id: org.taiwan-aerospace-corporation
     name: 台翔航太工業股份有限公司
     ranking_basis: unranked
     share_basis: null
     share_pct: null
     weight: 1
-  subsidiaries:
-  - as_of: '2026-06-30'
+  partners:
+  - as_of: 2026-04
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 持股100%的美國物流服務子公司
+    detail: 授權客服維修廠與技術支援
     details:
-    - 持股100%的美國物流服務子公司
+    - 授權客服維修廠與技術支援
+    edge: e062680a705ce
+    evidence_level: primary
+    id: org.bell-textron
+    name: Bell Textron
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2025-05-05'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 無人機機體技術授權
+    details:
+    - 無人機機體技術授權
+    edge: e89173d320b4f
+    evidence_level: media
+    id: org.ncsist
+    name: 中科院
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2026-04
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: M250發動機技術支援及授權維修
+    details:
+    - M250發動機技術支援及授權維修
+    edge: eff14e8c87168
+    evidence_level: primary
+    id: org.rolls-royce-corporation
+    name: RollS-Royce Corporation
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2026-04
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 直升機修護技術支援
+    details:
+    - 直升機修護技術支援
+    edge: e3eda6e2266a4
+    evidence_level: primary
+    id: org.sikorsky-aircraft
+    name: Sikorsky Aircraft Corporation
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2023-11-24'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 無人機專案共同投標及履約
+    details:
+    - 無人機專案共同投標及履約
+    edge: e35c19c66cef7
+    evidence_level: primary
+    id: tw.7719
+    name: 碳基科技股份有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  subsidiaries:
+  - as_of: '2026-09-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 美國物流子公司
+    details:
+    - 美國物流子公司
     edge: e7ecd580f9d9d
     evidence_level: primary
     id: org.air-asia-company-usa
@@ -82,67 +379,469 @@ relations:
     share_basis: null
     share_pct: null
     weight: 1
+  suppliers:
+  - as_of: 2026-04
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 原廠航材
+    details:
+    - 原廠航材
+    edge: e7c16d9d5307b
+    evidence_level: primary
+    id: eu.AIR
+    name: AIRBUS
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2026-04
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 原廠航材
+    details:
+    - 原廠航材
+    edge: e05f91079ae56
+    evidence_level: primary
+    id: org.beechcraft
+    name: Beechcraft
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2026-04
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 原廠航材
+    details:
+    - 原廠航材
+    edge: e63f39404a9bc
+    evidence_level: primary
+    id: org.bell-textron
+    name: Bell Textron
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2026-04
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 原廠航材
+    details:
+    - 原廠航材
+    edge: e186ac848800b
+    evidence_level: primary
+    id: org.breeze-eastern
+    name: Breeze-Eastern
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2026-04
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 原廠航材
+    details:
+    - 原廠航材
+    edge: ee02e92a5dc8d
+    evidence_level: primary
+    id: org.collins-aerospace
+    name: Collins Aerospace
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2026-04
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 原廠航材
+    details:
+    - 原廠航材
+    edge: ea237edae2492
+    evidence_level: primary
+    id: org.pratt-whitney-canada
+    name: P&WC
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2026-04
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 原廠航材
+    details:
+    - 原廠航材
+    edge: e46c7dc40e984
+    evidence_level: primary
+    id: org.rolls-royce
+    name: Rolls-Royce
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2025-12
+    confidence: ai_cross_checked
+    counterparty_shares:
+    - as_of: 2025-12
+      basis: revenue
+      of: tw.4541
+      pct: 2
+    detail: 法說揭露銷貨客戶
+    details:
+    - 法說揭露銷貨客戶
+    edge: e999d5854562d
+    evidence_level: primary
+    id: tw.4541
+    name: 晟田
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2026-04
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 原廠航材
+    details:
+    - 原廠航材
+    edge: e5f017d9526ca
+    evidence_level: primary
+    id: us.BA
+    name: BOEING
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2026-04
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 原廠航材
+    details:
+    - 原廠航材
+    edge: e5a5c93fcd5cb
+    evidence_level: primary
+    id: us.HON
+    name: Honeywell
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+unresolved_mentions:
+- 114年度年報第94頁的A客戶（2025年占銷貨淨額52.28%）
+- 114年度年報第94頁的B客戶（2025年占銷貨淨額15.50%）
+- 114年度年報第93頁的A公司（2024年占進貨淨額15.93%）
+- 綜合行政大樓新建工程承商及個別設備採購廠商
 website: http://www.airasia.com.tw
 tax_id: '11381701'
 incorporated: '1955-01-19'
 listed: '2018-02-22'
-as_of: '2026-10-18'
+as_of: '2026-12-03'
 confidence: ai_cross_checked
 has_research: true
 evidence:
-  tw.2630#e1:
-    locator: 公司簡介第二段
+  tw.2630#e_aidc:
+    locator: 第86頁，競爭力分析，航材買賣列
+    published_date: '2026-05-13'
+    publisher: 亞洲航空股份有限公司
+    quote_check: found
+    title: 114年度年報
+    url: https://www.airasia.com.tw/userfiles/03.Investor_Relations/%E4%BA%9E%E8%88%AA114%E5%B9%B4%E5%A0%B1.pdf#page=90
+  tw.2630#e_airforce:
+    locator: 第2頁，政府暨軍用機維修業務
+    published_date: '2026-05-13'
+    publisher: 亞洲航空股份有限公司
+    quote_check: found
+    title: 114年度年報
+    url: https://www.airasia.com.tw/userfiles/03.Investor_Relations/%E4%BA%9E%E8%88%AA114%E5%B9%B4%E5%A0%B1.pdf#page=6
+  tw.2630#e_airforce_award:
+    locator: 內文第3段，決標公告內容
+    published_date: '2026-02-26'
+    publisher: 中央通訊社，聯合新聞網刊載
+    quote_check: found
+    title: 空軍松指部修護補給隊委託民營案 亞航得標
+    url: https://udn.com/news/story/10930/9346418
+  tw.2630#e_army:
+    locator: 第3頁，直昇機維修業務
+    published_date: '2026-05-13'
+    publisher: 亞洲航空股份有限公司
+    quote_check: found
+    title: 114年度年報
+    url: https://www.airasia.com.tw/userfiles/03.Investor_Relations/%E4%BA%9E%E8%88%AA114%E5%B9%B4%E5%A0%B1.pdf#page=7
+  tw.2630#e_army_award:
+    locator: 內文首段
+    published_date: '2024-07-03'
+    publisher: 中央通訊社
+    quote_check: found
+    title: 陸軍戰搜直升機商維 與亞航合約7年20億
+    url: https://www.cna.com.tw/news/afe/202407030330.aspx
+  tw.2630#e_army_uh60m:
+    locator: 第7頁，直昇機事業部維修業務
     published_date: null
     publisher: 亞洲航空股份有限公司
     quote_check: found
-    title: 公司簡介
-    url: https://www.airasia.com.tw/index.php?temp=intro&lang=cht
-  tw.2630#e2:
-    locator: 營運項目說明
+    title: 112年度年報
+    url: https://www.airasia.com.tw/userfiles/03.Investor_Relations/%E4%BA%9E%E8%88%AA112%E5%B9%B4%E5%A0%B1-%E4%B8%8A%E5%82%B3%E7%94%A8%28%E5%AE%9A%E7%A8%BF%29.pdf#page=12
+  tw.2630#e_beech:
+    locator: 第83頁，政府軍機策略性商維
+    published_date: '2026-05-13'
+    publisher: 亞洲航空股份有限公司
+    quote_check: not_found
+    title: 114年度年報
+    url: https://www.airasia.com.tw/userfiles/03.Investor_Relations/%E4%BA%9E%E8%88%AA114%E5%B9%B4%E5%A0%B1.pdf#page=87
+  tw.2630#e_bell:
+    locator: 第3頁，直昇機維修業務。具名契約另見第106頁
+    published_date: '2026-05-13'
+    publisher: 亞洲航空股份有限公司
+    quote_check: found
+    title: 114年度年報
+    url: https://www.airasia.com.tw/userfiles/03.Investor_Relations/%E4%BA%9E%E8%88%AA114%E5%B9%B4%E5%A0%B1.pdf#page=7
+  tw.2630#e_building:
+    locator: 第1頁，2025年5月6日決議第6項
+    published_date: null
+    publisher: 亞洲航空股份有限公司
+    quote_check: found
+    title: 114年度董事會重要決議
+    url: https://www.airasia.com.tw/userfiles/04.Corporate_Governance/%E8%91%A3%E4%BA%8B%E6%9C%83%E6%B1%BA%E8%AD%B0-114%E5%B9%B4.pdf#page=1
+  tw.2630#e_capex:
+    locator: 第30頁，附註九，重大未認列之合約承諾
+    published_date: '2026-11-06'
+    publisher: 亞洲航空股份有限公司
+    quote_check: found
+    title: 115年及114年第三季合併財務報告暨會計師核閱報告
+    url: https://cdn.financialreports.eu/financialreports/media/filings/52173/2026/RNS/52173_rns_2026-11-06_3a64301f-af84-4646-ac07-c31efaf0be88.pdf#page=30
+  tw.2630#e_carbon:
+    locator: 公告第4至5項，相互持股比例與發生緣由
+    published_date: '2023-11-24'
+    publisher: 碳基科技股份有限公司
+    quote_check: found
+    title: 碳基-新與共同投標廠商標得中科院主辦之機體組合件(含引擎罩)製作等6項招標案
+    url: https://www.uaver.com/article_d.php?id=685&lang=tw&tb=7
+  tw.2630#e_china_air:
+    locator: 第108頁，重要契約表，China Airlines列
+    published_date: '2026-05-13'
+    publisher: 亞洲航空股份有限公司
+    quote_check: found
+    title: 114年度年報
+    url: https://www.airasia.com.tw/userfiles/03.Investor_Relations/%E4%BA%9E%E8%88%AA114%E5%B9%B4%E5%A0%B1.pdf#page=112
+  tw.2630#e_civil:
+    locator: 第1頁，商用機維修業務
+    published_date: '2026-05-13'
+    publisher: 亞洲航空股份有限公司
+    quote_check: not_found
+    title: 114年度年報
+    url: https://www.airasia.com.tw/userfiles/03.Investor_Relations/%E4%BA%9E%E8%88%AA114%E5%B9%B4%E5%A0%B1.pdf#page=5
+  tw.2630#e_drone:
+    locator: 第89頁，長期業務發展計畫
+    published_date: '2026-05-13'
+    publisher: 亞洲航空股份有限公司
+    quote_check: found
+    title: 114年度年報
+    url: https://www.airasia.com.tw/userfiles/03.Investor_Relations/%E4%BA%9E%E8%88%AA114%E5%B9%B4%E5%A0%B1.pdf#page=93
+  tw.2630#e_drone_award:
+    locator: 聯合新聞稿首段
+    published_date: '2023-11-24'
+    publisher: 亞洲航空股份有限公司與碳基科技股份有限公司
+    quote_check: found
+    title: 新科無人機MIT台灣隊出爐 亞航攜手碳基取得鋭鳶二代生產製造案
+    url: https://uaver.com/article_d.php?id=675&lang=tw&tb=4
+  tw.2630#e_drone_close:
+    locator: 第2頁，政府暨軍用機維修業務
+    published_date: '2026-05-13'
+    publisher: 亞洲航空股份有限公司
+    quote_check: found
+    title: 114年度年報
+    url: https://www.airasia.com.tw/userfiles/03.Investor_Relations/%E4%BA%9E%E8%88%AA114%E5%B9%B4%E5%A0%B1.pdf#page=6
+  tw.2630#e_drone_service:
+    locator: 第106頁，重要契約表
+    published_date: '2026-05-13'
+    publisher: 亞洲航空股份有限公司
+    quote_check: found
+    title: 114年度年報
+    url: https://www.airasia.com.tw/userfiles/03.Investor_Relations/%E4%BA%9E%E8%88%AA114%E5%B9%B4%E5%A0%B1.pdf#page=110
+  tw.2630#e_evat:
+    locator: 第86頁，飛機機體維修，長榮航太欄
+    published_date: '2026-05-13'
+    publisher: 亞洲航空股份有限公司
+    quote_check: found
+    title: 114年度年報
+    url: https://www.airasia.com.tw/userfiles/03.Investor_Relations/%E4%BA%9E%E8%88%AA114%E5%B9%B4%E5%A0%B1.pdf#page=90
+  tw.2630#e_f16:
+    locator: 第4頁，政府及軍用飛機維修業務
+    published_date: '2026-05-13'
+    publisher: 亞洲航空股份有限公司
+    quote_check: found
+    title: 114年度年報
+    url: https://www.airasia.com.tw/userfiles/03.Investor_Relations/%E4%BA%9E%E8%88%AA114%E5%B9%B4%E5%A0%B1.pdf#page=8
+  tw.2630#e_fog:
+    locator: 第82頁，目前之商品（服務）項目
+    published_date: '2026-05-13'
+    publisher: 亞洲航空股份有限公司
+    quote_check: found
+    title: 114年度年報
+    url: https://www.airasia.com.tw/userfiles/03.Investor_Relations/%E4%BA%9E%E8%88%AA114%E5%B9%B4%E5%A0%B1.pdf#page=86
+  tw.2630#e_investor_drone:
+    locator: 第11頁，業務發展
+    published_date: '2026-04-02'
+    publisher: 亞洲航空股份有限公司
+    quote_check: found
+    title: 2026年4月2日法人說明會簡報
+    url: https://www.airasia.com.tw/userfiles/03.Investor_Relations/%E4%BA%9E%E8%88%AA%E5%85%AC%E5%8F%B8%E6%B3%95%E8%AA%AA%E6%9C%83%E7%B0%A1%E5%A0%B1%28%E4%B8%AD%E6%96%87%E7%89%88%29%E5%85%A820260402.pdf#page=11
+  tw.2630#e_jac:
+    locator: 第107頁，重要契約表，Japan Air Commuter列
+    published_date: '2026-05-13'
+    publisher: 亞洲航空股份有限公司
+    quote_check: found
+    title: 114年度年報
+    url: https://www.airasia.com.tw/userfiles/03.Investor_Relations/%E4%BA%9E%E8%88%AA114%E5%B9%B4%E5%A0%B1.pdf#page=111
+  tw.2630#e_jetstar_au:
+    locator: 第107頁，重要契約表，Jetstar Airways列
+    published_date: '2026-05-13'
+    publisher: 亞洲航空股份有限公司
+    quote_check: found
+    title: 114年度年報
+    url: https://www.airasia.com.tw/userfiles/03.Investor_Relations/%E4%BA%9E%E8%88%AA114%E5%B9%B4%E5%A0%B1.pdf#page=111
+  tw.2630#e_jetstar_jp:
+    locator: 第107頁，重要契約表，Jetstar Japan列
+    published_date: '2026-05-13'
+    publisher: 亞洲航空股份有限公司
+    quote_check: found
+    title: 114年度年報
+    url: https://www.airasia.com.tw/userfiles/03.Investor_Relations/%E4%BA%9E%E8%88%AA114%E5%B9%B4%E5%A0%B1.pdf#page=111
+  tw.2630#e_jta:
+    locator: 第107頁，重要契約表，Japan Transocean Air列
+    published_date: '2026-05-13'
+    publisher: 亞洲航空股份有限公司
+    quote_check: found
+    title: 114年度年報
+    url: https://www.airasia.com.tw/userfiles/03.Investor_Relations/%E4%BA%9E%E8%88%AA114%E5%B9%B4%E5%A0%B1.pdf#page=111
+  tw.2630#e_license:
+    locator: 內文首段，引述中科院說明
+    published_date: '2025-05-05'
+    publisher: 中央通訊社
+    quote_check: found
+    title: 中科院授權亞航無人機複材機體生產 盼成供應鏈中心
+    url: https://www.cna.com.tw/news/aipl/202505050249.aspx
+  tw.2630#e_mil_models:
+    locator: Components Maintenance, Tai-Chung
+    published_date: null
+    publisher: 亞洲航空股份有限公司
+    quote_check: found
+    title: Other Facilities
+    url: https://www.airasia.com.tw/index.php?id=61&index=4&lang=en&option=module&task=pageinfo
+  tw.2630#e_mix:
+    locator: 主要股東表後的營業額說明
+    published_date: null
+    publisher: 亞洲航空股份有限公司
+    quote_check: found
+    title: 營業概況
+    url: https://www.airasia.com.tw/index.php?id=425&option=module&task=pageinfo
+  tw.2630#e_nasc:
+    locator: 第83頁，政府軍機策略性商維
+    published_date: '2026-05-13'
+    publisher: 亞洲航空股份有限公司
+    quote_check: found
+    title: 114年度年報
+    url: https://www.airasia.com.tw/userfiles/03.Investor_Relations/%E4%BA%9E%E8%88%AA114%E5%B9%B4%E5%A0%B1.pdf#page=87
+  tw.2630#e_parent:
+    locator: 第45頁，附註七，母公司與最終控制者
+    published_date: '2026-03-04'
+    publisher: 亞洲航空股份有限公司
+    quote_check: found
+    title: 114年度及113年度合併財務報告暨會計師查核報告
+    url: https://www.airasia.com.tw/userfiles/03.Investor_Relations/114%E5%B9%B4%E5%BA%A6%E5%90%88%E4%BD%B5%E8%B2%A1%E5%8B%99%E5%A0%B1%E5%91%8A.pdf#page=46
+  tw.2630#e_peach:
+    locator: 第107頁，重要契約表，Peach列
+    published_date: '2026-05-13'
+    publisher: 亞洲航空股份有限公司
+    quote_check: found
+    title: 114年度年報
+    url: https://www.airasia.com.tw/userfiles/03.Investor_Relations/%E4%BA%9E%E8%88%AA114%E5%B9%B4%E5%A0%B1.pdf#page=111
+  tw.2630#e_peers:
+    locator: 第86頁，競爭力分析比較表表頭
+    published_date: '2026-05-13'
+    publisher: 亞洲航空股份有限公司
+    quote_check: found
+    title: 114年度年報
+    url: https://www.airasia.com.tw/userfiles/03.Investor_Relations/%E4%BA%9E%E8%88%AA114%E5%B9%B4%E5%A0%B1.pdf#page=90
+  tw.2630#e_position:
+    locator: PDF第19頁，價值鏈的上中下游圖
+    published_date: null
+    publisher: 亞洲航空股份有限公司
+    quote_check: not_found
+    title: 2024年亞洲航空永續報告書
+    url: https://www.airasia.com.tw/userfiles/05.CSR/2024%E5%B9%B4%E4%BA%9E%E6%B4%B2%E8%88%AA%E7%A9%BA%E6%B0%B8%E7%BA%8C%E5%A0%B1%E5%91%8A%E6%9B%B8.pdf#page=19
+  tw.2630#e_rolls:
+    locator: 第107頁，重要契約表，Rolls-Royce列
+    published_date: '2026-05-13'
+    publisher: 亞洲航空股份有限公司
+    quote_check: found
+    title: 114年度年報
+    url: https://www.airasia.com.tw/userfiles/03.Investor_Relations/%E4%BA%9E%E8%88%AA114%E5%B9%B4%E5%A0%B1.pdf#page=111
+  tw.2630#e_segments:
+    locator: 第81頁，營業比重表，百分比欄
+    published_date: '2026-05-13'
+    publisher: 亞洲航空股份有限公司
+    quote_check: found
+    title: 114年度年報
+    url: https://www.airasia.com.tw/userfiles/03.Investor_Relations/%E4%BA%9E%E8%88%AA114%E5%B9%B4%E5%A0%B1.pdf#page=85
+  tw.2630#e_services:
+    locator: 營運項目簡介
     published_date: null
     publisher: 亞洲航空股份有限公司
     quote_check: found
     title: 營運項目
     url: https://www.airasia.com.tw/index.php?lang=cht&temp=info
-  tw.2630#e3:
-    locator: 第81頁，營業比重表；PDF第85頁，金額單位新台幣仟元
-    published_date: '2026-04-20'
+  tw.2630#e_sikorsky:
+    locator: 第106頁，重要契約表，Sikorsky列
+    published_date: '2026-05-13'
     publisher: 亞洲航空股份有限公司
     quote_check: found
     title: 114年度年報
-    url: https://www.airasia.com.tw/userfiles/03.Investor_Relations/%E4%BA%9E%E8%88%AA114%E5%B9%B4%E5%A0%B1.pdf
-  tw.2630#e4:
-    locator: 主要股東表後的營業額組成說明
-    published_date: null
-    publisher: 亞洲航空股份有限公司
-    quote_check: found
-    title: 營業概況
-    url: https://www.airasia.com.tw/index.php?option=module&lang=cht&task=pageinfo&id=425&index=3
-  tw.2630#e5:
-    locator: 第81頁，目前之商品（服務）項目第1項；PDF第85頁
-    published_date: '2026-04-20'
+    url: https://www.airasia.com.tw/userfiles/03.Investor_Relations/%E4%BA%9E%E8%88%AA114%E5%B9%B4%E5%A0%B1.pdf#page=110
+  tw.2630#e_starlux:
+    locator: 第108頁，重要契約表，STARLUX列
+    published_date: '2026-05-13'
     publisher: 亞洲航空股份有限公司
     quote_check: found
     title: 114年度年報
-    url: https://www.airasia.com.tw/userfiles/03.Investor_Relations/%E4%BA%9E%E8%88%AA114%E5%B9%B4%E5%A0%B1.pdf
-  tw.2630#e6:
-    locator: 第81頁，目前之商品（服務）項目第8項；PDF第85頁
-    published_date: '2026-04-20'
+    url: https://www.airasia.com.tw/userfiles/03.Investor_Relations/%E4%BA%9E%E8%88%AA114%E5%B9%B4%E5%A0%B1.pdf#page=112
+  tw.2630#e_sub:
+    locator: 第10頁，附註四，列入合併財務報告之子公司
+    published_date: '2026-11-06'
+    publisher: 亞洲航空股份有限公司
+    quote_check: found
+    title: 115年及114年第三季合併財務報告暨會計師核閱報告
+    url: https://cdn.financialreports.eu/financialreports/media/filings/52173/2026/RNS/52173_rns_2026-11-06_3a64301f-af84-4646-ac07-c31efaf0be88.pdf#page=10
+  tw.2630#e_sub_ops:
+    locator: 第113頁，最近年度轉投資獲利或虧損之主要原因
+    published_date: '2026-05-13'
     publisher: 亞洲航空股份有限公司
     quote_check: found
     title: 114年度年報
-    url: https://www.airasia.com.tw/userfiles/03.Investor_Relations/%E4%BA%9E%E8%88%AA114%E5%B9%B4%E5%A0%B1.pdf
-  tw.2630#e7:
-    locator: 第83頁，飛機及發動機組件維修項下的無人機組裝說明；PDF第87頁
-    published_date: '2026-04-20'
+    url: https://www.airasia.com.tw/userfiles/03.Investor_Relations/%E4%BA%9E%E8%88%AA114%E5%B9%B4%E5%A0%B1.pdf#page=117
+  tw.2630#e_sun:
+    locator: 第108頁，重要契約表，Sun Phu Quoc Airways列
+    published_date: '2026-05-13'
     publisher: 亞洲航空股份有限公司
     quote_check: found
     title: 114年度年報
-    url: https://www.airasia.com.tw/userfiles/03.Investor_Relations/%E4%BA%9E%E8%88%AA114%E5%B9%B4%E5%A0%B1.pdf
-  tw.2630#e8:
-    locator: 第10頁，四、重大會計政策之彙總說明（二）合併基礎，列入合併財務報表之子公司表；持股欄依序為115.6.30、114.12.31、114.6.30
-    published_date: '2026-08-06'
+    url: https://www.airasia.com.tw/userfiles/03.Investor_Relations/%E4%BA%9E%E8%88%AA114%E5%B9%B4%E5%A0%B1.pdf#page=112
+  tw.2630#e_supply:
+    locator: 第92頁，主要原料之供應狀況
+    published_date: '2026-05-13'
     publisher: 亞洲航空股份有限公司
     quote_check: found
-    title: 115年第二季合併財務報告
-    url: https://www.airasia.com.tw/userfiles/03.Investor_Relations/115%E5%B9%B4%E7%AC%AC%E4%BA%8C%E5%AD%A3%E5%90%88%E4%BD%B5%E8%B2%A1%E5%A0%B1.pdf
+    title: 114年度年報
+    url: https://www.airasia.com.tw/userfiles/03.Investor_Relations/%E4%BA%9E%E8%88%AA114%E5%B9%B4%E5%A0%B1.pdf#page=96
+  tw.2630#e_tiger:
+    locator: 第2頁，停機線維修。具名合約另見第108頁
+    published_date: '2026-05-13'
+    publisher: 亞洲航空股份有限公司
+    quote_check: found
+    title: 114年度年報
+    url: https://www.airasia.com.tw/userfiles/03.Investor_Relations/%E4%BA%9E%E8%88%AA114%E5%B9%B4%E5%A0%B1.pdf#page=6
+  tw.2630#e_vietjet:
+    locator: 第108頁，重要契約表，Vietjet台中、高雄、台南站列
+    published_date: '2026-05-13'
+    publisher: 亞洲航空股份有限公司
+    quote_check: found
+    title: 114年度年報
+    url: https://www.airasia.com.tw/userfiles/03.Investor_Relations/%E4%BA%9E%E8%88%AA114%E5%B9%B4%E5%A0%B1.pdf#page=112

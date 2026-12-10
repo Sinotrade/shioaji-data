@@ -19,34 +19,93 @@ industry:
   l3_name_en: Medical Devices
 chain: chain.biotech
 chain_stage:
-  agreement: research
+  agreement: both
   also:
   - stage: rnd
     stage_name: 研發與原料
     tier: upstream
-  reason: 以生物高分子醫材製造及銷售為主，亦從事相關研發。
+  reason: 營收全數來自生醫產品，主力為玻尿酸與膠原蛋白醫材製造，並涵蓋相關研發。
   stage: manufacturing
   stage_name: 製造與代工
   tier: midstream
 primary_chain_position: midstream
-summary_short: 研發、製造及銷售玻尿酸與膠原蛋白醫療器材。
-summary_long: 和康生從事生物高分子材料應用於醫療器材的研發、製造及銷售，2025年生醫產品營收為新臺幣8億1,156.4萬元，占全年營收100%。主要產品包括骨科使用的安節益五劑型關節內注射劑、醫學美容使用的絲登齡亮妍皮膚填補劑，以及牙科使用的敷美安膠原蛋白膜。眼科產品包括護視安玻璃體替代物，外科產品則有癒立安膠原蛋白敷料。公司持有河康生物科技(上海)有限公司全部股權；大江生醫的合併財務報告則將和康生列為子公司。
+summary_short: 研發、製造及銷售玻尿酸與膠原蛋白醫材，包括關節內注射劑、骨填料及牙科再生膜。
+summary_long: 和康生以玻尿酸與膠原蛋白為核心材料，研發、製造及銷售醫療器材。2025年生醫產品營收為新臺幣8億1,156萬4,000元，占全年營收100%。產品包括骨科用的樂節益關節內注射劑與富茂骨骨填料，也有敷美安牙科再生膜、維視愛眼科黏彈劑、絲登齡皮膚填補劑及鼻即安鼻腔內固定物。NuVasive在北美及歐盟等市場銷售和康生製造的骨材，河康生物科技（上海）有限公司則是和康生在中國的行銷據點。
 segments:
 - evidence_ids:
-  - e2
+  - e01
   id: biomedical_products
   name: 生醫產品
   period: '2025'
   revenue_share_pct: 100
 relations:
-  parents:
+  competitors:
+  - as_of: 2026-04
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 臺灣一劑型關節內注射劑
+    details:
+    - 臺灣一劑型關節內注射劑
+    - 臺灣單針劑型透明質酸關節腔注射劑
+    edge: ea2b840aba4f8
+    evidence_level: primary
+    id: tw.1786
+    name: 科妍
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 2
+  customers:
   - as_of: '2025-12-31'
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 合併財務報告所列母子公司關係
+    detail: 集團內商品銷售
     details:
-    - 合併財務報告所列母子公司關係
-    - 具實質控制力的子公司
+    - 集團內商品銷售
+    edge: eb016b621922c
+    evidence_level: primary
+    id: org.hecare-biotechnology-shanghai
+    name: 河康生物科技(上海)有限公司
+    ranking_basis: disclosed
+    share_basis: revenue
+    share_pct: 6.95
+    weight: 1
+  - as_of: '2024-12-31'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 2024年度關係人商品銷售
+    details:
+    - 2024年度關係人商品銷售
+    edge: e0eee27eacd4a
+    evidence_level: primary
+    id: org.nuvasive
+    name: NuVasive Inc.
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2025-12-31'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 對最終母公司銷售商品
+    details:
+    - 對最終母公司銷售商品
+    edge: edd8edac9bbca
+    evidence_level: primary
+    id: tw.8436
+    name: 大江
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  parents:
+  - as_of: '2026-09-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 最終母公司與實質控制
+    details:
+    - 最終母公司與實質控制
+    - 合併報表子公司
     edge: e04c2ed344a4a
     evidence_level: primary
     id: tw.8436
@@ -55,96 +114,354 @@ relations:
     share_basis: null
     share_pct: null
     weight: 2
-  subsidiaries:
-  - as_of: '2026-04-13'
+  partners:
+  - as_of: '2024-06-07'
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 直接持股100%的子公司
+    detail: 膠原蛋白醫材開發與委託製造合作
     details:
-    - 直接持股100%的子公司
-    edge: e54fcf6b476ea
+    - 膠原蛋白醫材開發與委託製造合作
+    edge: e80f0908708d9
     evidence_level: primary
-    id: org.he-kang-biotechnology-shanghai
+    id: org.japan-bio-products
+    name: 株式会社日本生物製剤
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2026-04
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 骨材策略聯盟與海外銷售
+    details:
+    - 骨材策略聯盟與海外銷售
+    edge: e9a4250704947
+    evidence_level: primary
+    id: org.nuvasive
+    name: NuVasive Inc.
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2025-10
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 墨西哥玻尿酸關節內注射產品通路合作
+    details:
+    - 墨西哥玻尿酸關節內注射產品通路合作
+    edge: ef08f08e00160
+    evidence_level: primary
+    id: org.saya-biologics
+    name: Saya Biologics
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-10-23'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 骨科年會共同展出
+    details:
+    - 骨科年會共同展出
+    edge: ecb9a24624ffc
+    evidence_level: primary
+    id: tw.6879
+    name: 大江基因醫學股份有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  subsidiaries:
+  - as_of: '2026-11-10'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 全資子公司及中國行銷據點
+    details:
+    - 全資子公司及中國行銷據點
+    edge: e59f1e6f2c6bf
+    evidence_level: primary
+    id: org.hecare-biotechnology-shanghai
     name: 河康生物科技(上海)有限公司
     ranking_basis: unranked
     share_basis: null
     share_pct: null
     weight: 1
+  - as_of: '2024-07-18'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 原子公司完成清算
+    details:
+    - 原子公司完成清算
+    edge: eb892bac4f2e8
+    evidence_level: primary
+    id: org.herui-biotech
+    name: 和睿生物科技股份有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  suppliers:
+  - as_of: '2025-12-31'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 關係人商品進貨
+    details:
+    - 關係人商品進貨
+    edge: ee2e1caabf7f7
+    evidence_level: primary
+    id: org.nuvasive
+    name: NuVasive Inc.
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2025-12-31'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 最終母公司商品進貨
+    details:
+    - 最終母公司商品進貨
+    edge: e90bb3c86edb3
+    evidence_level: primary
+    id: tw.8436
+    name: 大江
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  transactions:
+  - amount: 新臺幣153,809千元
+    as_of: '2026-09-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 母公司2025年度增購和康生股份
+    details:
+    - 母公司2025年度增購和康生股份
+    - 母公司2026年上半年增購和康生股份
+    - 2025年增購和康生物科技股權
+    - 2026年前三季增購和康生物科技股權
+    edge: e204ba2fa6c3b
+    event_date: '2026-03-11'
+    events:
+    - amount: 新臺幣50,460千元
+      detail: 母公司2026年上半年增購和康生股份
+      event_date: '2026-08-10'
+    - amount: 新臺幣153,809千元
+      detail: 母公司2025年度增購和康生股份
+      event_date: '2026-03-11'
+    - amount: 新台幣153,809千元
+      detail: 2025年增購和康生物科技股權
+      event_date: null
+    - amount: 新台幣75,969千元
+      detail: 2026年前三季增購和康生物科技股權
+      event_date: null
+    evidence_level: primary
+    id: tw.8436
+    name: 大江
+    ranking_basis: unranked
+    role: seller
+    share_basis: null
+    share_pct: null
+    weight: 2
+unresolved_mentions:
+- 2025年度年報以A公司、B公司列示的生醫醫材客戶
+- 2025年度年報中以英文字母代稱、未直接具名的主要進貨廠商
+- 承接耳鼻喉科新品的美國經銷商
+- 2025年媒體報導已設立的美國子公司，正式登記名稱及持股比例待核
 website: www.mbi.com.tw
 tax_id: '16749811'
 incorporated: '1998-12-03'
 listed: '2013-12-20'
-as_of: '2026-10-23'
+as_of: '2026-12-03'
 confidence: ai_cross_checked
 has_research: true
 evidence:
-  tw.1783#e1:
-    locator: 公司基本資料／主要經營業務
-    published_date: null
-    publisher: 和康生物科技股份有限公司
-    quote_check: found
-    title: 公司基本資料
-    url: https://mbi-bio.com/zh-hant/investor/basic-information/
-  tw.1783#e10:
-    locator: 第48頁／持有股份之公司名稱，另參第20頁合併子公司明細
-    published_date: '2026-03-11'
-    publisher: 大江生醫股份有限公司
-    quote_check: found
-    title: 大江生醫股份有限公司及子公司2025年度合併財務報告
-    url: https://www.tci-bio.com/wp-content/uploads/2026/03/2025Q4%E5%90%88%E4%BD%B5%E8%B2%A1%E5%A0%B1.pdf
-  tw.1783#e2:
-    locator: 印刷頁76，PDF第80頁／肆、營運概況／營業比重
+  tw.1783#e01:
+    locator: 第76頁，營業比重
     published_date: '2026-04-30'
     publisher: 和康生物科技股份有限公司
     quote_check: found
     title: 和康生物科技股份有限公司2025年度年報
-    url: https://cdn.financialreports.eu/financialreports/media/filings/51920/2026/RNS/51920_rns_2026-06-24_553f2dfc-a650-4260-9624-a7a0a5c70303.pdf
-  tw.1783#e3:
-    locator: 骨科產品頁／產品名稱
+    url: https://cdn.financialreports.eu/financialreports/media/filings/51920/2026/RNS/51920_rns_2026-06-24_553f2dfc-a650-4260-9624-a7a0a5c70303.pdf#page=80
+  tw.1783#e02:
+    locator: 企業摘要
+    published_date: null
+    publisher: 經濟部產業發展署
+    quote_check: found
+    title: 經營技術典範獎_和康生物科技股份有限公司
+    url: https://keid.nat.gov.tw/nqa/Web/Awards28th_Content.aspx?p=afbf39cf-2324-4729-af74-0a17cc6bccca
+  tw.1783#e03:
+    locator: 企業摘要
+    published_date: null
+    publisher: 經濟部產業發展署
+    quote_check: found
+    title: 經營技術典範獎_和康生物科技股份有限公司
+    url: https://keid.nat.gov.tw/nqa/Web/Awards28th_Content.aspx?p=afbf39cf-2324-4729-af74-0a17cc6bccca
+  tw.1783#e04:
+    locator: 產品名稱
     published_date: null
     publisher: 和康生物科技股份有限公司
     quote_check: found
-    title: 安節益五劑型關節內注射劑
-    url: https://mbi-bio.com/zh-hant/medical-device/artiaid-intra-articular-injection/
-  tw.1783#e4:
-    locator: 醫學美容產品頁／產品名稱
+    title: 樂節益一劑型關節內注射劑
+    url: https://mbi-bio.com/zh-hant/medical-device/artibest-intra-articular-injection/
+  tw.1783#e05:
+    locator: 第81頁，骨骼填補骨材
+    published_date: '2026-04-30'
+    publisher: 和康生物科技股份有限公司
+    quote_check: found
+    title: 和康生物科技股份有限公司2025年度年報
+    url: https://cdn.financialreports.eu/financialreports/media/filings/51920/2026/RNS/51920_rns_2026-06-24_553f2dfc-a650-4260-9624-a7a0a5c70303.pdf#page=85
+  tw.1783#e06:
+    locator: 第79頁，公司目前之商品
+    published_date: '2026-04-30'
+    publisher: 和康生物科技股份有限公司
+    quote_check: found
+    title: 和康生物科技股份有限公司2025年度年報
+    url: https://cdn.financialreports.eu/financialreports/media/filings/51920/2026/RNS/51920_rns_2026-06-24_553f2dfc-a650-4260-9624-a7a0a5c70303.pdf#page=83
+  tw.1783#e07:
+    locator: 產品名稱
+    published_date: null
+    publisher: 和康生物科技股份有限公司
+    quote_check: found
+    title: 維視愛眼科黏彈劑
+    url: https://mbi-bio.com/zh-hant/medical-device/viscaid-ophthalmic-viscoelastic/
+  tw.1783#e08:
+    locator: 產品名稱
     published_date: null
     publisher: 和康生物科技股份有限公司
     quote_check: found
     title: 絲登齡亮妍皮膚填補劑
     url: https://mbi-bio.com/zh-hant/medical-device/missstunnin-luminous-dermal-filler-injection/
-  tw.1783#e5:
-    locator: 牙科產品頁／產品名稱
+  tw.1783#e09:
+    locator: 產品名稱
     published_date: null
     publisher: 和康生物科技股份有限公司
     quote_check: found
-    title: 敷美安引導組織再生膜
-    url: https://mbi-bio.com/zh-hant/medical-device/formaaid-collagen-membrane/
-  tw.1783#e6:
-    locator: 眼科產品頁／產品名稱
-    published_date: null
-    publisher: 和康生物科技股份有限公司
-    quote_check: found
-    title: 護視安玻璃體替代物
-    url: https://mbi-bio.com/zh-hant/medical-device/previscaid-ophthalmic-viscoelastic/
-  tw.1783#e7:
-    locator: 外科產品頁／產品名稱
-    published_date: null
-    publisher: 和康生物科技股份有限公司
-    quote_check: found
-    title: 癒立安膠原蛋白敷料
-    url: https://mbi-bio.com/zh-hant/medical-device/healiaid-collagen-wound-dressing-for-surgical/
-  tw.1783#e8:
-    locator: 印刷頁64，PDF第68頁／2026年3月11日董事會議案
+    title: 鼻即安鼻腔內固定物（滅菌）
+    url: https://mbi-bio.com/zh-hant/medical-device/nasoaid-intranasal-splint-sterile/
+  tw.1783#e10:
+    locator: 第104頁，國際大廠策略聯盟
     published_date: '2026-04-30'
     publisher: 和康生物科技股份有限公司
     quote_check: found
     title: 和康生物科技股份有限公司2025年度年報
-    url: https://cdn.financialreports.eu/financialreports/media/filings/51920/2026/RNS/51920_rns_2026-06-24_553f2dfc-a650-4260-9624-a7a0a5c70303.pdf
-  tw.1783#e9:
-    locator: 印刷頁68，PDF第72頁／轉投資事業綜合持股比例，2026年4月13日止
+    url: https://cdn.financialreports.eu/financialreports/media/filings/51920/2026/RNS/51920_rns_2026-06-24_553f2dfc-a650-4260-9624-a7a0a5c70303.pdf#page=108
+  tw.1783#e11:
+    locator: 第39頁，關係人交易，進貨
+    published_date: '2026-03-11'
+    publisher: 和康生物科技股份有限公司
+    quote_check: found
+    title: 和康生物科技股份有限公司2025年度個體財務報告
+    url: https://cdn.financialreports.eu/financialreports/media/filings/51920/2025/RNS/51920_rns_2025-11-12_e6363cc3-15e6-4fa7-88c2-46a39bae8ad6.pdf#page=39
+  tw.1783#e12:
+    locator: 第39頁，關係人交易，營業收入
+    published_date: '2026-03-11'
+    publisher: 和康生物科技股份有限公司
+    quote_check: found
+    title: 和康生物科技股份有限公司2025年度個體財務報告
+    url: https://cdn.financialreports.eu/financialreports/media/filings/51920/2025/RNS/51920_rns_2025-11-12_e6363cc3-15e6-4fa7-88c2-46a39bae8ad6.pdf#page=39
+  tw.1783#e13:
+    locator: 第39頁，關係人之名稱及關係
+    published_date: '2026-03-11'
+    publisher: 和康生物科技股份有限公司
+    quote_check: found
+    title: 和康生物科技股份有限公司2025年度個體財務報告
+    url: https://cdn.financialreports.eu/financialreports/media/filings/51920/2025/RNS/51920_rns_2025-11-12_e6363cc3-15e6-4fa7-88c2-46a39bae8ad6.pdf#page=39
+  tw.1783#e14:
+    locator: 第16頁，列入合併財務報告之子公司，和康生物科技列
+    published_date: '2026-08-10'
+    publisher: 大江生醫股份有限公司
+    quote_check: found
+    title: 大江生醫股份有限公司及子公司2026年第二季合併財務報告
+    url: https://cdn.financialreports.eu/financialreports/media/filings/72726/2026/RNS/72726_rns_2026-08-14_00f55b37-43d6-4082-a511-c7bcc71e3fe2.pdf#page=16
+  tw.1783#e15:
+    locator: 重大訊息第2項，接受資金貸與之公司
+    published_date: '2026-11-10'
+    publisher: 公開資訊觀測站（MoneyDJ刊載）
+    quote_check: found
+    title: 和康生公告逾期應收帳款轉列資金貸與
+    url: https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=dd875760-731c-4647-8c3d-9a13100d9512
+  tw.1783#e16:
+    locator: 第122頁，關係企業往來分工
     published_date: '2026-04-30'
     publisher: 和康生物科技股份有限公司
     quote_check: found
     title: 和康生物科技股份有限公司2025年度年報
-    url: https://cdn.financialreports.eu/financialreports/media/filings/51920/2026/RNS/51920_rns_2026-06-24_553f2dfc-a650-4260-9624-a7a0a5c70303.pdf
+    url: https://cdn.financialreports.eu/financialreports/media/filings/51920/2026/RNS/51920_rns_2026-06-24_553f2dfc-a650-4260-9624-a7a0a5c70303.pdf#page=126
+  tw.1783#e17:
+    locator: 附表五，與大陸被投資公司直接或間接發生之重大交易事項，銷貨欄
+    published_date: '2026-03-11'
+    publisher: 和康生物科技股份有限公司
+    quote_check: found
+    title: 和康生物科技股份有限公司2025年度個體財務報告
+    url: https://cdn.financialreports.eu/financialreports/media/filings/51920/2025/RNS/51920_rns_2025-11-12_e6363cc3-15e6-4fa7-88c2-46a39bae8ad6.pdf#page=71
+  tw.1783#e18:
+    locator: 第16頁，列入合併財務報告之子公司，和睿生物科技列及附註
+    published_date: '2025-02-26'
+    publisher: 和康生物科技股份有限公司
+    quote_check: found
+    title: 和康生物科技股份有限公司及子公司2024年度合併財務報告
+    url: https://mbi-bio.com/wp-content/uploads/202404_%E5%90%88%E4%BD%B5.pdf#page=16
+  tw.1783#e19:
+    locator: 第55頁，與非控制權益之交易
+    published_date: '2026-03-11'
+    publisher: 大江生醫股份有限公司
+    quote_check: found
+    title: 大江生醫股份有限公司及子公司2025年度合併財務報告
+    url: https://www.tci-bio.com/wp-content/uploads/2026/03/2025Q4%E5%90%88%E4%BD%B5%E8%B2%A1%E5%A0%B1.pdf#page=55
+  tw.1783#e20:
+    locator: 第53頁，與非控制權益之交易
+    published_date: '2026-08-10'
+    publisher: 大江生醫股份有限公司
+    quote_check: found
+    title: 大江生醫股份有限公司及子公司2026年第二季合併財務報告
+    url: https://cdn.financialreports.eu/financialreports/media/filings/72726/2026/RNS/72726_rns_2026-08-14_00f55b37-43d6-4082-a511-c7bcc71e3fe2.pdf#page=53
+  tw.1783#e21:
+    locator: 公告標題
+    published_date: '2024-06-07'
+    publisher: 株式会社日本生物製剤
+    quote_check: found
+    title: MAXIGEN BIOTECH. INCと胎盤コラーゲン医療機器開発に関する業務提携契約を締結
+    url: https://jbp.placenta.co.jp/maxigen-biotech-inc%E3%81%A8%E8%83%8E%E7%9B%A4%E3%82%B3%E3%83%A9%E3%83%BC%E3%82%B2%E3%83%B3%E5%8C%BB%E7%99%82%E6%A9%9F%E5%99%A8%E9%96%8B%E7%99%BA%E3%81%AB%E9%96%A2%E3%81%99%E3%82%8B%E6%A5%AD%E5%8B%99/
+  tw.1783#e22:
+    locator: 內文第二段，合作分工
+    published_date: '2024-06-07'
+    publisher: 株式会社日本生物製剤
+    quote_check: found
+    title: MAXIGEN BIOTECH. INCと胎盤コラーゲン医療機器開発に関する業務提携契約を締結
+    url: https://jbp.placenta.co.jp/maxigen-biotech-inc%E3%81%A8%E8%83%8E%E7%9B%A4%E3%82%B3%E3%83%A9%E3%83%BC%E3%82%B2%E3%83%B3%E5%8C%BB%E7%99%82%E6%A9%9F%E5%99%A8%E9%96%8B%E7%99%BA%E3%81%AB%E9%96%A2%E3%81%99%E3%82%8B%E6%A5%AD%E5%8B%99/
+  tw.1783#e23:
+    locator: 公司貼文，墨西哥市場
+    published_date: null
+    publisher: Maxigen Biotech Inc.
+    quote_check: found
+    title: MBI Celebrates Regulatory Approval in Mexico with Saya Biologics
+    url: https://www.linkedin.com/posts/maxigen-biotech-inc-_regenerationforallgenerations-mbi-strategicpartnership-activity-7432333632465358848-DkBl
+  tw.1783#e24:
+    locator: 內文第二段，協議分工
+    published_date: '2025-10-13'
+    publisher: Vértigo Político
+    quote_check: found
+    title: Saya Biologics y Maxigen Biotech Inc colaboran para introducir tratamientos para la osteoartritis
+    url: https://www.vertigopolitico.com/bienestar/notas/saya-biologics-y-maxigen-biotech-inc-colaboran-para-introducir-tratamientos
+  tw.1783#e25:
+    locator: 展會資訊，標題及攤位A54-55
+    published_date: '2026-10-23'
+    publisher: 和康生物科技股份有限公司
+    quote_check: found
+    title: 和康 x 大江基因｜關節養護新膝望
+    url: https://mbi-bio.com/zh-hant/news/2026-90th-annual-meeting-of-toa/
+  tw.1783#e26:
+    locator: 第33頁，關節腔注射劑競爭品項
+    published_date: null
+    publisher: 科妍生物科技股份有限公司
+    quote_check: unreachable
+    title: 科妍生物科技股份有限公司公開說明書
+    url: https://www.entrust.com.tw/upload/entrust/otherInfo/202209_1786_B05_20220926_082202.pdf#page=41
+  tw.1783#e27:
+    locator: 第103頁，關節腔注射劑品項
+    published_date: null
+    publisher: 高雄榮民總醫院
+    quote_check: found
+    title: 高雄榮民總醫院115年第2季常備消耗性醫療器材徵商公告品項一覽表
+    url: https://wwwfs.vghks.gov.tw/Download.ashx?icon=.pdf&n=6auY6ZuE5qau5rCR57i96Yar6ZmiMTE15bm056ysMuWto%2BW4uOWCmea2iOiAl%2BaAp%2BmGq%2BeZguWZqOadkOW%2BteWVhuWFrOWRiuWTgemgheS4gOimveihqC5wZGY%3D&u=LzAwMS9WZ2hrc1VwbG9hZEZpbGVzLzI4OS9yZWxmaWxlLzE3ODk3LzE1MzQ4NS9mZWZmZTZjYi0yYTQ3LTQ0ZDAtYTcyZC0xMTE0YzRmYmM2ZWQucGRm#page=103

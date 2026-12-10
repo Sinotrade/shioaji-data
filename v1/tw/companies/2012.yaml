@@ -32,65 +32,110 @@ chain_stage:
   stage_name: 金屬製品與螺絲
   tier: downstream
 primary_chain_position: downstream
-summary_short: 以螺絲、螺帽及攻牙螺絲製造銷售為核心，兼營線材與機械設備。
-summary_long: 春雨以螺絲、螺帽與攻牙螺絲等扣件製造銷售為核心。2025年度攻牙螺絲、螺絲及螺帽營收占比分別為33.20%、20.70%與4.56%；另有球化線材12.43%、磨光線材1.53%、機器11.65%及鋼胚12.44%。主要產品包括六角螺絲、鑽尾螺絲、剪力釘、建築用螺絲螺帽、磨光盤元、球狀化線材及鐵路扣件系統。合併子公司包含印尼雄獅、美國春雨、春邦精密、春雨生醫與春日機械；螺絲機械及零件成形機等設備業務由春日機械經營。
+summary_short: 製造銷售螺絲、螺帽與鋼線材，攻牙螺絲為最大營收品項。
+summary_long: 春雨工廠以製造及銷售螺絲、螺帽與鋼線材為主。2025年合併營收中，攻牙螺絲占33.20%，為最大單項，另列的螺絲及螺帽分別占20.70%與4.56%。線材產品包括磨光盤元與球化線材，扣件涵蓋鋼構用高張力螺栓、工業機械用扣件及鐵路扣件。公司曾揭露中鋼為球化線材所用盤元的來源之一。印尼子公司雄獅工業製造及銷售螺絲與螺帽，春雨於2025年4月增持其股權至83.23%。
 segments:
 - evidence_ids:
-  - e2
-  id: seg.self_tapping_screws
+  - e01
+  id: tapping_screws
   name: 攻牙螺絲
   period: '2025'
   revenue_share_pct: 33.2
 - evidence_ids:
-  - e2
-  id: seg.screws
+  - e01
+  id: screws
   name: 螺絲
   period: '2025'
   revenue_share_pct: 20.7
 - evidence_ids:
-  - e2
-  id: seg.nuts
+  - e01
+  id: nuts
   name: 螺帽
   period: '2025'
   revenue_share_pct: 4.56
 - evidence_ids:
-  - e2
-  id: seg.polished_wire
-  name: 磨光線材
-  period: '2025'
-  revenue_share_pct: 1.53
-- evidence_ids:
-  - e3
-  id: seg.spheroidized_wire
-  name: 球化線材
-  period: '2025'
-  revenue_share_pct: 12.43
-- evidence_ids:
-  - e3
-  id: seg.machinery
-  name: 機器
-  period: '2025'
-  revenue_share_pct: 11.65
-- evidence_ids:
-  - e3
-  id: seg.billets
+  - e02
+  id: steel_billets
   name: 鋼胚
   period: '2025'
   revenue_share_pct: 12.44
 - evidence_ids:
-  - e3
-  id: seg.other
+  - e02
+  id: spheroidized_wire
+  name: 球化線材
+  period: '2025'
+  revenue_share_pct: 12.43
+- evidence_ids:
+  - e02
+  id: machinery
+  name: 機器
+  period: '2025'
+  revenue_share_pct: 11.65
+- evidence_ids:
+  - e02
+  id: bright_wire
+  name: 磨光線材
+  period: '2025'
+  revenue_share_pct: 1.53
+- evidence_ids:
+  - e02
+  id: other
   name: 其他
   period: '2025'
   revenue_share_pct: 3.49
 relations:
-  subsidiaries:
-  - as_of: '2026-03-31'
+  competitors:
+  - as_of: 2024-12
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 直接子公司；模具製造及買賣
+    detail: 台灣鋼線材市場
     details:
-    - 直接子公司；模具製造及買賣
+    - 台灣鋼線材市場
+    edge: eec13bf39132e
+    evidence_level: primary
+    id: tw.5013
+    name: 強新
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  customers:
+  - as_of: '2026-06-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 關係人商品銷貨
+    details:
+    - 關係人商品銷貨
+    edge: e2666adf5f247
+    evidence_level: primary
+    id: tw.5011
+    name: 久陽
+    ranking_basis: disclosed
+    share_basis: revenue
+    share_pct: 3
+    weight: 1
+  partners:
+  - as_of: '2025-01-02'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 橋頭廠扣件接單與排產合作
+    details:
+    - 橋頭廠扣件接單與排產合作
+    edge: e0ec2cddaa33b
+    evidence_level: media
+    id: tw.5011
+    name: 久陽
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  subsidiaries:
+  - as_of: '2025-06-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 模具製造子公司
+    details:
+    - 模具製造子公司
     edge: e138a1ad7c864
     evidence_level: primary
     id: org.chun-bang-precision
@@ -99,187 +144,376 @@ relations:
     share_basis: null
     share_pct: null
     weight: 1
-  - as_of: '2026-03-31'
+  - as_of: '2025-06-30'
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 直接子公司；粉末冶金
+    detail: 粉末冶金子公司
     details:
-    - 直接子公司；粉末冶金
-    edge: e9e45f8d20eaf
+    - 粉末冶金子公司
+    edge: ee20d496f6eba
     evidence_level: primary
-    id: org.chun-yu-bio
+    id: org.chun-yu-bio-tech
     name: 春雨生醫股份有限公司
     ranking_basis: unranked
     share_basis: null
     share_pct: null
     weight: 1
-  - as_of: '2026-03-31'
+  - as_of: '2025-06-30'
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 透過SCHOLAR HOLDINGS LTD.持有的間接子公司
+    detail: 東莞螺絲螺帽製造子公司
     details:
-    - 透過SCHOLAR HOLDINGS LTD.持有的間接子公司
-    edge: e44d19066cca9
+    - 東莞螺絲螺帽製造子公司
+    edge: efc0867e2b1e9
     evidence_level: primary
-    id: org.chun-yu-dongguan
+    id: org.chun-yu-dongguan-metal-products
     name: 春雨（東莞）五金制品有限公司
     ranking_basis: unranked
     share_basis: null
     share_pct: null
     weight: 1
-  - as_of: '2026-03-31'
+  - as_of: '2025-06-30'
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 直接子公司；螺絲螺帽製造及買賣
+    detail: 美國金屬製品貿易子公司
     details:
-    - 直接子公司；螺絲螺帽製造及買賣
-    edge: efdba152e52fa
+    - 美國金屬製品貿易子公司
+    edge: eb43776663b1c
     evidence_level: primary
-    id: org.chun-yu-indonesia
+    id: org.chun-yu-works-usa
+    name: 美國春雨工廠股份有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2025-06-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 印尼螺絲螺帽製造子公司
+    details:
+    - 印尼螺絲螺帽製造子公司
+    edge: efb2a4c7f796c
+    evidence_level: primary
+    id: org.pt-moon-lion-industries-indonesia
     name: 印尼雄獅工業股份有限公司
     ranking_basis: unranked
     share_basis: null
     share_pct: null
     weight: 1
-  - as_of: '2026-03-31'
+  - as_of: '2025-06-30'
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 直接子公司；金屬製品進出口貿易
+    detail: 扣件成形設備子公司
     details:
-    - 直接子公司；金屬製品進出口貿易
-    edge: eb43776663b1c
-    evidence_level: primary
-    id: org.chun-yu-works-usa
-    name: 美國春雨工廠(股)公司
-    ranking_basis: unranked
-    share_basis: null
-    share_pct: null
-    weight: 1
-  - as_of: '2026-03-31'
-    confidence: ai_cross_checked
-    counterparty_shares: []
-    detail: 依實質控制納入合併的機械製造子公司
-    details:
-    - 依實質控制納入合併的機械製造子公司
+    - 扣件成形設備子公司
     edge: e9280f1dcf294
     evidence_level: primary
     id: tw.4544
-    name: 春日機械工業(股)公司
+    name: 春日機械工業股份有限公司
     ranking_basis: unranked
     share_basis: null
     share_pct: null
     weight: 1
   suppliers:
-  - as_of: '2021-06-12'
+  - as_of: '2025-06-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 關係人商品進貨
+    details:
+    - 關係人商品進貨
+    edge: eaac9a347b2ff
+    evidence_level: primary
+    id: tw.5011
+    name: 久陽
+    ranking_basis: disclosed
+    share_basis: purchases
+    share_pct: 10
+    weight: 1
+  - as_of: '2023-06-04'
     confidence: ai_cross_checked
     counterparty_shares: []
     detail: 線材原料，歷史關係
     details:
     - 線材原料，歷史關係
+    - 球化線材用盤元
     edge: ebf5aaf22b333
-    evidence_level: media
+    evidence_level: primary
     id: tw.2002
     name: 中鋼
     ranking_basis: unranked
     share_basis: null
     share_pct: null
+    weight: 2
+  transactions:
+  - amount: 新台幣128,867仟元
+    as_of: 2025-04
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 增持印尼雄獅股權
+    details:
+    - 增持印尼雄獅股權
+    edge: e21c4e06bc057
+    event_date: null
+    events:
+    - amount: 新台幣128,867仟元
+      detail: 增持印尼雄獅股權
+      event_date: null
+    evidence_level: primary
+    id: org.pt-moon-lion-industries-indonesia
+    name: 印尼雄獅工業股份有限公司
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
     weight: 1
+  - amount: 新台幣122,666仟元
+    as_of: '2026-06-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 出售高雄岡山台安段土地及建物
+    details:
+    - 出售高雄岡山台安段土地及建物
+    edge: e62cfe2683408
+    event_date: '2024-08-08'
+    events:
+    - amount: 新台幣122,666仟元
+      detail: 出售高雄岡山台安段土地及建物
+      event_date: '2024-08-08'
+    evidence_level: primary
+    id: org.米香食品股份有限公司
+    name: 米香食品股份有限公司
+    ranking_basis: unranked
+    role: seller
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: 使用權資產約新台幣173,799仟元
+    as_of: 2025-03
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 取得橋頭廠房及設備使用權資產
+    details:
+    - 取得橋頭廠房及設備使用權資產
+    edge: e82416bbfd3df
+    event_date: '2025-01-02'
+    events:
+    - amount: 使用權資產約新台幣173,799仟元
+      detail: 取得橋頭廠房及設備使用權資產
+      event_date: '2025-01-02'
+    evidence_level: primary
+    id: tw.5011
+    name: 久陽
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: null
+    as_of: '2026-05-07'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 提前終止橋頭租賃並除列使用權資產
+    details:
+    - 提前終止橋頭租賃並除列使用權資產
+    edge: ea17851256efe
+    event_date: '2026-05-07'
+    events:
+    - amount: null
+      detail: 提前終止橋頭租賃並除列使用權資產
+      event_date: '2026-05-07'
+    evidence_level: primary
+    id: tw.5011
+    name: 久陽
+    ranking_basis: unranked
+    role: seller
+    share_basis: null
+    share_pct: null
+    weight: 1
+unresolved_mentions:
+- 2025年年報稱為A公司的主要銷貨客戶，見e26。
+- 2025年年報以代號揭露的主要供應商，包括A公司與D公司，見e27所在表格。
+- 建築營造領域的個別採購方，見e28。
+- 東莞春雨董事會決議設立的越南子公司，其正式名稱待確認，見e24。
 website: www.chunyu.com.tw
 tax_id: '88187108'
 incorporated: '1965-03-27'
 listed: '1991-10-17'
-as_of: '2026-10-23'
+as_of: '2026-12-03'
 confidence: ai_cross_checked
 has_research: true
 evidence:
+  tw.2012#e01:
+    locator: 第86頁，營業比重表
+    published_date: '2026-08-06'
+    publisher: 春雨工廠股份有限公司
+    quote_check: found
+    title: 春雨工廠114年度股東會年報（股東會後修訂本）
+    url: https://cdn.financialreports.eu/financialreports/media/filings/51943/2026/RNS/51943_rns_2026-08-06_a0c2d60a-9eb8-419e-a3b8-2f1a2a03fe82.pdf#page=90
+  tw.2012#e02:
+    locator: 第86頁，營業比重表
+    published_date: '2026-08-06'
+    publisher: 春雨工廠股份有限公司
+    quote_check: found
+    title: 春雨工廠114年度股東會年報（股東會後修訂本）
+    url: https://cdn.financialreports.eu/financialreports/media/filings/51943/2026/RNS/51943_rns_2026-08-06_a0c2d60a-9eb8-419e-a3b8-2f1a2a03fe82.pdf#page=90
+  tw.2012#e03:
+    locator: 第49頁，3.4.1 春雨供應商管理
+    published_date: null
+    publisher: 春雨工廠股份有限公司
+    quote_check: found
+    title: 春雨集團2024永續報告書
+    url: https://www.chunyu.com.tw/wp-content/uploads/2025/08/2024%E5%B9%B4%E6%98%A5%E9%9B%A8%E6%B0%B8%E7%BA%8C%E5%A0%B1%E5%91%8A%E6%9B%B8%E4%B8%8A%E5%82%B3%E5%AE%98%E7%B6%B2.pdf#page=50
+  tw.2012#e04:
+    locator: 第87頁，目前之商品項目
+    published_date: '2026-08-06'
+    publisher: 春雨工廠股份有限公司
+    quote_check: found
+    title: 春雨工廠114年度股東會年報（股東會後修訂本）
+    url: https://cdn.financialreports.eu/financialreports/media/filings/51943/2026/RNS/51943_rns_2026-08-06_a0c2d60a-9eb8-419e-a3b8-2f1a2a03fe82.pdf#page=91
+  tw.2012#e05:
+    locator: 主要產品與服務
+    published_date: null
+    publisher: 春雨工廠股份有限公司
+    quote_check: found
+    title: 公司簡介
+    url: https://www.chunyu.com.tw/company-profile/
+  tw.2012#e06:
+    locator: 鋼骨結構用高張力螺栓
+    published_date: null
+    publisher: 春雨工廠股份有限公司
+    quote_check: found
+    title: 春雨產品專區
+    url: https://www.chunyu.com.tw/shop/page/2/?products-per-page=24
+  tw.2012#e07:
+    locator: 第90頁，開發成功之技術或產品
+    published_date: '2026-08-06'
+    publisher: 春雨工廠股份有限公司
+    quote_check: found
+    title: 春雨工廠114年度股東會年報（股東會後修訂本）
+    url: https://cdn.financialreports.eu/financialreports/media/filings/51943/2026/RNS/51943_rns_2026-08-06_a0c2d60a-9eb8-419e-a3b8-2f1a2a03fe82.pdf#page=94
+  tw.2012#e08:
+    locator: 內文球化線材段落
+    published_date: '2023-06-04'
+    publisher: 春雨工廠股份有限公司
+    quote_check: found
+    title: 春雨集團集結旗下事業體參加2023台灣國際扣件展 重磅出擊
+    url: https://www.chunyu.com.tw/blog/%E6%98%A5%E9%9B%A8%E9%9B%86%E5%9C%98%E9%9B%86%E7%B5%90%E6%97%97%E4%B8%8B%E4%BA%8B%E6%A5%AD%E9%AB%94%E5%8F%83%E5%8A%A02023%E5%8F%B0%E7%81%A3%E5%9C%8B%E9%9A%9B%E6%89%A3%E4%BB%B6%E5%B1%95-%E9%87%8D/
+  tw.2012#e09:
+    locator: 貳、公司簡介
+    published_date: null
+    publisher: 中國鋼鐵股份有限公司
+    quote_check: found
+    title: 中國鋼鐵股份有限公司股東會年報
+    url: https://www.csc.com.tw/csc/ss/bd/pdf/stock109_02.pdf#page=11
   tw.2012#e10:
-    locator: 頁14，附註四(三)2列入合併財報之子公司表；印尼雄獅列
-    published_date: '2026-05-07'
+    locator: 附註十三，與關係人進銷貨明細
+    published_date: '2025-08-07'
     publisher: 春雨工廠股份有限公司
-    quote_check: not_found
-    title: 115年度第一季合併財務報告
-    url: https://www.chunyu.com.tw/wp-content/uploads/2026/08/115年度第一季合併財務報告.pdf
+    quote_check: found
+    title: 春雨工廠及子公司114年及113年第二季合併財務報告
+    url: https://www.chunyu.com.tw/wp-content/uploads/2025/08/114%E5%B9%B4%E5%BA%A6%E7%AC%AC%E4%BA%8C%E5%AD%A3%E5%90%88%E4%BD%B5%E8%B2%A1%E5%8B%99%E5%A0%B1%E5%91%8A.pdf#page=61
   tw.2012#e11:
-    locator: 頁14子公司表春日機械列及註3；頁15子公司彙總性財務資訊
-    published_date: '2026-05-07'
+    locator: 附表三，關係人進銷貨
+    published_date: '2026-09-23'
     publisher: 春雨工廠股份有限公司
-    quote_check: not_found
-    title: 115年度第一季合併財務報告
-    url: https://www.chunyu.com.tw/wp-content/uploads/2026/08/115年度第一季合併財務報告.pdf
+    quote_check: unreachable
+    title: 春雨工廠及子公司115年第二季合併財務報告（英文版）
+    url: https://financialfilings.com/filings/chun-yu-2012/interim-quarterly-report/2026/61205363/
   tw.2012#e12:
-    locator: 頁14，附註四(三)2子公司表；SCHOLAR HOLDINGS LTD.投資東莞春雨列
-    published_date: '2026-05-07'
-    publisher: 春雨工廠股份有限公司
+    locator: 久陽重大訊息記者會報導
+    published_date: '2025-01-02'
+    publisher: MoneyDJ理財網
     quote_check: found
-    title: 115年度第一季合併財務報告
-    url: https://www.chunyu.com.tw/wp-content/uploads/2026/08/115年度第一季合併財務報告.pdf
+    title: 冀產能效益極大化，久陽出租廠房/設備予春雨
+    url: https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=f4bbac10-d298-41c9-9a46-bf4282d17ae6
   tw.2012#e13:
-    locator: 扣件類／印尼雄獅工業股份有限公司／產品服務
-    published_date: null
-    publisher: 春雨工廠股份有限公司
-    quote_check: found
-    title: 全球佈局
-    url: https://www.chunyu.com.tw/global-layout/
-  tw.2012#e14:
-    locator: 扣件類／春雨（東莞）五金制品有限公司／產品服務
-    published_date: null
-    publisher: 春雨工廠股份有限公司
-    quote_check: found
-    title: 全球佈局
-    url: https://www.chunyu.com.tw/global-layout/
-  tw.2012#e2:
-    locator: 印刷頁86，營業比重；114年度比率(%)
-    published_date: '2026-08-06'
-    publisher: 春雨工廠股份有限公司
-    quote_check: found
-    title: 114年度股東會年報
-    url: https://www.chunyu.com.tw/wp-content/uploads/2026/08/114年度股東會年報.pdf
-  tw.2012#e3:
-    locator: 印刷頁86，營業比重；114年度比率(%)
-    published_date: '2026-08-06'
-    publisher: 春雨工廠股份有限公司
-    quote_check: found
-    title: 114年度股東會年報
-    url: https://www.chunyu.com.tw/wp-content/uploads/2026/08/114年度股東會年報.pdf
-  tw.2012#e4:
-    locator: 印刷頁87，目前之商品(服務)項目
-    published_date: '2026-08-06'
-    publisher: 春雨工廠股份有限公司
-    quote_check: found
-    title: 114年度股東會年報
-    url: https://www.chunyu.com.tw/wp-content/uploads/2026/08/114年度股東會年報.pdf
-  tw.2012#e5:
-    locator: 印刷頁87，目前之商品(服務)項目
-    published_date: '2026-08-06'
-    publisher: 春雨工廠股份有限公司
-    quote_check: found
-    title: 114年度股東會年報
-    url: https://www.chunyu.com.tw/wp-content/uploads/2026/08/114年度股東會年報.pdf
-  tw.2012#e6:
-    locator: 印刷頁87，目前之商品(服務)項目
-    published_date: '2026-08-06'
-    publisher: 春雨工廠股份有限公司
-    quote_check: found
-    title: 114年度股東會年報
-    url: https://www.chunyu.com.tw/wp-content/uploads/2026/08/114年度股東會年報.pdf
-  tw.2012#e7:
-    locator: 設備類／台灣春日機械工業股份有限公司／產品服務
-    published_date: null
-    publisher: 春雨工廠股份有限公司
-    quote_check: found
-    title: 全球佈局
-    url: https://www.chunyu.com.tw/global-layout/
-  tw.2012#e8:
-    locator: 頁14，附註四(三)2列入合併財報之子公司表；投資公司為春雨工廠
-    published_date: '2026-05-07'
+    locator: 附註四（三），列入合併財務報告之子公司
+    published_date: '2025-08-07'
     publisher: 春雨工廠股份有限公司
     quote_check: not_found
-    title: 115年度第一季合併財務報告
-    url: https://www.chunyu.com.tw/wp-content/uploads/2026/08/115年度第一季合併財務報告.pdf
-  tw.2012#e9:
-    locator: 頁14，附註四(三)2列入合併財報之子公司表；春雨生醫列
-    published_date: '2026-05-07'
+    title: 春雨工廠及子公司114年及113年第二季合併財務報告
+    url: https://www.chunyu.com.tw/wp-content/uploads/2025/08/114%E5%B9%B4%E5%BA%A6%E7%AC%AC%E4%BA%8C%E5%AD%A3%E5%90%88%E4%BD%B5%E8%B2%A1%E5%8B%99%E5%A0%B1%E5%91%8A.pdf
+  tw.2012#e14:
+    locator: 扣件類，印尼據點
+    published_date: null
     publisher: 春雨工廠股份有限公司
     quote_check: found
-    title: 115年度第一季合併財務報告
-    url: https://www.chunyu.com.tw/wp-content/uploads/2026/08/115年度第一季合併財務報告.pdf
+    title: 全球佈局
+    url: https://www.chunyu.com.tw/global-layout/
+  tw.2012#e15:
+    locator: 附註一，公司沿革
+    published_date: null
+    publisher: 春日機械工業股份有限公司
+    quote_check: found
+    title: 春日機械工業及子公司2025年第二季合併財務報告
+    url: https://www.chunzu.com.tw/uploadfiles/741/%E8%B2%A1%E5%8B%99%E5%A0%B1%E5%91%8A/2025%E5%B9%B4/2025%E5%B9%B4%E5%BA%A6%E7%AC%AC%E4%BA%8C%E5%AD%A3%E5%90%88%E4%BD%B5%E8%B2%A1%E5%8B%99%E5%A0%B1%E5%91%8A.pdf#page=11
+  tw.2012#e16:
+    locator: 附註四（三），列入合併財務報告之子公司
+    published_date: '2025-08-07'
+    publisher: 春雨工廠股份有限公司
+    quote_check: found
+    title: 春雨工廠及子公司114年及113年第二季合併財務報告
+    url: https://www.chunyu.com.tw/wp-content/uploads/2025/08/114%E5%B9%B4%E5%BA%A6%E7%AC%AC%E4%BA%8C%E5%AD%A3%E5%90%88%E4%BD%B5%E8%B2%A1%E5%8B%99%E5%A0%B1%E5%91%8A.pdf
+  tw.2012#e17:
+    locator: 附註四（三），列入合併財務報告之子公司
+    published_date: '2025-08-07'
+    publisher: 春雨工廠股份有限公司
+    quote_check: found
+    title: 春雨工廠及子公司114年及113年第二季合併財務報告
+    url: https://www.chunyu.com.tw/wp-content/uploads/2025/08/114%E5%B9%B4%E5%BA%A6%E7%AC%AC%E4%BA%8C%E5%AD%A3%E5%90%88%E4%BD%B5%E8%B2%A1%E5%8B%99%E5%A0%B1%E5%91%8A.pdf
+  tw.2012#e18:
+    locator: 附註四（三），列入合併財務報告之子公司
+    published_date: '2025-08-07'
+    publisher: 春雨工廠股份有限公司
+    quote_check: found
+    title: 春雨工廠及子公司114年及113年第二季合併財務報告
+    url: https://www.chunyu.com.tw/wp-content/uploads/2025/08/114%E5%B9%B4%E5%BA%A6%E7%AC%AC%E4%BA%8C%E5%AD%A3%E5%90%88%E4%BD%B5%E8%B2%A1%E5%8B%99%E5%A0%B1%E5%91%8A.pdf
+  tw.2012#e19:
+    locator: 附註十一，重大之期後事項
+    published_date: null
+    publisher: 春雨工廠股份有限公司
+    quote_check: found
+    title: 春雨工廠及子公司113年第二季合併財務報告
+    url: https://www.chunyu.com.tw/wp-content/uploads/2024/08/113%E5%B9%B4%E5%BA%A6%E7%AC%AC%E4%BA%8C%E5%AD%A3%E5%90%88%E4%BD%B5%E8%B2%A1%E5%8B%99%E5%A0%B1%E5%91%8A.pdf#page=49
+  tw.2012#e20:
+    locator: 附註六（九），待出售非流動資產淨額
+    published_date: '2025-05-08'
+    publisher: 春雨工廠股份有限公司
+    quote_check: found
+    title: 春雨工廠及子公司114年及113年第一季合併財務報告
+    url: https://www.chunyu.com.tw/wp-content/uploads/2025/06/114%E5%B9%B4%E5%BA%A6%E7%AC%AC%E4%B8%80%E5%AD%A3%E5%90%88%E4%BD%B5%E8%B2%A1%E5%8B%99%E5%A0%B1%E5%91%8A.pdf#page=26
+  tw.2012#e21:
+    locator: 附註六（九），待出售非流動資產淨額
+    published_date: '2026-09-23'
+    publisher: 春雨工廠股份有限公司
+    quote_check: unreachable
+    title: 春雨工廠及子公司115年第二季合併財務報告（英文版）
+    url: https://financialfilings.com/filings/chun-yu-2012/interim-quarterly-report/2026/61205363/
+  tw.2012#e22:
+    locator: 說明第一至二項
+    published_date: '2026-05-07'
+    publisher: 公開資訊觀測站（MoneyDJ刊載申報原文）
+    quote_check: found
+    title: 春雨 本公司提前終止使用權資產租賃合約
+    url: https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=b7a4a8c0-d8c9-44ee-8067-440434b69a73
+  tw.2012#e23:
+    locator: 第42頁，附註六（三十）與非控制權益之交易
+    published_date: '2025-08-07'
+    publisher: 春雨工廠股份有限公司
+    quote_check: found
+    title: 春雨工廠及子公司114年及113年第二季合併財務報告
+    url: https://www.chunyu.com.tw/wp-content/uploads/2025/08/114%E5%B9%B4%E5%BA%A6%E7%AC%AC%E4%BA%8C%E5%AD%A3%E5%90%88%E4%BD%B5%E8%B2%A1%E5%8B%99%E5%A0%B1%E5%91%8A.pdf
+  tw.2012#e24:
+    locator: 內文首段
+    published_date: '2026-03-05'
+    publisher: 中央社
+    quote_check: found
+    title: 東協財經／因應營運需要　春雨集團赴越設立子公司
+    url: https://www.cna.com.tw/news/afe/202603053002.aspx
+  tw.2012#e25:
+    locator: 說明第三項，變動緣由及主要內容
+    published_date: '2026-05-07'
+    publisher: 公開資訊觀測站（MoneyDJ刊載申報原文）
+    quote_check: found
+    title: 春雨 本公司提前終止使用權資產租賃合約
+    url: https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=b7a4a8c0-d8c9-44ee-8067-440434b69a73

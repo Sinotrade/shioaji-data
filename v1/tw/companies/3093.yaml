@@ -26,70 +26,131 @@ chain_stage:
   stage_name: 設備與廠務
   tier: upstream
 primary_chain_position: upstream
-summary_short: 代理銷售電子製造設備、零件及材料，並提供技術與維修服務。
-summary_long: 台灣港建主要代理電子製造設備，業務以印刷電路板為主軸，並涵蓋半導體、SMT電子組裝及光電通訊。2024年電子零件、設備及材料占營收87.92%，勞務與維修占5.12%，佣金占6.96%。主要產品包括高密度飛針測試機、晶圓塗佈與迴焊設備、貼片與光學檢測設備，以及光纖陣列主動式耦合貼裝設備。公司亦提供適用ABF膜加工的載板真空壓膜機，屬於ABF載板設備環節。
+summary_short: 代理銷售PCB、半導體及電子組裝設備與材料，並提供維修及測試代工。
+summary_long: 台灣港建以電子製程設備及材料的代理銷售為主，並提供機台安裝、維修、保固與測試代工。2025 年設備事業處約占合併外部營收的 95.73%，其餘由製造部門貢獻。設備產品涵蓋印刷電路板與載板用雷射鑽孔、真空壓膜及電測設備，也包括半導體先進封裝及表面黏著設備。公司於 2025 年 9 月取得韓國 ADS Tech 光耦合貼裝設備的台灣銷售代理權。母公司王氏港建國際（集團）有限公司直接持有台灣港建 67.44% 股權。
 segments:
 - evidence_ids:
-  - e2
-  id: seg_equipment
-  name: 電子零件、設備及材料
-  period: '2024'
-  revenue_share_pct: 87.92
+  - e02
+  - e03
+  id: equipment
+  name: 設備事業處
+  period: '2025'
+  revenue_share_pct: 95.73
 - evidence_ids:
-  - e2
-  id: seg_service
-  name: 勞務收入及維修收入
-  period: '2024'
-  revenue_share_pct: 5.12
-- evidence_ids:
-  - e2
-  id: seg_commission
-  name: 佣金收入
-  period: '2024'
-  revenue_share_pct: 6.96
-main_theme: theme.abf
+  - e02
+  - e03
+  id: manufacturing
+  name: 製造部門
+  period: '2025'
+  revenue_share_pct: 4.27
+main_theme: theme.cowos
 themes:
+- also: []
+  stage: equipment
+  theme: theme.cowos
+  tier: upstream
+- also: []
+  stage: packaging
+  theme: theme.cpo
+  tier: midstream
 - also: []
   stage: materials
   theme: theme.abf
   tier: upstream
 relations:
-  parents:
-  - as_of: '2026-06-30'
+  customers:
+  - as_of: '2020-12-31'
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 母公司及集團最終控制者
+    detail: 載板廠歷史客戶
     details:
-    - 母公司及集團最終控制者
-    edge: eb3c58408848c
+    - 載板廠歷史客戶
+    edge: ee37cc8ed193b
     evidence_level: primary
-    id: org.wong-s-kong-king-international-holdings-limited
-    name: Wong’s Kong King International (Holdings) Limited
+    id: tw.3189
+    name: 景碩
+    ranking_basis: disclosed
+    share_basis: revenue
+    share_pct: 8.68
+    weight: 1
+  - as_of: '2025-04-09'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 高雄廠承攬服務
+    details:
+    - 高雄廠承攬服務
+    edge: ea950ecdf4a96
+    evidence_level: primary
+    id: org.advanced-semiconductor-engineering
+    name: 日月光半導體製造(股)公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2021-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 機器設備
+    details:
+    - 機器設備
+    edge: e119aa98cfeb7
+    evidence_level: primary
+    id: org.nanya-pcb-kunshan
+    name: 南亞電路板(昆山)有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2020-12-31'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: PCB產業歷史客戶
+    details:
+    - PCB產業歷史客戶
+    edge: e4697924da2b2
+    evidence_level: primary
+    id: tw.2313
+    name: 華通
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2008-10-03'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: PCB產業歷史客戶
+    details:
+    - PCB產業歷史客戶
+    edge: e54a5944a1435
+    evidence_level: media
+    id: tw.3037
+    name: 欣興
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  parents:
+  - as_of: '2026-08-25'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 直接控股母公司
+    details:
+    - 直接控股母公司
+    edge: e83a38f37b12e
+    evidence_level: primary
+    id: hk.00532
+    name: 王氏港建國際（集團）有限公司
     ranking_basis: unranked
     share_basis: null
     share_pct: null
     weight: 1
   subsidiaries:
-  - as_of: '2026-06-30'
+  - as_of: '2025-12-31'
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 直接持有100%權益的製造業子公司
+    detail: 直接持股100%的投資控股子公司
     details:
-    - 直接持有100%權益的製造業子公司
-    edge: e833270838673
-    evidence_level: primary
-    id: org.headway-advanced-materials
-    name: 建大科技股份有限公司
-    ranking_basis: unranked
-    share_basis: null
-    share_pct: null
-    weight: 1
-  - as_of: '2026-06-30'
-    confidence: ai_cross_checked
-    counterparty_shares: []
-    detail: 直接持有100%權益的投資控股子公司
-    details:
-    - 直接持有100%權益的投資控股子公司
+    - 直接持股100%的投資控股子公司
     edge: ea0f6d8ffa082
     evidence_level: primary
     id: org.headway-holdings
@@ -98,12 +159,26 @@ relations:
     share_basis: null
     share_pct: null
     weight: 1
-  - as_of: '2026-06-30'
+  - as_of: '2026-02-20'
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 直接持有100%權益的買賣業子公司
+    detail: 原間接子公司清算解散
     details:
-    - 直接持有100%權益的買賣業子公司
+    - 原間接子公司清算解散
+    edge: e300d35b5e30e
+    evidence_level: primary
+    id: org.hiking-international
+    name: Hiking International Co. Ltd.
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2025-12-31'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 直接持股100%的香港買賣業子公司
+    details:
+    - 直接持股100%的香港買賣業子公司
     edge: eb99008af32ef
     evidence_level: primary
     id: org.hong-kong-taiwan-kong-king
@@ -112,26 +187,26 @@ relations:
     share_basis: null
     share_pct: null
     weight: 1
-  - as_of: '2026-06-30'
+  - as_of: '2025-12-31'
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 透過香港子公司間接持有100%權益
+    detail: 直接持股100%的設備製造子公司
     details:
-    - 透過香港子公司間接持有100%權益
-    edge: e5d8221f28f8d
+    - 直接持股100%的設備製造子公司
+    edge: e02fe0937920e
     evidence_level: primary
-    id: org.kong-king-technology-suzhou
-    name: 港建科技(蘇州)有限公司
+    id: org.jian-da-technology
+    name: 建大科技股份有限公司
     ranking_basis: unranked
     share_basis: null
     share_pct: null
     weight: 1
-  - as_of: '2026-06-30'
+  - as_of: '2025-12-31'
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 直接持有100%權益的製造業子公司
+    detail: 直接持股100%的製造子公司
     details:
-    - 直接持有100%權益的製造業子公司
+    - 直接持股100%的製造子公司
     edge: e06cca00418b0
     evidence_level: primary
     id: org.taiwan-kong-king-precision
@@ -140,109 +215,317 @@ relations:
     share_basis: null
     share_pct: null
     weight: 1
+  - as_of: '2025-12-31'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 間接持股100%的蘇州子公司
+    details:
+    - 間接持股100%的蘇州子公司
+    edge: e5e23e4c69873
+    evidence_level: primary
+    id: org.tkk-technology-suzhou
+    name: 港建科技(蘇州)有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  suppliers:
+  - as_of: 2025-05
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: Panasonic貼片機代理銷售
+    details:
+    - Panasonic貼片機代理銷售
+    edge: eb36326aafc3c
+    evidence_level: primary
+    id: jp.2693
+    name: YKT Corporation
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2025-09
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: LENS／FAU主動式耦合貼裝設備台灣銷售代理
+    details:
+    - LENS／FAU主動式耦合貼裝設備台灣銷售代理
+    edge: e5d49dada634d
+    evidence_level: primary
+    id: org.ads-tech
+    name: ADS Tech
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2025-05
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 高密度基板電性測試機代理銷售
+    details:
+    - 高密度基板電性測試機代理銷售
+    edge: e6a0ff31f0974
+    evidence_level: primary
+    id: org.nidec-advance-technology
+    name: Nidec Advance Technology Corporation
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2025-12-31'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 日本關係人進貨
+    details:
+    - 日本關係人進貨
+    edge: e117efa11ea3e
+    evidence_level: primary
+    id: org.wkk-japan
+    name: 王氏港建(集團)有限公司－日本
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  transactions:
+  - amount: 人民幣13,839,940元
+    as_of: '2024-07-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 港建科技（蘇州）購置蘇州市辦公室
+    details:
+    - 港建科技（蘇州）購置蘇州市辦公室
+    edge: e69d3c7635f06
+    event_date: '2024-07-25'
+    events:
+    - amount: 人民幣13,839,940元
+      detail: 港建科技（蘇州）購置蘇州市辦公室
+      event_date: '2024-07-25'
+    evidence_level: primary
+    id: org.suzhou-gaolong-real-estate
+    name: 蘇州高龍房產發展有限公司
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+unresolved_mentions:
+- 2025 年合併財報附註十四重要客戶資訊所列 A 客戶
+- 港建科技（蘇州）東莞市辦公室交易的未具名自然人賣方
 website: www.tkk.com.tw
 tax_id: '04655310'
 incorporated: '1977-06-14'
 listed: '2005-06-17'
-as_of: '2026-10-20'
+as_of: '2026-12-03'
 confidence: ai_cross_checked
 has_research: true
 evidence:
-  tw.3093#e1:
-    locator: 公司簡介
+  tw.3093#e01:
+    locator: 第4頁，公司概況及核心營業項目
+    published_date: '2026-08-28'
+    publisher: 台灣港建股份有限公司
+    quote_check: found
+    title: 台灣港建股份有限公司 2026 年 8 月法人說明會
+    url: https://mopsov.twse.com.tw/nas/STR/309320260828M002.pdf#page=4
+  tw.3093#e02:
+    locator: 第63頁，附註十四，部門業務說明
     published_date: null
     publisher: 台灣港建股份有限公司
     quote_check: found
-    title: 台灣港建官網－公司簡介
-    url: https://www.tkk.com.tw/tw/About
+    title: 台灣港建股份有限公司及子公司民國114年度及113年度合併財務報告
+    url: https://www.tkk.com.tw/upload/investor/FR/2025/2025Q4.pdf#page=63
+  tw.3093#e03:
+    locator: 第63頁，民國114年度部門損益表，來自外部客戶收入列，單位為新台幣千元
+    published_date: null
+    publisher: 台灣港建股份有限公司
+    quote_check: found
+    title: 台灣港建股份有限公司及子公司民國114年度及113年度合併財務報告
+    url: https://www.tkk.com.tw/upload/investor/FR/2025/2025Q4.pdf#page=63
+  tw.3093#e04:
+    locator: 第10頁，PCB與載板產業供應商
+    published_date: '2026-08-28'
+    publisher: 台灣港建股份有限公司
+    quote_check: found
+    title: 台灣港建股份有限公司 2026 年 8 月法人說明會
+    url: https://mopsov.twse.com.tw/nas/STR/309320260828M002.pdf#page=10
+  tw.3093#e05:
+    locator: 第10頁，PCB與載板產業供應商
+    published_date: '2026-08-28'
+    publisher: 台灣港建股份有限公司
+    quote_check: found
+    title: 台灣港建股份有限公司 2026 年 8 月法人說明會
+    url: https://mopsov.twse.com.tw/nas/STR/309320260828M002.pdf#page=10
+  tw.3093#e06:
+    locator: 第11頁，半導體與先進封裝產業供應商
+    published_date: '2026-08-28'
+    publisher: 台灣港建股份有限公司
+    quote_check: found
+    title: 台灣港建股份有限公司 2026 年 8 月法人說明會
+    url: https://mopsov.twse.com.tw/nas/STR/309320260828M002.pdf#page=11
+  tw.3093#e07:
+    locator: 第12頁，光通訊、SMT與太陽能產業供應商
+    published_date: '2026-08-28'
+    publisher: 台灣港建股份有限公司
+    quote_check: found
+    title: 台灣港建股份有限公司 2026 年 8 月法人說明會
+    url: https://mopsov.twse.com.tw/nas/STR/309320260828M002.pdf#page=12
+  tw.3093#e08:
+    locator: 產品名稱
+    published_date: null
+    publisher: 台灣港建股份有限公司
+    quote_check: found
+    title: Panasonic 貼片機 NPM-D3系列
+    url: https://www.tkk.com.tw/tw/Application/SMT%E9%9B%BB%E5%AD%90%E7%B5%84%E8%A3%9D/mounter%5Epanasonic%5ED3
+  tw.3093#e09:
+    locator: 新代理發表／新售出機器，新聞正文首句
+    published_date: '2017-11-01'
+    publisher: 台灣港建股份有限公司
+    quote_check: found
+    title: 台灣港建正式代理日本電產理德公司的PCB檢測設備
+    url: https://www.tkk.com/tw/News/%E6%96%B0%E4%BB%A3%E7%90%86%E7%99%BC%E8%A1%A8%5E%E6%96%B0%E5%94%AE%E5%87%BA%E6%A9%9F%E5%99%A8/?page=2
   tw.3093#e10:
-    locator: 第14頁，合併財務報表編製主體
-    published_date: null
+    locator: 印刷頁86，主要銷售及代理契約一覽表，Nidec Advance Technology Corporation 列
+    published_date: '2025-05-28'
     publisher: 台灣港建股份有限公司
     quote_check: found
-    title: 台灣港建及子公司115年度第二季合併財務報告
-    url: https://www.tkk.com.tw/upload/investor/FR/2026/2026Q2.pdf
+    title: 台灣港建股份有限公司一一三年度年報
+    url: https://www.tkk.com.tw/upload/investor/Shareholders%20Meeting/2025/report.pdf#page=90
   tw.3093#e11:
-    locator: 第14頁，合併財務報表編製主體
-    published_date: null
+    locator: 印刷頁86，主要銷售及代理契約一覽表，YKT Corporation (Japan) 列
+    published_date: '2025-05-28'
     publisher: 台灣港建股份有限公司
     quote_check: found
-    title: 台灣港建及子公司115年度第二季合併財務報告
-    url: https://www.tkk.com.tw/upload/investor/FR/2026/2026Q2.pdf
+    title: 台灣港建股份有限公司一一三年度年報
+    url: https://www.tkk.com.tw/upload/investor/Shareholders%20Meeting/2025/report.pdf#page=90
   tw.3093#e12:
-    locator: 第14頁，合併財務報表編製主體
-    published_date: null
+    locator: 新聞正文首句
+    published_date: '2026-02-25'
     publisher: 台灣港建股份有限公司
     quote_check: found
-    title: 台灣港建及子公司115年度第二季合併財務報告
-    url: https://www.tkk.com.tw/upload/investor/FR/2026/2026Q2.pdf
+    title: 台灣港建取得韓國ADS Tech 透鏡/光纖陣列主動式耦合貼裝設備代理權
+    url: https://www.tkk.com.tw/tw/News/detail/%E5%8F%B0%E7%81%A3%E6%B8%AF%E5%BB%BA%E5%8F%96%E5%BE%97%E9%9F%93%E5%9C%8BADS%2BTech%2B%E9%80%8F%E9%8F%A1%5E%E5%85%89%E7%BA%96%E9%99%A3%E5%88%97%E4%B8%BB%E5%8B%95%E5%BC%8F%E8%80%A6%E5%90%88%E8%B2%BC%E8%A3%9D%E8%A8%AD%E5%82%99%E4%BB%A3%E7%90%86%E6%AC%8A
   tw.3093#e13:
-    locator: 第14頁，合併財務報表編製主體
+    locator: 第52頁，附註七，與關係人間之重大交易事項第2項進貨，114年度欄
     published_date: null
     publisher: 台灣港建股份有限公司
     quote_check: found
-    title: 台灣港建及子公司115年度第二季合併財務報告
-    url: https://www.tkk.com.tw/upload/investor/FR/2026/2026Q2.pdf
+    title: 台灣港建股份有限公司及子公司民國114年度及113年度合併財務報告
+    url: https://www.tkk.com.tw/upload/investor/FR/2025/2025Q4.pdf#page=52
   tw.3093#e14:
-    locator: 第14頁，合併財務報表編製主體
+    locator: 李洵穎報導，正文第一段客戶列表
+    published_date: '2008-10-03'
+    publisher: DIGITIMES
+    quote_check: found
+    title: 360°科技：台灣港建
+    url: https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000108063_5GU12XR55S3LXS4DZ8MS8
+  tw.3093#e15:
+    locator: 印刷頁74，主要銷貨客戶表，109年欄
+    published_date: '2021-05-26'
+    publisher: 台灣港建股份有限公司
+    quote_check: not_found
+    title: 台灣港建股份有限公司一○九年度年報
+    url: https://tkk.com.tw/upload/investor/Shareholders%20Meeting/2021/109%E5%B9%B4%E8%82%A1%E6%9D%B1%E6%9C%83%E5%B9%B4%E5%A0%B1.pdf#page=78
+  tw.3093#e16:
+    locator: 印刷頁74，主要銷貨客戶表，景碩科技109年欄
+    published_date: '2021-05-26'
+    publisher: 台灣港建股份有限公司
+    quote_check: found
+    title: 台灣港建股份有限公司一○九年度年報
+    url: https://tkk.com.tw/upload/investor/Shareholders%20Meeting/2021/109%E5%B9%B4%E8%82%A1%E6%9D%B1%E6%9C%83%E5%B9%B4%E5%A0%B1.pdf#page=78
+  tw.3093#e17:
+    locator: 發布會參與承攬商名單
+    published_date: '2025-04-09'
+    publisher: 日月光半導體
+    quote_check: found
+    title: 日月光發布「安全橘皮書」 攜手承攬商共築零事故零職災願景
+    url: https://ase.aseglobal.com/ch/press-room/contractor-safety-orange-book/
+  tw.3093#e18:
+    locator: 第3頁，關於本報告書
+    published_date: null
+    publisher: 日月光半導體製造股份有限公司高雄廠
+    quote_check: found
+    title: 2024 日月光高雄廠永續報告書
+    url: https://ase.aseglobal.com/public/downloads/ch/2024-asekh-csr-report.pdf#page=3
+  tw.3093#e19:
+    locator: 公開資訊觀測站重大訊息全文，第4項交易相對人
+    published_date: '2021-12-20'
+    publisher: MoneyDJ 理財網轉載南亞電路板重大訊息
+    quote_check: found
+    title: 南電：子公司南亞電路板(昆山)取得機器設備一批，計約5.25億元
+    url: https://m.moneydj.com/f1a.aspx?a=a7997283-a25c-4b9f-9c8a-35d9ac6a6d70
+  tw.3093#e20:
+    locator: 產品特色第一項
     published_date: null
     publisher: 台灣港建股份有限公司
     quote_check: found
-    title: 台灣港建及子公司115年度第二季合併財務報告
-    url: https://www.tkk.com.tw/upload/investor/FR/2026/2026Q2.pdf
-  tw.3093#e2:
-    locator: 印刷頁56，營收比重
-    published_date: '2025-05-28'
+    title: SowoTech 載板-真空壓膜機 V-ONE 11
+    url: https://www.tkk.com.tw/tw/Application/%E5%8D%B0%E5%88%B7%E9%9B%BB%E8%B7%AF%E6%9D%BF/SowoTech%2BIC%2BSubstrate%2BLaminator%2BV-ONE%2B11
+  tw.3093#e21:
+    locator: 第12頁，光通訊、SMT與太陽能產業供應商
+    published_date: '2026-08-28'
     publisher: 台灣港建股份有限公司
     quote_check: found
-    title: 台灣港建股份有限公司一一三年度年報
-    url: https://www.tkk.com.tw/upload/investor/Shareholders%20Meeting/2025/report.pdf
-  tw.3093#e3:
-    locator: 印刷頁57，主要商品所屬產業簡述
-    published_date: '2025-05-28'
-    publisher: 台灣港建股份有限公司
+    title: 台灣港建股份有限公司 2026 年 8 月法人說明會
+    url: https://mopsov.twse.com.tw/nas/STR/309320260828M002.pdf#page=12
+  tw.3093#e22:
+    locator: 第6頁，Information on the Parties to the Sale and Purchase Agreement，The Purchaser
+    published_date: '2026-08-25'
+    publisher: Wong’s Kong King International (Holdings) Limited
     quote_check: found
-    title: 台灣港建股份有限公司一一三年度年報
-    url: https://www.tkk.com.tw/upload/investor/Shareholders%20Meeting/2025/report.pdf
-  tw.3093#e4:
-    locator: 產品列表
+    title: Major Transaction in relation to Acquisition of Land
+    url: https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0825/2026082501839.pdf#page=6
+  tw.3093#e23:
+    locator: 第18頁，合併財務報表編製主體表，投資公司、主要業務及114.12.31持股欄
     published_date: null
     publisher: 台灣港建股份有限公司
     quote_check: found
-    title: 台灣港建產品應用－印刷電路板
-    url: https://www.tkk.com.tw/tw/Application/印刷電路板
-  tw.3093#e5:
-    locator: 產品列表
+    title: 台灣港建股份有限公司及子公司民國114年度及113年度合併財務報告
+    url: https://www.tkk.com.tw/upload/investor/FR/2025/2025Q4.pdf#page=18
+  tw.3093#e24:
+    locator: 第69頁，附表五，台灣港建直接投資公司的主要營業項目及期末持股
     published_date: null
     publisher: 台灣港建股份有限公司
     quote_check: found
-    title: 台灣港建產品應用－半導體
-    url: https://www.tkk.com.tw/tw/Application/半導體
-  tw.3093#e6:
-    locator: 產品列表
+    title: 台灣港建股份有限公司及子公司民國114年度及113年度合併財務報告
+    url: https://www.tkk.com.tw/upload/investor/FR/2025/2025Q4.pdf#page=69
+  tw.3093#e25:
+    locator: 第18頁，Hiking International Co. Ltd. 清算註記
     published_date: null
     publisher: 台灣港建股份有限公司
     quote_check: found
-    title: 台灣港建產品應用－SMT電子組裝
-    url: https://www.tkk.com.tw/tw/Application/SMT電子組裝
-  tw.3093#e7:
-    locator: 產品列表
+    title: 台灣港建股份有限公司及子公司民國114年度及113年度合併財務報告
+    url: https://www.tkk.com.tw/upload/investor/FR/2025/2025Q4.pdf#page=18
+  tw.3093#e26:
+    locator: 第3頁，The Acquisition，簽約日期、交易雙方、土地及金額
+    published_date: '2026-08-25'
+    publisher: Wong’s Kong King International (Holdings) Limited
+    quote_check: found
+    title: Major Transaction in relation to Acquisition of Land
+    url: https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0825/2026082501839.pdf#page=3
+  tw.3093#e27:
+    locator: 第1、5及31項，土地、總金額、簽約及母公司核准
+    published_date: '2026-10-15'
+    publisher: 玉山證券轉載公開資訊觀測站重大訊息
+    quote_check: found
+    title: 港建* 公告本公司取得營業用不動產(已通過母公司之股東會決議)
+    url: https://m.esunsec.com.tw/news/instant-detail.aspx?id=%7B54CC6EDA-0ECE-4FA7-8381-4FD290B5D0A2%7D
+  tw.3093#e28:
+    locator: 重大訊息全文第3及4項，交易金額與交易相對人
+    published_date: '2024-07-26'
+    publisher: MoneyDJ 理財網轉載台灣港建重大訊息
+    quote_check: found
+    title: 港建*：港建科技(蘇州)取得蘇州市工業園區不動產，計約1384萬人民幣
+    url: https://chbfund.moneydj.com/z/zf/zfz/zfzNStkCHB1_D6FA2D47-0C9A-4A5B-8019-B36762448E11.djhtm
+  tw.3093#e29:
+    locator: 第47頁，附註十一，重大之期後事項
     published_date: null
     publisher: 台灣港建股份有限公司
     quote_check: found
-    title: 台灣港建產品應用－光電通訊
-    url: https://www.tkk.com.tw/tw/Application/光電通訊
-  tw.3093#e8:
-    locator: 產品特色
-    published_date: null
-    publisher: 台灣港建股份有限公司
-    quote_check: found
-    title: SowoTech載板真空壓膜機V-ONE 11
-    url: https://www.tkk.com.tw/tw/Application/印刷電路板/SowoTech%2BIC%2BSubstrate%2BLaminator%2BV-ONE%2B11
-  tw.3093#e9:
-    locator: 第10頁，公司沿革
-    published_date: null
-    publisher: 台灣港建股份有限公司
-    quote_check: found
-    title: 台灣港建及子公司115年度第二季合併財務報告
-    url: https://www.tkk.com.tw/upload/investor/FR/2026/2026Q2.pdf
+    title: 台灣港建股份有限公司及子公司民國113年第二季合併財務報告
+    url: https://www.tkk.com/upload/investor/FR/2024/2024Q2.pdf#page=47
+  tw.3093#e30:
+    locator: 重大訊息全文第3及4項，交易金額與交易相對人
+    published_date: '2024-08-06'
+    publisher: 銀行證券資料庫轉載台灣港建重大訊息
+    quote_check: unreachable
+    title: 代子公司港建科技(蘇州)有限公司公告取得營業用不動產(東莞市辦公室)
+    url: https://www.1458.com.tw/newsD397250.html

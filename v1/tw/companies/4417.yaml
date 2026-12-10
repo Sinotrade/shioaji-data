@@ -29,165 +29,638 @@ chain_stage:
   stage_name: 織布與染整
   tier: midstream
 primary_chain_position: midstream
-summary_short: 製造銷售捕撈漁網、養殖箱網、運動用網、線材及繩索。
-summary_long: 金洲主要製造及銷售漁網、線材與繩索，捕撈產品包括大型鮪魚圍網、三層網、定置網及拖網，另提供養殖箱網與客製化組合規格。陸地應用有高爾夫球練習網等運動用網，線材及繩索產品包括尼隆單絲線與尼隆三股繩。2024年營收以網類占73%為主，線占9%、繩占4%、原絲買賣占8%、其他占6%。集團生產子公司包括越南金洲海洋科技責任有限公司，以及間接持有的印尼金大有限公司。
+summary_short: 製造及銷售捕撈漁網、養殖箱網與陸用網，另銷售線、繩及原絲。
+summary_long: 金洲以成品網為主要收入來源，2025 年成品網收入為新台幣約 27.07 億元，占合併營收約 77.54%，其餘來自線、繩、原絲及其他收入。海上產品涵蓋大型鮪魚圍網、拖網、三層網、定置網與客製養殖箱網，陸上產品包括運動用網、建築安全網與農業用網。公司以 KING NET 品牌銷售漁網具，亦提供代工、整組設計與組裝服務。台化是尼龍原絲的主要供應商，雙方另合作建立廢尼龍漁網回收通路。
 segments:
 - evidence_ids:
-  - e6
-  id: seg_net
-  name: 網
-  period: '2024'
-  revenue_share_pct: 73
+  - e01
+  id: nets
+  name: 成品網
+  period: '2025'
+  revenue_share_pct: 77.54
 - evidence_ids:
-  - e7
-  id: seg_twine
-  name: 線
-  period: '2024'
-  revenue_share_pct: 9
+  - e01
+  id: twine
+  name: 線製品
+  period: '2025'
+  revenue_share_pct: 7.47
 - evidence_ids:
-  - e8
-  id: seg_rope
-  name: 繩
-  period: '2024'
-  revenue_share_pct: 4
+  - e01
+  id: rope
+  name: 繩製品
+  period: '2025'
+  revenue_share_pct: 3.82
 - evidence_ids:
-  - e9
-  id: seg_yarn_trade
-  name: 原絲買賣
-  period: '2024'
-  revenue_share_pct: 8
+  - e01
+  id: yarn
+  name: 原絲
+  period: '2025'
+  revenue_share_pct: 6.49
 - evidence_ids:
-  - e10
-  id: seg_other
+  - e01
+  id: other
   name: 其他
-  period: '2024'
-  revenue_share_pct: 6
+  period: '2025'
+  revenue_share_pct: 4.67
 relations:
-  subsidiaries:
-  - as_of: '2026-06-30'
+  customers:
+  - as_of: 2025-12
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 透過KDL公司間接持有的生產子公司
+    detail: 集團內尼龍原絲銷售
     details:
-    - 透過KDL公司間接持有的生產子公司
-    edge: e7c5bf8222cdf
+    - 集團內尼龍原絲銷售
+    edge: e08ee03855b93
     evidence_level: primary
-    id: org.印尼金大有限公司
-    name: 印尼金大有限公司
+    id: org.kingda-marine-technical-indonesia
+    name: 印尼金大海洋科技責任有限公司
     ranking_basis: unranked
     share_basis: null
     share_pct: null
     weight: 1
-  - as_of: '2026-06-30'
+  partners:
+  - as_of: 2026-12
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 直接子公司；生產網、線、索及漁網配件
+    detail: 手工縫製養殖網代工
     details:
-    - 直接子公司；生產網、線、索及漁網配件
-    edge: eceaba5aa7d4b
+    - 手工縫製養殖網代工
+    edge: e53f52269fa90
     evidence_level: primary
-    id: org.越南金洲海洋科技責任有限公司
+    id: org.scale-aquaculture
+    name: Scale Aquaculture AS
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2022-01-14'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 廢尼龍漁網回收再利用
+    details:
+    - 廢尼龍漁網回收再利用
+    edge: e8f022ff98788
+    evidence_level: primary
+    id: tw.1326
+    name: 台化
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  subsidiaries:
+  - as_of: 2026-06
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 漁具及漁網進出口子公司
+    details:
+    - 漁具及漁網進出口子公司
+    edge: edda461d56ab3
+    evidence_level: primary
+    id: org.fan-yang-fishing-tackle
+    name: 汎洋漁具股份有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2026-06
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 越南網具製造子公司
+    details:
+    - 越南網具製造子公司
+    edge: eccbdac6480a6
+    evidence_level: primary
+    id: org.king-chou-vietnam
     name: 越南金洲海洋科技責任有限公司
     ranking_basis: unranked
     share_basis: null
     share_pct: null
     weight: 1
+  - as_of: 2026-06
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 金大國際轉投資與國際貿易
+    details:
+    - 金大國際轉投資與國際貿易
+    edge: e248ef1b9facd
+    evidence_level: primary
+    id: org.king-da-international
+    name: King Da International Limited
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2026-06
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 越南網具製造子公司
+    details:
+    - 越南網具製造子公司
+    edge: eeff0fcfffc6c
+    evidence_level: primary
+    id: org.king-da-vietnam
+    name: 越南金達國際責任有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2026-06
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 金泰科技轉投資與國際貿易
+    details:
+    - 金泰科技轉投資與國際貿易
+    edge: e648cbc5f0bf6
+    evidence_level: primary
+    id: org.king-tai-technology
+    name: King Tai Technology Limited
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2026-06
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 越南線、繩與網製造子公司
+    details:
+    - 越南線、繩與網製造子公司
+    edge: e26a88b27d075
+    evidence_level: primary
+    id: org.king-tai-vietnam
+    name: 越南金泰科技責任有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2026-06
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 印尼合成纖維製造子公司
+    details:
+    - 印尼合成纖維製造子公司
+    edge: e29187a1f6b7c
+    evidence_level: primary
+    id: org.kingda-marine-technical-indonesia
+    name: 印尼金大海洋科技責任有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2026-06
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 昆山網具製造子公司
+    details:
+    - 昆山網具製造子公司
+    edge: e6fcd52fb3692
+    evidence_level: primary
+    id: org.kunshan-king-chou-fish-net
+    name: 昆山金洲製網有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  suppliers:
+  - as_of: 2025-05
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 尼龍原絲
+    details:
+    - 尼龍原絲
+    edge: e049ff0164fc2
+    evidence_level: primary
+    id: tw.1326
+    name: 台化
+    ranking_basis: disclosed
+    share_basis: purchases
+    share_pct: 80
+    weight: 1
+  - as_of: 2025-05
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 集團內聚丙烯及聚乙烯線、繩
+    details:
+    - 集團內聚丙烯及聚乙烯線、繩
+    edge: ec558c382c633
+    evidence_level: primary
+    id: org.king-tai-vietnam
+    name: 越南金泰科技責任有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2025-05
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 集團內聚丙烯及聚乙烯線、繩
+    details:
+    - 集團內聚丙烯及聚乙烯線、繩
+    edge: ee42b6e362a7f
+    evidence_level: primary
+    id: org.kingda-marine-technical-indonesia
+    name: 印尼金大海洋科技責任有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2025-05
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 尼龍粒
+    details:
+    - 尼龍粒
+    edge: e184cf2e4dbf0
+    evidence_level: primary
+    id: org.巴斯夫-股-公司
+    name: 巴斯夫(股)公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2025-05
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 特多龍原絲
+    details:
+    - 特多龍原絲
+    edge: e4fe46b75324b
+    evidence_level: primary
+    id: tw.1402
+    name: 遠東新
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  transactions:
+  - amount: 新台幣22,976千元
+    as_of: 2026-05
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 2026 年增持金大國際股份
+    details:
+    - 2026 年增持金大國際股份
+    edge: ecadbda33b777
+    event_date: null
+    events:
+    - amount: 新台幣22,976千元
+      detail: 2026 年增持金大國際股份
+      event_date: null
+    evidence_level: primary
+    id: org.king-da-international
+    name: King Da International Limited
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: 新台幣45,162千元
+    as_of: 2026-06
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 2024 年取得金泰科技股份
+    details:
+    - 2024 年取得金泰科技股份
+    - 2025 年增持金泰科技股份
+    - 2026 年增持金泰科技股份
+    edge: e6830785406c1
+    event_date: '2024-03-13'
+    events:
+    - amount: 新台幣31,008千元
+      detail: 2025 年增持金泰科技股份
+      event_date: '2025-05-23'
+    - amount: 新台幣45,162千元
+      detail: 2024 年取得金泰科技股份
+      event_date: '2024-03-13'
+    - amount: 新台幣30,535千元
+      detail: 2026 年增持金泰科技股份
+      event_date: null
+    evidence_level: primary
+    id: org.king-tai-technology
+    name: King Tai Technology Limited
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: 新台幣386,665,000元
+    as_of: '2024-01-10'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 法拍取得屏南段土地、建築物及設備
+    details:
+    - 法拍取得屏南段土地、建築物及設備
+    edge: e9196efb707ac
+    event_date: '2024-01-10'
+    events:
+    - amount: 新台幣386,665,000元
+      detail: 法拍取得屏南段土地、建築物及設備
+      event_date: '2024-01-10'
+    evidence_level: primary
+    id: org.meng-hsin-metal
+    name: 盟鑫金屬股份有限公司
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+unresolved_mentions:
+- 2025 年合併財報所列未具名最大客戶
+- 113 年度年報以「廠商 A」代稱的進貨廠商
+- 113 年度年報提到的未具名國外尼龍原絲供應商
+- 未具名的北歐箱網養殖業者
+- 2024 年 8 月屏南法拍設備轉售買方
 website: https://www.king-net.com.tw
 tax_id: '91871595'
 incorporated: '1973-12-24'
 listed: '2000-11-07'
-as_of: '2026-10-23'
+as_of: '2026-12-03'
 confidence: ai_cross_checked
 has_research: true
 evidence:
-  tw.4417#e1:
-    locator: 為甚麼選擇金洲／主要產品
+  tw.4417#e01:
+    locator: 第61頁，附註三四，主要產品收入
+    published_date: '2026-03-13'
+    publisher: 金洲海洋科技股份有限公司
+    quote_check: found
+    title: 114年度合併財務報告暨會計師查核報告
+    url: https://www.king-net.com.tw/images/doc/114Q4-all.pdf#page=61
+  tw.4417#e02:
+    locator: 為甚麼選擇金洲
     published_date: null
     publisher: 金洲海洋科技股份有限公司
     quote_check: found
-    title: 公司簡介｜金洲海洋科技｜專業漁網具製造商
+    title: 公司簡介
     url: https://www.king-net.com.tw/tw/
-  tw.4417#e10:
-    locator: 第49頁（PDF第53頁），營業比重，113年度欄
-    published_date: '2025-05-16'
-    publisher: 金洲海洋科技股份有限公司
-    quote_check: found
-    title: 金洲海洋科技股份有限公司113年度年報
-    url: https://www.king-net.com.tw/images/doc/annual-report-113.pdf
-  tw.4417#e11:
-    locator: 製造流程第3及第6步
-    published_date: null
-    publisher: 金洲海洋科技股份有限公司
-    quote_check: not_found
-    title: 製造流程｜金洲海洋科技
-    url: https://www.king-net.com.tw/tw/products-tw/productss-tw/process-of-net-tw.html
-  tw.4417#e12:
-    locator: 第18頁，十一、子公司；投資公司為本公司
-    published_date: '2026-08-06'
-    publisher: 金洲海洋科技股份有限公司
-    quote_check: found
-    title: 金洲海洋科技股份有限公司及子公司115年第2季合併財務報告
-    url: https://www.king-net.com.tw/images/doc/115Q2-all.pdf
-  tw.4417#e13:
-    locator: 第18頁，十一、子公司；印尼金大列於KDL公司持有的子公司
-    published_date: '2026-08-06'
-    publisher: 金洲海洋科技股份有限公司
-    quote_check: found
-    title: 金洲海洋科技股份有限公司及子公司115年第2季合併財務報告
-    url: https://www.king-net.com.tw/images/doc/115Q2-all.pdf
-  tw.4417#e2:
-    locator: 金洲箱網主要特色／組合方式
+  tw.4417#e03:
+    locator: 箱網，組合方式
     published_date: null
     publisher: 金洲海洋科技股份有限公司
     quote_check: found
-    title: 箱網養殖｜金洲海洋科技
+    title: 箱網養殖
     url: https://www.king-net.com.tw/tw/products-tw/mesh-usage-tw/fish-farming-net-tw.html
-  tw.4417#e3:
-    locator: 運動用網／產品項目
-    published_date: null
+  tw.4417#e04:
+    locator: 第50頁，產業上、中、下游之關聯性
+    published_date: '2025-05-16'
     publisher: 金洲海洋科技股份有限公司
     quote_check: found
-    title: 運動用網｜金洲海洋科技
-    url: https://www.king-net.com.tw/tw/products-tw/mesh-usage-tw/sport-net-tw.html
-  tw.4417#e4:
-    locator: 線種類
-    published_date: null
+    title: 113年度年報
+    url: https://www.king-net.com.tw/images/doc/annual-report-113.pdf#page=54
+  tw.4417#e05:
+    locator: 第49頁，公司目前之商品與服務項目
+    published_date: '2025-05-16'
     publisher: 金洲海洋科技股份有限公司
     quote_check: found
-    title: 線｜金洲海洋科技
-    url: https://www.king-net.com.tw/tw/products-tw/other-usage-tw/twine-tw.html
-  tw.4417#e5:
-    locator: 繩索種類
+    title: 113年度年報
+    url: https://www.king-net.com.tw/images/doc/annual-report-113.pdf#page=53
+  tw.4417#e06:
+    locator: 第2頁，營運宗旨
     published_date: null
     publisher: 金洲海洋科技股份有限公司
     quote_check: not_found
-    title: 繩索｜金洲海洋科技
-    url: https://www.king-net.com.tw/tw/products-tw/other-usage-tw/rope-tw.html
-  tw.4417#e6:
-    locator: 第49頁（PDF第53頁），營業比重，113年度欄
+    title: KING NET 產品型錄
+    url: https://www.king-net.com.tw/images/doc/kingnet-catalogue-2025.pdf#page=2
+  tw.4417#e07:
+    locator: 箱網，材質
+    published_date: null
+    publisher: 金洲海洋科技股份有限公司
+    quote_check: found
+    title: 箱網養殖
+    url: https://www.king-net.com.tw/tw/products-tw/mesh-usage-tw/fish-farming-net-tw.html
+  tw.4417#e08:
+    locator: 第57頁，主要原料之供應狀況，尼龍原絲
     published_date: '2025-05-16'
     publisher: 金洲海洋科技股份有限公司
     quote_check: found
-    title: 金洲海洋科技股份有限公司113年度年報
-    url: https://www.king-net.com.tw/images/doc/annual-report-113.pdf
-  tw.4417#e7:
-    locator: 第49頁（PDF第53頁），營業比重，113年度欄
+    title: 113年度年報
+    url: https://www.king-net.com.tw/images/doc/annual-report-113.pdf#page=61
+  tw.4417#e09:
+    locator: 第57頁，主要原料之供應狀況，特多龍原絲
     published_date: '2025-05-16'
     publisher: 金洲海洋科技股份有限公司
     quote_check: found
-    title: 金洲海洋科技股份有限公司113年度年報
-    url: https://www.king-net.com.tw/images/doc/annual-report-113.pdf
-  tw.4417#e8:
-    locator: 第49頁（PDF第53頁），營業比重，113年度欄
+    title: 113年度年報
+    url: https://www.king-net.com.tw/images/doc/annual-report-113.pdf#page=61
+  tw.4417#e10:
+    locator: 第57頁，主要原料之供應狀況，尼龍粒
     published_date: '2025-05-16'
     publisher: 金洲海洋科技股份有限公司
     quote_check: found
-    title: 金洲海洋科技股份有限公司113年度年報
-    url: https://www.king-net.com.tw/images/doc/annual-report-113.pdf
-  tw.4417#e9:
-    locator: 第49頁（PDF第53頁），營業比重，113年度欄
+    title: 113年度年報
+    url: https://www.king-net.com.tw/images/doc/annual-report-113.pdf#page=61
+  tw.4417#e11:
+    locator: 廢漁網回收海洋永續計畫
+    published_date: null
+    publisher: 台灣化學纖維股份有限公司
+    quote_check: found
+    title: 台化纖維事業部媒體中心
+    url: https://nylon.fcfc.com.tw/media.html
+  tw.4417#e12:
+    locator: 第10至11頁，An internationally leading partner
+    published_date: null
+    publisher: Scale Aquaculture AS
+    quote_check: found
+    title: ScaleAQ Net
+    url: https://scaleaq.no/wp-content/uploads/pdf/Not/ScaleAQ-Net-EN.pdf#page=6
+  tw.4417#e13:
+    locator: 公司名稱及網站
+    published_date: null
+    publisher: Scale Aquaculture AS
+    quote_check: found
+    title: Privacy Policy
+    url: https://scaleaq.com/privacy-policy/
+  tw.4417#e14:
+    locator: 文件第103頁，Aqualine 箱網說明
+    published_date: null
+    publisher: 紐芬蘭與拉布拉多省政府公開環評文件
+    quote_check: found
+    title: Environmental Registration of an Undertaking, Placentia Atlantic Salmon Aquaculture Project
+    url: https://www.gov.nl.ca/eccc/files/env-assessment-projects-y2016-1834-1834-reg-doc-hatchery-copy.pdf#page=112
+  tw.4417#e15:
+    locator: 第56頁，主要產品之重要用途，原絲買賣
     published_date: '2025-05-16'
     publisher: 金洲海洋科技股份有限公司
     quote_check: found
-    title: 金洲海洋科技股份有限公司113年度年報
-    url: https://www.king-net.com.tw/images/doc/annual-report-113.pdf
+    title: 113年度年報
+    url: https://www.king-net.com.tw/images/doc/annual-report-113.pdf#page=60
+  tw.4417#e16:
+    locator: 第70頁，附表九，母子公司間交易
+    published_date: '2026-03-13'
+    publisher: 金洲海洋科技股份有限公司
+    quote_check: found
+    title: 114年度合併財務報告暨會計師查核報告
+    url: https://www.king-net.com.tw/images/doc/114Q4-all.pdf#page=70
+  tw.4417#e17:
+    locator: 第23頁，董事資料，兼任公司職務
+    published_date: null
+    publisher: 金洲海洋科技股份有限公司
+    quote_check: found
+    title: 2024年永續報告書
+    url: https://www.king-net.com.tw/images/doc/esg-report-2025.pdf#page=23
+  tw.4417#e18:
+    locator: 第57頁，主要原料之供應狀況，PP及PE的線、繩
+    published_date: '2025-05-16'
+    publisher: 金洲海洋科技股份有限公司
+    quote_check: found
+    title: 113年度年報
+    url: https://www.king-net.com.tw/images/doc/annual-report-113.pdf#page=61
+  tw.4417#e19:
+    locator: 第18頁，附註十一，越南金洲
+    published_date: '2026-08-07'
+    publisher: 金洲海洋科技股份有限公司
+    quote_check: found
+    title: 115年第2季合併財務報告暨會計師核閱報告
+    url: https://www.king-net.com.tw/images/doc/115Q2-all.pdf#page=18
+  tw.4417#e20:
+    locator: 第18頁，附註十一，KCL
+    published_date: '2026-08-07'
+    publisher: 金洲海洋科技股份有限公司
+    quote_check: found
+    title: 115年第2季合併財務報告暨會計師核閱報告
+    url: https://www.king-net.com.tw/images/doc/115Q2-all.pdf#page=18
+  tw.4417#e21:
+    locator: 第18頁，附註十一，昆山金洲
+    published_date: '2026-08-07'
+    publisher: 金洲海洋科技股份有限公司
+    quote_check: found
+    title: 115年第2季合併財務報告暨會計師核閱報告
+    url: https://www.king-net.com.tw/images/doc/115Q2-all.pdf#page=18
+  tw.4417#e22:
+    locator: 第18頁，附註十一，KDL所持子公司
+    published_date: '2026-08-07'
+    publisher: 金洲海洋科技股份有限公司
+    quote_check: found
+    title: 115年第2季合併財務報告暨會計師核閱報告
+    url: https://www.king-net.com.tw/images/doc/115Q2-all.pdf#page=18
+  tw.4417#e23:
+    locator: 第18頁，附註十一，金洲對KDL之持股
+    published_date: '2026-08-07'
+    publisher: 金洲海洋科技股份有限公司
+    quote_check: found
+    title: 115年第2季合併財務報告暨會計師核閱報告
+    url: https://www.king-net.com.tw/images/doc/115Q2-all.pdf#page=18
+  tw.4417#e24:
+    locator: 第18頁，附註十一，越南金泰
+    published_date: '2026-08-07'
+    publisher: 金洲海洋科技股份有限公司
+    quote_check: found
+    title: 115年第2季合併財務報告暨會計師核閱報告
+    url: https://www.king-net.com.tw/images/doc/115Q2-all.pdf#page=18
+  tw.4417#e25:
+    locator: 第18頁，附註十一，金洲及KDL對KTTL之持股
+    published_date: '2026-08-07'
+    publisher: 金洲海洋科技股份有限公司
+    quote_check: found
+    title: 115年第2季合併財務報告暨會計師核閱報告
+    url: https://www.king-net.com.tw/images/doc/115Q2-all.pdf#page=18
+  tw.4417#e26:
+    locator: 第18頁，附註十一，KCIC
+    published_date: '2026-08-07'
+    publisher: 金洲海洋科技股份有限公司
+    quote_check: found
+    title: 115年第2季合併財務報告暨會計師核閱報告
+    url: https://www.king-net.com.tw/images/doc/115Q2-all.pdf#page=18
+  tw.4417#e27:
+    locator: 第18頁，附註十一，越南金達
+    published_date: '2026-08-07'
+    publisher: 金洲海洋科技股份有限公司
+    quote_check: found
+    title: 115年第2季合併財務報告暨會計師核閱報告
+    url: https://www.king-net.com.tw/images/doc/115Q2-all.pdf#page=18
+  tw.4417#e28:
+    locator: 第18頁，附註十一，汎洋漁具
+    published_date: '2026-08-07'
+    publisher: 金洲海洋科技股份有限公司
+    quote_check: found
+    title: 115年第2季合併財務報告暨會計師核閱報告
+    url: https://www.king-net.com.tw/images/doc/115Q2-all.pdf#page=18
+  tw.4417#e29:
+    locator: 第48頁，附表四，取得不動產
+    published_date: null
+    publisher: 金洲海洋科技股份有限公司
+    quote_check: found
+    title: 113年第1季合併財務報告暨會計師核閱報告
+    url: https://www.king-net.com.tw/images/doc/113Q1-all.pdf#page=48
+  tw.4417#e30:
+    locator: 公開資訊觀測站重大訊息公告，第3項
+    published_date: '2024-01-10'
+    publisher: MoneyDJ理財網
+    quote_check: found
+    title: 金洲經法拍取得盟鑫金屬之所有不動產，計約3.87億元
+    url: https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=cdb3cf35-a506-4557-8e66-de04721451ca
+  tw.4417#e31:
+    locator: 第31頁，附註十一，待出售非流動資產
+    published_date: null
+    publisher: 金洲海洋科技股份有限公司
+    quote_check: found
+    title: 113年度合併財務報告暨會計師查核報告
+    url: https://www.king-net.com.tw/images/doc/113Q4-all.pdf#page=31
+  tw.4417#e32:
+    locator: 第1頁，屏南2廠
+    published_date: null
+    publisher: 金洲海洋科技股份有限公司
+    quote_check: found
+    title: 太陽能光電系統
+    url: https://www.king-net.com.tw/images/doc/green-energy-investment.pdf#page=1
+  tw.4417#e33:
+    locator: 第15頁，113年3月13日董事會議案
+    published_date: '2025-05-16'
+    publisher: 金洲海洋科技股份有限公司
+    quote_check: found
+    title: 113年度年報
+    url: https://www.king-net.com.tw/images/doc/annual-report-113.pdf#page=19
+  tw.4417#e34:
+    locator: 第32頁，附註十三，KDL出售KTTL部分股份
+    published_date: '2026-03-13'
+    publisher: 金洲海洋科技股份有限公司
+    quote_check: found
+    title: 114年度合併財務報告暨會計師查核報告
+    url: https://www.king-net.com.tw/images/doc/114Q4-all.pdf#page=32
+  tw.4417#e35:
+    locator: 第51頁，附表七，KTTL轉投資明細
+    published_date: null
+    publisher: 金洲海洋科技股份有限公司
+    quote_check: found
+    title: 113年第1季合併財務報告暨會計師核閱報告
+    url: https://www.king-net.com.tw/images/doc/113Q1-all.pdf#page=51
+  tw.4417#e36:
+    locator: 第12頁，個體現金流量表
+    published_date: '2026-03-13'
+    publisher: 金洲海洋科技股份有限公司
+    quote_check: found
+    title: 114年度個體財務報告暨會計師查核報告
+    url: https://www.king-net.com.tw/images/doc/114Q4-single.pdf#page=12
+  tw.4417#e37:
+    locator: 第2頁，114年5月23日議案
+    published_date: null
+    publisher: 金洲海洋科技股份有限公司
+    quote_check: found
+    title: 審計委員會運作情形
+    url: https://www.king-net.com.tw/images/doc/audit-committee.pdf#page=2
+  tw.4417#e38:
+    locator: 第71頁，明細表七，KTTL權益法投資
+    published_date: '2026-03-13'
+    publisher: 金洲海洋科技股份有限公司
+    quote_check: found
+    title: 114年度個體財務報告暨會計師查核報告
+    url: https://www.king-net.com.tw/images/doc/114Q4-single.pdf#page=71
+  tw.4417#e39:
+    locator: 第18頁，附註十一，子公司股權變動
+    published_date: '2026-08-07'
+    publisher: 金洲海洋科技股份有限公司
+    quote_check: found
+    title: 115年第2季合併財務報告暨會計師核閱報告
+    url: https://www.king-net.com.tw/images/doc/115Q2-all.pdf#page=18
+  tw.4417#e40:
+    locator: 第49頁，附表六，KDL原始投資金額
+    published_date: '2026-08-07'
+    publisher: 金洲海洋科技股份有限公司
+    quote_check: found
+    title: 115年第2季合併財務報告暨會計師核閱報告
+    url: https://www.king-net.com.tw/images/doc/115Q2-all.pdf#page=49
+  tw.4417#e41:
+    locator: 第40頁，附註二六，取得採權益法之投資
+    published_date: '2026-08-07'
+    publisher: 金洲海洋科技股份有限公司
+    quote_check: found
+    title: 115年第2季合併財務報告暨會計師核閱報告
+    url: https://www.king-net.com.tw/images/doc/115Q2-all.pdf#page=40

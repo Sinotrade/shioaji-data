@@ -31,54 +31,168 @@ chain_stage:
   stage: manufacturing
   stage_name: 製造與代工
   tier: midstream
-primary_chain_position: midstream
-summary_short: 以保健食品製造銷售為主，另提供發酵代工與功能性原料。
-summary_long: 葡萄王以保健食品製造與銷售為主，2025年保健食品占合併營收76%，委託代工占10%，另有通路銷售、化妝品與飲料品等收入。產品包括益菌王旗艦EX400粉末與康普茶，並提供發酵代工及菌菇、益生菌發酵素材，菌菇素材涵蓋靈芝、樟芝與猴頭菇。主要子公司包括持股60%的葡眾企業、全資的溢昭，以及經英屬維京群島投資公司持有的上海葡萄王；其中上海葡萄王屬間接子公司。
+primary_chain_position: downstream
+summary_short: 以保健食品為主要收入，結合葡眾會員直銷、自有品牌與受託代工。
+summary_long: 葡萄王生技2025年合併營收約新台幣102.52億元，保健食品占76%，委託代工占10%。母公司銷售靈芝王、樟芝王、益菌王與康貝特等自有品牌產品，並提供保健食品與機能飲品的配方設計及成品代工。集團以葡眾企業的會員直銷體系為最大營運部門，母公司也為葡眾研發及製造產品。上海葡萄王企業有限公司承作保健食品代工，並為盒馬鮮生合作開發營養素飲品。馬來西亞方面，葡眾透過UVACO MY經營保健品銷售，母公司另於2026年完成對全資子公司MYGK BIO的增資。
 segments:
 - evidence_ids:
-  - e2
-  id: s1
+  - e02
+  id: health_food
   name: 保健食品
   period: '2025'
   revenue_share_pct: 76
 - evidence_ids:
-  - e2
-  id: s2
+  - e02
+  id: contract_manufacturing
   name: 委託代工
   period: '2025'
   revenue_share_pct: 10
 - evidence_ids:
-  - e2
-  id: s3
+  - e02
+  id: channel_sales
   name: 通路銷售
   period: '2025'
   revenue_share_pct: 6
 - evidence_ids:
-  - e2
-  id: s4
+  - e02
+  id: cosmetics
   name: 化妝品
   period: '2025'
   revenue_share_pct: 5
 - evidence_ids:
-  - e2
-  id: s5
+  - e02
+  id: beverages
   name: 飲料品
   period: '2025'
   revenue_share_pct: 2
 - evidence_ids:
-  - e2
-  id: s6
+  - e02
+  id: other
   name: 其他
   period: '2025'
   revenue_share_pct: 1
 relations:
-  subsidiaries:
-  - as_of: '2025-12-31'
+  customers:
+  - as_of: '2026-09-30'
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 經BVI葡萄王持有的間接子公司
+    detail: 集團內銷貨及產品研發製造
     details:
-    - 經BVI葡萄王持有的間接子公司
+    - 集團內銷貨及產品研發製造
+    edge: e5649283ecd98
+    evidence_level: primary
+    id: org.uvaco-taiwan
+    name: 葡眾企業股份有限公司
+    ranking_basis: disclosed
+    share_basis: revenue
+    share_pct: 48.8
+    weight: 1
+  - as_of: '2026-09-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 集團內銷貨
+    details:
+    - 集團內銷貨
+    edge: ec055888d146c
+    evidence_level: primary
+    id: org.rivershine
+    name: 溢昭股份有限公司
+    ranking_basis: disclosed
+    share_basis: revenue
+    share_pct: 9.26
+    weight: 1
+  - as_of: '2026-11-09'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 上海葡萄王的營養素飲品代工客戶
+    details:
+    - 上海葡萄王的營養素飲品代工客戶
+    edge: e0af46199a7ae
+    evidence_level: media
+    id: org.盒馬鮮生
+    name: 盒馬鮮生
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  partners:
+  - as_of: '2024-03-22'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 益生菌及後生元商品化合作
+    details:
+    - 益生菌及後生元商品化合作
+    edge: e0011283b8ad2
+    evidence_level: primary
+    id: org.firdi
+    name: 財團法人食品工業發展研究所
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2024-03-22'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 益生菌及後生元商品化合作
+    details:
+    - 益生菌及後生元商品化合作
+    edge: e346ccc146dbd
+    evidence_level: primary
+    id: org.ntu-college-of-medicine
+    name: 國立臺灣大學醫學院
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  subsidiaries:
+  - as_of: '2026-09-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 全資投資控股子公司
+    details:
+    - 全資投資控股子公司
+    edge: ef8844a35e9f5
+    evidence_level: primary
+    id: org.grape-king-international-investment
+    name: 英屬維京群島葡萄王國際投資有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-09-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 馬來西亞全資保健品銷售子公司
+    details:
+    - 馬來西亞全資保健品銷售子公司
+    edge: e45b64abc3ec6
+    evidence_level: primary
+    id: org.mygk-bio
+    name: MYGK BIO SDN. BHD.
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-09-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 全資銷售子公司
+    details:
+    - 全資銷售子公司
+    edge: e6c7f00742d1e
+    evidence_level: primary
+    id: org.rivershine
+    name: 溢昭股份有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-09-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 間接全資保健食品代工子公司
+    details:
+    - 間接全資保健食品代工子公司
     edge: e54b0725964cd
     evidence_level: primary
     id: org.shanghai-grape-king
@@ -87,109 +201,578 @@ relations:
     share_basis: null
     share_pct: null
     weight: 1
-  - as_of: '2025-12-31'
+  - as_of: '2026-09-30'
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 直接持股60%的子公司
+    detail: 葡眾持股75%的馬來西亞銷售子公司
     details:
-    - 直接持股60%的子公司
-    edge: e80adf7f9e373
+    - 葡眾持股75%的馬來西亞銷售子公司
+    edge: eb086c4c78bfb
     evidence_level: primary
-    id: org.uvaco
+    id: org.uvaco-my
+    name: UVACO MY SDN. BHD.
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-09-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 持股60%的會員直銷子公司
+    details:
+    - 持股60%的會員直銷子公司
+    edge: e604d54d16ff7
+    evidence_level: primary
+    id: org.uvaco-taiwan
     name: 葡眾企業股份有限公司
     ranking_basis: unranked
     share_basis: null
     share_pct: null
     weight: 1
-  - as_of: '2025-12-31'
+  suppliers:
+  - as_of: '2026-09-30'
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 直接持股100%的子公司
+    detail: 合併集團的關係人進貨
     details:
-    - 直接持股100%的子公司
-    edge: e4fd6e4f01e5c
+    - 合併集團的關係人進貨
+    edge: eb012d430630d
     evidence_level: primary
-    id: org.yizhao
-    name: 溢昭股份有限公司
+    id: org.changsha-uni-president-food
+    name: 長沙統一企業食品有限公司
     ranking_basis: unranked
     share_basis: null
     share_pct: null
     weight: 1
+  - as_of: '2026-09-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 合併集團的關係人進貨
+    details:
+    - 合併集團的關係人進貨
+    edge: e38a711580f55
+    evidence_level: primary
+    id: org.shanghai-uni-president-management-consulting
+    name: 上海統一企業管理諮詢有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2026-11
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 平鎮廠綠電轉供
+    details:
+    - 平鎮廠綠電轉供
+    edge: ed059a16911ce
+    evidence_level: primary
+    id: org.tatung-forever-energy
+    name: 大同智能股份有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  transactions:
+  - amount: 新台幣10,982仟元
+    as_of: 2026-10
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 設立馬來西亞子公司
+    details:
+    - 設立馬來西亞子公司
+    - 母公司增資馬來西亞子公司
+    edge: e9b85d9227cda
+    event_date: '2026-08-13'
+    events:
+    - amount: 馬幣16,000仟元
+      detail: 母公司增資馬來西亞子公司
+      event_date: '2026-08-13'
+    - amount: 新台幣10,982仟元
+      detail: 設立馬來西亞子公司
+      event_date: null
+    evidence_level: primary
+    id: org.mygk-bio
+    name: MYGK BIO SDN. BHD.
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: null
+    as_of: 2026-03
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 終止香港轉投資
+    details:
+    - 終止香港轉投資
+    edge: e174081db62f1
+    event_date: null
+    events:
+    - amount: null
+      detail: 終止香港轉投資
+      event_date: null
+    evidence_level: primary
+    id: org.pubai-limited
+    name: 葡佰股份有限公司
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: null
+    as_of: 2025-08
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 直接轉投資事業完成清算
+    details:
+    - 直接轉投資事業完成清算
+    edge: ed8722677bd41
+    event_date: null
+    events:
+    - amount: null
+      detail: 直接轉投資事業完成清算
+      event_date: null
+    evidence_level: primary
+    id: org.shanghai-changhong-biotech
+    name: 上海長鴻生物科技有限公司
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: null
+    as_of: '2025-06-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 上海葡萄王新增商貿投資
+    details:
+    - 上海葡萄王新增商貿投資
+    edge: e263ccf95fce1
+    event_date: null
+    events:
+    - amount: null
+      detail: 上海葡萄王新增商貿投資
+      event_date: null
+    evidence_level: primary
+    id: org.shanghai-puguang
+    name: 上海葡廣商貿有限公司
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: null
+    as_of: '2024-12-31'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 上海葡萄王新增供應鏈服務投資
+    details:
+    - 上海葡萄王新增供應鏈服務投資
+    edge: e9c1f52f762a7
+    event_date: null
+    events:
+    - amount: null
+      detail: 上海葡萄王新增供應鏈服務投資
+      event_date: null
+    evidence_level: primary
+    id: org.shanghai-puxun
+    name: 上海葡迅供應鏈管理有限公司
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: null
+    as_of: '2024-12-31'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 上海集團子公司新增商貿投資
+    details:
+    - 上海集團子公司新增商貿投資
+    edge: e48182c66743b
+    event_date: null
+    events:
+    - amount: null
+      detail: 上海集團子公司新增商貿投資
+      event_date: null
+    evidence_level: primary
+    id: org.shanghai-puyou
+    name: 上海葡侑商貿有限公司
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: 人民幣23,000仟元
+    as_of: '2026-06-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 上海葡萄王認購上海溢昭增資
+    details:
+    - 上海葡萄王認購上海溢昭增資
+    edge: ea2cede137f09
+    event_date: '2026-04-17'
+    events:
+    - amount: 人民幣23,000仟元
+      detail: 上海葡萄王認購上海溢昭增資
+      event_date: '2026-04-17'
+    evidence_level: primary
+    id: org.shanghai-rivershine-trading
+    name: 上海溢昭貿易有限公司
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: null
+    as_of: 2025-06
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 上海溢昭轉投資事業完成清算
+    details:
+    - 上海溢昭轉投資事業完成清算
+    edge: eb290854d62e5
+    event_date: null
+    events:
+    - amount: null
+      detail: 上海溢昭轉投資事業完成清算
+      event_date: null
+    evidence_level: primary
+    id: org.shanghai-xinquan-biotech
+    name: 上海新全生物科技有限公司
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: 馬幣4,000仟元及4,375仟元
+    as_of: '2025-12-31'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 葡眾企業追加馬來西亞投資
+    details:
+    - 葡眾企業追加馬來西亞投資
+    - 葡眾企業追加投資及股權稀釋
+    edge: e561537340243
+    event_date: null
+    events:
+    - amount: null
+      detail: 葡眾企業追加馬來西亞投資
+      event_date: null
+    - amount: 馬幣4,000仟元及4,375仟元
+      detail: 葡眾企業追加投資及股權稀釋
+      event_date: null
+    evidence_level: primary
+    id: org.uvaco-my
+    name: UVACO MY SDN. BHD.
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: 使用權資產淨額減少新台幣1,560,579元
+    as_of: '2026-05-11'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 提前終止辦公室租約並處分使用權資產
+    details:
+    - 提前終止辦公室租約並處分使用權資產
+    edge: ec561476fc4a8
+    event_date: '2026-05-11'
+    events:
+    - amount: 使用權資產淨額減少新台幣1,560,579元
+      detail: 提前終止辦公室租約並處分使用權資產
+      event_date: '2026-05-11'
+    evidence_level: primary
+    id: org.曾盛麟
+    name: 曾盛麟
+    ranking_basis: unranked
+    role: seller
+    share_basis: null
+    share_pct: null
+    weight: 1
+unresolved_mentions:
+- 母公司法說會以P客戶稱呼的代工客戶。
+- 公司供應商評鑑資料提及的原物料供應商及委外代工廠，個別名稱未揭露。
+- 盒馬鮮生的實際簽約法人未具名。
 website: http://www.grapeking.com.tw
 tax_id: '11880517'
 incorporated: '1971-04-01'
 listed: '1982-12-20'
-as_of: '2026-10-18'
+as_of: '2026-11-26'
 confidence: ai_cross_checked
 has_research: true
 evidence:
+  tw.1707#e02:
+    locator: 第138頁，營業比重，欄序為產品類別、金額、比例
+    published_date: '2026-03-28'
+    publisher: 葡萄王生技股份有限公司
+    quote_check: found
+    title: 葡萄王生技股份有限公司一一四年度年報
+    url: https://www.grapeking.com.tw/investor/shareholder/annual-reports/download/q90rprvpl2kV/%E8%91%A1%E8%90%84%E7%8E%8B_114%E5%B9%B4%E4%B8%AD%E6%96%87%E5%B9%B4%E5%A0%B1.pdf
+  tw.1707#e03:
+    locator: 第54頁，附註三七，115年前三季外部客戶收入，直銷欄居首
+    published_date: '2026-11-06'
+    publisher: 葡萄王生技股份有限公司
+    quote_check: found
+    title: 民國115年及114年第3季合併財務報告
+    url: https://www.grapeking.com.tw/investor/financial/financial-statements/download/L5dypk3ep3qa/GKB002A4202603-IFRS%E5%90%88%E4%BD%B5%E8%B2%A1%E5%8B%99%E5%A0%B1%E5%91%8A-S.pdf
+  tw.1707#e04:
+    locator: 第3頁，三大核心事業體，台灣葡萄王
+    published_date: '2026-03-19'
+    publisher: 葡萄王生技股份有限公司
+    quote_check: found
+    title: 葡萄王生技2026年3月19日法人說明會簡報
+    url: https://www.grapeking.com.tw/uploads/files/shares/69b90b842855a.pdf
+  tw.1707#e05:
+    locator: 1991年跨足保健食品市場
+    published_date: null
+    publisher: 葡萄王生技股份有限公司
+    quote_check: found
+    title: 品牌故事
+    url: https://www.grapeking.com.tw/about/brand
+  tw.1707#e06:
+    locator: 成品代工，產品範圍
+    published_date: null
+    publisher: 葡萄王生技股份有限公司
+    quote_check: found
+    title: 成品代工
+    url: https://www.grapeking.com.tw/odm/6257ea0906f2e
+  tw.1707#e07:
+    locator: 素材原料研發，生物科技研究所
+    published_date: null
+    publisher: 葡萄王生技股份有限公司
+    quote_check: found
+    title: 研發管理
+    url: https://www.grapeking.com.tw/csr/62592a0d5e091/62592b82e80d9
+  tw.1707#e08:
+    locator: 康貝特產品項目
+    published_date: null
+    publisher: 葡萄王生技股份有限公司
+    quote_check: found
+    title: 健康食品認證
+    url: https://www.grapeking.com.tw/rd/certification/tfda
+  tw.1707#e09:
+    locator: 第15頁，樟芝植物新藥GKAC
+    published_date: '2026-03-19'
+    publisher: 葡萄王生技股份有限公司
+    quote_check: found
+    title: 葡萄王生技2026年3月19日法人說明會簡報
+    url: https://www.grapeking.com.tw/uploads/files/shares/69b90b842855a.pdf
   tw.1707#e10:
-    locator: 附註十二／列入合併財務報告之子公司，第31頁；投資公司欄承接本公司
-    published_date: null
+    locator: 第3頁，三大核心事業體，葡眾
+    published_date: '2026-03-19'
     publisher: 葡萄王生技股份有限公司
     quote_check: found
-    title: 民國114及113年度合併財務報告暨會計師查核報告
-    url: https://www.grapeking.com.tw/index.php/investor/financial/financial-statements/download/8eqYbZOq7PoQ/GKB002A4202504-IFRS%E5%90%88%E4%BD%B5%E8%B2%A1%E5%8B%99%E5%A0%B1%E5%91%8A-S.pdf
+    title: 葡萄王生技2026年3月19日法人說明會簡報
+    url: https://www.grapeking.com.tw/uploads/files/shares/69b90b842855a.pdf
   tw.1707#e11:
-    locator: 附註十二／列入合併財務報告之子公司，第31頁；BVI葡萄王為本公司投資的控股子公司
+    locator: 第18頁，附註十三，列入合併財務報告之子公司
+    published_date: '2026-11-06'
+    publisher: 葡萄王生技股份有限公司
+    quote_check: found
+    title: 民國115年及114年第3季合併財務報告
+    url: https://www.grapeking.com.tw/investor/financial/financial-statements/download/L5dypk3ep3qa/GKB002A4202603-IFRS%E5%90%88%E4%BD%B5%E8%B2%A1%E5%8B%99%E5%A0%B1%E5%91%8A-S.pdf
+  tw.1707#e12:
+    locator: 第19頁，附註十三，BVI葡萄王及葡眾公司所持股權
+    published_date: '2026-11-06'
+    publisher: 葡萄王生技股份有限公司
+    quote_check: found
+    title: 民國115年及114年第3季合併財務報告
+    url: https://www.grapeking.com.tw/investor/financial/financial-statements/download/L5dypk3ep3qa/GKB002A4202603-IFRS%E5%90%88%E4%BD%B5%E8%B2%A1%E5%8B%99%E5%A0%B1%E5%91%8A-S.pdf
+  tw.1707#e13:
+    locator: 三大核心事業體，上海葡萄王
+    published_date: '2025-08-13'
+    publisher: 葡萄王生技股份有限公司
+    quote_check: found
+    title: 葡萄王生技2025年8月13日法人說明會簡報
+    url: https://www.grapeking.com.tw/investor/conference/download/file1/KRYkb55nbVN4/2025.pdf
+  tw.1707#e14:
+    locator: 第58頁，附表四，MYGK BIO及UVACO MY的所在地及主要營業項目
+    published_date: '2026-11-06'
+    publisher: 葡萄王生技股份有限公司
+    quote_check: found
+    title: 民國115年及114年第3季合併財務報告
+    url: https://www.grapeking.com.tw/investor/financial/financial-statements/download/L5dypk3ep3qa/GKB002A4202603-IFRS%E5%90%88%E4%BD%B5%E8%B2%A1%E5%8B%99%E5%A0%B1%E5%91%8A-S.pdf
+  tw.1707#e15:
+    locator: 第55頁，附表一，母公司銷貨予葡眾、溢昭兩列
+    published_date: '2026-11-06'
+    publisher: 葡萄王生技股份有限公司
+    quote_check: found
+    title: 民國115年及114年第3季合併財務報告
+    url: https://www.grapeking.com.tw/investor/financial/financial-statements/download/L5dypk3ep3qa/GKB002A4202603-IFRS%E5%90%88%E4%BD%B5%E8%B2%A1%E5%8B%99%E5%A0%B1%E5%91%8A-S.pdf
+  tw.1707#e16:
+    locator: 第53頁，附註三七，部門說明
+    published_date: '2026-11-06'
+    publisher: 葡萄王生技股份有限公司
+    quote_check: found
+    title: 民國115年及114年第3季合併財務報告
+    url: https://www.grapeking.com.tw/investor/financial/financial-statements/download/L5dypk3ep3qa/GKB002A4202603-IFRS%E5%90%88%E4%BD%B5%E8%B2%A1%E5%8B%99%E5%A0%B1%E5%91%8A-S.pdf
+  tw.1707#e17:
+    locator: 上海事業體段落
+    published_date: '2026-11-09'
+    publisher: 經濟日報
+    quote_check: found
+    title: 葡萄王營收／10月受高基期干擾 上海強勁年增逾三成、海外布局續推進
+    url: https://money.udn.com/money/story/5710/9867129
+  tw.1707#e18:
+    locator: 第48頁，附註三二第三項，進貨
+    published_date: '2026-11-06'
+    publisher: 葡萄王生技股份有限公司
+    quote_check: found
+    title: 民國115年及114年第3季合併財務報告
+    url: https://www.grapeking.com.tw/investor/financial/financial-statements/download/L5dypk3ep3qa/GKB002A4202603-IFRS%E5%90%88%E4%BD%B5%E8%B2%A1%E5%8B%99%E5%A0%B1%E5%91%8A-S.pdf
+  tw.1707#e19:
+    locator: 第46至47頁，附註三二第一項，上海統一企業管理諮詢有限公司與長沙統一企業食品有限公司條目
+    published_date: '2026-11-06'
+    publisher: 葡萄王生技股份有限公司
+    quote_check: found
+    title: 民國115年及114年第3季合併財務報告
+    url: https://www.grapeking.com.tw/investor/financial/financial-statements/download/L5dypk3ep3qa/GKB002A4202603-IFRS%E5%90%88%E4%BD%B5%E8%B2%A1%E5%8B%99%E5%A0%B1%E5%91%8A-S.pdf
+  tw.1707#e20:
+    locator: 大同智能，綠電轉供成果
+    published_date: null
+    publisher: 大同股份有限公司
+    quote_check: found
+    title: 大同股份有限公司112年度永續發展執行情形
+    url: https://www.tatung.com/Content/download/csr/%E5%A4%A7%E5%90%8C%E8%82%A1%E4%BB%BD%E6%9C%89%E9%99%90%E5%85%AC%E5%8F%B8112%E5%B9%B4%E5%BA%A6%E6%B0%B8%E7%BA%8C%E7%99%BC%E5%B1%95%E5%9F%B7%E8%A1%8C%E6%83%85%E5%BD%A2.pdf
+  tw.1707#e21:
+    locator: 氣候變遷因應，減量達成情形
     published_date: null
     publisher: 葡萄王生技股份有限公司
     quote_check: found
-    title: 民國114及113年度合併財務報告暨會計師查核報告
+    title: 推動永續發展執行情形
+    url: https://www.grapeking.com.tw/index.php/investor/governance/6258c98709796
+  tw.1707#e22:
+    locator: 正文首段，三方簽署及合作範圍
+    published_date: null
+    publisher: 財團法人食品工業發展研究所
+    quote_check: found
+    title: 食品所、臺大醫學院與葡萄王生技簽署合作備忘錄公告
+    url: https://www.firdi.org.tw/Bulletins_Detail.aspx?BulletinID=30006253
+  tw.1707#e23:
+    locator: 第32頁，附註十二，2024年底及2023年底股權比較
+    published_date: '2025-02-26'
+    publisher: 葡萄王生技股份有限公司
+    quote_check: found
+    title: 民國113年及112年度合併財務報告
+    url: https://www.grapeking.com.tw/investor/financial/financial-statements/download/ykw01jrY124B/GKB002A4202404-IFRS%E5%90%88%E4%BD%B5%E8%B2%A1%E5%8B%99%E5%A0%B1%E5%91%8A-S.pdf
+  tw.1707#e24:
+    locator: 第60頁，大陸投資資訊，附表註8至10
+    published_date: '2025-08-08'
+    publisher: 葡萄王生技股份有限公司
+    quote_check: found
+    title: 民國114年及113年第2季合併財務報告
+    url: https://www.grapeking.com.tw/investor/financial/financial-statements/download/5MRV1wz5pPDn/%E8%91%A1%E8%90%84%E7%8E%8B114Q2%E5%90%88%E4%BD%B5%E8%B2%A1%E5%A0%B1%E9%9B%BB%E5%AD%90%E6%9B%B8%20.pdf
+  tw.1707#e25:
+    locator: 第81頁，附表五註5
+    published_date: '2025-02-26'
+    publisher: 葡萄王生技股份有限公司
+    quote_check: found
+    title: 民國113年及112年度合併財務報告
+    url: https://www.grapeking.com.tw/investor/financial/financial-statements/download/ykw01jrY124B/GKB002A4202404-IFRS%E5%90%88%E4%BD%B5%E8%B2%A1%E5%8B%99%E5%A0%B1%E5%91%8A-S.pdf
+  tw.1707#e26:
+    locator: 重大訊息第3、4、11及20項
+    published_date: '2025-01-18'
+    publisher: 葡萄王生技股份有限公司，鉅亨網刊載
+    quote_check: found
+    title: 葡萄王公告董事會決議增加投資興建平鎮工業區廠房第一期金額
+    url: https://news.cnyes.com/news/print/5840829
+  tw.1707#e27:
+    locator: 第78頁，附表四註6
+    published_date: '2026-03-04'
+    publisher: 葡萄王生技股份有限公司
+    quote_check: found
+    title: 民國114年及113年度合併財務報告
     url: https://www.grapeking.com.tw/index.php/investor/financial/financial-statements/download/8eqYbZOq7PoQ/GKB002A4202504-IFRS%E5%90%88%E4%BD%B5%E8%B2%A1%E5%8B%99%E5%A0%B1%E5%91%8A-S.pdf
-  tw.1707#e2:
-    locator: 營運概況／業務內容／營業比重，印刷頁138，PDF第148頁；比例單位為%
-    published_date: null
+  tw.1707#e28:
+    locator: 第73頁，明細表四，MYGK BIO新增股數及金額
+    published_date: '2026-03-04'
     publisher: 葡萄王生技股份有限公司
     quote_check: found
-    title: 一一四年度年報
-    url: https://www.grapeking.com.tw/investor/shareholder/annual-reports/download/q90rprvpl2kV/%E8%91%A1%E8%90%84%E7%8E%8B_114%E5%B9%B4%E4%B8%AD%E6%96%87%E5%B9%B4%E5%A0%B1.pdf
-  tw.1707#e3:
-    locator: 營運概況／業務內容／公司目前之產品，印刷頁138，PDF第148頁
-    published_date: null
+    title: 民國114年及113年度個體財務報告
+    url: https://www.grapeking.com.tw/index.php/investor/financial/financial-statements/download/ARm8pg6v7oyD/GKB002A0202504-IFRS%E8%B2%A1%E5%8B%99%E5%A0%B1%E5%91%8A-L.pdf
+  tw.1707#e29:
+    locator: 第78頁，附表四註7
+    published_date: '2026-03-04'
     publisher: 葡萄王生技股份有限公司
     quote_check: found
-    title: 一一四年度年報
-    url: https://www.grapeking.com.tw/investor/shareholder/annual-reports/download/q90rprvpl2kV/%E8%91%A1%E8%90%84%E7%8E%8B_114%E5%B9%B4%E4%B8%AD%E6%96%87%E5%B9%B4%E5%A0%B1.pdf
-  tw.1707#e4:
-    locator: 產品名稱及配方介紹
-    published_date: null
-    publisher: 葡萄王生技股份有限公司
-    quote_check: found
-    title: 益菌王旗艦EX400粉末
-    url: https://www.grapeking.com.tw/index.php/product/6811f9d9b1485/detail
-  tw.1707#e5:
-    locator: 發酵代工／服務介紹
-    published_date: null
-    publisher: 葡萄王生技股份有限公司
-    quote_check: found
-    title: 發酵代工
-    url: https://www.grapeking.com.tw/index.php/odm/6257e8a9a6baa
-  tw.1707#e6:
-    locator: 發酵代工／菌菇類
-    published_date: null
-    publisher: 葡萄王生技股份有限公司
-    quote_check: found
-    title: 發酵代工
-    url: https://www.grapeking.com.tw/index.php/odm/6257e8a9a6baa
-  tw.1707#e7:
-    locator: 發酵代工／益生菌類
-    published_date: null
-    publisher: 葡萄王生技股份有限公司
-    quote_check: found
-    title: 發酵代工
-    url: https://www.grapeking.com.tw/index.php/odm/6257e8a9a6baa
-  tw.1707#e8:
-    locator: 產品名稱
-    published_date: null
-    publisher: 葡萄王生技股份有限公司
-    quote_check: found
-    title: 葡萄王康普茶-經典茶香
-    url: https://www.grapeking.com.tw/index.php/product/68429a9e36ee7/detail
-  tw.1707#e9:
-    locator: 附註十二／列入合併財務報告之子公司，第31頁；投資公司為本公司，114年底持股60%
-    published_date: null
-    publisher: 葡萄王生技股份有限公司
-    quote_check: found
-    title: 民國114及113年度合併財務報告暨會計師查核報告
+    title: 民國114年及113年度合併財務報告
     url: https://www.grapeking.com.tw/index.php/investor/financial/financial-statements/download/8eqYbZOq7PoQ/GKB002A4202504-IFRS%E5%90%88%E4%BD%B5%E8%B2%A1%E5%8B%99%E5%A0%B1%E5%91%8A-S.pdf
+  tw.1707#e30:
+    locator: 第32頁，附註十二，上海葡廣2025年底及2024年底持股
+    published_date: '2026-03-04'
+    publisher: 葡萄王生技股份有限公司
+    quote_check: found
+    title: 民國114年及113年度合併財務報告
+    url: https://www.grapeking.com.tw/index.php/investor/financial/financial-statements/download/8eqYbZOq7PoQ/GKB002A4202504-IFRS%E5%90%88%E4%BD%B5%E8%B2%A1%E5%8B%99%E5%A0%B1%E5%91%8A-S.pdf
+  tw.1707#e31:
+    locator: 第60頁，大陸投資資訊，附表註6
+    published_date: '2025-08-08'
+    publisher: 葡萄王生技股份有限公司
+    quote_check: found
+    title: 民國114年及113年第2季合併財務報告
+    url: https://www.grapeking.com.tw/investor/financial/financial-statements/download/5MRV1wz5pPDn/%E8%91%A1%E8%90%84%E7%8E%8B114Q2%E5%90%88%E4%BD%B5%E8%B2%A1%E5%A0%B1%E9%9B%BB%E5%AD%90%E6%9B%B8%20.pdf
+  tw.1707#e32:
+    locator: 第60頁，大陸投資資訊，附表註5
+    published_date: '2025-08-08'
+    publisher: 葡萄王生技股份有限公司
+    quote_check: found
+    title: 民國114年及113年第2季合併財務報告
+    url: https://www.grapeking.com.tw/investor/financial/financial-statements/download/5MRV1wz5pPDn/%E8%91%A1%E8%90%84%E7%8E%8B114Q2%E5%90%88%E4%BD%B5%E8%B2%A1%E5%A0%B1%E9%9B%BB%E5%AD%90%E6%9B%B8%20.pdf
+  tw.1707#e33:
+    locator: 第73頁，明細表四註2
+    published_date: '2026-03-04'
+    publisher: 葡萄王生技股份有限公司
+    quote_check: found
+    title: 民國114年及113年度個體財務報告
+    url: https://www.grapeking.com.tw/index.php/investor/financial/financial-statements/download/ARm8pg6v7oyD/GKB002A0202504-IFRS%E8%B2%A1%E5%8B%99%E5%A0%B1%E5%91%8A-L.pdf
+  tw.1707#e34:
+    locator: 第78頁，附表四註5
+    published_date: '2026-03-04'
+    publisher: 葡萄王生技股份有限公司
+    quote_check: found
+    title: 民國114年及113年度合併財務報告
+    url: https://www.grapeking.com.tw/index.php/investor/financial/financial-statements/download/8eqYbZOq7PoQ/GKB002A4202504-IFRS%E5%90%88%E4%BD%B5%E8%B2%A1%E5%8B%99%E5%A0%B1%E5%91%8A-S.pdf
+  tw.1707#e35:
+    locator: 第19頁，附註十三，葡佰投資
+    published_date: '2026-08-13'
+    publisher: 葡萄王生技股份有限公司
+    quote_check: found
+    title: 民國115年及114年第2季合併財務報告
+    url: https://www.grapeking.com.tw/investor/financial/financial-statements/download/WAmE1qkE7eXn/GKB002A4202602-IFRS%E5%90%88%E4%BD%B5%E8%B2%A1%E5%8B%99%E5%A0%B1%E5%91%8A-S.pdf
+  tw.1707#e36:
+    locator: 第61頁，大陸投資資訊，附表註4
+    published_date: '2026-08-13'
+    publisher: 葡萄王生技股份有限公司
+    quote_check: found
+    title: 民國115年及114年第2季合併財務報告
+    url: https://www.grapeking.com.tw/investor/financial/financial-statements/download/WAmE1qkE7eXn/GKB002A4202602-IFRS%E5%90%88%E4%BD%B5%E8%B2%A1%E5%8B%99%E5%A0%B1%E5%91%8A-S.pdf
+  tw.1707#e37:
+    locator: 重大訊息第5項，使用權資產淨額
+    published_date: '2026-05-11'
+    publisher: 葡萄王生技股份有限公司，鉅亨網刊載
+    quote_check: found
+    title: 葡萄王公告向關係人處分使用權資產（提前終止辦公室租約）
+    url: https://news.cnyes.com/news/id/6453202
+  tw.1707#e38:
+    locator: 重大訊息第5及6項，提前終止期間及交易相對人
+    published_date: '2026-05-11'
+    publisher: 葡萄王生技股份有限公司，PChome股市刊載
+    quote_check: not_found
+    title: 葡萄王公告向關係人處分使用權資產（提前終止辦公室租約）
+    url: https://pchome.megatime.com.tw/news/cat2/20260511/9700001707202605112.html
+  tw.1707#e39:
+    locator: 2026年第二季財報及子公司增資議案
+    published_date: null
+    publisher: 葡萄王生技股份有限公司
+    quote_check: found
+    title: 第21屆董事會決議
+    url: https://www.grapeking.com.tw/investor/board-of-directors/board-meeting/L5dypkWp3qaR
+  tw.1707#e40:
+    locator: 第19頁，附註十三，MYGK BIO增資
+    published_date: '2026-11-06'
+    publisher: 葡萄王生技股份有限公司
+    quote_check: found
+    title: 民國115年及114年第3季合併財務報告
+    url: https://www.grapeking.com.tw/investor/financial/financial-statements/download/L5dypk3ep3qa/GKB002A4202603-IFRS%E5%90%88%E4%BD%B5%E8%B2%A1%E5%8B%99%E5%A0%B1%E5%91%8A-S.pdf

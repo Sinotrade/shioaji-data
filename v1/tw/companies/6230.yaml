@@ -26,33 +26,60 @@ chain_stage:
   stage_name: 板卡、電源、散熱、機構件
   tier: midstream
 primary_chain_position: midstream
-summary_short: 以散熱模組、散熱片、熱管及均熱板為主，並提供伺服器液冷方案。
-summary_long: 尼得科超眾從事電子資訊產品散熱零組件的設計與製造，主要產品包括散熱模組、散熱片、熱管與均熱板。2024年度散熱模組占營收75.24%，散熱片占18.42%，其他產品占6.34%。官網另列伺服器與機櫃液冷方案，涵蓋客製化冷板及分水器，並列有資料中心應用；2026年法說會亦展示AI伺服器CPU散熱方案。母公司Nidec Corporation於2026年8月持股86.30%；2024年度年報列有越南子公司，以及間接持有的昆山巨仲與重慶群祥。
+summary_short: 研製並銷售散熱模組、熱管與均熱板，供伺服器、筆電及網通設備使用。
+summary_long: 尼得科超眾研發、製造及銷售散熱模組、散熱片、熱導管與均熱板，散熱模組是合併營收最大的產品線。依公司法說會的應用別營收組合，2026年第二季伺服器占33%、筆記型電腦占28%、網通占21%。公司提供AI伺服器用均熱板與熱導管氣冷方案，液冷產品包括水冷板、分歧管及小型冷卻液分配裝置，昆山子公司的水冷板已進入量產。截至2026年9月底，尼得科株式會社持股86.30%，雙方也共同開發液冷散熱產品。
 segments:
 - evidence_ids:
-  - e3
-  id: seg_module
-  name: 散熱模組
-  period: '2024'
-  revenue_share_pct: 75.24
+  - e03
+  id: server
+  name: 伺服器散熱
+  period: 2026Q2
+  revenue_share_pct: 33
 - evidence_ids:
-  - e3
-  id: seg_heatsink
-  name: 散熱片
-  period: '2024'
-  revenue_share_pct: 18.42
+  - e04
+  id: notebook
+  name: 筆記型電腦散熱
+  period: 2026Q2
+  revenue_share_pct: 28
 - evidence_ids:
-  - e3
-  id: seg_other
-  name: 其他
-  period: '2024'
-  revenue_share_pct: 6.34
-main_theme: theme.ai_server
+  - e05
+  id: networking
+  name: 網通設備散熱
+  period: 2026Q2
+  revenue_share_pct: 21
+- evidence_ids:
+  - e06
+  id: desktop
+  name: 桌上型電腦散熱
+  period: 2026Q2
+  revenue_share_pct: 11
+- evidence_ids:
+  - e07
+  id: other
+  name: 其他應用
+  period: 2026Q2
+  revenue_share_pct: 7
+- evidence_ids:
+  - e08
+  - e14
+  id: game_console
+  name: 遊戲主機散熱
+  period: '2025'
+  revenue_share_pct: 7
+main_theme: theme.ev
 themes:
+- also: []
+  stage: parts
+  theme: theme.ev
+  tier: midstream
 - also: []
   stage: components
   theme: theme.ai_server
   tier: midstream
+- also: []
+  stage: components
+  theme: theme.5g
+  tier: upstream
 - also: []
   stage: equipment
   theme: theme.data_center
@@ -63,14 +90,146 @@ themes:
   stage: parts
   theme: theme.liquid_cooling
   tier: upstream
+- also: []
+  stage: components
+  theme: theme.nvidia
+  tier: midstream
 relations:
-  parents:
-  - as_of: 2026-08
+  competitors:
+  - as_of: 2024-12
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 母公司；2026年8月持股86.30%
+    detail: 單相冷板液冷
     details:
-    - 母公司；2026年8月持股86.30%
+    - 單相冷板液冷
+    edge: e35d2f9c5f4da
+    evidence_level: other
+    id: tw.3017
+    name: 奇鋐
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2024-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 單相冷板液冷
+    details:
+    - 單相冷板液冷
+    edge: eaa814af0e4ea
+    evidence_level: other
+    id: tw.3324
+    name: 雙鴻
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2024-12-31'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 散熱模組
+    details:
+    - 散熱模組
+    edge: e1365b9ba001e
+    evidence_level: primary
+    id: tw.3483
+    name: 力致
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  customers:
+  - as_of: '2009-12-31'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 歷史客戶，桌機與筆電散熱模組
+    details:
+    - 歷史客戶，桌機與筆電散熱模組
+    edge: ef159b6b84a4f
+    evidence_level: primary
+    id: us.DELL
+    name: Dell
+    ranking_basis: disclosed
+    share_basis: revenue
+    share_pct: 33.15
+    weight: 1
+  - as_of: '2009-12-31'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 歷史客戶，散熱產品
+    details:
+    - 歷史客戶，散熱產品
+    edge: e50f41bc84b74
+    evidence_level: primary
+    id: tw.2317
+    name: 鴻海
+    ranking_basis: disclosed
+    share_basis: revenue
+    share_pct: 14.22
+    weight: 1
+  - as_of: '2009-12-31'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 歷史客戶，散熱產品
+    details:
+    - 歷史客戶，散熱產品
+    edge: e98e4db39f744
+    evidence_level: primary
+    id: tw.2356
+    name: 英業達
+    ranking_basis: disclosed
+    share_basis: revenue
+    share_pct: 12.4
+    weight: 1
+  - as_of: '2009-12-31'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 歷史客戶，代工機種散熱模組
+    details:
+    - 歷史客戶，代工機種散熱模組
+    edge: e5496d9333db1
+    evidence_level: primary
+    id: tw.3231
+    name: 緯創
+    ranking_basis: disclosed
+    share_basis: revenue
+    share_pct: 8.98
+    weight: 1
+  - as_of: '2009-12-31'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 歷史客戶，散熱模組相關銷售
+    details:
+    - 歷史客戶，散熱模組相關銷售
+    edge: e13c465a09632
+    evidence_level: primary
+    id: tw.2382
+    name: 廣達
+    ranking_basis: disclosed
+    share_basis: revenue
+    share_pct: 1.64
+    weight: 1
+  - as_of: '2025-12-31'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 關係人銷貨
+    details:
+    - 關係人銷貨
+    edge: edd69984d8ca3
+    evidence_level: primary
+    id: org.nidec-hong-kong
+    name: 尼得科電機(香港)有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  parents:
+  - as_of: '2026-09-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 控制母公司
+    details:
+    - 控制母公司
     edge: e6d61f4b673ba
     evidence_level: primary
     id: jp.6594
@@ -79,41 +238,56 @@ relations:
     share_basis: null
     share_pct: null
     weight: 1
+  partners:
+  - as_of: '2025-08-29'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 液冷散熱產品共同開發
+    details:
+    - 液冷散熱產品共同開發
+    edge: eaed9a801401f
+    evidence_level: media
+    id: jp.6594
+    name: 日本電產株式會社
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2010-09-03'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 歷史散熱規格認證合作
+    details:
+    - 歷史散熱規格認證合作
+    edge: e446ad692f46b
+    evidence_level: primary
+    id: jp.6758
+    name: Sony
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
   subsidiaries:
-  - as_of: '2024-12-31'
+  - as_of: '2026-09-30'
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 間接持有的重慶生產子公司
+    detail: 直接持有的投資子公司
     details:
-    - 間接持有的重慶生產子公司
-    edge: e00305a14f0f7
+    - 直接持有的投資子公司
+    edge: e380c149773a5
     evidence_level: primary
-    id: org.nidec-cci-chongqing
-    name: 尼得科群祥科技(重慶)有限公司
+    id: org.conquer-wisdom
+    name: Conquer Wisdom Co., Ltd.
     ranking_basis: unranked
     share_basis: null
     share_pct: null
     weight: 1
-  - as_of: '2024-12-31'
+  - as_of: '2026-09-30'
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 間接持有的昆山生產子公司
+    detail: 越南散熱模組製造子公司
     details:
-    - 間接持有的昆山生產子公司
-    edge: e8d5b1467a94e
-    evidence_level: primary
-    id: org.nidec-cci-kunshan
-    name: 尼得科巨仲電子(昆山)有限公司
-    ranking_basis: unranked
-    share_basis: null
-    share_pct: null
-    weight: 1
-  - as_of: '2024-12-31'
-    confidence: ai_cross_checked
-    counterparty_shares: []
-    detail: 直接持有的越南生產子公司
-    details:
-    - 直接持有的越南生產子公司
+    - 越南散熱模組製造子公司
     edge: e61620e5072df
     evidence_level: primary
     id: org.nidec-chaun-choung-vietnam
@@ -122,107 +296,414 @@ relations:
     share_basis: null
     share_pct: null
     weight: 1
+  - as_of: '2024-12-27'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 原東莞子公司解散清算
+    details:
+    - 原東莞子公司解散清算
+    edge: eb6b80ff990cd
+    evidence_level: primary
+    id: org.nidec-chiuan-vector-dongguan
+    name: 尼得科泉威電子科技(東莞)有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-09-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 昆山散熱模組製造子公司
+    details:
+    - 昆山散熱模組製造子公司
+    edge: e1d7513ddd6ea
+    evidence_level: primary
+    id: org.nidec-jue-choung-kunshan
+    name: 尼得科巨仲電子(昆山)有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  suppliers:
+  - as_of: '2026-09-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 昆山子公司供貨
+    details:
+    - 昆山子公司供貨
+    edge: e8d582ed8d8a0
+    evidence_level: primary
+    id: org.nidec-jue-choung-kunshan
+    name: 尼得科巨仲電子(昆山)有限公司
+    ranking_basis: disclosed
+    share_basis: purchases
+    share_pct: 51.27
+    weight: 1
+  - as_of: '2026-09-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 重慶子公司供貨
+    details:
+    - 重慶子公司供貨
+    edge: edd244fdb2cc4
+    evidence_level: primary
+    id: org.nidec-cyun-siang-chongqing
+    name: 尼得科群祥科技(重慶)有限公司
+    ranking_basis: disclosed
+    share_basis: purchases
+    share_pct: 9.3
+    weight: 1
+  - as_of: '2026-09-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 越南子公司供貨
+    details:
+    - 越南子公司供貨
+    edge: e7627c036d4ff
+    evidence_level: primary
+    id: org.nidec-chaun-choung-vietnam
+    name: Nidec Chaun Choung Vietnam Corporation
+    ranking_basis: disclosed
+    share_basis: purchases
+    share_pct: 6.89
+    weight: 1
+  - as_of: '2025-12-03'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 散熱模組零件
+    details:
+    - 散熱模組零件
+    edge: e86f216d718f4
+    evidence_level: primary
+    id: tw.5223
+    name: 安力-KY
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2026-03
+    confidence: ai_cross_checked
+    counterparty_shares:
+    - as_of: 2026-03
+      basis: revenue
+      of: tw.6124
+      pct: 6.77
+    detail: 銷貨客戶
+    details:
+    - 銷貨客戶
+    edge: e7724cf26e35d
+    evidence_level: primary
+    id: tw.6124
+    name: 業強
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
 unresolved_mentions:
-- CSP
-- OEM
-- ODM
-- 網通應用廠商
+- DEL001（永續報告所列主要客戶代碼）
+- HON001（永續報告所列主要客戶代碼）
+- JIFU（年報所列主要非關係人供應商，法定名稱待確認）
+- AI散熱產品的品牌廠及ODM客戶
+- 公司欲拓展的超大規模雲端服務商
 website: www.ccic.com.tw
 tax_id: '34005476'
 incorporated: '1973-12-14'
 listed: '2010-09-16'
-as_of: '2026-10-18'
+as_of: '2026-11-27'
 confidence: ai_cross_checked
 has_research: true
 evidence:
-  tw.6230#e1:
-    locator: 關於尼得科超眾
+  tw.6230#e01:
+    locator: 公司介紹與產品應用
     published_date: null
     publisher: 尼得科超眾科技股份有限公司
     quote_check: found
-    title: 尼得科超眾科技股份有限公司官網
-    url: https://www.ccic.com.tw/
+    title: 關於尼得科超眾
+    url: https://www.ccic.com.tw/about/1
+  tw.6230#e02:
+    locator: 第23頁，115年1月至9月主要產品／服務線，單位為新台幣千元
+    published_date: '2026-11-12'
+    publisher: 尼得科超眾科技股份有限公司
+    quote_check: found
+    title: 民國115年第三季合併財務報告
+    url: https://cdn.financialreports.eu/financialreports/media/filings/52540/2026/RNS/52540_rns_2026-11-12_801ea4cd-a296-4b28-b1e2-3f6a8c462af9.pdf
+  tw.6230#e03:
+    locator: 第6頁，產品組合圖，2026Q2欄Server色塊
+    published_date: '2026-08-28'
+    publisher: 尼得科超眾科技股份有限公司
+    quote_check: not_found
+    title: 2026年上半年度法人說明會
+    url: https://www.ccic.com.tw/upload/files/202608271726225nxth.pdf
+  tw.6230#e04:
+    locator: 第6頁，產品組合圖，2026Q2欄NB色塊
+    published_date: '2026-08-28'
+    publisher: 尼得科超眾科技股份有限公司
+    quote_check: not_found
+    title: 2026年上半年度法人說明會
+    url: https://www.ccic.com.tw/upload/files/202608271726225nxth.pdf
+  tw.6230#e05:
+    locator: 第6頁，產品組合圖，2026Q2欄Network色塊
+    published_date: '2026-08-28'
+    publisher: 尼得科超眾科技股份有限公司
+    quote_check: not_found
+    title: 2026年上半年度法人說明會
+    url: https://www.ccic.com.tw/upload/files/202608271726225nxth.pdf
+  tw.6230#e06:
+    locator: 第6頁，產品組合圖，2026Q2欄DT色塊
+    published_date: '2026-08-28'
+    publisher: 尼得科超眾科技股份有限公司
+    quote_check: not_found
+    title: 2026年上半年度法人說明會
+    url: https://www.ccic.com.tw/upload/files/202608271726225nxth.pdf
+  tw.6230#e07:
+    locator: 第6頁，產品組合圖，2026Q2欄Others色塊
+    published_date: '2026-08-28'
+    publisher: 尼得科超眾科技股份有限公司
+    quote_check: not_found
+    title: 2026年上半年度法人說明會
+    url: https://www.ccic.com.tw/upload/files/202608271726225nxth.pdf
+  tw.6230#e08:
+    locator: 第6頁，產品組合圖，FY2025欄Game Console色塊
+    published_date: '2026-08-28'
+    publisher: 尼得科超眾科技股份有限公司
+    quote_check: not_found
+    title: 2026年上半年度法人說明會
+    url: https://www.ccic.com.tw/upload/files/202608271726225nxth.pdf
+  tw.6230#e09:
+    locator: 第13頁，產品應用：伺服器
+    published_date: '2026-08-28'
+    publisher: 尼得科超眾科技股份有限公司
+    quote_check: found
+    title: 2026年上半年度法人說明會
+    url: https://www.ccic.com.tw/upload/files/202608271726225nxth.pdf
   tw.6230#e10:
-    locator: 內頁100至101頁，關係企業組織圖及各關係企業營業項目
+    locator: 產品名稱與詳細介紹
     published_date: null
     publisher: 尼得科超眾科技股份有限公司
     quote_check: found
-    title: 113年度年報
-    url: https://www.ccic.com.tw/upload/files/20260528090700cdhx5.pdf
+    title: Network card / VC solution
+    url: https://www.ccic.com.tw/products_detail/226
   tw.6230#e11:
-    locator: 內頁100至101頁，關係企業組織圖及各關係企業營業項目
-    published_date: null
+    locator: 第16頁，液冷與全球生產基地
+    published_date: '2026-08-28'
     publisher: 尼得科超眾科技股份有限公司
     quote_check: found
-    title: 113年度年報
-    url: https://www.ccic.com.tw/upload/files/20260528090700cdhx5.pdf
+    title: 2026年上半年度法人說明會
+    url: https://www.ccic.com.tw/upload/files/202608271726225nxth.pdf
   tw.6230#e12:
-    locator: Liquid Cooling System產品應用
-    published_date: null
+    locator: 附件一，研究發展成果
+    published_date: '2025-06-20'
     publisher: 尼得科超眾科技股份有限公司
     quote_check: found
-    title: Work stations, Servers, Racks,Data Centers
-    url: https://www.ccic.com.tw/products_detail/248
+    title: 一一四年股東常會議事錄
+    url: https://ccic.com.tw/upload/files/20260528090800mgbrf.pdf
   tw.6230#e13:
-    locator: 第98頁，產業概況
-    published_date: 2025-08
-    publisher: 尼得科超眾科技股份有限公司
-    quote_check: found
-    title: 2024 ESG Report 永續報告書
-    url: https://ccic.com.tw/upload/files/202606100905191hmmn.pdf
-  tw.6230#e2:
-    locator: 第8頁，經營者的話
-    published_date: 2025-08
-    publisher: 尼得科超眾科技股份有限公司
-    quote_check: found
-    title: 2024 ESG Report 永續報告書
-    url: https://ccic.com.tw/upload/files/202606100905191hmmn.pdf
-  tw.6230#e3:
-    locator: 內頁76頁，主要產品項目及占營收比重；PDF第81頁
+    locator: 液冷系統，產品瓦數與CDU規格
     published_date: null
     publisher: 尼得科超眾科技股份有限公司
     quote_check: found
-    title: 113年度年報
-    url: https://www.ccic.com.tw/upload/files/20260528090700cdhx5.pdf
-  tw.6230#e4:
-    locator: 產品名稱
-    published_date: null
+    title: Server level, Rack level
+    url: https://www.ccic.com.tw/products_detail/246
+  tw.6230#e14:
+    locator: 營運概況，Current Product Development Status
+    published_date: '2026-08-12'
     publisher: 尼得科超眾科技股份有限公司
-    quote_check: found
-    title: Server Vapor Chamber
-    url: https://www.ccic.com.tw/products_detail/241
-  tw.6230#e5:
-    locator: Thermal Components產品名稱
-    published_date: null
-    publisher: 尼得科超眾科技股份有限公司
-    quote_check: found
-    title: Heat Pipe
-    url: https://www.ccic.com.tw/products_detail/245
-  tw.6230#e6:
-    locator: Liquid Cooling System，詳細介紹
-    published_date: null
-    publisher: 尼得科超眾科技股份有限公司
-    quote_check: found
-    title: Server, Rack levels
-    url: https://www.ccic.com.tw/products_detail/204
-  tw.6230#e7:
-    locator: 'PDF第14頁，Applications: Servers'
+    quote_check: unreachable
+    title: 2025年年報英文修訂版
+    url: https://financialfilings.com/filings/ncci-6230/annual-report/2026/55958838/
+  tw.6230#e15:
+    locator: 第15頁，產品應用：液冷產品，Manifold產品列表
     published_date: '2026-08-28'
     publisher: 尼得科超眾科技股份有限公司
     quote_check: found
-    title: 1H 2026 Investor Conference
-    url: https://mopsov.twse.com.tw/nas/STR/623020260827E002.pdf
-  tw.6230#e8:
-    locator: 第3頁，Company Profile；PDF第4頁
-    published_date: '2026-08-28'
-    publisher: 尼得科超眾科技股份有限公司
-    quote_check: found
-    title: 1H 2026 Investor Conference
-    url: https://mopsov.twse.com.tw/nas/STR/623020260827E002.pdf
-  tw.6230#e9:
-    locator: 內頁100至101頁，關係企業組織圖及各關係企業營業項目
+    title: 2026年上半年度法人說明會
+    url: https://www.ccic.com.tw/upload/files/202608271726225nxth.pdf
+  tw.6230#e16:
+    locator: 液冷系統產品目錄與應用標題
     published_date: null
     publisher: 尼得科超眾科技股份有限公司
     quote_check: found
-    title: 113年度年報
-    url: https://www.ccic.com.tw/upload/files/20260528090700cdhx5.pdf
+    title: 液冷系統產品資訊
+    url: https://www.ccic.com.tw/products/28/1
+  tw.6230#e17:
+    locator: 營運概況，Current Products
+    published_date: '2026-08-12'
+    publisher: 尼得科超眾科技股份有限公司
+    quote_check: unreachable
+    title: 2025年年報英文修訂版
+    url: https://financialfilings.com/filings/ncci-6230/annual-report/2026/55958838/
+  tw.6230#e18:
+    locator: 第12頁，重點發展產品，電動車冷板
+    published_date: '2023-08-23'
+    publisher: 尼得科超眾科技股份有限公司
+    quote_check: found
+    title: 2023年法人說明會簡報
+    url: https://ccic.com.tw/upload/files/202605290533075to23.pdf
+  tw.6230#e19:
+    locator: 產品名稱與熱管、鰭片規格
+    published_date: null
+    publisher: 尼得科超眾科技股份有限公司
+    quote_check: found
+    title: Nvidia Grace CPU
+    url: https://www.ccic.com.tw/products_detail/234
+  tw.6230#e20:
+    locator: 產品名稱與均熱板規格
+    published_date: null
+    publisher: 尼得科超眾科技股份有限公司
+    quote_check: found
+    title: Nvidia Hopper GPU
+    url: https://www.ccic.com.tw/products_detail/233
+  tw.6230#e21:
+    locator: 公司簡介，核心製程與客戶群
+    published_date: '2025-12-03'
+    publisher: 安力國際股份有限公司
+    quote_check: found
+    title: 安力國際法人說明會重點記錄
+    url: https://www.anli-group.com/sites/default/files/attachments/%E5%AE%89%E5%8A%9B-KY%2020251203%E6%B3%95%E8%AA%AA%E6%9C%83%E7%B0%A1%E5%A0%B1%E9%87%8D%E9%BB%9E%E7%B4%80%E9%8C%84_0.pdf
+  tw.6230#e22:
+    locator: 第188至189頁，主要銷售對象，98年度第1名
+    published_date: '2010-09-03'
+    publisher: 超眾科技股份有限公司
+    quote_check: found
+    title: 超眾科技初次上市公開說明書
+    url: https://www.ccic.com.tw/upload/files/20260528020623d4ase.pdf
+  tw.6230#e23:
+    locator: 第188頁，主要銷售對象，98年度第9名
+    published_date: '2010-09-03'
+    publisher: 超眾科技股份有限公司
+    quote_check: not_found
+    title: 超眾科技初次上市公開說明書
+    url: https://www.ccic.com.tw/upload/files/20260528020623d4ase.pdf
+  tw.6230#e24:
+    locator: 第188頁，主要銷售對象，98年度第4名
+    published_date: '2010-09-03'
+    publisher: 超眾科技股份有限公司
+    quote_check: not_found
+    title: 超眾科技初次上市公開說明書
+    url: https://www.ccic.com.tw/upload/files/20260528020623d4ase.pdf
+  tw.6230#e25:
+    locator: 第188頁，主要銷售對象，98年度第3名
+    published_date: '2010-09-03'
+    publisher: 超眾科技股份有限公司
+    quote_check: not_found
+    title: 超眾科技初次上市公開說明書
+    url: https://www.ccic.com.tw/upload/files/20260528020623d4ase.pdf
+  tw.6230#e26:
+    locator: 第188頁，主要銷售對象，98年度第2名
+    published_date: '2010-09-03'
+    publisher: 超眾科技股份有限公司
+    quote_check: not_found
+    title: 超眾科技初次上市公開說明書
+    url: https://www.ccic.com.tw/upload/files/20260528020623d4ase.pdf
+  tw.6230#e27:
+    locator: 第36頁，競爭利基第7項，認證對象列舉
+    published_date: '2010-09-03'
+    publisher: 超眾科技股份有限公司
+    quote_check: not_found
+    title: 超眾科技初次上市公開說明書
+    url: https://www.ccic.com.tw/upload/files/20260528020623d4ase.pdf
+  tw.6230#e28:
+    locator: 第37頁，競爭利基第7項續文
+    published_date: '2010-09-03'
+    publisher: 超眾科技股份有限公司
+    quote_check: not_found
+    title: 超眾科技初次上市公開說明書
+    url: https://www.ccic.com.tw/upload/files/20260528020623d4ase.pdf
+  tw.6230#e29:
+    locator: 第10頁，列入合併財務報告之子公司，GSE公司持有昆山子公司一列
+    published_date: '2026-11-12'
+    publisher: 尼得科超眾科技股份有限公司
+    quote_check: found
+    title: 民國115年第三季合併財務報告
+    url: https://cdn.financialreports.eu/financialreports/media/filings/52540/2026/RNS/52540_rns_2026-11-12_801ea4cd-a296-4b28-b1e2-3f6a8c462af9.pdf
+  tw.6230#e30:
+    locator: 第33頁，關係人交易，母公司與最終控制者
+    published_date: '2026-11-12'
+    publisher: 尼得科超眾科技股份有限公司
+    quote_check: found
+    title: 民國115年第三季合併財務報告
+    url: https://cdn.financialreports.eu/financialreports/media/filings/52540/2026/RNS/52540_rns_2026-11-12_801ea4cd-a296-4b28-b1e2-3f6a8c462af9.pdf
+  tw.6230#e31:
+    locator: 第33頁，關係人交易，115年9月30日普通股持有比例
+    published_date: '2026-11-12'
+    publisher: 尼得科超眾科技股份有限公司
+    quote_check: found
+    title: 民國115年第三季合併財務報告
+    url: https://cdn.financialreports.eu/financialreports/media/filings/52540/2026/RNS/52540_rns_2026-11-12_801ea4cd-a296-4b28-b1e2-3f6a8c462af9.pdf
+  tw.6230#e32:
+    locator: 法說會報導，母公司合作開發段落
+    published_date: '2025-08-29'
+    publisher: 自由財經
+    quote_check: found
+    title: 尼得科超眾明年正向 水冷散熱逐步開花結果
+    url: https://ec.ltn.com.tw/article/breakingnews/5160648
+  tw.6230#e33:
+    locator: 第10頁，列入合併財務報告之子公司，本公司直接持股欄
+    published_date: '2026-11-12'
+    publisher: 尼得科超眾科技股份有限公司
+    quote_check: found
+    title: 民國115年第三季合併財務報告
+    url: https://cdn.financialreports.eu/financialreports/media/filings/52540/2026/RNS/52540_rns_2026-11-12_801ea4cd-a296-4b28-b1e2-3f6a8c462af9.pdf
+  tw.6230#e34:
+    locator: 2020年，設立越南子公司
+    published_date: null
+    publisher: 尼得科超眾科技股份有限公司
+    quote_check: found
+    title: 發展沿革
+    url: https://www.ccic.com.tw/about/2
+  tw.6230#e37:
+    locator: 附註四，列入合併財務報告之子公司，GSE公司持有重慶子公司一列
+    published_date: '2026-08-12'
+    publisher: 尼得科超眾科技股份有限公司
+    quote_check: unreachable
+    title: 民國115年第二季合併財務報告
+    url: https://financialfilings.com/filings/ncci-6230/interim-quarterly-report/2026/55956454/
+  tw.6230#e38:
+    locator: 第119頁，合併財務報告附註，東莞子公司名稱及持股關係
+    published_date: null
+    publisher: 尼得科超眾科技股份有限公司
+    quote_check: found
+    title: 111年度股東會年報
+    url: https://ccic.com.tw/upload/files/20260528064528gqa9x.pdf
+  tw.6230#e39:
+    locator: 附註七，關係人交易，東莞子公司清算及關係人名單
+    published_date: '2026-03-11'
+    publisher: 尼得科超眾科技股份有限公司
+    quote_check: unreachable
+    title: 民國114年度個體財務報告
+    url: https://financialfilings.com/filings/ncci-6230/annual-report/2026/47965804/
+  tw.6230#e40:
+    locator: 第37頁，重大關係人進銷貨，本公司向尼得科巨仲公司進貨一列
+    published_date: '2026-11-12'
+    publisher: 尼得科超眾科技股份有限公司
+    quote_check: found
+    title: 民國115年第三季合併財務報告
+    url: https://cdn.financialreports.eu/financialreports/media/filings/52540/2026/RNS/52540_rns_2026-11-12_801ea4cd-a296-4b28-b1e2-3f6a8c462af9.pdf
+  tw.6230#e41:
+    locator: 第37頁，重大關係人進銷貨，本公司向尼得科群祥公司進貨一列
+    published_date: '2026-11-12'
+    publisher: 尼得科超眾科技股份有限公司
+    quote_check: found
+    title: 民國115年第三季合併財務報告
+    url: https://cdn.financialreports.eu/financialreports/media/filings/52540/2026/RNS/52540_rns_2026-11-12_801ea4cd-a296-4b28-b1e2-3f6a8c462af9.pdf
+  tw.6230#e42:
+    locator: 第37頁，重大關係人進銷貨，本公司向NCCV進貨一列
+    published_date: '2026-11-12'
+    publisher: 尼得科超眾科技股份有限公司
+    quote_check: found
+    title: 民國115年第三季合併財務報告
+    url: https://cdn.financialreports.eu/financialreports/media/filings/52540/2026/RNS/52540_rns_2026-11-12_801ea4cd-a296-4b28-b1e2-3f6a8c462af9.pdf
+  tw.6230#e43:
+    locator: 第46頁，與關係人間之重大交易，尼得科電機(香港)有限公司銷貨列
+    published_date: '2026-03-11'
+    publisher: 尼得科超眾科技股份有限公司
+    quote_check: unreachable
+    title: 民國114年度個體財務報告
+    url: https://financialfilings.com/filings/ncci-6230/annual-report/2026/47965804/
+  tw.6230#e44:
+    locator: 第106頁，單相冷板液冷市場，報告於2024年12月發行
+    published_date: null
+    publisher: 財團法人中技社
+    quote_check: found
+    title: 我國半導體異質整合發展之挑戰
+    url: https://www.ctci.org.tw/media/10487/2024-17-%E6%88%91%E5%9C%8B%E5%8D%8A%E5%B0%8E%E9%AB%94%E7%95%B0%E8%B3%AA%E6%95%B4%E5%90%88%E7%99%BC%E5%B1%95%E4%B9%8B%E6%8C%91%E6%88%B0.pdf

@@ -18,24 +18,33 @@ industry:
   l3_name: 傳動元件（滾珠螺桿、線性滑軌）
   l3_name_en: Motion Components (Ball Screws, Linear Guides)
 primary_chain_position: midstream
-summary_short: 以線性滑軌與線性馬達為主要營收來源，另提供機械手臂與控制軟體。
-summary_long: 直得科技以精密線性運動元件為主要業務，產品包含線性滑軌、微型滾珠螺桿與線性馬達。2025年線性滑軌占合併營收92.56%，線性馬達占7.38%，其他占0.06%，營收結構以滑軌為主。產品另包括DB0與S0微型六軸機械手臂，以及cpcStudio軟體PLC／IDE平台，可整合系統與機械手臂控制。機器人業務涵蓋傳動零組件、控制平台與整機；海外子公司則包括投資、銷售服務、不動產租賃及中國製造據點。
+summary_short: 以自有品牌 cpc 銷售精密傳動元件，營收以微型及大型線性滑軌為主。
+summary_long: 直得以自有品牌 cpc 研製精密線性傳動元件。2025 年微型線性滑軌占合併營收 59.39%，大型線性滑軌占 33.17%，線性馬達占 7.38%。線性滑軌用於半導體設備、工具機、自動化設備與醫療儀器的導引及定位。公司另提供微型滾珠螺桿、線性馬達平台、微型六軸機械手臂與 cpcStudio 控制軟體。2026 年 11 月法說會揭露，微型精密平台已切入 CoWoS 黏晶設備應用，公司也與合作廠商參與共封裝光學的主動對位及封裝後測試。
 segments:
 - evidence_ids:
-  - e3
-  id: seg_linear_guides
-  name: 線性滑軌
+  - e2
+  - e5
+  id: miniature_guides
+  name: 微型線性滑軌
   period: '2025'
-  revenue_share_pct: 92.56
+  revenue_share_pct: 59.39
 - evidence_ids:
-  - e4
-  id: seg_linear_motors
+  - e3
+  - e5
+  id: large_guides
+  name: 大型線性滑軌
+  period: '2025'
+  revenue_share_pct: 33.17
+- evidence_ids:
+  - e6
+  - e5
+  id: linear_motors
   name: 線性馬達
   period: '2025'
   revenue_share_pct: 7.38
 - evidence_ids:
-  - e5
-  id: seg_other
+  - e7
+  id: other
   name: 其他
   period: '2025'
   revenue_share_pct: 0.06
@@ -49,14 +58,138 @@ themes:
   stage: components
   theme: theme.robotics
   tier: upstream
+- also: []
+  stage: equipment
+  theme: theme.cowos
+  tier: upstream
+- also: []
+  stage: packaging
+  theme: theme.cpo
+  tier: midstream
 relations:
-  subsidiaries:
-  - as_of: '2026-06-30'
+  competitors:
+  - as_of: 2026-06
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 透過控股子公司間接持有之中國製造子公司
+    detail: 精密線性傳動元件
     details:
-    - 透過控股子公司間接持有之中國製造子公司
+    - 精密線性傳動元件
+    - 線性傳動元件及微型滑軌
+    edge: ede41b71bebf7
+    evidence_level: primary
+    id: tw.4540
+    name: 全球傳動
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 2
+  - as_of: 2026-11
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 微型線性滑軌
+    details:
+    - 微型線性滑軌
+    edge: e925f0bfe5a50
+    evidence_level: primary
+    id: tw.2049
+    name: 上銀
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  customers:
+  - as_of: '2026-09-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 集團內部銷貨
+    details:
+    - 集團內部銷貨
+    edge: ed40c268266e6
+    evidence_level: primary
+    id: org.cpc-europa
+    name: cpc Europa GmbH
+    ranking_basis: disclosed
+    share_basis: revenue
+    share_pct: 18
+    weight: 1
+  - as_of: '2026-09-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 集團內部銷貨
+    details:
+    - 集團內部銷貨
+    edge: e26cd3a2aeb7b
+    evidence_level: primary
+    id: org.chieftek-machinery-kunshan
+    name: 直得機械(昆山)有限公司
+    ranking_basis: disclosed
+    share_basis: revenue
+    share_pct: 16
+    weight: 1
+  - as_of: '2026-09-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 集團內部銷貨
+    details:
+    - 集團內部銷貨
+    edge: e9643603a28de
+    evidence_level: primary
+    id: org.chieftek-precision-usa
+    name: CHIEFTEK PRECISION USA CO., LTD.
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2012-12-12'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 歷史客戶揭露
+    details:
+    - 歷史客戶揭露
+    edge: e4d4e0dbf1e7d
+    evidence_level: primary
+    id: us.AMAT
+    name: Applied Materials
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  partners:
+  - as_of: 2026-11
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 瑞士獨家經銷
+    details:
+    - 瑞士獨家經銷
+    edge: e1ca1debbaa38
+    evidence_level: primary
+    id: org.line-tech-ag
+    name: LINE TECH AG
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2026-11
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 日本通路合作
+    details:
+    - 日本通路合作
+    edge: e2350b8743884
+    evidence_level: primary
+    id: org.yachiyo-sangyo
+    name: 八千代産業株式会社
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  subsidiaries:
+  - as_of: '2026-09-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 昆山製造及銷售間接子公司
+    details:
+    - 昆山製造及銷售間接子公司
     edge: e74585c04eb5b
     evidence_level: primary
     id: org.chieftek-machinery-kunshan
@@ -65,12 +198,12 @@ relations:
     share_basis: null
     share_pct: null
     weight: 1
-  - as_of: '2026-06-30'
+  - as_of: '2026-09-30'
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 直接持有之投資控股子公司
+    detail: 薩摩亞投資控股子公司
     details:
-    - 直接持有之投資控股子公司
+    - 薩摩亞投資控股子公司
     edge: e962cc0930064
     evidence_level: primary
     id: org.chieftek-precision-holding
@@ -79,7 +212,7 @@ relations:
     share_basis: null
     share_pct: null
     weight: 1
-  - as_of: '2026-06-30'
+  - as_of: '2026-09-30'
     confidence: ai_cross_checked
     counterparty_shares: []
     detail: 美國不動產租賃子公司
@@ -93,7 +226,7 @@ relations:
     share_basis: null
     share_pct: null
     weight: 1
-  - as_of: '2026-06-30'
+  - as_of: '2026-09-30'
     confidence: ai_cross_checked
     counterparty_shares: []
     detail: 美國銷售與售後服務子公司
@@ -107,7 +240,7 @@ relations:
     share_basis: null
     share_pct: null
     weight: 1
-  - as_of: '2026-06-30'
+  - as_of: '2026-09-30'
     confidence: ai_cross_checked
     counterparty_shares: []
     detail: 德國銷售與售後服務子公司
@@ -121,102 +254,361 @@ relations:
     share_basis: null
     share_pct: null
     weight: 1
+  transactions:
+  - amount: null
+    as_of: '2026-11-04'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 核准德國子公司新廠投資計畫
+    details:
+    - 核准德國子公司新廠投資計畫
+    edge: e881cb4aa616f
+    event_date: '2026-11-04'
+    events:
+    - amount: null
+      detail: 核准德國子公司新廠投資計畫
+      event_date: '2026-11-04'
+    evidence_level: primary
+    id: org.cpc-europa
+    name: cpc Europa GmbH
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: 新台幣4億6,757萬9,000元
+    as_of: '2024-06-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 台南樹谷二期廠房委建與驗收
+    details:
+    - 台南樹谷二期廠房委建與驗收
+    edge: e809db5f87bb9
+    event_date: '2019-05-17'
+    events:
+    - amount: 新台幣4億6,757萬9,000元
+      detail: 台南樹谷二期廠房委建與驗收
+      event_date: '2019-05-17'
+    evidence_level: primary
+    id: org.formosa-builders
+    name: 宏昇營造股份有限公司
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: 新台幣5,000萬元
+    as_of: 2024-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 創投公司少數股權投資
+    details:
+    - 創投公司少數股權投資
+    edge: e6664fe4f4b5e
+    event_date: '2024-08-07'
+    events:
+    - amount: 新台幣5,000萬元
+      detail: 創投公司少數股權投資
+      event_date: '2024-08-07'
+    evidence_level: primary
+    id: org.phoenix-land-innovation-venture-capital
+    name: 鳳凰陸創新創業投資股份有限公司
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+unresolved_mentions:
+- 年報以甲公司、乙公司、丙公司標示的銷貨客戶
+- 年報以 A 公司、B 公司、C 公司標示的冷抽鋼供應商
+- 年報以 D 公司、E 公司標示的塑膠配件供應商
+- 年報以 F 公司、G 公司標示的鋼珠供應商
+- CPO 晶圓測試、光引擎對位及封裝後驗證的未具名合作廠商
 website: http://www.chieftek.com/
 tax_id: '16755427'
 incorporated: '1998-10-19'
 listed: '2020-12-23'
-as_of: '2026-10-18'
+as_of: '2026-11-27'
 confidence: ai_cross_checked
 has_research: true
 evidence:
+  tw.1597#e1:
+    locator: 第 81 頁，營業比重，114 年度線性滑軌列
+    published_date: '2026-04-16'
+    publisher: 直得科技股份有限公司
+    quote_check: not_found
+    title: 直得科技 114 年度年報
+    url: https://chieftek.com/wp-content/uploads/2026/05/114-%E5%B9%B4%E5%A0%B1_tw.pdf
   tw.1597#e10:
-    locator: 印刷頁14，附註四、(三)2列入合併財務報告之子公司，直得科技投資之HOLDING列；附表五
-    published_date: '2026-08-05'
+    locator: 封面，適用馬達類型
+    published_date: null
     publisher: 直得科技股份有限公司
     quote_check: found
-    title: 直得科技115年第二季合併財務報告
-    url: https://chieftek.com/wp-content/uploads/2026/09/115%E5%B9%B4%E7%AC%AC%E4%BA%8C%E5%AD%A3%E5%90%88%E4%BD%B5%E8%B2%A1%E5%8B%99%E5%A0%B1%E5%91%8A_tw.pdf
+    title: 線性馬達安裝指引 Ver. 1.1
+    url: https://chieftek.com/wp-content/uploads/2026/01/TW-Linear-Motor-Installation-Guide__Ver-1.1.pdf
   tw.1597#e11:
-    locator: 印刷頁14，附註四、(三)2列入合併財務報告之子公司，直得科技投資之INTERNATIONAL列；附表五之美國不動產租賃子公司列
-    published_date: '2026-08-05'
-    publisher: 直得科技股份有限公司
-    quote_check: found
-    title: 直得科技115年第二季合併財務報告
-    url: https://chieftek.com/wp-content/uploads/2026/09/115%E5%B9%B4%E7%AC%AC%E4%BA%8C%E5%AD%A3%E5%90%88%E4%BD%B5%E8%B2%A1%E5%8B%99%E5%A0%B1%E5%91%8A_tw.pdf
-  tw.1597#e12:
-    locator: 印刷頁14，附註四、(三)2列入合併財務報告之子公司，直得科技投資之USA列；附表五之美國銷售子公司列
-    published_date: '2026-08-05'
-    publisher: 直得科技股份有限公司
-    quote_check: found
-    title: 直得科技115年第二季合併財務報告
-    url: https://chieftek.com/wp-content/uploads/2026/09/115%E5%B9%B4%E7%AC%AC%E4%BA%8C%E5%AD%A3%E5%90%88%E4%BD%B5%E8%B2%A1%E5%8B%99%E5%A0%B1%E5%91%8A_tw.pdf
-  tw.1597#e13:
-    locator: 印刷頁14，附註四、(三)2列入合併財務報告之子公司；附表五之德國銷售子公司列
-    published_date: '2026-08-05'
-    publisher: 直得科技股份有限公司
-    quote_check: found
-    title: 直得科技115年第二季合併財務報告
-    url: https://chieftek.com/wp-content/uploads/2026/09/115%E5%B9%B4%E7%AC%AC%E4%BA%8C%E5%AD%A3%E5%90%88%E4%BD%B5%E8%B2%A1%E5%8B%99%E5%A0%B1%E5%91%8A_tw.pdf
-  tw.1597#e14:
-    locator: 印刷頁14，附註四、(三)2，投資公司為CHIEFTEK PRECISION HOLDING CO.,LTD.之昆山子公司列；附表六大陸投資資訊
-    published_date: '2026-08-05'
-    publisher: 直得科技股份有限公司
-    quote_check: found
-    title: 直得科技115年第二季合併財務報告
-    url: https://chieftek.com/wp-content/uploads/2026/09/115%E5%B9%B4%E7%AC%AC%E4%BA%8C%E5%AD%A3%E5%90%88%E4%BD%B5%E8%B2%A1%E5%8B%99%E5%A0%B1%E5%91%8A_tw.pdf
-  tw.1597#e2:
-    locator: 主要營業項目：研發、設計、生產及銷售產品
+    locator: 基本資料，主要營業項目
     published_date: null
     publisher: 直得科技股份有限公司
     quote_check: found
     title: 公司基本資料
     url: https://chieftek.com/zh-hant/stakeholder/shareholder-services/key-informaiton/
-  tw.1597#e3:
-    locator: 印刷頁81，肆、營運概況，一、業務內容，營業比重；114年度欄
+  tw.1597#e12:
+    locator: 產品介紹
     published_date: null
     publisher: 直得科技股份有限公司
     quote_check: found
-    title: 直得科技114年度年報
-    url: https://chieftek.com/wp-content/uploads/2026/05/114-%E5%B9%B4%E5%A0%B1_tw.pdf
-  tw.1597#e4:
-    locator: 印刷頁81，肆、營運概況，一、業務內容，營業比重；114年度欄
+    title: CLS 緊湊型線性馬達平台
+    url: https://chieftek.com/zh-hant/products/compact-linear-motor-stages/
+  tw.1597#e13:
+    locator: PHA-series
     published_date: null
     publisher: 直得科技股份有限公司
     quote_check: found
-    title: 直得科技114年度年報
-    url: https://chieftek.com/wp-content/uploads/2026/05/114-%E5%B9%B4%E5%A0%B1_tw.pdf
-  tw.1597#e5:
-    locator: 印刷頁81，肆、營運概況，一、業務內容，營業比重；114年度欄
-    published_date: null
-    publisher: 直得科技股份有限公司
-    quote_check: found
-    title: 直得科技114年度年報
-    url: https://chieftek.com/wp-content/uploads/2026/05/114-%E5%B9%B4%E5%A0%B1_tw.pdf
-  tw.1597#e6:
-    locator: 廣泛適用性
-    published_date: null
-    publisher: 直得科技股份有限公司
-    quote_check: found
-    title: 線性滑軌系列
-    url: https://chieftek.com/zh-hant/products/linear-guide-series/
-  tw.1597#e7:
-    locator: 精密自動化，釋放極限性能；cpcRobot微型六軸機械手臂系列
+    title: Multi-stage series
+    url: https://chieftek.com/products/multi-stage-series/
+  tw.1597#e14:
+    locator: DB0、S0 及 S1 產品介紹
     published_date: null
     publisher: 直得科技股份有限公司
     quote_check: found
     title: 微型六軸機械手臂系列
     url: https://chieftek.com/zh-hant/products/mini-six-axis-robot/
+  tw.1597#e15:
+    locator: cpcStudio 多元函式庫
+    published_date: null
+    publisher: 直得科技股份有限公司
+    quote_check: found
+    title: 軟體 PLC / IDE 平台
+    url: https://chieftek.com/zh-hant/products/software-plc-ide-platform/
+  tw.1597#e16:
+    locator: cpcRobot 產品列表
+    published_date: null
+    publisher: 直得科技股份有限公司
+    quote_check: found
+    title: 微型六軸機械手臂系列
+    url: https://chieftek.com/zh-hant/products/mini-six-axis-robot/
+  tw.1597#e17:
+    locator: 微型精密平台優勢，高階應用市場與出貨放量
+    published_date: '2026-11-05'
+    publisher: 直得科技股份有限公司
+    quote_check: found
+    title: 直得科技 2026 年 11 月法人說明會簡報
+    url: https://chieftek.com/wp-content/uploads/2026/11/20261105_%E7%9B%B4%E5%BE%97%E7%A7%91%E6%8A%80%E6%B3%95%E8%AA%AA%E6%9C%83ppt_tw.pdf
+  tw.1597#e18:
+    locator: Insertion 3，光引擎對位與驗證
+    published_date: '2026-11-05'
+    publisher: 直得科技股份有限公司
+    quote_check: found
+    title: 直得科技 2026 年 11 月法人說明會簡報
+    url: https://chieftek.com/wp-content/uploads/2026/11/20261105_%E7%9B%B4%E5%BE%97%E7%A7%91%E6%8A%80%E6%B3%95%E8%AA%AA%E6%9C%83ppt_tw.pdf
+  tw.1597#e19:
+    locator: Insertion 4，CPO 封裝後系統驗證
+    published_date: '2026-11-05'
+    publisher: 直得科技股份有限公司
+    quote_check: found
+    title: 直得科技 2026 年 11 月法人說明會簡報
+    url: https://chieftek.com/wp-content/uploads/2026/11/20261105_%E7%9B%B4%E5%BE%97%E7%A7%91%E6%8A%80%E6%B3%95%E8%AA%AA%E6%9C%83ppt_tw.pdf
+  tw.1597#e2:
+    locator: 第 1 頁，產品別銷售情形，114 年度微型列
+    published_date: '2026-04-16'
+    publisher: 直得科技股份有限公司
+    quote_check: not_found
+    title: 直得科技 114 年度年報
+    url: https://chieftek.com/wp-content/uploads/2026/05/114-%E5%B9%B4%E5%A0%B1_tw.pdf
+  tw.1597#e20:
+    locator: 第 25 頁，經營實績，客戶圖組標題
+    published_date: '2012-12-12'
+    publisher: 直得科技股份有限公司
+    quote_check: unreachable
+    title: 直得科技上櫃前業績發表會簡報
+    url: https://www.chieftek.com/download/cpc%20IPO%20ppt.pdf
+  tw.1597#e21:
+    locator: 第 25 頁，主要客戶圖組內的公司標誌
+    published_date: '2012-12-12'
+    publisher: 直得科技股份有限公司
+    quote_check: unreachable
+    title: 直得科技上櫃前業績發表會簡報
+    url: https://www.chieftek.com/download/cpc%20IPO%20ppt.pdf
+  tw.1597#e22:
+    locator: 區域銷售代表，日本聯絡窗口
+    published_date: null
+    publisher: 直得科技股份有限公司
+    quote_check: found
+    title: 聯絡我們
+    url: https://chieftek.com/zh-hant/contact-us/
+  tw.1597#e23:
+    locator: リニアガイド及ミニチュアリニアガイド品項
+    published_date: null
+    publisher: 八千代産業株式会社
+    quote_check: found
+    title: 海外調達品
+    url: https://www.yachiyo-corp.co.jp/products/product07/
+  tw.1597#e24:
+    locator: cpc Linear Motion Technology
+    published_date: null
+    publisher: LINE TECH AG
+    quote_check: found
+    title: Links to our partners' websites
+    url: https://linetech.ch/en/links
+  tw.1597#e25:
+    locator: 第 60 頁，產品之各種發展趨勢及競爭情形
+    published_date: null
+    publisher: 全球傳動科技股份有限公司
+    quote_check: found
+    title: 全球傳動 108 年度年報
+    url: https://i0528.tbimotion.com.tw/storage/technical-services/2019_4540_20200624F04_20201223_1547189c45.pdf?lng=zh-TW
+  tw.1597#e26:
+    locator: 產品標題
+    published_date: null
+    publisher: 上銀科技股份有限公司
+    quote_check: found
+    title: MG 系列微小型線性滑軌
+    url: https://www.hiwin.tw/products/linear_guideway/mg.aspx
+  tw.1597#e27:
+    locator: 附表三，直得科技對 cpc Europa GmbH 銷貨列
+    published_date: '2026-11-05'
+    publisher: 直得科技股份有限公司
+    quote_check: found
+    title: 直得科技 115 年第三季合併財務報告
+    url: https://cdn.financialreports.eu/financialreports/media/filings/51873/2026/RNS/51873_rns_2026-11-05_dc8433ab-a607-476b-8648-d948e67db958.pdf
+  tw.1597#e28:
+    locator: 附表三，直得科技對直得機械(昆山)有限公司銷貨列
+    published_date: '2026-11-05'
+    publisher: 直得科技股份有限公司
+    quote_check: found
+    title: 直得科技 115 年第三季合併財務報告
+    url: https://cdn.financialreports.eu/financialreports/media/filings/51873/2026/RNS/51873_rns_2026-11-05_dc8433ab-a607-476b-8648-d948e67db958.pdf
+  tw.1597#e29:
+    locator: 附表四，直得科技對美國子公司銷貨收入列
+    published_date: '2026-11-05'
+    publisher: 直得科技股份有限公司
+    quote_check: found
+    title: 直得科技 115 年第三季合併財務報告
+    url: https://cdn.financialreports.eu/financialreports/media/filings/51873/2026/RNS/51873_rns_2026-11-05_dc8433ab-a607-476b-8648-d948e67db958.pdf
+  tw.1597#e3:
+    locator: 第 1 頁，產品別銷售情形，114 年度大型列
+    published_date: '2026-04-16'
+    publisher: 直得科技股份有限公司
+    quote_check: not_found
+    title: 直得科技 114 年度年報
+    url: https://chieftek.com/wp-content/uploads/2026/05/114-%E5%B9%B4%E5%A0%B1_tw.pdf
+  tw.1597#e30:
+    locator: 第 14 頁，列入合併財務報告之子公司，控股公司列
+    published_date: '2026-11-05'
+    publisher: 直得科技股份有限公司
+    quote_check: unreachable
+    title: 直得科技 115 年第三季合併財務報告
+    url: https://financialfilings.com/filings/cpc-1597/interim-quarterly-report/2026/75625195/
+  tw.1597#e31:
+    locator: 第 14 頁，列入合併財務報告之子公司，cpc Europa GmbH 列
+    published_date: '2026-11-05'
+    publisher: 直得科技股份有限公司
+    quote_check: unreachable
+    title: 直得科技 115 年第三季合併財務報告
+    url: https://financialfilings.com/filings/cpc-1597/interim-quarterly-report/2026/75625195/
+  tw.1597#e32:
+    locator: 第 14 頁，列入合併財務報告之子公司，美國銷售公司列
+    published_date: '2026-11-05'
+    publisher: 直得科技股份有限公司
+    quote_check: unreachable
+    title: 直得科技 115 年第三季合併財務報告
+    url: https://financialfilings.com/filings/cpc-1597/interim-quarterly-report/2026/75625195/
+  tw.1597#e33:
+    locator: 第 14 頁，列入合併財務報告之子公司，美國不動產租賃公司列
+    published_date: '2026-11-05'
+    publisher: 直得科技股份有限公司
+    quote_check: unreachable
+    title: 直得科技 115 年第三季合併財務報告
+    url: https://financialfilings.com/filings/cpc-1597/interim-quarterly-report/2026/75625195/
+  tw.1597#e34:
+    locator: 第 14 頁，列入合併財務報告之子公司，昆山公司列
+    published_date: '2026-11-05'
+    publisher: 直得科技股份有限公司
+    quote_check: unreachable
+    title: 直得科技 115 年第三季合併財務報告
+    url: https://financialfilings.com/filings/cpc-1597/interim-quarterly-report/2026/75625195/
+  tw.1597#e35:
+    locator: 第 2 頁，113 年 8 月 7 日第四次會議第 5 案及後續處理
+    published_date: null
+    publisher: 直得科技股份有限公司
+    quote_check: found
+    title: 直得科技審計委員會 113 年度運作情形
+    url: https://chieftek.com/wp-content/uploads/2026/01/2024-%E5%AF%A9%E8%A8%88%E5%A7%94%E5%93%A1%E6%9C%83%E9%81%8B%E4%BD%9C%E6%83%85%E5%BD%A2_tw.pdf
+  tw.1597#e36:
+    locator: 第 107 頁，投資活動現金流量
+    published_date: '2026-04-16'
+    publisher: 直得科技股份有限公司
+    quote_check: found
+    title: 直得科技 114 年度年報
+    url: https://chieftek.com/wp-content/uploads/2026/05/114-%E5%B9%B4%E5%A0%B1_tw.pdf
+  tw.1597#e37:
+    locator: 附表三，取得不動產，樹谷二期廠房新建工程列，交易金額 467,579 仟元
+    published_date: null
+    publisher: 直得科技股份有限公司
+    quote_check: found
+    title: 直得科技 113 年度合併財務報告
+    url: https://chieftek.com/wp-content/uploads/2026/01/2024_%E7%9B%B4%E5%BE%97%E7%A7%91%E6%8A%80%E8%82%A1%E4%BB%BD%E6%9C%89%E9%99%90%E5%85%AC%E5%8F%B8%E5%8F%8A%E5%85%B6%E5%AD%90%E5%85%AC%E5%8F%B8%E5%90%88%E4%BD%B5%E8%B2%A1%E5%8B%99%E5%A0%B1%E8%A1%A8%E6%9A%A8%E7%8D%A8%E7%AB%8B%E6%9C%83%E8%A8%88%E5%B8%AB%E6%9F%A5%E6%A0%B8%E5%A0%B1%E5%91%8A%E6%B0%91%E5%9C%8B-113-%E5%B9%B4%E5%8F%8A-112-%E5%B9%B4-12-%E6%9C%88-31-%E6%97%A5.pdf
+  tw.1597#e38:
+    locator: 第 107 頁，現金流量變動，營業活動
+    published_date: '2026-04-16'
+    publisher: 直得科技股份有限公司
+    quote_check: found
+    title: 直得科技 114 年度年報
+    url: https://chieftek.com/wp-content/uploads/2026/05/114-%E5%B9%B4%E5%A0%B1_tw.pdf
+  tw.1597#e39:
+    locator: 公開資訊觀測站重大訊息全文轉載，董事會第三案
+    published_date: '2026-11-04'
+    publisher: 直得科技股份有限公司
+    quote_check: found
+    title: 直得公告本公司董事會重要決議
+    url: https://m.moneydj.com/f1a.aspx?a=E836E945-356C-4536-BF71-407449ED88E7
+  tw.1597#e4:
+    locator: 第 94 頁，主要產品之重要用途，線性滑軌
+    published_date: '2026-04-16'
+    publisher: 直得科技股份有限公司
+    quote_check: found
+    title: 直得科技 114 年度年報
+    url: https://chieftek.com/wp-content/uploads/2026/05/114-%E5%B9%B4%E5%A0%B1_tw.pdf
+  tw.1597#e40:
+    locator: New Investment in Germany，廠房示意圖
+    published_date: '2026-11-05'
+    publisher: 直得科技股份有限公司
+    quote_check: found
+    title: 直得科技 2026 年 11 月法人說明會簡報
+    url: https://chieftek.com/wp-content/uploads/2026/11/20261105_%E7%9B%B4%E5%BE%97%E7%A7%91%E6%8A%80%E6%B3%95%E8%AA%AA%E6%9C%83ppt_tw.pdf
+  tw.1597#e5:
+    locator: 第 1 頁，產品別銷售情形表下方，營業額部分 A
+    published_date: '2026-04-16'
+    publisher: 直得科技股份有限公司
+    quote_check: found
+    title: 直得科技 114 年度年報
+    url: https://chieftek.com/wp-content/uploads/2026/05/114-%E5%B9%B4%E5%A0%B1_tw.pdf
+  tw.1597#e6:
+    locator: 第 81 頁，營業比重，114 年度線性馬達列
+    published_date: '2026-04-16'
+    publisher: 直得科技股份有限公司
+    quote_check: not_found
+    title: 直得科技 114 年度年報
+    url: https://chieftek.com/wp-content/uploads/2026/05/114-%E5%B9%B4%E5%A0%B1_tw.pdf
+  tw.1597#e7:
+    locator: 第 81 頁，營業比重，114 年度其他列
+    published_date: '2026-04-16'
+    publisher: 直得科技股份有限公司
+    quote_check: not_found
+    title: 直得科技 114 年度年報
+    url: https://chieftek.com/wp-content/uploads/2026/05/114-%E5%B9%B4%E5%A0%B1_tw.pdf
   tw.1597#e8:
-    locator: cpcStudio，實現極致控制力
+    locator: 微型線性滑軌產品介紹
     published_date: null
     publisher: 直得科技股份有限公司
     quote_check: found
-    title: 軟體PLC／IDE平台
-    url: https://chieftek.com/zh-hant/products/software-plc-ide-platform/
+    title: 微型線性滑軌
+    url: https://chieftek.com/zh-hant/products/miniature-linear-guides/
   tw.1597#e9:
-    locator: cpcStudio多元函式庫，打造高性價比控制平台；與cpcRobot整合說明
+    locator: 線性滑軌產品沿革
     published_date: null
     publisher: 直得科技股份有限公司
     quote_check: found
-    title: 軟體PLC／IDE平台
-    url: https://chieftek.com/zh-hant/products/software-plc-ide-platform/
+    title: 公司簡介
+    url: https://chieftek.com/zh-hant/about-us/company-profile/

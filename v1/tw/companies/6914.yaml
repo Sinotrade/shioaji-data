@@ -18,30 +18,30 @@ industry:
   l3_name: 陸運與交通服務
   l3_name_en: Land Transport & Mobility Services
 primary_chain_position: not_applicable
-summary_short: 以城市車旅品牌經營停車場，並提供停車管理設備與自助繳費系統。
-summary_long: 阜爾運通以「城市車旅 CityParking」品牌提供停車場收費與管理服務，2025年該業務占合併營收93.04%；其餘為停車場建置3.45%、設備銷售1.06%及其他2.45%。公司亦提供雲端停車管理、車牌辨識及自動繳費設備，並將自助繳費系統應用於醫療院所。電動車服務涵蓋充電與停車計費整合，提供一站式服務。主要子公司包括岳洋、竑穗興業及璨驛；前兩家由公司全資持有，璨驛則由公司直接持有30%，透過竑穗興業持有70%。
+summary_short: 以城市車旅經營及代管停車場為主，另提供停車設備建置與系統銷售。
+summary_long: 阜爾運通以城市車旅經營及受託管理停車場，自營場站向車主收取停車費，受託代管則向業主收取固定管理費。2025年停車場收費及管理服務占合併營收93.04%，停車場建置與設備銷售分別占3.45%及1.06%。旗下全資子公司竑穗興業與岳洋均經營停車場。公司以PSS品牌提供雲端停車管理、車牌辨識及路邊停車開單系統，另提供醫療自助批價繳費系統，已導入中國醫藥大學附設醫院體系。城市車旅與星舟快充合作，在停車場整合電動車充電與停車繳費。
 segments:
 - evidence_ids:
-  - e2
-  id: seg_parking
+  - e_revenue
+  id: parking_ops
   name: 停車場收費及管理服務
   period: '2025'
   revenue_share_pct: 93.04
 - evidence_ids:
-  - e2
-  id: seg_construction
+  - e_revenue
+  id: parking_build
   name: 停車場建置
   period: '2025'
   revenue_share_pct: 3.45
 - evidence_ids:
-  - e2
-  id: seg_equipment
+  - e_revenue
+  id: equipment_sales
   name: 設備銷售
   period: '2025'
   revenue_share_pct: 1.06
 - evidence_ids:
-  - e2
-  id: seg_other
+  - e_revenue
+  id: other
   name: 其他
   period: '2025'
   revenue_share_pct: 2.45
@@ -51,125 +51,840 @@ themes:
   stage: vehicle
   theme: theme.ev
   tier: downstream
+- also: []
+  stage: system
+  theme: theme.robotics
+  tier: downstream
 relations:
-  subsidiaries:
-  - as_of: '2026-04-30'
+  competitors:
+  - as_of: '2026-11-01'
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 直接及間接合計持有100%的子公司
+    detail: 臺灣連鎖停車場經營管理
     details:
-    - 直接及間接合計持有100%的子公司
-    edge: e515770aecd3c
+    - 臺灣連鎖停車場經營管理
+    edge: e3990024865f2
     evidence_level: primary
-    id: org.can-yi
+    id: org.times24-taiwan
+    name: 台灣太時二四股份有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-03-31'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 臺灣停車場經營管理
+    details:
+    - 臺灣停車場經營管理
+    edge: eba83ff861336
+    evidence_level: primary
+    id: org.youting-parking
+    name: 俥亭停車事業股份有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-03-31'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 臺灣停車場營運及管理
+    details:
+    - 臺灣停車場營運及管理
+    edge: ea3f3062a2eab
+    evidence_level: primary
+    id: tw.1513
+    name: 中興電
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  customers:
+  - as_of: '2026-05-21'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 智慧醫療批價繳費系統導入
+    details:
+    - 智慧醫療批價繳費系統導入
+    edge: ef7e1d460ec31
+    evidence_level: primary
+    id: org.cmuh
+    name: 中國醫藥大學附設醫院
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2025-12-17'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 新莊及高雄案場智慧停管系統
+    details:
+    - 新莊及高雄案場智慧停管系統
+    edge: e4b31898129c5
+    evidence_level: primary
+    id: org.costco-taiwan
+    name: 好市多股份有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  partners:
+  - as_of: '2025-08-22'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 共同開發3D智慧院區地圖導覽機
+    details:
+    - 共同開發3D智慧院區地圖導覽機
+    edge: ea9aa4ebfd48a
+    evidence_level: primary
+    id: org.ntuh
+    name: 國立臺灣大學醫學院附設醫院
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-11-11'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 城市車旅場站線上停車繳費與月租申請
+    details:
+    - 城市車旅場站線上停車繳費與月租申請
+    edge: e2a0c7182e49b
+    evidence_level: primary
+    id: org.parking-online
+    name: 睿太數位股份有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2024-09-25'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 城市車旅場站充電樁設置及收費整合
+    details:
+    - 城市車旅場站充電樁設置及收費整合
+    edge: e746e22ad3856
+    evidence_level: primary
+    id: org.star-charger
+    name: 星舟快充股份有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2021-09-27'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 城市車旅場站LINE Pay支付及回饋活動
+    details:
+    - 城市車旅場站LINE Pay支付及回饋活動
+    edge: e11b57d35748a
+    evidence_level: primary
+    id: tw.7722
+    name: LINEPAY
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  subsidiaries:
+  - as_of: '2025-12-31'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 直接及間接持有的停車場經營子公司
+    details:
+    - 直接及間接持有的停車場經營子公司
+    edge: eb657bbeca1e1
+    evidence_level: primary
+    id: org.canyi
     name: 璨驛股份有限公司
     ranking_basis: unranked
     share_basis: null
     share_pct: null
     weight: 1
-  - as_of: '2026-04-30'
+  - as_of: '2026-09-30'
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 全資子公司
+    detail: 日本停車場經營子公司
     details:
-    - 全資子公司
-    edge: e337f86ee9884
+    - 日本停車場經營子公司
+    edge: ed8918fad453e
     evidence_level: primary
-    id: org.hong-sui
+    id: org.city-parking-japan
+    name: CITY PARKING JAPAN株式会社
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-09-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 泰國停車系統與設備子公司
+    details:
+    - 泰國停車系統與設備子公司
+    edge: e065fc5ad8e4d
+    evidence_level: primary
+    id: org.city-parking-thailand
+    name: CITY PARKING (THAILAND) CO., LTD.
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2025-12-31'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 全資停車場經營子公司
+    details:
+    - 全資停車場經營子公司
+    edge: e4309b1115f60
+    evidence_level: primary
+    id: org.horng-suey
     name: 竑穗興業股份有限公司
     ranking_basis: unranked
     share_basis: null
     share_pct: null
     weight: 1
-  - as_of: '2026-04-30'
+  - as_of: '2025-12-31'
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 全資子公司
+    detail: 全資停車場經營子公司
     details:
-    - 全資子公司
-    edge: eb5a1c4a36a93
+    - 全資停車場經營子公司
+    edge: e49fb564ebaf7
     evidence_level: primary
-    id: org.yue-yang
+    id: org.yue-yang-parking
     name: 岳洋股份有限公司
     ranking_basis: unranked
     share_basis: null
     share_pct: null
     weight: 1
+  suppliers:
+  - as_of: '2023-06-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 工業電腦及相關配備
+    details:
+    - 工業電腦及相關配備
+    edge: e7ff130b881a0
+    evidence_level: primary
+    id: org.autech-technology
+    name: 亞郁科技股份有限公司
+    ranking_basis: disclosed
+    share_basis: purchases
+    share_pct: 1.97
+    weight: 1
+  - as_of: 2025-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 停車場租賃及受託經營
+    details:
+    - 停車場租賃及受託經營
+    edge: e31315274a3bb
+    evidence_level: primary
+    id: tw.2545
+    name: 皇翔
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-05-08'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 停車場經營場址出租
+    details:
+    - 停車場經營場址出租
+    edge: ea735e69c4c51
+    evidence_level: primary
+    id: tw.5846
+    name: 國泰人壽保險股份有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  transactions:
+  - amount: 新臺幣47,993仟元
+    as_of: '2026-06-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 策略投資睿鼎數位普通股
+    details:
+    - 策略投資睿鼎數位普通股
+    edge: e6e86f9b0f978
+    event_date: '2026-03-10'
+    events:
+    - amount: 新臺幣47,993仟元
+      detail: 策略投資睿鼎數位普通股
+      event_date: '2026-03-10'
+    evidence_level: primary
+    id: org.12cm-taiwan
+    name: 睿鼎數位股份有限公司
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: 新臺幣156,465,241元
+    as_of: '2026-06-12'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 竑穗興業取得中賓立體停車場使用權
+    details:
+    - 竑穗興業取得中賓立體停車場使用權
+    edge: e701cebc129ba
+    event_date: '2026-06-12'
+    events:
+    - amount: 新臺幣156,465,241元
+      detail: 竑穗興業取得中賓立體停車場使用權
+      event_date: '2026-06-12'
+    evidence_level: primary
+    id: org.cmuh
+    name: 中國醫藥大學附設醫院
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: 新臺幣129,919,272元
+    as_of: '2024-07-04'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 岳洋取得臺北大巨蛋停車場使用權及重估
+    details:
+    - 岳洋取得臺北大巨蛋停車場使用權及重估
+    edge: e5c3adf2c73ba
+    event_date: '2024-07-04'
+    events:
+    - amount: 新臺幣129,919,272元
+      detail: 岳洋取得臺北大巨蛋停車場使用權及重估
+      event_date: '2024-07-04'
+    evidence_level: primary
+    id: org.farglory-dome
+    name: 遠雄巨蛋事業股份有限公司
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: 新臺幣1,109,168,673元
+    as_of: '2025-03-31'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 岳洋取得南港LaLaport停車場使用權
+    details:
+    - 岳洋取得南港LaLaport停車場使用權
+    edge: e926da3fbaba8
+    event_date: '2025-02-19'
+    events:
+    - amount: 新臺幣1,109,168,673元
+      detail: 岳洋取得南港LaLaport停車場使用權
+      event_date: '2025-02-19'
+    evidence_level: primary
+    id: org.mitsui-fudosan-taiwan-nangang
+    name: 台灣三井不動產股份有限公司南港分公司
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: 新臺幣20,000仟元
+    as_of: 2026-08
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 取得秀泰全球影城普通股
+    details:
+    - 取得秀泰全球影城普通股
+    edge: e83195e58fe2b
+    event_date: null
+    events:
+    - amount: 新臺幣20,000仟元
+      detail: 取得秀泰全球影城普通股
+      event_date: null
+    evidence_level: primary
+    id: org.showtime-global-cinemas
+    name: 秀泰全球影城股份有限公司
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: 新臺幣155,307,863元
+    as_of: '2025-12-24'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 竑穗興業取得臺中十二場停車場使用權
+    details:
+    - 竑穗興業取得臺中十二場停車場使用權
+    edge: ef841efd87afb
+    event_date: '2025-12-24'
+    events:
+    - amount: 新臺幣155,307,863元
+      detail: 竑穗興業取得臺中十二場停車場使用權
+      event_date: '2025-12-24'
+    evidence_level: primary
+    id: org.taichung-parking-management-office
+    name: 臺中市停車管理處
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: 新臺幣222,862,410元
+    as_of: '2024-11-15'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 竑穗興業取得竹北路邊及路外停車場使用權
+    details:
+    - 竑穗興業取得竹北路邊及路外停車場使用權
+    edge: eb368ca8e9826
+    event_date: '2024-08-21'
+    events:
+    - amount: 新臺幣222,862,410元
+      detail: 竑穗興業取得竹北路邊及路外停車場使用權
+      event_date: '2024-08-21'
+    evidence_level: primary
+    id: org.zhubei-city-office
+    name: 新竹縣竹北市公所
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: 新臺幣1,887,801,843元
+    as_of: '2026-10-16'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 竑穗興業取得九座高鐵車站停車場使用權
+    details:
+    - 竑穗興業取得九座高鐵車站停車場使用權
+    edge: e756dc1d73ca3
+    event_date: '2026-10-16'
+    events:
+    - amount: 新臺幣1,887,801,843元
+      detail: 竑穗興業取得九座高鐵車站停車場使用權
+      event_date: '2026-10-16'
+    evidence_level: primary
+    id: tw.2633
+    name: 台灣高鐵
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: 新臺幣96,003,491元
+    as_of: '2024-03-15'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 阜爾運通取得土城辦公營業場所使用權
+    details:
+    - 阜爾運通取得土城辦公營業場所使用權
+    edge: e07782bcc4120
+    event_date: '2024-03-15'
+    events:
+    - amount: 新臺幣96,003,491元
+      detail: 阜爾運通取得土城辦公營業場所使用權
+      event_date: '2024-03-15'
+    evidence_level: primary
+    id: tw.5846
+    name: 國泰人壽保險股份有限公司
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+unresolved_mentions:
+- 臨停及月租停車車主
+- 未具名的停車場委託管理業主
+- 其他導入或汰換自助批價系統的大型醫療機構
+- 三重冠德心天匯停車場不動產交易的法定出賣人
+- 騰雲科技服務普通股處分案的買方
 website: www.pss-group.com
 tax_id: '12681939'
 incorporated: '2001-01-19'
 listed: '2024-05-03'
-as_of: '2026-10-18'
+as_of: '2026-11-27'
 confidence: ai_cross_checked
 has_research: true
 evidence:
-  tw.6914#e10:
-    locator: 正文第81頁，2026年4月30日轉投資事業持股表，本公司投資及綜合投資欄
-    published_date: '2026-05-08'
+  tw.6914#e_3d:
+    locator: 正文第二段
+    published_date: '2018-10-05'
     publisher: 阜爾運通股份有限公司
     quote_check: found
-    title: 阜爾運通股份有限公司114年度年報
-    url: https://www.pss-group.com/upload/20260616095725.pdf
-  tw.6914#e11:
-    locator: 正文第81頁，璨驛股份有限公司持股列及表下注解
-    published_date: '2026-05-08'
+    title: 路邊3D車牌辨識智慧化服務 享優惠 邀您來體驗
+    url: https://www.pss-group.com/news-detail.php?id=9
+  tw.6914#e_ai:
+    locator: 正文首段
+    published_date: '2021-09-17'
     publisher: 阜爾運通股份有限公司
     quote_check: found
-    title: 阜爾運通股份有限公司114年度年報
-    url: https://www.pss-group.com/upload/20260616095725.pdf
-  tw.6914#e2:
-    locator: 正文第87頁，主要產品及其營業比重；欄序為114年度金額、比重及113年度金額、比重
-    published_date: '2026-05-08'
-    publisher: 阜爾運通股份有限公司
+    title: 〖智慧新生活〗市區停車 智慧引導，省時又環保!
+    url: https://www.pss-group.com/news-detail.php?id=23
+  tw.6914#e_autech:
+    locator: 承銷商評估報告，主要供應商變化情形，亞郁科技
+    published_date: null
+    publisher: 阜爾運通股份有限公司及主辦承銷商
     quote_check: found
-    title: 阜爾運通股份有限公司114年度年報
-    url: https://www.pss-group.com/upload/20260616095725.pdf
-  tw.6914#e3:
-    locator: 正文第88頁，停車場管理事業
-    published_date: '2026-05-08'
-    publisher: 阜爾運通股份有限公司
-    quote_check: found
-    title: 阜爾運通股份有限公司114年度年報
-    url: https://www.pss-group.com/upload/20260616095725.pdf
-  tw.6914#e4:
-    locator: 雲端停車管理系統及3D車牌辨識系統項目
+    title: 阜爾運通上市公開說明書及承銷商評估報告
+    url: https://www.kgi.com.tw/zh-tw/-/media/files/kgis/3_2_6_ipo/competitive-bidding/6914-3.pdf
+  tw.6914#e_canyi:
+    locator: 第53頁，轉投資事業持股表註，持股架構與114年第4季合併財報一致
     published_date: null
     publisher: 阜爾運通股份有限公司
     quote_check: found
-    title: 系統整合
-    url: https://pss-group.com/integrate.php
-  tw.6914#e5:
-    locator: 正文第97頁，AI賦能車牌辨識技術；第94頁亦說明3D車牌辨識
-    published_date: '2026-05-08'
+    title: 阜爾運通111年度年報
+    url: https://www.pss-group.com/upload/20230807095513.pdf
+  tw.6914#e_cathay_supply:
+    locator: 承銷商評估報告，主要供應商變化情形，國泰人壽
+    published_date: null
+    publisher: 阜爾運通股份有限公司及主辦承銷商
+    quote_check: found
+    title: 阜爾運通上市公開說明書及承銷商評估報告
+    url: https://www.kgi.com.tw/zh-tw/-/media/files/kgis/3_2_6_ipo/competitive-bidding/6914-3.pdf
+  tw.6914#e_chem_parking:
+    locator: 公司業務簡介
+    published_date: null
+    publisher: 中興電工機械股份有限公司
+    quote_check: found
+    title: 關於中興電工
+    url: https://www.chem.com.tw/tc/about.aspx?PKey=69
+  tw.6914#e_competitors:
+    locator: 投影片10，與同業比較，停車場案場數圖表
+    published_date: '2026-05-21'
     publisher: 阜爾運通股份有限公司
     quote_check: found
-    title: 阜爾運通股份有限公司114年度年報
-    url: https://www.pss-group.com/upload/20260616095725.pdf
-  tw.6914#e6:
-    locator: AJ297產品項目
+    title: 阜爾運通2026年5月法人說明會簡報
+    url: https://www.pss-group.com/upload/20260521181734.pdf
+  tw.6914#e_costco_award:
+    locator: 投影片17，智慧停管系統
+    published_date: '2025-12-17'
+    publisher: 阜爾運通股份有限公司
+    quote_check: found
+    title: 阜爾運通2025年12月法人說明會簡報
+    url: https://www.pss-group.com/upload/20251217184723.pdf
+  tw.6914#e_costco_name:
+    locator: 商業會員申辦條件
+    published_date: null
+    publisher: 好市多股份有限公司
+    quote_check: unreachable
+    title: 好市多會員申請表及標準會員規章與條款
+    url: https://www.costco.com.tw/medias/sys_master/images/h31/h96/438553200721950.pdf
+  tw.6914#e_dome_amount:
+    locator: 重大訊息第3項，重估金額
+    published_date: '2024-07-04'
+    publisher: 阜爾運通股份有限公司
+    quote_check: found
+    title: 岳洋重新估算臺北大巨蛋園區停車場使用權資產補充公告
+    url: https://www.moneydj.com/KMDJ/news/newsviewer.aspx?a=d59f7c54-0358-4d31-a903-1f3e3b3f5dba
+  tw.6914#e_dome_lease:
+    locator: 重大訊息第8項，開始履約日期
+    published_date: '2024-04-10'
+    publisher: 阜爾運通股份有限公司
+    quote_check: found
+    title: 代岳洋公告取得遠雄巨蛋停車場使用權資產補充公告
+    url: https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=21fdeb69-c982-4350-8ddc-e9afdc225d10
+  tw.6914#e_ev_product:
+    locator: 第88頁，系統銷售事業商品服務
     published_date: null
     publisher: 阜爾運通股份有限公司
     quote_check: found
-    title: 產品資訊：智慧停車
-    url: https://pss-group.com/products.php
-  tw.6914#e7:
-    locator: 醫療自助繳費系統項目
+    title: 阜爾運通114年度年報
+    url: https://pss-group.com/upload/20260616095725.pdf
+  tw.6914#e_horng_suey:
+    locator: 附表六，竑穗興業持股列
+    published_date: '2026-03-31'
+    publisher: 阜爾運通股份有限公司
+    quote_check: unreachable
+    title: 阜爾運通114年第4季合併財務報告
+    url: https://financialfilings.com/filings/pss-6914/annual-report/2026/60570019/
+  tw.6914#e_hsr_amount:
+    locator: 重大訊息第5項，交易金額
+    published_date: '2026-10-16'
+    publisher: 阜爾運通股份有限公司
+    quote_check: unreachable
+    title: 代竑穗興業公告取得高鐵停車場使用權資產
+    url: https://financialfilings.com/filings/pss-6914/regulatory-filings/2026/73190121/
+  tw.6914#e_hsr_title:
+    locator: 重大訊息主旨及標的物
+    published_date: '2026-10-16'
+    publisher: 阜爾運通股份有限公司
+    quote_check: unreachable
+    title: 代竑穗興業公告取得高鐵停車場使用權資產
+    url: https://financialfilings.com/filings/pss-6914/regulatory-filings/2026/73190121/
+  tw.6914#e_japan_registry:
+    locator: 法人名稱及法人編號
+    published_date: null
+    publisher: 日本經濟產業省
+    quote_check: found
+    title: ＣＩＴＹ　ＰＡＲＫＩＮＧ　ＪＡＰＡＮ株式会社法人資料
+    url: https://info.gbiz.go.jp/hojin/ichiran?hojinBango=5011001179982
+  tw.6914#e_linepay_campaign:
+    locator: 活動店家
+    published_date: '2021-09-27'
+    publisher: 城市車旅
+    quote_check: found
+    title: 〖指定停車場繳費〗 使用LINE Pay付款，筆筆享LINE POINTS 3%回饋！
+    url: https://www.cityparking888.com/news_detail.php?id=96
+  tw.6914#e_linepay_terms:
+    locator: 一般服務條款首段
+    published_date: null
+    publisher: 連加網路商業股份有限公司
+    quote_check: found
+    title: LINE Pay一般服務條款
+    url: https://terms2.line.me/linepay_TW_TermsofUse?lang=zh-Hantt
+  tw.6914#e_medical_client:
+    locator: 投影片17，系統銷售營業方向
+    published_date: '2026-05-21'
+    publisher: 阜爾運通股份有限公司
+    quote_check: found
+    title: 阜爾運通2026年5月法人說明會簡報
+    url: https://www.pss-group.com/upload/20260521181734.pdf
+  tw.6914#e_mitsui_amount:
+    locator: 重大訊息第3項，使用權資產金額
+    published_date: '2025-03-31'
+    publisher: 阜爾運通股份有限公司
+    quote_check: found
+    title: 代岳洋公告取得台灣三井不動產停車場使用權資產補充公告
+    url: https://news.cnyes.com/news/id/5918030
+  tw.6914#e_mitsui_contract:
+    locator: 第120頁，重要契約，三井LaLaport停車場租賃契約
     published_date: null
     publisher: 阜爾運通股份有限公司
     quote_check: found
-    title: 系統整合
-    url: https://pss-group.com/integrate.php
-  tw.6914#e8:
-    locator: 正文第88頁，公司目前之商品項目F及其功能說明
-    published_date: '2026-05-08'
+    title: 阜爾運通114年度年報
+    url: https://pss-group.com/upload/20260616095725.pdf
+  tw.6914#e_mitsui_filing:
+    locator: 重大訊息主旨及交易相對人
+    published_date: '2025-03-31'
     publisher: 阜爾運通股份有限公司
     quote_check: found
-    title: 阜爾運通股份有限公司114年度年報
-    url: https://www.pss-group.com/upload/20260616095725.pdf
-  tw.6914#e9:
-    locator: 停車與充電整合支付服務說明
+    title: 代岳洋公告取得台灣三井不動產停車場使用權資產補充公告
+    url: https://news.cnyes.com/news/id/5918030
+  tw.6914#e_ntuh:
+    locator: 正文，共同開發與設置
+    published_date: '2025-08-22'
+    publisher: 阜爾運通股份有限公司
+    quote_check: found
+    title: 就醫不迷路 !!台大醫院「3D智慧院區地圖導覽機」啟用囉!!
+    url: https://www.pss-group.com/news-detail.php?id=70
+  tw.6914#e_overseas_board:
+    locator: 2026年8月11日，第8屆第7次董事會第10案
+    published_date: null
+    publisher: 阜爾運通股份有限公司
+    quote_check: found
+    title: 阜爾運通115年度董事會重要決議
+    url: https://www.pss-group.com/corporate2.php
+  tw.6914#e_overseas_q3:
+    locator: 第18頁，附註十二列入合併財務報表之子公司及第52頁附表六
+    published_date: '2026-11-13'
+    publisher: 阜爾運通股份有限公司
+    quote_check: found
+    title: 阜爾運通115年第3季合併財務報告
+    url: https://cdn.financialreports.eu/financialreports/media/filings/52658/2026/RNS/52658_rns_2026-11-13_baaffd7d-deaf-4fbf-89d1-2d6b9153b875.pdf
+  tw.6914#e_parking_leases:
+    locator: 第119頁，重要契約，公益大樓
+    published_date: null
+    publisher: 阜爾運通股份有限公司
+    quote_check: found
+    title: 阜爾運通114年度年報
+    url: https://pss-group.com/upload/20260616095725.pdf
+  tw.6914#e_parking_model:
+    locator: 投影片07，主要服務項目
+    published_date: '2026-05-21'
+    publisher: 阜爾運通股份有限公司
+    quote_check: found
+    title: 阜爾運通2026年5月法人說明會簡報
+    url: https://www.pss-group.com/upload/20260521181734.pdf
+  tw.6914#e_pss_brand:
+    locator: 第87頁，系統銷售事業
+    published_date: null
+    publisher: 阜爾運通股份有限公司
+    quote_check: found
+    title: 阜爾運通114年度年報
+    url: https://pss-group.com/upload/20260616095725.pdf
+  tw.6914#e_revenue:
+    locator: 第87頁，主要產品及其營業比重
+    published_date: null
+    publisher: 阜爾運通股份有限公司
+    quote_check: found
+    title: 阜爾運通114年度年報
+    url: https://pss-group.com/upload/20260616095725.pdf
+  tw.6914#e_robot_service:
+    locator: 投影片05，主要產品介紹
+    published_date: '2026-05-21'
+    publisher: 阜爾運通股份有限公司
+    quote_check: found
+    title: 阜爾運通2026年5月法人說明會簡報
+    url: https://www.pss-group.com/upload/20260521181734.pdf
+  tw.6914#e_robot_site:
+    locator: 場域營運管理
+    published_date: '2026-09-11'
+    publisher: 阜爾運通股份有限公司
+    quote_check: found
+    title: 臺中市北區中賓立體停車場BOT案 智慧啟航
+    url: https://www.pss-group.com/news-detail.php?id=88
+  tw.6914#e_ruidin_amount:
+    locator: 附註八，透過其他綜合損益按公允價值衡量之金融資產
+    published_date: '2026-08-12'
+    publisher: 阜爾運通股份有限公司
+    quote_check: unreachable
+    title: 阜爾運通115年第2季合併財務報告
+    url: https://financialfilings.com/filings/pss-6914/interim-quarterly-report/2026/55955330/
+  tw.6914#e_ruidin_board:
+    locator: 2026年3月10日，第8屆第5次董事會第7案
+    published_date: null
+    publisher: 阜爾運通股份有限公司
+    quote_check: found
+    title: 阜爾運通115年度董事會重要決議
+    url: https://www.pss-group.com/corporate2.php
+  tw.6914#e_ruitai_sites:
+    locator: 首段及場站服務表
+    published_date: null
+    publisher: PARKING ONLINE
+    quote_check: found
+    title: 城市車旅停車場怎麼用 LINE 繳費、租月租？
+    url: https://parkingonline.com.tw/city-parking/
+  tw.6914#e_ruitai_terms:
+    locator: 服務提供者
+    published_date: '2026-10-13'
+    publisher: 睿太數位股份有限公司
+    quote_check: found
+    title: PARKING ONLINE服務協議
+    url: https://parkingonline.com.tw/terms/
+  tw.6914#e_showtime:
+    locator: 附註八，透過其他綜合損益按公允價值衡量之金融資產
+    published_date: '2026-11-13'
+    publisher: 阜爾運通股份有限公司
+    quote_check: found
+    title: 阜爾運通115年第3季合併財務報告
+    url: https://cdn.financialreports.eu/financialreports/media/filings/52658/2026/RNS/52658_rns_2026-11-13_baaffd7d-deaf-4fbf-89d1-2d6b9153b875.pdf
+  tw.6914#e_star_agreement:
+    locator: 新聞稿首段
     published_date: '2024-09-25'
     publisher: 阜爾運通股份有限公司
     quote_check: found
-    title: 城市車旅首創「停車充電一站式智慧化支付服務」聯手星舟快充建置 突破百座充電站!
+    title: 城市車旅與星舟快充設置充電站合作公告
     url: https://www.pss-group.com/news-detail.php?id=61
+  tw.6914#e_star_name:
+    locator: 3.2.2 星舟快充
+    published_date: null
+    publisher: 泓德能源科技股份有限公司
+    quote_check: unreachable
+    title: 泓德能源2024年永續報告書
+    url: https://www.hdrenewables.com/storage/app/media/uploaded-files/2024%20%E6%B3%93%E5%BE%B7%E8%83%BD%E6%BA%90%E6%B0%B8%E7%BA%8C%E5%A0%B1%E5%91%8A%E6%9B%B8.pdf
+  tw.6914#e_star_system:
+    locator: 合作服務內容
+    published_date: '2024-09-25'
+    publisher: 阜爾運通股份有限公司
+    quote_check: found
+    title: 城市車旅與星舟快充設置充電站合作公告
+    url: https://www.pss-group.com/news-detail.php?id=61
+  tw.6914#e_systems:
+    locator: 投影片04，主要產品介紹
+    published_date: '2026-05-21'
+    publisher: 阜爾運通股份有限公司
+    quote_check: found
+    title: 阜爾運通2026年5月法人說明會簡報
+    url: https://www.pss-group.com/upload/20260521181734.pdf
+  tw.6914#e_taichung_amount:
+    locator: 重大訊息第5項，交易金額
+    published_date: '2025-12-24'
+    publisher: 阜爾運通股份有限公司
+    quote_check: found
+    title: 代竑穗興業公告取得臺中市十二場停車場使用權資產
+    url: https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=6a1f4d0a-fea3-4dd5-8cd0-179c37d6503d
+  tw.6914#e_taichung_title:
+    locator: 重大訊息主旨及標的物
+    published_date: '2025-12-24'
+    publisher: 阜爾運通股份有限公司
+    quote_check: found
+    title: 代竑穗興業公告取得臺中市十二場停車場使用權資產
+    url: https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=6a1f4d0a-fea3-4dd5-8cd0-179c37d6503d
+  tw.6914#e_thailand_registry:
+    locator: 公司英文名稱及登記資訊
+    published_date: null
+    publisher: Data for Thai
+    quote_check: found
+    title: CITY PARKING (THAILAND) CO., LTD.登記資料
+    url: https://www.dataforthai.com/company/0105569131646/
+  tw.6914#e_times_rename:
+    locator: 更名生效日與公司名稱
+    published_date: null
+    publisher: 台灣太時二四股份有限公司
+    quote_check: found
+    title: 公司更名通知
+    url: https://www.park24.com.tw/news-detail/rebranding2026/
+  tw.6914#e_tucheng_amount:
+    locator: 重大訊息第3項，交易金額
+    published_date: '2024-03-15'
+    publisher: 阜爾運通股份有限公司
+    quote_check: unreachable
+    title: 阜爾運通公告向國泰人壽取得土城使用權資產
+    url: https://www.1458.com.tw/newsD365116.html
+  tw.6914#e_tucheng_board:
+    locator: 2024年3月15日，第7屆第12次董事會第13案
+    published_date: null
+    publisher: 阜爾運通股份有限公司
+    quote_check: found
+    title: 阜爾運通113年度董事會重要決議
+    url: https://pss-group.com/corporate2.php
+  tw.6914#e_turncloud_disposal:
+    locator: 2024年8月7日，第7屆第14次董事會第5案
+    published_date: null
+    publisher: 阜爾運通股份有限公司
+    quote_check: found
+    title: 阜爾運通113年度董事會重要決議
+    url: https://pss-group.com/corporate2.php
+  tw.6914#e_xintianhui_board:
+    locator: 2025年8月11日，第8屆第2次董事會第4案
+    published_date: null
+    publisher: 阜爾運通股份有限公司
+    quote_check: found
+    title: 阜爾運通114年度董事會重要決議
+    url: https://www.pss-group.com/corporate2.php
+  tw.6914#e_xintianhui_purchase:
+    locator: 投影片18，停車場經營營業方向
+    published_date: '2025-12-17'
+    publisher: 阜爾運通股份有限公司
+    quote_check: found
+    title: 阜爾運通2025年12月法人說明會簡報
+    url: https://www.pss-group.com/upload/20251217184723.pdf
+  tw.6914#e_youting_name:
+    locator: 研發二路立體停車場經營者
+    published_date: null
+    publisher: 新竹市政府交通處
+    quote_check: unreachable
+    title: 新竹市114年9月民營停車場資料列表
+    url: https://dep-traffic.hccg.gov.tw/uploaddowndoc?file=downloadfile%2F202510090943260.pdf&filedisplay=%E6%B0%91%E7%87%9F%E5%81%9C%E8%BB%8A%E5%A0%B4%E7%99%BB%E8%A8%8911409.pdf&flag=doc
+  tw.6914#e_yue_yang:
+    locator: 附表六，岳洋持股列
+    published_date: '2026-03-31'
+    publisher: 阜爾運通股份有限公司
+    quote_check: unreachable
+    title: 阜爾運通114年第4季合併財務報告
+    url: https://financialfilings.com/filings/pss-6914/annual-report/2026/60570019/
+  tw.6914#e_zhongbin_amount:
+    locator: 重大訊息第5項，交易金額
+    published_date: '2026-06-12'
+    publisher: 阜爾運通股份有限公司
+    quote_check: found
+    title: 代竑穗興業公告取得中賓立體停車場使用權資產
+    url: https://www.moneydj.com/KMDJ/news/newsviewer.aspx?a=ef075e8b-007d-4aa7-9d99-325e95dcbbb5
+  tw.6914#e_zhongbin_title:
+    locator: 重大訊息主旨
+    published_date: '2026-06-12'
+    publisher: 阜爾運通股份有限公司
+    quote_check: found
+    title: 代竑穗興業公告取得中賓立體停車場使用權資產
+    url: https://www.moneydj.com/KMDJ/news/newsviewer.aspx?a=ef075e8b-007d-4aa7-9d99-325e95dcbbb5
+  tw.6914#e_zhubei_amount:
+    locator: 重大訊息第3項，使用權資產修正金額
+    published_date: '2024-11-15'
+    publisher: 阜爾運通股份有限公司
+    quote_check: found
+    title: 代竑穗興業公告取得竹北停車場使用權資產補充公告
+    url: https://news.cnyes.com/news/id/5780913
+  tw.6914#e_zhubei_title:
+    locator: 重大訊息主旨
+    published_date: '2024-11-15'
+    publisher: 阜爾運通股份有限公司
+    quote_check: found
+    title: 代竑穗興業公告取得竹北停車場使用權資產補充公告
+    url: https://news.cnyes.com/news/id/5780913

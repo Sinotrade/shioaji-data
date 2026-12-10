@@ -29,24 +29,28 @@ chain_stage:
   stage_name: 封裝測試
   tier: downstream
 primary_chain_position: downstream
-summary_short: 提供半導體測試、研磨切割與挑檢代工，並製造銷售自有設備。
-summary_long: 久元電子經營半導體後段代工及自製設備銷售。2025年合併營收中，測試代工約占51%、自有設備銷售約39%、切割挑檢約11%。代工服務涵蓋晶圓測試、晶片研磨切割與晶粒挑檢、IC成品測試及測試程式開發。自製設備包括IC測試機、分選機、分類機、固晶機、WLCSP晶粒分類包裝機及光學自動檢測機。其他業務包括LED與VCSEL檢測挑檢、RFID標籤代工，以及Mini LED固晶設備。集團另有美國、蘇州、深圳及揚州等營運子公司。
+summary_short: 以半導體測試代工為主，另有切割挑檢代工及自製設備銷售。
+summary_long: 久元電子以半導體後段代工為主要業務，提供晶圓測試、IC成品測試、系統級測試及測試程式開發，也承接晶片研磨、切割與晶粒挑檢。公司法說簡報顯示，2025年合併營收中，測試代工約占51%，自有設備銷售約占39%，切割挑檢約占11%。自製設備包括IC測試機、分選機、固晶機及自動光學檢測機。光電業務涵蓋LED晶粒與VCSEL元件的檢測及挑檢，並有Mini LED固晶機。久元亦投資美國子公司，由該公司銷售半導體測試設備並提供相關服務。
 segments:
 - evidence_ids:
-  - e2
+  - e02
+  - e06
+  - e07
   id: testing
   name: 測試代工
   period: '2025'
   revenue_share_pct: 51
 - evidence_ids:
-  - e2
+  - e03
+  - e08
   id: equipment
   name: 自有設備銷售
   period: '2025'
   revenue_share_pct: 39
 - evidence_ids:
-  - e2
-  id: dicing_sorting
+  - e04
+  - e06
+  id: cutting
   name: 切割挑檢代工
   period: '2025'
   revenue_share_pct: 11
@@ -56,202 +60,573 @@ themes:
   stage: packaging
   theme: theme.mini_led
   tier: midstream
+- also: []
+  stage: packaging
+  theme: theme.cpo
+  tier: midstream
+- also: []
+  stage: chip
+  theme: theme.vcsel
+  tier: midstream
 relations:
+  competitors:
+  - as_of: 2026-11
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: IC自動測試設備
+    details:
+    - IC自動測試設備
+    edge: e00f784794c7d
+    evidence_level: primary
+    id: jp.6857
+    name: Advantest
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2025-05-27'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 半導體測試代工
+    details:
+    - 半導體測試代工
+    edge: e9a2e9f7e7530
+    evidence_level: primary
+    id: tw.2449
+    name: 京元電子
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2026-11
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: IC自動測試設備
+    details:
+    - IC自動測試設備
+    edge: e318dd0d983d3
+    evidence_level: primary
+    id: us.TER
+    name: Teradyne
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  customers:
+  - as_of: '2011-03-31'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: LED加工代工的歷史客戶
+    details:
+    - LED加工代工的歷史客戶
+    edge: e5c29cefd65c4
+    evidence_level: primary
+    id: tw.2448
+    name: 晶元光電
+    ranking_basis: disclosed
+    share_basis: revenue
+    share_pct: 23.5
+    weight: 1
+  - as_of: 2026-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 半導體後段代工與測試
+    details:
+    - 半導體後段代工與測試
+    edge: ee086292f083d
+    evidence_level: primary
+    id: tw.4952
+    name: 凌通
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2025-12-31'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 刺固機及設備採購
+    details:
+    - 刺固機及設備採購
+    edge: e16540297de17
+    evidence_level: primary
+    id: tw.6168
+    name: 宏齊
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2025-12-31'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: IC委外測試
+    details:
+    - IC委外測試
+    edge: e67a80efb1eda
+    evidence_level: primary
+    id: tw.6202
+    name: 盛群
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
   subsidiaries:
-  - as_of: '2026-03-31'
+  - as_of: '2026-06-30'
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 直接持有100%的美國子公司
+    detail: 半導體測試設備及代工子公司
     details:
-    - 直接持有100%的美國子公司
-    edge: e1a8695961549
+    - 半導體測試設備及代工子公司
+    edge: e79d24fdac475
     evidence_level: primary
-    id: org.youngtek-electronics-corporation-usa-inc
-    name: YOUNGTEK ELECTRONICS CORPORATION USA, INC.
-    ranking_basis: unranked
-    share_basis: null
-    share_pct: null
-    weight: 1
-  - as_of: '2026-03-31'
-    confidence: ai_cross_checked
-    counterparty_shares: []
-    detail: 直接持有100%的投資控股子公司
-    details:
-    - 直接持有100%的投資控股子公司
-    edge: e4db63fe5a86c
-    evidence_level: primary
-    id: org.ytec-holding-samoa-co-ltd
-    name: YTEC Holding（Samoa）Co., Ltd.
-    ranking_basis: unranked
-    share_basis: null
-    share_pct: null
-    weight: 1
-  - as_of: '2026-03-31'
-    confidence: ai_cross_checked
-    counterparty_shares: []
-    detail: 集團間接全資持有的深圳子公司
-    details:
-    - 集團間接全資持有的深圳子公司
-    edge: ef908736c4589
-    evidence_level: primary
-    id: org.久元微電子-深圳-有限公司
-    name: 久元微電子（深圳）有限公司
-    ranking_basis: unranked
-    share_basis: null
-    share_pct: null
-    weight: 1
-  - as_of: '2026-03-31'
-    confidence: ai_cross_checked
-    counterparty_shares: []
-    detail: 直接持有100%的投資控股子公司
-    details:
-    - 直接持有100%的投資控股子公司
-    edge: e1e79dc217f6f
-    evidence_level: primary
-    id: org.威控有限公司-samoa
-    name: 威控有限公司（Samoa）
-    ranking_basis: unranked
-    share_basis: null
-    share_pct: null
-    weight: 1
-  - as_of: '2026-03-31'
-    confidence: ai_cross_checked
-    counterparty_shares: []
-    detail: 間接持有45%並具有控制力的子公司
-    details:
-    - 間接持有45%並具有控制力的子公司
-    edge: e721b99cccad6
-    evidence_level: primary
-    id: org.揚州久元電子有限公司
-    name: 揚州久元電子有限公司
-    ranking_basis: unranked
-    share_basis: null
-    share_pct: null
-    weight: 1
-  - as_of: '2026-03-31'
-    confidence: ai_cross_checked
-    counterparty_shares: []
-    detail: 持股50%並具有控制力的子公司
-    details:
-    - 持股50%並具有控制力的子公司
-    edge: e6d8f3887e1cf
-    evidence_level: primary
-    id: org.泰得物聯股份有限公司
-    name: 泰得物聯股份有限公司
-    ranking_basis: unranked
-    share_basis: null
-    share_pct: null
-    weight: 1
-  - as_of: '2026-03-31'
-    confidence: ai_cross_checked
-    counterparty_shares: []
-    detail: 透過YTEC Samoa持有100%的子公司
-    details:
-    - 透過YTEC Samoa持有100%的子公司
-    edge: efd5e4ea04e5c
-    evidence_level: primary
-    id: org.蘇州久元微電子有限公司
+    id: org.suzhou-youngtek-microelectronics
     name: 蘇州久元微電子有限公司
     ranking_basis: unranked
     share_basis: null
     share_pct: null
     weight: 1
+  - as_of: '2026-06-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: RFID標籤及設備子公司
+    details:
+    - RFID標籤及設備子公司
+    edge: e3955b379ab20
+    evidence_level: primary
+    id: org.yangzhou-youngtek-electronics
+    name: 揚州久元電子有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-06-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 美國半導體設備銷售及代工服務子公司
+    details:
+    - 美國半導體設備銷售及代工服務子公司
+    edge: e8e9d5962e5ff
+    evidence_level: primary
+    id: org.youngtek-electronics-usa
+    name: YOUNGTEK ELECTRONICS CORPORATION USA, INC.
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  suppliers:
+  - as_of: '2026-09-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 關係人營業收入
+    details:
+    - 關係人營業收入
+    - 辦公室及廠房租賃
+    edge: eb824e56f4f7d
+    evidence_level: primary
+    id: tw.6168
+    name: 宏齊
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 2
+  - as_of: '2024-12-31'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 商品銷售
+    details:
+    - 商品銷售
+    edge: ec01c7b32bed3
+    evidence_level: primary
+    id: tw.6654
+    name: 天正國際
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  transactions:
+  - amount: 美元31.6萬元
+    as_of: '2026-03-31'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 刺固機設備
+    details:
+    - 刺固機設備
+    - 處分廈門久元電子100%股權
+    edge: e2fc6e724a0e1
+    event_date: '2024-03-14'
+    events:
+    - amount: 美元31.6萬元
+      detail: 處分廈門久元電子100%股權
+      event_date: '2024-03-14'
+    - amount: null
+      detail: 刺固機設備
+      event_date: null
+    evidence_level: primary
+    id: tw.6168
+    name: 宏齊
+    ranking_basis: unranked
+    role: party
+    share_basis: null
+    share_pct: null
+    weight: 2
+  - amount: 約新台幣7.35億元（含稅）
+    as_of: '2025-11-12'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 竹北生醫園區廠辦統包工程
+    details:
+    - 竹北生醫園區廠辦統包工程
+    edge: e1dca2434005d
+    event_date: '2025-11-12'
+    events:
+    - amount: 約新台幣7.35億元（含稅）
+      detail: 竹北生醫園區廠辦統包工程
+      event_date: '2025-11-12'
+    evidence_level: primary
+    id: org.fu-tai-construction
+    name: 富泰營造股份有限公司
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: 人民幣4,000萬元
+    as_of: '2025-08-01'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 投資上海久析取得48.4%股權
+    details:
+    - 投資上海久析取得48.4%股權
+    edge: eea81ba3f24af
+    event_date: '2025-03-12'
+    events:
+    - amount: 人民幣4,000萬元
+      detail: 投資上海久析取得48.4%股權
+      event_date: '2025-03-12'
+    evidence_level: primary
+    id: org.shanghai-jiuxi-testing-technology
+    name: 上海久析檢測技術有限公司
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: 美元50萬元
+    as_of: '2024-12-31'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 投資美國營運子公司
+    details:
+    - 投資美國營運子公司
+    edge: e9674c6038612
+    event_date: '2024-04-18'
+    events:
+    - amount: 美元50萬元
+      detail: 投資美國營運子公司
+      event_date: '2024-04-18'
+    evidence_level: primary
+    id: org.youngtek-electronics-usa
+    name: YOUNGTEK ELECTRONICS CORPORATION USA, INC.
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: 新台幣39.8萬元
+    as_of: '2025-09-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 處分不動產、廠房及設備類資產
+    details:
+    - 處分不動產、廠房及設備類資產
+    edge: ea9923c6d912e
+    event_date: null
+    events:
+    - amount: 新台幣39.8萬元
+      detail: 處分不動產、廠房及設備類資產
+      event_date: null
+    evidence_level: primary
+    id: tw.6168
+    name: 宏齊
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+unresolved_mentions:
+- 113年度年報主要進貨廠商表中的A公司、B公司及C公司
+- 113年度年報所述採用久元設備的半導體封裝測試公司與IC設計公司
+- 2026年9月法說相關報導中參與CPO測試設備專案的客戶
 website: www.ytec.com.tw
 tax_id: '86244737'
 incorporated: '1991-07-22'
 listed: '2004-03-29'
-as_of: '2026-10-18'
+as_of: '2026-11-27'
 confidence: ai_cross_checked
 has_research: true
 evidence:
-  tw.6261#e10:
-    locator: 第20至21頁，附註十二／子公司表及註2
-    published_date: '2026-05-05'
-    publisher: 久元電子
-    quote_check: found
-    title: 2026年第一季合併財務報告
-    url: https://www.ytec.com.tw/investor/financial/download/JQB/%E7%AC%AC%E4%B8%80%E5%AD%A3%E5%90%88%E4%BD%B5%E8%B2%A1%E5%8B%99%E5%A0%B1%E5%91%8A.pdf
-  tw.6261#e11:
-    locator: 第20頁，附註十二／列入合併財務報告之子公司
-    published_date: '2026-05-05'
-    publisher: 久元電子
-    quote_check: found
-    title: 2026年第一季合併財務報告
-    url: https://www.ytec.com.tw/investor/financial/download/JQB/%E7%AC%AC%E4%B8%80%E5%AD%A3%E5%90%88%E4%BD%B5%E8%B2%A1%E5%8B%99%E5%A0%B1%E5%91%8A.pdf
-  tw.6261#e12:
-    locator: 第20頁，附註十二／YTEC Samoa所持子公司列
-    published_date: '2026-05-05'
-    publisher: 久元電子
-    quote_check: found
-    title: 2026年第一季合併財務報告
-    url: https://www.ytec.com.tw/investor/financial/download/JQB/%E7%AC%AC%E4%B8%80%E5%AD%A3%E5%90%88%E4%BD%B5%E8%B2%A1%E5%8B%99%E5%A0%B1%E5%91%8A.pdf
-  tw.6261#e13:
-    locator: 第20頁，附註十二／Clear Reach及威控Samoa所持子公司列
-    published_date: '2026-05-05'
-    publisher: 久元電子
-    quote_check: found
-    title: 2026年第一季合併財務報告
-    url: https://www.ytec.com.tw/investor/financial/download/JQB/%E7%AC%AC%E4%B8%80%E5%AD%A3%E5%90%88%E4%BD%B5%E8%B2%A1%E5%8B%99%E5%A0%B1%E5%91%8A.pdf
-  tw.6261#e14:
-    locator: 第20頁，附註十二／YTEC HK所持子公司列及註1
-    published_date: '2026-05-05'
-    publisher: 久元電子
-    quote_check: found
-    title: 2026年第一季合併財務報告
-    url: https://www.ytec.com.tw/investor/financial/download/JQB/%E7%AC%AC%E4%B8%80%E5%AD%A3%E5%90%88%E4%BD%B5%E8%B2%A1%E5%8B%99%E5%A0%B1%E5%91%8A.pdf
-  tw.6261#e2:
-    locator: 第15頁，近5年營收圖；2025年長條及占比標示
+  tw.6261#e02:
+    locator: 第15頁，近5年營收，2025年堆疊柱底層測試代工
     published_date: '2026-04-29'
-    publisher: 久元電子
-    quote_check: found
+    publisher: 久元電子股份有限公司
+    quote_check: not_found
     title: 2025第四季法人說明會
     url: https://www.ytec.com.tw/investor/conference/download/51n/2025%20Q4%E6%B3%95%E8%AA%AA%E6%9C%83.pdf
-  tw.6261#e3:
+  tw.6261#e03:
+    locator: 第15頁，近5年營收，2025年堆疊柱上層自有設備銷售
+    published_date: '2026-04-29'
+    publisher: 久元電子股份有限公司
+    quote_check: not_found
+    title: 2025第四季法人說明會
+    url: https://www.ytec.com.tw/investor/conference/download/51n/2025%20Q4%E6%B3%95%E8%AA%AA%E6%9C%83.pdf
+  tw.6261#e04:
+    locator: 第15頁，近5年營收，2025年堆疊柱中層切割挑檢
+    published_date: '2026-04-29'
+    publisher: 久元電子股份有限公司
+    quote_check: not_found
+    title: 2025第四季法人說明會
+    url: https://www.ytec.com.tw/investor/conference/download/51n/2025%20Q4%E6%B3%95%E8%AA%AA%E6%9C%83.pdf
+  tw.6261#e05:
+    locator: 第53頁，附註三六，部門收入，115年上半年欄金額單位為新台幣仟元
+    published_date: '2026-08-07'
+    publisher: 久元電子股份有限公司
+    quote_check: unreachable
+    title: 久元電子及子公司115年第二季合併財務報告
+    url: https://doc.twse.com.tw/pdf/202602_6261_AI1_20261107_231606.pdf
+  tw.6261#e06:
     locator: 全方位半導體後段代工服務
     published_date: null
-    publisher: 久元電子
+    publisher: 久元電子股份有限公司
     quote_check: found
     title: 半導體代工服務
     url: https://www.ytec.com.tw/service/semi
-  tw.6261#e4:
-    locator: 營業項目／自製設備銷售
+  tw.6261#e07:
+    locator: 第5頁，營業項目，半導體代工服務
+    published_date: '2026-04-29'
+    publisher: 久元電子股份有限公司
+    quote_check: found
+    title: 2025第四季法人說明會
+    url: https://www.ytec.com.tw/investor/conference/download/51n/2025%20Q4%E6%B3%95%E8%AA%AA%E6%9C%83.pdf
+  tw.6261#e08:
+    locator: 營業項目，自製設備銷售
     published_date: null
-    publisher: 久元電子
+    publisher: 久元電子股份有限公司
     quote_check: found
     title: 公司簡介
     url: https://www.ytec.com.tw/about/ytec
-  tw.6261#e5:
-    locator: 營業項目／代工服務
+  tw.6261#e09:
+    locator: LED代工服務
     published_date: null
-    publisher: 久元電子
+    publisher: 久元電子股份有限公司
+    quote_check: found
+    title: LED代工服務
+    url: https://www.ytec.com.tw/service/led
+  tw.6261#e10:
+    locator: 營業項目，代工服務
+    published_date: null
+    publisher: 久元電子股份有限公司
     quote_check: found
     title: 公司簡介
     url: https://www.ytec.com.tw/about/ytec
-  tw.6261#e6:
-    locator: 營業項目／代工服務
+  tw.6261#e11:
+    locator: Mini LED固晶機產品清單
     published_date: null
-    publisher: 久元電子
+    publisher: 久元電子股份有限公司
     quote_check: found
-    title: 公司簡介
-    url: https://www.ytec.com.tw/about/ytec
-  tw.6261#e7:
-    locator: 產品名稱與特點
+    title: Mini LED 固晶機
+    url: https://www.ytec.com.tw/product/mini-led
+  tw.6261#e12:
+    locator: 第61頁，產品發展趨勢，機器組裝等產品銷售
+    published_date: '2025-05-27'
+    publisher: 久元電子股份有限公司
+    quote_check: found
+    title: 久元電子113年度年報
+    url: https://www.ytec.com.tw/investor/shareholder/download/Pw0/%E8%82%A1%E6%9D%B1%E6%9C%83%E5%B9%B4%E5%A0%B1.pdf
+  tw.6261#e13:
+    locator: 內文，新應用段落
+    published_date: '2026-09-17'
+    publisher: 鉅亨網刊載優分析產業數據中心報導
+    quote_check: found
+    title: 久元法說與CPO測試設備研發
+    url: https://news.cnyes.com/news/id/6609157
+  tw.6261#e14:
+    locator: 第47頁，主要銷貨客戶表下方說明
+    published_date: '2011-08-03'
+    publisher: 久元電子股份有限公司
+    quote_check: found
+    title: 久元電子100年度第三次無擔保轉換公司債公開說明書稿本
+    url: https://www.ytec.com.tw/investor/prospectus/download/oa/%E4%B9%85%E5%85%83%E9%9B%BB%E5%AD%90%E7%99%BC%E8%A1%8C100%E5%B9%B4%E5%BA%A6%E5%9C%8B%E5%85%A7%E7%AC%AC%E4%B8%89%E6%AC%A1%E7%84%A1%E6%93%94%E4%BF%9D%E8%BD%89%E6%8F%9B%E5%85%AC%E5%8F%B8%E5%82%B5%E5%85%AC%E9%96%8B%E8%AA%AA%E6%98%8E%E6%9B%B8%E7%A8%BF%E6%9C%AC.pdf
+  tw.6261#e15:
+    locator: 第47頁，晶元光電列，100年度截至前一季止，銷貨金額173,491仟元右側比率欄
+    published_date: '2011-08-03'
+    publisher: 久元電子股份有限公司
+    quote_check: not_found
+    title: 久元電子100年度第三次無擔保轉換公司債公開說明書稿本
+    url: https://www.ytec.com.tw/investor/prospectus/download/oa/%E4%B9%85%E5%85%83%E9%9B%BB%E5%AD%90%E7%99%BC%E8%A1%8C100%E5%B9%B4%E5%BA%A6%E5%9C%8B%E5%85%A7%E7%AC%AC%E4%B8%89%E6%AC%A1%E7%84%A1%E6%93%94%E4%BF%9D%E8%BD%89%E6%8F%9B%E5%85%AC%E5%8F%B8%E5%82%B5%E5%85%AC%E9%96%8B%E8%AA%AA%E6%98%8E%E6%9B%B8%E7%A8%BF%E6%9C%AC.pdf
+  tw.6261#e16:
+    locator: 附註三二（八），第65頁
+    published_date: '2026-03-27'
+    publisher: 宏齊科技股份有限公司
+    quote_check: found
+    title: 宏齊科技及子公司114年度合併財務報告
+    url: https://www.harvatek.com.tw/pdf/654971/2025Q4.pdf
+  tw.6261#e17:
+    locator: 附註三二（九），取得之不動產、廠房及設備，久元電子列的114年度取得價款
+    published_date: '2026-03-27'
+    publisher: 宏齊科技股份有限公司
+    quote_check: not_found
+    title: 宏齊科技及子公司114年度合併財務報告
+    url: https://www.harvatek.com.tw/pdf/654971/2025Q4.pdf
+  tw.6261#e18:
+    locator: 附註三二（十一），出租協議
+    published_date: '2026-03-27'
+    publisher: 宏齊科技股份有限公司
+    quote_check: found
+    title: 宏齊科技及子公司114年度合併財務報告
+    url: https://www.harvatek.com.tw/pdf/654971/2025Q4.pdf
+  tw.6261#e19:
+    locator: 第62頁，競爭情形，測試代工服務
+    published_date: '2025-05-27'
+    publisher: 久元電子股份有限公司
+    quote_check: found
+    title: 久元電子113年度年報
+    url: https://www.ytec.com.tw/investor/shareholder/download/Pw0/%E8%82%A1%E6%9D%B1%E6%9C%83%E5%B9%B4%E5%A0%B1.pdf
+  tw.6261#e20:
+    locator: 服務選單
     published_date: null
-    publisher: 久元電子
+    publisher: 京元電子股份有限公司
     quote_check: found
-    title: PKB70 Mini LED固晶機
-    url: https://www.ytec.com.tw/product/mini-led/pkb70/detail
-  tw.6261#e8:
-    locator: 第19頁，附註十二／列入合併財務報告之子公司
+    title: 京元電子服務項目
+    url: https://www.kyec.com.tw/Service
+  tw.6261#e21:
+    locator: 第2頁，專用設備的具體型號與可比公司的差異
+    published_date: '2022-08-31'
+    publisher: 上海證券交易所
+    quote_check: found
+    title: 上海偉測科創板發行註冊回饋意見落實函財務事項說明
+    url: https://static.sse.com.cn/stock/disclosure/announcement/c/202208/001090_20220831_XYCM.pdf
+  tw.6261#e22:
+    locator: 第2頁，代表性設備型號表，久元測試機列
+    published_date: '2022-08-31'
+    publisher: 上海證券交易所
+    quote_check: found
+    title: 上海偉測科創板發行註冊回饋意見落實函財務事項說明
+    url: https://static.sse.com.cn/stock/disclosure/announcement/c/202208/001090_20220831_XYCM.pdf
+  tw.6261#e23:
+    locator: 晶圓測試，測試機機型表
+    published_date: null
+    publisher: 久元電子股份有限公司
+    quote_check: found
+    title: 半導體代工服務
+    url: https://www.ytec.com.tw/service/semi
+  tw.6261#e24:
+    locator: J750產品介紹
+    published_date: null
+    publisher: Teradyne, Inc.
+    quote_check: found
+    title: J750Ex-HD Family
+    url: https://www.teradyne.com/products/j750/
+  tw.6261#e25:
+    locator: 說明第3至5項，出售主體、標的與受讓人
+    published_date: '2024-03-14'
+    publisher: 久元電子股份有限公司
+    quote_check: found
+    title: 公告本公司處分重要子公司廈門久元電子有限公司股權專案
+    url: https://www.ytec.com.tw/investor/news/6735a56865a2f/detail
+  tw.6261#e26:
+    locator: 案由十一，說明第2項
+    published_date: null
+    publisher: 久元電子股份有限公司
+    quote_check: not_found
+    title: 久元電子第十一屆第15次董事會議事錄
+    url: https://www.ytec.com.tw/investor/directors/download/Kvk/%E7%AC%AC%E5%8D%81%E4%B8%80%E5%B1%86%E7%AC%AC15%E6%AC%A1%E8%91%A3%E4%BA%8B%E6%9C%83.pdf
+  tw.6261#e27:
+    locator: 附註三十，處分子公司
+    published_date: null
+    publisher: 久元電子股份有限公司
+    quote_check: found
+    title: 久元電子及子公司113年度合併財務報告
+    url: https://www.ytec.com.tw/investor/financial/download/QNd/%E5%B9%B4%E5%BA%A6%E5%90%88%E4%BD%B5%E8%B2%A1%E5%8B%99%E5%A0%B1%E5%91%8A.pdf
+  tw.6261#e28:
+    locator: 附註十三（一）註1，美國久元投資
+    published_date: null
+    publisher: 久元電子股份有限公司
+    quote_check: found
+    title: 久元電子及子公司113年度合併財務報告
+    url: https://www.ytec.com.tw/investor/financial/download/QNd/%E5%B9%B4%E5%BA%A6%E5%90%88%E4%BD%B5%E8%B2%A1%E5%8B%99%E5%A0%B1%E5%91%8A.pdf
+  tw.6261#e29:
+    locator: 第22頁，採用權益法之投資
     published_date: '2026-05-05'
-    publisher: 久元電子
+    publisher: 久元電子股份有限公司
     quote_check: found
-    title: 2026年第一季合併財務報告
+    title: 久元電子及子公司115年第一季合併財務報告
     url: https://www.ytec.com.tw/investor/financial/download/JQB/%E7%AC%AC%E4%B8%80%E5%AD%A3%E5%90%88%E4%BD%B5%E8%B2%A1%E5%8B%99%E5%A0%B1%E5%91%8A.pdf
-  tw.6261#e9:
-    locator: 第19頁，附註十二／列入合併財務報告之子公司
-    published_date: '2026-05-05'
-    publisher: 久元電子
+  tw.6261#e30:
+    locator: 第61至62頁，附表七，上海久析投資方式（1）、（5）及註三
+    published_date: '2026-08-07'
+    publisher: 久元電子股份有限公司
+    quote_check: unreachable
+    title: 久元電子及子公司115年第二季合併財務報告
+    url: https://doc.twse.com.tw/pdf/202602_6261_AI1_20261107_231606.pdf
+  tw.6261#e31:
+    locator: 第62頁，附表七，投資方式（5）
+    published_date: '2026-08-07'
+    publisher: 久元電子股份有限公司
+    quote_check: unreachable
+    title: 久元電子及子公司115年第二季合併財務報告
+    url: https://doc.twse.com.tw/pdf/202602_6261_AI1_20261107_231606.pdf
+  tw.6261#e32:
+    locator: 主旨及說明第5項，契約相對人
+    published_date: '2025-11-12'
+    publisher: 久元電子股份有限公司
     quote_check: found
-    title: 2026年第一季合併財務報告
-    url: https://www.ytec.com.tw/investor/financial/download/JQB/%E7%AC%AC%E4%B8%80%E5%AD%A3%E5%90%88%E4%BD%B5%E8%B2%A1%E5%8B%99%E5%A0%B1%E5%91%8A.pdf
+    title: 公告本公司董事會通過以租地委建方式於竹北生醫園區新建廠辦大樓
+    url: https://www.ytec.com.tw/investor/news/6939185fcdba8/detail
+  tw.6261#e33:
+    locator: 說明第6項，契約主要內容
+    published_date: '2025-11-12'
+    publisher: 久元電子股份有限公司
+    quote_check: found
+    title: 公告本公司董事會通過以租地委建方式於竹北生醫園區新建廠辦大樓
+    url: https://www.ytec.com.tw/investor/news/6939185fcdba8/detail
+  tw.6261#e34:
+    locator: 久元電子生醫園區廠辦大樓新建工程
+    published_date: null
+    publisher: 富泰營造股份有限公司
+    quote_check: found
+    title: 在建工程
+    url: https://www.ftnet.com.tw/progress.html
+  tw.6261#e35:
+    locator: 第20頁，附註十二（一），本公司直接投資的美國久元列，115年6月30日持股100.00%
+    published_date: '2026-08-07'
+    publisher: 久元電子股份有限公司
+    quote_check: unreachable
+    title: 久元電子及子公司115年第二季合併財務報告
+    url: https://doc.twse.com.tw/pdf/202602_6261_AI1_20261107_231606.pdf
+  tw.6261#e37:
+    locator: 第20頁，附註十二（一），YTEC Samoa投資蘇州久元微電子列
+    published_date: '2026-08-07'
+    publisher: 久元電子股份有限公司
+    quote_check: unreachable
+    title: 久元電子及子公司115年第二季合併財務報告
+    url: https://doc.twse.com.tw/pdf/202602_6261_AI1_20261107_231606.pdf
+  tw.6261#e38:
+    locator: 第6頁，營運據點，蘇州久元微電子
+    published_date: '2026-04-29'
+    publisher: 久元電子股份有限公司
+    quote_check: found
+    title: 2025第四季法人說明會
+    url: https://www.ytec.com.tw/investor/conference/download/51n/2025%20Q4%E6%B3%95%E8%AA%AA%E6%9C%83.pdf
+  tw.6261#e40:
+    locator: 第20至21頁，附註十二（一），揚州久元列及註1
+    published_date: '2026-08-07'
+    publisher: 久元電子股份有限公司
+    quote_check: unreachable
+    title: 久元電子及子公司115年第二季合併財務報告
+    url: https://doc.twse.com.tw/pdf/202602_6261_AI1_20261107_231606.pdf
+  tw.6261#e41:
+    locator: 附註十三（一）註2，揚州久元控制力
+    published_date: null
+    publisher: 久元電子股份有限公司
+    quote_check: found
+    title: 久元電子及子公司113年度合併財務報告
+    url: https://www.ytec.com.tw/investor/financial/download/QNd/%E5%B9%B4%E5%BA%A6%E5%90%88%E4%BD%B5%E8%B2%A1%E5%8B%99%E5%A0%B1%E5%91%8A.pdf

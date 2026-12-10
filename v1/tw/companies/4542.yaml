@@ -26,61 +26,127 @@ chain_stage:
   stage_name: 設備與廠務
   tier: upstream
 primary_chain_position: upstream
-summary_short: 製造PCB與載板乾燥設備，並提供半導體載具清洗及檢測設備。
-summary_long: 科嶠設計、研發及生產自動化乾燥設備，產品包括自動熱風輸送爐、無塵精密熱風烤箱、紫外線雙面UV機及FOUP載具清洗機。2024年輸送爐占營收43.19%，烤箱占14.01%，其他機台與其他收入分別占28.29%及14.51%。半導體產品另有FOUP風速與氣密測量機，官網明列適用CoWoS載具。集團主要子公司包括Aoptic International、Asia Neo Tech Industrial、深圳科嶠及科嶠精密機械（河源），後兩者為間接持有的營運子公司。
+summary_short: 以PCB乾燥與烘烤設備為主要收入，另供應半導體載具清洗設備。
+summary_long: 科嶠設計及製造PCB乾燥與烘烤設備，產品包括熱風輸送爐、立式烤箱及載板防焊塗佈機。2025年前三季營收中，PCB設備占71.2%，半導體設備占17.9%。半導體產品涵蓋12吋晶圓載具全自動清洗機及CoWoS用Panel FOUP清洗機，後者已交機給美國及臺灣的封裝廠。公司與家登合作開發載具清洗設備，2026年前三季合併財報列示來自家登的營收為新臺幣4,880.7萬元。同年，科嶠與Brooks Europe AG簽訂晶圓載具清洗設備技術授權協議，並公告以新臺幣3.1億元取得桃園龜山土地與廠房。
 segments:
 - evidence_ids:
-  - e2
-  id: seg_conveyor
-  name: 輸送爐
-  period: 2024年度
-  revenue_share_pct: 43.19
+  - e_mix
+  - e_pcb
+  - e_dry
+  id: pcb
+  name: PCB及載板自動化設備
+  period: 2025年前三季
+  revenue_share_pct: 71.2
 - evidence_ids:
-  - e3
-  id: seg_oven
-  name: 烤箱
-  period: 2024年度
-  revenue_share_pct: 14.01
+  - e_mix
+  - e_foup
+  id: semi
+  name: 半導體設備
+  period: 2025年前三季
+  revenue_share_pct: 17.9
 - evidence_ids:
-  - e4
-  id: seg_other_machines
-  name: 其他機台
-  period: 2024年度
-  revenue_share_pct: 28.29
+  - e_mix
+  id: solar_optical
+  name: 太陽能與光電設備
+  period: 2025年前三季
+  revenue_share_pct: null
 - evidence_ids:
-  - e5
-  id: seg_other
-  name: 其他
-  period: 2024年度
-  revenue_share_pct: 14.51
+  - e_mix
+  id: other_equipment
+  name: 其他專用設備
+  period: 2025年前三季
+  revenue_share_pct: null
 main_theme: theme.cowos
 themes:
 - also: []
   stage: equipment
   theme: theme.cowos
   tier: upstream
+- also: []
+  stage: materials
+  theme: theme.abf
+  tier: upstream
 relations:
-  subsidiaries:
-  - as_of: '2026-06-30'
+  customers:
+  - as_of: '2014-08-25'
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 透過深圳科嶠間接持有的營運子公司
+    detail: 歷史PCB設備客戶
     details:
-    - 透過深圳科嶠間接持有的營運子公司
-    edge: ed68c683fe946
-    evidence_level: primary
-    id: org.ant-precision-machinery-heyuan
-    name: 科嶠精密機械(河源)有限公司
+    - 歷史PCB設備客戶
+    edge: e5e8b11f026b2
+    evidence_level: media
+    id: tw.3037
+    name: 欣興
     ranking_basis: unranked
     share_basis: null
     share_pct: null
     weight: 1
+  - as_of: '2026-09-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: FOUP載具清洗設備
+    details:
+    - FOUP載具清洗設備
+    edge: e92d2ff3af4eb
+    evidence_level: primary
+    id: tw.3680
+    name: 家登
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  partners:
   - as_of: '2026-06-30'
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 直接持有的投資控股子公司
+    detail: 半導體設備與檢測技術在地化策略聯盟
     details:
-    - 直接持有的投資控股子公司
+    - 半導體設備與檢測技術在地化策略聯盟
+    - 半導體設備在地化策略聯盟
+    edge: e635867b7e921
+    evidence_level: primary
+    id: tw.6658
+    name: 聯策
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 2
+  - as_of: '2026-06-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 晶圓FOUP清洗設備製造技術授權
+    details:
+    - 晶圓FOUP清洗設備製造技術授權
+    edge: edea1b85ea983
+    evidence_level: primary
+    id: org.brooks-europe-ag
+    name: Brooks Europe AG
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2025-08
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: Panel FOUP清洗機開發
+    details:
+    - Panel FOUP清洗機開發
+    edge: e38a63cc3677a
+    evidence_level: primary
+    id: tw.3680
+    name: 家登
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  subsidiaries:
+  - as_of: '2026-09-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 模里西斯投資子公司
+    details:
+    - 模里西斯投資子公司
     edge: ef8b224b1e6d3
     evidence_level: primary
     id: org.aoptic-international
@@ -89,12 +155,12 @@ relations:
     share_basis: null
     share_pct: null
     weight: 1
-  - as_of: '2026-06-30'
+  - as_of: '2026-09-30'
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 透過Aoptic間接持有的投資控股子公司
+    detail: 模里西斯間接投資子公司
     details:
-    - 透過Aoptic間接持有的投資控股子公司
+    - 模里西斯間接投資子公司
     edge: ecfca8d0a90af
     evidence_level: primary
     id: org.asia-neo-tech-industrial-mauritius
@@ -103,137 +169,464 @@ relations:
     share_basis: null
     share_pct: null
     weight: 1
-  - as_of: '2026-06-30'
+  - as_of: '2026-09-30'
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 間接持有的PCB及光電設備營運子公司
+    detail: 河源PCB與光電乾製程設備子公司
     details:
-    - 間接持有的PCB及光電設備營運子公司
-    edge: e367a459dcb5f
+    - 河源PCB與光電乾製程設備子公司
+    edge: e4bf88d46a90f
     evidence_level: primary
-    id: org.shenzhen-ant-precision-machinery
+    id: org.keqiao-precision-machinery-heyuan
+    name: 科嶠精密機械(河源)有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2024-05-10'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 前子公司解散清算
+    details:
+    - 前子公司解散清算
+    edge: ed0df2f44d3d5
+    evidence_level: primary
+    id: org.quick-prosper
+    name: Quick Prosper Inc.
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-09-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 五金零件及乾燥設備製造與銷售
+    details:
+    - 五金零件及乾燥設備製造與銷售
+    edge: e908a045b30f8
+    evidence_level: primary
+    id: org.shenzhen-kejisi-precision-machinery
+    name: 深圳科吉思精密機械有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-09-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: PCB與光電乾製程設備及零件
+    details:
+    - PCB與光電乾製程設備及零件
+    edge: e708a9bd3e811
+    evidence_level: primary
+    id: org.shenzhen-keqiao-precision-machinery
     name: 深圳科嶠精密機械有限公司
     ranking_basis: unranked
     share_basis: null
     share_pct: null
     weight: 1
+  - as_of: '2026-09-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: PCB與光電乾製程設備銷售
+    details:
+    - PCB與光電乾製程設備銷售
+    edge: e8bfa1e055df8
+    evidence_level: primary
+    id: org.suzhou-yuanqiao-precision-machinery
+    name: 蘇州遠喬精密機械有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  suppliers:
+  - as_of: '2026-09-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 設備原物料
+    details:
+    - 設備原物料
+    edge: ebd5bb149cf89
+    evidence_level: primary
+    id: org.ming-fa-industrial
+    name: 明發實業有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-09-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 設備原物料
+    details:
+    - 設備原物料
+    edge: e34cb1e8032d8
+    evidence_level: primary
+    id: org.ming-tsong-industrial
+    name: 明聰實業有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  transactions:
+  - amount: 新臺幣3.1億元
+    as_of: '2026-11-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 桃園龜山土地、廠房及附屬設施
+    details:
+    - 桃園龜山土地、廠房及附屬設施
+    edge: e622ecdef6303
+    event_date: '2026-11-30'
+    events:
+    - amount: 新臺幣3.1億元
+      detail: 桃園龜山土地、廠房及附屬設施
+      event_date: '2026-11-30'
+    evidence_level: primary
+    id: org.chien-feng-trading
+    name: 千豐貿易有限公司
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: 人民幣12,600仟元
+    as_of: '2024-12-31'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 透過深圳科嶠追加出資
+    details:
+    - 透過深圳科嶠追加出資
+    edge: ebc69bd13aebe
+    event_date: null
+    events:
+    - amount: 人民幣12,600仟元
+      detail: 透過深圳科嶠追加出資
+      event_date: null
+    evidence_level: primary
+    id: org.jiangsu-xunlianke
+    name: 江蘇迅聯科高新技術有限公司
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: null
+    as_of: '2025-03-31'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 增持德鑫半導體控股
+    details:
+    - 增持德鑫半導體控股
+    edge: e503a2410c557
+    event_date: null
+    events:
+    - amount: null
+      detail: 增持德鑫半導體控股
+      event_date: null
+    evidence_level: primary
+    id: org.tss-semiconductor-holdings
+    name: 德鑫半導體控股股份有限公司
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: null
+    as_of: '2025-06-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 直接持股投資
+    details:
+    - 直接持股投資
+    edge: e88d99eaf496a
+    event_date: null
+    events:
+    - amount: null
+      detail: 直接持股投資
+      event_date: null
+    evidence_level: primary
+    id: org.tss株式会社
+    name: TSS株式会社
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: 新臺幣5,400,000元
+    as_of: '2026-07-31'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 認購私募普通股
+    details:
+    - 認購私募普通股
+    edge: ef3ad44bb2af0
+    event_date: '2026-07-31'
+    events:
+    - amount: 新臺幣5,400,000元
+      detail: 認購私募普通股
+      event_date: '2026-07-31'
+    evidence_level: primary
+    id: tw.6823
+    name: 濾能
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+unresolved_mentions:
+- 已接收CoWoS用Panel FOUP清洗機的美國及臺灣封裝廠
+- 公司年報所稱已將科嶠載具清洗設備投入產線的一線晶圓代工廠
 website: http://www.asianeotech.com
 tax_id: '70730016'
 incorporated: '2000-03-27'
 listed: '2014-08-25'
-as_of: '2026-10-18'
+as_of: '2026-12-03'
 confidence: ai_cross_checked
 has_research: true
 evidence:
-  tw.4542#e1:
-    locator: 關於科嶠
+  tw.4542#e_abf:
+    locator: 第11頁，研發成果及半導體產業布局，ABF及IC載板設備
+    published_date: '2022-05-31'
+    publisher: 科嶠工業股份有限公司
+    quote_check: found
+    title: 科嶠工業2022年法人說明會簡報
+    url: https://www.asianeotech.com/files/%E7%A7%91%E5%B6%A0%E6%B3%95%E8%AA%AA%E6%9C%83%E7%B0%A1%E5%A0%B1_2022-0531__%E4%B8%AD%E6%96%87%E7%89%88.pdf#page=11
+  tw.4542#e_abf_market:
+    locator: 營運與商業關係，客戶群
     published_date: null
     publisher: 科嶠工業股份有限公司
     quote_check: found
-    title: 公司簡介
-    url: https://www.asianeotech.com/zh-tw/a1/公司簡介.html
-  tw.4542#e10:
-    locator: 產品名稱及用途
+    title: 科嶠工業2024永續報告書
+    url: https://www.asianeotech.com/files/%E7%A7%91%E5%B6%A0%E5%B7%A5%E6%A5%AD2024%E6%B0%B8%E7%BA%8C%E5%A0%B1%E5%91%8A%E6%9B%B8.pdf#page=42
+  tw.4542#e_brooks_company:
+    locator: 新聞稿第二段，授權範圍
+    published_date: '2026-06-30'
+    publisher: 科嶠工業股份有限公司
+    quote_check: found
+    title: 科嶠工業與國際半導體設備大廠Brooks Automation簽訂全球獨家技術授權協議 攜手布局全球市場
+    url: https://www.asianeotech.com/zh-tw/news-27728/%E7%A7%91%E5%B6%A0%E5%B7%A5%E6%A5%AD%E8%88%87%E5%9C%8B%E9%9A%9B%E5%8D%8A%E5%B0%8E%E9%AB%94%E8%A8%AD%E5%82%99%E5%A4%A7%E5%BB%A0Brooks-Automation%E7%B0%BD%E8%A8%82%E5%85%A8%E7%90%83%E7%8D%A8%E5%AE%B6%E6%8A%80%E8%A1%93%E6%8E%88%E6%AC%8A%E5%8D%94%E8%AD%B0-%E6%94%9C%E6%89%8B%E5%B8%83%E5%B1%80%E5%85%A8%E7%90%83%E5%B8%82%E5%A0%B4.html
+  tw.4542#e_brooks_counterparty:
+    locator: 重大訊息第2及第4項，契約相對人與期間
+    published_date: '2026-06-29'
+    publisher: 科嶠工業股份有限公司，鉅亨網轉載
+    quote_check: found
+    title: 本公司與 Brooks Automation簽訂技術授權協議
+    url: https://news.cnyes.com/news/id/6516422
+  tw.4542#e_brooks_fee:
+    locator: 重大訊息第5項，授權金與權利金
+    published_date: '2026-06-29'
+    publisher: 科嶠工業股份有限公司，華南銀行財經資訊轉載
+    quote_check: found
+    title: 本公司與 Brooks Automation簽訂技術授權協議
+    url: https://fund.hncb.com.tw/z/zh/zhf/zhfz/zhfz_0B3B5321-9C82-4047-993B-9EF439A453DB.djhtm
+  tw.4542#e_brooks_rights:
+    locator: 重大訊息第5項，授權範圍與權利保留
+    published_date: '2026-06-29'
+    publisher: 科嶠工業股份有限公司，華南銀行財經資訊轉載
+    quote_check: found
+    title: 本公司與 Brooks Automation簽訂技術授權協議
+    url: https://fund.hncb.com.tw/z/zh/zhf/zhfz/zhfz_0B3B5321-9C82-4047-993B-9EF439A453DB.djhtm
+  tw.4542#e_cowos:
+    locator: 簡報第18頁，NFC-R510I
+    published_date: '2025-12-10'
+    publisher: 科嶠工業股份有限公司
+    quote_check: found
+    title: 科嶠工業法人說明會（2025-Q3）
+    url: https://www.asianeotech.com/files/%E7%A7%91%E5%B6%A0%E6%B3%95%E8%AA%AA%E6%9C%83%E7%B0%A1%E5%A0%B1_114-1209%E5%AE%9A%E7%A8%BF%E7%89%88%E6%9C%AC%281%29.pdf#page=19
+  tw.4542#e_delivery:
+    locator: 簡報第18頁，NFC-R510I交機情形
+    published_date: '2025-12-10'
+    publisher: 科嶠工業股份有限公司
+    quote_check: found
+    title: 科嶠工業法人說明會（2025-Q3）
+    url: https://www.asianeotech.com/files/%E7%A7%91%E5%B6%A0%E6%B3%95%E8%AA%AA%E6%9C%83%E7%B0%A1%E5%A0%B1_114-1209%E5%AE%9A%E7%A8%BF%E7%89%88%E6%9C%AC%281%29.pdf#page=19
+  tw.4542#e_derxin_after:
+    locator: 附表三，德鑫半導體控股股份有限公司列
+    published_date: '2025-05-13'
+    publisher: 科嶠工業股份有限公司
+    quote_check: found
+    title: 科嶠工業114年第一季合併財務報告
+    url: https://www.asianeotech.com/files/2025%E5%B9%B4%E7%AC%AC%E4%B8%80%E5%AD%A3%E5%90%88%E4%BD%B5%E8%B2%A1%E5%8B%99%E5%A0%B1%E5%91%8A.pdf#page=61
+  tw.4542#e_derxin_before:
+    locator: 附表三，德鑫半導體控股股份有限公司列
+    published_date: '2025-03-07'
+    publisher: 科嶠工業股份有限公司
+    quote_check: found
+    title: 科嶠工業113年度合併財務報告
+    url: https://www.asianeotech.com/files/2024%E5%B9%B4%E7%AC%AC%E5%9B%9B%E5%AD%A3%E5%90%88%E4%BD%B5%E8%B2%A1%E5%8B%99%E5%A0%B1%E5%91%8A.pdf#page=70
+  tw.4542#e_dry:
+    locator: 致股東報告書，載板防焊製程新產品
+    published_date: '2025-04-11'
+    publisher: 科嶠工業股份有限公司
+    quote_check: found
+    title: 科嶠工業113年度年報
+    url: https://www.asianeotech.com/files/2025%E5%B9%B4%E5%A0%B1.pdf#page=6
+  tw.4542#e_foup:
+    locator: 簡報第17頁，NFC-R300SH-A
+    published_date: '2025-12-10'
+    publisher: 科嶠工業股份有限公司
+    quote_check: found
+    title: 科嶠工業法人說明會（2025-Q3）
+    url: https://www.asianeotech.com/files/%E7%A7%91%E5%B6%A0%E6%B3%95%E8%AA%AA%E6%9C%83%E7%B0%A1%E5%A0%B1_114-1209%E5%AE%9A%E7%A8%BF%E7%89%88%E6%9C%AC%281%29.pdf#page=18
+  tw.4542#e_gudeng_partner:
+    locator: 營運與商業關係，創新研發
     published_date: null
     publisher: 科嶠工業股份有限公司
     quote_check: found
-    title: 紫外線雙面UV機
-    url: https://www.asianeotech.com/zh-tw/product-106235/紫外線雙面UV機.html
-  tw.4542#e11:
-    locator: 特點概述
+    title: 科嶠工業2024永續報告書
+    url: https://www.asianeotech.com/files/%E7%A7%91%E5%B6%A0%E5%B7%A5%E6%A5%AD2024%E6%B0%B8%E7%BA%8C%E5%A0%B1%E5%91%8A%E6%9B%B8.pdf#page=43
+  tw.4542#e_gudeng_sales:
+    locator: 第50至51頁，附註七（二）1，家登營業收入
+    published_date: '2026-11-06'
+    publisher: 科嶠工業股份有限公司
+    quote_check: found
+    title: 科嶠工業115年第三季合併財務報告
+    url: https://www.asianeotech.com/files/2026%E5%B9%B4%E7%AC%AC%E4%B8%89%E5%AD%A3%E5%90%88%E4%BD%B5%E8%B2%A1%E5%8B%99%E5%A0%B1%E5%91%8A.pdf#page=51
+  tw.4542#e_gudeng_supply:
+    locator: 第三段，家登供應關係
+    published_date: '2026-07-03'
+    publisher: 自由時報
+    quote_check: found
+    title: 焦點股》科嶠：攜手Brooks 股價強漲
+    url: https://ec.ltn.com.tw/article/breakingnews/5492370
+  tw.4542#e_heyuan_sub:
+    locator: 附表六註3，投資路徑與持股
+    published_date: '2026-11-06'
+    publisher: 科嶠工業股份有限公司
+    quote_check: found
+    title: 科嶠工業115年第三季合併財務報告
+    url: https://www.asianeotech.com/files/2026%E5%B9%B4%E7%AC%AC%E4%B8%89%E5%AD%A3%E5%90%88%E4%BD%B5%E8%B2%A1%E5%8B%99%E5%A0%B1%E5%91%8A.pdf#page=72
+  tw.4542#e_holding_subs:
+    locator: 附表五，Aoptic International及Asia Neo Tech Industrial兩列，所在地及期末持股
+    published_date: '2026-11-06'
+    publisher: 科嶠工業股份有限公司
+    quote_check: found
+    title: 科嶠工業115年第三季合併財務報告
+    url: https://www.asianeotech.com/files/2026%E5%B9%B4%E7%AC%AC%E4%B8%89%E5%AD%A3%E5%90%88%E4%BD%B5%E8%B2%A1%E5%8B%99%E5%A0%B1%E5%91%8A.pdf#page=71
+  tw.4542#e_jiangsu_cash:
+    locator: 第54頁，附註七（二）4，財產交易
+    published_date: '2025-03-07'
+    publisher: 科嶠工業股份有限公司
+    quote_check: found
+    title: 科嶠工業113年度合併財務報告
+    url: https://www.asianeotech.com/files/2024%E5%B9%B4%E7%AC%AC%E5%9B%9B%E5%AD%A3%E5%90%88%E4%BD%B5%E8%B2%A1%E5%8B%99%E5%A0%B1%E5%91%8A.pdf#page=54
+  tw.4542#e_jiangsu_holding:
+    locator: 附表六註4，投資路徑與持股
+    published_date: '2026-11-06'
+    publisher: 科嶠工業股份有限公司
+    quote_check: found
+    title: 科嶠工業115年第三季合併財務報告
+    url: https://www.asianeotech.com/files/2026%E5%B9%B4%E7%AC%AC%E4%B8%89%E5%AD%A3%E5%90%88%E4%BD%B5%E8%B2%A1%E5%8B%99%E5%A0%B1%E5%91%8A.pdf#page=72
+  tw.4542#e_kechisi_sub:
+    locator: 第14頁，附註四（三），深圳科吉思子公司列
+    published_date: '2026-11-06'
+    publisher: 科嶠工業股份有限公司
+    quote_check: found
+    title: 科嶠工業115年第三季合併財務報告
+    url: https://www.asianeotech.com/files/2026%E5%B9%B4%E7%AC%AC%E4%B8%89%E5%AD%A3%E5%90%88%E4%BD%B5%E8%B2%A1%E5%8B%99%E5%A0%B1%E5%91%8A.pdf#page=14
+  tw.4542#e_linkwise:
+    locator: 簽約儀式圖說及聯策設備應用段
+    published_date: '2026-06-30'
+    publisher: 聯策科技股份有限公司
+    quote_check: found
+    title: Brooks、科嶠、聯策 共組半導體策略聯盟
+    url: https://www.synpower.com.tw/tw/News_detail/1027/Brooks%E3%80%81%E7%A7%91%E5%B6%A0%E3%80%81%E8%81%AF%E7%AD%96-%E5%85%B1%E7%B5%84%E5%8D%8A%E5%B0%8E%E9%AB%94%E7%AD%96%E7%95%A5%E8%81%AF%E7%9B%9F
+  tw.4542#e_material_purchase:
+    locator: 第50至51頁，附註七（二）關係人全名與進貨交易表，1至9月明聰實業、明發實業列
+    published_date: '2026-11-06'
+    publisher: 科嶠工業股份有限公司
+    quote_check: found
+    title: 科嶠工業115年第三季合併財務報告
+    url: https://www.asianeotech.com/files/2026%E5%B9%B4%E7%AC%AC%E4%B8%89%E5%AD%A3%E5%90%88%E4%BD%B5%E8%B2%A1%E5%8B%99%E5%A0%B1%E5%91%8A.pdf#page=51
+  tw.4542#e_mix:
+    locator: 產品營收結構段
+    published_date: '2025-12-12'
+    publisher: 時報資訊
+    quote_check: found
+    title: 半導體清洗 科嶠新成長引擎
+    url: https://www.nstock.tw/news/article_c?id=20251212-035203520000
+  tw.4542#e_pcb:
+    locator: PCB產業產品列表
     published_date: null
     publisher: 科嶠工業股份有限公司
     quote_check: found
-    title: NFA-LW & NFA-LW310 風速+氣密測量機
-    url: https://www.asianeotech.com/zh-tw/product-285322/NFA-LW-NFA-LW310-風速-plus-氣密測量機.html
-  tw.4542#e12:
-    locator: 用途；尺寸符號依來源原文保留
-    published_date: null
+    title: PCB產業
+    url: https://www.asianeotech.com/zh-tw/product-c23248/PCB%E7%94%A2%E6%A5%AD.html
+  tw.4542#e_property_media:
+    locator: 首段，李珣瑛報導
+    published_date: '2026-12-01'
+    publisher: 經濟日報
+    quote_check: found
+    title: 科嶠買桃園土地廠房
+    url: https://money.udn.com/money/amp/story/11074/9911559
+  tw.4542#e_property_notice:
+    locator: 重大訊息第1、2、5、6項
+    published_date: '2026-11-30'
+    publisher: 科嶠工業股份有限公司，StockGo轉載
+    quote_check: found
+    title: 公告本公司取得土地與廠房
+    url: https://stockgo.tw/stock/4542/news/437678/
+  tw.4542#e_puritas:
+    locator: 更正公告第1、2、3、13及16項
+    published_date: '2026-08-04'
+    publisher: 科嶠工業股份有限公司，鉅亨網轉載
+    quote_check: found
+    title: 公告本公司取得濾能股份有限公司私募普通股（更正誤植事實發生日）
+    url: https://news.cnyes.com/news/id/6558759
+  tw.4542#e_puritas_media:
+    locator: 第二段，認購數量、金額及目的
+    published_date: '2026-08-04'
+    publisher: 時報資訊
+    quote_check: found
+    title: 科嶠取得濾能私募股 斥資540萬元布局策略投資
+    url: https://www.nstock.tw/news/article_c?id=20260804-104710470000
+  tw.4542#e_quick:
+    locator: 附表五註1，Quick Prosper Inc.解散清算
+    published_date: '2025-03-07'
     publisher: 科嶠工業股份有限公司
     quote_check: found
-    title: NFA-LW & NFA-LW310 風速+氣密測量機
-    url: https://www.asianeotech.com/zh-tw/product-285322/NFA-LW-NFA-LW310-風速-plus-氣密測量機.html
-  tw.4542#e13:
-    locator: 印刷頁14，列入合併財務報告之子公司表；科嶠直接持有Aoptic 100%
-    published_date: '2026-08-11'
+    title: 科嶠工業113年度合併財務報告
+    url: https://www.asianeotech.com/files/2024%E5%B9%B4%E7%AC%AC%E5%9B%9B%E5%AD%A3%E5%90%88%E4%BD%B5%E8%B2%A1%E5%8B%99%E5%A0%B1%E5%91%8A.pdf#page=72
+  tw.4542#e_shenzhen_sub:
+    locator: 第14頁，附註四（三），深圳科嶠及河源科嶠子公司列
+    published_date: '2026-11-06'
     publisher: 科嶠工業股份有限公司
     quote_check: found
-    title: 科嶠工業股份有限公司及子公司115年第二季合併財務報告
-    url: https://www.asianeotech.com/files/2026年第二季合併財務報告.pdf
-  tw.4542#e14:
-    locator: 印刷頁14，子公司表；Aoptic持有Asia Neo Tech Industrial 100%
-    published_date: '2026-08-11'
+    title: 科嶠工業115年第三季合併財務報告
+    url: https://www.asianeotech.com/files/2026%E5%B9%B4%E7%AC%AC%E4%B8%89%E5%AD%A3%E5%90%88%E4%BD%B5%E8%B2%A1%E5%8B%99%E5%A0%B1%E5%91%8A.pdf#page=14
+  tw.4542#e_shipments:
+    locator: 總經理法說會出貨說明段
+    published_date: '2023-09-28'
+    publisher: 自由時報
+    quote_check: found
+    title: 焦點股》科嶠：ABF載具清洗機 進入大量交貨期
+    url: https://ec.ltn.com.tw/amp/article/breakingnews/4442019
+  tw.4542#e_suzhou_sub:
+    locator: 第14頁，附註四（三），蘇州遠喬子公司列
+    published_date: '2026-11-06'
     publisher: 科嶠工業股份有限公司
     quote_check: found
-    title: 科嶠工業股份有限公司及子公司115年第二季合併財務報告
-    url: https://www.asianeotech.com/files/2026年第二季合併財務報告.pdf
-  tw.4542#e15:
-    locator: 印刷頁14，子公司表；Asia Neo Tech Industrial持有深圳科嶠100%，並列業務性質
-    published_date: '2026-08-11'
+    title: 科嶠工業115年第三季合併財務報告
+    url: https://www.asianeotech.com/files/2026%E5%B9%B4%E7%AC%AC%E4%B8%89%E5%AD%A3%E5%90%88%E4%BD%B5%E8%B2%A1%E5%8B%99%E5%A0%B1%E5%91%8A.pdf#page=14
+  tw.4542#e_tss:
+    locator: 附表三，TSS株式会社列
+    published_date: '2025-08-11'
     publisher: 科嶠工業股份有限公司
     quote_check: found
-    title: 科嶠工業股份有限公司及子公司115年第二季合併財務報告
-    url: https://www.asianeotech.com/files/2026年第二季合併財務報告.pdf
-  tw.4542#e16:
-    locator: 印刷頁14，子公司表；深圳科嶠持有河源科嶠100%，並列業務性質
-    published_date: '2026-08-11'
+    title: 科嶠工業114年第二季合併財務報告
+    url: https://www.asianeotech.com/files/2025%E5%B9%B4%E7%AC%AC%E4%BA%8C%E5%AD%A3%E5%90%88%E4%BD%B5%E8%B2%A1%E5%8B%99%E5%A0%B1%E5%91%8A.pdf#page=67
+  tw.4542#e_tsstech_current:
+    locator: 附表三，TSS株式会社列
+    published_date: '2026-11-06'
     publisher: 科嶠工業股份有限公司
     quote_check: found
-    title: 科嶠工業股份有限公司及子公司115年第二季合併財務報告
-    url: https://www.asianeotech.com/files/2026年第二季合併財務報告.pdf
-  tw.4542#e2:
-    locator: 印刷頁55，營業比重，112及113年度比較表
-    published_date: null
-    publisher: 科嶠工業股份有限公司
+    title: 科嶠工業115年第三季合併財務報告
+    url: https://www.asianeotech.com/files/2026%E5%B9%B4%E7%AC%AC%E4%B8%89%E5%AD%A3%E5%90%88%E4%BD%B5%E8%B2%A1%E5%8B%99%E5%A0%B1%E5%91%8A.pdf#page=69
+  tw.4542#e_unimicron:
+    locator: PCB客戶段，萬惠雯報導
+    published_date: '2014-08-25'
+    publisher: MoneyDJ理財網
     quote_check: found
-    title: 科嶠工業股份有限公司113年度年報
-    url: https://www.asianeotech.com/files/2025年報.pdf
-  tw.4542#e3:
-    locator: 印刷頁55，營業比重，112及113年度比較表
-    published_date: null
-    publisher: 科嶠工業股份有限公司
-    quote_check: found
-    title: 科嶠工業股份有限公司113年度年報
-    url: https://www.asianeotech.com/files/2025年報.pdf
-  tw.4542#e4:
-    locator: 印刷頁55，營業比重，112及113年度比較表
-    published_date: null
-    publisher: 科嶠工業股份有限公司
-    quote_check: found
-    title: 科嶠工業股份有限公司113年度年報
-    url: https://www.asianeotech.com/files/2025年報.pdf
-  tw.4542#e5:
-    locator: 印刷頁55，營業比重，112及113年度比較表
-    published_date: null
-    publisher: 科嶠工業股份有限公司
-    quote_check: found
-    title: 科嶠工業股份有限公司113年度年報
-    url: https://www.asianeotech.com/files/2025年報.pdf
-  tw.4542#e6:
-    locator: 載板專區，產品名稱及用途
-    published_date: null
-    publisher: 科嶠工業股份有限公司
-    quote_check: found
-    title: Walking beam 自動熱風輸送爐
-    url: https://www.asianeotech.com/zh-tw/product-277080/Walking-beam-自動熱風輸送爐.html
-  tw.4542#e7:
-    locator: 載板專區，產品名稱及用途
-    published_date: null
-    publisher: 科嶠工業股份有限公司
-    quote_check: found
-    title: 無塵精密熱風烤箱
-    url: https://www.asianeotech.com/zh-tw/product-144130/無塵精密熱風烤箱.html
-  tw.4542#e8:
-    locator: 產品清單
-    published_date: null
-    publisher: 科嶠工業股份有限公司
-    quote_check: found
-    title: 半導體專區
-    url: https://www.asianeotech.com/zh-tw/product-c61526/半導體專區.html
-  tw.4542#e9:
-    locator: 產品清單
-    published_date: null
-    publisher: 科嶠工業股份有限公司
-    quote_check: found
-    title: 半導體專區
-    url: https://www.asianeotech.com/zh-tw/product-c61526/半導體專區.html
+    title: PCB業擴產設備需求旺 科嶠今年營運將創高
+    url: https://m.moneydj.com/f1a.aspx?a=3eb572e0-0f7f-4a6d-a04e-ec44c8c3fc29

@@ -26,29 +26,102 @@ chain_stage:
   stage_name: IP 與 IC 設計
   tier: upstream
 primary_chain_position: upstream
-summary_short: 設計與銷售USB、PCIe高速傳輸及儲存介面控制晶片。
-summary_long: 創惟從事高速傳輸介面IC設計與銷售，2024年積體電路晶片占營業比重99.9%，其他業務占0.1%。主要產品包括USB集線器、USB儲存媒體及PCI Express讀卡機控制晶片，以及USB4 Redriver。GL9767支援SD 8.0，BW9906用於高速訊號放大。2025年底直接子公司包括Genesys Logic America、Eclat Holding與博惟科技，另透過博惟科技持有Broadway System America。
+summary_short: 設計銷售高速介面晶片，以USB Type-C、供電控制、集線器及儲存控制晶片為主。
+summary_long: 創惟是無晶圓廠IC設計公司，2025年積體電路晶片約占合併營收99.9%。2026年上半年，USB Type-C與供電控制應用占營收43.6%，傳統USB集線器占30.2%，儲存產品占16.7%。產品包括USB4訊號增強晶片、PCIe轉SD Express讀卡機控制晶片及魚眼影像處理晶片。工商時報報導台積電為主要晶圓代工夥伴，iFixit在任天堂Switch 2主機板上辨識出創惟的USB集線器晶片。創惟於2024年增持博惟科技至全資持有，並於2025年投資鳳凰柒創新創業投資。
 segments:
 - evidence_ids:
-  - e3
-  id: seg_ic
-  name: 積體電路晶片
-  period: '2024'
-  revenue_share_pct: 99.9
+  - e04
+  id: usb_type_c_pd
+  name: USB Type-C應用（含集線器與供電控制）
+  period: 2026H1
+  revenue_share_pct: 43.6
 - evidence_ids:
-  - e3
-  id: seg_other
-  name: 其他
-  period: '2024'
-  revenue_share_pct: 0.1
+  - e04
+  id: usb_hub
+  name: 傳統USB集線器
+  period: 2026H1
+  revenue_share_pct: 30.2
+- evidence_ids:
+  - e04
+  id: storage
+  name: 儲存產品
+  period: 2026H1
+  revenue_share_pct: 16.7
+- evidence_ids:
+  - e05
+  id: analog
+  name: 類比產品
+  period: 2026H1
+  revenue_share_pct: 6.2
+- evidence_ids:
+  - e01
+  id: integrated_circuits
+  name: 積體電路晶片
+  period: '2025'
+  revenue_share_pct: 99.9
+main_theme: theme.ai_server
+themes:
+- also: []
+  stage: chips
+  theme: theme.ai_server
+  tier: upstream
+- also: []
+  stage: components
+  theme: theme.apple
+  tier: upstream
 relations:
+  competitors:
+  - as_of: 2026-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 10Gbps USB集線器控制晶片
+    details:
+    - 10Gbps USB集線器控制晶片
+    edge: eb5c3915b053b
+    evidence_level: primary
+    id: tw.6756
+    name: 威鋒電子
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 2
+  customers:
+  - as_of: '2025-12-31'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 集團內銷貨
+    details:
+    - 集團內銷貨
+    edge: ed4fe609abff4
+    evidence_level: primary
+    id: org.broadway-system
+    name: 博惟科技股份有限公司
+    ranking_basis: disclosed
+    share_basis: revenue
+    share_pct: 7.27
+    weight: 1
+  partners:
+  - as_of: 2026-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 晶片通路代理
+    details:
+    - 晶片通路代理
+    edge: eda4d5b93794e
+    evidence_level: primary
+    id: org.macnica-galaxy-international
+    name: 茂晶有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
   subsidiaries:
   - as_of: '2025-12-31'
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 直接子公司
+    detail: 產品研發與銷售
     details:
-    - 直接子公司
+    - 產品研發與銷售
     edge: eb84f6bb2b016
     evidence_level: primary
     id: org.broadway-system
@@ -60,9 +133,9 @@ relations:
   - as_of: '2025-12-31'
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 透過博惟科技持有的間接子公司
+    detail: 由博惟科技全資持有的美國子公司
     details:
-    - 透過博惟科技持有的間接子公司
+    - 由博惟科技全資持有的美國子公司
     edge: e46ed4e71e18e
     evidence_level: primary
     id: org.broadway-system-america
@@ -74,9 +147,9 @@ relations:
   - as_of: '2025-12-31'
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 直接子公司
+    detail: 海外轉投資
     details:
-    - 直接子公司
+    - 海外轉投資
     edge: e7584cd02ea59
     evidence_level: primary
     id: org.eclat-holding
@@ -88,9 +161,9 @@ relations:
   - as_of: '2025-12-31'
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 直接子公司
+    detail: 美國行銷與產品研發支援
     details:
-    - 直接子公司
+    - 美國行銷與產品研發支援
     edge: efa51a0fdc7dd
     evidence_level: primary
     id: org.genesys-logic-america
@@ -99,81 +172,317 @@ relations:
     share_basis: null
     share_pct: null
     weight: 1
+  suppliers:
+  - as_of: '2026-08-25'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 晶圓代工
+    details:
+    - 晶圓代工
+    edge: e256a31d8cc50
+    evidence_level: media
+    id: tw.2330
+    name: 台積電
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2014-02-20'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 邏輯 IC 封測
+    details:
+    - 邏輯 IC 封測
+    edge: e1b451d7dd258
+    evidence_level: media
+    id: tw.2369
+    name: 菱生
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  transactions:
+  - amount: 新台幣291萬6千元
+    as_of: '2025-12-31'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 購入博惟科技剩餘股權
+    details:
+    - 購入博惟科技剩餘股權
+    - 對全資子公司增資
+    edge: ef6724a83554e
+    event_date: null
+    events:
+    - amount: 新台幣291萬6千元
+      detail: 購入博惟科技剩餘股權
+      event_date: null
+    - amount: null
+      detail: 對全資子公司增資
+      event_date: null
+    evidence_level: primary
+    id: org.broadway-system
+    name: 博惟科技股份有限公司
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: null
+    as_of: '2025-12-31'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 取得未上市創投公司股權
+    details:
+    - 取得未上市創投公司股權
+    edge: e18be008d05ef
+    event_date: null
+    events:
+    - amount: null
+      detail: 取得未上市創投公司股權
+      event_date: null
+    evidence_level: primary
+    id: org.phoenix-vii-innovation-venture-capital
+    name: 鳳凰柒創新創業投資股份有限公司
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+unresolved_mentions:
+- 2025年合併財報以CNCI01、GIYV01、GRKN01及WTCO01列示…
+- 公司送樣USB4 Redriver並共同開發機種的一線筆電與主機板廠商
+- 工商時報提及的其他晶圓代工供應商
+- 合併財報所載簽訂共同設計及產銷合約的同業
+- Nintendo Switch 2所用創惟USB晶片的直接採購法人
 website: www.genesyslogic.com
 tax_id: '97435451'
 incorporated: '1997-04-02'
 listed: '2001-05-22'
-as_of: '2026-10-18'
+as_of: '2026-12-03'
 confidence: ai_cross_checked
 has_research: true
 evidence:
-  tw.6104#e10:
-    locator: 第12頁，附註四（三）2列入合併財務報告之子公司
+  tw.6104#e01:
+    locator: 附註六（十八）客戶合約之收入，第42頁，2025年主要產品及營收合計
+    published_date: '2026-03-10'
+    publisher: 創惟科技股份有限公司
+    quote_check: found
+    title: 創惟科技股份有限公司及子公司2025年度合併財務報告
+    url: https://genesyslogic.com.tw/upload/financepages/finance_20260604103256_0.pdf#page=44
+  tw.6104#e02:
+    locator: 公司營運型態
     published_date: null
     publisher: 創惟科技股份有限公司
     quote_check: found
-    title: 創惟科技股份有限公司及子公司114年度及113年度合併財務報告
-    url: https://genesyslogic.com.tw/upload/financepages/finance_20260604103256_0.pdf
-  tw.6104#e11:
-    locator: 第12頁，附註四（三）2列入合併財務報告之子公司
+    title: 永續治理
+    url: https://www.genesyslogic.com.tw/tw/sdgs/kind/8
+  tw.6104#e03:
+    locator: 6104創惟所屬產業鏈
+    published_date: null
+    publisher: 證券櫃檯買賣中心
+    quote_check: found
+    title: 產業價值鏈資訊平台｜6104創惟
+    url: https://ic.tpex.org.tw/company_chain.php?stk_code=6104
+  tw.6104#e04:
+    locator: 2026年上半年產品組合
+    published_date: '2026-08-25'
+    publisher: 工商時報
+    quote_check: found
+    title: USB 4放量 創惟衝刺H2營運
+    url: https://ieknet.iek.org.tw/ieknews/news_open.aspx/news_more.aspx?actiontype=ieknews&indu_idno=1&nsl_id=77205fc2ee524a67ac264a32a51722f3
+  tw.6104#e05:
+    locator: 2026年上半年產品組合，類比產品
+    published_date: '2026-08-25'
+    publisher: 工商時報
+    quote_check: found
+    title: USB 4放量 創惟衝刺H2營運
+    url: https://ieknet.iek.org.tw/ieknews/news_open.aspx/news_more.aspx?actiontype=ieknews&indu_idno=1&nsl_id=77205fc2ee524a67ac264a32a51722f3
+  tw.6104#e06:
+    locator: PD Controller
     published_date: null
     publisher: 創惟科技股份有限公司
     quote_check: found
-    title: 創惟科技股份有限公司及子公司114年度及113年度合併財務報告
-    url: https://genesyslogic.com.tw/upload/financepages/finance_20260604103256_0.pdf
-  tw.6104#e2:
-    locator: 第3頁，財務收支及獲利能力分析
-    published_date: '2025-04-23'
+    title: USB Hub & PD Products
+    url: https://www.genesyslogic.com.tw/tw/product-kind/PD
+  tw.6104#e07:
+    locator: USB 3.2 Gen2 Hub Controller，GL3590系列
+    published_date: null
     publisher: 創惟科技股份有限公司
     quote_check: found
-    title: 創惟科技股份有限公司113年度年報
-    url: https://genesyslogic.com.tw/upload/Shareholder/Meeting_20260309114747_0.pdf
-  tw.6104#e3:
-    locator: 第49頁，主要產品之營業比重
-    published_date: '2025-04-23'
-    publisher: 創惟科技股份有限公司
-    quote_check: found
-    title: 創惟科技股份有限公司113年度年報
-    url: https://genesyslogic.com.tw/upload/Shareholder/Meeting_20260309114747_0.pdf
-  tw.6104#e4:
+    title: USB Hub & PD Products
+    url: https://www.genesyslogic.com.tw/tw/product-kind/USB3.2Gen2_Hub
+  tw.6104#e08:
     locator: 產品說明首句
     published_date: null
     publisher: 創惟科技股份有限公司
     quote_check: found
-    title: GL3590 / GL3590-S
-    url: https://www.genesyslogic.com.tw/tw/product-detail/USB3.2Gen2_Hub/GL3590_GL3590-S
-  tw.6104#e5:
-    locator: 第49頁，USB儲存媒體控制晶片
-    published_date: '2025-04-23'
+    title: GL3232
+    url: https://www.genesyslogic.com.tw/tw/product-detail/USB3.2Gen1_MemoryCardReader/GL3232
+  tw.6104#e09:
+    locator: 產品標題下方
+    published_date: null
     publisher: 創惟科技股份有限公司
     quote_check: found
-    title: 創惟科技股份有限公司113年度年報
-    url: https://genesyslogic.com.tw/upload/Shareholder/Meeting_20260309114747_0.pdf
-  tw.6104#e6:
-    locator: 產品介紹首段
-    published_date: '2023-01-04'
-    publisher: 創惟科技股份有限公司
-    quote_check: found
-    title: 創惟科技發表PCI Express介面的SD 8.0記憶卡讀卡機控制晶片GL9767
-    url: https://www.genesyslogic.com.tw/tw/news-detail/LatestNews/20230104
-  tw.6104#e7:
-    locator: 標題及產品用途段落
+    title: GL9767
+    url: https://www.genesyslogic.com.tw/tw/product-detail/PCIExpress_MemoryCardReader/GL9767
+  tw.6104#e10:
+    locator: 新品發布與訊號衰減說明
     published_date: '2024-04-09'
     publisher: 創惟科技股份有限公司
     quote_check: found
     title: 創惟科技發表USB4® Redriver – BW9906
-    url: https://www.genesyslogic.com.tw/tw/news-detail/LatestNews/20240409
-  tw.6104#e8:
-    locator: 第12頁，附註四（三）2列入合併財務報告之子公司
+    url: https://genesyslogic.com.tw/tw/news-detail/LatestNews/20240409
+  tw.6104#e11:
+    locator: 產品功能說明
     published_date: null
     publisher: 創惟科技股份有限公司
     quote_check: found
-    title: 創惟科技股份有限公司及子公司114年度及113年度合併財務報告
-    url: https://genesyslogic.com.tw/upload/financepages/finance_20260604103256_0.pdf
-  tw.6104#e9:
-    locator: 第12頁，附註四（三）2列入合併財務報告之子公司
+    title: GL3008
+    url: https://www.genesyslogic.com.tw/en/product/show.php?kind=FisheyeImageProcessor&num=254
+  tw.6104#e12:
+    locator: GL3466產品功能列表
     published_date: null
     publisher: 創惟科技股份有限公司
     quote_check: found
-    title: 創惟科技股份有限公司及子公司114年度及113年度合併財務報告
-    url: https://genesyslogic.com.tw/upload/financepages/finance_20260604103256_0.pdf
+    title: GL3466
+    url: https://genesyslogic.com.tw/tw/product-detail/Stand-Alone_Scanner/GL3466
+  tw.6104#e13:
+    locator: 新聞稿首段
+    published_date: '2026-07-27'
+    publisher: 創惟科技股份有限公司
+    quote_check: found
+    title: GenesysLogic Showcases In-House USB4 PHY IP, Expanding Its High-Speed SerDes IP Portfolio
+    url: https://www.gl-asic.com/en/news-detail/LatestNews/USB4_News?page=1
+  tw.6104#e14:
+    locator: 第6頁，營業報告書，聚焦重點產品開發
+    published_date: null
+    publisher: 創惟科技股份有限公司
+    quote_check: found
+    title: 創惟科技股份有限公司115年股東常會議事手冊
+    url: https://genesyslogic.com.tw/upload/Shareholder/Meeting_20260510104947_2.pdf#page=8
+  tw.6104#e15:
+    locator: All the Apple chips you can eat，主機板晶片辨識
+    published_date: '2021-10-26'
+    publisher: iFixit
+    quote_check: found
+    title: '2021 MacBook Pro Teardown: A Glimpse at a Better Timeline'
+    url: https://www.ifixit.com/News/54122/macbook-pro-2021-teardown
+  tw.6104#e16:
+    locator: 主機板晶片辨識
+    published_date: '2025-06-10'
+    publisher: iFixit
+    quote_check: found
+    title: Nintendo Switch 2 Chip ID
+    url: https://www.ifixit.com/Teardown/Nintendo%2BSwitch%2B2%2BChip%2BID/188725
+  tw.6104#e17:
+    locator: Switch 2零組件供應段落
+    published_date: '2026-05-12'
+    publisher: 經濟日報
+    quote_check: found
+    title: 任天堂下修財測、銷售 鴻準、偉詮電、旺宏等台鏈壓力大
+    url: https://money.udn.com/money/story/5612/9496287
+  tw.6104#e18:
+    locator: 晶圓代工與製程段落
+    published_date: '2026-08-25'
+    publisher: 工商時報
+    quote_check: found
+    title: USB 4放量 創惟衝刺H2營運
+    url: https://ieknet.iek.org.tw/ieknews/news_open.aspx/news_more.aspx?actiontype=ieknews&indu_idno=1&nsl_id=77205fc2ee524a67ac264a32a51722f3
+  tw.6104#e19:
+    locator: VL822T產品標題
+    published_date: null
+    publisher: 威鋒電子股份有限公司
+    quote_check: found
+    title: VL822T SuperSpeed USB 10Gbps Hub Controller with USB Type-C Support
+    url: https://www.via-labs.com/product_show.php?id=137
+  tw.6104#e20:
+    locator: 代理商名單，茂晶項
+    published_date: null
+    publisher: 創惟科技股份有限公司
+    quote_check: found
+    title: 全球代理商
+    url: https://www.genesyslogic.com.tw/tw/contact/list2.php?kind=InternationalDistributors
+  tw.6104#e21:
+    locator: 代理產品線
+    published_date: null
+    publisher: 茂晶有限公司
+    quote_check: found
+    title: Genesys 創惟科技
+    url: https://www.macnica.com/apac/gfei/zh_tw/products-support/products/genesys-logic/
+  tw.6104#e22:
+    locator: 附註四（三）合併基礎，第12頁，Genesys Logic America, Inc.列
+    published_date: '2026-03-10'
+    publisher: 創惟科技股份有限公司
+    quote_check: found
+    title: 創惟科技股份有限公司及子公司2025年度合併財務報告
+    url: https://genesyslogic.com.tw/upload/financepages/finance_20260604103256_0.pdf#page=14
+  tw.6104#e23:
+    locator: 附註四（三）合併基礎，第12頁，Eclat Holding Ltd.列
+    published_date: '2026-03-10'
+    publisher: 創惟科技股份有限公司
+    quote_check: found
+    title: 創惟科技股份有限公司及子公司2025年度合併財務報告
+    url: https://genesyslogic.com.tw/upload/financepages/finance_20260604103256_0.pdf#page=14
+  tw.6104#e24:
+    locator: 附註四（三）合併基礎，第12頁，博惟科技列
+    published_date: '2026-03-10'
+    publisher: 創惟科技股份有限公司
+    quote_check: found
+    title: 創惟科技股份有限公司及子公司2025年度合併財務報告
+    url: https://genesyslogic.com.tw/upload/financepages/finance_20260604103256_0.pdf#page=14
+  tw.6104#e25:
+    locator: 附註四（三）合併基礎，第12頁，Broadway System America Inc.列
+    published_date: '2026-03-10'
+    publisher: 創惟科技股份有限公司
+    quote_check: found
+    title: 創惟科技股份有限公司及子公司2025年度合併財務報告
+    url: https://genesyslogic.com.tw/upload/financepages/finance_20260604103256_0.pdf#page=14
+  tw.6104#e26:
+    locator: 附註十三（一）重大交易，第53頁，關係人進銷貨及表下注2
+    published_date: '2026-03-10'
+    publisher: 創惟科技股份有限公司
+    quote_check: found
+    title: 創惟科技股份有限公司及子公司2025年度合併財務報告
+    url: https://genesyslogic.com.tw/upload/financepages/finance_20260604103256_0.pdf#page=55
+  tw.6104#e27:
+    locator: 附註四（二）合併基礎，第10頁，博惟科技持股及註1
+    published_date: '2024-08-09'
+    publisher: 創惟科技股份有限公司
+    quote_check: found
+    title: 創惟科技股份有限公司及子公司2024年第2季合併財務報告
+    url: https://genesyslogic.com.tw/upload/financepages/finance_20260305101538_0.pdf#page=11
+  tw.6104#e28:
+    locator: 第7頁，合併現金流量表，2024年上半年籌資活動
+    published_date: '2024-08-09'
+    publisher: 創惟科技股份有限公司
+    quote_check: found
+    title: 創惟科技股份有限公司及子公司2024年第2季合併財務報告
+    url: https://genesyslogic.com.tw/upload/financepages/finance_20260305101538_0.pdf#page=8
+  tw.6104#e29:
+    locator: 附註十三（二）轉投資事業資訊，第54頁，博惟科技2025年與2024年原始投資金額
+    published_date: '2026-03-10'
+    publisher: 創惟科技股份有限公司
+    quote_check: found
+    title: 創惟科技股份有限公司及子公司2025年度合併財務報告
+    url: https://genesyslogic.com.tw/upload/financepages/finance_20260604103256_0.pdf#page=56
+  tw.6104#e30:
+    locator: 2025年12月登記變更，實收資本額
+    published_date: null
+    publisher: 我的台灣工商名錄
+    quote_check: found
+    title: 博惟科技股份有限公司
+    url: https://www.web393.com/item.aspx?no=28894233&sn=7427026
+  tw.6104#e31:
+    locator: 附註十三（一）重大交易，第53頁，期末持有之重大有價證券，鳳凰柒列
+    published_date: '2026-03-10'
+    publisher: 創惟科技股份有限公司
+    quote_check: found
+    title: 創惟科技股份有限公司及子公司2025年度合併財務報告
+    url: https://genesyslogic.com.tw/upload/financepages/finance_20260604103256_0.pdf#page=55
+  tw.6104#e32:
+    locator: 董監事資料，第0011列
+    published_date: null
+    publisher: 經濟部商業發展署
+    quote_check: found
+    title: 鳳凰柒創新創業投資股份有限公司｜商工登記公示資料
+    url: https://findbiz.nat.gov.tw/fts/company/60522035

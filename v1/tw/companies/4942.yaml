@@ -11,12 +11,12 @@ industry:
   l1: tech
   l1_name: 科技
   l1_name_en: Technology
-  l2: tech.components
-  l2_name: 電子零組件
-  l2_name_en: Electronic Components
-  l3: comp.chassis
-  l3_name: 機殼與機構件
-  l3_name_en: Chassis & Mechanical Parts
+  l2: tech.display
+  l2_name: 光電與顯示
+  l2_name_en: Optoelectronics & Displays
+  l3: disp.materials
+  l3_name: 顯示器材料與零組件
+  l3_name_en: Display Materials & Components
 chain: chain.display
 chain_stage:
   agreement: both
@@ -25,30 +25,197 @@ chain_stage:
   stage: materials
   stage_name: 玻璃、光學膜、驅動 IC
   tier: upstream
-primary_chain_position: upstream
-summary_short: 製造顯示器、網通及伺服器等應用的金屬機構件，提供沖壓與模具服務。
-summary_long: 嘉彰以金屬沖壓、外觀處理、模具設計製造及電子機構件設計製造為業務範疇。主要產品包括顯示器背光模組金屬結構件，以及網路與伺服器通訊產品的內外部組件。車用產品應用於儀表板與中控顯示，醫療業務則提供消耗性醫療器材零組件及半成品組裝。2026年上半年合併財報將外部客戶收入列於沖壓事業部門。集團透過直接及間接持有的子公司，涵蓋越南、蘇州、寧波與南京的金屬沖壓部件生產及銷售業務。
+primary_chain_position: midstream
+summary_short: 製造精密金屬沖壓件與模具，以顯示器前框、背板為主，也供應網通、伺服器與車載機構件。
+summary_long: 嘉彰以精密金屬沖壓和模具設計製造為核心，供應電視、筆記型電腦與平板顯示器所用的前框及背板，也製作車用儀表板與中控顯示器機構件。2026年第三季，顯示器占合併營收40%，為最大產品類別，網通與伺服器合計占26%，車載占14%。網通與伺服器產品包括伺服器機箱、交換器及無線存取點的內外機構件。越南子公司的寧平廠於2026年第三季正式投產，配置網通與伺服器產品產能。
 segments:
 - evidence_ids:
-  - e7
-  id: seg_stamping
-  name: 沖壓事業
-  period: 2026年上半年
-  revenue_share_pct: null
+  - e01
+  id: display
+  name: 顯示器
+  period: 2026Q3
+  revenue_share_pct: 40
 - evidence_ids:
-  - e7
-  id: seg_other
-  name: 其他部門
-  period: 2026年上半年
-  revenue_share_pct: null
+  - e01
+  id: netcom_server
+  name: 網通與伺服器
+  period: 2026Q3
+  revenue_share_pct: 26
+- evidence_ids:
+  - e01
+  id: automotive
+  name: 車載
+  period: 2026Q3
+  revenue_share_pct: 14
+- evidence_ids:
+  - e01
+  id: industrial_pc
+  name: 工業電腦
+  period: 2026Q3
+  revenue_share_pct: 6
+- evidence_ids:
+  - e01
+  id: molds
+  name: 模具
+  period: 2026Q3
+  revenue_share_pct: 5
+- evidence_ids:
+  - e01
+  id: other
+  name: 其他
+  period: 2026Q3
+  revenue_share_pct: 9
+main_theme: theme.ai_server
+themes:
+- also: []
+  stage: components
+  theme: theme.ai_server
+  tier: midstream
+- also: []
+  stage: components
+  theme: theme.apple
+  tier: upstream
+- also: []
+  stage: it
+  theme: theme.data_center
+  tier: midstream
 relations:
-  subsidiaries:
-  - as_of: '2026-06-30'
+  competitors:
+  - as_of: '2022-12-31'
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 間接持有的蘇州金屬沖壓部件子公司
+    detail: 顯示器金屬機構件與沖壓模具
     details:
-    - 間接持有的蘇州金屬沖壓部件子公司
+    - 顯示器金屬機構件與沖壓模具
+    edge: e63c635de0bf3
+    evidence_level: primary
+    id: tw.3543
+    name: 州巧
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  customers:
+  - as_of: '2011-06-27'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 顯示器金屬沖壓件
+    details:
+    - 顯示器金屬沖壓件
+    edge: ef3818c8e6c26
+    evidence_level: primary
+    id: tw.2409
+    name: 友達
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2011-05-24'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 顯示器金屬沖壓件
+    details:
+    - 顯示器金屬沖壓件
+    edge: eb147227ed650
+    evidence_level: primary
+    id: tw.3481
+    name: 群創
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2011-06-27'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 背光模組金屬件
+    details:
+    - 背光模組金屬件
+    edge: e6f0ec0f15f4b
+    evidence_level: media
+    id: tw.5371
+    name: 中強光電股份有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2011-06-27'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 背光模組金屬件
+    details:
+    - 背光模組金屬件
+    edge: e849c2458ef88
+    evidence_level: media
+    id: tw.6176
+    name: 瑞儀
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  partners:
+  - as_of: 2024-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 精密機械與工業工程系產學實習
+    details:
+    - 精密機械與工業工程系產學實習
+    edge: e6d69bd30686a
+    evidence_level: primary
+    id: org.vanung-university
+    name: 萬能科技大學
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  subsidiaries:
+  - as_of: '2026-09-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 間接全資南京製造子公司
+    details:
+    - 間接全資南京製造子公司
+    edge: ec227095c2c64
+    evidence_level: primary
+    id: org.chia-chang-nanjing
+    name: 南京嘉晨精密電子有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-09-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 間接全資寧波製造子公司
+    details:
+    - 間接全資寧波製造子公司
+    edge: e92fb54ac9750
+    evidence_level: primary
+    id: org.chia-chang-ningbo
+    name: 寧波嘉彰電子五金有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-09-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 間接全資重慶子公司及清算
+    details:
+    - 間接全資重慶子公司及清算
+    edge: e7d52af13f2f6
+    evidence_level: primary
+    id: org.chia-chang-technology-chongqing
+    name: 嘉彰科技（重慶）有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-11-26'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 間接全資蘇州製造子公司
+    details:
+    - 間接全資蘇州製造子公司
     edge: ee78c3aeca496
     evidence_level: primary
     id: org.chia-chang-technology-suzhou
@@ -57,12 +224,12 @@ relations:
     share_basis: null
     share_pct: null
     weight: 1
-  - as_of: '2026-06-30'
+  - as_of: '2026-11-26'
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 直接持有的越南金屬沖壓部件子公司
+    detail: 全資越南製造子公司
     details:
-    - 直接持有的越南金屬沖壓部件子公司
+    - 全資越南製造子公司
     edge: e6fe03c2ef6d6
     evidence_level: primary
     id: org.chia-chang-technology-vietnam
@@ -71,12 +238,12 @@ relations:
     share_basis: null
     share_pct: null
     weight: 1
-  - as_of: '2026-06-30'
+  - as_of: '2026-09-30'
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 直接持有的投資控股子公司
+    detail: 全資投資控股子公司
     details:
-    - 直接持有的投資控股子公司
+    - 全資投資控股子公司
     edge: e3df07a10ce67
     evidence_level: primary
     id: org.chia-corporation
@@ -85,158 +252,547 @@ relations:
     share_basis: null
     share_pct: null
     weight: 1
-  - as_of: '2026-06-30'
+  - as_of: '2026-09-30'
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 直接持有的國際貿易子公司
+    detail: 全資業務開發及投資子公司
     details:
-    - 直接持有的國際貿易子公司
-    edge: e0e85559c04d1
+    - 全資業務開發及投資子公司
+    edge: e25995658a278
     evidence_level: primary
-    id: org.goldsky-enterprises-limited
-    name: GOLDSKY ENTERPRISES LIMITED
-    ranking_basis: unranked
-    share_basis: null
-    share_pct: null
-    weight: 1
-  - as_of: '2026-06-30'
-    confidence: ai_cross_checked
-    counterparty_shares: []
-    detail: 直接持有的新業務開發及投資子公司
-    details:
-    - 直接持有的新業務開發及投資子公司
-    edge: e730155d2dd6f
-    evidence_level: primary
-    id: org.jianeng-development
+    id: org.chia-neng-development
     name: 嘉能開發股份有限公司
     ranking_basis: unranked
     share_basis: null
     share_pct: null
     weight: 1
-  - as_of: '2026-06-30'
+  - as_of: '2026-09-30'
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 間接持有的南京金屬沖壓部件子公司
+    detail: 全資國際貿易子公司
     details:
-    - 間接持有的南京金屬沖壓部件子公司
-    edge: e2271f4449926
+    - 全資國際貿易子公司
+    edge: e3c690bcb79ba
     evidence_level: primary
-    id: org.nanjing-jiazhan-precision-electronics
-    name: 南京嘉展精密電子有限公司
+    id: org.goldsky-enterprises
+    name: GOLDSKY ENTERPRISES LIMITED
     ranking_basis: unranked
     share_basis: null
     share_pct: null
     weight: 1
-  - as_of: '2026-06-30'
+  suppliers:
+  - as_of: 2025-12
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 間接持有的寧波金屬沖壓部件子公司
+    detail: 鋁板
     details:
-    - 間接持有的寧波金屬沖壓部件子公司
-    edge: e224e3c580dce
+    - 鋁板
+    edge: e60863b46de70
     evidence_level: primary
-    id: org.ningbo-chia-chang-electronic-hardware
-    name: 寧波嘉彰電子五金有限公司
+    id: org.harvard-enterprises-tw
+    name: 賀華實業股份有限公司
     ranking_basis: unranked
     share_basis: null
     share_pct: null
     weight: 1
+  - as_of: 2025-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 鍍鋁鋅板材
+    details:
+    - 鍍鋁鋅板材
+    edge: edeefbeed96c5
+    evidence_level: primary
+    id: org.lonfon-enterprises
+    name: 隆豐企業股份有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2025-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 鋁板
+    details:
+    - 鋁板
+    edge: e5e65b4692a68
+    evidence_level: primary
+    id: org.renme-trading
+    name: 聯銘貿易股份有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2025-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 貼材
+    details:
+    - 貼材
+    edge: eb6b080078442
+    evidence_level: primary
+    id: org.waih-chyi-technology
+    name: 維麒科技股份有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2025-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 貼材
+    details:
+    - 貼材
+    edge: e18feaf573843
+    evidence_level: primary
+    id: org.waih-jing-enterprise
+    name: 維鯨企業有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2025-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 不鏽鋼板
+    details:
+    - 不鏽鋼板
+    edge: e3b2ca1822c38
+    evidence_level: primary
+    id: org.well-harvest-metal
+    name: 岳穗金屬有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2025-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 電氣鍍鋅板材
+    details:
+    - 電氣鍍鋅板材
+    edge: ec3a1237f8e28
+    evidence_level: primary
+    id: org.yung-kuang-hwa-metal-industrial
+    name: 永光華金屬工業股份有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  transactions:
+  - amount: 美金2,500仟元
+    as_of: 2025-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 2024年越南子公司現金增資
+    details:
+    - 2024年越南子公司現金增資
+    - 2025年越南子公司現金增資
+    edge: e11b8522217ea
+    event_date: null
+    events:
+    - amount: 美金2,500仟元
+      detail: 2024年越南子公司現金增資
+      event_date: null
+    - amount: 美金4,000仟元
+      detail: 2025年越南子公司現金增資
+      event_date: null
+    evidence_level: primary
+    id: org.chia-chang-technology-vietnam
+    name: CHIA CHANG TECHNOLOGY (VIETNAM) COMPANY LIMITED
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: null
+    as_of: '2026-09-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 越南子公司一期新廠總承包
+    details:
+    - 越南子公司一期新廠總承包
+    edge: ef5957742bcab
+    event_date: '2024-07-13'
+    events:
+    - amount: null
+      detail: 越南子公司一期新廠總承包
+      event_date: '2024-07-13'
+    evidence_level: primary
+    id: org.hai-long-construction
+    name: Hai Long Construction Joint Stock Company
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: 新台幣900萬元
+    as_of: 2024-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 嘉能開發參與艾帝爾現金增資
+    details:
+    - 嘉能開發參與艾帝爾現金增資
+    edge: e89cb32924121
+    event_date: '2024-09-09'
+    events:
+    - amount: 新台幣900萬元
+      detail: 嘉能開發參與艾帝爾現金增資
+      event_date: '2024-09-09'
+    evidence_level: primary
+    id: org.艾帝爾股份有限公司
+    name: 艾帝爾股份有限公司
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+unresolved_mentions:
+- 2025年年報以A公司及B公司代稱的主要銷貨客戶
+- 嘉彰官網及年報提及的面板廠、背光模組廠、資訊系統廠及國際大型品牌客戶
+- 年報電氣鍍鋅供應商簡稱「南通」，法人全名未核實
+- 年報鋁板供應商簡稱「冠鋒」，法人全名未核實
 website: http://www.chiachang.com
 tax_id: '22164527'
 incorporated: '1985-09-09'
 listed: '2011-06-27'
-as_of: '2026-10-23'
+as_of: '2026-12-03'
 confidence: ai_cross_checked
 has_research: true
 evidence:
-  tw.4942#e10:
-    locator: 第18頁，附註十，本公司直接持有子公司欄
-    published_date: '2026-08-12'
+  tw.4942#e01:
+    locator: 第5頁，3Q26產品營收結構
+    published_date: '2026-11-26'
     publisher: 嘉彰股份有限公司
     quote_check: found
-    title: 民國115及114年第2季合併財務報告暨會計師核閱報告
-    url: https://www.chiachang.com/UserFiles/shareholder/model/M0800015_tw_1786523413.pdf
-  tw.4942#e11:
-    locator: 第18頁，附註十，本公司直接持有子公司欄
-    published_date: '2026-08-12'
-    publisher: 嘉彰股份有限公司
-    quote_check: found
-    title: 民國115及114年第2季合併財務報告暨會計師核閱報告
-    url: https://www.chiachang.com/UserFiles/shareholder/model/M0800015_tw_1786523413.pdf
-  tw.4942#e12:
-    locator: 第18頁，附註十，CHIA CORPORATION及TARCOOLA TRADING LIMITED持股架構
-    published_date: '2026-08-12'
-    publisher: 嘉彰股份有限公司
-    quote_check: found
-    title: 民國115及114年第2季合併財務報告暨會計師核閱報告
-    url: https://www.chiachang.com/UserFiles/shareholder/model/M0800015_tw_1786523413.pdf
-  tw.4942#e13:
-    locator: 第18頁，附註十，CHIA CORPORATION及HUGE LINE INTERNATIONAL LIMITED持股架構
-    published_date: '2026-08-12'
-    publisher: 嘉彰股份有限公司
-    quote_check: found
-    title: 民國115及114年第2季合併財務報告暨會計師核閱報告
-    url: https://www.chiachang.com/UserFiles/shareholder/model/M0800015_tw_1786523413.pdf
-  tw.4942#e14:
-    locator: 第18頁，附註十，HUGE LINE INTERNATIONAL LIMITED持有子公司欄
-    published_date: '2026-08-12'
-    publisher: 嘉彰股份有限公司
-    quote_check: found
-    title: 民國115及114年第2季合併財務報告暨會計師核閱報告
-    url: https://www.chiachang.com/UserFiles/shareholder/model/M0800015_tw_1786523413.pdf
-  tw.4942#e2:
-    locator: 簡報第3頁，PDF第4頁，業務範疇
-    published_date: '2025-11-13'
-    publisher: 嘉彰股份有限公司
-    quote_check: found
-    title: 2025年度法人說明會
-    url: https://www.chiachang.com/UserFiles/shareholder/photo/P0800002_tw_1763021027.pdf
-  tw.4942#e3:
-    locator: 顯示器產品介紹
+    title: 2026年度法人說明會
+    url: https://www.chiachang.com/UserFiles/shareholder/photo/P0800003_tw_1795681979.pdf
+  tw.4942#e02:
+    locator: 顯示器產品，產品用途
     published_date: null
     publisher: 嘉彰股份有限公司
     quote_check: found
     title: 顯示器產品
     url: https://www.chiachang.com/tw/category/Display-Products.html
-  tw.4942#e4:
-    locator: 網通資訊產品介紹
+  tw.4942#e03:
+    locator: 第54頁，營業比重及目前商品項目
     published_date: null
     publisher: 嘉彰股份有限公司
     quote_check: found
-    title: 網通資訊產品
-    url: https://www.chiachang.com/tw/product/Netcom-products.html
-  tw.4942#e5:
-    locator: 車用產品介紹
+    title: 114年度年報
+    url: https://www.chiachang.com/UserFiles/shareholder/model/M0800013_tw_1778056463.pdf#page=58
+  tw.4942#e04:
+    locator: 第8頁，業務發展及產業鏈圖
+    published_date: null
+    publisher: 嘉彰股份有限公司
+    quote_check: found
+    title: 2024永續報告書
+    url: https://www.chiachang.com/UserFiles/shareholder/model/M1500003_tw_1756195856.pdf#page=9
+  tw.4942#e05:
+    locator: 車用產品，應用說明
     published_date: null
     publisher: 嘉彰股份有限公司
     quote_check: found
     title: 車用產品
     url: https://www.chiachang.com/tw/product/Automotive-Products.html
-  tw.4942#e6:
-    locator: 醫療產品介紹
+  tw.4942#e06:
+    locator: 第92頁，Manufacturing Process
+    published_date: null
+    publisher: 嘉彰股份有限公司
+    quote_check: found
+    title: 2025 Annual Report
+    url: https://www.chiachang.com/UserFiles/shareholder/model/M0800013_en_1778056463.pdf#page=96
+  tw.4942#e07:
+    locator: 第62頁，產製過程
+    published_date: null
+    publisher: 嘉彰股份有限公司
+    quote_check: found
+    title: 114年度年報
+    url: https://www.chiachang.com/UserFiles/shareholder/model/M0800013_tw_1778056463.pdf#page=66
+  tw.4942#e08:
+    locator: 投影片第3頁，公司簡介與業務範疇
+    published_date: '2025-11-13'
+    publisher: 嘉彰股份有限公司
+    quote_check: found
+    title: 2025年度法人說明會
+    url: https://www.chiachang.com/UserFiles/shareholder/photo/P0800002_tw_1763021027.pdf#page=4
+  tw.4942#e09:
+    locator: 醫療產品，產品範圍
     published_date: null
     publisher: 嘉彰股份有限公司
     quote_check: found
     title: 醫療產品
     url: https://www.chiachang.com/tw/product/Medical-Equipment.html
-  tw.4942#e7:
-    locator: 第38頁，附註二九，部門收入與營運結果
-    published_date: '2026-08-12'
+  tw.4942#e10:
+    locator: 第7頁，發展沿革2024年
+    published_date: null
     publisher: 嘉彰股份有限公司
     quote_check: found
-    title: 民國115及114年第2季合併財務報告暨會計師核閱報告
-    url: https://www.chiachang.com/UserFiles/shareholder/model/M0800015_tw_1786523413.pdf
-  tw.4942#e8:
-    locator: 第18頁，附註十，列入合併財務報告之子公司
-    published_date: '2026-08-12'
+    title: 2024永續報告書
+    url: https://www.chiachang.com/UserFiles/shareholder/model/M1500003_tw_1756195856.pdf#page=8
+  tw.4942#e11:
+    locator: 104人力銀行，公司介紹
+    published_date: null
+    publisher: 嘉彰股份有限公司
+    quote_check: not_found
+    title: 嘉彰股份有限公司公司介紹
+    url: https://www.104.com.tw/company/a6k6qhk?jobsource=cust_same_B
+  tw.4942#e12:
+    locator: 董事長談平板電腦訂單
+    published_date: '2011-05-25'
+    publisher: LEDinside
+    quote_check: found
+    title: 嘉彰舉辦法說會，2011年將搶進LED TV、NB及平板電腦
+    url: https://www.ledinside.com.tw/news/20110525-15531.html
+  tw.4942#e13:
+    locator: 餅大不重要 做厚才是硬道理
+    published_date: '2011-06-02'
+    publisher: 今周刊
+    quote_check: found
+    title: 嘉彰讓蘋果、三星臣服的黑手傳奇
+    url: https://www.businesstoday.com.tw/article/category/80394/post/201106020031/
+  tw.4942#e14:
+    locator: 產業主要競爭同業表，嘉彰列的主力客戶欄
+    published_date: '2011-05-24'
     publisher: 嘉彰股份有限公司
     quote_check: found
-    title: 民國115及114年第2季合併財務報告暨會計師核閱報告
-    url: https://www.chiachang.com/UserFiles/shareholder/model/M0800015_tw_1786523413.pdf
-  tw.4942#e9:
-    locator: 第18頁，附註十，本公司直接持有子公司欄
-    published_date: '2026-08-12'
+    title: 2011年5月24日法人說明會
+    url: https://www.chiachang.com/ChiaGroupEn/upload/2011.05.24-Presentation%20Material.pdf
+  tw.4942#e15:
+    locator: 正文，產品組合與直接交貨客戶
+    published_date: '2011-06-27'
+    publisher: 鉅亨網
+    quote_check: found
+    title: 沖壓件大廠嘉彰掛牌首日漲4% 接單成長 今年將賺贏去年
+    url: https://m.cnyes.com/news/print/2373214
+  tw.4942#e16:
+    locator: 正文，嘉彰的主要客戶名單
+    published_date: '2011-05-25'
+    publisher: LEDinside
+    quote_check: found
+    title: 嘉彰舉辦法說會，2011年將搶進LED TV、NB及平板電腦
+    url: https://www.ledinside.com.tw/news/20110525-15531.html
+  tw.4942#e17:
+    locator: 第16頁，群創光電大事記
+    published_date: null
+    publisher: 群創光電股份有限公司
+    quote_check: found
+    title: 2013群創光電企業社會責任報告書
+    url: https://www.innolux.com/Uploads/CsrReport/2013%E5%B9%B4%E4%BC%81%E6%A5%AD%E7%A4%BE%E6%9C%83%E8%B2%AC%E4%BB%BB%E5%A0%B1%E5%91%8A%E6%9B%B8_376591.pdf#page=17
+  tw.4942#e18:
+    locator: 第62頁，主要原料供應狀況
+    published_date: null
     publisher: 嘉彰股份有限公司
     quote_check: found
-    title: 民國115及114年第2季合併財務報告暨會計師核閱報告
-    url: https://www.chiachang.com/UserFiles/shareholder/model/M0800015_tw_1786523413.pdf
+    title: 114年度年報
+    url: https://www.chiachang.com/UserFiles/shareholder/model/M0800013_tw_1778056463.pdf#page=66
+  tw.4942#e19:
+    locator: 公司基本資料
+    published_date: null
+    publisher: 經濟部商業發展署
+    quote_check: found
+    title: 永光華金屬工業股份有限公司商工登記
+    url: https://findbiz.nat.gov.tw/fts/company/11175358?fhl=en
+  tw.4942#e20:
+    locator: 第62頁，主要原料供應狀況
+    published_date: null
+    publisher: 嘉彰股份有限公司
+    quote_check: found
+    title: 114年度年報
+    url: https://www.chiachang.com/UserFiles/shareholder/model/M0800013_tw_1778056463.pdf#page=66
+  tw.4942#e21:
+    locator: PDF第14頁，工廠登記編號99614565
+    published_date: null
+    publisher: 經濟部
+    quote_check: not_found
+    title: 新北市金屬製品製造業工廠名錄
+    url: https://www.moea.gov.tw/Mns/DOS/content/wHandMenuFile.ashx?file_id=39012#page=14
+  tw.4942#e22:
+    locator: 第92頁，Supply of Major Raw Materials，鋁板列
+    published_date: null
+    publisher: 嘉彰股份有限公司
+    quote_check: found
+    title: 2025 Annual Report
+    url: https://www.chiachang.com/UserFiles/shareholder/model/M0800013_en_1778056463.pdf#page=96
+  tw.4942#e23:
+    locator: PDF第70頁，工廠登記編號65011903，聯銘貿易主要產品欄
+    published_date: null
+    publisher: 經濟部
+    quote_check: not_found
+    title: 新北市金屬製品製造業工廠名錄
+    url: https://www.moea.gov.tw/mns/DOS/content/wHandMenuFile.ashx?file_id=39012#page=70
+  tw.4942#e24:
+    locator: 服務項目
+    published_date: null
+    publisher: 賀華實業股份有限公司
+    quote_check: found
+    title: 賀華實業股份有限公司
+    url: https://www.harvard-ent.com.tw/index.html
+  tw.4942#e25:
+    locator: 第62頁，主要原料供應狀況
+    published_date: null
+    publisher: 嘉彰股份有限公司
+    quote_check: found
+    title: 114年度年報
+    url: https://www.chiachang.com/UserFiles/shareholder/model/M0800013_tw_1778056463.pdf#page=66
+  tw.4942#e26:
+    locator: PDF第24頁，工廠登記編號65002948
+    published_date: null
+    publisher: 經濟部
+    quote_check: not_found
+    title: 新北市金屬製品製造業工廠名錄
+    url: https://www.moea.gov.tw/mns/DOS/content/wHandMenuFile.ashx?file_id=39012#page=24
+  tw.4942#e27:
+    locator: 第62頁，主要原料供應狀況
+    published_date: null
+    publisher: 嘉彰股份有限公司
+    quote_check: found
+    title: 114年度年報
+    url: https://www.chiachang.com/UserFiles/shareholder/model/M0800013_tw_1778056463.pdf#page=66
+  tw.4942#e28:
+    locator: 公司基本資料，出進口廠商英文名稱
+    published_date: null
+    publisher: 經濟部商業發展署
+    quote_check: found
+    title: 維麒科技股份有限公司商工登記
+    url: https://findbiz.nat.gov.tw/fts/company/86747294?fhl=en
+  tw.4942#e29:
+    locator: 公司基本資料，出進口廠商英文名稱
+    published_date: null
+    publisher: 經濟部商業發展署
+    quote_check: found
+    title: 維鯨企業有限公司商工登記
+    url: https://findbiz.nat.gov.tw/fts/company/70718189
+  tw.4942#e32:
+    locator: 第75頁，關係企業持股
+    published_date: null
+    publisher: 嘉彰股份有限公司
+    quote_check: found
+    title: 114年度年報
+    url: https://www.chiachang.com/UserFiles/shareholder/model/M0800013_tw_1778056463.pdf#page=79
+  tw.4942#e33:
+    locator: 第18頁，附註十，CHIA CORPORATION、TARCOOLA TRADING LIMITED與蘇州子公司各列
+    published_date: '2026-11-11'
+    publisher: 嘉彰股份有限公司
+    quote_check: found
+    title: 115及114年第3季合併財務報告
+    url: https://www.chiachang.com/UserFiles/shareholder/model/M0700004_tw_1794386360.pdf#page=18
+  tw.4942#e34:
+    locator: 第75頁，HUGE LINE INTERNATIONAL LIMITED持股
+    published_date: null
+    publisher: 嘉彰股份有限公司
+    quote_check: found
+    title: 114年度年報
+    url: https://www.chiachang.com/UserFiles/shareholder/model/M0800013_tw_1778056463.pdf#page=79
+  tw.4942#e35:
+    locator: 第18頁，附註十，GOLDSKY ENTERPRISES LIMITED列及各期股權欄
+    published_date: '2026-11-11'
+    publisher: 嘉彰股份有限公司
+    quote_check: found
+    title: 115及114年第3季合併財務報告
+    url: https://www.chiachang.com/UserFiles/shareholder/model/M0700004_tw_1794386360.pdf#page=18
+  tw.4942#e36:
+    locator: 第75頁，嘉能開發持股
+    published_date: null
+    publisher: 嘉彰股份有限公司
+    quote_check: found
+    title: 114年度年報
+    url: https://www.chiachang.com/UserFiles/shareholder/model/M0800013_tw_1778056463.pdf#page=79
+  tw.4942#e37:
+    locator: 第75頁，嘉彰科技（越南）有限公司持股
+    published_date: null
+    publisher: 嘉彰股份有限公司
+    quote_check: found
+    title: 114年度年報
+    url: https://www.chiachang.com/UserFiles/shareholder/model/M0800013_tw_1778056463.pdf#page=79
+  tw.4942#e38:
+    locator: 第4頁，營運據點，嘉彰科技（越南）
+    published_date: '2026-11-26'
+    publisher: 嘉彰股份有限公司
+    quote_check: found
+    title: 2026年度法人說明會
+    url: https://www.chiachang.com/UserFiles/shareholder/photo/P0800003_tw_1795681979.pdf
+  tw.4942#e39:
+    locator: 第8頁，越南廠投產
+    published_date: '2026-11-26'
+    publisher: 嘉彰股份有限公司
+    quote_check: found
+    title: 2026年度法人說明會
+    url: https://www.chiachang.com/UserFiles/shareholder/photo/P0800003_tw_1795681979.pdf
+  tw.4942#e40:
+    locator: 第8頁，成本及費用影響
+    published_date: '2026-11-26'
+    publisher: 嘉彰股份有限公司
+    quote_check: found
+    title: 2026年度法人說明會
+    url: https://www.chiachang.com/UserFiles/shareholder/photo/P0800003_tw_1795681979.pdf
+  tw.4942#e41:
+    locator: 第18頁，附註十，HUGE LINE INTERNATIONAL LIMITED與寧波子公司列
+    published_date: '2026-11-11'
+    publisher: 嘉彰股份有限公司
+    quote_check: found
+    title: 115及114年第3季合併財務報告
+    url: https://www.chiachang.com/UserFiles/shareholder/model/M0700004_tw_1794386360.pdf#page=18
+  tw.4942#e42:
+    locator: 第18頁，附註十，HUGE LINE INTERNATIONAL LIMITED與南京子公司列
+    published_date: '2026-11-11'
+    publisher: 嘉彰股份有限公司
+    quote_check: not_found
+    title: 115及114年第3季合併財務報告
+    url: https://www.chiachang.com/UserFiles/shareholder/model/M0700004_tw_1794386360.pdf#page=18
+  tw.4942#e43:
+    locator: 第18頁，附註十，註二
+    published_date: '2026-11-11'
+    publisher: 嘉彰股份有限公司
+    quote_check: found
+    title: 115及114年第3季合併財務報告
+    url: https://www.chiachang.com/UserFiles/shareholder/model/M0700004_tw_1794386360.pdf#page=18
+  tw.4942#e44:
+    locator: 第29頁，附註十，投資子公司
+    published_date: null
+    publisher: 嘉彰股份有限公司
+    quote_check: found
+    title: 114及113年度個體財務報告
+    url: https://www.chiachang.com/UserFiles/shareholder/model/M0800010_tw_1773219408.pdf#page=29
+  tw.4942#e45:
+    locator: 開工新聞首段
+    published_date: '2024-07-13'
+    publisher: Hai Long Construction Joint Stock Company
+    quote_check: found
+    title: Chia Chang Vietnam Factory Phase 1 Groundbreaking
+    url: https://en.hailongjsc.vn/khoi-cong-nha-may-cong-nghe-chia-chang-viet-nam-giai-doan-1-tai-ha-nam/
+  tw.4942#e46:
+    locator: 承包範圍及一期工程介紹
+    published_date: null
+    publisher: Hai Long Construction Joint Stock Company
+    quote_check: found
+    title: Nhà máy Chia Chang Việt Nam – Giai đoạn 1
+    url: https://hailongjsc.vn/du-an/du-an-nha-may-chia-chang-viet-nam-giai-doan-1/
+  tw.4942#e47:
+    locator: 第19頁，附註十二，不動產、廠房及設備
+    published_date: '2026-11-11'
+    publisher: 嘉彰股份有限公司
+    quote_check: found
+    title: 115及114年第3季合併財務報告
+    url: https://www.chiachang.com/UserFiles/shareholder/model/M0700004_tw_1794386360.pdf#page=19
+  tw.4942#e48:
+    locator: 第31頁，附註十，註二，艾帝爾增資決議
+    published_date: null
+    publisher: 嘉彰股份有限公司
+    quote_check: found
+    title: 114及113年度合併財務報告
+    url: https://www.chiachang.com/UserFiles/shareholder/model/M0800009_tw_1773219360.pdf#page=31
+  tw.4942#e49:
+    locator: 第31頁，附註十，註二，嘉能開發認購金額及持股
+    published_date: null
+    publisher: 嘉彰股份有限公司
+    quote_check: found
+    title: 114及113年度合併財務報告
+    url: https://www.chiachang.com/UserFiles/shareholder/model/M0800009_tw_1773219360.pdf#page=31
+  tw.4942#e50:
+    locator: 第67頁，產學合作
+    published_date: null
+    publisher: 嘉彰股份有限公司
+    quote_check: found
+    title: 2024永續報告書
+    url: https://www.chiachang.com/UserFiles/shareholder/model/M1500003_en_1756197399.pdf#page=68

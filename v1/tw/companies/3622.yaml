@@ -17,140 +17,719 @@ industry:
   l3: elec.wire_cable
   l3_name: 電線電纜
   l3_name_en: Wires & Cables
-primary_chain_position: not_applicable
-summary_short: 以高壓電纜附屬器材為主要營收，另製造觸控面板並提供顯示貼合與組裝。
-summary_long: 洋華經營機電與光電兩類業務，公司發言人揭露2025年兩者營收約為八比二，機電為主要收入來源。機電產品包含高壓電纜接續匣、終端匣與保護裝置，應用於電纜連接、防護及電力傳輸。光電產品包括電容式觸控面板、保護玻璃與表面處理，並提供電子紙前導光開發、顯示器全貼合及整機組裝服務。電容式產品涵蓋G/F/F、GF1與G/G結構。官網2025年溫室氣體盤查資料列示的子公司包括洋華光電（越南）責任有限公司與台灣適而優股份有限公司。
+primary_chain_position: midstream
+summary_short: 以高壓電纜接續匣、終端匣及保護裝置為主要營收來源，另供應觸控面板與貼合組裝服務。
+summary_long: 2025年洋華合併營收中，電線電纜器材占82.43%，觸控面板占17.57%。機電事業製造69及161 kV交連PE電纜用接續匣、終端匣及被覆保護裝置，台電是主要終端客戶，合機電線電纜也向洋華採購。洋華與日本古河電工合作導入高壓電纜附件技術，並向其採購原料。光電事業的觸控面板應用於工控、醫療及車載設備，並提供顯示模組貼合、電子紙貼合及監視器組裝服務。光電事業主要生產據點位於越南河內，間接全資子公司洋華越南從事觸控面板製造及銷售。
 segments:
 - evidence_ids:
-  - e2
-  id: seg_mechanical
-  name: 機電業務（約數）
+  - e02
+  - e03
+  id: electromechanical
+  name: 機電事業群（電線電纜器材）
   period: '2025'
-  revenue_share_pct: 80
+  revenue_share_pct: 82.43
 - evidence_ids:
-  - e2
-  id: seg_optoelectronics
-  name: 光電業務（約數）
+  - e02
+  - e03
+  id: optoelectronics
+  name: 光電事業群（觸控面板）
   period: '2025'
-  revenue_share_pct: 20
+  revenue_share_pct: 17.57
 main_theme: theme.power_grid
 themes:
 - also: []
-  stage: equipment
+  stage: materials
   theme: theme.power_grid
-  tier: midstream
+  tier: upstream
 relations:
-  subsidiaries:
-  - as_of: 2025-12
+  competitors:
+  - as_of: 2026-04
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 台灣營運子公司
+    detail: 投射式電容觸控模組
     details:
-    - 台灣營運子公司
-    edge: e0cdd3727d1d6
+    - 投射式電容觸控模組
+    edge: efa92917c22b5
     evidence_level: primary
-    id: org.台灣適而優股份有限公司
+    id: tw.3673
+    name: TPK-KY
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  customers:
+  - as_of: '2025-12-31'
+    confidence: ai_cross_checked
+    counterparty_shares:
+    - as_of: 2025-12
+      basis: purchases
+      of: tw.1618
+      pct: 7.58
+    detail: 產銷分工進貨
+    details:
+    - 產銷分工進貨
+    - 受託安裝工程
+    - 機電產品及電纜接續器材
+    edge: e233ac0c5aeee
+    evidence_level: primary
+    id: tw.1618
+    name: 合機
+    ranking_basis: disclosed
+    share_basis: revenue
+    share_pct: 16.02
+    weight: 2
+  - as_of: 2026-09
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 電纜接續匣及終端匣
+    details:
+    - 電纜接續匣及終端匣
+    edge: e9dfb317171aa
+    evidence_level: primary
+    id: org.taipower
+    name: 台灣電力公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  partners:
+  - as_of: 2024-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 高壓電纜附屬器材技術移轉
+    details:
+    - 高壓電纜附屬器材技術移轉
+    edge: e400469ca1ead
+    evidence_level: primary
+    id: jp.5801
+    name: 古河電工
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  subsidiaries:
+  - as_of: '2026-09-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 電線電纜附屬配件製造
+    details:
+    - 電線電纜附屬配件製造
+    edge: eb98b5f5bbf74
+    evidence_level: primary
+    id: org.taiwan-viscas
     name: 台灣適而優股份有限公司
     ranking_basis: unranked
     share_basis: null
     share_pct: null
     weight: 1
-  - as_of: 2025-12
+  - as_of: '2026-09-30'
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 越南營運子公司
+    detail: 光電產品售後服務
     details:
-    - 越南營運子公司
-    edge: ede7c2cb63b8b
+    - 光電產品售後服務
+    edge: e7b1b7fc37bc8
     evidence_level: primary
-    id: org.洋華光電-越南-責任有限公司
-    name: 洋華光電(越南)責任有限公司
+    id: org.teng-yang-optoelectronics-huizhou
+    name: 騰洋光電(惠州)有限公司
     ranking_basis: unranked
     share_basis: null
     share_pct: null
     weight: 1
+  - as_of: '2026-09-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 越南河內觸控面板製造及銷售
+    details:
+    - 越南河內觸控面板製造及銷售
+    edge: ecdda452bae51
+    evidence_level: primary
+    id: org.young-fast-optoelectronics-vietnam
+    name: Young Fast Optoelectronics (VIETNAM) Co., Ltd.
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-09-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 轉投資持股公司
+    details:
+    - 轉投資持股公司
+    edge: e934df5bdecb2
+    evidence_level: primary
+    id: org.young-fast-samoa
+    name: Young Fast (SAMOA) Co., Ltd.
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  suppliers:
+  - as_of: '2025-12-31'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 集團內電線電纜附屬配件供應
+    details:
+    - 集團內電線電纜附屬配件供應
+    edge: e5c0451134bdc
+    evidence_level: primary
+    id: org.taiwan-viscas
+    name: 台灣適而優股份有限公司
+    ranking_basis: disclosed
+    share_basis: purchases
+    share_pct: 29.05
+    weight: 1
+  - as_of: '2025-12-31'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 集團內觸控面板供應
+    details:
+    - 集團內觸控面板供應
+    edge: ec1ebd7bc2655
+    evidence_level: primary
+    id: org.young-fast-optoelectronics-vietnam
+    name: Young Fast Optoelectronics (VIETNAM) Co., Ltd.
+    ranking_basis: disclosed
+    share_basis: purchases
+    share_pct: 22.6
+    weight: 1
+  - as_of: '2025-12-31'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 觸控面板用導電薄膜
+    details:
+    - 觸控面板用導電薄膜
+    edge: e5a066405dcc5
+    evidence_level: primary
+    id: cn.003015
+    name: 江蘇日久光電股份有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2025-12-31'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 電纜附屬器材原物料
+    details:
+    - 電纜附屬器材原物料
+    edge: ec9ad260f5018
+    evidence_level: primary
+    id: jp.5801
+    name: 古河電工
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2025-12-31'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 觸控面板用導電薄膜
+    details:
+    - 觸控面板用導電薄膜
+    edge: ea76059ed6a2b
+    evidence_level: primary
+    id: jp.6988
+    name: 日東電工株式会社
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2025-12-31'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 觸控面板用導電薄膜
+    details:
+    - 觸控面板用導電薄膜
+    edge: e0ccbc2d2074d
+    evidence_level: primary
+    id: org.oike-industry
+    name: 尾池工業株式会社
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-11-13'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 桃園觀音不動產租賃
+    details:
+    - 桃園觀音不動產租賃
+    edge: ef46aba830054
+    evidence_level: primary
+    id: tw.1618
+    name: 合機
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  transactions:
+  - amount: null
+    as_of: '2025-12-31'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 投資全鴻精研10.06%股權
+    details:
+    - 投資全鴻精研10.06%股權
+    edge: e3cda8b8ce542
+    event_date: '2025-09-16'
+    events:
+    - amount: null
+      detail: 投資全鴻精研10.06%股權
+      event_date: '2025-09-16'
+    evidence_level: primary
+    id: org.glochem-manufacturing
+    name: 全鴻精研股份有限公司
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: null
+    as_of: '2025-04-08'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 董事會核准第三地合資設立公司案
+    details:
+    - 董事會核准第三地合資設立公司案
+    edge: e70119e73110e
+    event_date: '2025-04-08'
+    events:
+    - amount: null
+      detail: 董事會核准第三地合資設立公司案
+      event_date: '2025-04-08'
+    evidence_level: primary
+    id: org.guangdong-dexing-microelectronics
+    name: 廣東德星微電子有限公司
+    ranking_basis: unranked
+    role: party
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: null
+    as_of: '2024-12-31'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 新增海通電力工程策略持股
+    details:
+    - 新增海通電力工程策略持股
+    edge: ee30eb40c16c1
+    event_date: null
+    events:
+    - amount: null
+      detail: 新增海通電力工程策略持股
+      event_date: null
+    evidence_level: primary
+    id: org.hitune-power
+    name: 海通電力工程有限公司
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: null
+    as_of: 2025-03
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 錸洋科技股權處分
+    details:
+    - 錸洋科技股權處分
+    edge: eabb947a43167
+    event_date: '2025-02-17'
+    events:
+    - amount: null
+      detail: 錸洋科技股權處分
+      event_date: '2025-02-17'
+    evidence_level: primary
+    id: org.hou-ju-energy-development
+    name: 厚聚能源開發股份有限公司
+    ranking_basis: unranked
+    role: seller
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: 新台幣7,556千元
+    as_of: '2025-05-22'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 取得承鴻光電19%股權
+    details:
+    - 取得承鴻光電19%股權
+    edge: e5a523748841b
+    event_date: '2025-04-08'
+    events:
+    - amount: 新台幣7,556千元
+      detail: 取得承鴻光電19%股權
+      event_date: '2025-04-08'
+    evidence_level: primary
+    id: org.innvaslinx
+    name: 承鴻光電股份有限公司
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: null
+    as_of: '2024-12-31'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 首次列報志航科技策略持股
+    details:
+    - 首次列報志航科技策略持股
+    edge: e5a68dc221861
+    event_date: null
+    events:
+    - amount: null
+      detail: 首次列報志航科技策略持股
+      event_date: null
+    evidence_level: primary
+    id: org.zhi-hang-technology
+    name: 志航科技股份有限公司
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: 新台幣43,286,196元及1,308,814元
+    as_of: '2026-11-13'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 承租觀音區土地、建築物及地下室
+    details:
+    - 承租觀音區土地、建築物及地下室
+    edge: ec36d3334d55d
+    event_date: '2026-11-13'
+    events:
+    - amount: 新台幣43,286,196元及1,308,814元
+      detail: 承租觀音區土地、建築物及地下室
+      event_date: '2026-11-13'
+    evidence_level: primary
+    id: tw.1618
+    name: 合機
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+unresolved_mentions:
+- 2025年度年報以代號列示的機電客戶C及A
+- 2025年度年報以代號列示的機電主要供應商A及B
+- 年報以簡稱列示的玻璃供應商凱茂及成達，交易法人全名待確認
+- 公司未具名的海外高壓電纜器材金屬部品客戶
+- 公司未具名的液晶顯示器模組合作廠商
 website: www.yfo.com.tw
 tax_id: '80260061'
 incorporated: '2002-07-30'
 listed: '2009-03-25'
-as_of: '2026-10-20'
+as_of: '2026-12-03'
 confidence: ai_cross_checked
 has_research: true
 evidence:
+  tw.3622#e02:
+    locator: 第65頁，主要產品之營業比重
+    published_date: '2026-04-30'
+    publisher: 洋華光電股份有限公司
+    quote_check: found
+    title: 洋華光電一一四年度年報
+    url: https://www.yfo.com.tw/_i/assets/upload/files/115%E5%B9%B4%E8%82%A1%E6%9D%B1%E6%9C%83%E5%B9%B4%E5%A0%B10424-%E5%85%AD%E6%A0%A1%281%29.pdf#page=69
+  tw.3622#e03:
+    locator: 第43頁，附註六（二十），114年度光電、機電及合計欄
+    published_date: '2026-03-04'
+    publisher: 洋華光電股份有限公司
+    quote_check: found
+    title: 洋華光電2025年度合併財務報告
+    url: https://www.yfo.com.tw/_i/assets/file/financemerge/c1b574df457a7e322b2510de7e8a2775.pdf#page=45
+  tw.3622#e04:
+    locator: 第44頁，附註十四，115年1月至9月光電、機電及合計欄
+    published_date: '2026-11-13'
+    publisher: 洋華光電股份有限公司
+    quote_check: found
+    title: 洋華光電2026年第三季合併財務報告
+    url: https://www.yfo.com.tw/_i/assets/file/financemerge/95baea1c01cda0d224be17099892b8c9.pdf#page=45
+  tw.3622#e05:
+    locator: 第66頁，公司目前之商品(服務)項目第10至12項
+    published_date: '2026-04-30'
+    publisher: 洋華光電股份有限公司
+    quote_check: found
+    title: 洋華光電一一四年度年報
+    url: https://www.yfo.com.tw/_i/assets/upload/files/115%E5%B9%B4%E8%82%A1%E6%9D%B1%E6%9C%83%E5%B9%B4%E5%A0%B10424-%E5%85%AD%E6%A0%A1%281%29.pdf#page=70
+  tw.3622#e06:
+    locator: 光電事業產品選單
+    published_date: null
+    publisher: 洋華光電股份有限公司
+    quote_check: found
+    title: 洋華光電官網解決方案選單
+    url: https://www.yfo.com.tw/financemerge_tw.php
+  tw.3622#e07:
+    locator: 第3頁，一一五年度營業計劃概要，光電事業群
+    published_date: '2026-04-30'
+    publisher: 洋華光電股份有限公司
+    quote_check: found
+    title: 洋華光電一一四年度年報
+    url: https://www.yfo.com.tw/_i/assets/upload/files/115%E5%B9%B4%E8%82%A1%E6%9D%B1%E6%9C%83%E5%B9%B4%E5%A0%B10424-%E5%85%AD%E6%A0%A1%281%29.pdf#page=7
+  tw.3622#e08:
+    locator: 組裝服務介紹
+    published_date: null
+    publisher: 洋華光電股份有限公司
+    quote_check: found
+    title: 洋華光電Monitor／整機組裝
+    url: https://www.yfo.com.tw/product_tw.php?id=99
+  tw.3622#e09:
+    locator: 第56頁，電線電纜附屬器材產業結構
+    published_date: null
+    publisher: 洋華光電股份有限公司
+    quote_check: unreachable
+    title: 洋華光電2024 ESG永續報告書
+    url: https://www.yfo.com.tw/_i/assets/upload/files/%E6%B4%8B%E8%8F%AF%E5%85%89%E9%9B%BB-2024ESG%E6%B0%B8%E7%BA%8C%E5%A0%B1%E6%9B%B8_0828.pdf#page=57
   tw.3622#e10:
-    locator: 製程整合服務
-    published_date: null
+    locator: 第66頁，公司目前之商品(服務)項目第4至6項
+    published_date: '2026-04-30'
     publisher: 洋華光電股份有限公司
     quote_check: found
-    title: Monitor／整機組裝
-    url: https://www.yfo.com.tw/productdetail_tw.php?id=116
+    title: 洋華光電一一四年度年報
+    url: https://www.yfo.com.tw/_i/assets/upload/files/115%E5%B9%B4%E8%82%A1%E6%9D%B1%E6%9C%83%E5%B9%B4%E5%A0%B10424-%E5%85%AD%E6%A0%A1%281%29.pdf#page=70
   tw.3622#e11:
-    locator: 一、溫室氣體盤查；2024及2025年表格，母公司小計與子公司小計之間兩列
-    published_date: null
+    locator: 第1頁，致股東報告書
+    published_date: '2026-04-30'
     publisher: 洋華光電股份有限公司
     quote_check: found
-    title: 環境永續
-    url: https://www.yfo.com.tw/esg_tw.php?id=103
+    title: 洋華光電一一四年度年報
+    url: https://www.yfo.com.tw/_i/assets/upload/files/115%E5%B9%B4%E8%82%A1%E6%9D%B1%E6%9C%83%E5%B9%B4%E5%A0%B10424-%E5%85%AD%E6%A0%A1%281%29.pdf#page=5
   tw.3622#e12:
-    locator: 印刷頁54，本公司投資及綜合持股比例；2024年12月31日
+    locator: 台灣電力股份有限公司台北供電區營運處案號4701500085，投標與決標結果
+    published_date: null
+    publisher: 標案智庫
+    quote_check: found
+    title: 絕緣接續匣及屋外型電纜終端匣等乙批
+    url: https://tenders.insightarise.com/tender/3.13.31.90/4701500085
+  tw.3622#e13:
+    locator: 第58頁，附註十三（一）第4項，關係人進銷貨表
+    published_date: '2026-03-04'
+    publisher: 洋華光電股份有限公司
+    quote_check: found
+    title: 洋華光電2025年度合併財務報告
+    url: https://www.yfo.com.tw/_i/assets/file/financemerge/c1b574df457a7e322b2510de7e8a2775.pdf#page=60
+  tw.3622#e14:
+    locator: 第53頁，附註七（一），關係人名稱及關係
+    published_date: '2026-03-04'
+    publisher: 洋華光電股份有限公司
+    quote_check: found
+    title: 洋華光電2025年度合併財務報告
+    url: https://www.yfo.com.tw/_i/assets/file/financemerge/c1b574df457a7e322b2510de7e8a2775.pdf#page=55
+  tw.3622#e15:
+    locator: 2025年案場資料，電纜與關鍵性器材製造商
+    published_date: null
+    publisher: 海通電力工程有限公司
+    quote_check: found
+    title: 161kV 南科–麻工一線（東學併–南科備用線）
+    url: https://hitune-power.com/161kv-nanke-magong-circuit-i-dongxue-nanke-spare-line/
+  tw.3622#e16:
+    locator: 公司沿革及機電技術合作
     published_date: null
     publisher: 洋華光電股份有限公司
     quote_check: found
-    title: 洋華光電股份有限公司113年度年報
-    url: https://www.yfo.com.tw/_i/assets/upload/files/2025%20annual%20report.pdf
-  tw.3622#e2:
-    locator: 李宜秦報導；發言人何逢有說明營收組成段落
-    published_date: '2026-01-19'
-    publisher: MoneyDJ理財網
-    quote_check: found
-    title: 洋華增設光電產線，有望帶動業績上揚
-    url: https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=4c89669e-d54a-4b80-9dd8-34733bf30481
-  tw.3622#e3:
-    locator: 印刷頁60，主要產品之營業比重；113年度欄
-    published_date: null
-    publisher: 洋華光電股份有限公司
-    quote_check: found
-    title: 洋華光電股份有限公司113年度年報
-    url: https://www.yfo.com.tw/_i/assets/upload/files/2025%20annual%20report.pdf
-  tw.3622#e4:
-    locator: 電力電纜附屬器材自製能力段落
-    published_date: null
-    publisher: 洋華光電股份有限公司
-    quote_check: found
-    title: 公司簡介
+    title: 洋華光電公司簡介
     url: https://www.yfo.com.tw/about_tw_1.php
-  tw.3622#e5:
-    locator: 產品說明
+  tw.3622#e17:
+    locator: 第1頁，公司名稱與證券代碼
+    published_date: null
+    publisher: 古河電気工業株式会社
+    quote_check: found
+    title: コーポレートガバナンス
+    url: https://www.furukawa.co.jp/company/pdf/governance.pdf#page=1
+  tw.3622#e18:
+    locator: 第57頁，供應鏈風險評估
+    published_date: null
+    publisher: 洋華光電股份有限公司
+    quote_check: unreachable
+    title: 洋華光電2024 ESG永續報告書
+    url: https://www.yfo.com.tw/_i/assets/upload/files/%E6%B4%8B%E8%8F%AF%E5%85%89%E9%9B%BB-2024ESG%E6%B0%B8%E7%BA%8C%E5%A0%B1%E6%9B%B8_1027.pdf#page=58
+  tw.3622#e19:
+    locator: 第73頁，主要原料之供應狀況，古河列
+    published_date: '2026-04-30'
+    publisher: 洋華光電股份有限公司
+    quote_check: found
+    title: 洋華光電一一四年度年報
+    url: https://www.yfo.com.tw/_i/assets/upload/files/115%E5%B9%B4%E8%82%A1%E6%9D%B1%E6%9C%83%E5%B9%B4%E5%A0%B10424-%E5%85%AD%E6%A0%A1%281%29.pdf#page=77
+  tw.3622#e20:
+    locator: 第73頁，主要原料之供應狀況，薄膜列
+    published_date: '2026-04-30'
+    publisher: 洋華光電股份有限公司
+    quote_check: found
+    title: 洋華光電一一四年度年報
+    url: https://www.yfo.com.tw/_i/assets/upload/files/115%E5%B9%B4%E8%82%A1%E6%9D%B1%E6%9C%83%E5%B9%B4%E5%A0%B10424-%E5%85%AD%E6%A0%A1%281%29.pdf#page=77
+  tw.3622#e21:
+    locator: オプトロニクス，產品項目
+    published_date: null
+    publisher: 日東電工株式会社
+    quote_check: unreachable
+    title: 3つの事業セグメント
+    url: https://www.nitto.com/jp/ja/ir/individual/business/
+  tw.3622#e22:
+    locator: ITO導電薄膜，知名外國企業
+    published_date: null
+    publisher: 證券櫃檯買賣中心
+    quote_check: not_found
+    title: 觸控面板產業鏈簡介
+    url: https://ic.tpex.org.tw/introduce.php?ic=H000
+  tw.3622#e23:
+    locator: 第1頁，公司名稱及證券資料
+    published_date: '2021-04-12'
+    publisher: 江蘇日久光電股份有限公司
+    quote_check: found
+    title: 江蘇日久光電股份有限公司2020年年度報告摘要
+    url: https://static.cninfo.com.cn/finalpage/2021-04-12/1209668851.PDF#page=1
+  tw.3622#e24:
+    locator: 投射式電容觸控產品模組
+    published_date: null
+    publisher: TPK Holding Co., Ltd.
+    quote_check: found
+    title: TPK宸鴻科技集團觸控模組
+    url: https://www.tpk.com/tw/kernel/touchcontrol
+  tw.3622#e25:
+    locator: 第10頁，附註四（二）第2項，子公司名稱、業務性質及各期持股表
+    published_date: '2026-11-13'
+    publisher: 洋華光電股份有限公司
+    quote_check: found
+    title: 洋華光電2026年第三季合併財務報告
+    url: https://www.yfo.com.tw/_i/assets/file/financemerge/95baea1c01cda0d224be17099892b8c9.pdf#page=11
+  tw.3622#e26:
+    locator: 第57頁，供應鏈風險評估
+    published_date: null
+    publisher: 洋華光電股份有限公司
+    quote_check: unreachable
+    title: 洋華光電2024 ESG永續報告書
+    url: https://www.yfo.com.tw/_i/assets/upload/files/%E6%B4%8B%E8%8F%AF%E5%85%89%E9%9B%BB-2024ESG%E6%B0%B8%E7%BA%8C%E5%A0%B1%E6%9B%B8_0828.pdf#page=58
+  tw.3622#e27:
+    locator: 第58頁，附註十三（一）第4項，適而優進貨列
+    published_date: '2026-03-04'
+    publisher: 洋華光電股份有限公司
+    quote_check: found
+    title: 洋華光電2025年度合併財務報告
+    url: https://www.yfo.com.tw/_i/assets/file/financemerge/c1b574df457a7e322b2510de7e8a2775.pdf#page=60
+  tw.3622#e28:
+    locator: 第58頁，附註十三（一）第4項，洋華越南進貨列
+    published_date: '2026-03-04'
+    publisher: 洋華光電股份有限公司
+    quote_check: found
+    title: 洋華光電2025年度合併財務報告
+    url: https://www.yfo.com.tw/_i/assets/file/financemerge/c1b574df457a7e322b2510de7e8a2775.pdf#page=60
+  tw.3622#e29:
+    locator: 第6項，交易相對人
+    published_date: '2026-11-13'
+    publisher: 公開資訊觀測站，洋華光電股份有限公司申報
+    quote_check: found
+    title: 公告本公司向關係人取得使用權資產
+    url: https://mopsov.twse.com.tw/mops/web/ajax_t05st01?firstin=true&step=2&off=1&TYPEK=sii&co_id=3622&seq_no=2&spoke_date=20261113&spoke_time=173626
+  tw.3622#e30:
+    locator: 第5項，經建五路22號
+    published_date: '2026-11-13'
+    publisher: 公開資訊觀測站，洋華光電股份有限公司申報
+    quote_check: found
+    title: 公告本公司向關係人取得使用權資產
+    url: https://mopsov.twse.com.tw/mops/web/ajax_t05st01?firstin=true&step=2&off=1&TYPEK=sii&co_id=3622&seq_no=2&spoke_date=20261113&spoke_time=173626
+  tw.3622#e31:
+    locator: 第5項，經建二路26號
+    published_date: '2026-11-13'
+    publisher: 公開資訊觀測站，洋華光電股份有限公司申報
+    quote_check: found
+    title: 公告本公司向關係人取得使用權資產
+    url: https://mopsov.twse.com.tw/mops/web/ajax_t05st01?firstin=true&step=2&off=1&TYPEK=sii&co_id=3622&seq_no=2&spoke_date=20261113&spoke_time=173626
+  tw.3622#e32:
+    locator: 2025年4月8日第八屆第八次董事會，第5項
     published_date: null
     publisher: 洋華光電股份有限公司
     quote_check: found
-    title: 屋內／屋外型電纜終端匣EB-A
-    url: https://www.yfo.com.tw/productdetail_tw.php?id=112
-  tw.3622#e6:
-    locator: 產品介紹
+    title: 洋華光電2025年董事會議事錄
+    url: https://www.yfo.com.tw/_i/assets/upload/files/2025%E8%91%A3%E4%BA%8B%E6%9C%83%E8%AD%B0%E4%BA%8B%E9%8C%84.pdf#page=1
+  tw.3622#e33:
+    locator: 第27頁，附註六（八），採用權益法之投資
+    published_date: '2026-03-04'
+    publisher: 洋華光電股份有限公司
+    quote_check: found
+    title: 洋華光電2025年度合併財務報告
+    url: https://www.yfo.com.tw/_i/assets/file/financemerge/c1b574df457a7e322b2510de7e8a2775.pdf#page=29
+  tw.3622#e34:
+    locator: 第53頁，附註七（一）註二
+    published_date: '2026-03-04'
+    publisher: 洋華光電股份有限公司
+    quote_check: found
+    title: 洋華光電2025年度合併財務報告
+    url: https://www.yfo.com.tw/_i/assets/file/financemerge/c1b574df457a7e322b2510de7e8a2775.pdf#page=55
+  tw.3622#e35:
+    locator: 2025年9月16日第八屆第十一次董事會，第4項
     published_date: null
     publisher: 洋華光電股份有限公司
     quote_check: found
-    title: 電容式觸控面板
-    url: https://www.yfo.com.tw/productdetail_tw.php?id=114
-  tw.3622#e7:
-    locator: 產品標題及介紹
+    title: 洋華光電2025年董事會議事錄
+    url: https://www.yfo.com.tw/_i/assets/upload/files/2025%E8%91%A3%E4%BA%8B%E6%9C%83%E8%AD%B0%E4%BA%8B%E9%8C%84.pdf#page=2
+  tw.3622#e36:
+    locator: 第58頁，附註十三（一）有價證券持有表，全鴻精研列
+    published_date: '2026-03-04'
+    publisher: 洋華光電股份有限公司
+    quote_check: found
+    title: 洋華光電2025年度合併財務報告
+    url: https://www.yfo.com.tw/_i/assets/file/financemerge/c1b574df457a7e322b2510de7e8a2775.pdf#page=60
+  tw.3622#e37:
+    locator: 董監事資料，第0007列
+    published_date: null
+    publisher: 經濟部商業發展署
+    quote_check: found
+    title: 全鴻精研股份有限公司商工登記公示資料
+    url: https://findbiz.nat.gov.tw/fts/company/42562951
+  tw.3622#e38:
+    locator: 2025年4月8日第八屆第八次董事會，第4項
     published_date: null
     publisher: 洋華光電股份有限公司
     quote_check: found
-    title: 電子紙顯示器EPD／ChLCD前導光貼合技術
-    url: https://www.yfo.com.tw/productdetail_tw.php?id=117
-  tw.3622#e8:
-    locator: 保護玻璃產品介紹
+    title: 洋華光電2025年董事會議事錄
+    url: https://www.yfo.com.tw/_i/assets/upload/files/2025%E8%91%A3%E4%BA%8B%E6%9C%83%E8%AD%B0%E4%BA%8B%E9%8C%84.pdf#page=1
+  tw.3622#e39:
+    locator: 第22頁，附註六（二），金融資產處分
+    published_date: '2026-03-04'
+    publisher: 洋華光電股份有限公司
+    quote_check: found
+    title: 洋華光電2025年度合併財務報告
+    url: https://www.yfo.com.tw/_i/assets/file/financemerge/c1b574df457a7e322b2510de7e8a2775.pdf#page=24
+  tw.3622#e40:
+    locator: 公告20250200005200，董事會決議要旨第1、2款
+    published_date: '2025-02-18'
+    publisher: 錸洋科技股份有限公司
+    quote_check: not_found
+    title: 錸洋科技簡易股份轉換之相關公告
+    url: https://serv.gcis.nat.gov.tw/pap/detail/202502000052/00
+  tw.3622#e41:
+    locator: 第23頁，附註六（三），2024及2023年底非流動權益工具比較表
+    published_date: '2025-02-27'
+    publisher: 洋華光電股份有限公司
+    quote_check: found
+    title: 洋華光電2024年度合併財務報告
+    url: https://www.yfo.com.tw/_i/assets/file/financemerge/013501f5b9004885d853afed7d7643c4.pdf#page=25
+  tw.3622#e42:
+    locator: 第56頁，附註十三（一）有價證券持有表，志航科技列
+    published_date: '2025-02-27'
+    publisher: 洋華光電股份有限公司
+    quote_check: found
+    title: 洋華光電2024年度合併財務報告
+    url: https://www.yfo.com.tw/_i/assets/file/financemerge/013501f5b9004885d853afed7d7643c4.pdf#page=58
+  tw.3622#e43:
+    locator: 第56頁，附註十三（一）有價證券持有表，海通電力工程列及註三
+    published_date: '2025-02-27'
+    publisher: 洋華光電股份有限公司
+    quote_check: found
+    title: 洋華光電2024年度合併財務報告
+    url: https://www.yfo.com.tw/_i/assets/file/financemerge/013501f5b9004885d853afed7d7643c4.pdf#page=58
+  tw.3622#e44:
+    locator: 2024年9月24日第八屆第二次臨時董事會
     published_date: null
     publisher: 洋華光電股份有限公司
     quote_check: found
-    title: 強化玻璃／表面處理
-    url: https://www.yfo.com.tw/productdetail_tw.php?id=111
-  tw.3622#e9:
-    locator: 組裝與全貼合技術介紹
+    title: 洋華光電2024年董事會議事錄
+    url: https://www.yfo.com.tw/_i/assets/upload/files/2024%20boardmeetingminutes.pdf#page=1
+  tw.3622#e45:
+    locator: 管理政策及減量目標，溫室氣體策略第3項
     published_date: null
     publisher: 洋華光電股份有限公司
     quote_check: found
-    title: Monitor／整機組裝
-    url: https://www.yfo.com.tw/productdetail_tw.php?id=116
+    title: 洋華光電環境永續
+    url: https://www.yfo.com.tw/esg_tw.php?id=103

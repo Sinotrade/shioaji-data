@@ -26,37 +26,136 @@ chain_stage:
   stage_name: 板卡、電源、散熱、機構件
   tier: midstream
 primary_chain_position: midstream
-summary_short: 以散熱模組為主要營收，提供液冷模組、CDU及電子零組件。
-summary_long: 泰碩以散熱模組及電子零組件的製造與銷售為主要業務，2025年散熱模組營收占85.37%，其他電子零組件占14.63%。液冷相關研發涵蓋冷卻液分配裝置、GPU直接液冷模組與AI伺服器直接液冷技術，並提供整機散熱系統及機構整合服務，涉及冷板、快速接頭、冷卻管路及分液器等部件。集團製造布局包括泗陽、東莞、蘇州及泰國子公司；其中東莞與蘇州公司分別由香港控股子公司持有，泰國公司則由泰碩與世窗電子共同持有。
+summary_short: 以設計、製造及銷售散熱模組為主，產品涵蓋氣冷、液冷及其他電子零組件。
+summary_long: 泰碩以散熱模組為主要營收來源，2025年占合併營收85.37%，其餘14.63%為讀卡器、NFC模組等電子零組件。散熱產品涵蓋熱管、均溫板與風扇式模組，並提供AI伺服器直接液冷方案，包含冷板、分歧管與冷卻液分配裝置。公司於2026年法說揭露與NVIDIA共同研發供MGX平台使用的液對液冷卻液分配裝置，技鋼科技亦在同年開放運算計畫峰會展示泰碩的800V機型。散熱方案另應用於電動車及5G基地台。泰碩於2024年設立泰國子公司，該子公司於2025年完成建廠用地過戶。
 segments:
 - evidence_ids:
-  - e2
-  - e3
-  id: seg_thermal
+  - e02
+  id: thermal
   name: 散熱模組
   period: '2025'
   revenue_share_pct: 85.37
 - evidence_ids:
-  - e2
-  - e3
-  id: seg_other
+  - e02
+  - e06
+  id: other_components
   name: 其他電子零組件
   period: '2025'
   revenue_share_pct: 14.63
-main_theme: theme.ai_server
+main_theme: theme.ev
 themes:
+- also: []
+  stage: parts
+  theme: theme.ev
+  tier: midstream
 - also: []
   stage: components
   theme: theme.ai_server
   tier: midstream
+- also: []
+  stage: components
+  theme: theme.5g
+  tier: upstream
+- also: []
+  stage: equipment
+  theme: theme.data_center
+  tier: upstream
 - also:
-  - stage: parts
-    tier: upstream
-  stage: modules
+  - stage: modules
+    tier: midstream
+  stage: parts
   theme: theme.liquid_cooling
+  tier: upstream
+- also: []
+  stage: components
+  theme: theme.nvidia
   tier: midstream
 relations:
   customers:
+  - as_of: '2019-11-28'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 5G基地台散熱元件
+    details:
+    - 5G基地台散熱元件
+    edge: e514354a4974a
+    evidence_level: media
+    id: cn.000063
+    name: 中興通訊
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2025-04-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 車用水冷與散熱方案
+    details:
+    - 車用水冷與散熱方案
+    edge: e82664db56e3c
+    evidence_level: media
+    id: cn.002594
+    name: BYD
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2024-06-07'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 伺服器及資料中心水冷方案
+    details:
+    - 伺服器及資料中心水冷方案
+    edge: e004f0a80aaed
+    evidence_level: media
+    id: hk.0992
+    name: Lenovo Group Limited
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2024-06-06'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 投影機水冷方案
+    details:
+    - 投影機水冷方案
+    edge: e05aa404c5429
+    evidence_level: media
+    id: jp.6724
+    name: Epson
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2024-06-07'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 資料中心水冷方案
+    details:
+    - 資料中心水冷方案
+    edge: e79220379aa96
+    evidence_level: media
+    id: org.抖音
+    name: 抖音
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2024-06-07'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 伺服器及資料中心水冷方案
+    details:
+    - 伺服器及資料中心水冷方案
+    edge: e3a0ec8f740e5
+    evidence_level: media
+    id: org.浪潮
+    name: 浪潮
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
   - as_of: '2024-06-05'
     confidence: ai_cross_checked
     counterparty_shares: []
@@ -71,166 +170,632 @@ relations:
     share_basis: null
     share_pct: null
     weight: 1
+  - as_of: '2026-09-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 關係人銷貨
+    details:
+    - 關係人銷貨
+    edge: e18c39b358f1b
+    evidence_level: primary
+    id: tw.6126
+    name: 信音
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  partners:
+  - as_of: '2026-11-02'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 800V CDU聯展與測試
+    details:
+    - 800V CDU聯展與測試
+    edge: e001d16c915e8
+    evidence_level: primary
+    id: org.giga-computing
+    name: 技鋼科技股份有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2024-06-06'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 散熱解決方案導入
+    details:
+    - 散熱解決方案導入
+    edge: e282a4cda3709
+    evidence_level: media
+    id: tw.2376
+    name: 技嘉
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2024-06-07'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 伺服器機櫃冷板導入
+    details:
+    - 伺服器機櫃冷板導入
+    edge: e0e4d73e27be4
+    evidence_level: media
+    id: tw.3013
+    name: 晟銘電
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-07-20'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 共同研發MGX平台液對液CDU
+    details:
+    - 共同研發MGX平台液對液CDU
+    edge: e7c764ad7b41c
+    evidence_level: primary
+    id: us.NVDA
+    name: NVIDIA
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
   subsidiaries:
-  - as_of: '2025-12-31'
+  - as_of: '2026-09-30'
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 直接及間接持有的泰國製造子公司
+    detail: 間接全資製造營運據點
     details:
-    - 直接及間接持有的泰國製造子公司
-    edge: eefdf9537f74b
+    - 間接全資製造營運據點
+    edge: e98821443bb60
     evidence_level: primary
-    id: org.taisol-electronics-thailand-co-ltd
-    name: TaiSol Electronics (Thailand) Co., Ltd.
-    ranking_basis: unranked
-    share_basis: null
-    share_pct: null
-    weight: 1
-  - as_of: '2025-12-31'
-    confidence: ai_cross_checked
-    counterparty_shares: []
-    detail: 直接持有的投資控股及買賣子公司
-    details:
-    - 直接持有的投資控股及買賣子公司
-    edge: e3f4fea781bd6
-    evidence_level: primary
-    id: org.世窗電子-香港-有限公司
-    name: 世窗電子(香港)有限公司
-    ranking_basis: unranked
-    share_basis: null
-    share_pct: null
-    weight: 1
-  - as_of: '2025-12-31'
-    confidence: ai_cross_checked
-    counterparty_shares: []
-    detail: 透過世窗電子持有的製造子公司
-    details:
-    - 透過世窗電子持有的製造子公司
-    edge: ee45c8190fdb6
-    evidence_level: primary
-    id: org.東莞泰碩電子有限公司
+    id: org.dongguan-taisol
     name: 東莞泰碩電子有限公司
     ranking_basis: unranked
     share_basis: null
     share_pct: null
     weight: 1
-  - as_of: '2025-12-31'
+  - as_of: '2026-09-30'
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 直接持有的製造及買賣子公司
+    detail: 東莞泰碩設立電子零組件子公司
     details:
-    - 直接持有的製造及買賣子公司
-    edge: ed62e5586e7a6
+    - 東莞泰碩設立電子零組件子公司
+    edge: e977c5858f57a
     evidence_level: primary
-    id: org.泗陽泰碩電子有限公司
+    id: org.dongguan-taisol-interconnect
+    name: 東莞市泰碩互聯電子有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-09-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 香港投資控股及買賣子公司
+    details:
+    - 香港投資控股及買賣子公司
+    edge: e3b0ab6b390d5
+    evidence_level: primary
+    id: org.shichuang-electronics-hong-kong
+    name: 世窗電子(香港)有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-09-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 直接全資製造營運據點
+    details:
+    - 直接全資製造營運據點
+    edge: ef3c453e0c800
+    evidence_level: primary
+    id: org.siyang-taisol
     name: 泗陽泰碩電子有限公司
     ranking_basis: unranked
     share_basis: null
     share_pct: null
     weight: 1
-  - as_of: '2025-12-31'
+  - as_of: '2026-09-30'
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 直接持有的投資控股子公司
+    detail: 間接全資製造營運據點
     details:
-    - 直接持有的投資控股子公司
-    edge: ed9b70ff2405c
+    - 間接全資製造營運據點
+    edge: e897d2768f28c
     evidence_level: primary
-    id: org.泰碩電子-香港-有限公司
-    name: 泰碩電子(香港)有限公司
-    ranking_basis: unranked
-    share_basis: null
-    share_pct: null
-    weight: 1
-  - as_of: '2025-12-31'
-    confidence: ai_cross_checked
-    counterparty_shares: []
-    detail: 透過泰碩香港持有的製造子公司
-    details:
-    - 透過泰碩香港持有的製造子公司
-    edge: e1bbd24785f97
-    evidence_level: primary
-    id: org.蘇州泰碩電子有限公司
+    id: org.suzhou-taisol
     name: 蘇州泰碩電子有限公司
     ranking_basis: unranked
     share_basis: null
     share_pct: null
     weight: 1
+  - as_of: '2026-09-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 香港投資控股子公司
+    details:
+    - 香港投資控股子公司
+    edge: ea984fff46f97
+    evidence_level: primary
+    id: org.taisol-hong-kong
+    name: 泰碩電子(香港)有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-09-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 泰國製造及買賣子公司
+    details:
+    - 泰國製造及買賣子公司
+    edge: ebc8fb3557896
+    evidence_level: primary
+    id: org.taisol-thailand
+    name: TaiSol Electronics (Thailand) Co., Ltd.
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2025-02
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 前越南子公司完成清算
+    details:
+    - 前越南子公司完成清算
+    edge: e2b20df2a82f4
+    evidence_level: primary
+    id: org.taisol-vietnam
+    name: Vietnam TaiSol Electronics Company Limited
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  suppliers:
+  - as_of: '2026-09-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 集團內部進貨
+    details:
+    - 集團內部進貨
+    edge: e6d39288756eb
+    evidence_level: primary
+    id: org.dongguan-taisol
+    name: 東莞泰碩電子有限公司
+    ranking_basis: disclosed
+    share_basis: purchases
+    share_pct: 45.81
+    weight: 1
+  - as_of: '2026-09-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 集團內部進貨
+    details:
+    - 集團內部進貨
+    edge: e3ddfcc326ad9
+    evidence_level: primary
+    id: org.suzhou-taisol
+    name: 蘇州泰碩電子有限公司
+    ranking_basis: disclosed
+    share_basis: purchases
+    share_pct: 17.33
+    weight: 1
+  - as_of: '2026-09-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 集團內部進貨
+    details:
+    - 集團內部進貨
+    edge: ee52bab04f1c0
+    evidence_level: primary
+    id: org.siyang-taisol
+    name: 泗陽泰碩電子有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  transactions:
+  - amount: 新台幣659,954,630元
+    as_of: 2026-06
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 信音公開市場投資泰碩案結案
+    details:
+    - 信音公開市場投資泰碩案結案
+    - 信音追加股權投資案
+    - 泰碩電子初始股權投資結案
+    - 董事會通過加碼泰碩電子
+    edge: e86e96e60bf45
+    event_date: '2024-08-06'
+    events:
+    - amount: 新台幣250,000仟元（核准上限）
+      detail: 信音追加股權投資案
+      event_date: '2024-08-13'
+    - amount: 不超過新台幣250,000仟元
+      detail: 董事會通過加碼泰碩電子
+      event_date: '2024-08-13'
+    - amount: 新台幣659,954,630元
+      detail: 信音公開市場投資泰碩案結案
+      event_date: '2024-08-06'
+    evidence_level: primary
+    id: tw.6126
+    name: 信音
+    ranking_basis: unranked
+    role: seller
+    share_basis: null
+    share_pct: null
+    weight: 2
+  - amount: 新台幣1,468千元
+    as_of: '2024-03-01'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 出售日本泰碩全部股權
+    details:
+    - 出售日本泰碩全部股權
+    edge: e213ff5bf53af
+    event_date: '2024-03-01'
+    events:
+    - amount: 新台幣1,468千元
+      detail: 出售日本泰碩全部股權
+      event_date: '2024-03-01'
+    evidence_level: primary
+    id: org.taisol-japan
+    name: TaiSol Electronics Japan Co., Ltd.
+    ranking_basis: unranked
+    role: seller
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: 泰銖2億元（計畫金額）
+    as_of: 2024-11
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 投資設立泰國子公司
+    details:
+    - 投資設立泰國子公司
+    edge: ea495fe95fc24
+    event_date: '2024-09-12'
+    events:
+    - amount: 泰銖2億元（計畫金額）
+      detail: 投資設立泰國子公司
+      event_date: '2024-09-12'
+    evidence_level: primary
+    id: org.taisol-thailand
+    name: TaiSol Electronics (Thailand) Co., Ltd.
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+unresolved_mentions:
+- 未具名的美系雲端服務業者及台系伺服器系統廠
+- 2025年年報以甲公司、乙公司及丙公司代稱的外部客戶
+- 2025年年報以A公司代稱的外部供應商及其他未具名風扇供應來源
+- 東莞泰碩歷史採購合約中的未具名5G吹脹板供應商
+- 泰國建廠用地賣方
 website: http://www.taisol.com
 tax_id: '89858152'
 incorporated: '1994-09-23'
 listed: '2013-12-13'
-as_of: '2026-10-20'
+as_of: '2026-12-03'
 confidence: ai_cross_checked
 has_research: true
 evidence:
-  tw.3338#e1:
-    locator: 封面及第9頁，公司沿革
-    published_date: '2026-03-04'
+  tw.3338#e02:
+    locator: 第56頁，主要產品及營業比重，單位為新台幣千元及百分比
+    published_date: null
     publisher: 泰碩電子股份有限公司
     quote_check: found
-    title: 泰碩電子股份有限公司及子公司114年度合併財務報告
-    url: https://cdn.financialreports.eu/financialreports/media/filings/52316/2026/RNS/52316_rns_2026-04-08_969cb51c-53fe-48f0-addb-8ded59a5367d.pdf
+    title: 民國一一四年度年報
+    url: https://www.taisol.com/wp-content/uploads/2026/06/04-114%E5%B9%B4%E8%82%A1%E6%9D%B1%E6%9C%83%E5%B9%B4%E5%A0%B1.pdf#page=60
+  tw.3338#e03:
+    locator: 熱管產品說明
+    published_date: null
+    publisher: 泰碩電子股份有限公司
+    quote_check: found
+    title: 熱管
+    url: https://www.taisol.com/thermal/heat-pipe/
+  tw.3338#e04:
+    locator: 第58頁，散熱器產業鏈
+    published_date: null
+    publisher: 泰碩電子股份有限公司
+    quote_check: found
+    title: 民國一一四年度年報
+    url: https://www.taisol.com/wp-content/uploads/2026/06/04-114%E5%B9%B4%E8%82%A1%E6%9D%B1%E6%9C%83%E5%B9%B4%E5%A0%B1.pdf#page=62
+  tw.3338#e05:
+    locator: 產品介紹
+    published_date: null
+    publisher: 泰碩電子股份有限公司
+    quote_check: not_found
+    title: 均溫板
+    url: https://www.taisol.com/thermal/vapor-chamber/
+  tw.3338#e06:
+    locator: 第56頁，公司目前之產品及服務項目
+    published_date: null
+    publisher: 泰碩電子股份有限公司
+    quote_check: found
+    title: 民國一一四年度年報
+    url: https://www.taisol.com/wp-content/uploads/2026/06/04-114%E5%B9%B4%E8%82%A1%E6%9D%B1%E6%9C%83%E5%B9%B4%E5%A0%B1.pdf#page=60
+  tw.3338#e07:
+    locator: 第2頁，研究發展成果
+    published_date: null
+    publisher: 泰碩電子股份有限公司
+    quote_check: found
+    title: 民國一一四年度年報
+    url: https://www.taisol.com/wp-content/uploads/2026/06/04-114%E5%B9%B4%E8%82%A1%E6%9D%B1%E6%9C%83%E5%B9%B4%E5%A0%B1.pdf#page=6
+  tw.3338#e08:
+    locator: 第9頁，高規格液冷模組
+    published_date: '2026-07-20'
+    publisher: 泰碩電子股份有限公司
+    quote_check: found
+    title: 泰碩電子2026法人說明會簡報
+    url: https://mopsov.twse.com.tw/nas/STR/333820260720M001.pdf#page=9
+  tw.3338#e09:
+    locator: 產品頁標題
+    published_date: null
+    publisher: 泰碩電子股份有限公司
+    quote_check: found
+    title: 液-液機櫃式CDU
+    url: https://www.taisol.com/connector/%E6%B6%B2-%E6%B6%B2%E6%A9%9F%E6%AB%83%E5%BC%8Fcdu/
   tw.3338#e10:
-    locator: 第11至12頁，附註四（三）2；第11頁列本公司持有泰碩香港
-    published_date: '2026-03-04'
-    publisher: 泰碩電子股份有限公司
-    quote_check: found
-    title: 泰碩114年度合併財務報告：泰碩香港及蘇州子公司
-    url: https://cdn.financialreports.eu/financialreports/media/filings/52316/2026/RNS/52316_rns_2026-04-08_969cb51c-53fe-48f0-addb-8ded59a5367d.pdf
-  tw.3338#e2:
-    locator: 第37頁，附註六（十八），114年度商品類型及合計欄；單位為新台幣千元
-    published_date: '2026-03-04'
-    publisher: 泰碩電子股份有限公司
-    quote_check: found
-    title: 泰碩114年度合併財務報告：收入細分
-    url: https://cdn.financialreports.eu/financialreports/media/filings/52316/2026/RNS/52316_rns_2026-04-08_969cb51c-53fe-48f0-addb-8ded59a5367d.pdf
-  tw.3338#e3:
-    locator: 營收分布－產品組合－114年度
+    locator: 產品頁標題
     published_date: null
-    publisher: Treelazy
-    quote_check: found
-    title: 泰碩114年度年報轉載：產品營收組成
-    url: https://treelazy.com/stock/3338
-  tw.3338#e4:
-    locator: 致股東報告－114年度，研究發展成果
-    published_date: null
-    publisher: Treelazy
-    quote_check: found
-    title: 泰碩114年度年報轉載：CDU研發成果
-    url: https://treelazy.com/stock/3338
-  tw.3338#e5:
-    locator: 致股東報告－114年度，研究發展成果
-    published_date: null
-    publisher: Treelazy
-    quote_check: found
-    title: 泰碩114年度年報轉載：GPU與AI伺服器液冷
-    url: https://treelazy.com/stock/3338
-  tw.3338#e6:
-    locator: 致股東報告－114年度，研究發展成果
-    published_date: null
-    publisher: Treelazy
-    quote_check: found
-    title: 泰碩114年度年報轉載：散熱系統及部件整合
-    url: https://treelazy.com/stock/3338
-  tw.3338#e7:
-    locator: 第11頁，附註四（三）2，列入合併財務報告之子公司
-    published_date: '2026-03-04'
     publisher: 泰碩電子股份有限公司
     quote_check: found
-    title: 泰碩114年度合併財務報告：香港子公司
-    url: https://cdn.financialreports.eu/financialreports/media/filings/52316/2026/RNS/52316_rns_2026-04-08_969cb51c-53fe-48f0-addb-8ded59a5367d.pdf
-  tw.3338#e8:
-    locator: 第12頁，附註四（三）2，投資公司、子公司及業務性質欄
-    published_date: '2026-03-04'
+    title: 分歧管/預製化管路
+    url: https://www.taisol.com/connector/%E5%88%86%E6%AD%A7%E7%AE%A1-%E9%A0%90%E8%A3%BD%E5%8C%96%E7%AE%A1%E8%B7%AF/
+  tw.3338#e11:
+    locator: 產品系列頁標題
+    published_date: null
     publisher: 泰碩電子股份有限公司
     quote_check: found
-    title: 泰碩114年度合併財務報告：泰國及泗陽子公司
-    url: https://cdn.financialreports.eu/financialreports/media/filings/52316/2026/RNS/52316_rns_2026-04-08_969cb51c-53fe-48f0-addb-8ded59a5367d.pdf
-  tw.3338#e9:
-    locator: 第12頁，附註四（三）2
-    published_date: '2026-03-04'
+    title: AIDC高效高密風冷和液冷解決方案
+    url: https://www.taisol.com/connector/
+  tw.3338#e12:
+    locator: GIGABYTE展位的電力與冷卻設備段落
+    published_date: '2026-10-12'
+    publisher: Giga Computing
+    quote_check: unreachable
+    title: Giga Computing Proves Rack-Scale Architecture is Enabling AI and Cloud Data Flourish; on Display at OCP Global Summit 2026
+    url: https://www.gigabyte.com/press/news/2459
+  tw.3338#e13:
+    locator: 5G通訊導言及BBU、AAU、RU散熱器章節
+    published_date: null
     publisher: 泰碩電子股份有限公司
     quote_check: found
-    title: 泰碩114年度合併財務報告：世窗電子持有的子公司
-    url: https://cdn.financialreports.eu/financialreports/media/filings/52316/2026/RNS/52316_rns_2026-04-08_969cb51c-53fe-48f0-addb-8ded59a5367d.pdf
+    title: 5G通訊
+    url: https://www.taisol.com/solutions/5g-telecom/
+  tw.3338#e14:
+    locator: 導言、IGBT控制箱體散熱器與ADAS ECU小節
+    published_date: null
+    publisher: 泰碩電子股份有限公司
+    quote_check: found
+    title: 電動車
+    url: https://www.taisol.com/solutions/automotive-electronics/
+  tw.3338#e15:
+    locator: 第9頁，NVIDIA新世代平台之液冷布局
+    published_date: '2026-07-20'
+    publisher: 泰碩電子股份有限公司
+    quote_check: found
+    title: 泰碩電子2026法人說明會簡報
+    url: https://mopsov.twse.com.tw/nas/STR/333820260720M001.pdf#page=9
+  tw.3338#e16:
+    locator: 泰碩中國水冷業務與出貨對象段落
+    published_date: '2024-06-07'
+    publisher: 工商時報，工研院產科國際所轉載
+    quote_check: found
+    title: 盟友力挺 泰碩H2水冷續旺
+    url: https://ieknet.iek.org.tw/ieknews/news_open.aspx?actiontype=ieknews&indu_idno=2&nsl_id=42fddbffba144929a030dc14493210a4
+  tw.3338#e17:
+    locator: 正文，資料中心、車用與投影機出貨段落
+    published_date: '2024-06-06'
+    publisher: 財訊快報，東森財經新聞轉載
+    quote_check: found
+    title: 個股：攻AI商機，泰碩攜手晟銘電佈局GB200機櫃應用，並獲技嘉導入散熱器解方
+    url: https://fnc.ebc.net.tw/fncnews/stock/171769
+  tw.3338#e19:
+    locator: 正文首段，技嘉產品導入
+    published_date: '2024-06-06'
+    publisher: 財訊快報，東森財經新聞轉載
+    quote_check: found
+    title: 個股：攻AI商機，泰碩攜手晟銘電佈局GB200機櫃應用，並獲技嘉導入散熱器解方
+    url: https://fnc.ebc.net.tw/fncnews/stock/171769
+  tw.3338#e20:
+    locator: 晟銘電展場機櫃導入段落
+    published_date: '2024-06-07'
+    publisher: 工商時報，工研院產科國際所轉載
+    quote_check: found
+    title: 盟友力挺 泰碩H2水冷續旺
+    url: https://ieknet.iek.org.tw/ieknews/news_open.aspx?actiontype=ieknews&indu_idno=2&nsl_id=42fddbffba144929a030dc14493210a4
+  tw.3338#e21:
+    locator: 正文末段，車用出貨
+    published_date: '2025-04-30'
+    publisher: 財訊快報，富聯網轉載
+    quote_check: found
+    title: 泰碩伺服器水冷業務旺，4月加入CDU出貨，下半年有望成第一大產品線
+    url: https://ww2.money-link.com.tw/RealtimeNews/NewsContent.aspx?PU=0010&SN=2201283002
+  tw.3338#e22:
+    locator: 郭尚仁說明基地台散熱客戶及AAU產品的段落
+    published_date: '2019-11-28'
+    publisher: 中央通訊社
+    quote_check: found
+    title: 5G加速建置期助威 泰碩明年料將持續高成長
+    url: https://www.cna.com.tw/news/afe/201911280326.aspx
+  tw.3338#e24:
+    locator: 正文末段，泰碩說明測試進度
+    published_date: '2026-11-02'
+    publisher: 財訊快報，東森財經新聞轉載
+    quote_check: found
+    title: 個股：泰碩(3338)水冷業務起飛，Q3每股盈餘0.55元，獲利創六季新高
+    url: https://fnc.ebc.net.tw/fncnews/stock/221836
+  tw.3338#e25:
+    locator: 第31頁，附註七，信音完整名稱及關係人營業收入表
+    published_date: '2026-10-30'
+    publisher: 泰碩電子股份有限公司
+    quote_check: found
+    title: 民國一一五年及一一四年第三季合併財務報告
+    url: https://www.taisol.com/wp-content/uploads/2026/11/%E6%B3%B0%E7%A2%A9%E9%9B%BB%E5%AD%90115Q3%E5%90%88%E4%BD%B5%E4%B8%AD%E6%96%87%E8%B2%A1%E5%A0%B1_%E9%9B%BB%E5%AD%90%E6%9B%B8.pdf#page=31
+  tw.3338#e26:
+    locator: 第35頁，附註十三，關係人進銷貨表，東莞泰碩列
+    published_date: '2026-10-30'
+    publisher: 泰碩電子股份有限公司
+    quote_check: found
+    title: 民國一一五年及一一四年第三季合併財務報告
+    url: https://www.taisol.com/wp-content/uploads/2026/11/%E6%B3%B0%E7%A2%A9%E9%9B%BB%E5%AD%90115Q3%E5%90%88%E4%BD%B5%E4%B8%AD%E6%96%87%E8%B2%A1%E5%A0%B1_%E9%9B%BB%E5%AD%90%E6%9B%B8.pdf#page=35
+  tw.3338#e27:
+    locator: 第35頁，附註十三，關係人進銷貨表，蘇州泰碩列
+    published_date: '2026-10-30'
+    publisher: 泰碩電子股份有限公司
+    quote_check: found
+    title: 民國一一五年及一一四年第三季合併財務報告
+    url: https://www.taisol.com/wp-content/uploads/2026/11/%E6%B3%B0%E7%A2%A9%E9%9B%BB%E5%AD%90115Q3%E5%90%88%E4%BD%B5%E4%B8%AD%E6%96%87%E8%B2%A1%E5%A0%B1_%E9%9B%BB%E5%AD%90%E6%9B%B8.pdf#page=35
+  tw.3338#e28:
+    locator: 第35頁，附註十三，母子公司間業務關係及重大交易往來表
+    published_date: '2026-10-30'
+    publisher: 泰碩電子股份有限公司
+    quote_check: found
+    title: 民國一一五年及一一四年第三季合併財務報告
+    url: https://www.taisol.com/wp-content/uploads/2026/11/%E6%B3%B0%E7%A2%A9%E9%9B%BB%E5%AD%90115Q3%E5%90%88%E4%BD%B5%E4%B8%AD%E6%96%87%E8%B2%A1%E5%A0%B1_%E9%9B%BB%E5%AD%90%E6%9B%B8.pdf#page=35
+  tw.3338#e29:
+    locator: 第10頁，合併基礎，世窗電子列
+    published_date: '2026-10-30'
+    publisher: 泰碩電子股份有限公司
+    quote_check: unreachable
+    title: 民國一一五年及一一四年第三季合併財務報告
+    url: https://www.taisol.com/wp-content/uploads/2026/11/%E6%B3%B0%E7%A2%A9%E9%9B%BB%E5%AD%90115Q3%E5%90%88%E5%B9%B4%E5%BA%A6.pdf
+  tw.3338#e30:
+    locator: 第10頁，合併基礎，泰碩香港列
+    published_date: '2026-10-30'
+    publisher: 泰碩電子股份有限公司
+    quote_check: found
+    title: 民國一一五年及一一四年第三季合併財務報告
+    url: https://www.taisol.com/wp-content/uploads/2026/11/%E6%B3%B0%E7%A2%A9%E9%9B%BB%E5%AD%90115Q3%E5%90%88%E4%BD%B5%E4%B8%AD%E6%96%87%E8%B2%A1%E5%A0%B1_%E9%9B%BB%E5%AD%90%E6%9B%B8.pdf#page=10
+  tw.3338#e31:
+    locator: 第10頁，合併基礎，泗陽泰碩列
+    published_date: '2026-10-30'
+    publisher: 泰碩電子股份有限公司
+    quote_check: found
+    title: 民國一一五年及一一四年第三季合併財務報告
+    url: https://www.taisol.com/wp-content/uploads/2026/11/%E6%B3%B0%E7%A2%A9%E9%9B%BB%E5%AD%90115Q3%E5%90%88%E4%BD%B5%E4%B8%AD%E6%96%87%E8%B2%A1%E5%A0%B1_%E9%9B%BB%E5%AD%90%E6%9B%B8.pdf#page=10
+  tw.3338#e32:
+    locator: 第10頁合併基礎與第36頁大陸投資資訊，東莞泰碩列
+    published_date: '2026-10-30'
+    publisher: 泰碩電子股份有限公司
+    quote_check: found
+    title: 民國一一五年及一一四年第三季合併財務報告
+    url: https://www.taisol.com/wp-content/uploads/2026/11/%E6%B3%B0%E7%A2%A9%E9%9B%BB%E5%AD%90115Q3%E5%90%88%E4%BD%B5%E4%B8%AD%E6%96%87%E8%B2%A1%E5%A0%B1_%E9%9B%BB%E5%AD%90%E6%9B%B8.pdf#page=10
+  tw.3338#e33:
+    locator: 第10頁合併基礎與第36頁大陸投資資訊，蘇州泰碩列
+    published_date: '2026-10-30'
+    publisher: 泰碩電子股份有限公司
+    quote_check: found
+    title: 民國一一五年及一一四年第三季合併財務報告
+    url: https://www.taisol.com/wp-content/uploads/2026/11/%E6%B3%B0%E7%A2%A9%E9%9B%BB%E5%AD%90115Q3%E5%90%88%E4%BD%B5%E4%B8%AD%E6%96%87%E8%B2%A1%E5%A0%B1_%E9%9B%BB%E5%AD%90%E6%9B%B8.pdf#page=10
+  tw.3338#e34:
+    locator: 第36頁，轉投資事業相關資訊，泰國泰碩註2
+    published_date: '2026-10-30'
+    publisher: 泰碩電子股份有限公司
+    quote_check: found
+    title: 民國一一五年及一一四年第三季合併財務報告
+    url: https://www.taisol.com/wp-content/uploads/2026/11/%E6%B3%B0%E7%A2%A9%E9%9B%BB%E5%AD%90115Q3%E5%90%88%E4%BD%B5%E4%B8%AD%E6%96%87%E8%B2%A1%E5%A0%B1_%E9%9B%BB%E5%AD%90%E6%9B%B8.pdf#page=36
+  tw.3338#e35:
+    locator: 正文首段，轉述前一日董事會公告
+    published_date: '2024-09-13'
+    publisher: MoneyDJ理財網
+    quote_check: found
+    title: 泰碩將設立泰國子公司 拓展海外生產據點
+    url: https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=7cb1ce2d-4bea-4bed-9b34-74010b7afde2
+  tw.3338#e36:
+    locator: 經濟績效與海外營運布局
+    published_date: null
+    publisher: 泰碩電子股份有限公司
+    quote_check: found
+    title: 2024年永續報告書
+    url: https://www.taisol.com/wp-content/uploads/2025/08/%E6%B3%B0%E7%A2%A9%E9%9B%BB%E5%AD%90%E8%82%A1%E4%BB%BD%E6%9C%89%E9%99%90%E5%85%AC%E5%8F%B8-%E6%B0%B8%E7%BA%8C%E5%A0%B1%E5%91%8A%E6%9B%B8-2024%E7%89%88.pdf#page=19
+  tw.3338#e37:
+    locator: 第2頁，113年9月12日決議
+    published_date: null
+    publisher: 泰碩電子股份有限公司
+    quote_check: found
+    title: 113年董事會重要決議
+    url: https://www.taisol.com/wp-content/uploads/2025/01/%E6%B3%B0%E7%A2%A9-113%E5%B9%B4%E8%91%A3%E4%BA%8B%E6%9C%83%E9%87%8D%E8%A6%81%E6%B1%BA%E8%AD%B0202501.pdf#page=2
+  tw.3338#e38:
+    locator: 第18頁，預付款項及其他非流動資產
+    published_date: '2025-04-29'
+    publisher: 泰碩電子股份有限公司
+    quote_check: found
+    title: 民國一一四年及一一三年第一季合併財務報告
+    url: https://www.taisol.com/wp-content/uploads/2025/07/%E6%B3%B0%E7%A2%A9%E9%9B%BB%E5%AD%902025Q1%E5%90%88%E4%BD%B5%E8%B2%A1%E5%A0%B1.pdf#page=18
+  tw.3338#e39:
+    locator: 第15頁，喪失對子公司之控制
+    published_date: null
+    publisher: 泰碩電子股份有限公司
+    quote_check: found
+    title: 民國一一三年及一一二年第三季合併財務報告
+    url: https://www.taisol.com/wp-content/uploads/2024/11/%E6%B3%B0%E7%A2%A9%E9%9B%BB%E5%AD%902024Q3%E5%90%88%E4%BD%B5%E8%B2%A1%E5%A0%B1.pdf.pdf#page=15
+  tw.3338#e40:
+    locator: 第10頁，合併基礎及日本泰碩股權處分
+    published_date: null
+    publisher: 泰碩電子股份有限公司
+    quote_check: found
+    title: 民國一一三年及一一二年第二季合併財務報告
+    url: https://www.taisol.com/wp-content/uploads/2024/08/%E6%B3%B0%E7%A2%A9%E9%9B%BB%E5%AD%902024Q2%E5%90%88%E4%BD%B5%E8%B2%A1%E5%A0%B1_%E4%B8%AD%E6%96%87%E9%9B%BB%E5%AD%90%E6%9B%B8.pdf#page=10
+  tw.3338#e41:
+    locator: 第15頁，喪失對子公司之控制
+    published_date: '2025-04-29'
+    publisher: 泰碩電子股份有限公司
+    quote_check: found
+    title: 民國一一四年及一一三年第一季合併財務報告
+    url: https://www.taisol.com/wp-content/uploads/2025/07/%E6%B3%B0%E7%A2%A9%E9%9B%BB%E5%AD%902025Q1%E5%90%88%E4%BD%B5%E8%B2%A1%E5%A0%B1.pdf#page=15
+  tw.3338#e42:
+    locator: 轉投資事業相關資訊，越南泰碩列
+    published_date: null
+    publisher: 泰碩電子股份有限公司
+    quote_check: found
+    title: 民國一一三年度及一一二年度合併財務報告
+    url: https://www.taisol.com/wp-content/uploads/2025/07/%E6%B3%B0%E7%A2%A9%E9%9B%BB%E5%AD%902024Q4%E5%90%88%E4%BD%B5%E8%B2%A1%E5%A0%B1.pdf#page=52
+  tw.3338#e43:
+    locator: 第33頁，附註十二，其他事項（三）
+    published_date: '2026-10-30'
+    publisher: 泰碩電子股份有限公司
+    quote_check: found
+    title: 民國一一五年及一一四年第三季合併財務報告
+    url: https://www.taisol.com/wp-content/uploads/2026/11/%E6%B3%B0%E7%A2%A9%E9%9B%BB%E5%AD%90115Q3%E5%90%88%E4%BD%B5%E4%B8%AD%E6%96%87%E8%B2%A1%E5%A0%B1_%E9%9B%BB%E5%AD%90%E6%9B%B8.pdf#page=33
+  tw.3338#e44:
+    locator: 第34頁，附註十二，東莞泰碩設立子公司及注資進度
+    published_date: '2026-10-30'
+    publisher: 泰碩電子股份有限公司
+    quote_check: found
+    title: 民國一一五年及一一四年第三季合併財務報告
+    url: https://www.taisol.com/wp-content/uploads/2026/11/%E6%B3%B0%E7%A2%A9%E9%9B%BB%E5%AD%90115Q3%E5%90%88%E4%BD%B5%E4%B8%AD%E6%96%87%E8%B2%A1%E5%A0%B1_%E9%9B%BB%E5%AD%90%E6%9B%B8.pdf#page=34
+  tw.3338#e45:
+    locator: 第69頁，承諾履行情形
+    published_date: '2026-04-11'
+    publisher: 信音電子（中國）股份有限公司
+    quote_check: found
+    title: 信音電子（中國）2025年度報告
+    url: https://disc.static.szse.cn/disc/disk03/finalpage/2026-04-11/3786084a-0a35-4e13-a876-c27e2a03cb24.PDF#page=69
+  tw.3338#e46:
+    locator: 補充公告第2至7項，公開市場買進及投資金額
+    published_date: '2024-08-07'
+    publisher: 信音企業股份有限公司，公開資訊觀測站公告由MoneyDJ轉載
+    quote_check: found
+    title: 信音對泰碩股權投資案執行情形結案，實際投資金額為約6.6億元(補充)
+    url: https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=4b771fb5-bb57-4a68-a0f6-76abbec5e910
+  tw.3338#e47:
+    locator: 第22頁，採用權益法之投資，泰碩追加投資案
+    published_date: null
+    publisher: 信音企業股份有限公司
+    quote_check: not_found
+    title: 信音企業及子公司民國一一四年第二季合併財務報表
+    url: https://www.singatron.com.tw/files/114FR2025Q2-IFRS-Financial-report-C.pdf#page=22
+  tw.3338#e48:
+    locator: 第22頁，採用權益法之投資，重大影響判斷
+    published_date: null
+    publisher: 信音企業股份有限公司
+    quote_check: not_found
+    title: 信音企業及子公司民國一一四年第二季合併財務報表
+    url: https://www.singatron.com.tw/files/114FR2025Q2-IFRS-Financial-report-C.pdf#page=22

@@ -8,27 +8,159 @@ industry:
   l0_code: '22'
   l0_name: 生技醫療業
   l0_name_en: Biotechnology and Medical Care
-  l1: tech
-  l1_name: 科技
-  l1_name_en: Technology
-  l2: tech.hardware
-  l2_name: 電腦與硬體
-  l2_name_en: Computers & Hardware
-  l3: hw.industrial_pc
-  l3_name: 工業電腦與嵌入式系統
-  l3_name_en: Industrial PCs & Embedded Systems
-primary_chain_position: not_applicable
-summary_short: 以醫療用電腦的設計、製造與銷售為主要業務。
-summary_long: 醫揚以醫療用電腦的設計、製造與銷售為主要業務，產品涵蓋醫療人工智慧運算平台。ACCEL-VM1000為支援雙顯示卡的醫療AI邊緣電腦；美國子公司官網另列MD116E醫療平板，具雙電池熱插拔設計，並支援選配5G。依2025年第三季財報，研揚為醫揚母公司；醫揚旗下美國與上海子公司從事醫療用電腦及週邊裝置銷售，荷蘭子公司則負責相關產品的行銷支援及維修。
-main_theme: theme.5g
+  l1: health
+  l1_name: 醫療保健
+  l1_name_en: Healthcare
+  l2: health.devices
+  l2_name: 醫療器材與服務
+  l2_name_en: Medical Devices & Services
+  l3: med.devices
+  l3_name: 醫療器材
+  l3_name_en: Medical Devices
+chain: chain.biotech
+chain_stage:
+  agreement: both
+  also:
+  - stage: rnd
+    stage_name: 研發與原料
+    tier: upstream
+  reason: 醫療電腦及配件占營收98.42%，以設備製造與OEM／ODM為主，亦自行研發。
+  stage: manufacturing
+  stage_name: 製造與代工
+  tier: midstream
+primary_chain_position: midstream
+summary_short: 研發、製造及銷售醫療用電腦與配件，經營 Onyx 自有品牌並提供客製代工。
+summary_long: 醫揚研發、製造及銷售醫療用電腦，以 Onyx 自有品牌銷售，並提供醫療設備 OEM／ODM。2025 年醫療用電腦及其配件占營收 98.42%。產品涵蓋醫療 AI 影像運算平台、行動護理車用電腦、手術室顯示器與遠距醫療設備，另承接國際內視鏡廠的醫療 AI 影像設備量產委託。直接母公司為研揚科技。醫揚在美國、荷蘭及上海設有全資子公司，美國及上海子公司負責醫療電腦與周邊裝置銷售，荷蘭子公司提供行銷支援及維修。
+segments:
+- evidence_ids:
+  - e01
+  id: medical_computers
+  name: 醫療用電腦及其配件
+  period: '2025'
+  revenue_share_pct: 98.42
+- evidence_ids:
+  - e01b
+  id: other
+  name: 其他
+  period: '2025'
+  revenue_share_pct: 1.58
+main_theme: theme.robotics
 themes:
+- also: []
+  stage: control
+  theme: theme.robotics
+  tier: midstream
 - also: []
   stage: devices
   theme: theme.5g
   tier: downstream
+- also: []
+  stage: system
+  theme: theme.nvidia
+  tier: downstream
 relations:
+  competitors:
+  - as_of: 2025-10
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 醫療用電腦與醫療影像運算設備
+    details:
+    - 醫療用電腦與醫療影像運算設備
+    edge: e84ef4ca4b53b
+    evidence_level: media
+    id: tw.3479
+    name: 安勤
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  customers:
+  - as_of: '2026-09-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 醫療電腦集團內銷貨
+    details:
+    - 醫療電腦集團內銷貨
+    edge: ec082de3ca49e
+    evidence_level: primary
+    id: org.onyx-healthcare-usa
+    name: ONYX HEALTHCARE USA, INC.
+    ranking_basis: disclosed
+    share_basis: revenue
+    share_pct: 44.09
+    weight: 1
+  - as_of: '2026-09-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 醫療電腦集團內銷貨
+    details:
+    - 醫療電腦集團內銷貨
+    edge: eebfc55990617
+    evidence_level: primary
+    id: org.onyx-healthcare-europe
+    name: ONYX HEALTHCARE EUROPE B.V.
+    ranking_basis: disclosed
+    share_basis: revenue
+    share_pct: 17.03
+    weight: 1
+  - as_of: 2018-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 歷史醫療設備客製代工客戶
+    details:
+    - 歷史醫療設備客製代工客戶
+    edge: eb2d61442b910
+    evidence_level: primary
+    id: eu.BAYN
+    name: Bayer(拜耳)
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2018-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 歷史醫療設備客製代工客戶
+    details:
+    - 歷史醫療設備客製代工客戶
+    edge: e11942cb44ad9
+    evidence_level: primary
+    id: org.siemens-西門子
+    name: Siemens(西門子)
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2018-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 歷史醫療設備客製代工客戶
+    details:
+    - 歷史醫療設備客製代工客戶
+    edge: e9165b485cec4
+    evidence_level: primary
+    id: us.ALC
+    name: 瑞士商愛爾康Alcon
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2018-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 歷史醫療設備客製代工客戶
+    details:
+    - 歷史醫療設備客製代工客戶
+    edge: e963aeb7acf9b
+    evidence_level: primary
+    id: us.PHG
+    name: Philips(飛利浦)
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
   parents:
-  - as_of: '2026-06-30'
+  - as_of: '2026-09-30'
     confidence: ai_cross_checked
     counterparty_shares: []
     detail: 直接母公司
@@ -43,13 +175,98 @@ relations:
     share_basis: null
     share_pct: null
     weight: 2
-  subsidiaries:
-  - as_of: '2025-09-30'
+  - as_of: '2024-12-31'
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 荷蘭行銷支援及維修子公司
+    detail: 最終控制公司
     details:
-    - 荷蘭行銷支援及維修子公司
+    - 最終控制公司
+    edge: eda0e1547f628
+    evidence_level: primary
+    id: tw.2357
+    name: 華碩
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  partners:
+  - as_of: '2026-07-17'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: FREE Walk 復健外骨骼
+    details:
+    - FREE Walk 復健外骨骼
+    edge: e2464de9d000b
+    evidence_level: primary
+    id: org.free-bionics-taiwan
+    name: 福寶科技
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-07-17'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: FREE Walk 復健外骨骼的邊緣 AI 運算
+    details:
+    - FREE Walk 復健外骨骼的邊緣 AI 運算
+    edge: e67d5c855a08f
+    evidence_level: primary
+    id: us.INTC
+    name: Intel
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-05-20'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: IGX Thor 醫療邊緣 AI 系統
+    details:
+    - IGX Thor 醫療邊緣 AI 系統
+    edge: e634d79ad8412
+    evidence_level: primary
+    id: us.NVDA
+    name: NVIDIA
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-09-11'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: Snapdragon 5G 醫療平板
+    details:
+    - Snapdragon 5G 醫療平板
+    edge: e47ab62cd7572
+    evidence_level: other
+    id: us.QCOM
+    name: Qualcomm
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  subsidiaries:
+  - as_of: '2026-08-27'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 原醫療機器人子公司解散清算
+    details:
+    - 原醫療機器人子公司解散清算
+    edge: eac46ac9c1b8e
+    evidence_level: primary
+    id: org.ihelper
+    name: 醫寶智人股份有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-09-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 荷蘭全資子公司，提供行銷支援及維修
+    details:
+    - 荷蘭全資子公司，提供行銷支援及維修
     edge: e431583cf94ef
     evidence_level: primary
     id: org.onyx-healthcare-europe
@@ -58,12 +275,12 @@ relations:
     share_basis: null
     share_pct: null
     weight: 1
-  - as_of: '2025-09-30'
+  - as_of: '2026-09-30'
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 上海醫療電腦銷售子公司
+    detail: 上海全資子公司，銷售醫療電腦及周邊裝置
     details:
-    - 上海醫療電腦銷售子公司
+    - 上海全資子公司，銷售醫療電腦及周邊裝置
     edge: e69e28a04946c
     evidence_level: primary
     id: org.onyx-healthcare-shanghai
@@ -72,12 +289,12 @@ relations:
     share_basis: null
     share_pct: null
     weight: 1
-  - as_of: '2025-09-30'
+  - as_of: '2026-11-25'
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 美國醫療電腦銷售子公司
+    detail: 美國全資子公司，銷售醫療電腦及周邊裝置
     details:
-    - 美國醫療電腦銷售子公司
+    - 美國全資子公司，銷售醫療電腦及周邊裝置
     edge: e8300b5a9b1fa
     evidence_level: primary
     id: org.onyx-healthcare-usa
@@ -86,60 +303,488 @@ relations:
     share_basis: null
     share_pct: null
     weight: 1
+  suppliers:
+  - as_of: '2025-09-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 商品銷售與平板電腦供應
+    details:
+    - 商品銷售與平板電腦供應
+    edge: e5ebbd2755551
+    evidence_level: primary
+    id: tw.3416
+    name: 融程電
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2024-12-31'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 集團內商品供應及工業用主機板
+    details:
+    - 集團內商品供應及工業用主機板
+    edge: ed5b0c1ad3f39
+    evidence_level: primary
+    id: tw.6579
+    name: 研揚
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  transactions:
+  - amount: 新臺幣18,014仟元
+    as_of: '2026-03-31'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 認購創捷前瞻現金增資
+    details:
+    - 認購創捷前瞻現金增資
+    edge: ee51127992fcf
+    event_date: null
+    events:
+    - amount: 新臺幣18,014仟元
+      detail: 認購創捷前瞻現金增資
+      event_date: null
+    evidence_level: primary
+    id: org.50900977
+    name: 創捷前瞻科技(股)公司
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: null
+    as_of: '2026-09-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 2026 年取得敦品創新伍號杏林股權
+    details:
+    - 2026 年取得敦品創新伍號杏林股權
+    edge: ecee5221009e8
+    event_date: null
+    events:
+    - amount: null
+      detail: 2026 年取得敦品創新伍號杏林股權
+      event_date: null
+    evidence_level: primary
+    id: org.62242279
+    name: 敦品創新伍號杏林股份有限公司
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: 新臺幣3,548仟元
+    as_of: '2026-09-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 2024 年現金增資認購
+    details:
+    - 2024 年現金增資認購
+    - 2025 年現金增資認購
+    - 2026 年現金增資認購
+    edge: ed85f45e2dd6d
+    event_date: '2024-08-30'
+    events:
+    - amount: 新臺幣3,548仟元
+      detail: 2024 年現金增資認購
+      event_date: '2024-08-30'
+    - amount: 新臺幣9,760仟元
+      detail: 2025 年現金增資認購
+      event_date: null
+    - amount: 新臺幣3,850仟元
+      detail: 2026 年現金增資認購
+      event_date: null
+    evidence_level: primary
+    id: org.protectlife-biomedical
+    name: 保生國際生醫(股)公司
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: null
+    as_of: '2024-12-31'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 增加泰詠電子股權投資
+    details:
+    - 增加泰詠電子股權投資
+    edge: e6db500b5b0ee
+    event_date: '2023-11-07'
+    events:
+    - amount: null
+      detail: 增加泰詠電子股權投資
+      event_date: '2023-11-07'
+    evidence_level: primary
+    id: tw.6266
+    name: 泰詠
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: null
+    as_of: '2024-03-04'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 參與現金增資，成為策略投資人
+    details:
+    - 參與現金增資，成為策略投資人
+    edge: e168d8d8e6071
+    event_date: '2024-03-04'
+    events:
+    - amount: null
+      detail: 參與現金增資，成為策略投資人
+      event_date: '2024-03-04'
+    evidence_level: primary
+    id: tw.7837
+    name: 啟新生物科技股份有限公司
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+unresolved_mentions:
+- 委託醫揚量產醫療 AI 影像設備的國際內視鏡大廠
+- 採購 ACCEL-VM300 或 ACCEL-VM510 的國際醫療大廠
+- 與醫揚在各地合作的醫療級電腦經銷商及系統整合商
+- 參與醫揚 2026 年現金增資的個別認購人及各自認購金額
 website: http://www.onyx-healthcare.com/
 tax_id: '29135647'
 incorporated: '2010-02-02'
 listed: '2016-12-21'
-as_of: '2026-10-23'
+as_of: '2026-12-03'
 confidence: ai_cross_checked
 has_research: true
 evidence:
-  tw.6569#e1:
-    locator: 第72頁，附表五；投資公司為研揚，醫揚列之主要營業項目、期末持股比例及備註
-    published_date: '2025-11-06'
-    publisher: 研揚科技股份有限公司
-    quote_check: found
-    title: 研揚科技股份有限公司及子公司民國114年及113年第三季合併財務報告
-    url: https://newdata.aaeon.com.tw/download/prenentations/Consolidated_Financial_Report_for_the_Third_Quarter_of_Year_114.pdf
-  tw.6569#e2:
-    locator: 第17頁，附註四(三)2子公司表；醫揚投資之美國子公司列，業務及三期持股比例均列於同列
-    published_date: '2025-11-06'
-    publisher: 研揚科技股份有限公司
-    quote_check: found
-    title: 研揚科技股份有限公司及子公司民國114年及113年第三季合併財務報告
-    url: https://newdata.aaeon.com.tw/download/prenentations/Consolidated_Financial_Report_for_the_Third_Quarter_of_Year_114.pdf
-  tw.6569#e3:
-    locator: 第17頁，附註四(三)2子公司表；醫揚投資之荷蘭子公司列，業務及三期持股比例均列於同列
-    published_date: '2025-11-06'
-    publisher: 研揚科技股份有限公司
-    quote_check: found
-    title: 研揚科技股份有限公司及子公司民國114年及113年第三季合併財務報告
-    url: https://newdata.aaeon.com.tw/download/prenentations/Consolidated_Financial_Report_for_the_Third_Quarter_of_Year_114.pdf
-  tw.6569#e4:
-    locator: 第17頁，附註四(三)2子公司表；醫揚投資之上海子公司列，業務及三期持股比例均列於同列
-    published_date: '2025-11-06'
-    publisher: 研揚科技股份有限公司
-    quote_check: found
-    title: 研揚科技股份有限公司及子公司民國114年及113年第三季合併財務報告
-    url: https://newdata.aaeon.com.tw/download/prenentations/Consolidated_Financial_Report_for_the_Third_Quarter_of_Year_114.pdf
-  tw.6569#e5:
-    locator: 型錄第14頁，ACCEL-VM1000產品標示
+  tw.6569#e01:
+    locator: 營收分布－產品組合，114 年度，醫療用電腦及其配件列
     published_date: null
-    publisher: Onyx Healthcare Inc.（MedicalExpo刊載公司產品型錄）
-    quote_check: found
-    title: 2026 Products update brochure
-    url: https://pdf.medicalexpo.com/pdf/onyx-healthcare-inc/2026-products-update-brochure/78355-295781.html
-  tw.6569#e6:
-    locator: MD116E產品頁標題及主要特色
+    publisher: 樹懶生活
+    quote_check: not_found
+    title: 6569 醫揚年報查詢
+    url: https://treelazy.com/stock/6569
+  tw.6569#e01b:
+    locator: 營收分布－產品組合，114 年度，其他列
     published_date: null
-    publisher: Onyx Healthcare USA, Inc.
+    publisher: 樹懶生活
+    quote_check: not_found
+    title: 6569 醫揚年報查詢
+    url: https://treelazy.com/stock/6569
+  tw.6569#e02:
+    locator: 第 4 頁，公司簡介
+    published_date: '2026-05-20'
+    publisher: 醫揚科技股份有限公司
+    quote_check: unreachable
+    title: 醫揚科技股份有限公司 2026 年 5 月法人說明會簡報
+    url: https://www.nstock.tw/api/v2/stock-financial-report/report?type=0&url=https%3A%2F%2Fmopsov.twse.com.tw%2Fnas%2FSTR%2F656920260520M001.pdf#page=4
+  tw.6569#e03:
+    locator: 報導正文，品牌與代工
+    published_date: '2024-07-24'
+    publisher: 環球生技月刊
     quote_check: found
-    title: MD116E Medical Grade Tablet
-    url: https://www.onyxhealthcareusa.com/product/md116e-medical-grade-tablet-copy/
-  tw.6569#e7:
-    locator: Specification，LTE+GPS欄
+    title: 醫揚科技醫療電子耕耘14載 ODM客戶遍佈歐美
+    url: https://news.gbimonthly.com/tw/magazine/article_show.php?num=69630
+  tw.6569#e04:
+    locator: 第 111 頁，Products and Services，Mobile nursing care system
     published_date: null
-    publisher: Onyx Healthcare USA, Inc.
+    publisher: 醫揚科技股份有限公司
+    quote_check: unreachable
+    title: Onyx Healthcare Inc. Annual Report 2023
+    url: https://www.onyx-healthcare.com/_i/assets/file/investorpartner2/1aa446d2b143fb96be05c91dc2d8edd0.pdf#page=116
+  tw.6569#e05:
+    locator: 第 111 頁，Products and Services，生理監測系統列
+    published_date: null
+    publisher: 醫揚科技股份有限公司
+    quote_check: unreachable
+    title: Onyx Healthcare Inc. Annual Report 2023
+    url: https://www.onyx-healthcare.com/_i/assets/file/investorpartner2/1aa446d2b143fb96be05c91dc2d8edd0.pdf#page=116
+  tw.6569#e06:
+    locator: 發展沿革，產品與技術項目
+    published_date: '2026-05-20'
+    publisher: 醫揚科技股份有限公司
+    quote_check: unreachable
+    title: 醫揚科技股份有限公司 2026 年 5 月法人說明會簡報
+    url: https://www.nstock.tw/api/v2/stock-financial-report/report?type=0&url=https%3A%2F%2Fmopsov.twse.com.tw%2Fnas%2FSTR%2F656920260520M001.pdf#page=5
+  tw.6569#e07:
+    locator: 正文首段，內視鏡設備量產案
+    published_date: '2025-10-23'
+    publisher: 鉅亨網
     quote_check: found
-    title: MD116E Medical Grade Tablet
-    url: https://www.onyxhealthcareusa.com/product/md116e-medical-grade-tablet-copy/
+    title: 醫揚打入AI賦能內視鏡全球供應鏈 獲國際知名大廠量產委託
+    url: https://news.cnyes.com/news/id/6200741
+  tw.6569#e08:
+    locator: 關於醫揚科技
+    published_date: '2026-07-17'
+    publisher: Intel
+    quote_check: unreachable
+    title: 科技輔助醫療：英特爾技術如何驅動「外骨骼」系統，幫助病患重獲行走自由
+    url: https://www.intel.com.tw/content/www/tw/zh/newsroom/news/client-computing/intel-powered-medical-exoskeleton-helps-patients-get-back-on-their-feet.html
+  tw.6569#e09:
+    locator: 第 48 頁，附註七（一）母公司及最終控制者
+    published_date: '2025-02-25'
+    publisher: 醫揚科技股份有限公司
+    quote_check: unreachable
+    title: 醫揚科技股份有限公司及子公司 113 年度及 112 年度合併財務報告
+    url: https://www.onyx-healthcare.com/_i/assets/file/investorfinance2/99c6b777559d7ae33823bd10beba33fa.pdf#page=48
+  tw.6569#e10:
+    locator: 附註四（三）2，列入合併財務報告之子公司，醫揚列及註 2
+    published_date: '2026-11-06'
+    publisher: 研揚科技股份有限公司
+    quote_check: unreachable
+    title: 研揚科技股份有限公司及子公司 115 年第三季合併財務報告
+    url: https://financialfilings.com/filings/aaeon-6579/interim-quarterly-report/2026/76066877/
+  tw.6569#e11:
+    locator: 附註四（三）2，醫揚轉投資子公司，美國列
+    published_date: '2026-11-06'
+    publisher: 研揚科技股份有限公司
+    quote_check: unreachable
+    title: 研揚科技股份有限公司及子公司 115 年第三季合併財務報告
+    url: https://financialfilings.com/filings/aaeon-6579/interim-quarterly-report/2026/76066877/
+  tw.6569#e12:
+    locator: 附註四（三）2，醫揚轉投資子公司，荷蘭列
+    published_date: '2026-11-06'
+    publisher: 研揚科技股份有限公司
+    quote_check: unreachable
+    title: 研揚科技股份有限公司及子公司 115 年第三季合併財務報告
+    url: https://financialfilings.com/filings/aaeon-6579/interim-quarterly-report/2026/76066877/
+  tw.6569#e13:
+    locator: 附註四（三）2，醫揚電子科技（上海）列，115 年 9 月底持股欄為 100%
+    published_date: '2026-11-06'
+    publisher: 研揚科技股份有限公司
+    quote_check: unreachable
+    title: 研揚科技股份有限公司及子公司 115 年第三季合併財務報告
+    url: https://financialfilings.com/filings/aaeon-6579/interim-quarterly-report/2026/76066877/
+  tw.6569#e14:
+    locator: 副標，合作方案
+    published_date: '2026-11-25'
+    publisher: EDDA Technology, Inc.
+    quote_check: found
+    title: EDDA Technology and ONYX Healthcare to Demo Edge AI Surgical Navigation on NVIDIA IGX Thor at RSNA 2026
+    url: https://www.prnewswire.com/news-releases/edda-technology-and-onyx-healthcare-to-demo-edge-ai-surgical-navigation-on-nvidia-igx-thor-at-rsna-2026-302950725.html
+  tw.6569#e15:
+    locator: 附表五，醫寶智人列及註 3
+    published_date: null
+    publisher: 研揚科技股份有限公司
+    quote_check: found
+    title: 研揚科技股份有限公司 114 年度個體財務報告
+    url: https://newdata.aaeon.com.tw/download/prenentations/Annual_Individual_Financial_Report_Year_114.pdf#page=64
+  tw.6569#e16:
+    locator: 附註四（三）2，醫寶智人列及註 4
+    published_date: '2026-11-06'
+    publisher: 研揚科技股份有限公司
+    quote_check: unreachable
+    title: 研揚科技股份有限公司及子公司 115 年第三季合併財務報告
+    url: https://financialfilings.com/filings/aaeon-6579/interim-quarterly-report/2026/76066877/
+  tw.6569#e17:
+    locator: 第 82 頁，風險事項，進貨方面
+    published_date: '2016-05-10'
+    publisher: 醫揚科技股份有限公司
+    quote_check: unreachable
+    title: 醫揚科技股份有限公司 104 年度年報
+    url: https://www.onyx-healthcare.com/_i/assets/file/investorpartner2/57d773b6335b716b512505b876232a02.pdf#page=89
+  tw.6569#e18:
+    locator: 第 49 頁，附註七（三）2 進貨，母公司研揚科技列
+    published_date: '2025-02-25'
+    publisher: 醫揚科技股份有限公司
+    quote_check: unreachable
+    title: 醫揚科技股份有限公司及子公司 113 年度及 112 年度合併財務報告
+    url: https://www.onyx-healthcare.com/_i/assets/file/investorfinance2/99c6b777559d7ae33823bd10beba33fa.pdf#page=49
+  tw.6569#e19:
+    locator: 第 50 頁，附註七 2（1）營業收入，醫揚科技列
+    published_date: null
+    publisher: 融程電訊股份有限公司
+    quote_check: found
+    title: 融程電訊股份有限公司及子公司 114 年第三季合併財務報告
+    url: https://www.winmate.com.tw/upload/Financial/2025Q3.pdf#page=50
+  tw.6569#e20:
+    locator: 報導正文，融程電合作段
+    published_date: '2023-08-23'
+    publisher: 東森財經新聞轉載財訊快報
+    quote_check: found
+    title: 醫揚看好亞洲中小型醫療設備商機，伺機投資／併購國內醫材廠
+    url: https://fnc.ebc.net.tw/fncnews/stock/163488
+  tw.6569#e21:
+    locator: 附表二，醫揚對 ONYX HEALTHCARE USA, INC. 銷貨列，金額 440,792 仟元
+    published_date: '2026-11-06'
+    publisher: 研揚科技股份有限公司
+    quote_check: unreachable
+    title: 研揚科技股份有限公司及子公司 115 年第三季合併財務報告
+    url: https://financialfilings.com/filings/aaeon-6579/interim-quarterly-report/2026/76066877/
+  tw.6569#e22:
+    locator: 附表二，醫揚對 ONYX HEALTHCARE EUROPE B.V. 銷貨列，金額 170,269 仟元
+    published_date: '2026-11-06'
+    publisher: 研揚科技股份有限公司
+    quote_check: unreachable
+    title: 研揚科技股份有限公司及子公司 115 年第三季合併財務報告
+    url: https://financialfilings.com/filings/aaeon-6579/interim-quarterly-report/2026/76066877/
+  tw.6569#e23:
+    locator: 2018 年 12 月版，第三章市場定位，醫揚科技個案，自有品牌與客製化設計生產雙軌策略
+    published_date: null
+    publisher: 經濟部工業局
+    quote_check: not_found
+    title: 中堅企業教戰手冊
+    url: https://keid.nat.gov.tw/mittelstand/assets/web/files/%E4%B8%AD%E5%A0%85%E4%BC%81%E6%A5%AD%E6%95%99%E6%88%B0%E6%89%8B%E5%86%8A.pdf#page=11
+  tw.6569#e24:
+    locator: 安勤醫療業務與競爭對手段
+    published_date: null
+    publisher: 優分析
+    quote_check: unreachable
+    title: 〖智慧醫療〗打造成台股第二座護國神山
+    url: https://uanalyze.com.tw/index.php/articles/634344988
+  tw.6569#e25:
+    locator: 安勤醫療業務與產品段
+    published_date: null
+    publisher: 鏡新聞
+    quote_check: found
+    title: 產業前鋒／靠AI跨界新應用　工業電腦台廠插旗智慧醫療有成
+    url: https://www.mnews.tw/story/mm-20250829ind002
+  tw.6569#e26:
+    locator: 全球業務營運佈局，攜手 NVIDIA
+    published_date: '2026-05-20'
+    publisher: 醫揚科技股份有限公司
+    quote_check: unreachable
+    title: 醫揚科技股份有限公司 2026 年 5 月法人說明會簡報
+    url: https://www.nstock.tw/api/v2/stock-financial-report/report?type=0&url=https%3A%2F%2Fmopsov.twse.com.tw%2Fnas%2FSTR%2F656920260520M001.pdf
+  tw.6569#e27:
+    locator: 醫揚科技結合 Intel Core Ultra 處理器與 OpenVINO 工具套件，打造 AI 外骨骼機器人
+    published_date: '2026-07-17'
+    publisher: Intel
+    quote_check: unreachable
+    title: 科技輔助醫療：英特爾技術如何驅動「外骨骼」系統，幫助病患重獲行走自由
+    url: https://www.intel.com.tw/content/www/tw/zh/newsroom/news/client-computing/intel-powered-medical-exoskeleton-helps-patients-get-back-on-their-feet.html
+  tw.6569#e28:
+    locator: 'Featured Case Study: ONYX Healthcare Inc.，合作夥伴段'
+    published_date: '2026-09-11'
+    publisher: 中華民國對外貿易發展協會
+    quote_check: found
+    title: 'Intelligent Clinical AI: How ONYX Healthcare Exemplifies Taiwan’s Smart Healthcare Pavilion'
+    url: https://www.taiwanexpousa.com/zh-tw/news/2F845A63034A0FB3/info.html
+  tw.6569#e29:
+    locator: 'Featured Case Study: ONYX Healthcare Inc.，Snapdragon 平板段'
+    published_date: '2026-09-11'
+    publisher: 中華民國對外貿易發展協會
+    quote_check: found
+    title: 'Intelligent Clinical AI: How ONYX Healthcare Exemplifies Taiwan’s Smart Healthcare Pavilion'
+    url: https://www.taiwanexpousa.com/zh-tw/news/2F845A63034A0FB3/info.html
+  tw.6569#e30:
+    locator: 醫療 AI 系統產品段
+    published_date: '2025-11-10'
+    publisher: ONYX HEALTHCARE USA, INC.
+    quote_check: found
+    title: Onyx Developing Next-Generation Medical Edge AI Platform With NVIDIA Technology
+    url: https://www.onyxhealthcareusa.com/onyx-developing-next-generation-medical-edge-ai-platform-with-nvidia-technology/
+  tw.6569#e31:
+    locator: 全球業務營運佈局，新世代行動照護與智慧復健機器人
+    published_date: '2026-05-20'
+    publisher: 醫揚科技股份有限公司
+    quote_check: unreachable
+    title: 醫揚科技股份有限公司 2026 年 5 月法人說明會簡報
+    url: https://www.nstock.tw/api/v2/stock-financial-report/report?type=0&url=https%3A%2F%2Fmopsov.twse.com.tw%2Fnas%2FSTR%2F656920260520M001.pdf
+  tw.6569#e32:
+    locator: 致股東報告，最近年度主要研究發展成果
+    published_date: null
+    publisher: 醫揚科技股份有限公司，樹懶生活轉錄
+    quote_check: found
+    title: 醫揚 114 年度致股東報告
+    url: https://treelazy.com/stock/6569
+  tw.6569#e33:
+    locator: 正文首段，啟新生技公布現增結果
+    published_date: '2024-03-04'
+    publisher: 環球生技月刊
+    quote_check: found
+    title: 啟新生技2億現增到位 聯手保瑞、醫揚、樂斯科建細胞治療、CDMO供應鏈
+    url: https://news.gbimonthly.com/tw/article/show.php?num=65321
+  tw.6569#e34:
+    locator: 前十大股東名單，2026 年 8 月，醫揚科技列
+    published_date: null
+    publisher: 啟新生物科技股份有限公司
+    quote_check: found
+    title: 啟新生物科技投資人專區
+    url: https://www.cmp-micro.com/investors/relations
+  tw.6569#e35:
+    locator: 第 31 頁，附註六，關聯企業，保生國際註 2
+    published_date: '2025-02-25'
+    publisher: 醫揚科技股份有限公司
+    quote_check: unreachable
+    title: 醫揚科技股份有限公司及子公司 113 年度及 112 年度合併財務報告
+    url: https://www.onyx-healthcare.com/_i/assets/file/investorfinance2/99c6b777559d7ae33823bd10beba33fa.pdf#page=31
+  tw.6569#e36:
+    locator: 第 51 頁，附註七（三）8（2）取得金融資產
+    published_date: '2025-02-25'
+    publisher: 醫揚科技股份有限公司
+    quote_check: unreachable
+    title: 醫揚科技股份有限公司及子公司 113 年度及 112 年度合併財務報告
+    url: https://www.onyx-healthcare.com/_i/assets/file/investorfinance2/99c6b777559d7ae33823bd10beba33fa.pdf#page=51
+  tw.6569#e37:
+    locator: 第 57 頁，附註七（三）8（1），114 年前三季保生國際現金增資列
+    published_date: '2026-11-06'
+    publisher: 研揚科技股份有限公司
+    quote_check: unreachable
+    title: 研揚科技股份有限公司及子公司 115 年第三季合併財務報告
+    url: https://financialfilings.com/filings/aaeon-6579/interim-quarterly-report/2026/76066877/
+  tw.6569#e38:
+    locator: 第 57 頁，附註七（三）8（1），115 年前三季保生國際現金增資列
+    published_date: '2026-11-06'
+    publisher: 研揚科技股份有限公司
+    quote_check: unreachable
+    title: 研揚科技股份有限公司及子公司 115 年第三季合併財務報告
+    url: https://financialfilings.com/filings/aaeon-6579/interim-quarterly-report/2026/76066877/
+  tw.6569#e39:
+    locator: 第 57 頁，附註七（三）8（1），創捷前瞻現金增資列，取得價款 18,014 仟元
+    published_date: '2026-11-06'
+    publisher: 研揚科技股份有限公司
+    quote_check: unreachable
+    title: 研揚科技股份有限公司及子公司 115 年第三季合併財務報告
+    url: https://financialfilings.com/filings/aaeon-6579/interim-quarterly-report/2026/76066877/
+  tw.6569#e40:
+    locator: 附表五，醫揚轉投資，創捷前瞻列
+    published_date: null
+    publisher: 研揚科技股份有限公司
+    quote_check: found
+    title: 研揚科技股份有限公司及子公司 115 年第一季合併財務報告
+    url: https://newdata.aaeon.com.tw/DOWNLOAD/prenentations/Consolidated_Financial_Report_for_the_First_Quarter_of_Year_115.pdf#page=65
+  tw.6569#e41:
+    locator: 重訊第 3 項，投資授權期間及預計交易條件
+    published_date: '2023-11-07'
+    publisher: 醫揚科技股份有限公司，環球生技月刊轉載
+    quote_check: found
+    title: 醫揚公告董事會決議通過投資有價證券案
+    url: https://news.gbimonthly.com/tw/invest/show.php?num=62664
+  tw.6569#e42:
+    locator: 期末持有有價證券情形，醫揚持有泰詠電子非流動金融資產列
+    published_date: null
+    publisher: 研揚科技股份有限公司
+    quote_check: found
+    title: 研揚科技股份有限公司 112 年度個體財務報告
+    url: https://newdata.aaeon.com.tw/DOWNLOAD/prenentations/Annual_Individual_Financial_Report_Year_112.pdf#page=60
+  tw.6569#e43:
+    locator: 附表一，113 年 12 月 31 日泰詠電子非流動金融資產列
+    published_date: '2025-02-25'
+    publisher: 醫揚科技股份有限公司
+    quote_check: unreachable
+    title: 醫揚科技股份有限公司及子公司 113 年度及 112 年度合併財務報告
+    url: https://www.onyx-healthcare.com/_i/assets/file/investorfinance2/99c6b777559d7ae33823bd10beba33fa.pdf#page=66
+  tw.6569#e44:
+    locator: 第 2 頁，統編 62242279 列
+    published_date: null
+    publisher: 經濟部商業發展署
+    quote_check: found
+    title: 115 年 04 月公司設立登記清冊
+    url: https://serv.gcis.nat.gov.tw/pub/cmpy/reportAction.do?fileName=11504MOS.pdf&method=report&reportClass=cmpy&subPath=11504#page=2
+  tw.6569#e45:
+    locator: 附表一，醫揚持有敦品創新伍號杏林列，5,000,000 股、1.90%
+    published_date: '2026-11-06'
+    publisher: 研揚科技股份有限公司
+    quote_check: unreachable
+    title: 研揚科技股份有限公司及子公司 115 年第三季合併財務報告
+    url: https://financialfilings.com/filings/aaeon-6579/interim-quarterly-report/2026/76066877/
+  tw.6569#e46:
+    locator: 重大訊息第 5 項第 1 款
+    published_date: '2026-08-13'
+    publisher: 醫揚科技股份有限公司，Goodinfo! 轉載
+    quote_check: unreachable
+    title: 公告本公司115年度現金增資收足股款暨增資基準日
+    url: https://goodinfo.tw/tw/StockAnnounceDetail.asp?CLAIM_TIME=2026%2F08%2F13+15%3A06%3A49&STOCK_ID=6569&SUBJECT=%E5%85%AC%E5%91%8A%E6%9C%AC%E5%85%AC%E5%8F%B8115%E5%B9%B4%E5%BA%A6%E7%8F%BE%E9%87%91%E5%A2%9E%E8%B3%87%E6%94%B6%E8%B6%B3%E8%82%A1%E6%AC%BE%E6%9A%A8%E5%A2%9E%E8%B3%87%E5%9F%BA%E6%BA%96%E6%97%A5

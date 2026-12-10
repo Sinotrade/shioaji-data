@@ -18,24 +18,25 @@ industry:
   l3_name: 資訊產品通路
   l3_name_en: IT Products Distribution
 primary_chain_position: downstream
-summary_short: 以手機、平板及周邊商品通路銷售為主，兼營電信代理與維修服務。
-summary_long: 神腦以行動電話、平板電腦及周邊配件通路銷售為核心，另經營家電與資訊商品、生活保健商品銷售，並提供電信服務代理申辦及通訊商品維修。2025年銷貨收入占93.97%、勞務收入占4.58%、維修收入占1.45%。公司亦推廣5G智慧型手機與生活家電組合銷售，屬終端通路。中華電信為其最終母公司；截至2026年6月底，直接子公司包括優仕、暐固科技、神揚保險代理人及Sakuyo Health Science 株式會社。
+summary_short: 代理批發及零售手機、家電與配件，並提供電信門號申辦及維修服務。
+summary_long: 神腦國際透過中華電信特約門市、營業據點櫃台、經銷商與神腦生活電商，銷售手機、平板、配件、家電及保健商品，並提供門號、寬頻申辦與手機維修。2025年銷貨、勞務及維修收入分別占93.97%、4.58%及1.45%。中華電信是最終母公司，2025年占年報所列銷貨淨額25.15%、進貨淨額16.48%。全資子公司暐固經營Apple產品代理。2026年神腦在東京設立全資子公司Sakuyo Health Science株式會社，從事保健產品開發與供應鏈管理。
 segments:
 - evidence_ids:
-  - e6
-  id: seg_sales
+  - e03
+  - e08
+  id: merchandise
   name: 銷貨收入
   period: '2025'
   revenue_share_pct: 93.97
 - evidence_ids:
-  - e6
-  id: seg_service
+  - e09
+  id: services
   name: 勞務收入
   period: '2025'
   revenue_share_pct: 4.58
 - evidence_ids:
-  - e6
-  id: seg_repair
+  - e10
+  id: repair
   name: 維修收入
   period: '2025'
   revenue_share_pct: 1.45
@@ -45,9 +46,43 @@ themes:
   stage: devices
   theme: theme.5g
   tier: downstream
+- also: []
+  stage: application
+  theme: theme.gan
+  tier: downstream
 relations:
+  competitors:
+  - as_of: '2025-12-31'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 台灣手機通路
+    details:
+    - 台灣手機通路
+    edge: e66813bedaa5a
+    evidence_level: primary
+    id: tw.2347
+    name: 聯強
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  customers:
+  - as_of: '2025-12-31'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 年報列示的主要銷貨客戶
+    details:
+    - 年報列示的主要銷貨客戶
+    edge: e513e979dab1e
+    evidence_level: primary
+    id: tw.2412
+    name: 中華電
+    ranking_basis: disclosed
+    share_basis: revenue
+    share_pct: 25.15
+    weight: 1
   parents:
-  - as_of: '2026-06-30'
+  - as_of: '2026-09-30'
     confidence: ai_cross_checked
     counterparty_shares: []
     detail: 合併財報列示子公司
@@ -62,131 +97,722 @@ relations:
     share_basis: null
     share_pct: null
     weight: 2
-  subsidiaries:
-  - as_of: '2026-06-30'
+  partners:
+  - as_of: '2026-10-15'
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 直接全資子公司
+    detail: EnGenius網通產品台灣總代理
     details:
-    - 直接全資子公司
-    edge: e4523a57e5748
+    - EnGenius網通產品台灣總代理
+    - 企業網路與邊緣 AI 聯合展示
+    edge: e7a8c1775fb92
     evidence_level: primary
-    id: org.sakuyo-health-science-株式會社
+    id: tw.3558
+    name: 神準
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 2
+  - as_of: '2025-12-31'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 電信業務代辦與實體通路合作
+    details:
+    - 電信業務代辦與實體通路合作
+    edge: ede15ef3edc2e
+    evidence_level: primary
+    id: tw.2412
+    name: 中華電
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  subsidiaries:
+  - as_of: '2026-09-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 優仕全資持有的間接子公司
+    details:
+    - 優仕全資持有的間接子公司
+    edge: e20d026cfd06d
+    evidence_level: primary
+    id: org.ispot
+    name: 優銳資訊有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-09-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 日本保健產品及供應鏈管理子公司
+    details:
+    - 日本保健產品及供應鏈管理子公司
+    edge: ee02276668cf4
+    evidence_level: primary
+    id: org.sakuyo-health-science
     name: Sakuyo Health Science 株式會社
     ranking_basis: unranked
     share_basis: null
     share_pct: null
     weight: 1
-  - as_of: '2026-06-30'
-    confidence: ai_cross_checked
-    counterparty_shares: []
-    detail: 資通訊商品買賣子公司
-    details:
-    - 資通訊商品買賣子公司
-    edge: ee76c56e080bf
-    evidence_level: primary
-    id: org.優仕股份有限公司
-    name: 優仕股份有限公司
-    ranking_basis: unranked
-    share_basis: null
-    share_pct: null
-    weight: 1
-  - as_of: '2026-06-30'
-    confidence: ai_cross_checked
-    counterparty_shares: []
-    detail: 資通訊商品買賣子公司
-    details:
-    - 資通訊商品買賣子公司
-    edge: e33464b8914ac
-    evidence_level: primary
-    id: org.暐固科技股份有限公司
-    name: 暐固科技股份有限公司
-    ranking_basis: unranked
-    share_basis: null
-    share_pct: null
-    weight: 1
-  - as_of: '2026-06-30'
+  - as_of: '2026-09-30'
     confidence: ai_cross_checked
     counterparty_shares: []
     detail: 財產保險代理子公司
     details:
     - 財產保險代理子公司
-    edge: ed0f939ab94ff
+    edge: e77048e582256
     evidence_level: primary
-    id: org.神揚保險代理人股份有限公司
+    id: org.senyoung
     name: 神揚保險代理人股份有限公司
     ranking_basis: unranked
     share_basis: null
     share_pct: null
     weight: 1
+  - as_of: '2026-09-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 暐固科技全資持有的間接子公司
+    details:
+    - 暐固科技全資持有的間接子公司
+    edge: e3b74909f6bff
+    evidence_level: primary
+    id: org.weien-technology
+    name: 暐恩科技股份有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-09-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: Apple產品代理子公司
+    details:
+    - Apple產品代理子公司
+    edge: e58a6109783b0
+    evidence_level: primary
+    id: org.weigu-technology
+    name: 暐固科技股份有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-09-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 資通訊產品買賣子公司
+    details:
+    - 資通訊產品買賣子公司
+    edge: e71a53e431a13
+    evidence_level: primary
+    id: org.youth
+    name: 優仕股份有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  suppliers:
+  - as_of: '2025-12-31'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 年報列示的主要進貨對象
+    details:
+    - 年報列示的主要進貨對象
+    edge: e7d1a922bc3a6
+    evidence_level: primary
+    id: tw.2412
+    name: 中華電
+    ranking_basis: disclosed
+    share_basis: purchases
+    share_pct: 16.48
+    weight: 1
+  - as_of: '2025-12-31'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 行動通訊商品及周邊
+    details:
+    - 行動通訊商品及周邊
+    edge: ea0f55da00449
+    evidence_level: primary
+    id: jp.6758
+    name: Sony
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2025-12-31'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 行動通訊商品及周邊
+    details:
+    - 行動通訊商品及周邊
+    edge: e36afd2c36fe4
+    evidence_level: primary
+    id: kr.005930
+    name: Samsung Electronics
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2025-12-31'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 家電及資訊商品
+    details:
+    - 家電及資訊商品
+    edge: e02f848e15f4c
+    evidence_level: primary
+    id: org.dyson
+    name: Dyson
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2025-12-31'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 行動通訊商品及周邊
+    details:
+    - 行動通訊商品及周邊
+    edge: e131ac1428cc0
+    evidence_level: primary
+    id: org.oppo
+    name: OPPO
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2025-12-31'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 家電及資訊商品
+    details:
+    - 家電及資訊商品
+    edge: ecc9dfc28544f
+    evidence_level: primary
+    id: org.panasonic
+    name: Panasonic
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-05-01'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 承租蘆竹廠作倉儲物流用途
+    details:
+    - 承租蘆竹廠作倉儲物流用途
+    edge: e6b44af199686
+    evidence_level: primary
+    id: tw.1459
+    name: 聯發
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2025-12-31'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 行動通訊商品及周邊
+    details:
+    - 行動通訊商品及周邊
+    edge: ee1ac5c0499b0
+    evidence_level: primary
+    id: tw.2357
+    name: 華碩
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-09-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 關係人商品銷售
+    details:
+    - 關係人商品銷售
+    edge: e34e4c298a485
+    evidence_level: primary
+    id: tw.3558
+    name: 神準
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2025-12-31'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 行動通訊商品及周邊
+    details:
+    - 行動通訊商品及周邊
+    edge: ea1538b706fa2
+    evidence_level: primary
+    id: us.AAPL
+    name: Apple
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  transactions:
+  - amount: 新台幣375,428仟元
+    as_of: '2024-12-31'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 參與神準科技現金增資
+    details:
+    - 參與神準科技現金增資
+    - 神腦國際認購神準現金增資
+    edge: e8acb02050724
+    event_date: '2024-10-16'
+    events:
+    - amount: 新台幣375,428仟元
+      detail: 參與神準科技現金增資
+      event_date: '2024-10-16'
+    - amount: 新台幣337,927,625元
+      detail: 神腦國際認購神準現金增資
+      event_date: '2024-10-16'
+    evidence_level: primary
+    id: tw.3558
+    name: 神準
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 2
+  - amount: 新台幣10,045仟元
+    as_of: 2026-04
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 設立日本全資子公司
+    details:
+    - 設立日本全資子公司
+    edge: e5f3c7e354088
+    event_date: null
+    events:
+    - amount: 新台幣10,045仟元
+      detail: 設立日本全資子公司
+      event_date: null
+    evidence_level: primary
+    id: org.sakuyo-health-science
+    name: Sakuyo Health Science 株式會社
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: 新台幣3,323,404元
+    as_of: '2024-08-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 向子公司優仕取得不動產使用權
+    details:
+    - 向子公司優仕取得不動產使用權
+    edge: e6870e333046d
+    event_date: '2024-08-30'
+    events:
+    - amount: 新台幣3,323,404元
+      detail: 向子公司優仕取得不動產使用權
+      event_date: '2024-08-30'
+    evidence_level: primary
+    id: org.youth
+    name: 優仕股份有限公司
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: 新台幣375,157,414元
+    as_of: '2026-03-31'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 取得桃園蘆竹物流倉儲使用權
+    details:
+    - 取得桃園蘆竹物流倉儲使用權
+    edge: e71154e167438
+    event_date: '2026-03-31'
+    events:
+    - amount: 新台幣375,157,414元
+      detail: 取得桃園蘆竹物流倉儲使用權
+      event_date: '2026-03-31'
+    evidence_level: primary
+    id: tw.1459
+    name: 聯發
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: 新台幣72,718,020元
+    as_of: '2026-07-31'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 營業廳櫃位部分退租及延長租期
+    details:
+    - 營業廳櫃位部分退租及延長租期
+    - 取得台灣本島營業廳櫃位使用權
+    - 取得台北市南港區不動產使用權
+    - 取得嘉義市西區不動產使用權
+    - 取得高雄市鼓山區不動產使用權
+    edge: edcdc8d467037
+    event_date: '2025-12-12'
+    events:
+    - amount: 新台幣32,261,045元
+      detail: 取得台北市南港區不動產使用權
+      event_date: '2026-07-31'
+    - amount: 新台幣5,278,014元
+      detail: 取得嘉義市西區不動產使用權
+      event_date: '2026-07-31'
+    - amount: 新台幣52,903,770元
+      detail: 取得台灣本島營業廳櫃位使用權
+      event_date: '2026-04-29'
+    - amount: 新台幣72,718,020元
+      detail: 營業廳櫃位部分退租及延長租期
+      event_date: '2025-12-12'
+    - amount: 新台幣8,611,011元
+      detail: 取得高雄市鼓山區不動產使用權
+      event_date: '2024-12-13'
+    evidence_level: primary
+    id: tw.2412
+    name: 中華電
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: 新台幣93,721,711元
+    as_of: '2026-03-10'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 取得龜山廠辦租賃使用權
+    details:
+    - 取得龜山廠辦租賃使用權
+    - 龜山廠辦下一期續租使用權
+    edge: e8908c8880fec
+    event_date: '2024-02-27'
+    events:
+    - amount: 新台幣98,419,541元
+      detail: 龜山廠辦下一期續租使用權
+      event_date: '2026-03-10'
+    - amount: 新台幣93,721,711元
+      detail: 取得龜山廠辦租賃使用權
+      event_date: '2024-02-27'
+    evidence_level: primary
+    id: tw.3558
+    name: 神準
+    ranking_basis: unranked
+    role: seller
+    share_basis: null
+    share_pct: null
+    weight: 1
+unresolved_mentions:
+- 2025年報以代碼603165列示的供應商，占全年進貨淨額33.31%，見年報…
+- 2025年報所列生活保健商品供應來源中的日系GMP製造工廠。
 website: http://www.senao.com.tw
 tax_id: '12228473'
 incorporated: '1979-05-18'
 listed: '2001-05-24'
-as_of: '2026-10-20'
+as_of: '2026-11-27'
 confidence: ai_cross_checked
 has_research: true
 evidence:
-  tw.2450#e1:
-    locator: 第112頁，業務範圍第(5)項
-    published_date: '2026-02-28'
-    publisher: 神腦國際企業股份有限公司
-    quote_check: found
-    title: 神腦國際企業股份有限公司114年度年報
-    url: https://docs.senao.com.tw/company/股東會年報/2025/神腦-114年報(中).pdf
-  tw.2450#e2:
-    locator: 公司介紹，產品線說明
+  tw.2450#e03:
+    locator: 第112頁，所營業務之主要內容
     published_date: null
     publisher: 神腦國際企業股份有限公司
     quote_check: found
-    title: 公司介紹
-    url: https://www.senao.com.tw/pages/about_us
-  tw.2450#e3:
-    locator: 第112頁，主要業務內容第(1)項
-    published_date: '2026-02-28'
+    title: 神腦國際114年度年報
+    url: https://docs.senao.com.tw/company/股東會年報/2025/神腦-114年報(中).pdf
+  tw.2450#e04:
+    locator: 第112頁，實體銷售通路
+    published_date: null
     publisher: 神腦國際企業股份有限公司
     quote_check: found
-    title: 神腦國際企業股份有限公司114年度年報
+    title: 神腦國際114年度年報
     url: https://docs.senao.com.tw/company/股東會年報/2025/神腦-114年報(中).pdf
-  tw.2450#e4:
-    locator: 第112頁，主要業務內容第(3)項
-    published_date: '2026-02-28'
+  tw.2450#e05:
+    locator: 第113頁，公司目前之商品（服務）項目，第3至4項
+    published_date: null
     publisher: 神腦國際企業股份有限公司
     quote_check: found
-    title: 神腦國際企業股份有限公司114年度年報
+    title: 神腦國際114年度年報
     url: https://docs.senao.com.tw/company/股東會年報/2025/神腦-114年報(中).pdf
-  tw.2450#e5:
-    locator: 第122頁，市場未來供需狀況與成長性
-    published_date: '2026-02-28'
+  tw.2450#e06:
+    locator: 第113頁，中華電信特約門市服務
+    published_date: null
     publisher: 神腦國際企業股份有限公司
     quote_check: found
-    title: 神腦國際企業股份有限公司114年度年報
+    title: 神腦國際114年度年報
     url: https://docs.senao.com.tw/company/股東會年報/2025/神腦-114年報(中).pdf
-  tw.2450#e6:
-    locator: 第113頁，營業比重／114年度業務別收入表
-    published_date: '2026-02-28'
+  tw.2450#e07:
+    locator: 第124頁，主要產品之重要用途及產製過程
+    published_date: null
     publisher: 神腦國際企業股份有限公司
     quote_check: found
-    title: 神腦國際企業股份有限公司114年度年報
+    title: 神腦國際114年度年報
     url: https://docs.senao.com.tw/company/股東會年報/2025/神腦-114年報(中).pdf
-  tw.2450#e7:
-    locator: 第10頁，附註一公司沿革
+  tw.2450#e08:
+    locator: 第113頁，業務別收入，銷貨收入列
+    published_date: null
+    publisher: 神腦國際企業股份有限公司
+    quote_check: found
+    title: 神腦國際114年度年報
+    url: https://docs.senao.com.tw/company/股東會年報/2025/神腦-114年報(中).pdf
+  tw.2450#e09:
+    locator: 第113頁，業務別收入，勞務收入列
+    published_date: null
+    publisher: 神腦國際企業股份有限公司
+    quote_check: found
+    title: 神腦國際114年度年報
+    url: https://docs.senao.com.tw/company/股東會年報/2025/神腦-114年報(中).pdf
+  tw.2450#e10:
+    locator: 第113頁，業務別收入，維修收入列
+    published_date: null
+    publisher: 神腦國際企業股份有限公司
+    quote_check: found
+    title: 神腦國際114年度年報
+    url: https://docs.senao.com.tw/company/股東會年報/2025/神腦-114年報(中).pdf
+  tw.2450#e11:
+    locator: 第112至113頁，商品維修服務與特約門市
+    published_date: null
+    publisher: 神腦國際企業股份有限公司
+    quote_check: found
+    title: 神腦國際114年度年報
+    url: https://docs.senao.com.tw/company/股東會年報/2025/神腦-114年報(中).pdf
+  tw.2450#e12:
+    locator: 第10頁，附註一，公司沿革
+    published_date: '2026-10-30'
+    publisher: 神腦國際企業股份有限公司
+    quote_check: found
+    title: 神腦國際及子公司115年第三季合併財務報告
+    url: https://docs.senao.com.tw/company/財務報告/2026/115年第三季財務報告書.pdf
+  tw.2450#e13:
+    locator: 第125頁，最近二年度主要銷貨客戶資料，114年度中華電信列
+    published_date: null
+    publisher: 神腦國際企業股份有限公司
+    quote_check: found
+    title: 神腦國際114年度年報
+    url: https://docs.senao.com.tw/company/股東會年報/2025/神腦-114年報(中).pdf
+  tw.2450#e14:
+    locator: 第125頁，最近二年度主要供應商資料，114年度第1至2列
+    published_date: null
+    publisher: 神腦國際企業股份有限公司
+    quote_check: found
+    title: 神腦國際114年度年報
+    url: https://docs.senao.com.tw/company/股東會年報/2025/神腦-114年報(中).pdf
+  tw.2450#e15:
+    locator: 第124頁，行動通訊商品及應用週邊商品主要供應商
+    published_date: null
+    publisher: 神腦國際企業股份有限公司
+    quote_check: found
+    title: 神腦國際114年度年報
+    url: https://docs.senao.com.tw/company/股東會年報/2025/神腦-114年報(中).pdf
+  tw.2450#e16:
+    locator: 第124頁，家電及資訊商品主要供應商
+    published_date: null
+    publisher: 神腦國際企業股份有限公司
+    quote_check: found
+    title: 神腦國際114年度年報
+    url: https://docs.senao.com.tw/company/股東會年報/2025/神腦-114年報(中).pdf
+  tw.2450#e17:
+    locator: 第114頁，產業上、中、下游之關聯性圖，通路業者欄
+    published_date: null
+    publisher: 神腦國際企業股份有限公司
+    quote_check: found
+    title: 神腦國際114年度年報
+    url: https://docs.senao.com.tw/company/股東會年報/2025/神腦-114年報(中).pdf
+  tw.2450#e18:
+    locator: 手機篇，選購主要管道
+    published_date: '2025-01-15'
+    publisher: 創市際市場研究顧問
+    quote_check: found
+    title: 創市際雙週刊第二六一期
+    url: https://www.ixresearch.com/wp-content/uploads/2025/01/InsightXplorer-Biweekly-Report_20250115.pdf
+  tw.2450#e19:
+    locator: 基本資料，公司名稱及股票代號
+    published_date: null
+    publisher: 臺灣證券交易所
+    quote_check: found
+    title: 聯強國際股份有限公司個股資訊
+    url: https://www.twse.com.tw/pdf/ch/2347_ch.pdf
+  tw.2450#e20:
+    locator: EnGenius品牌介紹
+    published_date: null
+    publisher: 神腦國際企業股份有限公司
+    quote_check: found
+    title: EnGenius恩碩科技_中華電信子公司神腦國際代理
+    url: https://event.senao.com.tw/engenius/
+  tw.2450#e21:
+    locator: 新聞稿，指定資費方案新機段落
+    published_date: '2026-10-08'
+    publisher: 神腦國際企業股份有限公司
+    quote_check: found
+    title: 神腦秋日換新優惠開跑
+    url: https://www.senao.com.tw/blogs/about_news/神腦秋日換新優惠開跑-新機-電池-家電一次到位-指定資費方案新機0元帶回家-iphone換原廠電池最高省800元-家電好物最低38折起
+  tw.2450#e22:
+    locator: 商品名稱
+    published_date: null
+    publisher: 神腦生活
+    quote_check: found
+    title: MEGA KING 65W 氮化鎵三孔快充旅充頭(2C1A) 白
+    url: https://online.senao.com.tw/Mart/1367252
+  tw.2450#e23:
+    locator: 品牌與售後保障段落
+    published_date: '2025-09-22'
+    publisher: 神腦生活誌
+    quote_check: found
+    title: 從芯革新 安全新世代 MEGA KING 準固態防爆磁吸行動電源
+    url: https://online.senao.com.tw/Article/detail/2588
+  tw.2450#e24:
+    locator: 暐固科技
+    published_date: null
+    publisher: 神腦國際企業股份有限公司
+    quote_check: found
+    title: 關係企業
+    url: https://www.senao.com.tw/pages/about_subsidiary
+  tw.2450#e25:
+    locator: 第16頁，附註十，直接持有子公司列
+    published_date: '2026-10-30'
+    publisher: 神腦國際企業股份有限公司
+    quote_check: found
+    title: 神腦國際及子公司115年第三季合併財務報告
+    url: https://docs.senao.com.tw/company/財務報告/2026/115年第三季財務報告書.pdf
+  tw.2450#e26:
+    locator: 第16頁，附註十，間接持有子公司列
+    published_date: '2026-10-30'
+    publisher: 神腦國際企業股份有限公司
+    quote_check: found
+    title: 神腦國際及子公司115年第三季合併財務報告
+    url: https://docs.senao.com.tw/company/財務報告/2026/115年第三季財務報告書.pdf
+  tw.2450#e27:
+    locator: 神揚保代
+    published_date: null
+    publisher: 神腦國際企業股份有限公司
+    quote_check: found
+    title: 關係企業
+    url: https://www.senao.com.tw/pages/about_subsidiary
+  tw.2450#e28:
+    locator: 合併基礎，子公司說明第9項
+    published_date: '2026-11-04'
+    publisher: 中華電信股份有限公司
+    quote_check: found
+    title: 中華電信115年第三季合併財務報告
+    url: https://www.cht.com.tw/home/cht/-/media/web/pdf/investors/shareholder-services/ir-calendar/20261104/3115q3ch.pdf?sc_lang=zh-tw
+  tw.2450#e29:
+    locator: 第50頁，附表六，Sakuyo Health Science株式會社列，單位為新台幣仟元
+    published_date: '2026-10-30'
+    publisher: 神腦國際企業股份有限公司
+    quote_check: found
+    title: 神腦國際及子公司115年第三季合併財務報告
+    url: https://docs.senao.com.tw/company/財務報告/2026/115年第三季財務報告書.pdf
+  tw.2450#e30:
+    locator: 第16至17頁，附註十一，具重大性之關聯企業持股比例
+    published_date: '2026-10-30'
+    publisher: 神腦國際企業股份有限公司
+    quote_check: found
+    title: 神腦國際及子公司115年第三季合併財務報告
+    url: https://docs.senao.com.tw/company/財務報告/2026/115年第三季財務報告書.pdf
+  tw.2450#e31:
+    locator: 重大訊息說明第3項
+    published_date: '2024-10-16'
+    publisher: 神腦國際企業股份有限公司
+    quote_check: found
+    title: 補充公告本公司董事會決議通過擬參與神準科技股份有限公司現金增資認購案
+    url: https://www.senao.com.tw/blogs/important_news/補充113-08-02公告本公司董事會決議通過-擬參與神準科技股份有限公司現金增資認購案
+  tw.2450#e32:
+    locator: 第68頁，附表三，神準公司股票買入股數、金額及期末餘額
+    published_date: '2025-02-14'
+    publisher: 神腦國際企業股份有限公司
+    quote_check: found
+    title: 神腦國際及子公司113年度合併財務報告
+    url: https://docs.senao.com.tw/company/財務報告/2024/113年Q4合併財報.pdf
+  tw.2450#e33:
+    locator: 投資關聯企業，神準公司段落
+    published_date: null
+    publisher: 中華電信股份有限公司
+    quote_check: not_found
+    title: 中華電信113年度合併財務報告
+    url: https://www.cht.com.tw/home/cht/-/media/web/pdf/investors/shareholder-services/ir-calendar/20250123/3113q4chconsolidatedfinancialstatements.pdf?sc_lang=zh-tw
+  tw.2450#e34:
+    locator: 重大訊息說明第23項，具體用途
+    published_date: '2026-03-06'
+    publisher: 神腦國際企業股份有限公司
+    quote_check: found
+    title: 本公司向聯發紡織纖維(股)公司取得使用權資產案
+    url: https://www.senao.com.tw/blogs/important_news/本公司向聯發紡織纖維股公司取得使用權資產案
+  tw.2450#e35:
+    locator: 重大訊息說明第5項，簽約後調整金額
+    published_date: '2026-03-31'
+    publisher: MoneyDJ理財網轉載公開資訊觀測站重大訊息
+    quote_check: found
+    title: 神腦本公司向聯發紡織纖維(股)公司取得使用權資產案（補充1150306公告）
+    url: https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=9cff1490-5f9c-4cb7-9ff3-90c06d26491e
+  tw.2450#e36:
+    locator: 重大訊息發言日期及說明第5、10項
+    published_date: '2025-12-12'
+    publisher: 神腦國際企業股份有限公司
+    quote_check: found
+    title: 公告取得、處分中華電信股份有限公司部分退租及展延租賃期間修改使用權資產
+    url: https://www.senao.com.tw/blogs/important_news/公告取得-處分中華電信股份有限公司部分退租及展延租賃期間修改使用權資產-補充1140801公告
+  tw.2450#e37:
+    locator: 重大訊息說明第1、5項
+    published_date: '2026-04-29'
+    publisher: 神腦國際企業股份有限公司
+    quote_check: found
+    title: 公告取得中華電信股份有限公司使用權資產
+    url: https://www.senao.com.tw/blogs/important_news/公告取得中華電信股份有限公司使用權資產-6
+  tw.2450#e38:
+    locator: 重大訊息說明第5項
     published_date: '2026-07-31'
     publisher: 神腦國際企業股份有限公司
     quote_check: found
-    title: 神腦國際企業股份有限公司及子公司115年第2季合併財務報告
-    url: https://docs.senao.com.tw/company/財務報告/2026/115年第二季財務報告書.pdf
-  tw.2450#e8:
-    locator: 第16頁，附註十子公司；投資公司名稱、子公司名稱及持股百分比
+    title: 公告取得中華電信股份有限公司台北市南港區不動產使用權資產
+    url: https://www.senao.com.tw/blogs/important_news/公告取得中華電信股份有限公司台北市南港區不動產使用權資產
+  tw.2450#e39:
+    locator: 重大訊息說明第5項
     published_date: '2026-07-31'
     publisher: 神腦國際企業股份有限公司
     quote_check: found
-    title: 神腦國際企業股份有限公司及子公司115年第2季合併財務報告
-    url: https://docs.senao.com.tw/company/財務報告/2026/115年第二季財務報告書.pdf
-  tw.2450#e9:
-    locator: 第16頁，附註十子公司表註
-    published_date: '2026-07-31'
+    title: 公告取得中華電信股份有限公司嘉義市西區不動產使用權資產
+    url: https://www.senao.com.tw/blogs/important_news/公告取得中華電信股份有限公司嘉義市西區不動產使用權資產
+  tw.2450#e40:
+    locator: 重大訊息說明第1至4項，高雄文信路
+    published_date: '2024-12-13'
     publisher: 神腦國際企業股份有限公司
     quote_check: found
-    title: 神腦國際企業股份有限公司及子公司115年第2季合併財務報告
-    url: https://docs.senao.com.tw/company/財務報告/2026/115年第二季財務報告書.pdf
+    title: 公告取得中華電信股份有限公司使用權資產
+    url: https://www.senao.com.tw/blogs/important_news/公告取得中華電信股份有限公司使用權資產-4
+  tw.2450#e41:
+    locator: 重大訊息說明第3至4項
+    published_date: '2024-08-30'
+    publisher: 神腦國際企業股份有限公司
+    quote_check: found
+    title: 公告本公司向優仕股份有限公司取得使用權資產
+    url: https://www.senao.com.tw/blogs/important_news/公告本公司向優仕股份有限公司取得使用權資產
+  tw.2450#e42:
+    locator: 新聞稿，線上商城購機贈品
+    published_date: '2026-10-08'
+    publisher: 神腦國際企業股份有限公司
+    quote_check: found
+    title: 神腦秋日換新優惠開跑
+    url: https://www.senao.com.tw/blogs/about_news/神腦秋日換新優惠開跑-新機-電池-家電一次到位-指定資費方案新機0元帶回家-iphone換原廠電池最高省800元-家電好物最低38折起
+  tw.2450#e43:
+    locator: 第113頁，公司目前之商品（服務）項目，第3項
+    published_date: null
+    publisher: 神腦國際企業股份有限公司
+    quote_check: found
+    title: 神腦國際114年度年報
+    url: https://docs.senao.com.tw/company/股東會年報/2025/神腦-114年報(中).pdf
+  tw.2450#e44:
+    locator: 重大訊息說明第10項，租期
+    published_date: '2026-03-31'
+    publisher: MoneyDJ理財網轉載公開資訊觀測站重大訊息
+    quote_check: found
+    title: 神腦本公司向聯發紡織纖維(股)公司取得使用權資產案（補充1150306公告）
+    url: https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=9cff1490-5f9c-4cb7-9ff3-90c06d26491e
+  tw.2450#e45:
+    locator: 重大訊息說明第30項第1款，認列期間
+    published_date: '2026-04-29'
+    publisher: 神腦國際企業股份有限公司
+    quote_check: found
+    title: 公告取得中華電信股份有限公司使用權資產
+    url: https://www.senao.com.tw/blogs/important_news/公告取得中華電信股份有限公司使用權資產-6

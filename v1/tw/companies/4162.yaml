@@ -29,67 +29,373 @@ chain_stage:
   stage_name: 研發與原料
   tier: upstream
 primary_chain_position: upstream
-summary_short: 研發癌症新藥，主要收入來自安能得海外權利金與台灣藥品銷售。
-summary_long: 智擎從事癌症新藥研發與藥品銷售，營收來自安能得ONIVYDE的海外銷售權利金、再授權收入及台灣市場銷售。2025年營收中，銷售權利金占68.88%、藥品銷售占30.41%、再授權收入占0.71%。安能得是喜樹鹼類抗癌藥物的微脂體製劑，用於成人胰腺癌治療，已在美國、歐洲與亞洲多國上市。在研發產品包括口服CHK1抑制劑PEP07，以及自主開發的PRMT5抑制劑PEP08，兩者均處於第一期臨床試驗階段。
+summary_short: 開發癌症新藥，以安能得的歐亞銷售權利金與台灣銷貨為主要收入。
+summary_long: 智擎開發癌症新藥，主要收入來自安能得（ONIVYDE）的歐亞銷售權利金及台灣藥品銷售。2025年營收為新台幣9億1,141萬6,000元，其中歐亞銷售權利金占68.88%，台灣銷貨占30.41%，再授權收入占0.71%。台灣銷售的安能得由Ipsen供應，裕利占當年度銷貨淨額100%。安能得用於轉移性胰腺癌，一線合併療法自2025年12月起納入台灣健保給付。在研產品包括自Sentinel Oncology取得全球獨家授權的PEP07，以及與晶泰科技合作開發的PEP08，兩項均已進入第一期臨床試驗。
 segments:
 - evidence_ids:
-  - e1
-  id: seg_royalty
-  name: 安能得海外銷售權利金
+  - e01
+  - e04
+  id: onivyde_royalties
+  name: 安能得歐亞銷售權利金
   period: '2025'
   revenue_share_pct: 68.88
 - evidence_ids:
-  - e1
-  id: seg_sales
-  name: 安能得台灣藥品銷售
+  - e02
+  - e04
+  id: onivyde_taiwan_sales
+  name: 安能得台灣銷貨
   period: '2025'
   revenue_share_pct: 30.41
 - evidence_ids:
-  - e1
-  id: seg_sublicensing
+  - e03
+  - e04
+  id: sublicense_revenue
   name: 安能得再授權收入
   period: '2025'
   revenue_share_pct: 0.71
+relations:
+  competitors:
+  - as_of: 2026-11
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: MTAP缺失實體腫瘤用PRMT5抑制劑
+    details:
+    - MTAP缺失實體腫瘤用PRMT5抑制劑
+    edge: e891ce0efde9d
+    evidence_level: primary
+    id: us.BMY
+    name: Bristol Myers Squibb
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  customers:
+  - as_of: 2025-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 安能得台灣藥品經銷
+    details:
+    - 安能得台灣藥品經銷
+    edge: ecfcef2eab54d
+    evidence_level: primary
+    id: org.zuellig-pharma-taiwan
+    name: 裕利股份有限公司
+    ranking_basis: disclosed
+    share_basis: revenue
+    share_pct: 100
+    weight: 1
+  partners:
+  - as_of: 2026-03
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: PEP06候選新藥合作與委託研究
+    details:
+    - PEP06候選新藥合作與委託研究
+    edge: eedb6d20ed431
+    evidence_level: primary
+    id: cn.688759
+    name: 廣州必貝特醫藥股份有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2026-11
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 安能得歐亞授權、銷售權利金及里程碑款
+    details:
+    - 安能得歐亞授權、銷售權利金及里程碑款
+    - 安能得日本一線療法再授權收入
+    edge: efbcff339a241
+    evidence_level: primary
+    id: eu.IPN
+    name: Ipsen S.A.
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2026-05
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: PEP08與第二項合成致死藥物探索合作
+    details:
+    - PEP08與第二項合成致死藥物探索合作
+    edge: ee67c57e26e39
+    evidence_level: primary
+    id: hk.2228
+    name: 晶泰控股有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2026-03
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: LIPORAXEL台灣經銷契約與藥品製造
+    details:
+    - LIPORAXEL台灣經銷契約與藥品製造
+    edge: eacbb29187e41
+    evidence_level: primary
+    id: kr.067080
+    name: Daehwa Pharmaceutical Co., Ltd.
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2026-03
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 引進PEP07全球獨家授權
+    details:
+    - 引進PEP07全球獨家授權
+    edge: ebc46b65b19e4
+    evidence_level: primary
+    id: org.sentinel-oncology
+    name: Sentinel Oncology Limited
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2026-11
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 安能得國際商業化與日本藥證申請
+    details:
+    - 安能得國際商業化與日本藥證申請
+    edge: e7bbbe3edf0e5
+    evidence_level: primary
+    id: org.servier
+    name: Servier
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2026-03
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: LIPORAXEL口服紫杉醇台灣獨家經銷
+    details:
+    - LIPORAXEL口服紫杉醇台灣獨家經銷
+    edge: e6745b0a1429a
+    evidence_level: primary
+    id: org.shanghai-rmx-biopharma
+    name: 諾邁西（上海）醫藥科技有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  suppliers:
+  - as_of: 2025-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 供應智擎在台銷售的安能得
+    details:
+    - 供應智擎在台銷售的安能得
+    edge: efdc9450d58c4
+    evidence_level: primary
+    id: eu.IPN
+    name: Ipsen S.A.
+    ranking_basis: disclosed
+    share_basis: purchases
+    share_pct: 100
+    weight: 1
+unresolved_mentions:
+- 提供新藥開發服務的未具名國內外委託開發暨製造機構（CDMO）
+- 提供試驗與研發服務的未具名國內外臨床研究受託機構（CRO）
 website: https://www.pharmaengine.com
 tax_id: '80264691'
 incorporated: '2002-08-12'
 listed: '2012-09-18'
-as_of: '2026-10-18'
+as_of: '2026-11-27'
 confidence: ai_cross_checked
 has_research: true
 evidence:
-  tw.4162#e1:
-    locator: 第116頁，業務範圍／營業比重（114年度）
+  tw.4162#e01:
+    locator: 第116頁，營業比重
     published_date: null
     publisher: 智擎生技製藥股份有限公司
     quote_check: found
-    title: 智擎生技製藥股份有限公司2025年報
-    url: https://www.pharmaengine.com/uploads/tw/Investors_4/202605058472.pdf
-  tw.4162#e2:
-    locator: 產品簡介
+    title: 智擎生技2025年年報
+    url: https://www.pharmaengine.com/uploads/tw/Investors_4/202605058472.pdf#page=120
+  tw.4162#e02:
+    locator: 第116頁，營業比重
     published_date: null
     publisher: 智擎生技製藥股份有限公司
     quote_check: found
-    title: 安能得® ONIVYDE®
-    url: https://www.pharmaengine.com/product/index/8
-  tw.4162#e3:
-    locator: 產品簡介
+    title: 智擎生技2025年年報
+    url: https://www.pharmaengine.com/uploads/tw/Investors_4/202605058472.pdf#page=120
+  tw.4162#e03:
+    locator: 第116頁，營業比重
     published_date: null
     publisher: 智擎生技製藥股份有限公司
     quote_check: found
-    title: PEP07
-    url: https://www.pharmaengine.com/product/pd2/9
-  tw.4162#e4:
+    title: 智擎生技2025年年報
+    url: https://www.pharmaengine.com/uploads/tw/Investors_4/202605058472.pdf#page=120
+  tw.4162#e04:
+    locator: ONIVYDE營收趨勢表，2025年度及2026年前三季
+    published_date: '2026-11-05'
+    publisher: PharmaEngine, Inc.
+    quote_check: found
+    title: 3Q26 Investors’ Conference
+    url: https://www.pharmaengine.com/en/uploads/en/Investors_2/20261105106.pdf
+  tw.4162#e05:
+    locator: 第125頁，最近兩年度主要供應商資料
+    published_date: null
+    publisher: 智擎生技製藥股份有限公司
+    quote_check: found
+    title: 智擎生技2025年年報
+    url: https://www.pharmaengine.com/uploads/tw/Investors_4/202605058472.pdf#page=129
+  tw.4162#e06:
+    locator: 第126頁，最近兩年度主要銷貨客戶資料
+    published_date: null
+    publisher: 智擎生技製藥股份有限公司
+    quote_check: found
+    title: 智擎生技2025年年報
+    url: https://www.pharmaengine.com/uploads/tw/Investors_4/202605058472.pdf#page=130
+  tw.4162#e07:
+    locator: 第1頁，主旨
+    published_date: '2023-06-30'
+    publisher: 裕利股份有限公司
+    quote_check: not_found
+    title: 裕利股份有限公司函，112裕字第001111號
+    url: https://www.stm.org.tw/pharmacy/UploadedFiles/2023/3620f492-5b50-4f3c-8fa4-bca561090416.pdf
+  tw.4162#e08:
     locator: 業務範疇
     published_date: null
     publisher: 智擎生技製藥股份有限公司
     quote_check: found
     title: 公司簡介
     url: https://www.pharmaengine.com/about/index/1
-  tw.4162#e5:
-    locator: 產品簡介
+  tw.4162#e09:
+    locator: 新聞稿首段
+    published_date: '2025-11-17'
+    publisher: 智擎生技製藥股份有限公司
+    quote_check: found
+    title: 安能得獲健保署核准納入一線合併療法治療轉移性胰腺癌健保給付
+    url: https://www.pharmaengine.com/investors/investors_5/105
+  tw.4162#e10:
+    locator: 第37頁，供應商關係
     published_date: null
     publisher: 智擎生技製藥股份有限公司
     quote_check: found
-    title: PEP08 (PRMT5:MTA inhibitor)
-    url: https://www.pharmaengine.com/product/pd3/95
+    title: 智擎2024年永續報告書更正版
+    url: https://www.pharmaengine.com/uploads/ckeditor/files/2024%20%E6%B0%B8%E7%BA%8C%E5%A0%B1%E5%91%8A%E6%9B%B8%20-CH_20251013%E6%9B%B4%E6%AD%A3%E7%89%88.pdf
+  tw.4162#e11:
+    locator: 第32頁，Servier and PharmaEngine
+    published_date: null
+    publisher: Ipsen S.A.
+    quote_check: found
+    title: 2025 Universal Registration Document
+    url: https://www.ipsen.com/wp-content/uploads/2026/04/EN_IPSEN-SA_UNIVERSAL-REGISTRATION-DOCUMENT-2025.pdf
+  tw.4162#e12:
+    locator: 新聞稿首段
+    published_date: '2025-02-05'
+    publisher: 智擎生技製藥股份有限公司
+    quote_check: found
+    title: 智擎ONIVYDE 2024年度歐亞銷售地區之淨銷售額達到第二期銷售里程碑
+    url: https://www.pharmaengine.com/investors/investors_5/89
+  tw.4162#e13:
+    locator: 附註十一，重大之期後事項
+    published_date: '2026-03-03'
+    publisher: 智擎生技製藥股份有限公司
+    quote_check: found
+    title: 智擎生技民國114年度及113年度財務報告暨會計師查核報告
+    url: https://www.pharmaengine.com/uploads/tw/investors_3/20260330725.pdf#page=31
+  tw.4162#e14:
+    locator: 新聞稿，日本核准及再授權收入
+    published_date: '2026-11-18'
+    publisher: 智擎生技製藥股份有限公司
+    quote_check: found
+    title: ONIVYDE獲日本核准一線轉移性胰腺癌治療
+    url: https://www.pharmaengine.com/investors/investors_5/113
+  tw.4162#e15:
+    locator: 關於安能得，國際銷售分工
+    published_date: '2026-11-18'
+    publisher: 智擎生技製藥股份有限公司
+    quote_check: found
+    title: ONIVYDE獲日本核准一線轉移性胰腺癌治療
+    url: https://www.pharmaengine.com/investors/investors_5/113
+  tw.4162#e16:
+    locator: 業務範疇，PEP07
+    published_date: null
+    publisher: 智擎生技製藥股份有限公司
+    quote_check: found
+    title: 公司簡介
+    url: https://www.pharmaengine.com/about/index/1
+  tw.4162#e17:
+    locator: 產品簡介及最新消息
+    published_date: null
+    publisher: 智擎生技製藥股份有限公司
+    quote_check: found
+    title: PEP07
+    url: https://www.pharmaengine.com/product/pd2/9
+  tw.4162#e18:
+    locator: 產品簡介，授權合作沿革
+    published_date: null
+    publisher: 智擎生技製藥股份有限公司
+    quote_check: found
+    title: PEP07
+    url: https://www.pharmaengine.com/product/pd2/9
+  tw.4162#e19:
+    locator: 新聞稿，PEP08簡介
+    published_date: '2026-07-27'
+    publisher: PharmaEngine, Inc.
+    quote_check: found
+    title: PharmaEngine announces South Korea's MFDS approval of PEP08 Phase I clinical trial for solid tumor cancers
+    url: https://www.pharmaengine.com/en/investors/investors_5/109
+  tw.4162#e20:
+    locator: 第20頁，主席報告，PEP08合作
+    published_date: '2026-04-17'
+    publisher: 晶泰控股有限公司
+    quote_check: found
+    title: 晶泰控股有限公司2025年年度報告
+    url: https://www.hkexnews.hk/listedco/listconews/sehk/2026/0417/2026041701551.pdf
+  tw.4162#e21:
+    locator: 新聞稿第二段，第二項合作
+    published_date: '2026-05-04'
+    publisher: XtalPi
+    quote_check: found
+    title: XtalPi-Enabled PharmaEngine PEP08 Achieves Enrollment Milestone, with Second Synthetic Lethality Program Underway
+    url: https://www.prnewswire.com/news-releases/xtalpi--enabled-pharmaengine-pep08-achieves-enrollment-milestone-with-second-synthetic-lethality-program-underway-302760846.html
+  tw.4162#e22:
+    locator: PEP08 Shows Significant Tumor Growth Inhibition in CDX Model，左圖圖例
+    published_date: '2026-11-05'
+    publisher: PharmaEngine, Inc.
+    quote_check: not_found
+    title: 3Q26 Investors’ Conference
+    url: https://www.pharmaengine.com/en/uploads/en/Investors_2/20261105106.pdf
+  tw.4162#e23:
+    locator: Advancing our oncology pipeline
+    published_date: '2025-05-22'
+    publisher: Bristol Myers Squibb
+    quote_check: found
+    title: Bristol Myers Squibb to Present Data at ASCO 2025
+    url: https://investors.bms.com/iframes/press-releases/press-release-details/2025/Bristol-Myers-Squibb-to-Present-Data-at-ASCO-2025-Highlighting-Differentiated-Research-Platform-of-Oncology-Treatments-and-Innovative-Research-Pipeline/default.aspx
+  tw.4162#e24:
+    locator: 新聞稿首段，簽約主體及經銷範圍
+    published_date: '2024-11-04'
+    publisher: 智擎生技製藥股份有限公司
+    quote_check: found
+    title: 智擎生技與海和藥物簽署LIPORAXEL紫杉醇口服溶液獨家經銷協定
+    url: https://www.pharmaengine.com/investors/investors_5/88
+  tw.4162#e25:
+    locator: 第132頁，重要契約，經銷項目
+    published_date: null
+    publisher: 智擎生技製藥股份有限公司
+    quote_check: found
+    title: 智擎生技2025年年報
+    url: https://www.pharmaengine.com/uploads/tw/Investors_4/202605058472.pdf#page=136
+  tw.4162#e26:
+    locator: 第132頁，重要契約，合作暨委託研究合約
+    published_date: null
+    publisher: 智擎生技製藥股份有限公司
+    quote_check: found
+    title: 智擎生技2025年年報
+    url: https://www.pharmaengine.com/uploads/tw/Investors_4/202605058472.pdf#page=136
+  tw.4162#e27:
+    locator: 業務與技術，BEBT-260基本情況及PEP06共同開發沿革
+    published_date: null
+    publisher: 廣州必貝特醫藥股份有限公司
+    quote_check: unreachable
+    title: 廣州必貝特醫藥股份有限公司招股說明書
+    url: https://static.sse.com.cn/stock/disclosure/announcement/c/202508/001274_20250807_7YQ5.pdf

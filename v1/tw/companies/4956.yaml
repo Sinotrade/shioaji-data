@@ -26,39 +26,211 @@ chain_stage:
   stage_name: 晶圓製造
   tier: midstream
 primary_chain_position: midstream
-summary_short: 研發、製造及銷售LED磊晶片與晶粒，以晶粒為主要營收來源。
-summary_long: 光鋐科技以LED磊晶片及晶粒的研發、設計、製造與銷售為主要業務，產品涵蓋藍、綠、紅、黃、不可見光、紫外光及深紫外光。官網列有高亮度四元晶片與InGaN藍綠光大功率晶片，應用涵蓋照明、監控及醫療設備。2025年合併產品收入中，晶粒約占90.92%，其他約占9.08%。2024年年報列有高壓Mini LED及微型Micro LED等開發成果。集團透過卓佳有限公司持有蘇州興光宏光電有限公司，後者從事LED晶片、晶粒及藍寶石基板買賣。
+summary_short: 研發與製造LED磊晶片及晶粒，主要收入來自晶粒銷售。
+summary_long: 光鋐科技研發、製造及銷售LED磊晶片與晶粒，2025年晶粒收入約占合併營收91%。產品涵蓋四元可見光、藍綠光、紅外光及紫外光，應用於車用照明、夜間監控、固化及消毒。2026年前三季，感測與車用應用分別占營收43%及35%。億光向光鋐採購晶片，光鋐也與群創合作研發Micro LED。2026年11月，光鋐公告以新臺幣約4.55億元出售臺南市新市區部分土地及建物予新應材。
 segments:
 - evidence_ids:
-  - e2
-  id: seg_chips
+  - e02
+  - e03
+  id: led_die
   name: 晶粒
-  period: '2025'
+  period: 2025年度
   revenue_share_pct: 90.92
 - evidence_ids:
-  - e2
-  id: seg_other
-  name: 其他
-  period: '2025'
+  - e03
+  id: other_products
+  name: 其他產品收入
+  period: 2025年度
   revenue_share_pct: 9.08
+- evidence_ids:
+  - e06
+  id: sensing
+  name: 感測應用
+  period: 2026年前三季
+  revenue_share_pct: 43
+- evidence_ids:
+  - e06
+  id: automotive
+  name: 車用應用
+  period: 2026年前三季
+  revenue_share_pct: 35
+- evidence_ids:
+  - e07
+  id: curing_disinfection
+  name: 固化及消毒應用
+  period: 2026年前三季
+  revenue_share_pct: 12
+- evidence_ids:
+  - e07
+  id: backlight
+  name: 背光應用
+  period: 2026年前三季
+  revenue_share_pct: 4
+- evidence_ids:
+  - e07
+  id: other_applications
+  name: 其他應用
+  period: 2026年前三季
+  revenue_share_pct: 7
 main_theme: theme.mini_led
 themes:
 - also: []
   stage: chips
   theme: theme.mini_led
   tier: upstream
+- also: []
+  stage: components
+  theme: theme.cpo
+  tier: upstream
+- also: []
+  stage: devices
+  theme: theme.gan
+  tier: midstream
+- also: []
+  stage: chip
+  theme: theme.vcsel
+  tier: midstream
 relations:
+  competitors:
+  - as_of: '2024-12-31'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 臺灣LED晶粒市場
+    details:
+    - 臺灣LED晶粒市場
+    edge: e6497d7225a8a
+    evidence_level: primary
+    id: org.ennostar-corporation
+    name: Ennostar Corporation
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2024-12-31'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 臺灣LED晶粒市場
+    details:
+    - 臺灣LED晶粒市場
+    edge: ea84dc6de57ad
+    evidence_level: primary
+    id: org.liansheng-optoelectronics
+    name: 聯勝光電股份有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2025-12-31'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 臺灣LED晶粒市場
+    details:
+    - 臺灣LED晶粒市場
+    edge: efacd1fb21358
+    evidence_level: primary
+    id: tw.3339
+    name: 泰谷
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
   customers:
-  - as_of: 2025-12
+  - as_of: '2025-12-31'
     confidence: ai_cross_checked
     counterparty_shares: []
     detail: LED晶片
     details:
     - LED晶片
+    - LED晶片供應
     edge: ea867720b4fee
     evidence_level: primary
     id: tw.2393
     name: 億光
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 2
+  - as_of: '2025-12-31'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 商品銷售
+    details:
+    - 商品銷售
+    edge: e06fbeb6505b7
+    evidence_level: primary
+    id: tw.3437
+    name: 榮創
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2025-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: LED晶片供應
+    details:
+    - LED晶片供應
+    edge: e328e290f5cb0
+    evidence_level: primary
+    id: tw.3591
+    name: 艾笛森
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2025-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 貴金屬原料
+    details:
+    - 貴金屬原料
+    edge: ec4c2f6ba5bf8
+    evidence_level: primary
+    id: tw.8390
+    name: 金益鼎
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  partners:
+  - as_of: 2024-10
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 顯示背光特殊光源開發
+    details:
+    - 顯示背光特殊光源開發
+    edge: ef79e49b847f9
+    evidence_level: media
+    id: tw.3437
+    name: 榮創
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2026-07
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 背光光源及Micro LED研發
+    details:
+    - 背光光源及Micro LED研發
+    edge: e25c6de8bcdb0
+    evidence_level: media
+    id: tw.3481
+    name: 群創
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2026-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: Bioraytron UVC LED產品合作
+    details:
+    - Bioraytron UVC LED產品合作
+    edge: e53a4a72da40f
+    evidence_level: primary
+    id: tw.6559
+    name: 研晶光電股份有限公司
     ranking_basis: unranked
     share_basis: null
     share_pct: null
@@ -67,12 +239,12 @@ relations:
   - as_of: '2025-12-31'
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 直接持股100%的轉投資子公司
+    detail: 全資投資子公司
     details:
-    - 直接持股100%的轉投資子公司
-    edge: e19268563b041
+    - 全資投資子公司
+    edge: e2de456d52281
     evidence_level: primary
-    id: org.卓佳有限公司
+    id: org.excel-apex
     name: 卓佳有限公司
     ranking_basis: unranked
     share_basis: null
@@ -81,78 +253,436 @@ relations:
   - as_of: '2025-12-31'
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 透過卓佳有限公司間接持有的全資子公司
+    detail: 間接全資LED產品貿易子公司
     details:
-    - 透過卓佳有限公司間接持有的全資子公司
-    edge: edf4c4b71fef6
+    - 間接全資LED產品貿易子公司
+    edge: ee8cd4ea82057
     evidence_level: primary
-    id: org.蘇州興光宏光電有限公司
+    id: org.suzhou-xingguanghong-optoelectronics
     name: 蘇州興光宏光電有限公司
     ranking_basis: unranked
     share_basis: null
     share_pct: null
     weight: 1
+  suppliers:
+  - as_of: '2024-12-31'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: Mo source有機金屬原料
+    details:
+    - Mo source有機金屬原料
+    edge: e0edd4e0d58e4
+    evidence_level: primary
+    id: org.challentech
+    name: 佳霖科技股份有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2024-12-31'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 大宗氣體
+    details:
+    - 大宗氣體
+    edge: e958fbcd8abc8
+    evidence_level: primary
+    id: org.linde-lienhwa
+    name: 聯華林德氣體工業股份有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2024-12-31'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 貴金屬原料
+    details:
+    - 貴金屬原料
+    edge: e50e3023c0369
+    evidence_level: primary
+    id: tw.1785
+    name: 光洋科
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  transactions:
+  - amount: 新臺幣1,380千元
+    as_of: '2024-06-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 取得列為不動產、廠房及設備的資產
+    details:
+    - 取得列為不動產、廠房及設備的資產
+    edge: ece36525606e0
+    event_date: null
+    events:
+    - amount: 新臺幣1,380千元
+      detail: 取得列為不動產、廠房及設備的資產
+      event_date: null
+    evidence_level: primary
+    id: tw.3437
+    name: 榮創
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: 新臺幣13,170千元
+    as_of: '2024-09-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 策略投資群創普通股
+    details:
+    - 策略投資群創普通股
+    edge: e6340a3662623
+    event_date: null
+    events:
+    - amount: 新臺幣13,170千元
+      detail: 策略投資群創普通股
+      event_date: null
+    evidence_level: primary
+    id: tw.3481
+    name: 群創
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: 新臺幣455,484仟元
+    as_of: '2026-11-09'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 出售臺南市新市區部分土地及建物
+    details:
+    - 出售臺南市新市區部分土地及建物
+    edge: e969ded605a4f
+    event_date: '2026-11-09'
+    events:
+    - amount: 新臺幣455,484仟元
+      detail: 出售臺南市新市區部分土地及建物
+      event_date: '2026-11-09'
+    evidence_level: primary
+    id: tw.4749
+    name: 新應材
+    ranking_basis: unranked
+    role: seller
+    share_basis: null
+    share_pct: null
+    weight: 1
+unresolved_mentions:
+- 光鋐2025年度合併財報以甲公司、乙公司、丙公司列示主要客戶
+- 光鋐2024年度年報進貨表以A廠商、B廠商列示供應商
+- 車用產品的未具名非中國大型客戶
+- 光通訊光電二極體後段代工的未具名日系合作廠商
+- 光通訊雷射後段代工的未具名本土合作廠商
 website: www.epileds.com.tw
 tax_id: '28334226'
 incorporated: '2006-06-12'
 listed: '2011-10-24'
-as_of: '2026-10-23'
+as_of: '2026-12-03'
 confidence: ai_cross_checked
 has_research: true
 evidence:
-  tw.4956#e1:
-    locator: 公司簡介首段
-    published_date: null
-    publisher: 光鋐科技股份有限公司
-    quote_check: found
-    title: 光鋐科技－公司簡介
-    url: https://www.epileds.com.tw/company_about.aspx
-  tw.4956#e2:
-    locator: 第52頁，附註三一（一）主要產品收入；金額單位為新台幣千元，左欄為114年度
+  tw.4956#e01:
+    locator: 第13頁，附註一公司沿革
     published_date: '2026-03-06'
     publisher: 光鋐科技股份有限公司
     quote_check: found
-    title: 光鋐科技股份有限公司及子公司民國114及113年度合併財務報告
-    url: https://www.epileds.com.tw/Uploads/fin/financial/ETI001A4202504-IFRS%E5%90%88%E4%BD%B5%E8%B2%A1%E5%8B%99%E5%A0%B1%E5%91%8A-S.pdf
-  tw.4956#e3:
-    locator: 印刷頁37，產品競爭情形
+    title: 114年度合併財務報告暨會計師查核報告
+    url: https://www.epileds.com.tw/Uploads/fin/financial/ETI001A4202504-IFRS%E5%90%88%E4%BD%B5%E8%B2%A1%E5%8B%99%E5%A0%B1%E5%91%8A-S.pdf#page=13
+  tw.4956#e02:
+    locator: 第52頁，附註三一主要產品收入，114年度晶粒欄
+    published_date: '2026-03-06'
+    publisher: 光鋐科技股份有限公司
+    quote_check: found
+    title: 114年度合併財務報告暨會計師查核報告
+    url: https://www.epileds.com.tw/Uploads/fin/financial/ETI001A4202504-IFRS%E5%90%88%E4%BD%B5%E8%B2%A1%E5%8B%99%E5%A0%B1%E5%91%8A-S.pdf#page=52
+  tw.4956#e03:
+    locator: 第52頁，附註三一主要產品收入，114年度其他收入122,541千元，合計1,349,023千元
+    published_date: '2026-03-06'
+    publisher: 光鋐科技股份有限公司
+    quote_check: found
+    title: 114年度合併財務報告暨會計師查核報告
+    url: https://www.epileds.com.tw/Uploads/fin/financial/ETI001A4202504-IFRS%E5%90%88%E4%BD%B5%E8%B2%A1%E5%8B%99%E5%A0%B1%E5%91%8A-S.pdf#page=52
+  tw.4956#e04:
+    locator: 第37頁，產業上、中、下游之關聯性
     published_date: '2025-04-22'
     publisher: 光鋐科技股份有限公司
     quote_check: found
-    title: 光鋐科技股份有限公司113年度年報
-    url: https://www.epileds.com.tw/Uploads/fin/shareholder/2024/113%E5%B9%B4%E5%A0%B1-(114.04.22)-Final0604.pdf
-  tw.4956#e4:
-    locator: 產品說明
+    title: 113年度年報
+    url: https://www.epileds.com.tw/Uploads/fin/shareholder/2024/113%E5%B9%B4%E5%A0%B1-%28114.04.22%29-Final0604.pdf#page=41
+  tw.4956#e05:
+    locator: 第36頁，業務範圍
+    published_date: '2025-04-22'
+    publisher: 光鋐科技股份有限公司
+    quote_check: found
+    title: 113年度年報
+    url: https://www.epileds.com.tw/Uploads/fin/shareholder/2024/113%E5%B9%B4%E5%A0%B1-%28114.04.22%29-Final0604.pdf#page=40
+  tw.4956#e06:
+    locator: 正文，前三季營收結構
+    published_date: '2026-11-13'
+    publisher: MoneyDJ新聞
+    quote_check: found
+    title: 光鋐布局Micro LED/VCSEL光通訊，聚焦高值化應用
+    url: https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=1771df89-118b-4c74-99d7-43499cfc5d8a
+  tw.4956#e07:
+    locator: 正文，前三季應用別營收
+    published_date: '2026-11-18'
+    publisher: MoneyDJ新聞，台視財經刊載
+    quote_check: found
+    title: 光鋐感測車用占近8成，Micro LED研發鎖定光通訊
+    url: https://www.ttv.com.tw/finance/view/1120261810310F2D11DF9D264C4AAEDC022B843CDBB1CDAF/587
+  tw.4956#e08:
+    locator: 產品介紹
     published_date: null
     publisher: 光鋐科技股份有限公司
     quote_check: found
-    title: 光鋐科技－AlGalnP LED Chips
+    title: AlGalnP LED Chips
     url: https://www.epileds.com.tw/products_more.aspx?ID=1
-  tw.4956#e5:
-    locator: 產品說明
+  tw.4956#e09:
+    locator: 第1頁，營業項目
     published_date: null
     publisher: 光鋐科技股份有限公司
     quote_check: found
-    title: 光鋐科技－InGaN LED Chips
+    title: 公司章程
+    url: https://www.epileds.com.tw/Uploads/operation_rule/16%E5%85%AC%E5%8F%B8%E7%AB%A0%E7%A8%8B%281140620%29.pdf#page=1
+  tw.4956#e10:
+    locator: 產品介紹
+    published_date: null
+    publisher: 光鋐科技股份有限公司
+    quote_check: found
+    title: InGaN LED Chips
     url: https://www.epileds.com.tw/products_more.aspx?ID=2
-  tw.4956#e6:
-    locator: 印刷頁37，最近年度及截至年報刊印日止開發成功之技術或產品，113年項目
+  tw.4956#e11:
+    locator: 應用範疇
+    published_date: null
+    publisher: 光鋐科技股份有限公司
+    quote_check: found
+    title: CCTV
+    url: https://www.epileds.com.tw/applications_more.aspx?ID=9
+  tw.4956#e12:
+    locator: 產品介紹
+    published_date: null
+    publisher: 光鋐科技股份有限公司
+    quote_check: found
+    title: UVA封裝體-Ceramic 3535
+    url: https://www.epileds.com.tw/products_more.aspx?ID=5
+  tw.4956#e13:
+    locator: 品牌介紹
+    published_date: null
+    publisher: Bioraytron
+    quote_check: found
+    title: Bioraytron 關於我們
+    url: https://www.bioraytron.com.tw/about.php
+  tw.4956#e14:
+    locator: 汽車剎車燈／方向燈
+    published_date: null
+    publisher: 光鋐科技股份有限公司
+    quote_check: found
+    title: 應用範疇總覽
+    url: https://www.epileds.com.tw/applications.aspx
+  tw.4956#e15:
+    locator: 第37頁，113年開發成功之技術或產品
     published_date: '2025-04-22'
     publisher: 光鋐科技股份有限公司
     quote_check: found
-    title: 光鋐科技股份有限公司113年度年報
-    url: https://www.epileds.com.tw/Uploads/fin/shareholder/2024/113%E5%B9%B4%E5%A0%B1-(114.04.22)-Final0604.pdf
-  tw.4956#e7:
-    locator: 第29頁，附註十二子公司，投資公司、子公司及持股百分比表
+    title: 113年度年報
+    url: https://www.epileds.com.tw/Uploads/fin/shareholder/2024/113%E5%B9%B4%E5%A0%B1-%28114.04.22%29-Final0604.pdf#page=41
+  tw.4956#e16:
+    locator: 正文，光通訊產品研發進度
+    published_date: '2026-11-13'
+    publisher: MoneyDJ新聞
+    quote_check: found
+    title: 光鋐布局Micro LED/VCSEL光通訊，聚焦高值化應用
+    url: https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=1771df89-118b-4c74-99d7-43499cfc5d8a
+  tw.4956#e17:
+    locator: 正文，CPO開發範圍
+    published_date: '2026-07-06'
+    publisher: 經濟日報
+    quote_check: found
+    title: 光鋐揮軍 CPO 營運喊衝
+    url: https://money.udn.com/money/amp/story/5710/9608400
+  tw.4956#e18:
+    locator: 正文，群創研發合作
+    published_date: '2026-07-06'
+    publisher: 經濟日報
+    quote_check: found
+    title: 光鋐揮軍 CPO 營運喊衝
+    url: https://money.udn.com/money/amp/story/5710/9608400
+  tw.4956#e19:
+    locator: 正文，後段代工布局
+    published_date: '2026-11-30'
+    publisher: 經濟日報
+    quote_check: found
+    title: 光鋐攻光通訊 兩路並進
+    url: https://money.udn.com/money/amp/story/5710/9909420
+  tw.4956#e20:
+    locator: 正文，代工模式
+    published_date: '2026-11-30'
+    publisher: 經濟日報
+    quote_check: found
+    title: 光鋐攻光通訊 兩路並進
+    url: https://money.udn.com/money/amp/story/5710/9909420
+  tw.4956#e21:
+    locator: 第114頁，主要原料之供應狀況
+    published_date: null
+    publisher: 億光電子工業股份有限公司
+    quote_check: found
+    title: 2025年度年報
+    url: https://www.everlight.com/wp-content/uploads/2026/05/2025annualreport_TCH.pdf
+  tw.4956#e22:
+    locator: 第48頁，附註二六之（一），榮創為該附註列出的法人董事
     published_date: '2026-03-06'
     publisher: 光鋐科技股份有限公司
     quote_check: found
-    title: 光鋐科技股份有限公司及子公司民國114及113年度合併財務報告
-    url: https://www.epileds.com.tw/Uploads/fin/financial/ETI001A4202504-IFRS%E5%90%88%E4%BD%B5%E8%B2%A1%E5%8B%99%E5%A0%B1%E5%91%8A-S.pdf
-  tw.4956#e8:
-    locator: 第29頁，附註十二子公司；114及113年底持股均為100%
+    title: 114年度合併財務報告暨會計師查核報告
+    url: https://www.epileds.com.tw/Uploads/fin/financial/ETI001A4202504-IFRS%E5%90%88%E4%BD%B5%E8%B2%A1%E5%8B%99%E5%A0%B1%E5%91%8A-S.pdf#page=48
+  tw.4956#e23:
+    locator: 第48頁，附註二六之（二），商品銷貨收入，114年度12,375千元及113年度9,412千元
     published_date: '2026-03-06'
     publisher: 光鋐科技股份有限公司
     quote_check: found
-    title: 光鋐科技股份有限公司及子公司民國114及113年度合併財務報告
-    url: https://www.epileds.com.tw/Uploads/fin/financial/ETI001A4202504-IFRS%E5%90%88%E4%BD%B5%E8%B2%A1%E5%8B%99%E5%A0%B1%E5%91%8A-S.pdf
+    title: 114年度合併財務報告暨會計師查核報告
+    url: https://www.epileds.com.tw/Uploads/fin/financial/ETI001A4202504-IFRS%E5%90%88%E4%BD%B5%E8%B2%A1%E5%8B%99%E5%A0%B1%E5%91%8A-S.pdf#page=48
+  tw.4956#e24:
+    locator: 正文，引述光鋐董事長說明背光合作
+    published_date: '2024-10-18'
+    publisher: MoneyDJ新聞，第一銀行刊載
+    quote_check: found
+    title: 光鋐專注車用/感測市場，開發高效背光模組
+    url: https://wealth.firstbank.com.tw/investment-tips/trend-insight/news/news-detail?id=%7B612FA526-11C2-4DB2-8DAB-7A57E0610DC7%7D
+  tw.4956#e25:
+    locator: 第41頁，主要原料之供應狀況，Mo source列
+    published_date: '2025-04-22'
+    publisher: 光鋐科技股份有限公司
+    quote_check: not_found
+    title: 113年度年報
+    url: https://www.epileds.com.tw/Uploads/fin/shareholder/2024/113%E5%B9%B4%E5%A0%B1-%28114.04.22%29-Final0604.pdf#page=45
+  tw.4956#e26:
+    locator: 第41頁，主要原料之供應狀況，大宗氣體列
+    published_date: '2025-04-22'
+    publisher: 光鋐科技股份有限公司
+    quote_check: not_found
+    title: 113年度年報
+    url: https://www.epileds.com.tw/Uploads/fin/shareholder/2024/113%E5%B9%B4%E5%A0%B1-%28114.04.22%29-Final0604.pdf#page=45
+  tw.4956#e27:
+    locator: 公司名稱及歷史變更資料
+    published_date: null
+    publisher: 經濟部
+    quote_check: not_found
+    title: 聯華林德氣體工業股份有限公司商工登記
+    url: https://findbiz.nat.gov.tw/fts/company/05258865
+  tw.4956#e28:
+    locator: 第41頁，主要原料之供應狀況，貴金屬列
+    published_date: '2025-04-22'
+    publisher: 光鋐科技股份有限公司
+    quote_check: not_found
+    title: 113年度年報
+    url: https://www.epileds.com.tw/Uploads/fin/shareholder/2024/113%E5%B9%B4%E5%A0%B1-%28114.04.22%29-Final0604.pdf#page=45
+  tw.4956#e29:
+    locator: 第38頁，發光二極體晶粒市場佔有率表，晶電欄
+    published_date: '2025-04-22'
+    publisher: 光鋐科技股份有限公司
+    quote_check: found
+    title: 113年度年報
+    url: https://www.epileds.com.tw/Uploads/fin/shareholder/2024/113%E5%B9%B4%E5%A0%B1-%28114.04.22%29-Final0604.pdf#page=42
+  tw.4956#e30:
+    locator: 公告主旨
+    published_date: '2025-12-19'
+    publisher: 財政部關務署臺北關
+    quote_check: found
+    title: 晶元光電變更公司名稱公告
+    url: https://web.customs.gov.tw/taipei/singlehtml/84?cntId=9500a63d3a6d44ffad5ea9c222d7b970
+  tw.4956#e31:
+    locator: 第38頁，發光二極體晶粒市場佔有率表，泰谷欄
+    published_date: '2025-04-22'
+    publisher: 光鋐科技股份有限公司
+    quote_check: found
+    title: 113年度年報
+    url: https://www.epileds.com.tw/Uploads/fin/shareholder/2024/113%E5%B9%B4%E5%A0%B1-%28114.04.22%29-Final0604.pdf#page=42
+  tw.4956#e32:
+    locator: 市場及產銷概況，2025年同業市占率表
+    published_date: '2026-05-26'
+    publisher: 泰谷光電科技股份有限公司
+    quote_check: unreachable
+    title: TEKCORE CO., LTD 2025 Annual Report
+    url: https://financialfilings.com/filings/company-450/annual-report/2026/48334022/
+  tw.4956#e33:
+    locator: 第38頁，發光二極體晶粒市場佔有率表，聯勝欄
+    published_date: '2025-04-22'
+    publisher: 光鋐科技股份有限公司
+    quote_check: found
+    title: 113年度年報
+    url: https://www.epileds.com.tw/Uploads/fin/shareholder/2024/113%E5%B9%B4%E5%A0%B1-%28114.04.22%29-Final0604.pdf#page=42
+  tw.4956#e34:
+    locator: 第29頁，附註十二，光鋐持有卓佳100%的表列資料
+    published_date: '2026-03-06'
+    publisher: 光鋐科技股份有限公司
+    quote_check: found
+    title: 114年度合併財務報告暨會計師查核報告
+    url: https://www.epileds.com.tw/Uploads/fin/financial/ETI001A4202504-IFRS%E5%90%88%E4%BD%B5%E8%B2%A1%E5%8B%99%E5%A0%B1%E5%91%8A-S.pdf#page=29
+  tw.4956#e35:
+    locator: 第29頁，附註十二，卓佳持有蘇州興光宏100%的表列資料
+    published_date: '2026-03-06'
+    publisher: 光鋐科技股份有限公司
+    quote_check: found
+    title: 114年度合併財務報告暨會計師查核報告
+    url: https://www.epileds.com.tw/Uploads/fin/financial/ETI001A4202504-IFRS%E5%90%88%E4%BD%B5%E8%B2%A1%E5%8B%99%E5%A0%B1%E5%91%8A-S.pdf#page=29
+  tw.4956#e36:
+    locator: 第51頁，關係企業基本資料，蘇州興光宏主要營業項目
+    published_date: '2025-04-22'
+    publisher: 光鋐科技股份有限公司
+    quote_check: found
+    title: 113年度年報
+    url: https://www.epileds.com.tw/Uploads/fin/shareholder/2024/113%E5%B9%B4%E5%A0%B1-%28114.04.22%29-Final0604.pdf#page=55
+  tw.4956#e37:
+    locator: 公告第5項，交易總金額
+    published_date: '2026-11-09'
+    publisher: 光鋐科技股份有限公司，公開資訊觀測站公告，MoneyDJ刊載
+    quote_check: found
+    title: 光鋐公告本公司處分部分土地及建物
+    url: https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=499d9fe0-3244-46aa-8b3a-de69c3909637
+  tw.4956#e38:
+    locator: 公告第6項，交易相對人
+    published_date: '2026-11-09'
+    publisher: 光鋐科技股份有限公司，公開資訊觀測站公告，MoneyDJ刊載
+    quote_check: found
+    title: 光鋐公告本公司處分部分土地及建物
+    url: https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=499d9fe0-3244-46aa-8b3a-de69c3909637
+  tw.4956#e39:
+    locator: 公告第1項，標的物
+    published_date: '2026-11-09'
+    publisher: 新應材股份有限公司，公開資訊觀測站公告，鉅亨網刊載
+    quote_check: found
+    title: 新應材公告本公司董事會通過取得部分土地及建物
+    url: https://news.cnyes.com/news/id/6653875
+  tw.4956#e40:
+    locator: 第37頁，關係人交易之取得不動產、廠房及設備，第二季取得價款1,380千元
+    published_date: '2024-08-07'
+    publisher: 光鋐科技股份有限公司
+    quote_check: not_found
+    title: 113年第二季合併財務報告暨會計師核閱報告
+    url: https://www.epileds.com.tw/Uploads/fin/financial/ETI001A4202402-IFRS%E5%90%88%E4%BD%B5%E8%B2%A1%E5%8B%99%E5%A0%B1%E5%91%8A-S.pdf#page=37
+  tw.4956#e41:
+    locator: 第15頁，附註七權益工具投資
+    published_date: '2024-11-08'
+    publisher: 光鋐科技股份有限公司
+    quote_check: found
+    title: 113年第三季合併財務報告暨會計師核閱報告
+    url: https://www.epileds.com.tw/Uploads/fin/financial/%E5%85%89%E9%8B%90113Q3%E5%90%88%E4%BD%B5%E8%B2%A1%E5%8B%99%E5%A0%B1%E5%91%8A.pdf#page=15
+  tw.4956#e42:
+    locator: 第9頁，合併現金流量表B00010，113年前三季流出13,170千元
+    published_date: '2024-11-08'
+    publisher: 光鋐科技股份有限公司
+    quote_check: found
+    title: 113年第三季合併財務報告暨會計師核閱報告
+    url: https://www.epileds.com.tw/Uploads/fin/financial/%E5%85%89%E9%8B%90113Q3%E5%90%88%E4%BD%B5%E8%B2%A1%E5%8B%99%E5%A0%B1%E5%91%8A.pdf#page=9
+  tw.4956#e43:
+    locator: 第14頁，附註七，群創普通股在113年6月30日的比較欄無餘額
+    published_date: null
+    publisher: 光鋐科技股份有限公司
+    quote_check: found
+    title: 114年第二季合併財務報告暨會計師核閱報告
+    url: https://www.epileds.com.tw/Uploads/fin/financial/%E5%85%89%E9%8B%90114Q2%E5%90%88%E4%BD%B5%E8%B2%A1%E5%8B%99%E5%A0%B1%E5%91%8A.pdf#page=14

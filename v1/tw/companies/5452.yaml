@@ -26,51 +26,145 @@ chain_stage:
   stage_name: 塑膠、纖維與加工
   tier: downstream
 primary_chain_position: downstream
-summary_short: 銷售塑膠原料、工程塑膠與環保材料，並提供染色及混鍊造粒加工。
-summary_long: 佶優以塑膠材料銷售與加工為主要業務，產品涵蓋ABS、HIPS、工程塑膠、PCR回收材料及PLA生物可分解材料。2025年合併營收中，塑膠粒占70.47%、工程塑膠粒占17.97%、環保材料占10.95%，其他占0.61%。公司提供PC／ABS等工程塑膠及UNIPOLYMER PCR ABS回收材料，另銷售適用於伺服器的單相浸沒式介電冷卻液。集團透過香港、越南、泰國及馬來西亞等子公司經營塑膠原料買賣、製造與染色加工。
+summary_short: 以塑膠粒、工程塑膠及環保塑膠的代理銷售、染色與混鍊造粒為主。
+summary_long: 佶優科技從事塑膠原料代理銷售與加工，提供ABS、HIPS、PC、PC/ABS等材料，以及染色和混鍊造粒服務。2025年合併營收以塑膠粒為主，占70.47%，工程塑膠占17.97%，環保塑膠占10.95%。ABS塑膠用於家電、電腦及薄型電視外殼，環保材料包括消費後回收料、海洋回收料及可生物分解的聚乳酸。公司開發AI伺服器散熱部件用的高性能工程塑膠，並由泰國及越南子公司從事塑膠原料生產與染色加工。
 segments:
 - evidence_ids:
-  - e2
-  id: seg_plastic
+  - e01
+  id: pellets
   name: 塑膠粒
   period: '2025'
   revenue_share_pct: 70.47
 - evidence_ids:
-  - e2
-  id: seg_engineering
-  name: 工程塑膠粒
+  - e01
+  id: engineering
+  name: 工程塑膠
   period: '2025'
   revenue_share_pct: 17.97
 - evidence_ids:
-  - e2
-  id: seg_environmental
-  name: 環保材料
+  - e01
+  id: eco
+  name: 環保塑膠
   period: '2025'
   revenue_share_pct: 10.95
 - evidence_ids:
-  - e2
-  id: seg_other
+  - e01
+  id: other
   name: 其他
   period: '2025'
   revenue_share_pct: 0.61
-main_theme: theme.data_center
+main_theme: theme.ev
 themes:
 - also: []
-  stage: equipment
-  theme: theme.data_center
+  stage: materials
+  theme: theme.ev
   tier: upstream
 - also: []
-  stage: parts
-  theme: theme.liquid_cooling
+  stage: components
+  theme: theme.robotics
+  tier: upstream
+- also: []
+  stage: components
+  theme: theme.ai_server
+  tier: midstream
+- also: []
+  stage: components
+  theme: theme.drone
   tier: upstream
 relations:
-  subsidiaries:
-  - as_of: '2026-07-22'
+  competitors:
+  - as_of: 2026-05
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 直接子公司；原名融燁算力科技股份有限公司
+    detail: PC及PC/ABS工程塑膠
     details:
-    - 直接子公司；原名融燁算力科技股份有限公司
+    - PC及PC/ABS工程塑膠
+    edge: ea5543a910b07
+    evidence_level: primary
+    id: org.sabic
+    name: Sabic
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  partners:
+  - as_of: 2026-05
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 終端品牌材料認證及採用
+    details:
+    - 終端品牌材料認證及採用
+    edge: e47cab6b077cc
+    evidence_level: primary
+    id: hk.0992
+    name: Lenovo Group Limited
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2026-05
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 終端品牌材料認證及採用
+    details:
+    - 終端品牌材料認證及採用
+    edge: e71d681c9dec7
+    evidence_level: primary
+    id: us.DELL
+    name: Dell
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2026-05
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 終端品牌材料認證及採用
+    details:
+    - 終端品牌材料認證及採用
+    edge: e8857d746a098
+    evidence_level: primary
+    id: us.HPQ
+    name: HP
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  subsidiaries:
+  - as_of: '2026-09-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 泰國塑膠添加劑買賣
+    details:
+    - 泰國塑膠添加劑買賣
+    edge: ede88bc193662
+    evidence_level: primary
+    id: org.fine-blend-polymer-thailand
+    name: FINE-BLEND POLYMER (THAILAND) CO., LTD.
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-09-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 福清塑膠原料製造加工及買賣
+    details:
+    - 福清塑膠原料製造加工及買賣
+    edge: e0df2f3c2e76f
+    evidence_level: primary
+    id: org.fuqing-youli-new-materials
+    name: 福清優利新材料有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-09-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 資訊服務子公司
+    details:
+    - 資訊服務子公司
     edge: e74ca136560a3
     evidence_level: primary
     id: org.rongye-technology
@@ -79,12 +173,26 @@ relations:
     share_basis: null
     share_pct: null
     weight: 1
-  - as_of: '2026-06-30'
+  - as_of: '2026-09-30'
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 直接子公司；控股公司
+    detail: GPU設備第三方維修與維保
     details:
-    - 直接子公司；控股公司
+    - GPU設備第三方維修與維保
+    edge: e40748fc5ff52
+    evidence_level: primary
+    id: org.shenzhen-rongye-intelligent-information
+    name: 深圳融燁智能信息有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-09-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 全資投資控股子公司
+    details:
+    - 全資投資控股子公司
     edge: eaaf67023d9cb
     evidence_level: primary
     id: org.unic-group-bvi
@@ -93,12 +201,12 @@ relations:
     share_basis: null
     share_pct: null
     weight: 1
-  - as_of: '2026-06-30'
+  - as_of: '2026-09-30'
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 直接子公司；塑膠粒買賣
+    detail: 全資塑膠粒貿易子公司
     details:
-    - 直接子公司；塑膠粒買賣
+    - 全資塑膠粒貿易子公司
     edge: e56e36818cd24
     evidence_level: primary
     id: org.unic-hong-kong
@@ -107,26 +215,12 @@ relations:
     share_basis: null
     share_pct: null
     weight: 1
-  - as_of: '2026-06-30'
+  - as_of: '2026-09-30'
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 間接子公司；塑膠原料買賣與電子材料銷售
+    detail: 馬來西亞塑膠原料生產及染色
     details:
-    - 間接子公司；塑膠原料買賣與電子材料銷售
-    edge: ebfc1ca1e4a86
-    evidence_level: primary
-    id: org.unic-suzhou
-    name: 優利(蘇州)科技材料有限公司
-    ranking_basis: unranked
-    share_basis: null
-    share_pct: null
-    weight: 1
-  - as_of: '2026-06-30'
-    confidence: ai_cross_checked
-    counterparty_shares: []
-    detail: 間接子公司；塑膠原料製造加工與買賣
-    details:
-    - 間接子公司；塑膠原料製造加工與買賣
+    - 馬來西亞塑膠原料生產及染色
     edge: e070a18ec467a
     evidence_level: primary
     id: org.unic-technology-malaysia
@@ -135,12 +229,12 @@ relations:
     share_basis: null
     share_pct: null
     weight: 1
-  - as_of: '2026-06-30'
+  - as_of: '2026-09-30'
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 間接子公司；塑膠原料製造加工與買賣
+    detail: 泰國塑膠原料生產及染色
     details:
-    - 間接子公司；塑膠原料製造加工與買賣
+    - 泰國塑膠原料生產及染色
     edge: ea6bc06060c5c
     evidence_level: primary
     id: org.unic-technology-thailand
@@ -149,12 +243,12 @@ relations:
     share_basis: null
     share_pct: null
     weight: 1
-  - as_of: '2026-06-30'
+  - as_of: '2026-09-30'
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 直接子公司；塑膠原料生產與染色加工
+    detail: 越南塑膠原料生產及染色
     details:
-    - 直接子公司；塑膠原料生產與染色加工
+    - 越南塑膠原料生產及染色
     edge: ef0d8ba681b9d
     evidence_level: primary
     id: org.unic-technology-vietnam
@@ -163,116 +257,705 @@ relations:
     share_basis: null
     share_pct: null
     weight: 1
+  - as_of: '2026-09-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 蘇州塑膠及電子材料營運
+    details:
+    - 蘇州塑膠及電子材料營運
+    edge: e8b3d5c7eb496
+    evidence_level: primary
+    id: org.youli-suzhou
+    name: 優利(蘇州)科技材料有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  suppliers:
+  - as_of: 2025-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: ABS及工程塑膠原料
+    details:
+    - ABS及工程塑膠原料
+    edge: e98cce4530412
+    evidence_level: primary
+    id: org.lotte-group
+    name: 樂天集團
+    ranking_basis: disclosed
+    share_basis: purchases
+    share_pct: 16.9
+    weight: 1
+  - as_of: 2025-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 塑膠原料採購
+    details:
+    - 塑膠原料採購
+    edge: e818a8d2823d2
+    evidence_level: primary
+    id: org.lotte-chemical-engineering-plastics-tianjin
+    name: 天津樂天
+    ranking_basis: disclosed
+    share_basis: purchases
+    share_pct: 10.63
+    weight: 1
+  - as_of: 2026-05
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: ABS塑膠材料
+    details:
+    - ABS塑膠材料
+    edge: e5555bd2b67ed
+    evidence_level: primary
+    id: org.chimei-corporation
+    name: 奇美實業股份有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2025-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 單相浸沒式介電冷卻液代理
+    details:
+    - 單相浸沒式介電冷卻液代理
+    edge: ee3f35e9f939d
+    evidence_level: primary
+    id: org.engineered-fluids
+    name: Engineered Fluids
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2026-05
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: ABS塑膠材料
+    details:
+    - ABS塑膠材料
+    edge: ea7194e529ce8
+    evidence_level: primary
+    id: org.ineos-styrolution
+    name: INEOS STYROLUTION
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2026-05
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 工程塑膠原料
+    details:
+    - 工程塑膠原料
+    edge: e2772004d56a2
+    evidence_level: primary
+    id: org.mitsubishi-engineering-plastics
+    name: Mitsubishi Engineering-Plastics Corporation
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2026-05
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 塑膠材料供應
+    details:
+    - 塑膠材料供應
+    edge: ed01c0ac948e1
+    evidence_level: primary
+    id: org.韓國三養
+    name: 韓國三養
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  transactions:
+  - amount: 人民幣15,180千元
+    as_of: '2025-12-21'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 優利蘇州廠房建造契約
+    details:
+    - 優利蘇州廠房建造契約
+    edge: efe121e2c7a0e
+    event_date: '2025-12-21'
+    events:
+    - amount: 人民幣15,180千元
+      detail: 優利蘇州廠房建造契約
+      event_date: '2025-12-21'
+    evidence_level: primary
+    id: org.changshu-shiqianhan-construction
+    name: 常熟識乾瀚建設有限公司
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: 新臺幣109千元
+    as_of: 2024-05
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 投資設立泰國塑膠添加劑公司
+    details:
+    - 投資設立泰國塑膠添加劑公司
+    edge: eba1a22842cb2
+    event_date: null
+    events:
+    - amount: 新臺幣109千元
+      detail: 投資設立泰國塑膠添加劑公司
+      event_date: null
+    evidence_level: primary
+    id: org.fine-blend-polymer-thailand
+    name: FINE-BLEND POLYMER (THAILAND) CO., LTD.
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: 泰銖92,380千元
+    as_of: 2024-10
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 泰國廠房建造工程
+    details:
+    - 泰國廠房建造工程
+    edge: eba6bcd40fd56
+    event_date: null
+    events:
+    - amount: 泰銖92,380千元
+      detail: 泰國廠房建造工程
+      event_date: null
+    evidence_level: primary
+    id: org.ming-kwang-engineering
+    name: Ming Kwang Engineering Co., Ltd.
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: null
+    as_of: '2025-03-21'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 香港子公司設立與撤銷
+    details:
+    - 香港子公司設立與撤銷
+    edge: e71216bd2277b
+    event_date: '2025-03-21'
+    events:
+    - amount: null
+      detail: 香港子公司設立與撤銷
+      event_date: '2025-03-21'
+    evidence_level: primary
+    id: org.new-environmental-materials-hong-kong
+    name: 新環材(香港)有限公司
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: 新臺幣3,500千元
+    as_of: 2024-10
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 投資設立融燁算力科技
+    details:
+    - 投資設立融燁算力科技
+    edge: e6b20c46b9271
+    event_date: null
+    events:
+    - amount: 新臺幣3,500千元
+      detail: 投資設立融燁算力科技
+      event_date: null
+    evidence_level: primary
+    id: org.rongye-technology
+    name: 融燁科技股份有限公司
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: 人民幣144,000千元
+    as_of: '2026-05-29'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 優利蘇州廠房建造契約
+    details:
+    - 優利蘇州廠房建造契約
+    edge: e504fff228dc5
+    event_date: '2026-05-29'
+    events:
+    - amount: 人民幣144,000千元
+      detail: 優利蘇州廠房建造契約
+      event_date: '2026-05-29'
+    evidence_level: primary
+    id: org.shanghai-baoye-no5
+    name: 五冶集團上海有限公司
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: 新臺幣40,790千元
+    as_of: 2025-06
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 優利蘇州投資設立融燁智能信息
+    details:
+    - 優利蘇州投資設立融燁智能信息
+    edge: e30dc21cff2f3
+    event_date: null
+    events:
+    - amount: 新臺幣40,790千元
+      detail: 優利蘇州投資設立融燁智能信息
+      event_date: null
+    evidence_level: primary
+    id: org.shenzhen-rongye-intelligent-information
+    name: 深圳融燁智能信息有限公司
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: 新臺幣11,295千元
+    as_of: 2024-08
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 蘇州迪樂增資
+    details:
+    - 蘇州迪樂增資
+    edge: e1d793fc0f26e
+    event_date: null
+    events:
+    - amount: 新臺幣11,295千元
+      detail: 蘇州迪樂增資
+      event_date: null
+    evidence_level: primary
+    id: org.suzhou-dile-technology-materials
+    name: 蘇州迪樂科技材料有限公司
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: 泰銖219,155,427元
+    as_of: '2025-12-26'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 泰國春武里土地及建物移轉
+    details:
+    - 泰國春武里土地及建物移轉
+    edge: ebf22584278d1
+    event_date: '2025-12-26'
+    events:
+    - amount: 泰銖219,155,427元
+      detail: 泰國春武里土地及建物移轉
+      event_date: '2025-12-26'
+    evidence_level: primary
+    id: org.uni-life-international-trading-thailand
+    name: UNI LIFE INTERNATIONAL TRADING ( THAILAND ) CO., LTD.
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: null
+    as_of: '2026-10-14'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: BVI子公司吸收合併開曼孫公司
+    details:
+    - BVI子公司吸收合併開曼孫公司
+    edge: e8a13fe607abb
+    event_date: '2026-10-14'
+    events:
+    - amount: null
+      detail: BVI子公司吸收合併開曼孫公司
+      event_date: '2026-10-14'
+    evidence_level: primary
+    id: org.unic-group-cayman
+    name: UNIC GROUP (CAYMAN) CORP.
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+unresolved_mentions:
+- 2025年集團銷貨金額排名第一的未具名客戶
+- 佶優年報所述的下游塑膠射出成型廠及PC製造廠
+- 佶優年報所述的電動車、充電槍與充電樁合作業者
+- 佶優年報所述的機器人與無人機材料策略聯盟客戶
+- 2026年3月承接UNI LIFE全部股權的其他關係人
 website: www.unicgroup.com
 tax_id: '86266274'
 incorporated: '1991-08-20'
 listed: '2000-10-02'
-as_of: '2026-10-23'
+as_of: '2026-12-03'
 confidence: ai_cross_checked
 has_research: true
 evidence:
+  tw.5452#e01:
+    locator: 第82頁，營業比重，114年度銷售額及比例
+    published_date: '2026-05-27'
+    publisher: 佶優科技股份有限公司
+    quote_check: unreachable
+    title: 佶優科技股份有限公司114年度年報
+    url: https://financialfilings.com/filings/company-661/annual-report/2026/47494510/
+  tw.5452#e02:
+    locator: 第82頁，主要業務內容
+    published_date: '2026-05-27'
+    publisher: 佶優科技股份有限公司
+    quote_check: found
+    title: 佶優科技股份有限公司114年度年報
+    url: https://cdn.financialreports.eu/financialreports/media/filings/73433/2026/RNS/73433_rns_2026-05-27_9a3af480-f68c-44c0-afab-acfc7f952e94.pdf#page=86
+  tw.5452#e03:
+    locator: 第82頁，公司目前之產品
+    published_date: '2026-05-27'
+    publisher: 佶優科技股份有限公司
+    quote_check: found
+    title: 佶優科技股份有限公司114年度年報
+    url: https://cdn.financialreports.eu/financialreports/media/filings/73433/2026/RNS/73433_rns_2026-05-27_9a3af480-f68c-44c0-afab-acfc7f952e94.pdf#page=86
+  tw.5452#e04:
+    locator: 第95頁，主要產品之重要用途
+    published_date: '2026-05-27'
+    publisher: 佶優科技股份有限公司
+    quote_check: found
+    title: 佶優科技股份有限公司114年度年報
+    url: https://cdn.financialreports.eu/financialreports/media/filings/73433/2026/RNS/73433_rns_2026-05-27_9a3af480-f68c-44c0-afab-acfc7f952e94.pdf#page=99
+  tw.5452#e05:
+    locator: 第94頁，環保塑膠成長
+    published_date: '2026-05-27'
+    publisher: 佶優科技股份有限公司
+    quote_check: unreachable
+    title: 佶優科技股份有限公司114年度年報
+    url: https://financialfilings.com/filings/company-661/annual-report/2026/47494510/
+  tw.5452#e06:
+    locator: 首頁，環保和先進塑料材料製造供應商
+    published_date: null
+    publisher: 佶優科技股份有限公司
+    quote_check: found
+    title: 佶優科技官網
+    url: https://www.unicgroup.com/
+  tw.5452#e07:
+    locator: 第109頁，進貨集中所面臨之風險
+    published_date: '2026-05-27'
+    publisher: 佶優科技股份有限公司
+    quote_check: found
+    title: 佶優科技股份有限公司114年度年報
+    url: https://cdn.financialreports.eu/financialreports/media/filings/73433/2026/RNS/73433_rns_2026-05-27_9a3af480-f68c-44c0-afab-acfc7f952e94.pdf#page=113
+  tw.5452#e08:
+    locator: 第97頁，主要供應商資料，114年度欄
+    published_date: '2026-05-27'
+    publisher: 佶優科技股份有限公司
+    quote_check: unreachable
+    title: 佶優科技股份有限公司114年度年報
+    url: https://financialfilings.com/filings/company-661/annual-report/2026/47494510/
+  tw.5452#e09:
+    locator: Manufacturing Corporation，China，Tianjin
+    published_date: null
+    publisher: LOTTE Chemical Corporation
+    quote_check: found
+    title: LOTTE Chemical Global Network
+    url: https://www.lottechem.com/en/company/network3.do
   tw.5452#e10:
-    locator: 印刷頁10，子公司表；投資公司為本公司
-    published_date: '2026-08-07'
+    locator: 第96頁，主要原料之供應狀況
+    published_date: '2026-05-27'
     publisher: 佶優科技股份有限公司
     quote_check: found
-    title: 2026年第二季合併財務報告
-    url: https://www.unicgroup.com/wp-content/uploads/2026/08/273998_115Q2_%E5%90%88%E4%BD%B5_%E5%AE%8C%E7%A8%BF%E8%B2%A1%E5%A0%B1_IMSv2-%E9%9B%BB%E5%AD%90%E6%9B%B8_IMSv1_U1.pdf
+    title: 佶優科技股份有限公司114年度年報
+    url: https://cdn.financialreports.eu/financialreports/media/filings/73433/2026/RNS/73433_rns_2026-05-27_9a3af480-f68c-44c0-afab-acfc7f952e94.pdf#page=100
   tw.5452#e11:
-    locator: 印刷頁10，子公司表；投資公司為本公司
-    published_date: '2026-08-07'
-    publisher: 佶優科技股份有限公司
+    locator: Outline，Company name
+    published_date: null
+    publisher: Mitsubishi Engineering-Plastics Corporation
     quote_check: found
-    title: 2026年第二季合併財務報告
-    url: https://www.unicgroup.com/wp-content/uploads/2026/08/273998_115Q2_%E5%90%88%E4%BD%B5_%E5%AE%8C%E7%A8%BF%E8%B2%A1%E5%A0%B1_IMSv2-%E9%9B%BB%E5%AD%90%E6%9B%B8_IMSv1_U1.pdf
+    title: Company Outline
+    url: https://www.m-ep.co.jp/en/company/outline.html
   tw.5452#e12:
-    locator: 印刷頁10，子公司表；投資公司為本公司，持股欄列70%
-    published_date: '2026-08-07'
+    locator: 第96頁，主要原料之供應狀況
+    published_date: '2026-05-27'
     publisher: 佶優科技股份有限公司
     quote_check: found
-    title: 2026年第二季合併財務報告
-    url: https://www.unicgroup.com/wp-content/uploads/2026/08/273998_115Q2_%E5%90%88%E4%BD%B5_%E5%AE%8C%E7%A8%BF%E8%B2%A1%E5%A0%B1_IMSv2-%E9%9B%BB%E5%AD%90%E6%9B%B8_IMSv1_U1.pdf
+    title: 佶優科技股份有限公司114年度年報
+    url: https://cdn.financialreports.eu/financialreports/media/filings/73433/2026/RNS/73433_rns_2026-05-27_9a3af480-f68c-44c0-afab-acfc7f952e94.pdf#page=100
   tw.5452#e13:
-    locator: 印刷頁11，子公司表註4
-    published_date: '2026-08-07'
+    locator: 第94頁，供應多面向材料
+    published_date: '2026-05-27'
     publisher: 佶優科技股份有限公司
     quote_check: found
-    title: 2026年第二季合併財務報告
-    url: https://www.unicgroup.com/wp-content/uploads/2026/08/273998_115Q2_%E5%90%88%E4%BD%B5_%E5%AE%8C%E7%A8%BF%E8%B2%A1%E5%A0%B1_IMSv2-%E9%9B%BB%E5%AD%90%E6%9B%B8_IMSv1_U1.pdf
+    title: 佶優科技股份有限公司114年度年報
+    url: https://cdn.financialreports.eu/financialreports/media/filings/73433/2026/RNS/73433_rns_2026-05-27_9a3af480-f68c-44c0-afab-acfc7f952e94.pdf#page=98
   tw.5452#e14:
-    locator: 印刷頁10，子公司表；投資公司為佶優香港，持股欄列80%
-    published_date: '2026-08-07'
+    locator: 第85頁，產業競爭情形表，工程塑膠國外主要競爭者
+    published_date: '2026-05-27'
     publisher: 佶優科技股份有限公司
     quote_check: found
-    title: 2026年第二季合併財務報告
-    url: https://www.unicgroup.com/wp-content/uploads/2026/08/273998_115Q2_%E5%90%88%E4%BD%B5_%E5%AE%8C%E7%A8%BF%E8%B2%A1%E5%A0%B1_IMSv2-%E9%9B%BB%E5%AD%90%E6%9B%B8_IMSv1_U1.pdf
+    title: 佶優科技股份有限公司114年度年報
+    url: https://cdn.financialreports.eu/financialreports/media/filings/73433/2026/RNS/73433_rns_2026-05-27_9a3af480-f68c-44c0-afab-acfc7f952e94.pdf#page=89
   tw.5452#e15:
-    locator: 印刷頁11，子公司表；投資公司為UNIC GROUP (CAYMAN) CORP.
-    published_date: '2026-08-07'
-    publisher: 佶優科技股份有限公司
-    quote_check: found
-    title: 2026年第二季合併財務報告
-    url: https://www.unicgroup.com/wp-content/uploads/2026/08/273998_115Q2_%E5%90%88%E4%BD%B5_%E5%AE%8C%E7%A8%BF%E8%B2%A1%E5%A0%B1_IMSv2-%E9%9B%BB%E5%AD%90%E6%9B%B8_IMSv1_U1.pdf
+    locator: Polymers，產品組合
+    published_date: null
+    publisher: SABIC
+    quote_check: not_found
+    title: SABIC Integrated Annual Report 2025，Polymers
+    url: https://www.sabic.com/en/reports/integrated-report-2025/business-performance/polymers
   tw.5452#e16:
-    locator: 印刷頁11，子公司表；投資公司為UNIC GROUP (CAYMAN) CORP.
-    published_date: '2026-08-07'
+    locator: 第94頁，完整掌握市場資訊及成功的策略聯盟
+    published_date: '2026-05-27'
     publisher: 佶優科技股份有限公司
-    quote_check: found
-    title: 2026年第二季合併財務報告
-    url: https://www.unicgroup.com/wp-content/uploads/2026/08/273998_115Q2_%E5%90%88%E4%BD%B5_%E5%AE%8C%E7%A8%BF%E8%B2%A1%E5%A0%B1_IMSv2-%E9%9B%BB%E5%AD%90%E6%9B%B8_IMSv1_U1.pdf
-  tw.5452#e2:
-    locator: PDF第44頁，附註六（十六）收入之細分；欄序為114年度、113年度
-    published_date: '2026-03-12'
-    publisher: 佶優科技股份有限公司
-    quote_check: found
-    title: 2025年度合併財務報告
-    url: https://www.unicgroup.com/wp-content/uploads/2026/03/114Q4_%E5%90%88%E4%BD%B5_%E8%B2%A1%E5%A0%B1%E7%94%A8%E5%8D%B0.pdf
-  tw.5452#e3:
-    locator: 印刷頁82，主要業務內容
+    quote_check: unreachable
+    title: 佶優科技股份有限公司114年度年報
+    url: https://financialfilings.com/filings/company-661/annual-report/2026/47494510/
+  tw.5452#e17:
+    locator: 第76頁，綠色環保回收材料與海洋垃圾回收塑料
     published_date: null
     publisher: 佶優科技股份有限公司
     quote_check: found
-    title: 2025年度年報
-    url: https://www.unicgroup.com/wp-content/uploads/2026/05/114%E5%B9%B4%E5%A0%B1-%E4%B8%8A%E5%82%B3%E6%AA%94.pdf
-  tw.5452#e4:
-    locator: 印刷頁82，公司目前之產品
+    title: 佶優科技股份有限公司113年度年報
+    url: https://www.unicgroup.com/wp-content/uploads/2025/12/113%E5%B9%B4%E5%A0%B1-%E4%B8%8A%E5%82%B3%E6%AA%94.pdf#page=80
+  tw.5452#e18:
+    locator: 第77頁，浸沒式冷卻液產品
     published_date: null
     publisher: 佶優科技股份有限公司
     quote_check: found
-    title: 2025年度年報
-    url: https://www.unicgroup.com/wp-content/uploads/2026/05/114%E5%B9%B4%E5%A0%B1-%E4%B8%8A%E5%82%B3%E6%AA%94.pdf
-  tw.5452#e5:
-    locator: 概述
+    title: 佶優科技股份有限公司113年度年報
+    url: https://www.unicgroup.com/wp-content/uploads/2025/12/113%E5%B9%B4%E5%A0%B1-%E4%B8%8A%E5%82%B3%E6%AA%94.pdf#page=81
+  tw.5452#e19:
+    locator: 主要代理品牌及合作供應商
+    published_date: '2025-12-16'
+    publisher: 佶優科技股份有限公司
+    quote_check: found
+    title: 佶優2025年12月16日法人說明會簡報
+    url: https://finmoconf.diveinvest.net/presentation/69400b05bab52fb5c88ce1ff
+  tw.5452#e20:
+    locator: 第24頁，產品開發方向
+    published_date: '2025-12-16'
+    publisher: 佶優科技股份有限公司
+    quote_check: found
+    title: 佶優2025年度法人說明會簡報
+    url: https://www.unicgroup.com/wp-content/uploads/2025/12/2025Q3_%E6%B3%95%E8%AA%AA%E6%9C%83_v4-fin.pdf#page=24
+  tw.5452#e21:
+    locator: 第90頁，AI相關高性能工程塑膠材料
+    published_date: '2026-05-27'
+    publisher: 佶優科技股份有限公司
+    quote_check: unreachable
+    title: 佶優科技股份有限公司114年度年報
+    url: https://financialfilings.com/filings/company-661/annual-report/2026/47494510/
+  tw.5452#e22:
+    locator: 第96頁，主要產品之重要用途
+    published_date: '2026-05-27'
+    publisher: 佶優科技股份有限公司
+    quote_check: found
+    title: 佶優科技股份有限公司114年度年報
+    url: https://cdn.financialreports.eu/financialreports/media/filings/73433/2026/RNS/73433_rns_2026-05-27_9a3af480-f68c-44c0-afab-acfc7f952e94.pdf#page=100
+  tw.5452#e23:
+    locator: 第16頁，機器人領域的應用解決方案
+    published_date: '2025-12-16'
+    publisher: 佶優科技股份有限公司
+    quote_check: found
+    title: 佶優2025年度法人說明會簡報
+    url: https://www.unicgroup.com/wp-content/uploads/2025/12/2025Q3_%E6%B3%95%E8%AA%AA%E6%9C%83_v4-fin.pdf#page=16
+  tw.5452#e24:
+    locator: 第17頁，無人機領域的應用解決方案
+    published_date: '2025-12-16'
+    publisher: 佶優科技股份有限公司
+    quote_check: found
+    title: 佶優2025年度法人說明會簡報
+    url: https://www.unicgroup.com/wp-content/uploads/2025/12/2025Q3_%E6%B3%95%E8%AA%AA%E6%9C%83_v4-fin.pdf#page=17
+  tw.5452#e25:
+    locator: 第96頁，主要產品之重要用途，工程塑膠
+    published_date: '2026-05-27'
+    publisher: 佶優科技股份有限公司
+    quote_check: found
+    title: 佶優科技股份有限公司114年度年報
+    url: https://cdn.financialreports.eu/financialreports/media/filings/73433/2026/RNS/73433_rns_2026-05-27_9a3af480-f68c-44c0-afab-acfc7f952e94.pdf#page=100
+  tw.5452#e26:
+    locator: 第89頁，重要代理品牌表
+    published_date: '2026-05-27'
+    publisher: 佶優科技股份有限公司
+    quote_check: found
+    title: 佶優科技股份有限公司114年度年報
+    url: https://cdn.financialreports.eu/financialreports/media/filings/73433/2026/RNS/73433_rns_2026-05-27_9a3af480-f68c-44c0-afab-acfc7f952e94.pdf#page=93
+  tw.5452#e27:
+    locator: 第10頁，合併基礎，直接子公司
+    published_date: '2026-11-09'
+    publisher: 佶優科技股份有限公司
+    quote_check: found
+    title: 佶優科技115年第三季合併財務報告
+    url: https://www.unicgroup.com/wp-content/uploads/2026/11/273998_115Q3_%E5%90%88%E4%BD%B5_%E5%AE%8C%E7%A8%BF%E8%B2%A1%E5%A0%B1_IMSv1-%E9%9B%BB%E5%AD%90%E6%9B%B8_IMSv1_U1.pdf#page=11
+  tw.5452#e28:
+    locator: 第10頁，合併基礎，直接子公司
+    published_date: '2026-11-09'
+    publisher: 佶優科技股份有限公司
+    quote_check: found
+    title: 佶優科技115年第三季合併財務報告
+    url: https://www.unicgroup.com/wp-content/uploads/2026/11/273998_115Q3_%E5%90%88%E4%BD%B5_%E5%AE%8C%E7%A8%BF%E8%B2%A1%E5%A0%B1_IMSv1-%E9%9B%BB%E5%AD%90%E6%9B%B8_IMSv1_U1.pdf#page=11
+  tw.5452#e29:
+    locator: 第10頁，合併基礎，直接子公司
+    published_date: '2026-11-09'
+    publisher: 佶優科技股份有限公司
+    quote_check: found
+    title: 佶優科技115年第三季合併財務報告
+    url: https://www.unicgroup.com/wp-content/uploads/2026/11/273998_115Q3_%E5%90%88%E4%BD%B5_%E5%AE%8C%E7%A8%BF%E8%B2%A1%E5%A0%B1_IMSv1-%E9%9B%BB%E5%AD%90%E6%9B%B8_IMSv1_U1.pdf#page=11
+  tw.5452#e30:
+    locator: 第11頁，合併基礎，泰國與馬來西亞子公司
+    published_date: '2026-11-09'
+    publisher: 佶優科技股份有限公司
+    quote_check: found
+    title: 佶優科技115年第三季合併財務報告
+    url: https://www.unicgroup.com/wp-content/uploads/2026/11/273998_115Q3_%E5%90%88%E4%BD%B5_%E5%AE%8C%E7%A8%BF%E8%B2%A1%E5%A0%B1_IMSv1-%E9%9B%BB%E5%AD%90%E6%9B%B8_IMSv1_U1.pdf#page=12
+  tw.5452#e31:
+    locator: 第112頁，關係企業基本資料，泰國及馬來西亞公司主要營業項目
+    published_date: '2026-05-27'
+    publisher: 佶優科技股份有限公司
+    quote_check: found
+    title: 佶優科技股份有限公司114年度年報
+    url: https://cdn.financialreports.eu/financialreports/media/filings/73433/2026/RNS/73433_rns_2026-05-27_9a3af480-f68c-44c0-afab-acfc7f952e94.pdf#page=116
+  tw.5452#e32:
+    locator: 第10頁，合併基礎，佶優香港投資
+    published_date: '2026-11-09'
+    publisher: 佶優科技股份有限公司
+    quote_check: found
+    title: 佶優科技115年第三季合併財務報告
+    url: https://www.unicgroup.com/wp-content/uploads/2026/11/273998_115Q3_%E5%90%88%E4%BD%B5_%E5%AE%8C%E7%A8%BF%E8%B2%A1%E5%A0%B1_IMSv1-%E9%9B%BB%E5%AD%90%E6%9B%B8_IMSv1_U1.pdf#page=11
+  tw.5452#e33:
+    locator: 第10頁，合併基礎，優利蘇州投資
+    published_date: '2026-11-09'
+    publisher: 佶優科技股份有限公司
+    quote_check: found
+    title: 佶優科技115年第三季合併財務報告
+    url: https://www.unicgroup.com/wp-content/uploads/2026/11/273998_115Q3_%E5%90%88%E4%BD%B5_%E5%AE%8C%E7%A8%BF%E8%B2%A1%E5%A0%B1_IMSv1-%E9%9B%BB%E5%AD%90%E6%9B%B8_IMSv1_U1.pdf#page=11
+  tw.5452#e34:
+    locator: 第10頁，合併基礎，直接子公司
+    published_date: '2026-11-09'
+    publisher: 佶優科技股份有限公司
+    quote_check: found
+    title: 佶優科技115年第三季合併財務報告
+    url: https://www.unicgroup.com/wp-content/uploads/2026/11/273998_115Q3_%E5%90%88%E4%BD%B5_%E5%AE%8C%E7%A8%BF%E8%B2%A1%E5%A0%B1_IMSv1-%E9%9B%BB%E5%AD%90%E6%9B%B8_IMSv1_U1.pdf#page=11
+  tw.5452#e35:
+    locator: 第11頁，合併基礎註4
+    published_date: '2026-11-09'
+    publisher: 佶優科技股份有限公司
+    quote_check: found
+    title: 佶優科技115年第三季合併財務報告
+    url: https://www.unicgroup.com/wp-content/uploads/2026/11/273998_115Q3_%E5%90%88%E4%BD%B5_%E5%AE%8C%E7%A8%BF%E8%B2%A1%E5%A0%B1_IMSv1-%E9%9B%BB%E5%AD%90%E6%9B%B8_IMSv1_U1.pdf#page=12
+  tw.5452#e36:
+    locator: 第11頁，合併基礎註2及註5
+    published_date: '2026-11-09'
+    publisher: 佶優科技股份有限公司
+    quote_check: found
+    title: 佶優科技115年第三季合併財務報告
+    url: https://www.unicgroup.com/wp-content/uploads/2026/11/273998_115Q3_%E5%90%88%E4%BD%B5_%E5%AE%8C%E7%A8%BF%E8%B2%A1%E5%A0%B1_IMSv1-%E9%9B%BB%E5%AD%90%E6%9B%B8_IMSv1_U1.pdf#page=12
+  tw.5452#e37:
+    locator: 第112至113頁，深圳融燁營業項目與董事持股
+    published_date: '2026-05-27'
+    publisher: 佶優科技股份有限公司
+    quote_check: found
+    title: 佶優科技股份有限公司114年度年報
+    url: https://cdn.financialreports.eu/financialreports/media/filings/73433/2026/RNS/73433_rns_2026-05-27_9a3af480-f68c-44c0-afab-acfc7f952e94.pdf#page=117
+  tw.5452#e38:
+    locator: 第11頁，泰國子公司投資及合併基礎註4
     published_date: null
     publisher: 佶優科技股份有限公司
     quote_check: found
-    title: UNIPOLYMER PCR ABS
-    url: https://www.unicgroup.com/product_category/pcm-abs-en/
-  tw.5452#e6:
-    locator: PLA產品列表
+    title: 佶優科技114年第一季合併財務報告
+    url: https://www.unicgroup.com/wp-content/uploads/2025/05/%E4%BD%B6%E5%84%AA-114Q1_%E5%90%88%E4%BD%B5_%E5%AE%8C%E7%A8%BF%E8%B2%A1%E5%A0%B1-%E9%9B%BB%E5%AD%90%E6%9B%B8.pdf#page=12
+  tw.5452#e39:
+    locator: 第41頁，轉投資附表，佶優泰國持股及註5
+    published_date: '2026-11-09'
+    publisher: 佶優科技股份有限公司
+    quote_check: found
+    title: 佶優科技115年第三季合併財務報告
+    url: https://www.unicgroup.com/wp-content/uploads/2026/11/273998_115Q3_%E5%90%88%E4%BD%B5_%E5%AE%8C%E7%A8%BF%E8%B2%A1%E5%A0%B1_IMSv1-%E9%9B%BB%E5%AD%90%E6%9B%B8_IMSv1_U1.pdf#page=42
+  tw.5452#e40:
+    locator: 第10至11頁，合併基礎，蘇州環材投資及註2
     published_date: null
     publisher: 佶優科技股份有限公司
     quote_check: found
-    title: PLA產品介紹
-    url: https://www.unicgroup.com/pla/
-  tw.5452#e7:
-    locator: 印刷頁84，環保塑膠
+    title: 佶優科技114年第一季合併財務報告
+    url: https://www.unicgroup.com/wp-content/uploads/2025/05/%E4%BD%B6%E5%84%AA-114Q1_%E5%90%88%E4%BD%B5_%E5%AE%8C%E7%A8%BF%E8%B2%A1%E5%A0%B1-%E9%9B%BB%E5%AD%90%E6%9B%B8.pdf#page=12
+  tw.5452#e41:
+    locator: 第11頁，合併基礎註5
     published_date: null
     publisher: 佶優科技股份有限公司
     quote_check: found
-    title: 2025年度年報
-    url: https://www.unicgroup.com/wp-content/uploads/2026/05/114%E5%B9%B4%E5%A0%B1-%E4%B8%8A%E5%82%B3%E6%AA%94.pdf
-  tw.5452#e8:
-    locator: 材料特性及概述
+    title: 佶優科技114年第一季合併財務報告
+    url: https://www.unicgroup.com/wp-content/uploads/2025/05/%E4%BD%B6%E5%84%AA-114Q1_%E5%90%88%E4%BD%B5_%E5%AE%8C%E7%A8%BF%E8%B2%A1%E5%A0%B1-%E9%9B%BB%E5%AD%90%E6%9B%B8.pdf#page=12
+  tw.5452#e42:
+    locator: 第11頁，合併基礎註3
     published_date: null
     publisher: 佶優科技股份有限公司
     quote_check: found
-    title: ElectroCool浸沒式冷卻液
-    url: https://www.unicgroup.com/product_category/electrocool/
-  tw.5452#e9:
-    locator: 印刷頁10，列入合併財務報告之子公司；投資公司為本公司
-    published_date: '2026-08-07'
+    title: 佶優科技114年第一季合併財務報告
+    url: https://www.unicgroup.com/wp-content/uploads/2025/05/%E4%BD%B6%E5%84%AA-114Q1_%E5%90%88%E4%BD%B5_%E5%AE%8C%E7%A8%BF%E8%B2%A1%E5%A0%B1-%E9%9B%BB%E5%AD%90%E6%9B%B8.pdf#page=12
+  tw.5452#e43:
+    locator: 第37頁，未認列之合約承諾，泰國廠房工程
+    published_date: '2026-11-09'
     publisher: 佶優科技股份有限公司
     quote_check: found
-    title: 2026年第二季合併財務報告
-    url: https://www.unicgroup.com/wp-content/uploads/2026/08/273998_115Q2_%E5%90%88%E4%BD%B5_%E5%AE%8C%E7%A8%BF%E8%B2%A1%E5%A0%B1_IMSv2-%E9%9B%BB%E5%AD%90%E6%9B%B8_IMSv1_U1.pdf
+    title: 佶優科技115年第三季合併財務報告
+    url: https://www.unicgroup.com/wp-content/uploads/2026/11/273998_115Q3_%E5%90%88%E4%BD%B5_%E5%AE%8C%E7%A8%BF%E8%B2%A1%E5%A0%B1_IMSv1-%E9%9B%BB%E5%AD%90%E6%9B%B8_IMSv1_U1.pdf#page=38
+  tw.5452#e44:
+    locator: 第37頁，未認列之合約承諾，蘇州廠房工程
+    published_date: '2026-11-09'
+    publisher: 佶優科技股份有限公司
+    quote_check: found
+    title: 佶優科技115年第三季合併財務報告
+    url: https://www.unicgroup.com/wp-content/uploads/2026/11/273998_115Q3_%E5%90%88%E4%BD%B5_%E5%AE%8C%E7%A8%BF%E8%B2%A1%E5%A0%B1_IMSv1-%E9%9B%BB%E5%AD%90%E6%9B%B8_IMSv1_U1.pdf#page=38
+  tw.5452#e45:
+    locator: 公告主旨及第5至6項
+    published_date: '2025-12-26'
+    publisher: 公開資訊觀測站重大訊息，鉅亨網轉載
+    quote_check: found
+    title: 佶優代重要子公司UNIC TECHNOLOGY (THAILAND) CO.,LTD公告取得不動產相關事宜
+    url: https://news.cnyes.com/news/id/6289497
+  tw.5452#e46:
+    locator: 第5項，交易總金額
+    published_date: '2025-12-26'
+    publisher: 公開資訊觀測站重大訊息，鉅亨網轉載
+    quote_check: found
+    title: 佶優代重要子公司UNIC TECHNOLOGY (THAILAND) CO.,LTD公告取得不動產相關事宜
+    url: https://news.cnyes.com/news/id/6289497
+  tw.5452#e47:
+    locator: 第35頁，關係人交易，泰國土地及建物移轉
+    published_date: '2026-05-08'
+    publisher: 佶優科技股份有限公司
+    quote_check: found
+    title: 佶優科技115年第一季合併財務報告
+    url: https://www.unicgroup.com/wp-content/uploads/2026/05/%E4%BD%B6%E5%84%AA-115Q1_%E5%90%88%E4%BD%B5_%E5%AE%8C%E7%A8%BF%E8%B2%A1%E5%A0%B1-%E9%9B%BB%E5%AD%90%E6%9B%B8.pdf#page=36
+  tw.5452#e48:
+    locator: 第112頁，關係企業基本資料附註
+    published_date: '2026-05-27'
+    publisher: 佶優科技股份有限公司
+    quote_check: found
+    title: 佶優科技股份有限公司114年度年報
+    url: https://cdn.financialreports.eu/financialreports/media/filings/73433/2026/RNS/73433_rns_2026-05-27_9a3af480-f68c-44c0-afab-acfc7f952e94.pdf#page=116
+  tw.5452#e49:
+    locator: 第36頁，關係人交易，處分UNI LIFE股權
+    published_date: '2026-11-09'
+    publisher: 佶優科技股份有限公司
+    quote_check: found
+    title: 佶優科技115年第三季合併財務報告
+    url: https://www.unicgroup.com/wp-content/uploads/2026/11/273998_115Q3_%E5%90%88%E4%BD%B5_%E5%AE%8C%E7%A8%BF%E8%B2%A1%E5%A0%B1_IMSv1-%E9%9B%BB%E5%AD%90%E6%9B%B8_IMSv1_U1.pdf#page=37
+  tw.5452#e50:
+    locator: 第37頁，未認列之合約承諾，蘇州廠房工程續
+    published_date: '2026-11-09'
+    publisher: 佶優科技股份有限公司
+    quote_check: found
+    title: 佶優科技115年第三季合併財務報告
+    url: https://www.unicgroup.com/wp-content/uploads/2026/11/273998_115Q3_%E5%90%88%E4%BD%B5_%E5%AE%8C%E7%A8%BF%E8%B2%A1%E5%A0%B1_IMSv1-%E9%9B%BB%E5%AD%90%E6%9B%B8_IMSv1_U1.pdf#page=38
+  tw.5452#e51:
+    locator: 第7項，併購條件及對價
+    published_date: '2026-10-14'
+    publisher: 公開資訊觀測站重大訊息，MoneyDJ轉載
+    quote_check: found
+    title: 佶優代重要子公司UNIC GROUP (BVI) CORP.公告合併孫公司UNIC GROUP (CAYMAN) CORP.事宜
+    url: https://chbfund.moneydj.com/z/zf/zfz/zfzNStkCHB1_B47D8FDE-D783-4099-BF1F-B6476DB27E55.djhtm
+  tw.5452#e52:
+    locator: 第38頁，重大期後事項
+    published_date: '2026-11-09'
+    publisher: 佶優科技股份有限公司
+    quote_check: found
+    title: 佶優科技115年第三季合併財務報告
+    url: https://www.unicgroup.com/wp-content/uploads/2026/11/273998_115Q3_%E5%90%88%E4%BD%B5_%E5%AE%8C%E7%A8%BF%E8%B2%A1%E5%A0%B1_IMSv1-%E9%9B%BB%E5%AD%90%E6%9B%B8_IMSv1_U1.pdf#page=39

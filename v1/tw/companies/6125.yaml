@@ -18,39 +18,48 @@ industry:
   l3_name: 工業自動化與機器人
   l3_name_en: Industrial Automation & Robotics
 primary_chain_position: midstream
-summary_short: 以整廠自動化、倉儲與物流系統整合為主，子公司另提供液冷散熱方案。
-summary_long: 廣運以整廠自動化與物流系統整合為主要業務，提供自動倉儲、物料搬運及設備建置服務。2026年上半年，自動化事業為合併收入最大的部門，其餘包括電子零組件、智慧能源整合、SIC及其他事業。產品涵蓋AMR自主搬運與車隊管理，以及半導體晶圓倉儲、EFEM和OHT搬運設備。子公司金運科技提供液冷CDU及資料中心電力、冷卻與監控整合方案；太極能源與盛新材料亦列入合併子公司，分別從事太陽能相關業務及碳化矽技術與材料供應。
+summary_short: 主要承攬整廠自動化物流工程，提供輸送、倉儲、無人搬運及半導體廠內搬送系統。
+summary_long: 廣運以整廠自動化物流工程為主要收入來源，提供輸送機、自動倉儲、棧板堆卸及無人搬運設備，服務涵蓋規劃、系統整合、安裝測試與維護。2026年前三季，自動化事業約占合併營收77%。半導體業務提供自動物料搬送及高空搬運系統，世界先進新加坡12吋廠採用其自動化設備。其他工程包括杏輝智慧倉儲及臺鐵車廂資訊系統更新。廣運於2025年將熱傳事業分割予子公司金運科技，由金運提供冷卻液分配單元、水冷板與浸沒式液冷方案。
 segments:
 - evidence_ids:
-  - e2
-  id: seg_automation
+  - e01
+  - e02
+  id: automation
   name: 自動化事業
-  period: 2026年上半年
-  revenue_share_pct: null
+  period: 2026-01至2026-09
+  revenue_share_pct: 76.95
 - evidence_ids:
-  - e2
-  id: seg_energy
+  - e01
+  id: energy
   name: 智慧能源整合事業
-  period: 2026年上半年
-  revenue_share_pct: null
+  period: 2026-01至2026-09
+  revenue_share_pct: 1.23
 - evidence_ids:
-  - e2
-  id: seg_electronics
-  name: 電子零組件
-  period: 2026年上半年
-  revenue_share_pct: null
+  - e01
+  - e10
+  id: thermal_ems
+  name: 熱管理暨AI基礎設施及電子代工
+  period: 2026-01至2026-09
+  revenue_share_pct: 14.89
 - evidence_ids:
-  - e2
-  id: seg_sic
-  name: SIC事業
-  period: 2026年上半年
-  revenue_share_pct: null
+  - e01
+  - e11
+  id: sic
+  name: 碳化矽材料
+  period: 2026-01至2026-09
+  revenue_share_pct: 1.78
 - evidence_ids:
-  - e2
-  id: seg_other
-  name: 其他
-  period: 2026年上半年
-  revenue_share_pct: null
+  - e01
+  id: contact_lens
+  name: 隱形眼鏡
+  period: 2026-01至2026-09
+  revenue_share_pct: 1.9
+- evidence_ids:
+  - e01
+  id: other
+  name: 其他部門
+  period: 2026-01至2026-09
+  revenue_share_pct: 3.26
 main_theme: theme.robotics
 themes:
 - also: []
@@ -58,17 +67,96 @@ themes:
   theme: theme.robotics
   tier: downstream
 - also: []
-  stage: equipment
+  stage: components
+  theme: theme.ai_server
+  tier: midstream
+- also: []
+  stage: operation
   theme: theme.data_center
+  tier: downstream
+- also: []
+  stage: substrate
+  theme: theme.sic
   tier: upstream
 - also:
-  - stage: system
-    tier: downstream
+  - stage: parts
+    tier: upstream
   stage: modules
   theme: theme.liquid_cooling
   tier: midstream
 relations:
+  competitors:
+  - as_of: 2026-05
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 自動化物流系統與設備
+    details:
+    - 自動化物流系統與設備
+    edge: e0120f6c98e1d
+    evidence_level: primary
+    id: tw.2464
+    name: 盟立
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
   customers:
+  - as_of: 2026-05
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 傾斜式列車車廂監視及旅客資訊系統更新
+    details:
+    - 傾斜式列車車廂監視及旅客資訊系統更新
+    edge: e6c2195f41f53
+    evidence_level: media
+    id: org.taiwan-railway
+    name: 國營臺灣鐵路股份有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2026-05
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 桃園機場第三航站區行李處理系統
+    details:
+    - 桃園機場第三航站區行李處理系統
+    edge: e5ab2abf9b947
+    evidence_level: media
+    id: org.taoyuan-international-airport
+    name: 桃園國際機場股份有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2026-06
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 自動化智慧倉儲暨周邊物流系統
+    details:
+    - 自動化智慧倉儲暨周邊物流系統
+    edge: ef209d539b958
+    evidence_level: media
+    id: tw.1734
+    name: 杏輝
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-05-05'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 新加坡12吋晶圓廠自動化設備
+    details:
+    - 新加坡12吋晶圓廠自動化設備
+    edge: e549c30c3ff0f
+    evidence_level: media
+    id: tw.5347
+    name: 世界
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
   - as_of: '2026-04-25'
     confidence: ai_cross_checked
     counterparty_shares: []
@@ -83,14 +171,57 @@ relations:
     share_basis: null
     share_pct: null
     weight: 1
+  partners:
+  - as_of: 2025-05
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 智慧倉儲數位孿生與機器人模擬
+    details:
+    - 智慧倉儲數位孿生與機器人模擬
+    edge: e10f056bb5117
+    evidence_level: primary
+    id: org.metai-technology
+    name: 宇見智能科技股份有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2025-08-26'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 機器人經銷及工業專案整合
+    details:
+    - 機器人經銷及工業專案整合
+    edge: eb438e823df0a
+    evidence_level: primary
+    id: org.neura-robotics
+    name: NEURA Robotics GmbH
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2026-11
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: NVIDIA Partner Network 解決方案供應商
+    details:
+    - NVIDIA Partner Network 解決方案供應商
+    edge: efa2d195dbc31
+    evidence_level: primary
+    id: us.NVDA
+    name: NVIDIA
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
   subsidiaries:
-  - as_of: '2026-06-30'
+  - as_of: 2026-09
     confidence: ai_cross_checked
     counterparty_shares: []
     detail: 控制公司
     details:
     - 控制公司
-    - 太陽能相關業務子公司
+    - 太陽能電池及模組子公司
     edge: e587772783207
     evidence_level: primary
     id: tw.4934
@@ -99,26 +230,68 @@ relations:
     share_basis: null
     share_pct: null
     weight: 2
-  - as_of: '2026-06-30'
+  - as_of: 2026-09
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 電子零組件與液冷散熱子公司
+    detail: 倉儲子公司
     details:
-    - 電子零組件與液冷散熱子公司
-    edge: e044f8b2cf2d8
+    - 倉儲子公司
+    edge: eaf192b8ab402
     evidence_level: primary
-    id: org.kentec
+    id: org.chief-global-logistics
+    name: 群豐欣業股份有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2026-09
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 泰國自動化設備子公司
+    details:
+    - 泰國自動化設備子公司
+    edge: ea27016e29127
+    evidence_level: primary
+    id: org.kenmec-automation-thailand
+    name: 廣運自動化（泰國）有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2026-09
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 全資投資控股子公司
+    details:
+    - 全資投資控股子公司
+    edge: e9bbbb12741d0
+    evidence_level: primary
+    id: org.kenmec-communication-holding-bvi
+    name: 廣運通訊控股（英屬維京群島）有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-11-19'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 熱管理、AI基礎設施與電子代工
+    details:
+    - 熱管理、AI基礎設施與電子代工
+    edge: ec4bf8951f2ff
+    evidence_level: primary
+    id: tw.5235
     name: 金運科技股份有限公司
     ranking_basis: unranked
     share_basis: null
     share_pct: null
     weight: 1
-  - as_of: '2026-06-30'
+  - as_of: 2026-09
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 碳化矽技術及材料子公司
+    detail: 碳化矽材料子公司
     details:
-    - 碳化矽技術及材料子公司
+    - 碳化矽材料子公司
     edge: eeaf83aadf64b
     evidence_level: primary
     id: tw.6930
@@ -127,7 +300,198 @@ relations:
     share_basis: null
     share_pct: null
     weight: 1
+  suppliers:
+  - as_of: 2026-09
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 集團內貨品供應
+    details:
+    - 集團內貨品供應
+    edge: e94ccc00623f5
+    evidence_level: primary
+    id: org.kenmec-electromechanical-suzhou
+    name: 廣運機電（蘇州）有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
   transactions:
+  - amount: 新臺幣7,610仟元
+    as_of: 2025-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 2025年現金增資認購
+    details:
+    - 2025年現金增資認購
+    edge: e17840a740b87
+    event_date: null
+    events:
+    - amount: 新臺幣7,610仟元
+      detail: 2025年現金增資認購
+      event_date: null
+    evidence_level: primary
+    id: org.chief-global-logistics
+    name: 群豐欣業股份有限公司
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: 新臺幣114,649,237元及240,632,124元
+    as_of: '2026-01-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 高雄前鎮倉儲設施兩筆使用權資產
+    details:
+    - 高雄前鎮倉儲設施兩筆使用權資產
+    edge: e80cba39f8703
+    event_date: '2026-01-30'
+    events:
+    - amount: 新臺幣114,649,237元及240,632,124元
+      detail: 高雄前鎮倉儲設施兩筆使用權資產
+      event_date: '2026-01-30'
+    evidence_level: primary
+    id: org.chief-global-logistics
+    name: 群豐欣業股份有限公司
+    ranking_basis: unranked
+    role: seller
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: 泰銖78,000仟元
+    as_of: 2024-11
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 2024年11月增資
+    details:
+    - 2024年11月增資
+    edge: e69bfe5792073
+    event_date: null
+    events:
+    - amount: 泰銖78,000仟元
+      detail: 2024年11月增資
+      event_date: null
+    evidence_level: primary
+    id: org.kenmec-automation-thailand
+    name: 廣運自動化（泰國）有限公司
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: 150萬美元
+    as_of: '2025-01-15'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 種子輪股權投資
+    details:
+    - 種子輪股權投資
+    edge: e6859b8c81f73
+    event_date: '2025-01-15'
+    events:
+    - amount: 150萬美元
+      detail: 種子輪股權投資
+      event_date: '2025-01-15'
+    evidence_level: media
+    id: org.metai-technology
+    name: 宇見智能科技股份有限公司
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: 新臺幣103,000,000元
+    as_of: 2025-03
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 處分華廈建築全部股權
+    details:
+    - 處分華廈建築全部股權
+    edge: ef53f0b0ccc3d
+    event_date: '2025-03-07'
+    events:
+    - amount: 新臺幣103,000,000元
+      detail: 處分華廈建築全部股權
+      event_date: '2025-03-07'
+    evidence_level: primary
+    id: org.唯新投資股份有限公司-明凱投資股份有限公司-順晟投資股份有限公司
+    name: 唯新投資股份有限公司、明凱投資股份有限公司、順晟投資股份有限公司
+    ranking_basis: unranked
+    role: seller
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: null
+    as_of: '2026-10-28'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 自動化智慧物流中心及預留產線廠房建置
+    details:
+    - 自動化智慧物流中心及預留產線廠房建置
+    edge: e7dc6753d6074
+    event_date: '2026-06-16'
+    events:
+    - amount: null
+      detail: 自動化智慧物流中心及預留產線廠房建置
+      event_date: '2026-06-16'
+    evidence_level: primary
+    id: tw.1734
+    name: 杏輝
+    ranking_basis: unranked
+    role: seller
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: 新臺幣330,669仟元（人民幣72,675仟元）
+    as_of: 2025-03
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 受讓廣運通訊控股40%股權
+    details:
+    - 受讓廣運通訊控股40%股權
+    edge: e75ed4e806e2f
+    event_date: '2024-11-06'
+    events:
+    - amount: 新臺幣330,669仟元（人民幣72,675仟元）
+      detail: 受讓廣運通訊控股40%股權
+      event_date: '2024-11-06'
+    evidence_level: primary
+    id: tw.5235
+    name: 金運科技股份有限公司
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: 新臺幣43,272仟元
+    as_of: '2026-11-19'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 熱傳事業群分割移轉
+    details:
+    - 熱傳事業群分割移轉
+    - 平鎮廠兩筆不動產使用權資產
+    - 平鎮廠一樓不動產使用權資產
+    edge: e9a399d1f51b2
+    event_date: '2025-03-07'
+    events:
+    - amount: 新臺幣4,789,284元
+      detail: 平鎮廠一樓不動產使用權資產
+      event_date: '2026-11-19'
+    - amount: 每筆新臺幣24,754,531元
+      detail: 平鎮廠兩筆不動產使用權資產
+      event_date: '2026-11-02'
+    - amount: 新臺幣43,272仟元
+      detail: 熱傳事業群分割移轉
+      event_date: '2025-03-07'
+    evidence_level: primary
+    id: tw.5235
+    name: 金運科技股份有限公司
+    ranking_basis: unranked
+    role: seller
+    share_basis: null
+    share_pct: null
+    weight: 1
   - amount: null
     as_of: '2025-03-10'
     confidence: ai_cross_checked
@@ -153,109 +517,342 @@ relations:
     share_basis: null
     share_pct: null
     weight: 1
+  - amount: 新臺幣765,792元及61,559,208元
+    as_of: '2025-08-05'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 南港辦公室及中壢廠房使用權資產
+    details:
+    - 南港辦公室及中壢廠房使用權資產
+    edge: ecd79f128ab3c
+    event_date: '2025-08-05'
+    events:
+    - amount: 新臺幣765,792元及61,559,208元
+      detail: 南港辦公室及中壢廠房使用權資產
+      event_date: '2025-08-05'
+    evidence_level: primary
+    id: tw.6930
+    name: 盛新材料科技股份有限公司
+    ranking_basis: unranked
+    role: seller
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: 新臺幣39,600仟元
+    as_of: 2026-06
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 2025年現金增資認購
+    details:
+    - 2025年現金增資認購
+    - 2026年現金增資認購
+    edge: eda1e5be04604
+    event_date: '2026-06-26'
+    events:
+    - amount: 新臺幣126,235,935元
+      detail: 2026年現金增資認購
+      event_date: '2026-06-26'
+    - amount: 新臺幣39,600仟元
+      detail: 2025年現金增資認購
+      event_date: null
+    evidence_level: primary
+    id: tw.6930
+    name: 盛新材料科技股份有限公司
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+unresolved_mentions:
+- 2025年度合併財報以A公司及B公司表示的兩名主要客戶
+- 2025年度個體財報應付帳款明細表列示的C公司、D公司及E公司
+- 金運科技液冷方案所服務的未具名AI伺服器業者
+- 已下單服務型人形機器人的未具名半導體廠
 website: http://www.kenmec.com
 tax_id: 04757891
 incorporated: '1976-07-12'
 listed: '2002-01-23'
-as_of: '2026-10-18'
+as_of: '2026-11-27'
 confidence: ai_cross_checked
 has_research: true
 evidence:
+  tw.6125#e01:
+    locator: 第80頁，附註四五，115年前三季各部門外部客戶收入
+    published_date: '2026-11-13'
+    publisher: 廣運機械工程股份有限公司
+    quote_check: found
+    title: 民國115及114年第3季合併財務報告暨會計師核閱報告
+    url: https://www.kenmec.com/up/202611200506513590056.pdf
+  tw.6125#e02:
+    locator: 第103頁，附註四五，自動化部門
+    published_date: '2026-03-30'
+    publisher: 廣運機械工程股份有限公司
+    quote_check: found
+    title: 民國114及113年度合併財務報表暨會計師查核報告
+    url: https://www.kenmec.com/up/202603310832308716938.pdf
+  tw.6125#e03:
+    locator: 半導體業產品，晶圓自動倉庫、Stocker與OHT
+    published_date: null
+    publisher: 廣運機械工程股份有限公司
+    quote_check: found
+    title: 產業類別｜半導體業
+    url: https://www.kenmec.com/tw/industry_category.aspx?id=5
+  tw.6125#e04:
+    locator: 半導體展產品段落
+    published_date: '2026-09-02'
+    publisher: 聯合報
+    quote_check: found
+    title: 廣運半導體業務成業績成長新引擎 接單占比衝三成
+    url: https://money.udn.com/money/story/5612/9729973
+  tw.6125#e05:
+    locator: 合作亮點，機器人艦隊模擬驗證
+    published_date: '2025-05-20'
+    publisher: 廣運機械工程股份有限公司
+    quote_check: found
+    title: 廣運機械採用 NVIDIA Omniverse「Mega」Blueprint，領先推動智慧倉儲 AI 自動化與機器人模擬驗證
+    url: https://www.kenmec.com/tw/news-content.aspx?id=316
+  tw.6125#e06:
+    locator: Data Center 建置
+    published_date: null
+    publisher: 廣運機械工程股份有限公司
+    quote_check: found
+    title: 機器人系列｜AI 基礎建設
+    url: https://www.kenmec.com/tw/product_category.aspx?id=85
+  tw.6125#e07:
+    locator: NVIDIA 軟硬體平台
+    published_date: null
+    publisher: 廣運機械工程股份有限公司
+    quote_check: found
+    title: 機器人系列｜AI 基礎建設
+    url: https://www.kenmec.com/tw/product_category.aspx?id=85
+  tw.6125#e08:
+    locator: 第2至3頁，報告事項第七案
+    published_date: null
+    publisher: 廣運機械工程股份有限公司
+    quote_check: found
+    title: 114年股東常會議事錄
+    url: https://www.kenmec.com/up/202506090128572793703.pdf
+  tw.6125#e09:
+    locator: Thermal Business
+    published_date: null
+    publisher: 金運科技股份有限公司
+    quote_check: found
+    title: 產品與服務
+    url: https://www.kentec-inc.com/tw/products-guide/
   tw.6125#e10:
-    locator: 第22頁，附註十二（一）列入合併財務報告之子公司；太極能源列及其業務性質
-    published_date: null
-    publisher: 廣運機械工程股份有限公司
+    locator: 說明第3項第2款
+    published_date: '2026-05-21'
+    publisher: 廣運機械工程股份有限公司，鉅亨網轉載
     quote_check: found
-    title: 廣運2026年第2季合併財務報告
-    url: https://www.kenmec.com/up/202608170435366250064.pdf
+    title: 廣運公告降低對子公司金運科技股份有限公司持股比例累計達百分之十以上
+    url: https://news.cnyes.com/news/print/6466602
   tw.6125#e11:
-    locator: 第22頁，附註十二（一）列入合併財務報告之子公司；盛新材料列及其業務性質
-    published_date: null
+    locator: 第22至23頁，附註十二，子公司持股表及備註6
+    published_date: '2026-11-13'
     publisher: 廣運機械工程股份有限公司
     quote_check: found
-    title: 廣運2026年第2季合併財務報告
-    url: https://www.kenmec.com/up/202608170435366250064.pdf
+    title: 民國115及114年第3季合併財務報告暨會計師核閱報告
+    url: https://www.kenmec.com/up/202611200506513590056.pdf
   tw.6125#e12:
-    locator: 第2頁，產品名稱
-    published_date: null
+    locator: 資料中心及液冷業務段落
+    published_date: '2026-03-24'
     publisher: 金運科技股份有限公司
-    quote_check: found
-    title: LX1400T產品型錄
-    url: https://www.kentec-inc.com/tw/download/68/
+    quote_check: not_found
+    title: Kentec Responds to Earth Hour, Joining Hands Toward a Sustainable Future
+    url: https://www.kentec-inc.com/news-detail/250/
   tw.6125#e13:
-    locator: 液冷解決方案－CDU
+    locator: 公司與產品介紹
     published_date: null
-    publisher: 金運科技股份有限公司
+    publisher: 盛新材料科技股份有限公司
     quote_check: found
-    title: 液冷解決方案
-    url: https://www.kentec-inc.com/tw/solutions/Liquid-Cooling-Solutions/
+    title: 台灣首家進入可量產的第三類半導體材料SiC專業廠
+    url: https://www.taisicmaterials.com/news/71
   tw.6125#e14:
-    locator: Kentec在AI數據中心能做什麼
-    published_date: null
-    publisher: 金運科技股份有限公司
+    locator: 首段及世界先進資本預算段落
+    published_date: '2026-05-05'
+    publisher: 中央社
     quote_check: found
-    title: AI數據中心解決方案
-    url: https://www.kentec-inc.com/tw/solutions/data-center-solutions/
+    title: 盟立、廣運搶進世界先進供應鏈　設備獲新加坡廠採用
+    url: https://www.cna.com.tw/news/afe/202605050067.aspx
   tw.6125#e15:
-    locator: 液體冷卻解決方案介紹
-    published_date: null
-    publisher: 金運科技股份有限公司
+    locator: 首段，杏輝訂單
+    published_date: '2026-06-21'
+    publisher: 經濟日報
     quote_check: found
-    title: 液冷解決方案
-    url: https://www.kentec-inc.com/tw/solutions/Liquid-Cooling-Solutions/
-  tw.6125#e2:
-    locator: 第79頁，附註四五（二），115年1月1日至6月30日；欄序為自動化、智慧能源整合、電子零組件、SIC、其他及合計
+    title: 廣運自動化接單報捷
+    url: https://money.udn.com/money/amp/story/11074/9579494
+  tw.6125#e16:
+    locator: 在建工程及臺鐵得標段落
+    published_date: '2026-05-17'
+    publisher: 鉅亨網
+    quote_check: found
+    title: 廣運自動化核心工程持續推進中 拿下台鐵公司1.89億元新標案
+    url: https://anuenews.cnyes.com/news/id/6461234
+  tw.6125#e17:
+    locator: 機關資料及第1品項得標廠商
+    published_date: '2025-11-17'
+    publisher: 標案智庫，轉錄政府電子採購網決標公告
+    quote_check: found
+    title: 臺灣桃園國際機場第三航站區行李處理系統工程第3次契約變更
+    url: https://tenders.insightarise.com/tender/3.15.85/114-1-00040
+  tw.6125#e18:
+    locator: 第99頁，明細表十一，關係人應付貨款
+    published_date: '2026-03-30'
+    publisher: 廣運機械工程股份有限公司
+    quote_check: found
+    title: 民國114及113年度個體財務報告暨會計師查核報告
+    url: https://www.kenmec.com/up/202603310832308716937.pdf
+  tw.6125#e19:
+    locator: 第87頁，附表五，編號0往來對象與銷貨成本
+    published_date: '2026-11-13'
+    publisher: 廣運機械工程股份有限公司
+    quote_check: found
+    title: 民國115及114年第3季合併財務報告暨會計師核閱報告
+    url: https://www.kenmec.com/up/202611200506513590056.pdf
+  tw.6125#e20:
+    locator: 第77頁，市場及產銷概況，自動化事業同業
+    published_date: null
+    publisher: 廣運機械工程股份有限公司
+    quote_check: not_found
+    title: 民國112年度年報
+    url: https://www.kenmec.com/up/202405300537189493481.pdf
+  tw.6125#e21:
+    locator: 首段，合作對象及驗證場域
+    published_date: '2025-05-20'
+    publisher: 廣運機械工程股份有限公司
+    quote_check: found
+    title: 廣運機械採用 NVIDIA Omniverse「Mega」Blueprint，領先推動智慧倉儲 AI 自動化與機器人模擬驗證
+    url: https://www.kenmec.com/tw/news-content.aspx?id=316
+  tw.6125#e22:
+    locator: 首段及經銷合作說明
+    published_date: '2025-08-26'
+    publisher: NEURA Robotics
+    quote_check: found
+    title: NEURA Robotics and Kenmec push cognitive robotics in Asia
+    url: https://neura-robotics.com/neura-robotics-kenmec-cognitive-robotics-asia/
+  tw.6125#e23:
+    locator: 重大訊息第1、5及6項
+    published_date: '2026-11-19'
+    publisher: 金運科技股份有限公司，玉山證券轉載
+    quote_check: found
+    title: 金運董事會通過擬向廣運取得桃園巿平鎮區不動產使用權資產，計約479萬元
+    url: https://m.esunsec.com.tw/news/instant-detail.aspx?id=%7B2DAB4A3D-3C9B-456C-B028-7AE881D3041F%7D
+  tw.6125#e24:
+    locator: 第37頁，附註十二，太極能源的實質控制
+    published_date: '2026-03-30'
+    publisher: 廣運機械工程股份有限公司
+    quote_check: found
+    title: 民國114及113年度個體財務報告暨會計師查核報告
+    url: https://www.kenmec.com/up/202603310832308716937.pdf
+  tw.6125#e25:
+    locator: 第54頁，附註三四，盛新公司現金增資
+    published_date: '2026-11-13'
+    publisher: 廣運機械工程股份有限公司
+    quote_check: found
+    title: 民國115及114年第3季合併財務報告暨會計師核閱報告
+    url: https://www.kenmec.com/up/202611200506513590056.pdf
+  tw.6125#e26:
+    locator: 重大訊息第1、5及6項，標的、金額及交易相對人
+    published_date: '2026-01-30'
+    publisher: 廣運機械工程股份有限公司，鉅亨網轉載
+    quote_check: found
+    title: 廣運代子公司群豐欣業股份有限公司公告董事會通過擬向關係人取得之不動產使用權資產2筆
+    url: https://news.cnyes.com/news/id/6327826
+  tw.6125#e27:
+    locator: 第22及88頁，附註十二及附表六，廣運自動化（泰國）
+    published_date: '2026-11-13'
+    publisher: 廣運機械工程股份有限公司
+    quote_check: found
+    title: 民國115及114年第3季合併財務報告暨會計師核閱報告
+    url: https://www.kenmec.com/up/202611200506513590056.pdf
+  tw.6125#e28:
+    locator: 第38頁，附註十二第九項，廣運通訊股權移轉
+    published_date: '2026-03-30'
+    publisher: 廣運機械工程股份有限公司
+    quote_check: found
+    title: 民國114及113年度個體財務報告暨會計師查核報告
+    url: https://www.kenmec.com/up/202603310832308716937.pdf
+  tw.6125#e29:
+    locator: 第2至3頁，報告事項第七案，分割價值及執行說明
     published_date: null
     publisher: 廣運機械工程股份有限公司
     quote_check: found
-    title: 廣運2026年第2季合併財務報告
-    url: https://www.kenmec.com/up/202608170435366250064.pdf
-  tw.6125#e3:
-    locator: 公司介紹首段及產品列表
-    published_date: null
+    title: 114年股東常會議事錄
+    url: https://www.kenmec.com/up/202506090128572793703.pdf
+  tw.6125#e30:
+    locator: 第38頁，附註十二第十項
+    published_date: '2026-03-30'
     publisher: 廣運機械工程股份有限公司
     quote_check: found
-    title: 關於廣運
-    url: https://www.kenmec.com/tw/about.aspx
-  tw.6125#e4:
-    locator: 堆高車系列／AMR多機協作
-    published_date: null
+    title: 民國114及113年度個體財務報告暨會計師查核報告
+    url: https://www.kenmec.com/up/202603310832308716937.pdf
+  tw.6125#e31:
+    locator: 重大訊息第1至4項
+    published_date: '2025-03-07'
+    publisher: 廣運機械工程股份有限公司，MoneyDJ理財網轉載
+    quote_check: found
+    title: 廣運董事會決議處分子公司華廈建築100%股權
+    url: https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=52abdf99-d0fa-46cf-a7b8-f4b7381889ef
+  tw.6125#e32:
+    locator: 第53至54頁，附註三三，處分華廈公司
+    published_date: '2026-11-13'
     publisher: 廣運機械工程股份有限公司
     quote_check: found
-    title: 無人搬運車系統
-    url: https://www.kenmec.com/tw/product_category.aspx?id=81
-  tw.6125#e5:
-    locator: 車管系統／智慧車管系統
-    published_date: null
+    title: 民國115及114年第3季合併財務報告暨會計師核閱報告
+    url: https://www.kenmec.com/up/202611200506513590056.pdf
+  tw.6125#e33:
+    locator: 重大訊息第3項，原股權轉讓協議日期
+    published_date: '2025-03-07'
+    publisher: 廣運機械工程股份有限公司，鉅亨網轉載
+    quote_check: found
+    title: 廣運代金運公告出售BVI公司40%股權案簽訂增補協議
+    url: https://news.cnyes.com/news/id/5889604
+  tw.6125#e34:
+    locator: 首段，融資與廣運出資額
+    published_date: '2025-01-15'
+    publisher: 鉅亨網
+    quote_check: found
+    title: 宇見智能完成種子輪融資 獲策略夥伴輝達及廣運、所羅門投資
+    url: https://anuenews.cnyes.com/news/id/5837925
+  tw.6125#e35:
+    locator: 第37頁，附註十二第二項，盛新現金增資
+    published_date: '2026-03-30'
     publisher: 廣運機械工程股份有限公司
     quote_check: found
-    title: 無人搬運車系統
-    url: https://www.kenmec.com/tw/product_category.aspx?id=81
-  tw.6125#e6:
-    locator: 產品介紹／晶圓自動倉庫
-    published_date: null
+    title: 民國114及113年度個體財務報告暨會計師查核報告
+    url: https://www.kenmec.com/up/202603310832308716937.pdf
+  tw.6125#e36:
+    locator: 重大訊息，最終增資金額
+    published_date: '2026-06-26'
+    publisher: 廣運機械工程股份有限公司，Goodinfo! 台灣股市資訊網轉載
+    quote_check: unreachable
+    title: 廣運補充公告參與子公司盛新材料科技現金增資案
+    url: https://goodinfo.tw/tw/StockAnnounceDetail.asp?CLAIM_TIME=2026%2F06%2F26+17%3A44%3A34&STOCK_ID=6125&SUBJECT=%28%E8%A3%9C%E5%85%851150508%E5%85%AC%E5%91%8A%29%E6%9C%AC%E5%85%AC%E5%8F%B8%E6%93%AC%E5%8F%83%E8%88%87%E5%AD%90%E5%85%AC%E5%8F%B8%E7%9B%9B%E6%96%B0%E6%9D%90%E6%96%99%E7%A7%91%E6%8A%80%28%E8%82%A1%29%E5%85%AC%E5%8F%B8%E7%8F%BE%E9%87%91%E5%A2%9E%E8%B3%87%E6%A1%88
+  tw.6125#e37:
+    locator: 第38頁，附註十二第五項，群豐欣業現金增資
+    published_date: '2026-03-30'
     publisher: 廣運機械工程股份有限公司
     quote_check: found
-    title: 半導體業
-    url: https://www.kenmec.com/tw/industry_category.aspx?id=5
-  tw.6125#e7:
-    locator: 產品介紹／晶圓移載設備
-    published_date: null
+    title: 民國114及113年度個體財務報告暨會計師查核報告
+    url: https://www.kenmec.com/up/202603310832308716937.pdf
+  tw.6125#e38:
+    locator: 第38頁，附註十二第八項，廣運自動化（泰國）增資
+    published_date: '2026-03-30'
     publisher: 廣運機械工程股份有限公司
     quote_check: found
-    title: 半導體業
-    url: https://www.kenmec.com/tw/industry_category.aspx?id=5
-  tw.6125#e8:
-    locator: 產品介紹／空中走行式OHT
-    published_date: null
-    publisher: 廣運機械工程股份有限公司
+    title: 民國114及113年度個體財務報告暨會計師查核報告
+    url: https://www.kenmec.com/up/202603310832308716937.pdf
+  tw.6125#e39:
+    locator: 重大訊息第2項，兩筆使用權資產及母公司身分
+    published_date: '2025-08-06'
+    publisher: 盛新材料科技股份有限公司，MoneyDJ理財網轉載
     quote_check: found
-    title: 半導體業
-    url: https://www.kenmec.com/tw/industry_category.aspx?id=5
-  tw.6125#e9:
-    locator: 第22頁，附註十二（一）列入合併財務報告之子公司；投資公司為本公司，金運科技列
-    published_date: null
-    publisher: 廣運機械工程股份有限公司
-    quote_check: found
-    title: 廣運2026年第2季合併財務報告
-    url: https://www.kenmec.com/up/202608170435366250064.pdf
+    title: 盛新向廣運取得台北市南港區等不動產使用權資產
+    url: https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=1cd004cc-47ef-4074-b314-07d6b9297630
+  tw.6125#e40:
+    locator: 重大訊息第1、5及6項，桃園平鎮兩筆租賃
+    published_date: '2026-11-02'
+    publisher: 金運科技股份有限公司，PChome股市轉載
+    quote_check: not_found
+    title: 金運公告董事會通過擬向關係人取得之不動產使用權資產2筆
+    url: https://pchome.megatime.com.tw/news/cat7/20261102/9700005235202611021.html

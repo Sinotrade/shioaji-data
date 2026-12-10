@@ -8,225 +8,606 @@ industry:
   l0_code: '03'
   l0_name: 塑膠工業
   l0_name_en: Plastics
-  l1: consumer
-  l1_name: 消費
-  l1_name_en: Consumer
-  l2: cons.discretionary
-  l2_name: 非必需消費
-  l2_name_en: Consumer Discretionary
-  l3: apparel.garment
-  l3_name: 成衣與服飾
-  l3_name_en: Apparel
-chain: chain.textile
+  l1: materials
+  l1_name: 原物料
+  l1_name_en: Materials
+  l2: mat.chemicals
+  l2_name: 化工
+  l2_name_en: Chemicals
+  l3: chem.petrochem
+  l3_name: 石化與塑膠原料
+  l3_name_en: Petrochemicals & Plastics
+chain: chain.petrochem
 chain_stage:
-  agreement: both
+  agreement: research
   also: []
-  reason: 雨衣與成衣營收合計約四分之三，主要為穿著成品，並經營自有品牌，屬成衣與品牌階段。
-  stage: garment
-  stage_name: 成衣、製鞋與品牌
+  reason: 以塑膠雨衣等加工成品為主，並將聚丙烯押出成PP瓦楞板。
+  stage: downstream
+  stage_name: 塑膠、纖維與加工
   tier: downstream
 primary_chain_position: downstream
-summary_short: 以雨衣與成衣製造銷售為主，兼營辦公機械及PP瓦楞板。
-summary_long: 達新以雨衣與成衣製造銷售為主要業務，另生產護貝機、裝訂打孔機與PP瓦楞板。2025年前三季，集團營收中雨衣部占56.47%、成衣部18.21%，合計約四分之三；PP板部占9.99%、新品部6.66%，其他業務占8.67%。成衣產品包含工裝制服與休閒Polo衫，並經營「達新」、「DINOS」自有品牌。PP瓦楞板以聚丙烯製造，應用於廣告看板、包裝箱與保護板材。
+summary_short: 以自有品牌與代工銷售雨衣為主，另製造成衣、PP瓦楞板及辦公機具。
+summary_long: 達新以自有品牌與代工方式銷售雨衣，供應塑膠雨衣及防水透濕款式，也承製戶外機能服飾與團體制服。2025年合併營收以雨衣類為主，占55.45%，成衣類占19.87%，PP瓦楞板占10.03%。中港分廠以聚丙烯押出製造瓦楞板，產品可用於看板、保護板和箱盒。集團另銷售裝訂打孔機與護貝機。越南達越與緬甸達新負責雨衣、成衣等產品的加工製造，越南達越廠於2023年取得GORE-TEX製造授權。
 segments:
 - evidence_ids:
-  - e1
+  - e01
   id: rainwear
-  name: 雨衣部
-  period: 2025年1至9月
-  revenue_share_pct: 56.47
+  name: 雨衣類
+  period: '2025'
+  revenue_share_pct: 55.45
 - evidence_ids:
-  - e1
-  id: garment
-  name: 成衣部
-  period: 2025年1至9月
-  revenue_share_pct: 18.21
+  - e02
+  id: garments
+  name: 成衣類
+  period: '2025'
+  revenue_share_pct: 19.87
 - evidence_ids:
-  - e1
-  id: new_products
-  name: 新品部
-  period: 2025年1至9月
-  revenue_share_pct: 6.66
-- evidence_ids:
-  - e1
+  - e03
   id: pp_board
-  name: PP板部
-  period: 2025年1至9月
-  revenue_share_pct: 9.99
+  name: PP瓦楞板
+  period: '2025'
+  revenue_share_pct: 10.03
 - evidence_ids:
-  - e1
+  - e04
+  id: new_products
+  name: 新品類
+  period: '2025'
+  revenue_share_pct: 6.15
+- evidence_ids:
+  - e05
   id: other
   name: 其他
-  period: 2025年1至9月
-  revenue_share_pct: 8.67
+  period: '2025'
+  revenue_share_pct: 8.5
 relations:
+  customers:
+  - as_of: '2025-06-21'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 對美出貨
+    details:
+    - 對美出貨
+    edge: e41e69331aa51
+    evidence_level: other
+    id: org.flylow_sports
+    name: Flylow Sports LLC
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  partners:
+  - as_of: 2026-11
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 大臺中授權總經銷
+    details:
+    - 大臺中授權總經銷
+    edge: ea7dbe1c03a52
+    evidence_level: primary
+    id: org.tady
+    name: 達迪實業有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2023-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: GORE-TEX機能服飾製造授權
+    details:
+    - GORE-TEX機能服飾製造授權
+    edge: e196465130c83
+    evidence_level: primary
+    id: org.wl_gore
+    name: W. L. Gore & Associates
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
   subsidiaries:
-  - as_of: '2025-12-31'
+  - as_of: '2026-03-31'
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 子公司
+    detail: 緬甸雨衣及成衣加工
     details:
-    - 子公司
-    edge: e0b193619a9fe
-    evidence_level: other
-    id: org.大陸達福塑料工業有限公司
-    name: 大陸達福塑料工業有限公司
-    ranking_basis: unranked
-    share_basis: null
-    share_pct: null
-    weight: 1
-  - as_of: '2025-12-31'
-    confidence: ai_cross_checked
-    counterparty_shares: []
-    detail: 子公司
-    details:
-    - 子公司
-    edge: e42726ad55b94
-    evidence_level: other
-    id: org.日本達新商事株式會社
-    name: 日本達新商事株式會社
-    ranking_basis: unranked
-    share_basis: null
-    share_pct: null
-    weight: 1
-  - as_of: '2025-12-31'
-    confidence: ai_cross_checked
-    counterparty_shares: []
-    detail: 子公司
-    details:
-    - 子公司
-    edge: eb00821819061
-    evidence_level: other
-    id: org.緬甸達新工業有限公司
+    - 緬甸雨衣及成衣加工
+    edge: e70cc326c45a6
+    evidence_level: primary
+    id: org.myanmar_tah_hsin
     name: 緬甸達新工業有限公司
     ranking_basis: unranked
     share_basis: null
     share_pct: null
     weight: 1
-  - as_of: '2025-12-31'
+  - as_of: '2026-03-31'
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 子公司
+    detail: 服飾等商品的批發零售
     details:
-    - 子公司
-    edge: eaba8fba3d2e6
-    evidence_level: other
-    id: org.達新新機責任有限公司
-    name: 達新新機責任有限公司
+    - 服飾等商品的批發零售
+    edge: e13ff193dc081
+    evidence_level: primary
+    id: org.tah_chi_enterprise
+    name: 達啟企業股份有限公司
     ranking_basis: unranked
     share_basis: null
     share_pct: null
     weight: 1
-  - as_of: '2025-12-31'
+  - as_of: '2026-03-31'
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 子公司
+    detail: 一般投資與不動產買賣及租賃
     details:
-    - 子公司
-    edge: e5a59747c1e06
-    evidence_level: other
-    id: org.達發投資股份有限公司
+    - 一般投資與不動產買賣及租賃
+    edge: eabdab2b28379
+    evidence_level: primary
+    id: org.tah_fa_investment
     name: 達發投資股份有限公司
     ranking_basis: unranked
     share_basis: null
     share_pct: null
     weight: 1
-  - as_of: '2025-12-31'
+  - as_of: '2026-03-31'
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 子公司
+    detail: 中國福建塑膠製品生產
     details:
-    - 子公司
-    edge: e1f61e141622f
-    evidence_level: other
-    id: org.達越責任有限公司
-    name: 達越責任有限公司
+    - 中國福建塑膠製品生產
+    edge: ead45c8fa3547
+    evidence_level: primary
+    id: org.tah_fu_plastic
+    name: 大陸達福塑料工業有限公司
     ranking_basis: unranked
     share_basis: null
     share_pct: null
     weight: 1
-  - as_of: '2025-12-31'
+  - as_of: '2026-03-31'
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 子公司
+    detail: 越南辦公機具製造
     details:
-    - 子公司
-    edge: e6d0c174a1164
-    evidence_level: other
-    id: org.香港台合有限公司
+    - 越南辦公機具製造
+    edge: e2a754da446ce
+    evidence_level: primary
+    id: org.tah_hsin_new_machinery_vietnam
+    name: 越南達新新機責任有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-03-31'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 越南雨衣及成衣加工
+    details:
+    - 越南雨衣及成衣加工
+    edge: e815e967654b7
+    evidence_level: primary
+    id: org.tah_viet
+    name: 越南達越責任有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-03-31'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 越南成衣製造與加工
+    details:
+    - 越南成衣製造與加工
+    edge: eae1d7dc06ac8
+    evidence_level: primary
+    id: org.tahhsin_phu_my
+    name: TAHHSIN PHU MY JOINT STOCK COMPANY
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2025-08
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 美國原全資子公司清算註銷
+    details:
+    - 美國原全資子公司清算註銷
+    edge: e255f8e57a6a0
+    evidence_level: primary
+    id: org.tahsin_industrial_usa
+    name: TAHSIN INDUSTRIAL CORP.
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-03-31'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 日本市場銷售與進出口
+    details:
+    - 日本市場銷售與進出口
+    edge: eece1820608ee
+    evidence_level: primary
+    id: org.tahsin_shoji
+    name: 日本達新商事株式會社
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-03-31'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 香港貿易業務
+    details:
+    - 香港貿易業務
+    edge: e7885cad12c67
+    evidence_level: primary
+    id: org.tai_ho_hong_kong
     name: 香港台合有限公司
     ranking_basis: unranked
     share_basis: null
     share_pct: null
     weight: 1
+  suppliers:
+  - as_of: '1993-06-01'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 早期雨衣加工用PVC原料
+    details:
+    - 早期雨衣加工用PVC原料
+    edge: ecb56afe2a718
+    evidence_level: primary
+    id: tw.1303
+    name: 南亞
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  transactions:
+  - amount: 新台幣655,753,785元
+    as_of: '2025-07-11'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 台塑大樓都更自地委建
+    details:
+    - 台塑大樓都更自地委建
+    edge: e9147ffbaaef9
+    event_date: '2025-07-11'
+    events:
+    - amount: 新台幣655,753,785元
+      detail: 台塑大樓都更自地委建
+      event_date: '2025-07-11'
+    evidence_level: primary
+    id: org.formosa_construction
+    name: 台塑建設事業股份有限公司
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+unresolved_mentions:
+- 雨衣與成衣品牌商及經銷商
+- 塑膠粒及塑膠膜供應商
+- 布料供應商
+- 五金零件供應商
+- 重大訊息未具名的普通股買賣相對人
 website: www.tahhsin.com.tw
 tax_id: '51059101'
 incorporated: '1966-10-24'
 listed: '1992-05-09'
-as_of: '2026-10-20'
+as_of: '2026-11-27'
 confidence: ai_cross_checked
 has_research: true
 evidence:
-  tw.1315#e1:
-    locator: 第13頁，集團產品別營業比重分析圖，2025年度Q3累計資料；依序為雨衣、成衣、新品、PP及其他
-    published_date: '2025-12-26'
-    publisher: 達新工業股份有限公司
-    quote_check: found
-    title: 達新工業股份有限公司法人說明會
-    url: https://www.tahhsin.com.tw/wp-content/uploads/pdf_file/%E9%81%94%E6%96%B0%E6%B3%95%E8%AA%AA%E6%9C%83-114.12.26.pdf
-  tw.1315#e2:
-    locator: 頁面標題
+  tw.1315#e01:
+    locator: 第11頁，附件一，產品別銷售，雨衣類列
     published_date: null
     publisher: 達新工業股份有限公司
     quote_check: found
-    title: 達新牌－機車套裝雨衣、警勤雨衣、披肩雨衣製造商
-    url: https://www.tahhsin.com.tw/raincoat-nylon-raincoat/
-  tw.1315#e3:
-    locator: 業務範圍／02.成衣產品
+    title: 達新工業股份有限公司115年股東常會議事手冊
+    url: https://www.tahhsin.com.tw/wp-content/uploads/pdf_file/R1505000085%E9%81%94%E6%96%B0%E5%B7%A5%E6%A5%AD%E6%89%8B%E5%86%8A%E4%B8%8A.pdf
+  tw.1315#e02:
+    locator: 第11頁，附件一，產品別銷售，成衣類列
     published_date: null
     publisher: 達新工業股份有限公司
     quote_check: found
-    title: 達新工業－業務範圍，多角化經營下的競爭優勢
+    title: 達新工業股份有限公司115年股東常會議事手冊
+    url: https://www.tahhsin.com.tw/wp-content/uploads/pdf_file/R1505000085%E9%81%94%E6%96%B0%E5%B7%A5%E6%A5%AD%E6%89%8B%E5%86%8A%E4%B8%8A.pdf
+  tw.1315#e03:
+    locator: 第11頁，附件一，產品別銷售，PP瓦楞板列
+    published_date: null
+    publisher: 達新工業股份有限公司
+    quote_check: found
+    title: 達新工業股份有限公司115年股東常會議事手冊
+    url: https://www.tahhsin.com.tw/wp-content/uploads/pdf_file/R1505000085%E9%81%94%E6%96%B0%E5%B7%A5%E6%A5%AD%E6%89%8B%E5%86%8A%E4%B8%8A.pdf
+  tw.1315#e04:
+    locator: 第11頁，附件一，產品別銷售，新品類列
+    published_date: null
+    publisher: 達新工業股份有限公司
+    quote_check: found
+    title: 達新工業股份有限公司115年股東常會議事手冊
+    url: https://www.tahhsin.com.tw/wp-content/uploads/pdf_file/R1505000085%E9%81%94%E6%96%B0%E5%B7%A5%E6%A5%AD%E6%89%8B%E5%86%8A%E4%B8%8A.pdf
+  tw.1315#e05:
+    locator: 第11頁，附件一，產品別銷售，其他列
+    published_date: null
+    publisher: 達新工業股份有限公司
+    quote_check: found
+    title: 達新工業股份有限公司115年股東常會議事手冊
+    url: https://www.tahhsin.com.tw/wp-content/uploads/pdf_file/R1505000085%E9%81%94%E6%96%B0%E5%B7%A5%E6%A5%AD%E6%89%8B%E5%86%8A%E4%B8%8A.pdf
+  tw.1315#e06:
+    locator: 雨衣產品
+    published_date: null
+    publisher: 達新工業股份有限公司
+    quote_check: found
+    title: 達新工業－業務範圍
     url: https://www.tahhsin.com.tw/factory-introduction/
-  tw.1315#e4:
-    locator: 業務範圍／03.機械製品
+  tw.1315#e07:
+    locator: 產品導覽，雨衣雨鞋
     published_date: null
     publisher: 達新工業股份有限公司
     quote_check: found
-    title: 達新工業－業務範圍，多角化經營下的競爭優勢
+    title: 達新牌－輕便雨衣、兒童雨衣供應商
+    url: https://www.tahhsin.com.tw/raincoat-pe-raincoat/
+  tw.1315#e08:
+    locator: 成衣產品
+    published_date: null
+    publisher: 達新工業股份有限公司
+    quote_check: found
+    title: 達新工業－業務範圍
     url: https://www.tahhsin.com.tw/factory-introduction/
-  tw.1315#e5:
-    locator: 產品優勢
+  tw.1315#e09:
+    locator: PP瓦楞板
     published_date: null
     publisher: 達新工業股份有限公司
     quote_check: found
-    title: PP塑膠中空瓦楞板專業製造商－達新工業
-    url: https://www.tahhsin.com.tw/pp-corrugated/
-  tw.1315#e6:
-    locator: 一般級／一般板材／適用用途
+    title: 達新工業－業務範圍
+    url: https://www.tahhsin.com.tw/factory-introduction/
+  tw.1315#e10:
+    locator: 第6頁，1.1關於達新工業，產品簡介
     published_date: null
     publisher: 達新工業股份有限公司
     quote_check: found
-    title: PP塑膠中空瓦楞板專業製造商－達新工業
-    url: https://www.tahhsin.com.tw/pp-corrugated/
-  tw.1315#e7:
-    locator: 原報告第47頁，附註七（二）關係人名稱及關係
-    published_date: '2026-03-13'
-    publisher: FinancialFilings
+    title: 2025達新工業永續報告書
+    url: https://www.tahhsin.com.tw/wp-content/uploads/pdf_file/2025%E9%81%94%E6%96%B0%E5%B7%A5%E6%A5%AD%E6%B0%B8%E7%BA%8C%E5%A0%B1%E5%91%8A%E6%9B%B8-1.pdf
+  tw.1315#e11:
+    locator: PP瓦楞板
+    published_date: null
+    publisher: 達新工業股份有限公司
+    quote_check: found
+    title: 達新工業－業務範圍
+    url: https://www.tahhsin.com.tw/factory-introduction/
+  tw.1315#e12:
+    locator: 新機產品
+    published_date: null
+    publisher: 達新工業股份有限公司
+    quote_check: found
+    title: 達新工業－業務範圍
+    url: https://www.tahhsin.com.tw/factory-introduction/
+  tw.1315#e13:
+    locator: 達新工業的源起
+    published_date: null
+    publisher: 達新工業股份有限公司
+    quote_check: found
+    title: 達新工業－公司沿革
+    url: https://www.tahhsin.com.tw/company-history/
+  tw.1315#e14:
+    locator: 供應鏈與外銷業務
+    published_date: '1993-06-01'
+    publisher: 天下雜誌
+    quote_check: found
+    title: 達新領先十年
+    url: https://www.cw.com.tw/article/5107494
+  tw.1315#e15:
+    locator: 綠色經營，2023年
+    published_date: null
+    publisher: 達新工業股份有限公司
+    quote_check: found
+    title: 達新工業－公司沿革
+    url: https://www.tahhsin.com.tw/company-history/
+  tw.1315#e16:
+    locator: 商標表
+    published_date: null
+    publisher: W. L. Gore & Associates
+    quote_check: found
+    title: Trademarks of W. L. Gore & Associates
+    url: https://www.gore.com/trademarks
+  tw.1315#e17:
+    locator: 品牌代理說明
+    published_date: null
+    publisher: 達迪實業有限公司
+    quote_check: found
+    title: 達迪實業有限公司－公司簡介
+    url: https://www.tady.com.tw/about.php?type=1
+  tw.1315#e18:
+    locator: U.S. Customs records organized by company，2025-06-21提單，Supplier及Customer欄
+    published_date: null
+    publisher: Panjiva
+    quote_check: found
+    title: Flylow Sports LLC — Buyer Report
+    url: https://panjiva.com/Flylow-Sports-LLC/5197608
+  tw.1315#e19:
+    locator: 附註四（三），合併子公司表，緬甸達新列
+    published_date: '2026-05-13'
+    publisher: 達新工業股份有限公司
     quote_check: unreachable
-    title: 達新工業股份有限公司114及113年度個體財務報告暨會計師查核報告之數位轉錄
-    url: https://financialfilings.com/filings/tah-hsin-1315/annual-report/2026/33221369/
-  tw.1315#e8:
-    locator: 原報告第47頁，附註七（二）關係人名稱及關係
-    published_date: '2026-03-13'
-    publisher: FinancialFilings
+    title: 達新工業股份有限公司及子公司115年第1季合併財務報告
+    url: https://financialfilings.com/filings/tah-hsin-1315/interim-quarterly-report/2026/46279415/
+  tw.1315#e20:
+    locator: 附註四（三），合併子公司表，越南達越列
+    published_date: '2026-05-13'
+    publisher: 達新工業股份有限公司
     quote_check: unreachable
-    title: 達新工業股份有限公司114及113年度個體財務報告暨會計師查核報告之數位轉錄
-    url: https://financialfilings.com/filings/tah-hsin-1315/annual-report/2026/33221369/
-  tw.1315#e9:
-    locator: 原報告第48頁，附註七（二）關係人名稱及關係
-    published_date: '2026-03-13'
-    publisher: FinancialFilings
+    title: 達新工業股份有限公司及子公司115年第1季合併財務報告
+    url: https://financialfilings.com/filings/tah-hsin-1315/interim-quarterly-report/2026/46279415/
+  tw.1315#e21:
+    locator: 附註四（三），合併子公司表，大陸達福列
+    published_date: '2026-05-13'
+    publisher: 達新工業股份有限公司
     quote_check: unreachable
-    title: 達新工業股份有限公司114及113年度個體財務報告暨會計師查核報告之數位轉錄
-    url: https://financialfilings.com/filings/tah-hsin-1315/annual-report/2026/33221369/
+    title: 達新工業股份有限公司及子公司115年第1季合併財務報告
+    url: https://financialfilings.com/filings/tah-hsin-1315/interim-quarterly-report/2026/46279415/
+  tw.1315#e22:
+    locator: 附註四（三），合併子公司表，日本達新商事列
+    published_date: '2026-05-13'
+    publisher: 達新工業股份有限公司
+    quote_check: unreachable
+    title: 達新工業股份有限公司及子公司115年第1季合併財務報告
+    url: https://financialfilings.com/filings/tah-hsin-1315/interim-quarterly-report/2026/46279415/
+  tw.1315#e23:
+    locator: 附註四（三），合併子公司表，越南達新新機列
+    published_date: '2026-05-13'
+    publisher: 達新工業股份有限公司
+    quote_check: unreachable
+    title: 達新工業股份有限公司及子公司115年第1季合併財務報告
+    url: https://financialfilings.com/filings/tah-hsin-1315/interim-quarterly-report/2026/46279415/
+  tw.1315#e24:
+    locator: 附註四（三），合併子公司表，達新富美列，投資公司為越南達越
+    published_date: '2026-05-13'
+    publisher: 達新工業股份有限公司
+    quote_check: unreachable
+    title: 達新工業股份有限公司及子公司115年第1季合併財務報告
+    url: https://financialfilings.com/filings/tah-hsin-1315/interim-quarterly-report/2026/46279415/
+  tw.1315#e25:
+    locator: 附註四（三），合併子公司表，達發投資列
+    published_date: '2026-05-13'
+    publisher: 達新工業股份有限公司
+    quote_check: unreachable
+    title: 達新工業股份有限公司及子公司115年第1季合併財務報告
+    url: https://financialfilings.com/filings/tah-hsin-1315/interim-quarterly-report/2026/46279415/
+  tw.1315#e26:
+    locator: 附註四（三），合併子公司表，香港台合列
+    published_date: '2026-05-13'
+    publisher: 達新工業股份有限公司
+    quote_check: unreachable
+    title: 達新工業股份有限公司及子公司115年第1季合併財務報告
+    url: https://financialfilings.com/filings/tah-hsin-1315/interim-quarterly-report/2026/46279415/
+  tw.1315#e27:
+    locator: 附註四（三），合併子公司表，達啟企業列，投資公司為達發投資
+    published_date: '2026-05-13'
+    publisher: 達新工業股份有限公司
+    quote_check: unreachable
+    title: 達新工業股份有限公司及子公司115年第1季合併財務報告
+    url: https://financialfilings.com/filings/tah-hsin-1315/interim-quarterly-report/2026/46279415/
+  tw.1315#e28:
+    locator: 重大訊息，第5項發生緣由
+    published_date: '2024-11-12'
+    publisher: 公開資訊觀測站，MoneyDJ轉載
+    quote_check: found
+    title: 達新董事會通過轉投資美國子公司達新USA結束營運及辦理註銷
+    url: https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=5291fa53-aedc-415a-ac2d-d8f6f350d6a3
+  tw.1315#e29:
+    locator: 附註四（三），合併子公司表及合併子公司增減情形
+    published_date: null
+    publisher: 達新工業股份有限公司
+    quote_check: found
+    title: 達新工業股份有限公司及子公司114年第3季合併財務報告
+    url: https://www.tahhsin.com.tw/wp-content/uploads/pdf_file/%E9%81%94%E6%96%B0114%E5%B9%B4%E7%AC%AC%E4%B8%89%E5%AD%A3%E5%90%88%E4%BD%B5%E8%B2%A1%E5%A0%B1.pdf
+  tw.1315#e30:
+    locator: 重大訊息，第5項契約相對人
+    published_date: '2025-07-11'
+    publisher: 公開資訊觀測站，MoneyDJ轉載
+    quote_check: found
+    title: 達新參與台塑大樓都更案補充公告
+    url: https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=3e3ddded-1cea-4595-b7d5-f6c6ab1860ea
+  tw.1315#e31:
+    locator: 重大訊息，第6及第10項，委建成本及取得目的
+    published_date: '2025-07-11'
+    publisher: 公開資訊觀測站，MoneyDJ轉載
+    quote_check: found
+    title: 達新參與台塑大樓都更案補充公告
+    url: https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=3e3ddded-1cea-4595-b7d5-f6c6ab1860ea
+  tw.1315#e33:
+    locator: 雨衣產品
+    published_date: null
+    publisher: 達新工業股份有限公司
+    quote_check: found
+    title: 達新工業－業務範圍
+    url: https://www.tahhsin.com.tw/factory-introduction/
+  tw.1315#e35:
+    locator: 附註四（三），合併子公司財務報告核閱範圍
+    published_date: '2026-05-13'
+    publisher: 達新工業股份有限公司
+    quote_check: unreachable
+    title: 達新工業股份有限公司及子公司115年第1季合併財務報告
+    url: https://financialfilings.com/filings/tah-hsin-1315/interim-quarterly-report/2026/46279415/
+  tw.1315#e36:
+    locator: 重大訊息，第1至3項，證券、日期及成交金額
+    published_date: '2024-05-13'
+    publisher: 公開資訊觀測站，MoneyDJ轉載
+    quote_check: found
+    title: 達新2/23~5/13處分台積電320張
+    url: https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=b261ffb7-10f5-4187-9b9c-51508c231180
+  tw.1315#e37:
+    locator: 重大訊息，證券及成交金額
+    published_date: '2024-10-09'
+    publisher: 公開資訊觀測站，MoneyDJ轉載
+    quote_check: found
+    title: 達新5/22~10/9處分台積電24萬股
+    url: https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=154da2ba-72f3-402e-b2e9-aa56becb1ff6
+  tw.1315#e38:
+    locator: 重大訊息，第1至3項，證券、日期及成交金額
+    published_date: '2025-02-03'
+    publisher: 公開資訊觀測站，MoneyDJ轉載
+    quote_check: found
+    title: 達新113/10/11~114/2/3處分台積電390張
+    url: https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=e5e471bd-6b98-4760-9f89-832d285c4f4b
+  tw.1315#e39:
+    locator: 重大訊息，第1至3項，證券、日期及成交金額
+    published_date: '2025-03-11'
+    publisher: 公開資訊觀測站，鉅亨網轉載
+    quote_check: found
+    title: 達新：本公司取得台積電普通股股票公告
+    url: https://news.cnyes.com/news/id/5894167
+  tw.1315#e40:
+    locator: 重大訊息，第1至5項，證券、日期及成交金額
+    published_date: '2025-08-11'
+    publisher: 公開資訊觀測站，MoneyDJ轉載
+    quote_check: found
+    title: 達新 本公司處分台積電普通股股票公告
+    url: https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=7c900b37-f154-4786-8b74-9bd5b2a87030
+  tw.1315#e41:
+    locator: 重大訊息，第1至5項，證券、日期及成交金額
+    published_date: '2025-09-22'
+    publisher: 公開資訊觀測站，MoneyDJ轉載
+    quote_check: found
+    title: 達新 本公司處分台積電普通股股票公告
+    url: https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=f1291b19-700b-4707-b2dd-62932b928ffb
+  tw.1315#e42:
+    locator: 重大訊息，第1至5項，證券、日期及成交金額
+    published_date: '2026-01-15'
+    publisher: 公開資訊觀測站，非凡新聞轉載
+    quote_check: found
+    title: 達新 本公司處分南亞普通股股票公告
+    url: https://news.ustv.com.tw/companynews/183532
+  tw.1315#e43:
+    locator: 重大訊息，第1至5項，證券、日期及成交金額
+    published_date: '2026-03-24'
+    publisher: 公開資訊觀測站，鉅亨網轉載
+    quote_check: found
+    title: 達新：本公司取得鴻海普通股股票公告
+    url: https://news.cnyes.com/news/id/6395907
+  tw.1315#e44:
+    locator: 重大訊息，第1至5項，證券、日期及成交金額
+    published_date: '2026-06-02'
+    publisher: 公開資訊觀測站，MoneyDJ轉載
+    quote_check: found
+    title: 達新1/16~6/2處分南亞2,305張
+    url: https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=c8df5653-07f0-4bed-b78d-7f2805dbb658
+  tw.1315#e45:
+    locator: 重大訊息，第1至5項，證券、日期及成交金額
+    published_date: '2026-07-24'
+    publisher: 公開資訊觀測站，MoneyDJ轉載
+    quote_check: found
+    title: 達新2/2~7/24取得南亞2,120張
+    url: https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=b151254a-0a75-4d40-95b8-1a808c8a61f3&c=MB06
+  tw.1315#e46:
+    locator: 重大訊息，第1至5項，證券、日期及成交金額
+    published_date: '2026-08-27'
+    publisher: 公開資訊觀測站，非凡新聞轉載
+    quote_check: found
+    title: 達新 本公司處分南亞普通股股票公告
+    url: https://news.ustv.com.tw/companynews/255300
+  tw.1315#e47:
+    locator: 重大訊息，第1至5項，證券、日期及成交金額
+    published_date: '2026-09-14'
+    publisher: 公開資訊觀測站，鉅亨網轉載
+    quote_check: found
+    title: 達新：本公司取得南亞科普通股股票公告
+    url: https://news.cnyes.com/news/id/6605902

@@ -17,46 +17,52 @@ industry:
   l3: chem.specialty
   l3_name: 特用化學品
   l3_name_en: Specialty Chemicals
-primary_chain_position: not_applicable
-summary_short: 以矽利光、導熱材料及其他特殊材料的代理銷售為主要業務。
-summary_long: 崇越電通以矽利光及特殊材料代理銷售為主，產品涵蓋矽油、矽橡膠、導熱介面材料與化妝品原料。2026年上半年按應用產業區分，電子占營收37.63%、散熱16.18%，另有車用、醫療與休閒等用途。公司銷售用於AI伺服器的導熱片，並將電動車OBC元件保護導熱材料列為下半年持續成長及新導入品；另介紹可整合至CDU等系統的液冷冷卻液在線監控方案。主要直接投資子公司包括Topco Investment Holding、崇皓貿易、崇越工程及美國崇越。
+primary_chain_position: midstream
+summary_short: 以代理銷售信越矽利光、導熱材料及其他特用化學品為主。
+summary_long: 崇越電通以代理銷售日本信越的矽利光為主，販售矽油、矽樹脂、固態與液態矽橡膠，並提供選材、打樣及製程支援。2026 年前三季，電子與散熱分別占營收 36.6% 與 16.9%，材料也有車用、化妝品與醫療應用。公司供應人工智慧伺服器散熱材料，產品亦用於電動車車載充電器的元件保護。2025 年，台灣信越與上海信越分別占合併進貨淨額 30.39% 與 31.41%，上海信越的進貨由上海與廣州子公司採購。
 segments:
 - evidence_ids:
-  - e3
-  id: seg_electronics
-  name: 電子應用
-  period: 2026H1
-  revenue_share_pct: 37.63
+  - e_mix
+  - e_mix_labels
+  id: electronics
+  name: 電子
+  period: 2026Q1-Q3
+  revenue_share_pct: 36.6
 - evidence_ids:
-  - e3
-  id: seg_thermal
-  name: 散熱應用
-  period: 2026H1
-  revenue_share_pct: 16.18
+  - e_mix
+  - e_mix_labels
+  id: thermal
+  name: 散熱
+  period: 2026Q1-Q3
+  revenue_share_pct: 16.9
 - evidence_ids:
-  - e3
-  id: seg_cosmetics
-  name: 化妝品應用
-  period: 2026H1
-  revenue_share_pct: 5.82
+  - e_mix
+  - e_mix_labels
+  id: cosmetics
+  name: 化妝品
+  period: 2026Q1-Q3
+  revenue_share_pct: 5.6
 - evidence_ids:
-  - e3
-  id: seg_auto
-  name: 車用應用
-  period: 2026H1
-  revenue_share_pct: 4.73
+  - e_mix
+  - e_mix_labels
+  id: automotive
+  name: 車用
+  period: 2026Q1-Q3
+  revenue_share_pct: 5.2
 - evidence_ids:
-  - e3
-  id: seg_medical
-  name: 醫療應用
-  period: 2026H1
-  revenue_share_pct: 3.61
+  - e_mix
+  - e_mix_labels
+  id: medical
+  name: 醫療
+  period: 2026Q1-Q3
+  revenue_share_pct: 3.6
 - evidence_ids:
-  - e3
-  id: seg_leisure
-  name: 休閒產業應用
-  period: 2026H1
-  revenue_share_pct: 1.46
+  - e_mix
+  - e_mix_labels
+  id: leisure
+  name: 休閒
+  period: 2026Q1-Q3
+  revenue_share_pct: 1.6
 main_theme: theme.ev
 themes:
 - also: []
@@ -68,45 +74,164 @@ themes:
   theme: theme.ai_server
   tier: midstream
 - also: []
-  stage: system
-  theme: theme.liquid_cooling
-  tier: downstream
+  stage: equipment
+  theme: theme.5g
+  tier: midstream
+- also: []
+  stage: packaging
+  theme: theme.mini_led
+  tier: midstream
 relations:
-  subsidiaries:
-  - as_of: '2025-12-31'
+  competitors:
+  - as_of: '2026-03-26'
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 直接持股65.33%的子公司
+    detail: 台灣矽膠材料市場
     details:
-    - 直接持股65.33%的子公司
-    edge: e18611656400f
+    - 台灣矽膠材料市場
+    edge: e04e3491a80e6
     evidence_level: primary
-    id: org.top-glory-trading-taiwan
-    name: 崇皓貿易(股)公司
+    id: tw.7896
+    name: 喬越實業股份有限公司
     ranking_basis: unranked
     share_basis: null
     share_pct: null
     weight: 1
-  - as_of: '2025-12-31'
+  customers:
+  - as_of: 2025-12
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 直接持股53.33%的子公司
+    detail: 母公司向上海子公司銷貨
     details:
-    - 直接持股53.33%的子公司
+    - 母公司向上海子公司銷貨
+    edge: e0b4c7c5caa92
+    evidence_level: primary
+    id: org.topco-shanghai
+    name: 崇越貿易(上海浦東新區)有限公司
+    ranking_basis: disclosed
+    share_basis: revenue
+    share_pct: 7
+    weight: 1
+  - as_of: 2025-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 母公司向廣州子公司銷貨
+    details:
+    - 母公司向廣州子公司銷貨
+    edge: e06963006806c
+    evidence_level: primary
+    id: org.topco-guangzhou
+    name: 崇越(廣州)貿易有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2025-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 母公司向香港子公司銷貨
+    details:
+    - 母公司向香港子公司銷貨
+    edge: e9ea3cd516b8a
+    evidence_level: primary
+    id: org.topco-hong-kong
+    name: 香港崇越貿易有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  partners:
+  - as_of: 2025-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 電子及醫療材料的技術服務合作
+    details:
+    - 電子及醫療材料的技術服務合作
+    edge: e7d2985d38e83
+    evidence_level: primary
+    id: org.shin-etsu-silicones-taiwan
+    name: 台灣信越矽利光股份有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  subsidiaries:
+  - as_of: 2025-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 進出口貿易子公司
+    details:
+    - 進出口貿易子公司
+    edge: eb2cba75f8fd6
+    evidence_level: primary
+    id: org.chonghao-trading
+    name: 崇皓貿易股份有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2024-09-24'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 原間接子公司解散清算
+    details:
+    - 原間接子公司解散清算
+    edge: e1523f86932d1
+    evidence_level: primary
+    id: org.top-glory-trading
+    name: Top Glory Trading Co., Ltd.
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2025-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 室內裝修及一般工程子公司
+    details:
+    - 室內裝修及一般工程子公司
     edge: e956027034ab8
     evidence_level: primary
     id: org.topco-engineering
-    name: 崇越工程(股)公司
+    name: 崇越工程股份有限公司
     ranking_basis: unranked
     share_basis: null
     share_pct: null
     weight: 1
-  - as_of: '2025-12-31'
+  - as_of: 2025-12
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 直接持股100%的子公司
+    detail: 廣州化學材料貿易子公司
     details:
-    - 直接持股100%的子公司
+    - 廣州化學材料貿易子公司
+    edge: eea10c60d6a90
+    evidence_level: primary
+    id: org.topco-guangzhou
+    name: 崇越(廣州)貿易有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2025-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 香港化學材料貿易子公司
+    details:
+    - 香港化學材料貿易子公司
+    edge: e8d94f3cd1db6
+    evidence_level: primary
+    id: org.topco-hong-kong
+    name: 香港崇越貿易有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2025-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 海外投資控股子公司
+    details:
+    - 海外投資控股子公司
     edge: e2460e8aba452
     evidence_level: primary
     id: org.topco-investment-holding
@@ -115,123 +240,703 @@ relations:
     share_basis: null
     share_pct: null
     weight: 1
-  - as_of: '2025-12-31'
+  - as_of: 2025-12
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 直接持股100%的美國子公司
+    detail: 上海化學材料貿易子公司
     details:
-    - 直接持股100%的美國子公司
-    edge: ec67fffa6fe19
+    - 上海化學材料貿易子公司
+    edge: e90f13c68b75a
     evidence_level: primary
-    id: org.topco-technologies-usa
-    name: Topco Technologies Corp. USA
+    id: org.topco-shanghai
+    name: 崇越貿易(上海浦東新區)有限公司
     ranking_basis: unranked
     share_basis: null
     share_pct: null
     weight: 1
+  - as_of: 2025-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 泰國化學材料貿易子公司
+    details:
+    - 泰國化學材料貿易子公司
+    edge: e4ba9aa0a0398
+    evidence_level: primary
+    id: org.topco-technologies-thailand
+    name: Topco Technologies (Thailand) Co., Ltd
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2025-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 美國化學材料貿易子公司
+    details:
+    - 美國化學材料貿易子公司
+    edge: ec67fffa6fe19
+    evidence_level: primary
+    id: org.topco-technologies-usa
+    name: Topco Technologies Corporation USA
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2025-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 印尼化學材料貿易子公司
+    details:
+    - 印尼化學材料貿易子公司
+    edge: efc2d1d15ec17
+    evidence_level: primary
+    id: org.topco-trading-indonesia
+    name: PT. Topco Trading Indonesia
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2025-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 越南化學材料貿易子公司
+    details:
+    - 越南化學材料貿易子公司
+    edge: e9a72765cd94a
+    evidence_level: primary
+    id: org.topco-trading-vietnam
+    name: Topco (Vietnam) Trading Co., Ltd
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  suppliers:
+  - as_of: 2025-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 香港崇越的材料進貨
+    details:
+    - 香港崇越的材料進貨
+    edge: e419d7acead04
+    evidence_level: primary
+    id: org.shin-etsu-hong-kong
+    name: 信越(香港)有限公司
+    ranking_basis: disclosed
+    share_basis: purchases
+    share_pct: 34
+    weight: 1
+  - as_of: 2025-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 上海及廣州子公司的矽利光材料進貨
+    details:
+    - 上海及廣州子公司的矽利光材料進貨
+    edge: e3c7521b6f9bb
+    evidence_level: primary
+    id: org.shin-etsu-silicones-shanghai
+    name: 信越有機硅國際貿易(上海)有限公司
+    ranking_basis: disclosed
+    share_basis: purchases
+    share_pct: 31.41
+    weight: 1
+  - as_of: 2025-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 矽利光材料
+    details:
+    - 矽利光材料
+    edge: ecd0f3cd3a53d
+    evidence_level: primary
+    id: org.shin-etsu-silicones-taiwan
+    name: 台灣信越矽利光股份有限公司
+    ranking_basis: disclosed
+    share_basis: purchases
+    share_pct: 30.39
+    weight: 1
+  - as_of: 2025-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 氟素套管及收縮管代理
+    details:
+    - 氟素套管及收縮管代理
+    edge: e9756e5a3e886
+    evidence_level: primary
+    id: jp.3002
+    name: Gunze
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2025-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 矽利光原廠與代理供應
+    details:
+    - 矽利光原廠與代理供應
+    edge: ee696c7247f44
+    evidence_level: primary
+    id: jp.4063
+    name: Shin-Etsu Chemical
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2025-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: GEMLAC 變性矽油代理
+    details:
+    - GEMLAC 變性矽油代理
+    edge: ee0f951e515c1
+    evidence_level: primary
+    id: jp.4118
+    name: KANEKA
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2025-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 建築填縫材料及接著劑代理
+    details:
+    - 建築填縫材料及接著劑代理
+    edge: ebfbe173c70cc
+    evidence_level: primary
+    id: jp.4956
+    name: Konishi
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2025-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 高頻基板樹脂代理
+    details:
+    - 高頻基板樹脂代理
+    edge: ed4ef13ddf381
+    evidence_level: primary
+    id: org.admatechs
+    name: Admatechs
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2025-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 建築結構膠及密封膠代理
+    details:
+    - 建築結構膠及密封膠代理
+    edge: e7e8b62f8cabf
+    evidence_level: primary
+    id: org.sika
+    name: Sika
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2025-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 材料供應
+    details:
+    - 材料供應
+    edge: eee64d9961efb
+    evidence_level: primary
+    id: org.siltech
+    name: Siltech Corporation
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  transactions:
+  - amount: 新台幣11,241千元
+    as_of: '2026-11-09'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 取得觀音工業區倉庫使用權資產
+    details:
+    - 取得觀音工業區倉庫使用權資產
+    edge: e3b3040cbe3b8
+    event_date: '2026-11-09'
+    events:
+    - amount: 新台幣11,241千元
+      detail: 取得觀音工業區倉庫使用權資產
+      event_date: '2026-11-09'
+    evidence_level: primary
+    id: org.chongxin
+    name: 崇信股份有限公司
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: 新台幣9,000千元
+    as_of: 2024-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 認購崇越工程現金增資
+    details:
+    - 認購崇越工程現金增資
+    edge: e6a12956a1273
+    event_date: null
+    events:
+    - amount: 新台幣9,000千元
+      detail: 認購崇越工程現金增資
+      event_date: null
+    evidence_level: primary
+    id: org.topco-engineering
+    name: 崇越工程股份有限公司
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: 新台幣501,270,000元
+    as_of: '2026-01-20'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 購置新莊副都心辦公室及土地
+    details:
+    - 購置新莊副都心辦公室及土地
+    edge: e9bd01e4fe8d3
+    event_date: '2026-01-20'
+    events:
+    - amount: 新台幣501,270,000元
+      detail: 購置新莊副都心辦公室及土地
+      event_date: '2026-01-20'
+    evidence_level: primary
+    id: org.zhongyue-construction-development
+    name: 中悅建設開發股份有限公司
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+unresolved_mentions:
+- 採用 KE-1897S-A/B 於電動車鐵芯繞線灌封的國際大廠
+- 接受 AI 電子及散熱材料供貨的 AI 伺服器、車載充電器及人形機器人客戶
+- 將伺服器與網通設備後段組裝移往美國、由德州據點就近服務的大型客戶
 website: HTTP://WWW.TOPCOCORP.COM
 tax_id: '84752200'
 incorporated: '1994-02-05'
 listed: '2006-02-22'
-as_of: '2026-10-20'
+as_of: '2026-12-03'
 confidence: ai_cross_checked
 has_research: true
 evidence:
-  tw.3388#e1:
-    locator: 簡報第2頁，公司簡介
-    published_date: '2026-08-17'
-    publisher: 崇越電通股份有限公司
+  tw.3388#e_7896:
+    locator: 公告主旨及公告事項六
+    published_date: '2026-01-08'
+    publisher: 證券櫃檯買賣中心
     quote_check: found
-    title: 2026年8月17日法人說明會簡報
-    url: https://www.topcocorp.com/upload/media/finance/%E6%B3%95%E8%AA%AA%E6%9C%83%E8%B3%87%E6%96%99/2026/2026%20Q3%E6%B3%95%E8%AA%AA%E6%9C%83%E7%B0%A1%E5%A0%B1_Final.pdf
-  tw.3388#e10:
-    locator: 簡報第10頁，2026年H2營運展望，Q3持續成長及新導入品
-    published_date: '2026-08-17'
-    publisher: 崇越電通股份有限公司
-    quote_check: found
-    title: 2026年8月17日法人說明會簡報
-    url: https://www.topcocorp.com/upload/media/finance/%E6%B3%95%E8%AA%AA%E6%9C%83%E8%B3%87%E6%96%99/2026/2026%20Q3%E6%B3%95%E8%AA%AA%E6%9C%83%E7%B0%A1%E5%A0%B1_Final.pdf
-  tw.3388#e11:
-    locator: 年報第52頁，2025年底轉投資持股表，本公司投資欄
+    title: 喬越實業普通股興櫃買賣公告
+    url: https://www.tpex.org.tw/storage/eb_data/11501/11400107781.html
+  tw.3388#e_admatechs:
+    locator: 主要產品之重要用途，其他代理產品
     published_date: null
     publisher: 崇越電通股份有限公司
     quote_check: found
-    title: 114年度年報
-    url: https://www.topcocorp.com/upload/media/finance/INFOR/Meeting/2025AnnualReport.pdf
-  tw.3388#e12:
-    locator: 年報第52頁，2025年底轉投資持股表，本公司投資欄
+    title: 114 年度年報
+    url: https://www.topcocorp.com/upload/media/finance/INFOR/Meeting/2025AnnualReport.pdf#page=69
+  tw.3388#e_agency:
+    locator: 營運概況，進貨集中於日本信越產品
     published_date: null
     publisher: 崇越電通股份有限公司
     quote_check: found
-    title: 114年度年報
-    url: https://www.topcocorp.com/upload/media/finance/INFOR/Meeting/2025AnnualReport.pdf
-  tw.3388#e13:
-    locator: 年報第52頁，2025年底轉投資持股表，本公司投資欄
+    title: 114 年度年報
+    url: https://www.topcocorp.com/upload/media/finance/INFOR/Meeting/2025AnnualReport.pdf#page=68
+  tw.3388#e_alternative_vendors:
+    locator: 主要原料供應狀況
     published_date: null
     publisher: 崇越電通股份有限公司
     quote_check: found
-    title: 114年度年報
-    url: https://www.topcocorp.com/upload/media/finance/INFOR/Meeting/2025AnnualReport.pdf
-  tw.3388#e14:
-    locator: 年報第52頁，2025年底轉投資持股表，本公司投資欄
+    title: 114 年度年報
+    url: https://www.topcocorp.com/upload/media/finance/INFOR/Meeting/2025AnnualReport.pdf#page=70
+  tw.3388#e_capital_injection:
+    locator: 採用權益法之投資，崇越工程現金增資說明
+    published_date: '2026-03-03'
+    publisher: 崇越電通股份有限公司
+    quote_check: found
+    title: 114 年度個體財務報告
+    url: https://www.topcocorp.com/upload/media/finance/%E8%B2%A1%E5%8B%99%E5%A0%B1%E8%A1%A8/%E7%B9%81%E4%B8%AD/2025/%E5%B4%87%E8%B6%8A%E9%9B%BB114Q4%E5%80%8B%E9%AB%94%E8%B2%A1%E5%A0%B1.pdf#page=27
+  tw.3388#e_chemical:
+    locator: PDF 第 6 頁，Silicone 特性
+    published_date: '2026-03-26'
+    publisher: 崇越電通股份有限公司
+    quote_check: found
+    title: 2026 年 3 月 26 日法人說明會簡報
+    url: https://www.topcocorp.com/upload/media/finance/%E6%B3%95%E8%AA%AA%E6%9C%83%E8%B3%87%E6%96%99/2026/2026%20Q1%E6%B3%95%E8%AA%AA%E6%9C%83%E7%B0%A1%E5%A0%B1_Final.pdf#page=6
+  tw.3388#e_competitor:
+    locator: PDF 第 7 頁，產業現況及市場競爭
+    published_date: '2026-03-26'
+    publisher: 崇越電通股份有限公司
+    quote_check: found
+    title: 2026 年 3 月 26 日法人說明會簡報
+    url: https://www.topcocorp.com/upload/media/finance/%E6%B3%95%E8%AA%AA%E6%9C%83%E8%B3%87%E6%96%99/2026/2026%20Q1%E6%B3%95%E8%AA%AA%E6%9C%83%E7%B0%A1%E5%A0%B1_Final.pdf#page=7
+  tw.3388#e_core:
+    locator: 營運概況，產業上、中、下游之關聯性
     published_date: null
     publisher: 崇越電通股份有限公司
     quote_check: found
-    title: 114年度年報
-    url: https://www.topcocorp.com/upload/media/finance/INFOR/Meeting/2025AnnualReport.pdf
-  tw.3388#e2:
-    locator: 簡報第5頁，Silicone特性
-    published_date: '2026-08-17'
-    publisher: 崇越電通股份有限公司
-    quote_check: found
-    title: 2026年8月17日法人說明會簡報
-    url: https://www.topcocorp.com/upload/media/finance/%E6%B3%95%E8%AA%AA%E6%9C%83%E8%B3%87%E6%96%99/2026/2026%20Q3%E6%B3%95%E8%AA%AA%E6%9C%83%E7%B0%A1%E5%A0%B1_Final.pdf
-  tw.3388#e3:
-    locator: 簡報第13頁，六大產業佔比；類別依序為化妝品、車用、醫療、電子、散熱、休閒產業
-    published_date: '2026-08-17'
-    publisher: 崇越電通股份有限公司
-    quote_check: found
-    title: 2026年8月17日法人說明會簡報
-    url: https://www.topcocorp.com/upload/media/finance/%E6%B3%95%E8%AA%AA%E6%9C%83%E8%B3%87%E6%96%99/2026/2026%20Q3%E6%B3%95%E8%AA%AA%E6%9C%83%E7%B0%A1%E5%A0%B1_Final.pdf
-  tw.3388#e4:
-    locator: 公司簡介，主要代理銷售產品
-    published_date: null
-    publisher: 崇越電通股份有限公司
-    quote_check: found
-    title: 公司簡介
-    url: https://www.topcocorp.com/zh-tw/about/index/about_company
-  tw.3388#e5:
-    locator: 相關產品，高導熱率
-    published_date: null
-    publisher: 崇越電通股份有限公司
-    quote_check: found
-    title: Thermal Grease
-    url: https://www.topcocorp.com/zh-tw/product/series/sales4_T-Grease
-  tw.3388#e6:
-    locator: 產品訊息，AI伺服器散熱方案
-    published_date: '2026-09-22'
-    publisher: 崇越電通股份有限公司
-    quote_check: found
-    title: 信越TC-SL10 & TC-SL20 高導熱 × 超柔軟 × 高可靠性
-    url: https://www.topcocorp.com/zh-tw/news/detail/LINE_85
-  tw.3388#e7:
-    locator: 適用範圍
+    title: 114 年度年報
+    url: https://www.topcocorp.com/upload/media/finance/INFOR/Meeting/2025AnnualReport.pdf#page=64
+  tw.3388#e_cosmetics:
+    locator: 產品介紹
     published_date: null
     publisher: 崇越電通股份有限公司
     quote_check: found
     title: 化妝品原料
     url: https://www.topcocorp.com/zh-tw/product/series/sale1_cosmetic
-  tw.3388#e8:
-    locator: topco的資料中心冷卻方案，產品介紹
-    published_date: '2026-08-18'
+  tw.3388#e_ev_potting:
+    locator: KE-1897S-A/B，銷售實績
+    published_date: '2021-12-30'
     publisher: 崇越電通股份有限公司
     quote_check: found
-    title: 全液冷資料處理中心健康守衛3D TRASAR
-    url: https://www.topcocorp.com/zh-tw/news/detail/LINE_80
-  tw.3388#e9:
-    locator: 產品介紹，多參數實時監測
-    published_date: '2026-08-18'
+    title: 雙液型導熱灌封(potting)膠
+    url: https://www.topcocorp.com/zh-tw/news/detail/LINE11
+  tw.3388#e_grease:
+    locator: 產品介紹
+    published_date: '2026-06-09'
     publisher: 崇越電通股份有限公司
     quote_check: found
-    title: 全液冷資料處理中心健康守衛3D TRASAR
-    url: https://www.topcocorp.com/zh-tw/news/detail/LINE_80
+    title: 信越黑科技！新一代導熱材料[X-23-8268]
+    url: https://www.topcocorp.com/zh-tw/news/detail/LINE_70
+  tw.3388#e_grease_use:
+    locator: 應用場景
+    published_date: '2026-06-09'
+    publisher: 崇越電通股份有限公司
+    quote_check: found
+    title: 信越黑科技！新一代導熱材料[X-23-8268]
+    url: https://www.topcocorp.com/zh-tw/news/detail/LINE_70
+  tw.3388#e_gunze:
+    locator: 主要產品之重要用途，其他代理產品
+    published_date: null
+    publisher: 崇越電通股份有限公司
+    quote_check: found
+    title: 114 年度年報
+    url: https://www.topcocorp.com/upload/media/finance/INFOR/Meeting/2025AnnualReport.pdf#page=69
+  tw.3388#e_gz_customer:
+    locator: 附註十三（一）第 6 項，母公司對廣州崇越營業收入
+    published_date: '2026-03-03'
+    publisher: 崇越電通股份有限公司
+    quote_check: found
+    title: 114 年度合併財務報告
+    url: https://www.topcocorp.com/upload/media/finance/%E8%B2%A1%E5%8B%99%E5%A0%B1%E8%A1%A8/%E7%B9%81%E4%B8%AD/2025/%E5%B4%87%E8%B6%8A%E9%9B%BB114Q4%E5%90%88%E4%BD%B5%E8%B2%A1%E5%A0%B1.pdf#page=59
+  tw.3388#e_gz_purchaser:
+    locator: 附註十三（一）第 4 項，廣州崇越進貨列
+    published_date: '2026-03-03'
+    publisher: 崇越電通股份有限公司
+    quote_check: found
+    title: 114 年度合併財務報告
+    url: https://www.topcocorp.com/upload/media/finance/%E8%B2%A1%E5%8B%99%E5%A0%B1%E8%A1%A8/%E7%B9%81%E4%B8%AD/2025/%E5%B4%87%E8%B6%8A%E9%9B%BB114Q4%E5%90%88%E4%BD%B5%E8%B2%A1%E5%A0%B1.pdf#page=59
+  tw.3388#e_hk_customer:
+    locator: 附註十三（一）第 6 項，母公司對香港崇越營業收入
+    published_date: '2026-03-03'
+    publisher: 崇越電通股份有限公司
+    quote_check: found
+    title: 114 年度合併財務報告
+    url: https://www.topcocorp.com/upload/media/finance/%E8%B2%A1%E5%8B%99%E5%A0%B1%E8%A1%A8/%E7%B9%81%E4%B8%AD/2025/%E5%B4%87%E8%B6%8A%E9%9B%BB114Q4%E5%90%88%E4%BD%B5%E8%B2%A1%E5%A0%B1.pdf#page=59
+  tw.3388#e_hk_purchaser:
+    locator: 附註十三（一）第 4 項，香港崇越進貨列
+    published_date: '2026-03-03'
+    publisher: 崇越電通股份有限公司
+    quote_check: found
+    title: 114 年度合併財務報告
+    url: https://www.topcocorp.com/upload/media/finance/%E8%B2%A1%E5%8B%99%E5%A0%B1%E8%A1%A8/%E7%B9%81%E4%B8%AD/2025/%E5%B4%87%E8%B6%8A%E9%9B%BB114Q4%E5%90%88%E4%BD%B5%E8%B2%A1%E5%A0%B1.pdf#page=59
+  tw.3388#e_intercompany:
+    locator: 附註十三（一）第 4 項表下注記
+    published_date: '2026-03-03'
+    publisher: 崇越電通股份有限公司
+    quote_check: found
+    title: 114 年度合併財務報告
+    url: https://www.topcocorp.com/upload/media/finance/%E8%B2%A1%E5%8B%99%E5%A0%B1%E8%A1%A8/%E7%B9%81%E4%B8%AD/2025/%E5%B4%87%E8%B6%8A%E9%9B%BB114Q4%E5%90%88%E4%BD%B5%E8%B2%A1%E5%A0%B1.pdf#page=59
+  tw.3388#e_kaneka:
+    locator: 產品來源及代理商
+    published_date: '2025-04-29'
+    publisher: 崇越電通股份有限公司
+    quote_check: found
+    title: GEMLAC 系列產品資訊
+    url: https://www.topcocorp.com/zh-tw/news/detail/LINE_13
+  tw.3388#e_konishi:
+    locator: 目前之商品
+    published_date: null
+    publisher: 崇越電通股份有限公司
+    quote_check: found
+    title: 114 年度年報
+    url: https://www.topcocorp.com/upload/media/finance/INFOR/Meeting/2025AnnualReport.pdf#page=62
+  tw.3388#e_led_catalog:
+    locator: 相關產品
+    published_date: null
+    publisher: 崇越電通股份有限公司
+    quote_check: found
+    title: LED 產品介紹
+    url: https://www.topcocorp.com/zh-tw/product/series/sales4_LED
+  tw.3388#e_low_dk:
+    locator: PDF 第 10 頁，2026 年 H1 營運說明，新導入產品
+    published_date: '2026-08-17'
+    publisher: 崇越電通股份有限公司
+    quote_check: found
+    title: 2026 年 8 月 17 日法人說明會簡報
+    url: https://www.topcocorp.com/upload/media/finance/%E6%B3%95%E8%AA%AA%E6%9C%83%E8%B3%87%E6%96%99/2026/2026%20Q3%E6%B3%95%E8%AA%AA%E6%9C%83%E7%B0%A1%E5%A0%B1_Final.pdf#page=10
+  tw.3388#e_medical:
+    locator: 主要產品之重要用途，信越矽利光材料
+    published_date: null
+    publisher: 崇越電通股份有限公司
+    quote_check: found
+    title: 114 年度年報
+    url: https://www.topcocorp.com/upload/media/finance/INFOR/Meeting/2025AnnualReport.pdf#page=69
+  tw.3388#e_miho:
+    locator: PDF 第 13 頁，透過其他綜合損益按公允價值衡量之金融資產
+    published_date: '2026-08-13'
+    publisher: 崇越電通股份有限公司，FinancialReports.eu 收錄
+    quote_check: found
+    title: 115 年第二季合併財務報告
+    url: https://cdn.financialreports.eu/financialreports/media/filings/73218/2026/RNS/73218_rns_2026-08-13_069277e0-11c1-4fe2-a8fd-d8c2b12e34b3.pdf#page=13
+  tw.3388#e_miniled:
+    locator: 產業概況，電子及 3C 產品相關
+    published_date: null
+    publisher: 崇越電通股份有限公司
+    quote_check: found
+    title: 114 年度年報
+    url: https://www.topcocorp.com/upload/media/finance/INFOR/Meeting/2025AnnualReport.pdf#page=63
+  tw.3388#e_mix:
+    locator: 第 6 頁，1–9 月六大產業占比，2026 年前三季圖例，數字依橫軸順序
+    published_date: '2026-11-24'
+    publisher: 崇越電通股份有限公司
+    quote_check: found
+    title: 2026 Q4 法人說明會
+    url: https://mopsov.twse.com.tw/nas/STR/338820261120M001.pdf#page=6
+  tw.3388#e_mix_labels:
+    locator: 第 6 頁，營收占比圖的橫軸類別
+    published_date: '2026-11-24'
+    publisher: 崇越電通股份有限公司
+    quote_check: found
+    title: 2026 Q4 法人說明會
+    url: https://mopsov.twse.com.tw/nas/STR/338820261120M001.pdf#page=6
+  tw.3388#e_model:
+    locator: 營運概況，目前之商品，代理信越相關產品
+    published_date: null
+    publisher: 崇越電通股份有限公司
+    quote_check: found
+    title: 114 年度年報
+    url: https://www.topcocorp.com/upload/media/finance/INFOR/Meeting/2025AnnualReport.pdf#page=62
+  tw.3388#e_obc:
+    locator: PDF 第 11 頁，第三季產品項目
+    published_date: '2026-08-17'
+    publisher: 崇越電通股份有限公司
+    quote_check: found
+    title: 2026 年 8 月 17 日法人說明會簡報
+    url: https://www.topcocorp.com/upload/media/finance/%E6%B3%95%E8%AA%AA%E6%9C%83%E8%B3%87%E6%96%99/2026/2026%20Q3%E6%B3%95%E8%AA%AA%E6%9C%83%E7%B0%A1%E5%A0%B1_Final.pdf#page=11
+  tw.3388#e_office_price:
+    locator: 重大訊息第 5 項，交易總金額
+    published_date: '2026-01-20'
+    publisher: 崇越電通股份有限公司，MoneyDJ 刊載重大訊息全文
+    quote_check: found
+    title: 崇越電 董事會決議通過取得土地及建物
+    url: https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=cb9ef3da-8f51-4878-88e9-7a48c61178f9
+  tw.3388#e_office_report:
+    locator: 重大之期後事項，購置新辦公室
+    published_date: '2026-03-03'
+    publisher: 崇越電通股份有限公司
+    quote_check: found
+    title: 114 年度合併財務報告
+    url: https://www.topcocorp.com/upload/media/finance/%E8%B2%A1%E5%8B%99%E5%A0%B1%E8%A1%A8/%E7%B9%81%E4%B8%AD/2025/%E5%B4%87%E8%B6%8A%E9%9B%BB114Q4%E5%90%88%E4%BD%B5%E8%B2%A1%E5%A0%B1.pdf#page=57
+  tw.3388#e_office_seller:
+    locator: 重大訊息第 6 項，交易相對人
+    published_date: '2026-01-20'
+    publisher: 崇越電通股份有限公司，MoneyDJ 刊載重大訊息全文
+    quote_check: found
+    title: 崇越電 董事會決議通過取得土地及建物
+    url: https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=cb9ef3da-8f51-4878-88e9-7a48c61178f9
+  tw.3388#e_services:
+    locator: PDF 第 3 頁，商業模式，技術服務
+    published_date: '2026-11-24'
+    publisher: 崇越電通股份有限公司
+    quote_check: found
+    title: 2026 Q4 法人說明會
+    url: https://mopsov.twse.com.tw/nas/STR/338820261120M001.pdf#page=3
+  tw.3388#e_sh_customer:
+    locator: 附註十三（一）第 4 項，母公司對上海崇越銷貨
+    published_date: '2026-03-03'
+    publisher: 崇越電通股份有限公司
+    quote_check: found
+    title: 114 年度合併財務報告
+    url: https://www.topcocorp.com/upload/media/finance/%E8%B2%A1%E5%8B%99%E5%A0%B1%E8%A1%A8/%E7%B9%81%E4%B8%AD/2025/%E5%B4%87%E8%B6%8A%E9%9B%BB114Q4%E5%90%88%E4%BD%B5%E8%B2%A1%E5%A0%B1.pdf#page=59
+  tw.3388#e_sh_purchase:
+    locator: 最近二年度主要供應商資料，114 年進貨淨額
+    published_date: null
+    publisher: 崇越電通股份有限公司
+    quote_check: found
+    title: 114 年度年報
+    url: https://www.topcocorp.com/upload/media/finance/INFOR/Meeting/2025AnnualReport.pdf#page=70
+  tw.3388#e_sh_purchaser:
+    locator: 附註十三（一）第 4 項，上海崇越進貨列
+    published_date: '2026-03-03'
+    publisher: 崇越電通股份有限公司
+    quote_check: found
+    title: 114 年度合併財務報告
+    url: https://www.topcocorp.com/upload/media/finance/%E8%B2%A1%E5%8B%99%E5%A0%B1%E8%A1%A8/%E7%B9%81%E4%B8%AD/2025/%E5%B4%87%E8%B6%8A%E9%9B%BB114Q4%E5%90%88%E4%BD%B5%E8%B2%A1%E5%A0%B1.pdf#page=59
+  tw.3388#e_shinetsu_code:
+    locator: 證券代碼問答
+    published_date: null
+    publisher: Shin-Etsu Chemical Co., Ltd.
+    quote_check: found
+    title: FAQ | Investors | Shin-Etsu Chemical Co., Ltd.
+    url: https://www.shinetsu.co.jp/en/ir/ir-faq/
+  tw.3388#e_shinetsu_names:
+    locator: 附註七，關係人名稱及關係
+    published_date: '2026-03-03'
+    publisher: 崇越電通股份有限公司
+    quote_check: found
+    title: 114 年度合併財務報告
+    url: https://www.topcocorp.com/upload/media/finance/%E8%B2%A1%E5%8B%99%E5%A0%B1%E8%A1%A8/%E7%B9%81%E4%B8%AD/2025/%E5%B4%87%E8%B6%8A%E9%9B%BB114Q4%E5%90%88%E4%BD%B5%E8%B2%A1%E5%A0%B1.pdf#page=55
+  tw.3388#e_sika:
+    locator: 目前之商品
+    published_date: null
+    publisher: 崇越電通股份有限公司
+    quote_check: found
+    title: 114 年度年報
+    url: https://www.topcocorp.com/upload/media/finance/INFOR/Meeting/2025AnnualReport.pdf#page=62
+  tw.3388#e_silicone:
+    locator: 與供應商合作開發
+    published_date: null
+    publisher: 崇越電通股份有限公司
+    quote_check: found
+    title: 合作夥伴關係
+    url: https://www.topcocorp.com/zh-tw/csr/index/CSR_3
+  tw.3388#e_sourcing:
+    locator: 主要原料供應狀況
+    published_date: null
+    publisher: 崇越電通股份有限公司
+    quote_check: found
+    title: 114 年度年報
+    url: https://www.topcocorp.com/upload/media/finance/INFOR/Meeting/2025AnnualReport.pdf#page=70
+  tw.3388#e_sub_chonghao:
+    locator: 附註四（三），直接子公司，崇皓列
+    published_date: '2026-03-03'
+    publisher: 崇越電通股份有限公司
+    quote_check: found
+    title: 114 年度合併財務報告
+    url: https://www.topcocorp.com/upload/media/finance/%E8%B2%A1%E5%8B%99%E5%A0%B1%E8%A1%A8/%E7%B9%81%E4%B8%AD/2025/%E5%B4%87%E8%B6%8A%E9%9B%BB114Q4%E5%90%88%E4%BD%B5%E8%B2%A1%E5%A0%B1.pdf#page=14
+  tw.3388#e_sub_engineering:
+    locator: 附註四（三），直接子公司，崇越工程列
+    published_date: '2026-03-03'
+    publisher: 崇越電通股份有限公司
+    quote_check: found
+    title: 114 年度合併財務報告
+    url: https://www.topcocorp.com/upload/media/finance/%E8%B2%A1%E5%8B%99%E5%A0%B1%E8%A1%A8/%E7%B9%81%E4%B8%AD/2025/%E5%B4%87%E8%B6%8A%E9%9B%BB114Q4%E5%90%88%E4%BD%B5%E8%B2%A1%E5%A0%B1.pdf#page=14
+  tw.3388#e_sub_gz:
+    locator: 附註四（三），Topco Holding 的投資，廣州崇越列
+    published_date: '2026-03-03'
+    publisher: 崇越電通股份有限公司
+    quote_check: found
+    title: 114 年度合併財務報告
+    url: https://www.topcocorp.com/upload/media/finance/%E8%B2%A1%E5%8B%99%E5%A0%B1%E8%A1%A8/%E7%B9%81%E4%B8%AD/2025/%E5%B4%87%E8%B6%8A%E9%9B%BB114Q4%E5%90%88%E4%BD%B5%E8%B2%A1%E5%A0%B1.pdf#page=14
+  tw.3388#e_sub_hk:
+    locator: 附註四（三），Topco Holding 的投資，香港崇越列
+    published_date: '2026-03-03'
+    publisher: 崇越電通股份有限公司
+    quote_check: found
+    title: 114 年度合併財務報告
+    url: https://www.topcocorp.com/upload/media/finance/%E8%B2%A1%E5%8B%99%E5%A0%B1%E8%A1%A8/%E7%B9%81%E4%B8%AD/2025/%E5%B4%87%E8%B6%8A%E9%9B%BB114Q4%E5%90%88%E4%BD%B5%E8%B2%A1%E5%A0%B1.pdf#page=14
+  tw.3388#e_sub_holding:
+    locator: 附註四（三），列入合併財務報告之子公司
+    published_date: '2026-03-03'
+    publisher: 崇越電通股份有限公司
+    quote_check: found
+    title: 114 年度合併財務報告
+    url: https://www.topcocorp.com/upload/media/finance/%E8%B2%A1%E5%8B%99%E5%A0%B1%E8%A1%A8/%E7%B9%81%E4%B8%AD/2025/%E5%B4%87%E8%B6%8A%E9%9B%BB114Q4%E5%90%88%E4%BD%B5%E8%B2%A1%E5%A0%B1.pdf#page=14
+  tw.3388#e_sub_indonesia:
+    locator: 附註四（三），香港崇越的投資，印尼子公司列
+    published_date: '2026-03-03'
+    publisher: 崇越電通股份有限公司
+    quote_check: found
+    title: 114 年度合併財務報告
+    url: https://www.topcocorp.com/upload/media/finance/%E8%B2%A1%E5%8B%99%E5%A0%B1%E8%A1%A8/%E7%B9%81%E4%B8%AD/2025/%E5%B4%87%E8%B6%8A%E9%9B%BB114Q4%E5%90%88%E4%BD%B5%E8%B2%A1%E5%A0%B1.pdf#page=14
+  tw.3388#e_sub_sh:
+    locator: 附註四（三），Topco Holding 的投資，上海崇越列
+    published_date: '2026-03-03'
+    publisher: 崇越電通股份有限公司
+    quote_check: found
+    title: 114 年度合併財務報告
+    url: https://www.topcocorp.com/upload/media/finance/%E8%B2%A1%E5%8B%99%E5%A0%B1%E8%A1%A8/%E7%B9%81%E4%B8%AD/2025/%E5%B4%87%E8%B6%8A%E9%9B%BB114Q4%E5%90%88%E4%BD%B5%E8%B2%A1%E5%A0%B1.pdf#page=14
+  tw.3388#e_sub_thailand:
+    locator: 附註四（三），香港崇越的投資，泰國子公司列
+    published_date: '2026-03-03'
+    publisher: 崇越電通股份有限公司
+    quote_check: found
+    title: 114 年度合併財務報告
+    url: https://www.topcocorp.com/upload/media/finance/%E8%B2%A1%E5%8B%99%E5%A0%B1%E8%A1%A8/%E7%B9%81%E4%B8%AD/2025/%E5%B4%87%E8%B6%8A%E9%9B%BB114Q4%E5%90%88%E4%BD%B5%E8%B2%A1%E5%A0%B1.pdf#page=14
+  tw.3388#e_sub_usa:
+    locator: 附註四（三），直接子公司，Topco USA 列
+    published_date: '2026-03-03'
+    publisher: 崇越電通股份有限公司
+    quote_check: found
+    title: 114 年度合併財務報告
+    url: https://www.topcocorp.com/upload/media/finance/%E8%B2%A1%E5%8B%99%E5%A0%B1%E8%A1%A8/%E7%B9%81%E4%B8%AD/2025/%E5%B4%87%E8%B6%8A%E9%9B%BB114Q4%E5%90%88%E4%BD%B5%E8%B2%A1%E5%A0%B1.pdf#page=14
+  tw.3388#e_sub_vietnam:
+    locator: 附註四（三），香港崇越的投資，越南子公司列
+    published_date: '2026-03-03'
+    publisher: 崇越電通股份有限公司
+    quote_check: found
+    title: 114 年度合併財務報告
+    url: https://www.topcocorp.com/upload/media/finance/%E8%B2%A1%E5%8B%99%E5%A0%B1%E8%A1%A8/%E7%B9%81%E4%B8%AD/2025/%E5%B4%87%E8%B6%8A%E9%9B%BB114Q4%E5%90%88%E4%BD%B5%E8%B2%A1%E5%A0%B1.pdf#page=14
+  tw.3388#e_thermal_supply:
+    locator: 首段，董事長潘振成說明供貨應用
+    published_date: '2026-11-26'
+    publisher: 工商時報，時報新聞刊載
+    quote_check: found
+    title: 《電零組》崇越電 AI材料營收占比衝
+    url: https://www.nstock.tw/news/article_c?id=20261126-028102810000
+  tw.3388#e_top_glory_close:
+    locator: PDF 第 43 頁，轉投資事業相關資訊
+    published_date: '2026-08-13'
+    publisher: 崇越電通股份有限公司，FinancialReports.eu 收錄
+    quote_check: found
+    title: 115 年第二季合併財務報告
+    url: https://cdn.financialreports.eu/financialreports/media/filings/73218/2026/RNS/73218_rns_2026-08-13_069277e0-11c1-4fe2-a8fd-d8c2b12e34b3.pdf#page=43
+  tw.3388#e_top_glory_owner:
+    locator: 附註四（三），崇皓的投資
+    published_date: '2026-03-03'
+    publisher: 崇越電通股份有限公司
+    quote_check: found
+    title: 114 年度合併財務報告
+    url: https://www.topcocorp.com/upload/media/finance/%E8%B2%A1%E5%8B%99%E5%A0%B1%E8%A1%A8/%E7%B9%81%E4%B8%AD/2025/%E5%B4%87%E8%B6%8A%E9%9B%BB114Q4%E5%90%88%E4%BD%B5%E8%B2%A1%E5%A0%B1.pdf#page=14
+  tw.3388#e_tw_purchase:
+    locator: 最近二年度主要供應商資料，114 年進貨淨額
+    published_date: null
+    publisher: 崇越電通股份有限公司
+    quote_check: found
+    title: 114 年度年報
+    url: https://www.topcocorp.com/upload/media/finance/INFOR/Meeting/2025AnnualReport.pdf#page=70
+  tw.3388#e_tw_technical:
+    locator: 創新與服務，台灣信越合作段落
+    published_date: null
+    publisher: 崇越電通股份有限公司
+    quote_check: found
+    title: 合作夥伴關係
+    url: https://www.topcocorp.com/zh-tw/csr/index/CSR_3
+  tw.3388#e_usa_capital:
+    locator: 合併基礎，列入合併財務報告之子公司，註 4
+    published_date: '2025-03-05'
+    publisher: 崇越電通股份有限公司
+    quote_check: found
+    title: 113 年度合併財務報告
+    url: https://www.topcocorp.com/upload/media/finance/%E8%B2%A1%E5%8B%99%E5%A0%B1%E8%A1%A8/%E7%B9%81%E4%B8%AD/2024/273181_113Q4_%E5%90%88%E4%BD%B5_%E5%AE%8C%E7%A8%BF%E8%B2%A1%E5%A0%B1_IMSv1-%E9%9B%BB%E5%AD%90%E6%9B%B8_IMSv1.pdf
+  tw.3388#e_warehouse_counterparty:
+    locator: 重大訊息第 5 至 6 項，金額及相對人
+    published_date: '2026-11-09'
+    publisher: 崇越電通股份有限公司，公開資訊觀測站
+    quote_check: found
+    title: 公告本公司向關係人取得使用權資產
+    url: https://mopsov.twse.com.tw/mops/web/ajax_t05st01?TYPEK=otc&co_id=3388&firstin=1&inpuType=co_id&off=1&queryName=co_id&seq_no=2&spoke_date=20261109&spoke_time=144111&step=2
+  tw.3388#e_warehouse_lease:
+    locator: 重大訊息第 5 項，使用權資產金額，租期見第 10 項
+    published_date: '2026-11-09'
+    publisher: 崇越電通股份有限公司，公開資訊觀測站
+    quote_check: found
+    title: 公告本公司向關係人取得使用權資產
+    url: https://mopsov.twse.com.tw/mops/web/ajax_t05st01?TYPEK=otc&co_id=3388&firstin=1&inpuType=co_id&off=1&queryName=co_id&seq_no=2&spoke_date=20261109&spoke_time=144111&step=2

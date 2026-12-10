@@ -18,24 +18,24 @@ industry:
   l3_name: 工程與統包
   l3_name_en: Engineering & EPC
 primary_chain_position: not_applicable
-summary_short: 以系統整合、機電與儲能工程為主，並製造銷售光纜。
-summary_long: 聯光通以系統整合工程及光纜銷售為主要業務，2025年營收中系統整合占91.13%、光纜銷售占8.09%，其他占0.78%。光纜產品涵蓋屋內及屋外型光纜；通訊工程包括捷運、交控與鐵路系統整合，另提供機電系統建置服務。智慧電網業務涵蓋儲能規劃、設備整合、監控與維運。2026年6月底，全資子公司包括從事綜合營造的台鋼工程、從事一般投資的聯光通投資，以及仍在清算中的品耀光電。
+summary_short: 主要承攬公共工程、廠房機電與系統整合，並銷售光纜及建置儲能系統。
+summary_long: 聯光通2025年營收以系統整合為主，占91.13%，光纜銷售占8.09%。2026年前三季合併工程收入約新台幣10.98億元，工程業務涵蓋公路交控、軌道通訊與廠房機電建置。全資子公司台鋼工程從事土木工程規劃、設計、採購及施工。聯光通製造屋內外光纜，包括600芯卷束式光纜，中華電信為光纜採購客戶。智慧電網業務提供儲能規劃、系統整合與維運，並於2026年7月完成收購台鋼能源全部股權。
 segments:
 - evidence_ids:
-  - e2
-  id: seg_system
+  - e02
+  id: system_integration
   name: 系統整合
   period: '2025'
   revenue_share_pct: 91.13
 - evidence_ids:
-  - e2
-  id: seg_cable
+  - e02
+  id: fiber_cable
   name: 光纜銷售
   period: '2025'
   revenue_share_pct: 8.09
 - evidence_ids:
-  - e2
-  id: seg_other
+  - e02
+  id: other
   name: 其他
   period: '2025'
   revenue_share_pct: 0.78
@@ -45,13 +45,51 @@ themes:
   stage: engineering
   theme: theme.power_grid
   tier: downstream
+- also: []
+  stage: it
+  theme: theme.data_center
+  tier: midstream
+- also: []
+  stage: devices
+  theme: theme.silicon_photonics
+  tier: midstream
 relations:
-  customers:
-  - as_of: 2026-10
+  competitors:
+  - as_of: '2001-12-04'
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 各式光纜年度採購
+    detail: 十二芯充膠單模光纜同案競標
     details:
+    - 十二芯充膠單模光纜同案競標
+    edge: e32c741051477
+    evidence_level: other
+    id: tw.1605
+    name: 華新
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2001-12-04'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 十二芯充膠單模光纜同案競標
+    details:
+    - 十二芯充膠單模光纜同案競標
+    edge: ed00b05e9e370
+    evidence_level: other
+    id: tw.1609
+    name: 大亞
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  customers:
+  - as_of: 2026-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 年度光纜採購
+    details:
+    - 年度光纜採購
     - 各式光纜年度採購
     edge: e28ba2f15cef7
     evidence_level: primary
@@ -60,14 +98,141 @@ relations:
     ranking_basis: unranked
     share_basis: null
     share_pct: null
-    weight: 1
-  subsidiaries:
-  - as_of: '2026-06-30'
+    weight: 2
+  - as_of: 2026-07
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 全資子公司，清算中
+    detail: 鋼鐵廠表後儲能建置
     details:
-    - 全資子公司，清算中
+    - 鋼鐵廠表後儲能建置
+    edge: e76afd280ee1f
+    evidence_level: primary
+    id: org.ching-shin-shin-steel
+    name: 慶欣欣鋼鐵股份有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2026-07
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 電力通訊系統及澎湖尖山表前儲能
+    details:
+    - 電力通訊系統及澎湖尖山表前儲能
+    edge: ea4888d029641
+    evidence_level: primary
+    id: org.taipower
+    name: 台灣電力公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2025-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 年度光纜採購與南區WTR光纜合約
+    details:
+    - 年度光纜採購與南區WTR光纜合約
+    edge: ea08a2ed1e2a2
+    evidence_level: primary
+    id: tw.2412
+    name: 中華電
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2026-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 年度光纜採購
+    details:
+    - 年度光纜採購
+    edge: e4f8116adc1bf
+    evidence_level: primary
+    id: tw.3045
+    name: 台灣大
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2026-09
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 工業設備安裝與配管工程
+    details:
+    - 工業設備安裝與配管工程
+    edge: e2cbab9f76f2c
+    evidence_level: primary
+    id: tw.5009
+    name: 榮剛
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2025-10
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 新市廠廠房新建工程
+    details:
+    - 新市廠廠房新建工程
+    edge: ebe3bd3c7cd5d
+    evidence_level: primary
+    id: tw.6248
+    name: 沛波
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  partners:
+  - as_of: 2024-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 600芯光纜專案技術授權
+    details:
+    - 600芯光纜專案技術授權
+    edge: e74fe54e180be
+    evidence_level: primary
+    id: jp.5803
+    name: 日本藤倉株式會社(Fujikura)
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2025-12-10'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 表後儲能策略合作與國產電芯應用
+    details:
+    - 表後儲能策略合作與國產電芯應用
+    edge: e1ca01fc19249
+    evidence_level: primary
+    id: org.chang-gung-international-energy
+    name: 長庚國際能源股份有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-11-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 光纖陣列單元合作研發
+    details:
+    - 光纖陣列單元合作研發
+    edge: e977ffb6ec95c
+    evidence_level: primary
+    id: org.itri
+    name: 工業技術研究院
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  subsidiaries:
+  - as_of: 2026-09
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 合併聯瑞取得的清算中子公司
+    details:
+    - 合併聯瑞取得的清算中子公司
     edge: ee2396d0c8630
     evidence_level: primary
     id: org.pin-yao-optoelectronics
@@ -76,21 +241,49 @@ relations:
     share_basis: null
     share_pct: null
     weight: 1
-  - as_of: '2026-06-30'
+  - as_of: 2025-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 原全資子公司，與台鋼工程簡易合併
+    details:
+    - 原全資子公司，與台鋼工程簡易合併
+    edge: e32a0d8fa612f
+    evidence_level: primary
+    id: org.tsg-electromechanical
+    name: 台鋼機電股份有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2026-09
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 全資再生能源子公司
+    details:
+    - 全資再生能源子公司
+    edge: e2d6a0efdfa22
+    evidence_level: primary
+    id: org.tsg-energy
+    name: 台鋼能源股份有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2026-09
     confidence: ai_cross_checked
     counterparty_shares: []
     detail: 全資綜合營造子公司
     details:
     - 全資綜合營造子公司
-    edge: ecc0bb333a185
+    edge: e436a92ef1f5c
     evidence_level: primary
-    id: org.taiwan-steel-engineering
+    id: org.tsg-engineering
     name: 台鋼工程股份有限公司
     ranking_basis: unranked
     share_basis: null
     share_pct: null
     weight: 1
-  - as_of: '2026-06-30'
+  - as_of: 2026-09
     confidence: ai_cross_checked
     counterparty_shares: []
     detail: 全資投資子公司
@@ -104,74 +297,446 @@ relations:
     share_basis: null
     share_pct: null
     weight: 1
+  suppliers:
+  - as_of: 2025-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 光纖原料
+    details:
+    - 光纖原料
+    edge: e572e499c2a2a
+    evidence_level: primary
+    id: org.totsu-soken
+    name: TOTSU-SOKEN
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  transactions:
+  - amount: 新臺幣15,930,401元
+    as_of: '2026-11-09'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 取得台南安南區廠房使用權資產
+    details:
+    - 取得台南安南區廠房使用權資產
+    edge: e3280d268d01c
+    event_date: '2026-11-09'
+    events:
+    - amount: 新臺幣15,930,401元
+      detail: 取得台南安南區廠房使用權資產
+      event_date: '2026-11-09'
+    evidence_level: primary
+    id: org.jin-zhi-yang-technology
+    name: 金智洋科技股份有限公司
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: null
+    as_of: '2024-12-01'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 吸收合併聯瑞科技
+    details:
+    - 吸收合併聯瑞科技
+    edge: e9b0845d5824b
+    event_date: '2024-09-23'
+    events:
+    - amount: null
+      detail: 吸收合併聯瑞科技
+      event_date: '2024-09-23'
+    evidence_level: primary
+    id: org.lian-rui-technology
+    name: 聯瑞科技股份有限公司
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: 新台幣3,000萬元
+    as_of: 2024-05
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 出資設立台鋼機電
+    details:
+    - 出資設立台鋼機電
+    edge: e4dcde7260b4d
+    event_date: '2024-04-08'
+    events:
+    - amount: 新台幣3,000萬元
+      detail: 出資設立台鋼機電
+      event_date: '2024-04-08'
+    evidence_level: primary
+    id: org.tsg-electromechanical
+    name: 台鋼機電股份有限公司
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: 新台幣11,585,570元（調整案承租方未稅使用權資產）
+    as_of: 2024-06
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 內湖辦公室出租與租賃區域調整
+    details:
+    - 內湖辦公室出租與租賃區域調整
+    edge: e9bf920dfad5c
+    event_date: '2024-05-24'
+    events:
+    - amount: 新台幣11,585,570元（調整案承租方未稅使用權資產）
+      detail: 內湖辦公室出租與租賃區域調整
+      event_date: '2024-05-24'
+    evidence_level: primary
+    id: tw.2332
+    name: 友訊
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: 新台幣99,400千元
+    as_of: 2025-11
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 認購鴻翊國際私募普通股
+    details:
+    - 認購鴻翊國際私募普通股
+    - 追加認購台鋼建設私募普通股
+    edge: e7e669ca2cb82
+    event_date: '2025-11-10'
+    events:
+    - amount: 新台幣175,000,000元
+      detail: 追加認購台鋼建設私募普通股
+      event_date: '2025-11-10'
+    - amount: 新台幣99,400千元
+      detail: 認購鴻翊國際私募普通股
+      event_date: null
+    evidence_level: primary
+    id: tw.3521
+    name: 台鋼建設
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: 新台幣23,480千元
+    as_of: '2026-07-16'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 收購台鋼工程100%股權
+    details:
+    - 收購台鋼工程100%股權
+    - 收購台鋼能源100%股權
+    edge: e9c2bfc1ab84c
+    event_date: '2024-05-06'
+    events:
+    - amount: 新台幣62,500千元
+      detail: 收購台鋼能源100%股權
+      event_date: '2026-07-06'
+    - amount: 新台幣23,480千元
+      detail: 收購台鋼工程100%股權
+      event_date: '2024-05-06'
+    evidence_level: primary
+    id: tw.5011
+    name: 久陽
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+unresolved_mentions:
+- 2025年報主要銷貨客戶表的A客戶、B客戶
+- 2025年報主要供應商表的A廠商、B廠商
+- 官網電信實績所列中嘉有線的實際採購法人
+- 2025年報原料供應表所列SUMITOMO、元利與渤銳的交易法人全名
 website: www.ufoc.com.tw
 tax_id: '21223267'
 incorporated: '1986-04-02'
 listed: '2001-05-14'
-as_of: '2026-10-20'
+as_of: '2026-12-03'
 confidence: ai_cross_checked
 has_research: true
 evidence:
-  tw.4903#e10:
-    locator: 第11頁，子公司附註一
-    published_date: '2026-08-28'
-    publisher: 聯合光纖通信股份有限公司
-    quote_check: found
-    title: 2026年第二季合併財務報告
-    url: https://www.ufoc.com.tw/file/download/1274/2026第二季(中文版).pdf
-  tw.4903#e2:
-    locator: PDF第82頁／印刷第78頁，營業比重；欄位依序為113及114年度金額與占比
+  tw.4903#e02:
+    locator: PDF第82頁，營業比重表
     published_date: '2026-04-10'
     publisher: 聯合光纖通信股份有限公司
-    quote_check: found
-    title: 2025年年報
-    url: https://www.ufoc.com.tw/file/download/1267/2025中文版年報.pdf
-  tw.4903#e3:
-    locator: PDF第82頁／印刷第78頁，公司目前之商品（服務）項目
-    published_date: '2026-04-10'
+    quote_check: not_found
+    title: 114年度年報
+    url: https://www.ufoc.com.tw/file/download/1267/2025%E4%B8%AD%E6%96%87%E7%89%88%E5%B9%B4%E5%A0%B1.pdf#page=82
+  tw.4903#e03:
+    locator: 第28頁，客戶合約之收入，115年前三季欄
+    published_date: '2026-11-10'
     publisher: 聯合光纖通信股份有限公司
     quote_check: found
-    title: 2025年年報
-    url: https://www.ufoc.com.tw/file/download/1267/2025中文版年報.pdf
-  tw.4903#e4:
+    title: 115年第三季合併財務報告暨會計師核閱報告
+    url: https://doc.twse.com.tw/pdf/202603_4903_AI1_20261203_064930.pdf#page=28
+  tw.4903#e04:
+    locator: 公共工程與廠建工程段
+    published_date: '2026-11-30'
+    publisher: 經濟日報
+    quote_check: found
+    title: 聯光通法說會／三大主軸齊頭並進 邁向 AI 事業版圖
+    url: https://money.udn.com/money/story/5612/9911333?from=edn_previous_story
+  tw.4903#e05:
+    locator: PDF第100頁，台鋼工程基本資料及主要營業項目
+    published_date: '2026-04-10'
+    publisher: 聯合光纖通信股份有限公司
+    quote_check: not_found
+    title: 114年度年報
+    url: https://www.ufoc.com.tw/file/download/1267/2025%E4%B8%AD%E6%96%87%E7%89%88%E5%B9%B4%E5%A0%B1.pdf#page=100
+  tw.4903#e06:
     locator: 第10頁，光纖事業服務處
     published_date: '2025-12-10'
     publisher: 聯合光纖通信股份有限公司
     quote_check: found
     title: 2025年12月10日法人說明會簡報
-    url: https://www.ufoc.com.tw/uploads/editor/files/中文版_4903聯光通-20251210法說會簡報.pdf
-  tw.4903#e5:
-    locator: 主要營業範圍／工程與服務
-    published_date: null
-    publisher: 聯合光纖通信股份有限公司
-    quote_check: found
-    title: 公司簡介
-    url: https://www.ufoc.com.tw/company
-  tw.4903#e6:
+    url: https://www.ufoc.com.tw/uploads/editor/files/%E4%B8%AD%E6%96%87%E7%89%88_4903%E8%81%AF%E5%85%89%E9%80%9A-20251210%E6%B3%95%E8%AA%AA%E6%9C%83%E7%B0%A1%E5%A0%B1.pdf#page=10
+  tw.4903#e07:
     locator: 智慧能源與儲能解決方案
     published_date: null
     publisher: 聯合光纖通信股份有限公司
     quote_check: found
     title: 智慧電網事業
     url: https://www.ufoc.com.tw/page-5
-  tw.4903#e7:
-    locator: 第10頁，列入合併財務報告之子公司；持股欄依序為115.6.30、114.12.31、114.6.30
-    published_date: '2026-08-28'
+  tw.4903#e08:
+    locator: 合作夥伴與實績，中華電信項下
+    published_date: null
     publisher: 聯合光纖通信股份有限公司
     quote_check: found
-    title: 2026年第二季合併財務報告
-    url: https://www.ufoc.com.tw/file/download/1274/2026第二季(中文版).pdf
-  tw.4903#e8:
-    locator: 第10頁，列入合併財務報告之子公司
-    published_date: '2026-08-28'
+    title: 電信業者
+    url: https://www.ufoc.com.tw/products/category/80
+  tw.4903#e09:
+    locator: PDF第94頁，重要契約，中華電信採購契約列
+    published_date: '2026-04-10'
+    publisher: 聯合光纖通信股份有限公司
+    quote_check: not_found
+    title: 114年度年報
+    url: https://www.ufoc.com.tw/file/download/1267/2025%E4%B8%AD%E6%96%87%E7%89%88%E5%B9%B4%E5%A0%B1.pdf#page=94
+  tw.4903#e10:
+    locator: 第12頁，智慧電網業務
+    published_date: '2024-12-06'
     publisher: 聯合光纖通信股份有限公司
     quote_check: found
-    title: 2026年第二季合併財務報告
-    url: https://www.ufoc.com.tw/file/download/1274/2026第二季(中文版).pdf
-  tw.4903#e9:
-    locator: 第10頁，列入合併財務報告之子公司
-    published_date: '2026-08-28'
+    title: 2024年12月6日法人說明會簡報
+    url: https://www.ufoc.com.tw/uploads/editor/files/P5-06-4903_UFOC_CHT_20241206.pdf#page=12
+  tw.4903#e11:
+    locator: 既有表前與表後儲能實績
+    published_date: '2026-07-06'
+    publisher: 經濟日報
+    quote_check: found
+    title: 聯光通收購台鋼能源100％股權 擴大進攻智慧電網
+    url: https://money.udn.com/money/story/11162/9610647
+  tw.4903#e12:
+    locator: 合作夥伴與實績，台灣大哥大項下
+    published_date: null
     publisher: 聯合光纖通信股份有限公司
     quote_check: found
-    title: 2026年第二季合併財務報告
-    url: https://www.ufoc.com.tw/file/download/1274/2026第二季(中文版).pdf
+    title: 電信業者
+    url: https://www.ufoc.com.tw/products/category/80
+  tw.4903#e13:
+    locator: 合作夥伴與實績，遠傳電信項下
+    published_date: null
+    publisher: 聯合光纖通信股份有限公司
+    quote_check: found
+    title: 電信業者
+    url: https://www.ufoc.com.tw/products/category/80
+  tw.4903#e16:
+    locator: PDF第94頁，重要契約，榮剛工程合約列
+    published_date: '2026-04-10'
+    publisher: 聯合光纖通信股份有限公司
+    quote_check: not_found
+    title: 114年度年報
+    url: https://www.ufoc.com.tw/file/download/1267/2025%E4%B8%AD%E6%96%87%E7%89%88%E5%B9%B4%E5%A0%B1.pdf#page=94
+  tw.4903#e17:
+    locator: 第39頁，關係人交易，工程收入
+    published_date: '2026-11-10'
+    publisher: 聯合光纖通信股份有限公司
+    quote_check: found
+    title: 115年第三季合併財務報告暨會計師核閱報告
+    url: https://doc.twse.com.tw/pdf/202603_4903_AI1_20261203_064930.pdf#page=39
+  tw.4903#e18:
+    locator: PDF第71頁，重要契約，新市廠工程合約列
+    published_date: null
+    publisher: 沛波鋼鐵股份有限公司
+    quote_check: found
+    title: 113年度年報
+    url: https://www.tmpco.com.tw/wp-content/uploads/2025/07/%E6%B2%9B%E6%B3%A2113%E5%B9%B4%E5%A0%B1%E4%B8%8A%E5%82%B3.pdf#page=71
+  tw.4903#e19:
+    locator: 第15頁，智慧電網事業處
+    published_date: '2025-12-10'
+    publisher: 聯合光纖通信股份有限公司
+    quote_check: found
+    title: 2025年12月10日法人說明會簡報
+    url: https://www.ufoc.com.tw/uploads/editor/files/%E4%B8%AD%E6%96%87%E7%89%88_4903%E8%81%AF%E5%85%89%E9%80%9A-20251210%E6%B3%95%E8%AA%AA%E6%9C%83%E7%B0%A1%E5%A0%B1.pdf#page=15
+  tw.4903#e21:
+    locator: PDF第90頁，主要原料之供應狀況表
+    published_date: '2026-04-10'
+    publisher: 聯合光纖通信股份有限公司
+    quote_check: not_found
+    title: 114年度年報
+    url: https://www.ufoc.com.tw/file/download/1267/2025%E4%B8%AD%E6%96%87%E7%89%88%E5%B9%B4%E5%A0%B1.pdf#page=90
+  tw.4903#e22:
+    locator: 會社概要，會社名稱
+    published_date: null
+    publisher: 株式会社トーツー創研
+    quote_check: found
+    title: 会社概要・アクセス
+    url: https://tscorp.co.jp/company/outline/
+  tw.4903#e23:
+    locator: 新竹廠擴建與技術授權段，富聯網刊載
+    published_date: '2025-05-06'
+    publisher: 工商時報
+    quote_check: found
+    title: 聯光通：海內外拓市 衝刺營運
+    url: https://ww2.money-link.com.tw/RealtimeNews/NewsContent.aspx?PU=1011&SN=65942900
+  tw.4903#e24:
+    locator: 2025年沿革
+    published_date: null
+    publisher: 聯合光纖通信股份有限公司
+    quote_check: found
+    title: 公司沿革
+    url: https://www.ufoc.com.tw/about/2
+  tw.4903#e25:
+    locator: 慶欣欣鋼鐵儲能設施段
+    published_date: '2025-12-10'
+    publisher: 經濟日報
+    quote_check: found
+    title: 聯光通強攻儲能基建
+    url: https://money.udn.com/money/amp/story/11074/9195274
+  tw.4903#e26:
+    locator: 第13頁，FAU建設進行中，矽光子與光耦合技術
+    published_date: '2026-11-30'
+    publisher: 聯合光纖通信股份有限公司
+    quote_check: found
+    title: 2026年11月30日法人說明會簡報
+    url: https://www.ufoc.com.tw/uploads/editor/files/%E8%81%AF%E5%85%89%E9%80%9A_2026_%E4%B8%AD%E6%96%87%E7%89%88_%E5%90%88%E4%BD%B5.pdf#page=13
+  tw.4903#e27:
+    locator: S900731決標公告，得標及未得標廠商欄
+    published_date: '2001-12-04'
+    publisher: 中華電信股份有限公司台灣南區電信分公司供應處，台灣標案網轉載
+    quote_check: found
+    title: 充膠單模光纜(十二心/簇型)乙批
+    url: https://bid.twincn.com/item.aspx?sn=194642955
+  tw.4903#e28:
+    locator: S900731決標公告，未得標廠商及投標廠商11
+    published_date: '2001-12-04'
+    publisher: 中華電信股份有限公司台灣南區電信分公司供應處，台灣標案網轉載
+    quote_check: found
+    title: 充膠單模光纜(十二心/簇型)乙批
+    url: https://bid.twincn.com/item.aspx?sn=194642955
+  tw.4903#e29:
+    locator: 第11頁，合併子公司，註三
+    published_date: '2026-11-10'
+    publisher: 聯合光纖通信股份有限公司
+    quote_check: found
+    title: 115年第三季合併財務報告暨會計師核閱報告
+    url: https://doc.twse.com.tw/pdf/202603_4903_AI1_20261203_064930.pdf#page=11
+  tw.4903#e30:
+    locator: 第11頁，合併子公司，註四
+    published_date: '2026-11-10'
+    publisher: 聯合光纖通信股份有限公司
+    quote_check: found
+    title: 115年第三季合併財務報告暨會計師核閱報告
+    url: https://doc.twse.com.tw/pdf/202603_4903_AI1_20261203_064930.pdf#page=11
+  tw.4903#e31:
+    locator: 第19頁，企業合併，台鋼能源交易及業務
+    published_date: '2026-11-10'
+    publisher: 聯合光纖通信股份有限公司
+    quote_check: found
+    title: 115年第三季合併財務報告暨會計師核閱報告
+    url: https://doc.twse.com.tw/pdf/202603_4903_AI1_20261203_064930.pdf#page=19
+  tw.4903#e32:
+    locator: 第19頁，企業合併，台鋼能源業務說明
+    published_date: '2026-11-10'
+    publisher: 聯合光纖通信股份有限公司
+    quote_check: found
+    title: 115年第三季合併財務報告暨會計師核閱報告
+    url: https://doc.twse.com.tw/pdf/202603_4903_AI1_20261203_064930.pdf#page=19
+  tw.4903#e33:
+    locator: 第11頁，合併子公司，註二
+    published_date: '2026-11-10'
+    publisher: 聯合光纖通信股份有限公司
+    quote_check: found
+    title: 115年第三季合併財務報告暨會計師核閱報告
+    url: https://doc.twse.com.tw/pdf/202603_4903_AI1_20261203_064930.pdf#page=11
+  tw.4903#e34:
+    locator: 第3項，參與併購公司
+    published_date: '2025-09-17'
+    publisher: 聯合光纖通信股份有限公司，MoneyDJ轉載公開資訊觀測站重大訊息
+    quote_check: found
+    title: 代子公司台鋼工程股份有限公司與台鋼機電股份有限公司公告簡易合併案
+    url: https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=eb921b03-ddcd-4829-92d1-ad7f827ec0e3
+  tw.4903#e35:
+    locator: 事實發生日及發生緣由
+    published_date: '2024-04-08'
+    publisher: 聯合光纖通信股份有限公司，MoneyDJ轉載公開資訊觀測站重大訊息
+    quote_check: found
+    title: 聯光通董事會決議設立子公司台鋼機電，擬轉投資3仟萬元
+    url: https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=051397b1-bae3-49fc-9006-8ad5d7062b10
+  tw.4903#e36:
+    locator: 第15頁，採用權益法之投資，子公司
+    published_date: null
+    publisher: 聯合光纖通信股份有限公司
+    quote_check: not_found
+    title: 113年第二季個體財務報告暨會計師核閱報告
+    url: https://www.ufoc.com.tw/file/download/1194/2024Q2-CHT.pdf#page=15
+  tw.4903#e37:
+    locator: 第31項，補充說明原董事會決議
+    published_date: '2024-09-23'
+    publisher: 聯合光纖通信股份有限公司，MoneyDJ轉載公開資訊觀測站重大訊息
+    quote_check: found
+    title: 聯光通董事會通過簡易合併聯瑞科技，合併基準日暫訂11/25(補充)
+    url: https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=dce26a20-ed1a-4464-92e3-761e390032f8
+  tw.4903#e38:
+    locator: 第62頁，關係人名稱及關係，聯瑞科技列
+    published_date: null
+    publisher: 友訊科技股份有限公司
+    quote_check: unreachable
+    title: 114年度個體財務報告暨會計師查核報告
+    url: https://www.ir-cloud.com/taiwan/2332/financial/167/CH/202504_2332_AI3_20260310_181206_4lcftAHf8Pj.pdf#page=62
+  tw.4903#e39:
+    locator: 第11頁，合併子公司，品耀光電列及註一
+    published_date: '2026-11-10'
+    publisher: 聯合光纖通信股份有限公司
+    quote_check: found
+    title: 115年第三季合併財務報告暨會計師核閱報告
+    url: https://doc.twse.com.tw/pdf/202603_4903_AI1_20261203_064930.pdf#page=11
+  tw.4903#e40:
+    locator: 第14頁，金融資產，台鋼建設私募註1
+    published_date: '2026-11-10'
+    publisher: 聯合光纖通信股份有限公司
+    quote_check: found
+    title: 115年第三季合併財務報告暨會計師核閱報告
+    url: https://doc.twse.com.tw/pdf/202603_4903_AI1_20261203_064930.pdf#page=14
+  tw.4903#e41:
+    locator: 第3、5項，董事會通過日期及交易總額
+    published_date: '2025-11-26'
+    publisher: 聯合光纖通信股份有限公司，MoneyDJ轉載公開資訊觀測站重大訊息
+    quote_check: found
+    title: 聯光通董事會決議認購台鋼建設事業私募股1750萬股，計1.75億元(更正)
+    url: https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=bdf8eeaf-f92a-4eb7-aea6-0d8dad7121c5
+  tw.4903#e42:
+    locator: 第1至6項，標的、董事會日期、價款及相對人
+    published_date: '2026-07-06'
+    publisher: 聯合光纖通信股份有限公司，PChome轉載公開資訊觀測站重大訊息
+    quote_check: not_found
+    title: 聯光通決議取得台鋼能源股份有限公司100%股權
+    url: https://pchome.megatime.com.tw/m/news/cat1/20260706/9700004903202607061.html
+  tw.4903#e43:
+    locator: 第1、5、6及10項，廠房、金額、相對人及租期
+    published_date: '2026-11-09'
+    publisher: 聯合光纖通信股份有限公司，MoneyDJ轉載公開資訊觀測站重大訊息
+    quote_check: found
+    title: 聯光通公告本公司向關係人取得使用權資產
+    url: https://6480.moneydj.com/z/zf/zfz/zfzNStk_CD92859B-45DF-4A81-A903-DCE6B67A789C.djhtm
+  tw.4903#e44:
+    locator: 第13頁，MPO廠區與產線
+    published_date: '2026-11-30'
+    publisher: 聯合光纖通信股份有限公司
+    quote_check: found
+    title: 2026年11月30日法人說明會簡報
+    url: https://www.ufoc.com.tw/uploads/editor/files/%E8%81%AF%E5%85%89%E9%80%9A_2026_%E4%B8%AD%E6%96%87%E7%89%88_%E5%90%88%E4%BD%B5.pdf#page=13

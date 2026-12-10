@@ -17,42 +17,46 @@ industry:
   l3: chem.specialty
   l3_name: 特用化學品
   l3_name_en: Specialty Chemicals
-primary_chain_position: not_applicable
-summary_short: 透過子公司經營循環材料、碳纖複材、航太複材及智慧機器人。
-summary_long: 上緯投控透過子公司經營循環材料、碳纖複材、航太複材與智慧機器人業務。材料技術包含EzCiclo可回收熱固環氧系統及CleaVER降解液，用於樹脂與纖維循環再利用。艾若颯發展無人機及航太複合材料結構件，上緯智聯發展台智寶人形及四足機器人。2025年含停業單位的產品營收，以環保綠能材料38.11%最多，其次為環保耐蝕材料35.29%；這兩類收入均列於已處分群組，不能視為現行持續營業的營收組成。
+chain: chain.petrochem
+chain_stage:
+  agreement: both
+  also: []
+  reason: 材料部門占營收84.06%，以可回收環氧樹脂、碳纖維複材及再生材料為主，屬塑膠與纖維加工下游。
+  stage: downstream
+  stage_name: 塑膠、纖維與加工
+  tier: downstream
+primary_chain_position: downstream
+summary_short: 主要營收來自循環與先進材料，另有航太複材與智慧機器人業務。
+summary_long: 上緯投控2026年前三季合併外部營收約10.23億元，材料部門占84.06%，其餘來自航太複材、機器人及投資控股部門。旗下上緯綠金能經營循環經濟材料，產品包括EzCiclo可回收熱固性環氧樹脂、CleaVER降解技術及碳纖維複材。EzCiclo已用於西門子歌美颯供應英國Sofia離岸風場的葉片。艾若颯航太科技開發及銷售航太複材，上緯智聯經營台智寶機器人。2025年集團透過薩摩亞子公司出售上緯新材59.21%股權，於11月完成處分並停止合併其財報。
 segments:
 - evidence_ids:
-  - e1
-  - e3
-  id: seg_green
-  name: 環保綠能材料
-  period: 2025（含停業單位）
-  revenue_share_pct: 38.11
+  - e01
+  - e02
+  id: materials
+  name: 材料部門
+  period: 2026-01至2026-09
+  revenue_share_pct: 84.06
 - evidence_ids:
-  - e1
-  - e3
-  id: seg_corrosion
-  name: 環保耐蝕材料
-  period: 2025（含停業單位）
-  revenue_share_pct: 35.29
+  - e01
+  - e16
+  id: aerospace
+  name: 航太複材部門
+  period: 2026-01至2026-09
+  revenue_share_pct: 10.91
 - evidence_ids:
-  - e2
-  id: seg_circular
-  name: 循環經濟材料
-  period: 2025（含停業單位）
-  revenue_share_pct: 8.23
+  - e01
+  - e17
+  id: robotics
+  name: 機器人部門
+  period: 2026-01至2026-09
+  revenue_share_pct: 3.33
 - evidence_ids:
-  - e2
-  id: seg_aerospace
-  name: 航太複合材料
-  period: 2025（含停業單位）
-  revenue_share_pct: 0.58
-- evidence_ids:
-  - e2
-  id: seg_other
-  name: 其他
-  period: 2025（含停業單位）
-  revenue_share_pct: 17.79
+  - e01
+  - e19
+  id: investment
+  name: 投資控股部門
+  period: 2026-01至2026-09
+  revenue_share_pct: 1.7
 main_theme: theme.robotics
 themes:
 - also: []
@@ -64,41 +68,183 @@ themes:
   theme: theme.drone
   tier: upstream
 relations:
-  subsidiaries:
-  - as_of: 2026-10
+  customers:
+  - as_of: '2026-09-30'
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 無人機及航太複合材料事業子公司
+    detail: 上緯綠金能對關係企業銷貨
     details:
-    - 無人機及航太複合材料事業子公司
-    edge: eabcdd183c80e
+    - 上緯綠金能對關係企業銷貨
+    edge: e466e43de2340
     evidence_level: primary
-    id: org.aerosa-aerospace
+    id: org.swancor-ind-taiwan
+    name: 上緯興業股份有限公司
+    ranking_basis: disclosed
+    share_basis: revenue
+    share_pct: 36.37
+    weight: 1
+  - as_of: '2020-09-14'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 歷史碳纖維預浸布出貨
+    details:
+    - 歷史碳纖維預浸布出貨
+    edge: e39d38e145d8c
+    evidence_level: primary
+    id: hk.2208
+    name: 金風科技股份有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2020-04-28'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 歷史葉片材料採購合約
+    details:
+    - 歷史葉片材料採購合約
+    edge: eedb448cef65d
+    evidence_level: primary
+    id: org.mhi-vestas-offshore-wind
+    name: MHI Vestas Offshore Wind
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2025-08-29'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 風電葉片用樹脂供應
+    details:
+    - 風電葉片用樹脂供應
+    edge: eb0f50cea9f48
+    evidence_level: primary
+    id: org.siemens-gamesa
+    name: Siemens Gamesa
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2025-08-15'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 風電葉片材料客戶
+    details:
+    - 風電葉片材料客戶
+    edge: e9a0d0e02f6a8
+    evidence_level: primary
+    id: org.tpi-mexico
+    name: TPI Mexico, LLC
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  partners:
+  - as_of: '2017-01-25'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 歷史海洋風電共同開發
+    details:
+    - 歷史海洋風電共同開發
+    edge: ef3e3976aae14
+    evidence_level: primary
+    id: eu.ORSTED
+    name: 沃旭能源
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2025-08-29'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: Sofia離岸風場可回收葉片合作
+    details:
+    - Sofia離岸風場可回收葉片合作
+    edge: e8977280b6e58
+    evidence_level: primary
+    id: eu.RWE
+    name: RWE
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2025-08-21'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 智慧機器人研發、製造與通路合作
+    details:
+    - 智慧機器人研發、製造與通路合作
+    edge: e8e09fa6a8e8f
+    evidence_level: primary
+    id: org.agibot-innovation
+    name: 智元創新（上海）科技有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2017-01-25'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 歷史海洋風電共同開發
+    details:
+    - 歷史海洋風電共同開發
+    edge: e080e22ace694
+    evidence_level: primary
+    id: org.macquarie-capital
+    name: Macquarie Capital
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2024-03-01'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 台灣離岸風電葉片材料國產化
+    details:
+    - 台灣離岸風電葉片材料國產化
+    edge: e81fffa173f3a
+    evidence_level: primary
+    id: org.vestas-taiwan
+    name: 台灣維特斯
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  subsidiaries:
+  - as_of: '2026-09-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 航太複材子公司
+    details:
+    - 航太複材子公司
+    edge: e3f61a9e28fb3
+    evidence_level: primary
+    id: org.aeros-aerospace
     name: 艾若颯航太科技股份有限公司
     ranking_basis: unranked
     share_basis: null
     share_pct: null
     weight: 1
-  - as_of: 2026-10
+  - as_of: '2026-09-30'
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 循環材料事業子公司
+    detail: 江蘇碳纖複材子公司
     details:
-    - 循環材料事業子公司
-    edge: e1f351b7bf73e
+    - 江蘇碳纖複材子公司
+    edge: e67e6b4095d5d
     evidence_level: primary
-    id: org.swancor-green-energy
-    name: 上緯綠金能股份有限公司
+    id: org.sunwell-jiangsu
+    name: 上偉(江蘇)碳纖複合材料有限公司
     ranking_basis: unranked
     share_basis: null
     share_pct: null
     weight: 1
-  - as_of: '2025-12-31'
+  - as_of: '2026-09-30'
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 主要子公司
+    detail: 管理顧問子公司
     details:
-    - 主要子公司
+    - 管理顧問子公司
     edge: ee6b3b6192d4b
     evidence_level: primary
     id: org.swancor-innovation-incubation
@@ -107,88 +253,582 @@ relations:
     share_basis: null
     share_pct: null
     weight: 1
-  - as_of: 2026-10
+  - as_of: '2026-09-30'
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: AI智慧機器人事業子公司
+    detail: 智慧機器人子公司
     details:
-    - AI智慧機器人事業子公司
-    edge: ed092bf101cf8
+    - 智慧機器人子公司
+    edge: e2114be3cd199
     evidence_level: primary
-    id: org.swancor-intelligent-technology
+    id: org.swancor-intelligent
     name: 上緯智聯科技股份有限公司
     ranking_basis: unranked
     share_basis: null
     share_pct: null
     weight: 1
+  - as_of: '2026-09-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 循環經濟材料子公司
+    details:
+    - 循環經濟材料子公司
+    edge: e25253c5fc227
+    evidence_level: primary
+    id: org.swancor-regener
+    name: 上緯綠金能股份有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  suppliers:
+  - as_of: 2022-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 歷史碳紗供應與技術支援
+    details:
+    - 歷史碳紗供應與技術支援
+    edge: ee93b1f2fe7bb
+    evidence_level: primary
+    id: tw.1301
+    name: 台塑
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  transactions:
+  - amount: 新台幣5,000萬元
+    as_of: '2025-05-23'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 出資設立航太複材子公司
+    details:
+    - 出資設立航太複材子公司
+    edge: ef0b394c639c4
+    event_date: null
+    events:
+    - amount: 新台幣5,000萬元
+      detail: 出資設立航太複材子公司
+      event_date: null
+    evidence_level: primary
+    id: org.aeros-aerospace
+    name: 艾若颯航太科技股份有限公司
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: 新台幣246,500,000元（含稅）
+    as_of: '2025-08-25'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 集團內取得台中港梧棲建物
+    details:
+    - 集團內取得台中港梧棲建物
+    edge: e44f26cc6a503
+    event_date: '2025-08-25'
+    events:
+    - amount: 新台幣246,500,000元（含稅）
+      detail: 集團內取得台中港梧棲建物
+      event_date: '2025-08-25'
+    evidence_level: primary
+    id: org.cotech
+    name: 磁震科技開發股份有限公司
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: 人民幣1,858,212,357.28元（兩買方合計）
+    as_of: '2025-11-04'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 處分上緯新材股權予主要買方
+    details:
+    - 處分上緯新材股權予主要買方
+    edge: e6ad97298241b
+    event_date: '2025-07-08'
+    events:
+    - amount: 人民幣1,858,212,357.28元（兩買方合計）
+      detail: 處分上緯新材股權予主要買方
+      event_date: '2025-07-08'
+    evidence_level: primary
+    id: org.shanghai-zhiyuan-hengyue
+    name: 上海智元恆岳科技合夥企業（有限合夥）
+    ranking_basis: unranked
+    role: seller
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: null
+    as_of: '2025-11-04'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 處分上緯新材股權予共同買方
+    details:
+    - 處分上緯新材股權予共同買方
+    edge: ec2d98b074e94
+    event_date: '2025-07-08'
+    events:
+    - amount: null
+      detail: 處分上緯新材股權予共同買方
+      event_date: '2025-07-08'
+    evidence_level: primary
+    id: org.shanghai-zhiyuan-xinchuang
+    name: 上海致遠新創科技設備合夥企業（有限合夥）
+    ranking_basis: unranked
+    role: seller
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: null
+    as_of: '2019-07-31'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 出售上緯新能源95%股權
+    details:
+    - 出售上緯新能源95%股權
+    edge: e6fe11df31129
+    event_date: '2019-07-31'
+    events:
+    - amount: null
+      detail: 出售上緯新能源95%股權
+      event_date: '2019-07-31'
+    evidence_level: primary
+    id: org.stonepeak
+    name: Stonepeak
+    ranking_basis: unranked
+    role: seller
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: 4,000萬美元扣除約定扣除項
+    as_of: '2023-01-18'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 出售Formosa 1投資標的股權
+    details:
+    - 出售Formosa 1投資標的股權
+    edge: eb4db03be2c6a
+    event_date: '2023-01-18'
+    events:
+    - amount: 4,000萬美元扣除約定扣除項
+      detail: 出售Formosa 1投資標的股權
+      event_date: '2023-01-18'
+    evidence_level: primary
+    id: org.stonepeak-vettel-holdings
+    name: STONEPEAK VETTEL HOLDINGS COMPANY LIMITED
+    ranking_basis: unranked
+    role: seller
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: null
+    as_of: 2025-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 簡易合併全資子公司
+    details:
+    - 簡易合併全資子公司
+    edge: ec9b0b9293420
+    event_date: '2025-11-06'
+    events:
+    - amount: null
+      detail: 簡易合併全資子公司
+      event_date: '2025-11-06'
+    evidence_level: primary
+    id: org.sunwell-carbon-fiber-composite
+    name: 上偉碳纖複合材料股份有限公司
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: 新台幣6,000萬元
+    as_of: '2026-02-25'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 出資設立機器人子公司
+    details:
+    - 出資設立機器人子公司
+    - 認購子公司現金增資
+    edge: e692779d4e102
+    event_date: '2026-02-25'
+    events:
+    - amount: 新台幣300,000,000元
+      detail: 認購子公司現金增資
+      event_date: '2026-02-25'
+    - amount: 新台幣6,000萬元
+      detail: 出資設立機器人子公司
+      event_date: null
+    evidence_level: primary
+    id: org.swancor-intelligent
+    name: 上緯智聯科技股份有限公司
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: null
+    as_of: '2024-07-18'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 設立荷蘭技術服務子公司
+    details:
+    - 設立荷蘭技術服務子公司
+    edge: e758fb83b9f38
+    event_date: null
+    events:
+    - amount: null
+      detail: 設立荷蘭技術服務子公司
+      event_date: null
+    evidence_level: primary
+    id: org.swancor-netherlands
+    name: Swancor Netherlands B.V.
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: 新台幣173,877千元（作價增資金額）
+    as_of: '2025-10-27'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 集團內分割移轉碳纖複材事業
+    details:
+    - 集團內分割移轉碳纖複材事業
+    edge: ed826faf7e494
+    event_date: '2025-10-21'
+    events:
+    - amount: 新台幣173,877千元（作價增資金額）
+      detail: 集團內分割移轉碳纖複材事業
+      event_date: '2025-10-21'
+    evidence_level: primary
+    id: org.swancor-regener
+    name: 上緯綠金能股份有限公司
+    ranking_basis: unranked
+    role: seller
+    share_basis: null
+    share_pct: null
+    weight: 1
+unresolved_mentions:
+- 114年度年報所列匿名碳纖維供應商K、L、M
+- 114年度年報所列匿名主要銷貨客戶一及客戶二
+- 2026年6月受讓磁震科技具表決權特別股的買方
+- 2026年第三季認列處分利益的江蘇廠區閒置土地買方
 website: http://www.swancor.com/tw/
 tax_id: '43238308'
 incorporated: '2016-08-31'
 listed: '2016-08-31'
-as_of: '2026-10-18'
+as_of: '2026-11-27'
 confidence: ai_cross_checked
 has_research: true
 evidence:
-  tw.3708#e1:
-    locator: 印刷頁71，主要產品及其營業比重；欄位依序為113年度金額、比重及114年度金額、比重
-    published_date: '2026-04-08'
+  tw.3708#e01:
+    locator: 第55頁，部門資訊，115年1月至9月外部客戶收入列
+    published_date: '2026-11-05'
+    publisher: 上緯國際控股股份有限公司
+    quote_check: found
+    title: 115年第三季合併財務報告
+    url: https://www.swancor.com/uploads/images/video/115Q3%E4%B8%8A%E7%B7%AF_%E5%90%88%E4%BD%B5_%E5%AE%8C%E7%A8%BF%E8%B2%A1%E5%A0%B1.pdf
+  tw.3708#e02:
+    locator: 附註四，列入合併財務報告之子公司，及第55頁部門資訊
+    published_date: '2026-11-05'
+    publisher: 上緯國際控股股份有限公司
+    quote_check: found
+    title: 115年第三季合併財務報告
+    url: https://www.swancor.com/uploads/images/video/115Q3%E4%B8%8A%E7%B7%AF_%E5%90%88%E4%BD%B5_%E5%AE%8C%E7%A8%BF%E8%B2%A1%E5%A0%B1.pdf
+  tw.3708#e03:
+    locator: 2022年，上緯綠金能股份有限公司
+    published_date: null
+    publisher: 上緯國際控股股份有限公司
+    quote_check: found
+    title: 歷史與成長
+    url: https://www.swancor.com/tw/about/history
+  tw.3708#e04:
+    locator: 114年度營業報告，技術發展
+    published_date: null
+    publisher: 上緯國際控股股份有限公司
+    quote_check: found
+    title: 114年度致股東報告書
+    url: https://www.swancor.com/tw/ir/letter
+  tw.3708#e05:
+    locator: 正文第二段
+    published_date: '2025-08-05'
     publisher: 上緯國際投資控股股份有限公司
     quote_check: found
-    title: 114年度年報
-    url: https://www.swancor.com/uploads/images/home/2025/114%E5%B9%B4%E5%BA%A6%E4%B8%8A%E7%B7%AF%E5%B9%B4%E5%A0%B1.pdf
-  tw.3708#e2:
-    locator: 印刷頁71，主要產品及其營業比重；欄位依序為113年度金額、比重及114年度金額、比重
-    published_date: '2026-04-08'
+    title: 上緯微波熱裂解技術 獲TCIA循環經濟成果獎
+    url: https://www.swancor.com/tw/news/detail/%E4%B8%8A%E7%B7%AF%E5%BE%AE%E6%B3%A2%E7%86%B1%E8%A3%82%E8%A7%A3%E6%8A%80%E8%A1%93-%E7%8D%B2TCIA%E5%BE%AA%E7%92%B0%E7%B6%93%E6%BF%9F%E6%88%90%E6%9E%9C%E7%8D%8E
+  tw.3708#e06:
+    locator: 正文第一段
+    published_date: '2025-08-29'
     publisher: 上緯國際投資控股股份有限公司
     quote_check: found
-    title: 114年度年報
-    url: https://www.swancor.com/uploads/images/home/2025/114%E5%B9%B4%E5%BA%A6%E4%B8%8A%E7%B7%AF%E5%B9%B4%E5%A0%B1.pdf
-  tw.3708#e3:
-    locator: 印刷頁53，附註六（二十五）收入之細分；114年度欄位依序為繼續營業單位、停業單位及合計
+    title: 上緯攜手西門子歌美颯、RWE 實現全球最大可回收葉片風場
+    url: https://www.swancor.com/tw/news/detail/%E4%B8%8A%E7%B7%AF%E6%94%9C%E6%89%8B%E8%A5%BF%E9%96%80%E5%AD%90%E6%AD%8C%E7%BE%8E%E9%A2%AFRWE-%E5%AF%A6%E7%8F%BE%E5%85%A8%E7%90%83%E6%9C%80%E5%A4%A7%E5%8F%AF%E5%9B%9E%E6%94%B6%E8%91%89%E7%89%87%E9%A2%A8%E5%A0%B4
+  tw.3708#e07:
+    locator: 乙烯基酯樹脂鱗片膠泥
+    published_date: null
+    publisher: 上緯新材料科技股份有限公司
+    quote_check: found
+    title: 產品中心－環保高性能耐腐蝕材料
+    url: https://tc.swancor.com.cn/pc/list-606/2.html
+  tw.3708#e08:
+    locator: 西門子歌美颯亞太區代表發言
+    published_date: '2024-03-01'
+    publisher: 上緯國際投資控股股份有限公司
+    quote_check: found
+    title: 「上緯集團產業創新園」啟用典禮
+    url: https://www.swancor.com/tw/news/detail/%E4%B8%8A%E7%B7%AF%E9%9B%86%E5%9C%98%E7%94%A2%E6%A5%AD%E5%89%B5%E6%96%B0%E5%9C%92%E5%95%9F%E7%94%A8%E5%85%B8%E7%A6%AE
+  tw.3708#e09:
+    locator: 正文首段
+    published_date: '2020-04-28'
+    publisher: MHI Vestas Offshore Wind
+    quote_check: found
+    title: MHI Vestas blade materials to be sourced in Taiwan
+    url: https://www.vestas.com/en/media/mwow-press-releases/2020/mhi-vestas-blade-materials-to-be-sourced-in-taiwan
+  tw.3708#e10:
+    locator: 上緯董事長發言
+    published_date: '2020-04-28'
+    publisher: MHI Vestas Offshore Wind
+    quote_check: found
+    title: MHI Vestas blade materials to be sourced in Taiwan
+    url: https://www.vestas.com/en/media/mwow-press-releases/2020/mhi-vestas-blade-materials-to-be-sourced-in-taiwan
+  tw.3708#e11:
+    locator: 離岸風電合作段
+    published_date: '2024-03-01'
+    publisher: 上緯國際投資控股股份有限公司
+    quote_check: found
+    title: 「上緯集團產業創新園」啟用典禮
+    url: https://www.swancor.com/tw/news/detail/%E4%B8%8A%E7%B7%AF%E9%9B%86%E5%9C%98%E7%94%A2%E6%A5%AD%E5%89%B5%E6%96%B0%E5%9C%92%E5%95%9F%E7%94%A8%E5%85%B8%E7%A6%AE
+  tw.3708#e12:
+    locator: 林薏茹報導，上緯出貨段
+    published_date: '2020-09-14'
+    publisher: 鉅亨網
+    quote_check: found
+    title: 〈觀察〉碳纖維材料商機夯 上緯兩岸同步擴產、南寶養小金雞
+    url: https://news.cnyes.com/news/id/4524876
+  tw.3708#e13:
+    locator: 正文共同合作協議內容
+    published_date: '2024-12-11'
+    publisher: 上緯國際投資控股股份有限公司
+    quote_check: unreachable
+    title: 上緯新材與金風科技、中材科技簽署全風機資源循環合作協議
+    url: https://www.swancor.com/tw/csr/news-detail/%E4%B8%8A%E7%B7%AF%E6%96%B0%E6%9D%90%E8%88%87%E9%87%91%E9%A2%A8%E7%A7%91%E6%8A%80%E3%80%81%E4%B8%AD%E6%9D%90%E7%A7%91%E6%8A%80%E7%B0%BD%E7%BD%B2-%E9%97%9C%E6%96%BC%E4%BF%83%E9%80%B2%E5%85%A8%E9%A2%A8%E6%A9%9F%E8%B3%87%E6%BA%90%E7%B6%A0%E8%89%B2%E5%BE%AA%E7%92%B0%E6%9A%A8%E5%8F%AF%E5%9B%9E%E6%94%B6%E5%86%8D%E5%88%A9%E7%94%A8%E7%9A%84%E5%85%B1%E5%90%8C%E5%90%88%E4%BD%9C%E5%8D%94%E8%AD%B0
+  tw.3708#e15:
+    locator: 第3項，發生緣由
+    published_date: '2025-08-15'
+    publisher: 上緯投控重大訊息，MoneyDJ轉載
+    quote_check: found
+    title: 上緯投控代重要子公司公告債務人TPI Mexico, LLC聲請重整
+    url: https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=c9a11bfb-37ee-4e87-a321-f6653e662776
+  tw.3708#e16:
+    locator: 附註四，子公司表，艾若颯
+    published_date: '2026-11-05'
+    publisher: 上緯國際控股股份有限公司
+    quote_check: found
+    title: 115年第三季合併財務報告
+    url: https://www.swancor.com/uploads/images/video/115Q3%E4%B8%8A%E7%B7%AF_%E5%90%88%E4%BD%B5_%E5%AE%8C%E7%A8%BF%E8%B2%A1%E5%A0%B1.pdf
+  tw.3708#e17:
+    locator: 附註四，子公司表，上緯智聯
+    published_date: '2026-11-05'
+    publisher: 上緯國際控股股份有限公司
+    quote_check: found
+    title: 115年第三季合併財務報告
+    url: https://www.swancor.com/uploads/images/video/115Q3%E4%B8%8A%E7%B7%AF_%E5%90%88%E4%BD%B5_%E5%AE%8C%E7%A8%BF%E8%B2%A1%E5%A0%B1.pdf
+  tw.3708#e18:
+    locator: 附註四，子公司表，江蘇碳纖
+    published_date: '2026-11-05'
+    publisher: 上緯國際控股股份有限公司
+    quote_check: found
+    title: 115年第三季合併財務報告
+    url: https://www.swancor.com/uploads/images/video/115Q3%E4%B8%8A%E7%B7%AF_%E5%90%88%E4%BD%B5_%E5%AE%8C%E7%A8%BF%E8%B2%A1%E5%A0%B1.pdf
+  tw.3708#e19:
+    locator: 附註四，子公司表，上緯創新育成，及第55頁部門資訊
+    published_date: '2026-11-05'
+    publisher: 上緯國際控股股份有限公司
+    quote_check: found
+    title: 115年第三季合併財務報告
+    url: https://www.swancor.com/uploads/images/video/115Q3%E4%B8%8A%E7%B7%AF_%E5%90%88%E4%BD%B5_%E5%AE%8C%E7%A8%BF%E8%B2%A1%E5%A0%B1.pdf
+  tw.3708#e20:
+    locator: 第52頁，重大交易事項，關係人進銷貨附表
+    published_date: '2026-11-05'
+    publisher: 上緯國際控股股份有限公司
+    quote_check: found
+    title: 115年第三季合併財務報告
+    url: https://www.swancor.com/uploads/images/video/115Q3%E4%B8%8A%E7%B7%AF_%E5%90%88%E4%BD%B5_%E5%AE%8C%E7%A8%BF%E8%B2%A1%E5%A0%B1.pdf
+  tw.3708#e21:
+    locator: 附註六（九），上緯新材料股權處分
+    published_date: '2026-11-05'
+    publisher: 上緯國際控股股份有限公司
+    quote_check: found
+    title: 115年第三季合併財務報告
+    url: https://www.swancor.com/uploads/images/video/115Q3%E4%B8%8A%E7%B7%AF_%E5%90%88%E4%BD%B5_%E5%AE%8C%E7%A8%BF%E8%B2%A1%E5%A0%B1.pdf
+  tw.3708#e22:
+    locator: 營運概況，競爭優勢，碳紗供應段
+    published_date: null
+    publisher: Swancor Holding Co., Ltd.
+    quote_check: found
+    title: 2022 Annual Report
+    url: https://www.swancor.com/uploads/images/shareholder/Report/1%E3%80%81111%E5%B9%B4%E5%BA%A6%E4%B8%8A%E7%B7%AF%E5%B9%B4%E5%A0%B1-%E8%8B%B1%E6%96%87.pdf
+  tw.3708#e23:
+    locator: 正文第一段
+    published_date: '2026-03-27'
+    publisher: 上緯國際投資控股股份有限公司
+    quote_check: found
+    title: 上緯智聯機器人應用展示中心台北內湖開幕
+    url: https://www.swancor.com/tw/news/detail/%E4%B8%8A%E7%B7%AF%E6%8A%95%E6%8E%A7%E8%B7%A8%E8%B6%B3-AI-%E6%A9%9F%E5%99%A8%E4%BA%BA%E9%A0%98%E5%9F%9F-%E5%85%A8%E5%8F%B0%E9%A6%96%E5%BA%A7%E4%B8%8A%E7%B7%AF%E6%99%BA%E8%81%AF%E6%A9%9F%E5%99%A8%E4%BA%BA%E6%87%89%E7%94%A8%E5%B1%95%E7%A4%BA%E4%B8%AD%E5%BF%83%E5%8F%B0%E5%8C%97%E5%85%A7%E6%B9%96%E7%9B%9B%E5%A4%A7%E9%96%8B%E5%B9%95
+  tw.3708#e24:
+    locator: 正文，艾若颯航太展品
+    published_date: '2026-10-01'
+    publisher: 中央社
+    quote_check: found
+    title: AI淨零／上緯攜艾若颯航太參展 展現無人機智慧製造應用
+    url: https://www.cna.com.tw/news/afe/202610010233.aspx
+  tw.3708#e25:
+    locator: 附註四，列入合併財務報告之子公司，集團組織調整
     published_date: null
     publisher: 上緯國際投資控股股份有限公司
     quote_check: found
     title: 114年度合併財務報告
     url: https://www.swancor.com/uploads/images/home/2025/%E4%B8%8A%E7%B7%AF%E6%8A%95%E6%8E%A7114Q4%E5%90%88%E4%BD%B5%E8%B2%A1%E5%A0%B1_%E7%94%A8%E5%8D%B0%E7%89%88.pdf
-  tw.3708#e4:
-    locator: 114年度致股東報告書，開頭公司及主要子公司介紹
+  tw.3708#e26:
+    locator: 正文第一段及協議內容
+    published_date: '2025-08-22'
+    publisher: 上緯國際投資控股股份有限公司
+    quote_check: found
+    title: 上緯投控攜手智元創新 全面布局智能機器人市場
+    url: https://www.swancor.com/tw/news/detail/%E4%B8%8A%E7%B7%AF%E6%8A%95%E6%8E%A7%E6%94%9C%E6%89%8B%E6%99%BA%E5%85%83%E5%89%B5%E6%96%B0-%E5%85%A8%E9%9D%A2%E5%B8%83%E5%B1%80%E6%99%BA%E8%83%BD%E6%A9%9F%E5%99%A8%E4%BA%BA%E5%B8%82%E5%A0%B4
+  tw.3708#e27:
+    locator: 討論事項第一案，買方及股數
+    published_date: null
+    publisher: 上緯國際投資控股股份有限公司
+    quote_check: found
+    title: 114年第一次股東臨時會議事錄
+    url: https://www.swancor.com/uploads/images/home/2025/114%E5%B9%B4%E7%AC%AC%E4%B8%80%E6%AC%A1%E8%82%A1%E6%9D%B1%E8%87%A8%E6%99%82%E6%9C%83%E8%AD%B0%E4%BA%8B%E6%B1%BA%E8%AD%B0%E9%8C%84.pdf
+  tw.3708#e28:
+    locator: 討論事項第一案，交易總金額
+    published_date: null
+    publisher: 上緯國際投資控股股份有限公司
+    quote_check: found
+    title: 114年第一次股東臨時會議事錄
+    url: https://www.swancor.com/uploads/images/home/2025/114%E5%B9%B4%E7%AC%AC%E4%B8%80%E6%AC%A1%E8%82%A1%E6%9D%B1%E8%87%A8%E6%99%82%E6%9C%83%E8%AD%B0%E4%BA%8B%E6%B1%BA%E8%AD%B0%E9%8C%84.pdf
+  tw.3708#e29:
+    locator: 附註四，艾若颯設立
+    published_date: null
+    publisher: 上緯國際投資控股股份有限公司
+    quote_check: found
+    title: 114年度合併財務報告
+    url: https://www.swancor.com/uploads/images/home/2025/%E4%B8%8A%E7%B7%AF%E6%8A%95%E6%8E%A7114Q4%E5%90%88%E4%BD%B5%E8%B2%A1%E5%A0%B1_%E7%94%A8%E5%8D%B0%E7%89%88.pdf
+  tw.3708#e30:
+    locator: 附註四，上緯智聯設立
+    published_date: null
+    publisher: 上緯國際投資控股股份有限公司
+    quote_check: found
+    title: 114年度合併財務報告
+    url: https://www.swancor.com/uploads/images/home/2025/%E4%B8%8A%E7%B7%AF%E6%8A%95%E6%8E%A7114Q4%E5%90%88%E4%BD%B5%E8%B2%A1%E5%A0%B1_%E7%94%A8%E5%8D%B0%E7%89%88.pdf
+  tw.3708#e31:
+    locator: 第2、3及5項，日期與交易金額
+    published_date: '2026-02-25'
+    publisher: 上緯投控重大訊息，MoneyDJ轉載
+    quote_check: found
+    title: 公告本公司認購上緯智聯科技股份有限公司現金增資案
+    url: https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=ed4ce970-fdf5-44b2-b119-dbb702bc0057
+  tw.3708#e32:
+    locator: 標的、交易總金額、交易相對人
+    published_date: '2025-08-25'
+    publisher: 上緯投控重大訊息，MoneyDJ轉載
+    quote_check: found
+    title: 上緯投控代子公司艾若颯航太科技公告向關係人取得不動產
+    url: https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=75e20376-153d-4782-a559-1ef004c8ec02
+  tw.3708#e33:
+    locator: 第6項，交易相對人及關係
+    published_date: '2025-08-25'
+    publisher: 上緯投控重大訊息，MoneyDJ轉載
+    quote_check: found
+    title: 上緯投控代子公司磁震科技公告向關係人處分不動產
+    url: https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=b62e7cdb-99e1-4135-a220-7c8470042ce7
+  tw.3708#e34:
+    locator: 分割移轉及基準日說明
+    published_date: '2025-11-03'
+    publisher: 上緯投控重大訊息，MoneyDJ轉載
+    quote_check: found
+    title: 代子公司上緯綠金能公告提前終止不動產使用權資產租賃契約
+    url: https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=917a5796-a2b4-419a-bef3-b4d07627f036&c=MB06
+  tw.3708#e35:
+    locator: 事實發生日、預定完成日程及合併安排
+    published_date: '2025-11-07'
+    publisher: 上緯投控重大訊息，MoneyDJ轉載
+    quote_check: found
+    title: 上緯投控董事會決議簡易合併上偉碳纖複合材料
+    url: https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=5e6c130a-fcab-49ff-949c-6daab92f5b83
+  tw.3708#e36:
+    locator: 附註四，集團組織調整及簡易合併
+    published_date: null
+    publisher: 上緯國際投資控股股份有限公司
+    quote_check: found
+    title: 114年度合併財務報告
+    url: https://www.swancor.com/uploads/images/home/2025/%E4%B8%8A%E7%B7%AF%E6%8A%95%E6%8E%A7114Q4%E5%90%88%E4%BD%B5%E8%B2%A1%E5%A0%B1_%E7%94%A8%E5%8D%B0%E7%89%88.pdf
+  tw.3708#e37:
+    locator: 第20頁，附註六（九），處分子公司
+    published_date: '2026-11-05'
+    publisher: 上緯國際控股股份有限公司
+    quote_check: found
+    title: 115年第三季合併財務報告
+    url: https://www.swancor.com/uploads/images/video/115Q3%E4%B8%8A%E7%B7%AF_%E5%90%88%E4%BD%B5_%E5%AE%8C%E7%A8%BF%E8%B2%A1%E5%A0%B1.pdf
+  tw.3708#e38:
+    locator: 宋健生報導，第三季資產活化段
+    published_date: '2026-11-06'
+    publisher: 經濟日報
+    quote_check: found
+    title: 上緯營收／第3季4.35億元、每股虧0.04元 積極推進資產活化與呆帳回沖
+    url: https://money.udn.com/money/story/5710/9861766?from=edn_newestlist_rank
+  tw.3708#e39:
+    locator: 附註四，旺來企業投資設立荷蘭子公司
+    published_date: null
+    publisher: 上緯國際投資控股股份有限公司
+    quote_check: found
+    title: 113年度合併財務報告
+    url: https://www.swancor.com/uploads/images/home/2024/%E4%B8%8A%E7%B7%AF%E6%8A%95%E6%8E%A7-113Q4%E5%90%88%E4%BD%B5%E8%B2%A1%E5%A0%B1.pdf
+  tw.3708#e40:
+    locator: 附註四，子公司表註3，及轉投資事業表
+    published_date: '2026-11-05'
+    publisher: 上緯國際控股股份有限公司
+    quote_check: found
+    title: 115年第三季合併財務報告
+    url: https://www.swancor.com/uploads/images/video/115Q3%E4%B8%8A%E7%B7%AF_%E5%90%88%E4%BD%B5_%E5%AE%8C%E7%A8%BF%E8%B2%A1%E5%A0%B1.pdf
+  tw.3708#e41:
+    locator: 2017年，海洋風力發電投資簽約
     published_date: null
     publisher: 上緯國際控股股份有限公司
     quote_check: found
-    title: 致股東報告書
-    url: https://www.swancor.com/tw/ir/letter
-  tw.3708#e5:
-    locator: 114年度營業報告，（四）技術發展
+    title: 歷史與成長
+    url: https://www.swancor.com/tw/about/history
+  tw.3708#e42:
+    locator: 共同投資人與初始持股
     published_date: null
-    publisher: 上緯國際控股股份有限公司
+    publisher: Ørsted
     quote_check: found
-    title: 致股東報告書
-    url: https://www.swancor.com/tw/ir/letter
-  tw.3708#e6:
-    locator: 事業版圖，二、無人機及航太複合材料事業
-    published_date: null
-    publisher: 上緯國際控股股份有限公司
+    title: Ørsted commits to invest in the second phase of Taiwan's Formosa 1 offshore wind farm
+    url: https://orsted.com/en/media/news/2018/04/orsted-commits-to-invest-in-the-second-phase-of-taiwans-formosa-1-offshore-wind-farm
+  tw.3708#e43:
+    locator: 正文第一段
+    published_date: '2019-07-31'
+    publisher: 上緯國際投資控股股份有限公司
     quote_check: found
-    title: 企業概況
-    url: https://www.swancor.com/tw/about/content/3
-  tw.3708#e7:
-    locator: 事業版圖，三、AI智慧機器人事業｜上緯智聯科技
-    published_date: null
-    publisher: 上緯國際控股股份有限公司
+    title: 上緯投控與Stonepeak簽訂上緯新能源股權轉讓協議書
+    url: https://www.swancor.com/tw/news/detail/%E4%B8%8A%E7%B7%AF%E6%8A%95%E6%8E%A73708%E8%88%87Stonepeak%E7%B0%BD%E8%A8%82%E4%B8%8A%E7%B7%AF%E6%96%B0%E8%83%BD%E6%BA%90%E8%82%A1%E6%AC%8A%E8%BD%89%E8%AE%93%E5%8D%94%E8%AD%B0%E6%9B%B8
+  tw.3708#e44:
+    locator: 正文第一段，簽約日期及標的
+    published_date: '2023-01-30'
+    publisher: 上緯國際投資控股股份有限公司
     quote_check: found
-    title: 企業概況
-    url: https://www.swancor.com/tw/about/content/3
-  tw.3708#e8:
-    locator: 事業版圖，艾若颯航太科技
-    published_date: null
-    publisher: 上緯國際控股股份有限公司
+    title: 上緯投控出售海洋國際投資股份有限公司股權予Stonepeak
+    url: https://www.swancor.com/tw/news/detail/%E4%B8%8A%E7%B7%AF%E6%8A%95%E6%8E%A7%E5%87%BA%E5%94%AE%E6%B5%B7%E6%B4%8B%E5%9C%8B%E9%9A%9B%E6%8A%95%E8%B3%87%E8%82%A1%E4%BB%BD%E6%9C%89%E9%99%90%E5%85%AC%E5%8F%B8%E8%82%A1%E6%AC%8A%E4%BA%88Stonepeak
+  tw.3708#e45:
+    locator: 交易對象及對價
+    published_date: '2023-01-18'
+    publisher: 中央社
     quote_check: found
-    title: 企業概況
-    url: https://www.swancor.com/tw/about/content/3
-  tw.3708#e9:
-    locator: 事業版圖，一、循環材料事業
-    published_date: null
-    publisher: 上緯國際控股股份有限公司
-    quote_check: found
-    title: 企業概況
-    url: https://www.swancor.com/tw/about/content/3
+    title: 上緯投控處分海洋國際股權 估獲利6.83億元
+    url: https://www.cna.com.tw/news/afe/202301180360.aspx

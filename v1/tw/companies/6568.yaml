@@ -26,18 +26,19 @@ chain_stage:
   stage_name: IP 與 IC 設計
   tier: upstream
 primary_chain_position: upstream
-summary_short: 以射頻接收、光通訊與物聯網晶片設計銷售及委託設計服務取得營收。
-summary_long: 宏觀微電子以射頻積體電路設計與銷售為主，2025年射頻積體電路占營收97.08%，委託設計占2.92%。產品涵蓋電視與機上盒接收晶片、衛星降頻晶片、光通訊晶片，以及低功耗藍牙與多協議物聯網晶片。光通訊產品包含25G／100G主動式光纜用晶片，應用涵蓋資料中心與5G電信。依2026年第二季財報，台郡科技為其最終母公司；集團另有韓國子公司負責射頻產品推廣，深圳子公司提供技術服務與晶片設計銷售。
+summary_short: 設計銷售電視、機上盒、衛星接收、光通訊及物聯網射頻晶片，另提供委託設計。
+summary_long: 宏觀微電子以射頻積體電路設計與銷售為主，晶圓製造及封裝測試採委外方式。2025年合併營收中，射頻積體電路占97.08%，委託設計占2.92%。接收類產品包括電視與機上盒的矽晶調諧器，以及衛星廣播用的Ku頻段降頻晶片。光通訊產品涵蓋資料中心使用的25G及100G晶片，以及採台積電CMOS製程的被動光纖網路晶片。無線連接產品包括支援低功耗藍牙、Zigbee及Thread的物聯網晶片。截至2026年6月底，台郡科技持股29.94%，為其最終母公司。
 segments:
 - evidence_ids:
-  - e1
-  id: seg_rf_ic
-  name: 射頻積體電路（RF IC）
+  - e02
+  id: rf_ic
+  name: 射頻積體電路
   period: '2025'
   revenue_share_pct: 97.08
 - evidence_ids:
-  - e1
-  id: seg_design
+  - e02
+  - e08
+  id: design_service
   name: 委託設計
   period: '2025'
   revenue_share_pct: 2.92
@@ -52,6 +53,78 @@ themes:
   theme: theme.data_center
   tier: midstream
 relations:
+  competitors:
+  - as_of: '2026-03-31'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 數位電視矽晶調諧器
+    details:
+    - 數位電視矽晶調諧器
+    edge: e20c702017e0a
+    evidence_level: primary
+    id: org.altobeam
+    name: AltoBeam Inc.
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-03-31'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 電視與機上盒射頻接收晶片
+    details:
+    - 電視與機上盒射頻接收晶片
+    edge: ec5354f152f31
+    evidence_level: primary
+    id: us.MXL
+    name: MaxLinear, Inc.
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-03-31'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 電視與機上盒射頻接收晶片
+    details:
+    - 電視與機上盒射頻接收晶片
+    edge: eb6957bbf6182
+    evidence_level: primary
+    id: us.SWKS
+    name: Skyworks
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  customers:
+  - as_of: '2026-06-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 關聯企業勞務往來
+    details:
+    - 關聯企業勞務往來
+    edge: ec71873be720b
+    evidence_level: primary
+    id: org.quantumz
+    name: 特崴光波導股份有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-06-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 關聯企業商品銷售
+    details:
+    - 關聯企業商品銷售
+    edge: e02d15e42fb73
+    evidence_level: primary
+    id: org.shenzhen-aluksen-hongxin
+    name: 深圳市傲科宏芯技術有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
   parents:
   - as_of: '2026-06-30'
     confidence: ai_cross_checked
@@ -59,7 +132,7 @@ relations:
     detail: 射頻積體電路子公司
     details:
     - 射頻積體電路子公司
-    - 最終母公司
+    - 最終母公司與控制股東
     edge: e9b4719b4c9b6
     evidence_level: primary
     id: tw.6269
@@ -68,13 +141,84 @@ relations:
     share_basis: null
     share_pct: null
     weight: 2
+  partners:
+  - as_of: 2026-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 台灣經銷通路
+    details:
+    - 台灣經銷通路
+    edge: e3c9aa5208c70
+    evidence_level: primary
+    id: tw.3010
+    name: 華立
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2026-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 台灣經銷通路
+    details:
+    - 台灣經銷通路
+    edge: ee5ae711a3856
+    evidence_level: primary
+    id: tw.6113
+    name: 亞矽
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2021-02-01'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: RISC-V物聯網連接矽智財合作
+    details:
+    - RISC-V物聯網連接矽智財合作
+    edge: e13d04a41ffe9
+    evidence_level: primary
+    id: tw.6533
+    name: 晶心科
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
   subsidiaries:
   - as_of: '2026-06-30'
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 韓國射頻產品推廣子公司
+    detail: 塞席爾投資子公司
     details:
-    - 韓國射頻產品推廣子公司
+    - 塞席爾投資子公司
+    edge: ee821d7b89038
+    evidence_level: primary
+    id: org.rafael-han-tang-seychelles
+    name: 漢唐股份有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-06-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 漢唐全資持有的投資子公司
+    details:
+    - 漢唐全資持有的投資子公司
+    edge: e14f72874e403
+    evidence_level: primary
+    id: org.rafael-hong-yu-seychelles
+    name: 宏宇股份有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-06-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 南韓射頻產品業務推廣子公司
+    details:
+    - 南韓射頻產品業務推廣子公司
     edge: e9ce42ec9939a
     evidence_level: primary
     id: org.rafael-microelectronics-korea
@@ -86,26 +230,12 @@ relations:
   - as_of: '2026-06-30'
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 透過漢唐持有的投資子公司
+    detail: 深圳射頻產品技術服務子公司
     details:
-    - 透過漢唐持有的投資子公司
-    edge: ebdd5f2dc84d4
+    - 深圳射頻產品技術服務子公司
+    edge: eade543de5020
     evidence_level: primary
-    id: org.宏宇股份有限公司
-    name: 宏宇股份有限公司
-    ranking_basis: unranked
-    share_basis: null
-    share_pct: null
-    weight: 1
-  - as_of: '2026-06-30'
-    confidence: ai_cross_checked
-    counterparty_shares: []
-    detail: 間接持有的射頻產品技術服務子公司
-    details:
-    - 間接持有的射頻產品技術服務子公司
-    edge: e29b25bc10a8b
-    evidence_level: primary
-    id: org.深圳宏觀微系統科技有限公司
+    id: org.shenzhen-rafael-microsystems
     name: 深圳宏觀微系統科技有限公司
     ranking_basis: unranked
     share_basis: null
@@ -114,134 +244,268 @@ relations:
   - as_of: '2026-06-30'
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 間接持有的射頻晶片設計銷售子公司
+    detail: 深圳射頻晶片設計與銷售子公司
     details:
-    - 間接持有的射頻晶片設計銷售子公司
-    edge: e4cb27f83de46
+    - 深圳射頻晶片設計與銷售子公司
+    edge: e8a169109e688
     evidence_level: primary
-    id: org.深圳市宏芯智聯集成電路有限公司
+    id: org.shenzhen-rafael-semiconductors
     name: 深圳市宏芯智聯集成電路有限公司
     ranking_basis: unranked
     share_basis: null
     share_pct: null
     weight: 1
-  - as_of: '2026-06-30'
+  suppliers:
+  - as_of: '2026-03-31'
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 塞席爾投資子公司
+    detail: PON系列晶片CMOS晶圓代工
     details:
-    - 塞席爾投資子公司
-    edge: e79139c90c2c1
+    - PON系列晶片CMOS晶圓代工
+    edge: e1e6a101c6ca2
     evidence_level: primary
-    id: org.漢唐股份有限公司
-    name: 漢唐股份有限公司
+    id: tw.2330
+    name: 台積電
     ranking_basis: unranked
     share_basis: null
     share_pct: null
     weight: 1
+  transactions:
+  - amount: 新台幣84,500仟元
+    as_of: '2024-12-31'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 向迅易科技取得竹北自強段土地及建物
+    details:
+    - 向迅易科技取得竹北自強段土地及建物
+    edge: ea9491a3d50ed
+    event_date: '2024-06-26'
+    events:
+    - amount: 新台幣84,500仟元
+      detail: 向迅易科技取得竹北自強段土地及建物
+      event_date: '2024-06-26'
+    evidence_level: primary
+    id: org.xunyi-technology-28580850
+    name: 迅易科技股份有限公司
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+unresolved_mentions:
+- 年報以A公司代稱的主要晶圓供應商
+- 受託提供封裝測試的廠商
+- 年報以甲、乙、丙公司代稱的主要銷貨客戶
+- 採用25G及100G光通訊方案的中國資料中心用戶
+- 合作開發車用電視接收晶片的日商
 website: http://www.rafaelmicro.com
 tax_id: '28514260'
 incorporated: '2006-11-06'
 listed: '2016-12-28'
-as_of: '2026-10-23'
+as_of: '2026-12-03'
 confidence: ai_cross_checked
 has_research: true
 evidence:
-  tw.6568#e1:
-    locator: 印刷頁44，業務範圍／營業比重；依序為113年度及114年度金額與占比
+  tw.6568#e02:
+    locator: 第45頁，營業比重，新台幣仟元及百分比
     published_date: '2026-03-31'
     publisher: 宏觀微電子股份有限公司
     quote_check: found
-    title: 宏觀微電子股份有限公司民國114年度年報
-    url: https://www.rafaelmicro.com/wp-content/uploads/2026/08/%E4%B8%AD%E6%B0%91%E5%9C%8B114%E5%B9%B4%E5%BA%A6%E5%B9%B4%E5%A0%B1.pdf
+    title: 民國114年度年報
+    url: https://www.rafaelmicro.com/files/finance/annual-reports/%E4%B8%AD%E6%B0%91%E5%9C%8B114%E5%B9%B4%E5%BA%A6%E5%B9%B4%E5%A0%B1.pdf#page=50
+  tw.6568#e03:
+    locator: 第52頁，主要產品之產製過程
+    published_date: '2026-03-31'
+    publisher: 宏觀微電子股份有限公司
+    quote_check: found
+    title: 民國114年度年報
+    url: https://www.rafaelmicro.com/files/finance/annual-reports/%E4%B8%AD%E6%B0%91%E5%9C%8B114%E5%B9%B4%E5%BA%A6%E5%B9%B4%E5%A0%B1.pdf#page=57
+  tw.6568#e04:
+    locator: 電視接收及機上盒接收
+    published_date: null
+    publisher: 宏觀微電子股份有限公司
+    quote_check: found
+    title: 產品資訊
+    url: https://www.rafaelmicro.com/products
+  tw.6568#e05:
+    locator: '產品說明及 Satellite TV Signal: Reception'
+    published_date: null
+    publisher: 宏觀微電子股份有限公司
+    quote_check: found
+    title: 衛星接收
+    url: https://www.rafaelmicro.com/satellite
+  tw.6568#e06:
+    locator: 第11頁，光通訊產品，Multi-mode
+    published_date: '2025-12-18'
+    publisher: 宏觀微電子股份有限公司
+    quote_check: found
+    title: 2025年法人說明會簡報
+    url: https://www.rafaelmicro.com/files/shareholders/investor-conference/%E4%B8%AD2025%E5%B9%B4%E6%B3%95%E4%BA%BA%E8%AA%AA%E6%98%8E%E6%9C%83.pdf#page=11
+  tw.6568#e07:
+    locator: 資料中心高速傳輸應用
+    published_date: null
+    publisher: 宏觀微電子股份有限公司
+    quote_check: found
+    title: 光纖通訊
+    url: https://www.rafaelmicro.com/optical
+  tw.6568#e08:
+    locator: 設計服務介紹
+    published_date: null
+    publisher: 宏觀微電子股份有限公司
+    quote_check: found
+    title: 設計服務
+    url: https://www.rafaelmicro.com/design
+  tw.6568#e09:
+    locator: 產品總覽及 Matter 產品表
+    published_date: null
+    publisher: 宏觀微電子股份有限公司
+    quote_check: found
+    title: 無線連接晶片
+    url: https://www.rafaelmicro.com/iot
   tw.6568#e10:
-    locator: 第13頁，附註四（三）列入合併財務報告之子公司；所在地及全名另見附表三
-    published_date: '2026-07-28'
+    locator: 第12頁，ASIC service
+    published_date: '2025-12-18'
     publisher: 宏觀微電子股份有限公司
     quote_check: found
-    title: 宏觀微電子股份有限公司及子公司民國115年及114年第二季合併財務報告
-    url: https://www.rafaelmicro.com/wp-content/uploads/2026/08/%E4%B8%AD2026Q2%E8%B2%A1%E5%A0%B1.pdf
+    title: 2025年法人說明會簡報
+    url: https://www.rafaelmicro.com/files/shareholders/investor-conference/%E4%B8%AD2025%E5%B9%B4%E6%B3%95%E4%BA%BA%E8%AA%AA%E6%98%8E%E6%9C%83.pdf#page=12
   tw.6568#e11:
-    locator: 第13頁，附註四（三）子公司表；業務性質為射頻積體電路產品之業務推廣
-    published_date: '2026-07-28'
+    locator: 第46至47頁，產業現況與產品之各種發展趨勢，PON系列晶片
+    published_date: '2026-03-31'
     publisher: 宏觀微電子股份有限公司
     quote_check: found
-    title: 宏觀微電子股份有限公司及子公司民國115年及114年第二季合併財務報告
-    url: https://www.rafaelmicro.com/wp-content/uploads/2026/08/%E4%B8%AD2026Q2%E8%B2%A1%E5%A0%B1.pdf
+    title: 民國114年度年報
+    url: https://www.rafaelmicro.com/files/finance/annual-reports/%E4%B8%AD%E6%B0%91%E5%9C%8B114%E5%B9%B4%E5%BA%A6%E5%B9%B4%E5%A0%B1.pdf#page=51
   tw.6568#e12:
-    locator: 第13頁，附註四（三）子公司表；完整公司名稱另見附表三
-    published_date: '2026-07-28'
+    locator: 跨阻放大器、雷射驅動器及應用領域
+    published_date: null
     publisher: 宏觀微電子股份有限公司
     quote_check: found
-    title: 宏觀微電子股份有限公司及子公司民國115年及114年第二季合併財務報告
-    url: https://www.rafaelmicro.com/wp-content/uploads/2026/08/%E4%B8%AD2026Q2%E8%B2%A1%E5%A0%B1.pdf
+    title: 光纖通訊
+    url: https://www.rafaelmicro.com/optical
   tw.6568#e13:
-    locator: 第13頁，附註四（三）子公司表；業務性質為射頻積體電路產品之技術諮詢及服務
-    published_date: '2026-07-28'
+    locator: 第3頁，產品組合
+    published_date: '2025-12-18'
     publisher: 宏觀微電子股份有限公司
     quote_check: found
-    title: 宏觀微電子股份有限公司及子公司民國115年及114年第二季合併財務報告
-    url: https://www.rafaelmicro.com/wp-content/uploads/2026/08/%E4%B8%AD2026Q2%E8%B2%A1%E5%A0%B1.pdf
+    title: 2025年法人說明會簡報
+    url: https://www.rafaelmicro.com/files/shareholders/investor-conference/%E4%B8%AD2025%E5%B9%B4%E6%B3%95%E4%BA%BA%E8%AA%AA%E6%98%8E%E6%9C%83.pdf#page=3
   tw.6568#e14:
-    locator: 第13頁，附註四（三）子公司表；業務性質為射頻積體電路產品之設計與銷售
+    locator: 第31頁，附註七，關係人名稱及關係
     published_date: '2026-07-28'
     publisher: 宏觀微電子股份有限公司
     quote_check: found
-    title: 宏觀微電子股份有限公司及子公司民國115年及114年第二季合併財務報告
-    url: https://www.rafaelmicro.com/wp-content/uploads/2026/08/%E4%B8%AD2026Q2%E8%B2%A1%E5%A0%B1.pdf
-  tw.6568#e2:
-    locator: 公司介紹，電視與機上盒接收晶片段落
-    published_date: null
-    publisher: Rafael Micro
-    quote_check: found
-    title: Company Overview
-    url: https://www.rafaelmicro.com/company-overview/
-  tw.6568#e3:
-    locator: 'Satellite TV Signal: Reception'
-    published_date: null
-    publisher: Rafael Micro
-    quote_check: found
-    title: Satellite
-    url: https://www.rafaelmicro.com/satellite/
-  tw.6568#e4:
-    locator: 首段，光通訊產品類型
-    published_date: null
-    publisher: Rafael Micro
-    quote_check: found
-    title: Optical Networking
-    url: https://www.rafaelmicro.com/optical-networking/
-  tw.6568#e5:
-    locator: Data Center 小節
-    published_date: null
-    publisher: Rafael Micro
-    quote_check: found
-    title: Optical Networking
-    url: https://www.rafaelmicro.com/optical-networking/
-  tw.6568#e6:
-    locator: 首段，產品應用市場
-    published_date: null
-    publisher: Rafael Micro
-    quote_check: found
-    title: Optical Networking
-    url: https://www.rafaelmicro.com/optical-networking/
-  tw.6568#e7:
-    locator: 產品介紹首段，低功耗藍牙及多協議無線產品
-    published_date: null
-    publisher: Rafael Micro
-    quote_check: found
-    title: IOT Connectivity
-    url: https://www.rafaelmicro.com/rf-connectivity/
-  tw.6568#e8:
-    locator: RT584L 產品表，Function 欄
-    published_date: null
-    publisher: Rafael Micro
-    quote_check: found
-    title: IOT Connectivity
-    url: https://www.rafaelmicro.com/rf-connectivity/
-  tw.6568#e9:
-    locator: 第31頁，附註七（一）母公司與最終控制者
+    title: 民國115年第二季合併財務報告
+    url: https://www.rafaelmicro.com/files/finance/reports/%E4%B8%AD2026Q2%E8%B2%A1%E5%A0%B1.pdf#page=31
+  tw.6568#e15:
+    locator: 第32頁，附註七（三）1，營業收入，2026年及2025年上半年，新台幣仟元
     published_date: '2026-07-28'
     publisher: 宏觀微電子股份有限公司
     quote_check: found
-    title: 宏觀微電子股份有限公司及子公司民國115年及114年第二季合併財務報告
-    url: https://www.rafaelmicro.com/wp-content/uploads/2026/08/%E4%B8%AD2026Q2%E8%B2%A1%E5%A0%B1.pdf
+    title: 民國115年第二季合併財務報告
+    url: https://www.rafaelmicro.com/files/finance/reports/%E4%B8%AD2026Q2%E8%B2%A1%E5%A0%B1.pdf#page=32
+  tw.6568#e16:
+    locator: 第49頁，附表三，大陸投資資訊，深圳市傲科宏芯技術有限公司
+    published_date: '2026-07-28'
+    publisher: 宏觀微電子股份有限公司
+    quote_check: found
+    title: 民國115年第二季合併財務報告
+    url: https://www.rafaelmicro.com/files/finance/reports/%E4%B8%AD2026Q2%E8%B2%A1%E5%A0%B1.pdf#page=49
+  tw.6568#e17:
+    locator: 第32頁，附註七（三）4，勞務收入，2026年及2025年上半年，新台幣仟元
+    published_date: '2026-07-28'
+    publisher: 宏觀微電子股份有限公司
+    quote_check: found
+    title: 民國115年第二季合併財務報告
+    url: https://www.rafaelmicro.com/files/finance/reports/%E4%B8%AD2026Q2%E8%B2%A1%E5%A0%B1.pdf#page=32
+  tw.6568#e18:
+    locator: 新聞稿首段
+    published_date: '2021-02-01'
+    publisher: 晶心科技股份有限公司
+    quote_check: found
+    title: 晶心科技和宏觀微電子宣佈建立戰略合作夥伴關係
+    url: https://www.andestech.com/tw/2021/02/01/%E6%99%B6%E5%BF%83%E7%A7%91%E6%8A%80%E5%92%8C%E5%AE%8F%E8%A7%80%E5%BE%AE%E9%9B%BB%E5%AD%90%E5%AE%A3%E4%BD%88%E5%BB%BA%E7%AB%8B%E6%88%B0%E7%95%A5%E5%90%88%E4%BD%9C%E5%A4%A5%E4%BC%B4%E9%97%9C%E4%BF%82/
+  tw.6568#e19:
+    locator: 亞矽科技
+    published_date: null
+    publisher: 宏觀微電子股份有限公司
+    quote_check: found
+    title: 經銷夥伴
+    url: https://www.rafaelmicro.com/partners
+  tw.6568#e20:
+    locator: 華立企業
+    published_date: null
+    publisher: 宏觀微電子股份有限公司
+    quote_check: found
+    title: 經銷夥伴
+    url: https://www.rafaelmicro.com/partners
+  tw.6568#e21:
+    locator: 第48頁，產品之競爭情形
+    published_date: '2026-03-31'
+    publisher: 宏觀微電子股份有限公司
+    quote_check: not_found
+    title: 民國114年度年報
+    url: https://www.rafaelmicro.com/wp-content/uploads/2026/08/%E4%B8%AD%E6%B0%91%E5%9C%8B114%E5%B9%B4%E5%BA%A6%E5%B9%B4%E5%A0%B1.pdf#page=53
+  tw.6568#e22:
+    locator: Products，Silicon Tuners
+    published_date: null
+    publisher: AltoBeam Inc.
+    quote_check: found
+    title: AltoBeam Products and Company Profile
+    url: https://www.altobeam.com/en/
+  tw.6568#e23:
+    locator: 第11頁，附註一，公司沿革
+    published_date: '2026-07-28'
+    publisher: 宏觀微電子股份有限公司
+    quote_check: found
+    title: 民國115年第二季合併財務報告
+    url: https://www.rafaelmicro.com/files/finance/reports/%E4%B8%AD2026Q2%E8%B2%A1%E5%A0%B1.pdf#page=11
+  tw.6568#e24:
+    locator: 第48頁，附表二，漢唐股份有限公司
+    published_date: '2026-07-28'
+    publisher: 宏觀微電子股份有限公司
+    quote_check: found
+    title: 民國115年第二季合併財務報告
+    url: https://www.rafaelmicro.com/files/finance/reports/%E4%B8%AD2026Q2%E8%B2%A1%E5%A0%B1.pdf#page=48
+  tw.6568#e25:
+    locator: 第13頁，列入合併財務報表的子公司，韓國子公司
+    published_date: '2026-07-28'
+    publisher: 宏觀微電子股份有限公司
+    quote_check: found
+    title: 民國115年第二季合併財務報告
+    url: https://www.rafaelmicro.com/files/finance/reports/%E4%B8%AD2026Q2%E8%B2%A1%E5%A0%B1.pdf#page=13
+  tw.6568#e26:
+    locator: 第48頁，附表二，宏宇股份有限公司
+    published_date: '2026-07-28'
+    publisher: 宏觀微電子股份有限公司
+    quote_check: found
+    title: 民國115年第二季合併財務報告
+    url: https://www.rafaelmicro.com/files/finance/reports/%E4%B8%AD2026Q2%E8%B2%A1%E5%A0%B1.pdf#page=48
+  tw.6568#e27:
+    locator: 第13頁，列入合併財務報表的子公司，深圳宏觀微系統科技
+    published_date: '2026-07-28'
+    publisher: 宏觀微電子股份有限公司
+    quote_check: found
+    title: 民國115年第二季合併財務報告
+    url: https://www.rafaelmicro.com/files/finance/reports/%E4%B8%AD2026Q2%E8%B2%A1%E5%A0%B1.pdf#page=13
+  tw.6568#e28:
+    locator: 第13頁，列入合併財務報表的子公司，深圳市宏芯智聯集成電路
+    published_date: '2026-07-28'
+    publisher: 宏觀微電子股份有限公司
+    quote_check: found
+    title: 民國115年第二季合併財務報告
+    url: https://www.rafaelmicro.com/files/finance/reports/%E4%B8%AD2026Q2%E8%B2%A1%E5%A0%B1.pdf#page=13
+  tw.6568#e29:
+    locator: 重大訊息說明第1至4項
+    published_date: '2024-06-26'
+    publisher: 宏觀微電子股份有限公司（銀行證券資料庫轉載）
+    quote_check: unreachable
+    title: 本公司董事會決議向非關係人取得不動產
+    url: https://www.1458.com.tw/newsD389792.html
+  tw.6568#e30:
+    locator: 附表二，取得不動產之金額達揭露門檻者
+    published_date: '2025-02-14'
+    publisher: 宏觀微電子股份有限公司
+    quote_check: not_found
+    title: 民國113年度合併財務報告
+    url: https://www.rafaelmicro.com/wp-content/uploads/2025/09/%E4%B8%AD2024Q4%E8%B2%A1%E5%A0%B1-%E5%90%88%E4%BD%B5.pdf#page=58

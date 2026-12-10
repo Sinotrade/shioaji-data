@@ -18,23 +18,47 @@ industry:
   l3_name: 量測、檢測與科學儀器
   l3_name_en: Test, Measurement & Scientific Instruments
 primary_chain_position: not_applicable
-summary_short: 以生產測試設備與解決方案為主，另提供5G毫米波天線模組及無線電單元。
-summary_long: 倚強科以生產測試設備與解決方案為主要業務，應用涵蓋消費性電子、車用電子及AI伺服器。產品包括T3000板級測試設備與伺服器主機板測試方案，用於電路板及主機板檢測。射頻產品有UDCX-2430升降頻器；通訊產品包括TITAN毫米波天線模組與ALBIZIA FR2開放式無線電單元，分別提供5G射頻模組與無線電單元方案。2026年上半年合併財報將收入區分為商品銷售及勞務收入，商品銷售金額高於勞務收入。
+summary_short: 以電子產品自動化測試設備為主要收入，涵蓋消費電子、車用電子與AI伺服器，另開發5G毫米波產品。
+summary_long: 倚強科技銷售自動化測試設備，2025年年報將新台幣17.03億元營收全數列入此產品類別。公司提供標準化與客製化的軟硬體測試方案，應用涵蓋手機、平板、AR眼鏡及車用電子。AI伺服器方案包含主機板與GPU板的功能測試，相關業務占2026年上半年營收約21%。在5G通訊領域，公司開發NOVA毫米波天線模組，與義傳科技共同開發ALBIZIA FR2開放式無線電單元平台。艾瑞克森資本為最終母公司，倚強透過全資子公司弘騏科技持有深圳振云51%股權，由深圳振云製造及銷售精密測試設備。
 segments:
 - evidence_ids:
-  - e8
-  id: seg.goods
-  name: 商品銷售
-  period: 2026H1
-  revenue_share_pct: null
+  - e01
+  id: automated_test
+  name: 自動化測試設備
+  period: 2025全年
+  revenue_share_pct: 100
 - evidence_ids:
-  - e8
-  id: seg.services
-  name: 勞務收入
-  period: 2026H1
+  - e03
+  id: consumer_test
+  name: 消費電子測試（手機、穿戴裝置及其他消費電子）
+  period: 2026上半年
+  revenue_share_pct: 58
+- evidence_ids:
+  - e03
+  id: ar_test
+  name: AR眼鏡測試
+  period: 2026上半年
+  revenue_share_pct: 16
+- evidence_ids:
+  - e03
+  - e04
+  id: ai_server_test
+  name: AI伺服器測試
+  period: 2026上半年
+  revenue_share_pct: 21
+- evidence_ids:
+  - e08
+  - e09
+  id: mmwave
+  name: 5G毫米波通訊產品
+  period: null
   revenue_share_pct: null
-main_theme: theme.5g
+main_theme: theme.ai_server
 themes:
+- also: []
+  stage: assembly
+  theme: theme.ai_server
+  tier: downstream
 - also:
   - stage: equipment
     tier: midstream
@@ -42,146 +66,695 @@ themes:
   theme: theme.5g
   tier: upstream
 relations:
-  parents:
-  - as_of: '2026-06-30'
+  customers:
+  - as_of: '2026-09-30'
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 母公司
+    detail: 集團內銷貨
     details:
-    - 母公司
-    edge: e045af335f29d
+    - 集團內銷貨
+    edge: e1490f20e3731
     evidence_level: primary
-    id: org.艾瑞克森資本股份有限公司
+    id: org.trantest-enterprise-india
+    name: Trantest Enterprise (India) Private Limited
+    ranking_basis: disclosed
+    share_basis: revenue
+    share_pct: 23
+    weight: 1
+  - as_of: '2026-09-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 集團內技術服務及勞務
+    details:
+    - 集團內技術服務及勞務
+    edge: e59473e23b45e
+    evidence_level: primary
+    id: org.hongqi-technology
+    name: 弘騏科技有限公司
+    ranking_basis: disclosed
+    share_basis: revenue
+    share_pct: 14
+    weight: 1
+  - as_of: '2026-09-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 集團內技術服務及勞務
+    details:
+    - 集團內技術服務及勞務
+    edge: ea86dda3636f4
+    evidence_level: primary
+    id: org.trantest-precision-china
+    name: 深圳市振云精密測試設備有限公司
+    ranking_basis: disclosed
+    share_basis: revenue
+    share_pct: 14
+    weight: 1
+  parents:
+  - as_of: '2026-09-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 最終母公司
+    details:
+    - 最終母公司
+    edge: e25ead269233a
+    evidence_level: primary
+    id: org.ericsson-capital
     name: 艾瑞克森資本股份有限公司
     ranking_basis: unranked
     share_basis: null
     share_pct: null
     weight: 1
-  subsidiaries:
-  - as_of: '2026-06-30'
+  partners:
+  - as_of: 2026-12
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 直接持股100%的新加坡子公司
+    detail: 5G FR2訊號測試整合
     details:
-    - 直接持股100%的新加坡子公司
-    edge: ed3f8c178b22c
+    - 5G FR2訊號測試整合
+    edge: e8c0e64797a42
     evidence_level: primary
-    id: org.aethertek-singapore-private-limited
+    id: org.amarisoft
+    name: Amarisoft
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-03-03'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 5G FR2開放式無線電單元測試驗證
+    details:
+    - 5G FR2開放式無線電單元測試驗證
+    edge: e5a08e7889613
+    evidence_level: primary
+    id: org.litepoint
+    name: LitePoint
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-06-04'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 共同開發FR2 O-RU參考平台
+    details:
+    - 共同開發FR2 O-RU參考平台
+    edge: e4fa676ac034f
+    evidence_level: primary
+    id: org.metanoia-communications
+    name: Metanoia Communications, Inc.
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-03-31'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 相位陣列天線校準展示
+    details:
+    - 相位陣列天線校準展示
+    edge: e53dae2c90209
+    evidence_level: primary
+    id: org.rohde-schwarz
+    name: Rohde & Schwarz
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-06-04'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: FR2 Open RAN方案整合
+    details:
+    - FR2 Open RAN方案整合
+    edge: ee527e849bfae
+    evidence_level: primary
+    id: org.synaxg
+    name: SynaXG
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2024-07-16'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 和碩5G事業部的FR2無線電單元概念驗證
+    details:
+    - 和碩5G事業部的FR2無線電單元概念驗證
+    edge: ea80f51c9b383
+    evidence_level: primary
+    id: tw.4938
+    name: 和碩
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2025-07-11'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 端到端毫米波解決方案
+    details:
+    - 端到端毫米波解決方案
+    edge: e57049c7f02d1
+    evidence_level: primary
+    id: tw.6558
+    name: 興能高
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  subsidiaries:
+  - as_of: '2026-09-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 新加坡精密測試設備銷售子公司
+    details:
+    - 新加坡精密測試設備銷售子公司
+    edge: e4db578e29596
+    evidence_level: primary
+    id: org.aethertek-singapore
     name: Aethertek (Singapore) Private Limited.
     ranking_basis: unranked
     share_basis: null
     share_pct: null
     weight: 1
-  - as_of: '2026-06-30'
+  - as_of: '2026-09-30'
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 直接持股99%的印度子公司
+    detail: 香港精密測試設備銷售子公司
     details:
-    - 直接持股99%的印度子公司
-    edge: e0a3d3e7a2268
+    - 香港精密測試設備銷售子公司
+    edge: e084d41ecb081
     evidence_level: primary
-    id: org.trantest-enterprise-india-private-limited
-    name: Trantest Enterprise (India) Private Limited
-    ranking_basis: unranked
-    share_basis: null
-    share_pct: null
-    weight: 1
-  - as_of: '2026-06-30'
-    confidence: ai_cross_checked
-    counterparty_shares: []
-    detail: 直接持股100%的子公司
-    details:
-    - 直接持股100%的子公司
-    edge: efb72252968f8
-    evidence_level: primary
-    id: org.弘騏科技有限公司
+    id: org.hongqi-technology
     name: 弘騏科技有限公司
     ranking_basis: unranked
     share_basis: null
     share_pct: null
     weight: 1
+  - as_of: '2026-09-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 台灣精密測試設備製造子公司
+    details:
+    - 台灣精密測試設備製造子公司
+    edge: e42b2328e82cf
+    evidence_level: primary
+    id: org.topone-automatic
+    name: 佰冠自動化股份有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-09-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 印度精密測試設備銷售子公司
+    details:
+    - 印度精密測試設備銷售子公司
+    edge: e3c7fa0a83fc6
+    evidence_level: primary
+    id: org.trantest-enterprise-india
+    name: Trantest Enterprise (India) Private Limited
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-09-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 越南精密測試設備銷售子公司
+    details:
+    - 越南精密測試設備銷售子公司
+    edge: ef0b4be03d04f
+    evidence_level: primary
+    id: org.trantest-enterprise-vietnam
+    name: Trantest Enterprise (Vietnam) Company Limited
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-09-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 香港間接全資子公司
+    details:
+    - 香港間接全資子公司
+    edge: e9135699d12a5
+    evidence_level: primary
+    id: org.trantest-intelligence
+    name: 振云智能設備股份有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-09-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 由香港振云智能設備全資持有的江門子公司
+    details:
+    - 由香港振云智能設備全資持有的江門子公司
+    edge: e1e6259efba46
+    evidence_level: primary
+    id: org.trantest-intelligence-jiangmen
+    name: 江門市振云智能設備有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-09-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 深圳精密測試設備製造及銷售子公司
+    details:
+    - 深圳精密測試設備製造及銷售子公司
+    edge: eb7855969cb3a
+    evidence_level: primary
+    id: org.trantest-precision-china
+    name: 深圳市振云精密測試設備有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  suppliers:
+  - as_of: '2023-01-12'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: Keysight Open RAN Studio測試方案
+    details:
+    - Keysight Open RAN Studio測試方案
+    edge: e5b3569116370
+    evidence_level: primary
+    id: us.KEYS
+    name: Keysight Technologies Inc.
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  transactions:
+  - amount: 美金500萬元
+    as_of: '2026-07-01'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 設立及注資新加坡子公司
+    details:
+    - 設立及注資新加坡子公司
+    edge: e73c3c41ea763
+    event_date: '2026-03-04'
+    events:
+    - amount: 美金500萬元
+      detail: 設立及注資新加坡子公司
+      event_date: '2026-03-04'
+    evidence_level: primary
+    id: org.aethertek-singapore
+    name: Aethertek (Singapore) Private Limited.
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: null
+    as_of: '2026-09-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 倚強擬向弘騏購回佰冠自動化100%股權
+    details:
+    - 倚強擬向弘騏購回佰冠自動化100%股權
+    edge: eae7e4a059728
+    event_date: '2026-08-05'
+    events:
+    - amount: null
+      detail: 倚強擬向弘騏購回佰冠自動化100%股權
+      event_date: '2026-08-05'
+    evidence_level: primary
+    id: org.hongqi-technology
+    name: 弘騏科技有限公司
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: 美金34.5萬元
+    as_of: '2025-12-31'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 2025年集團內注資
+    details:
+    - 2025年集團內注資
+    edge: ebb473f2a6609
+    event_date: null
+    events:
+    - amount: 美金34.5萬元
+      detail: 2025年集團內注資
+      event_date: null
+    evidence_level: primary
+    id: org.topone-automatic
+    name: 佰冠自動化股份有限公司
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: 美金170萬元
+    as_of: '2026-05-06'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 擬由新加坡子公司辦理印度子公司增資
+    details:
+    - 擬由新加坡子公司辦理印度子公司增資
+    edge: e882637c83854
+    event_date: '2026-05-06'
+    events:
+    - amount: 美金170萬元
+      detail: 擬由新加坡子公司辦理印度子公司增資
+      event_date: '2026-05-06'
+    evidence_level: primary
+    id: org.trantest-enterprise-india
+    name: Trantest Enterprise (India) Private Limited
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: 美金30萬元
+    as_of: '2024-12-31'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 設立並注資越南子公司
+    details:
+    - 設立並注資越南子公司
+    edge: e29b6dd2a1d1b
+    event_date: '2024-02-16'
+    events:
+    - amount: 美金30萬元
+      detail: 設立並注資越南子公司
+      event_date: '2024-02-16'
+    evidence_level: primary
+    id: org.trantest-enterprise-vietnam
+    name: Trantest Enterprise (Vietnam) Company Limited
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: 美金1,500萬元上限
+    as_of: '2026-09-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 深圳子公司分次增資授權
+    details:
+    - 深圳子公司分次增資授權
+    edge: ef8b2db81c8eb
+    event_date: '2026-05-06'
+    events:
+    - amount: 美金1,500萬元上限
+      detail: 深圳子公司分次增資授權
+      event_date: '2026-05-06'
+    evidence_level: primary
+    id: org.trantest-precision-china
+    name: 深圳市振云精密測試設備有限公司
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+unresolved_mentions:
+- 北美消費電子品牌及代工廠
+- 採用AR眼鏡測試方案的北美社群平台客戶
+- 採用AI伺服器測試方案的雲端服務商及其合作系統廠
+- 2025年年報匿名主要銷貨客戶 Manufacturer A and F、Ma…
+- 2025年年報匿名主要進貨供應商 Manufacturer Z
 website: https://www.aether-tek.com/
 tax_id: '86865138'
 incorporated: '1992-09-04'
 listed: '2004-03-19'
-as_of: '2026-10-18'
+as_of: '2026-12-03'
 confidence: ai_cross_checked
 has_research: true
 evidence:
+  tw.3219#e01:
+    locator: 第99頁，營業比重
+    published_date: '2026-05-22'
+    publisher: 倚強科技股份有限公司
+    quote_check: unreachable
+    title: 倚強科技2025年度年報（英文版）
+    url: https://doc.twse.com.tw/pdf/2025_3219_20260522FE4_20261122_090745.pdf#page=101
+  tw.3219#e02:
+    locator: 第9頁，114年度營業報告書
+    published_date: null
+    publisher: 倚強科技股份有限公司
+    quote_check: found
+    title: 倚強科技115年股東常會議事手冊
+    url: https://www.aether-tek.com/wp-content/uploads/2026/06/R1504000171%E5%80%9A%E5%BC%B7%E7%A7%91%E6%8A%80%E6%89%8B%E5%86%8A%E4%B8%8A.pdf#page=11
+  tw.3219#e03:
+    locator: 法說會報導，客戶結構段
+    published_date: '2026-08-28'
+    publisher: MoneyDJ理財網
+    quote_check: found
+    title: 倚強科AI伺服器占比拚逾3成，訂單能見度至2030年
+    url: https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=c79d23fc-583e-45b3-bdb9-81bf606207dd
+  tw.3219#e04:
+    locator: 機構設計服務
+    published_date: null
+    publisher: 倚強科技股份有限公司
+    quote_check: found
+    title: 板端功能測試
+    url: https://www.aether-tek.com/zh/solution/server/bft/
+  tw.3219#e05:
+    locator: 法說會報導，生產測試解決方案段
+    published_date: '2026-08-27'
+    publisher: 經濟日報
+    quote_check: found
+    title: 倚強科訂單看到2030年
+    url: https://money.udn.com/money/amp/story/11074/9718530
+  tw.3219#e06:
+    locator: T1000產品說明
+    published_date: null
+    publisher: 倚強科技股份有限公司
+    quote_check: found
+    title: T1000
+    url: https://www.aether-tek.com/zh/services/t1000/
+  tw.3219#e07:
+    locator: Signaling Test
+    published_date: null
+    publisher: 倚強科技股份有限公司
+    quote_check: found
+    title: mmWave Test
+    url: https://www.aether-tek.com/solution/mmwave/
+  tw.3219#e08:
+    locator: NOVA現場展示
+    published_date: '2026-03-05'
+    publisher: 倚強科技股份有限公司
+    quote_check: found
+    title: Aethertek 順利參展 MWC Barcelona 2026 通訊大會
+    url: https://www.aether-tek.com/zh/aethertek-at-mwc-barcelona-2026-2/
+  tw.3219#e09:
+    locator: ALBIZIA平台段
+    published_date: '2026-06-04'
+    publisher: Metanoia Communications
+    quote_check: found
+    title: SynaXG, Aethertek, and Metanoia Announce Industry’s Powered FR2 Open RAN Solution
+    url: https://metanoia-comm.com/2026_computex_02/
   tw.3219#e10:
-    locator: 第16頁，附註十列入合併財務報告之子公司；首個持股欄為2026年6月30日
-    published_date: null
+    locator: 義傳與ALBIZIA展示
+    published_date: '2026-03-05'
     publisher: 倚強科技股份有限公司
     quote_check: found
-    title: 倚強科技股份有限公司及子公司民國115及114年第2季合併財務報告
-    url: https://www.aether-tek.com/wp-content/uploads/2026/07/2026Q2_%E5%80%9A%E5%BC%B7%E7%A7%91%E6%8A%80%E5%90%88%E4%BD%B5%E4%B8%AD%E6%96%87FR.pdf
+    title: Aethertek 順利參展 MWC Barcelona 2026 通訊大會
+    url: https://www.aether-tek.com/zh/aethertek-at-mwc-barcelona-2026-2/
   tw.3219#e11:
-    locator: 第16頁，子公司表；投資公司欄同上為本公司，首個持股欄為2026年6月30日
-    published_date: null
+    locator: 三方合作及概念驗證段
+    published_date: '2024-07-16'
     publisher: 倚強科技股份有限公司
     quote_check: found
-    title: 倚強科技股份有限公司及子公司民國115及114年第2季合併財務報告
-    url: https://www.aether-tek.com/wp-content/uploads/2026/07/2026Q2_%E5%80%9A%E5%BC%B7%E7%A7%91%E6%8A%80%E5%90%88%E4%BD%B5%E4%B8%AD%E6%96%87FR.pdf
+    title: 'Leading the Wave: Taiwanese companies join forces to expand 5G Access Networking'
+    url: https://www.aether-tek.com/leading-the-wave-taiwanese-companies-join-forces-to-expand-5g-access-networking/
   tw.3219#e12:
-    locator: 第16頁，子公司表；投資公司欄同上為本公司，首個持股欄為2026年6月30日
+    locator: LitePoint副總裁引述
+    published_date: '2026-03-03'
+    publisher: LitePoint
+    quote_check: found
+    title: LitePoint, Aethertek, and Metanoia Announce Joint Collaboration to Create High Bandwidth Technology for Dense Environments
+    url: https://www.litepoint.com/press-release/litepoint-aethertek-and-metanoia-announce-joint-collaboration-to-create-high-bandwidth-technology-for-dense-environments/
+  tw.3219#e13:
+    locator: 聯合發布新聞稿，倚強代表引述
+    published_date: '2026-06-04'
+    publisher: Metanoia，透過PR Newswire發布
+    quote_check: found
+    title: SynaXG, Aethertek, and Metanoia Announce Industry's Powered FR2 Open RAN Solution
+    url: https://www.prnewswire.com/apac/news-releases/synaxg-aethertek-and-metanoia-announce-industrys-powered-fr2-open-ran-solution-302791047.html
+  tw.3219#e14:
+    locator: 展示內容首段
+    published_date: '2026-03-31'
+    publisher: 倚強科技股份有限公司
+    quote_check: found
+    title: 倚強受邀在 Rohde & Schwarz 舉辦的 Satcom Forum 展出陣列天線應用
+    url: https://www.aether-tek.com/zh/aethertek-invited-to-showcase-phased-array-antenna-applications-at-the-rohde-schwarz-satcom-forum/
+  tw.3219#e15:
+    locator: Signaling Test
     published_date: null
     publisher: 倚強科技股份有限公司
     quote_check: found
-    title: 倚強科技股份有限公司及子公司民國115及114年第2季合併財務報告
-    url: https://www.aether-tek.com/wp-content/uploads/2026/07/2026Q2_%E5%80%9A%E5%BC%B7%E7%A7%91%E6%8A%80%E5%90%88%E4%BD%B5%E4%B8%AD%E6%96%87FR.pdf
-  tw.3219#e2:
-    locator: 關於我們
+    title: mmWave Test
+    url: https://www.aether-tek.com/solution/mmwave/
+  tw.3219#e16:
+    locator: 參展合作方案段
+    published_date: '2025-07-11'
+    publisher: 倚強科技股份有限公司
+    quote_check: found
+    title: Aethertek and Metanoia Join Forces to Exhibit at MWC Shanghai 2025
+    url: https://www.aether-tek.com/aethertek-and-metanoia-join-forces-to-exhibit-at-mwc-shanghai-2025/
+  tw.3219#e17:
+    locator: 新聞稿重點
+    published_date: '2023-01-12'
+    publisher: Keysight Technologies, Inc.
+    quote_check: unreachable
+    title: Keysight Enables Aethertek to Validate Performance of 5G Millimeter Wave Open RAN Radio Units
+    url: https://www.keysight.com/se/en/about/newsroom/news-releases/2023/0112-pr23-003-keysight-enables-aethertek-to-validate-performance.html
+  tw.3219#e18:
+    locator: 第47頁，附註七（一）母公司
+    published_date: '2026-11-10'
+    publisher: 倚強科技股份有限公司
+    quote_check: found
+    title: 倚強科技及子公司115年第三季合併財務報告
+    url: https://www.aether-tek.com/wp-content/uploads/2026/07/%E5%80%9A%E5%BC%B7%E7%A7%91%E6%8A%80_115Q3%E8%B2%A1%E5%A0%B1%E9%9B%BB%E5%AD%90%E6%9B%B8.pdf#page=47
+  tw.3219#e19:
+    locator: 附表五，被投資公司資訊，弘騏科技列
+    published_date: '2026-11-10'
+    publisher: 倚強科技股份有限公司
+    quote_check: found
+    title: 倚強科技及子公司115年第三季合併財務報告
+    url: https://www.aether-tek.com/wp-content/uploads/2026/07/%E5%80%9A%E5%BC%B7%E7%A7%91%E6%8A%80_115Q3%E8%B2%A1%E5%A0%B1%E9%9B%BB%E5%AD%90%E6%9B%B8.pdf#page=62
+  tw.3219#e20:
+    locator: 第14頁，附註四（三）合併基礎，弘騏持股列
+    published_date: '2026-11-10'
+    publisher: 倚強科技股份有限公司
+    quote_check: found
+    title: 倚強科技及子公司115年第三季合併財務報告
+    url: https://www.aether-tek.com/wp-content/uploads/2026/07/%E5%80%9A%E5%BC%B7%E7%A7%91%E6%8A%80_115Q3%E8%B2%A1%E5%A0%B1%E9%9B%BB%E5%AD%90%E6%9B%B8.pdf#page=14
+  tw.3219#e21:
+    locator: 第14頁，合併子公司表註3
+    published_date: '2026-11-10'
+    publisher: 倚強科技股份有限公司
+    quote_check: found
+    title: 倚強科技及子公司115年第三季合併財務報告
+    url: https://www.aether-tek.com/wp-content/uploads/2026/07/%E5%80%9A%E5%BC%B7%E7%A7%91%E6%8A%80_115Q3%E8%B2%A1%E5%A0%B1%E9%9B%BB%E5%AD%90%E6%9B%B8.pdf#page=14
+  tw.3219#e22:
+    locator: 第14頁，合併子公司表，印度子公司列
+    published_date: '2026-11-10'
+    publisher: 倚強科技股份有限公司
+    quote_check: found
+    title: 倚強科技及子公司115年第三季合併財務報告
+    url: https://www.aether-tek.com/wp-content/uploads/2026/07/%E5%80%9A%E5%BC%B7%E7%A7%91%E6%8A%80_115Q3%E8%B2%A1%E5%A0%B1%E9%9B%BB%E5%AD%90%E6%9B%B8.pdf#page=14
+  tw.3219#e23:
+    locator: 附表五，被投資公司資訊，越南子公司列
+    published_date: '2026-11-10'
+    publisher: 倚強科技股份有限公司
+    quote_check: found
+    title: 倚強科技及子公司115年第三季合併財務報告
+    url: https://www.aether-tek.com/wp-content/uploads/2026/07/%E5%80%9A%E5%BC%B7%E7%A7%91%E6%8A%80_115Q3%E8%B2%A1%E5%A0%B1%E9%9B%BB%E5%AD%90%E6%9B%B8.pdf#page=62
+  tw.3219#e24:
+    locator: 第14頁，合併子公司表，新加坡子公司列
+    published_date: '2026-11-10'
+    publisher: 倚強科技股份有限公司
+    quote_check: found
+    title: 倚強科技及子公司115年第三季合併財務報告
+    url: https://www.aether-tek.com/wp-content/uploads/2026/07/%E5%80%9A%E5%BC%B7%E7%A7%91%E6%8A%80_115Q3%E8%B2%A1%E5%A0%B1%E9%9B%BB%E5%AD%90%E6%9B%B8.pdf#page=14
+  tw.3219#e25:
+    locator: 附表二，倚強對印度子公司銷貨列
+    published_date: '2026-11-10'
+    publisher: 倚強科技股份有限公司
+    quote_check: found
+    title: 倚強科技及子公司115年第三季合併財務報告
+    url: https://www.aether-tek.com/wp-content/uploads/2026/07/%E5%80%9A%E5%BC%B7%E7%A7%91%E6%8A%80_115Q3%E8%B2%A1%E5%A0%B1%E9%9B%BB%E5%AD%90%E6%9B%B8.pdf#page=59
+  tw.3219#e26:
+    locator: 附表二，倚強對深圳振云交易列
+    published_date: '2026-11-10'
+    publisher: 倚強科技股份有限公司
+    quote_check: found
+    title: 倚強科技及子公司115年第三季合併財務報告
+    url: https://www.aether-tek.com/wp-content/uploads/2026/07/%E5%80%9A%E5%BC%B7%E7%A7%91%E6%8A%80_115Q3%E8%B2%A1%E5%A0%B1%E9%9B%BB%E5%AD%90%E6%9B%B8.pdf#page=59
+  tw.3219#e27:
+    locator: 附表二，倚強對弘騏科技交易列
+    published_date: '2026-11-10'
+    publisher: 倚強科技股份有限公司
+    quote_check: found
+    title: 倚強科技及子公司115年第三季合併財務報告
+    url: https://www.aether-tek.com/wp-content/uploads/2026/07/%E5%80%9A%E5%BC%B7%E7%A7%91%E6%8A%80_115Q3%E8%B2%A1%E5%A0%B1%E9%9B%BB%E5%AD%90%E6%9B%B8.pdf#page=59
+  tw.3219#e28:
+    locator: 附註子公司，越南公司設立註3
     published_date: null
     publisher: 倚強科技股份有限公司
     quote_check: found
-    title: 關於倚強
-    url: https://www.aether-tek.com/zh/aethertek-story/
-  tw.3219#e3:
-    locator: 伺服器
-    published_date: null
+    title: 倚強科技及子公司113年第三季合併財務報告
+    url: https://www.aether-tek.com/wp-content/uploads/2024/06/113%E5%B9%B4Q3%E5%90%88%E4%BD%B5%E8%B2%A1%E5%A0%B1-%E4%B8%AD%E6%96%87.pdf#page=16
+  tw.3219#e29:
+    locator: 第31頁，附註九（一），佰冠自動化註2
+    published_date: '2026-03-04'
     publisher: 倚強科技股份有限公司
     quote_check: found
-    title: 伺服器測試解決方案
-    url: https://www.aether-tek.com/zh/solution/server/
-  tw.3219#e4:
-    locator: 產品介紹
-    published_date: null
-    publisher: 倚強科技股份有限公司
+    title: 倚強科技及子公司114年度合併財務報告
+    url: https://www.aether-tek.com/wp-content/uploads/2025/09/2025Q4%E5%90%88%E4%BD%B5%E8%B2%A1%E5%8B%99%E5%A0%B1%E5%91%8A-S.pdf#page=31
+  tw.3219#e30:
+    locator: 補公告第2至5點及補充說明
+    published_date: '2026-07-02'
+    publisher: 公開資訊觀測站重大訊息，台視財經轉載
     quote_check: found
-    title: T3000
-    url: https://www.aether-tek.com/zh/services/t3000/
-  tw.3219#e5:
-    locator: 產品介紹
-    published_date: null
-    publisher: 倚強科技股份有限公司
+    title: 倚強科取得Aethertek(Singapore)股權，計500萬美元（補公告）
+    url: https://www.ttv.com.tw/finance/view/default.asp?from=588&i=072026020843F1FFADBF95AC4F0B9A84C17A7E380CBBFD8F
+  tw.3219#e31:
+    locator: 更正公告第5點
+    published_date: '2026-07-01'
+    publisher: 公開資訊觀測站重大訊息，PChome股市轉載
+    quote_check: not_found
+    title: 更正公告：代子公司弘騏科技有限公司公告取得振云智能設備股份有限公司100%股權
+    url: https://pchome.megatime.com.tw/news/cat2/20260701/9700003219202607015.html
+  tw.3219#e32:
+    locator: 更正公告第5點
+    published_date: '2026-07-01'
+    publisher: 公開資訊觀測站重大訊息，PChome股市轉載
+    quote_check: not_found
+    title: 更正公告：代子公司振云智能設備股份有限公司公告取得江門市振云智能設備有限公司100%股權
+    url: https://pchome.megatime.com.tw/news/cat7/20260701/9700003219202607016.html
+  tw.3219#e33:
+    locator: 重大訊息第5點，交易金額
+    published_date: '2026-07-02'
+    publisher: 公開資訊觀測站重大訊息，MoneyDJ理財網轉載
     quote_check: found
-    title: UDCX-2430
-    url: https://www.aether-tek.com/zh/services/udcx-2430/
-  tw.3219#e6:
-    locator: 產品名稱及產品介紹
-    published_date: null
-    publisher: 倚強科技股份有限公司
+    title: 倚強科：弘騏科技取得深圳市振云精密測試設備股權，上限1500萬美元（補公告）
+    url: https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=67876901-17d1-486c-bfe8-67c09dee4d53&c=MB00
+  tw.3219#e34:
+    locator: 重大訊息第5點，發生緣由
+    published_date: '2026-05-06'
+    publisher: 公開資訊觀測站重大訊息，PChome股市轉載
+    quote_check: not_found
+    title: 公告本公司擬取消原由本公司增資印度子公司案，並改由新加坡子公司增資印度子公司案
+    url: https://pchome.megatime.com.tw/m/news/cat1/20260506/9700003219202605065.html
+  tw.3219#e35:
+    locator: 重大訊息第5點，發生緣由
+    published_date: '2026-07-02'
+    publisher: 公開資訊觀測站重大訊息，MoneyDJ理財網轉載
     quote_check: found
-    title: TITAN
-    url: https://www.aether-tek.com/zh/services/titan/
-  tw.3219#e7:
-    locator: 產品介紹
-    published_date: null
-    publisher: 倚強科技股份有限公司
+    title: 倚強科董事會通過Aethertek (Singapore)轉投資設立泰國子公司案，上限300萬美元
+    url: https://m.moneydj.com/f1a.aspx?a=f4c5012a-06e2-46fc-ba7d-70013a91b822&c=MB06
+  tw.3219#e36:
+    locator: 重大訊息案名
+    published_date: '2026-08-05'
+    publisher: 公開資訊觀測站重大訊息，MoneyDJ理財網轉載
     quote_check: found
-    title: ALBIZIA
-    url: https://www.aether-tek.com/zh/services/albizia/
-  tw.3219#e8:
-    locator: 第25頁，附註十九收入；各列依序為本季、去年同期、本年上半年及去年上半年，單位為新台幣仟元
-    published_date: null
-    publisher: 倚強科技股份有限公司
+    title: 同意本公司向弘騏科技有限公司購回佰冠自動化股份有限公司100%股權案
+    url: https://www.moneydj.com/KMDJ/news/newsviewer.aspx?a=574d0bdd-41c6-452a-8a06-7ca0b5adb582
+  tw.3219#e37:
+    locator: 重大訊息第7點，授權價格條件
+    published_date: '2026-08-05'
+    publisher: 公開資訊觀測站重大訊息，鉅亨網轉載
     quote_check: found
-    title: 倚強科技股份有限公司及子公司民國115及114年第2季合併財務報告
-    url: https://www.aether-tek.com/wp-content/uploads/2026/07/2026Q2_%E5%80%9A%E5%BC%B7%E7%A7%91%E6%8A%80%E5%90%88%E4%BD%B5%E4%B8%AD%E6%96%87FR.pdf
-  tw.3219#e9:
-    locator: 第37頁，附註二七關係人交易
-    published_date: null
-    publisher: 倚強科技股份有限公司
+    title: 倚強科：同意本公司向弘騏科技有限公司購回佰冠自動化股份有限公司100%股權案
+    url: https://news.cnyes.com/news/id/6561150
+  tw.3219#e38:
+    locator: 重大訊息第5點，發生緣由
+    published_date: '2026-09-17'
+    publisher: 公開資訊觀測站重大訊息，MoneyDJ理財網轉載
     quote_check: found
-    title: 倚強科技股份有限公司及子公司民國115及114年第2季合併財務報告
-    url: https://www.aether-tek.com/wp-content/uploads/2026/07/2026Q2_%E5%80%9A%E5%BC%B7%E7%A7%91%E6%8A%80%E5%90%88%E4%BD%B5%E4%B8%AD%E6%96%87FR.pdf
+    title: 公告通過本公司轉投資設立美國子公司案
+    url: https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=ba8db85d-0b9c-4016-ae23-51e0bea3d0b5

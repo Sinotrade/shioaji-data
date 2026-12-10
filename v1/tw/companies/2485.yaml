@@ -28,17 +28,34 @@ chain_stage:
   stage: equipment
   stage_name: 網通設備與系統
   tier: downstream
-primary_chain_position: downstream
-summary_short: 研發、製造及銷售衛星接收、有線電視傳輸與住宅寬頻設備。
-summary_long: 兆赫電子以數位有線視訊及衛星通訊傳輸系統相關產品的研發、製造與買賣為主要收入來源。衛星接收產品包括低雜訊降頻器與dCSS，住宅寬頻產品涵蓋G.hn轉接器、XGS-PON設備及Wi-Fi路由器；另提供有線電視放大器與ATSC 3.0機上盒。公司官網亦列示5G及物聯網裝置。2026年第一季合併財報將主要收入歸於數位有線及通訊產品部門，其他營運部門包括資訊軟體服務與智慧財產權開發等業務。
+primary_chain_position: midstream
+summary_short: 研製與銷售有線寬頻傳輸設備、數位視訊產品及衛星接收設備。
+summary_long: 兆赫研製與銷售通信網路設備，2025年年報將全年度營收歸入數位有線及通訊產品。依2025年12月法說會的產品口徑，當年前三季數位視訊轉換器占營收46%，數位有線寬頻傳輸系統占36%，數位衛星通訊傳輸系統占5%。兆赫自2025年第四季開始放量出貨1.8 GHz放大器給美國有線電視多系統營運商，另有可抽換式放大器模組及戶外分歧器等產品。住宅寬頻產品包括G.hn接取設備與XGS-PON、GPON光纖用戶端設備，衛星接收產品包括低雜訊降頻器。
 segments:
 - evidence_ids:
-  - e2
-  - e3
-  id: seg_communications
-  name: 數位有線及通訊產品
-  period: 2026-Q1
-  revenue_share_pct: null
+  - e02
+  id: video
+  name: 數位視訊轉換器產品
+  period: 2025-01至2025-09
+  revenue_share_pct: 46
+- evidence_ids:
+  - e03
+  id: cable
+  name: 數位有線寬頻傳輸系統
+  period: 2025-01至2025-09
+  revenue_share_pct: 36
+- evidence_ids:
+  - e04
+  id: satellite
+  name: 數位衛星通訊傳輸系統
+  period: 2025-01至2025-09
+  revenue_share_pct: 5
+- evidence_ids:
+  - e05
+  id: other
+  name: 其他
+  period: 2025-01至2025-09
+  revenue_share_pct: 13
 main_theme: theme.5g
 themes:
 - also: []
@@ -46,145 +63,454 @@ themes:
   theme: theme.5g
   tier: downstream
 relations:
-  subsidiaries:
-  - as_of: '2026-03-31'
+  competitors:
+  - as_of: '2026-01-13'
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 資訊軟體服務直接子公司
+    detail: 北美1.8 GHz有線寬頻骨幹設備
     details:
-    - 資訊軟體服務直接子公司
-    edge: e24f43f16c5cd
+    - 北美1.8 GHz有線寬頻骨幹設備
+    edge: e70204cd518f5
+    evidence_level: media
+    id: tw.8045
+    name: 達運光電
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  customers:
+  - as_of: 2008-09
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 傳統衛星電視低雜訊降頻器
+    details:
+    - 傳統衛星電視低雜訊降頻器
+    edge: e1fe76d88c609
     evidence_level: primary
-    id: org.jingluo-technology
+    id: org.directv
+    name: DIRECTV
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  partners:
+  - as_of: '2019-01-04'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: ZRA-003無線供電模組整合
+    details:
+    - ZRA-003無線供電模組整合
+    edge: e3181dd1062d2
+    evidence_level: primary
+    id: org.jjplus
+    name: jjPlus Corporation
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  subsidiaries:
+  - as_of: '2025-09-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 資訊軟體服務子公司
+    details:
+    - 資訊軟體服務子公司
+    edge: eedec27b788af
+    evidence_level: primary
+    id: org.akiranet
     name: 晶絡科技股份有限公司
     ranking_basis: unranked
     share_basis: null
     share_pct: null
     weight: 1
-  - as_of: '2026-03-31'
+  - as_of: '2025-09-30'
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 香港直接子公司
+    detail: 香港投資子公司
     details:
-    - 香港直接子公司
-    edge: ec4ccd21fd9fc
+    - 香港投資子公司
+    edge: e357414bc7594
     evidence_level: primary
-    id: org.zinwell-corporation-hk-limited
+    id: org.zinwell-corporation-hk
     name: ZINWELL CORPORATION (H.K.) LIMITED
     ranking_basis: unranked
     share_basis: null
     share_pct: null
     weight: 1
-  - as_of: '2026-03-31'
+  - as_of: '2025-09-30'
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 透過薩摩亞子公司持有的深圳孫公司
+    detail: 薩摩亞投資控股子公司
     details:
-    - 透過薩摩亞子公司持有的深圳孫公司
-    edge: ebe3558704d86
+    - 薩摩亞投資控股子公司
+    edge: eff11df3185c0
     evidence_level: primary
-    id: org.zinwell-electronics-shenzhen
-    name: 兆赫電子(深圳)有限公司
-    ranking_basis: unranked
-    share_basis: null
-    share_pct: null
-    weight: 1
-  - as_of: '2026-03-31'
-    confidence: ai_cross_checked
-    counterparty_shares: []
-    detail: 薩摩亞直接子公司
-    details:
-    - 薩摩亞直接子公司
-    edge: eaa05c61bdeed
-    evidence_level: primary
-    id: org.zinwell-holding-samoa-corporation
+    id: org.zinwell-holding-samoa
     name: ZINWELL HOLDING (SAMOA) CORPORATION
     ranking_basis: unranked
     share_basis: null
     share_pct: null
     weight: 1
+  - as_of: '2025-09-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 深圳有線及衛星設備產銷孫公司
+    details:
+    - 深圳有線及衛星設備產銷孫公司
+    edge: ec76f5267b3b4
+    evidence_level: primary
+    id: org.zinwell-shenzhen
+    name: 兆赫電子(深圳)有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  suppliers:
+  - as_of: 2005-03
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: Toshiba HDD-J35機上盒積體電路
+    details:
+    - Toshiba HDD-J35機上盒積體電路
+    edge: e96c9b183c932
+    evidence_level: other
+    id: org.broadcom-corporation
+    name: Broadcom Corporation
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2024-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 積體電路及放大器模組
+    details:
+    - 積體電路及放大器模組
+    edge: e85d69189a558
+    evidence_level: primary
+    id: org.promaster-technology
+    name: PROMASTER TECHNOLOGY CORP.
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2025-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 積體電路
+    details:
+    - 積體電路
+    edge: e110c2b948226
+    evidence_level: primary
+    id: org.world-peace-industrial-group
+    name: World Peace Industrial Group
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2025-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 印刷電路板
+    details:
+    - 印刷電路板
+    edge: e682f2d81c9b9
+    evidence_level: primary
+    id: tw.4909
+    name: 新復興
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2019-01-15'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: G.hn Wave-2電力線通訊方案
+    details:
+    - G.hn Wave-2電力線通訊方案
+    edge: e9c35ade38778
+    evidence_level: primary
+    id: us.MXL
+    name: MaxLinear, Inc.
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  transactions:
+  - amount: null
+    as_of: '2025-04-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 擬向破產受託人取得晶絡科技11.12%股權
+    details:
+    - 擬向破產受託人取得晶絡科技11.12%股權
+    edge: e5d342708b3fd
+    event_date: '2025-04-30'
+    events:
+    - amount: null
+      detail: 擬向破產受託人取得晶絡科技11.12%股權
+      event_date: '2025-04-30'
+    evidence_level: primary
+    id: org.coherent-logix
+    name: Coherent Logix, Incorporated
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: 美金10,500,000元
+    as_of: '2026-01-21'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 子公司現金減資退還股款
+    details:
+    - 子公司現金減資退還股款
+    - 子公司第二次現金減資退還股款
+    edge: e692fcc6b8cbf
+    event_date: '2025-08-14'
+    events:
+    - amount: 美金3,100,000元
+      detail: 子公司第二次現金減資退還股款
+      event_date: '2026-01-21'
+    - amount: 美金10,500,000元
+      detail: 子公司現金減資退還股款
+      event_date: '2025-08-14'
+    evidence_level: primary
+    id: org.zinwell-holding-samoa
+    name: ZINWELL HOLDING (SAMOA) CORPORATION
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+unresolved_mentions:
+- 美國有線電視多系統營運商，1.8 GHz放大器出貨對象未具名。
+- 年報以Customer A列示的主要銷貨客戶。
+- 年報以Supplier A等代號列示的主要進貨廠商。
+- 新竹廠B棟部分場地承租方。
+- 兆赫電子(深圳)有限公司部分廠房及宿舍承租方。
 website: http://www.zinwell.com.tw
 tax_id: '12320400'
 incorporated: '1981-03-18'
 listed: '2001-09-17'
-as_of: '2026-10-18'
+as_of: '2026-11-27'
 confidence: ai_cross_checked
 has_research: true
 evidence:
-  tw.2485#e10:
-    locator: 第13頁，附註四（三）2，列入合併財務報告之子公司；投資公司為兆赫電子股份有限公司
+  tw.2485#e01:
+    locator: 印刷頁83，營業比重表
+    published_date: '2026-05-22'
+    publisher: 兆赫電子股份有限公司
+    quote_check: found
+    title: 兆赫電子2025年度年報英文版
+    url: https://www.zinwell.com.tw/images/uploadpdf/114-stock-en.pdf#page=87
+  tw.2485#e02:
+    locator: 第4頁，右側2025 Q3累計營收圖
+    published_date: '2025-12-19'
+    publisher: 兆赫電子股份有限公司
+    quote_check: found
+    title: ZINWELL CORPORATION 2025 Investor Conference
+    url: https://mopsov.twse.com.tw/nas/STR/248520251219E001.pdf#page=4
+  tw.2485#e03:
+    locator: 第4頁，右側2025 Q3累計營收圖
+    published_date: '2025-12-19'
+    publisher: 兆赫電子股份有限公司
+    quote_check: found
+    title: ZINWELL CORPORATION 2025 Investor Conference
+    url: https://mopsov.twse.com.tw/nas/STR/248520251219E001.pdf#page=4
+  tw.2485#e04:
+    locator: 第4頁，右側2025 Q3累計營收圖
+    published_date: '2025-12-19'
+    publisher: 兆赫電子股份有限公司
+    quote_check: found
+    title: ZINWELL CORPORATION 2025 Investor Conference
+    url: https://mopsov.twse.com.tw/nas/STR/248520251219E001.pdf#page=4
+  tw.2485#e05:
+    locator: 第4頁，右側2025 Q3累計營收圖
+    published_date: '2025-12-19'
+    publisher: 兆赫電子股份有限公司
+    quote_check: found
+    title: ZINWELL CORPORATION 2025 Investor Conference
+    url: https://mopsov.twse.com.tw/nas/STR/248520251219E001.pdf#page=4
+  tw.2485#e06:
+    locator: 內文，兆赫1.8GHz產品與出貨
+    published_date: '2026-01-13'
+    publisher: 經濟日報
+    quote_check: found
+    title: 兆赫、中磊北美商機燒
+    url: https://money.udn.com/money/story/5607/9263327?from=edn_editorrelated_story
+  tw.2485#e07:
+    locator: 內文，1.8GHz放大器的具體出貨紀錄
+    published_date: '2026-03-07'
+    publisher: 自由時報
+    quote_check: found
+    title: 飆股幕後》傳接獲低軌衛星訂單 兆赫 4個月飆漲逾3倍
+    url: https://ec.ltn.com.tw/article/paper/1745895
+  tw.2485#e08:
+    locator: 第14頁，產品介紹
+    published_date: '2025-12-19'
+    publisher: 兆赫電子股份有限公司
+    quote_check: found
+    title: ZINWELL CORPORATION 2025 Investor Conference
+    url: https://mopsov.twse.com.tw/nas/STR/248520251219E001.pdf#page=14
+  tw.2485#e09:
+    locator: G.hn Solution
     published_date: null
     publisher: 兆赫電子股份有限公司
-    quote_check: unreachable
-    title: 民國115年及114年第一季合併財務報告
-    url: https://www.zinwell.com.tw/images/uploadpdf/QR/2026Q1.pdf
-  tw.2485#e11:
-    locator: 第13頁，附註四（三）2，列入合併財務報告之子公司
-    published_date: null
-    publisher: 兆赫電子股份有限公司
-    quote_check: unreachable
-    title: 民國115年及114年第一季合併財務報告
-    url: https://www.zinwell.com.tw/images/uploadpdf/QR/2026Q1.pdf
-  tw.2485#e12:
-    locator: 第13頁，附註四（三）2，列入合併財務報告之子公司；投資公司欄為薩摩亞子公司
-    published_date: null
-    publisher: 兆赫電子股份有限公司
-    quote_check: unreachable
-    title: 民國115年及114年第一季合併財務報告
-    url: https://www.zinwell.com.tw/images/uploadpdf/QR/2026Q1.pdf
-  tw.2485#e2:
-    locator: 第47頁，附註十四（一）一般性資訊
-    published_date: null
-    publisher: 兆赫電子股份有限公司
-    quote_check: unreachable
-    title: 民國115年及114年第一季合併財務報告
-    url: https://www.zinwell.com.tw/images/uploadpdf/QR/2026Q1.pdf
-  tw.2485#e3:
-    locator: 第48頁，附註十四（三）部門資訊；115年1月1日至3月31日
-    published_date: null
-    publisher: 兆赫電子股份有限公司
-    quote_check: unreachable
-    title: 民國115年及114年第一季合併財務報告
-    url: https://www.zinwell.com.tw/images/uploadpdf/QR/2026Q1.pdf
-  tw.2485#e4:
-    locator: dCSS及LNB產品區
-    published_date: null
-    publisher: 兆赫電子股份有限公司
-    quote_check: unreachable
-    title: Satellite / Terrestrial
-    url: https://www.zinwell.com.tw/tw/satellite-terrestrial
-  tw.2485#e5:
-    locator: G.hn Solution、XGSPON / GPON Solution及Wi-Fi Solution產品區
-    published_date: null
-    publisher: 兆赫電子股份有限公司
-    quote_check: unreachable
+    quote_check: found
     title: Residential Broadband
     url: https://www.zinwell.com.tw/tw/residential-broadband
-  tw.2485#e6:
-    locator: 產品訊息，CATV / MATV Transmission
+  tw.2485#e10:
+    locator: XGSPON / GPON Solution，XG-200及GO-200
     published_date: null
     publisher: 兆赫電子股份有限公司
-    quote_check: unreachable
-    title: ZINWELL官方網站
-    url: https://www.zinwell.com.tw/tw/
-  tw.2485#e7:
-    locator: 最新產品，NextGen TV Box
+    quote_check: found
+    title: Residential Broadband
+    url: https://www.zinwell.com.tw/tw/residential-broadband
+  tw.2485#e11:
+    locator: LNB，M4L及ZK-VJ1G6
     published_date: null
     publisher: 兆赫電子股份有限公司
-    quote_check: unreachable
-    title: ZINWELL官方網站
-    url: https://www.zinwell.com.tw/tw/
-  tw.2485#e8:
-    locator: 公司簡介第二段
+    quote_check: found
+    title: Satellite / Terrestrial
+    url: https://www.zinwell.com.tw/tw/satellite-terrestrial
+  tw.2485#e12:
+    locator: 新聞稿標題
+    published_date: '2019-01-04'
+    publisher: MaxLinear, Inc.
+    quote_check: found
+    title: MaxLinear, Zinwell and jjPlus Announce Wireless Power & Data Solution for 4G/LTE and 5G Millimeter Wave Fixed Wireless Access CPEs
+    url: https://investors.maxlinear.com/press-releases/detail/352/maxlinear-zinwell-and-jjplus-announce-wireless-power
+  tw.2485#e13:
+    locator: 新聞稿首段，ZRA-003技術整合
+    published_date: '2019-01-04'
+    publisher: MaxLinear, Inc.
+    quote_check: found
+    title: MaxLinear、Zinwell及jjPlus共同發表ZRA-003方案
+    url: https://investors.maxlinear.com/press-releases/detail/352/maxlinear-zinwell-and-jjplus-announce-wireless-power
+  tw.2485#e14:
+    locator: 新聞稿內兆赫主管Paul Wu的引言
+    published_date: '2019-01-04'
+    publisher: MaxLinear, Inc.
+    quote_check: found
+    title: MaxLinear、Zinwell及jjPlus共同發表ZRA-003方案
+    url: https://investors.maxlinear.com/press-releases/detail/352/maxlinear-zinwell-and-jjplus-announce-wireless-power
+  tw.2485#e15:
+    locator: 第3點，LNB客戶與拉貨情形
+    published_date: '2008-09-12'
+    publisher: 玉山證券，MoneyDJ理財網刊載
+    quote_check: found
+    title: 兆赫受惠LNB與STB進入傳統旺季、客戶訂單明顯增溫及美國補貼案出貨放大
+    url: https://www.moneydj.com/kmdj/report/reportviewer.aspx?a=e83d04f8-3b66-460b-9cc6-8bb2d755b2d0
+  tw.2485#e16:
+    locator: 第1頁，General Information
+    published_date: null
+    publisher: Zinwell Corp.
+    quote_check: found
+    title: ZINWELL WB68 Installation Guide
+    url: https://www.solidsignal.com/Manuals/WB68_Install_Guide.pdf
+  tw.2485#e17:
+    locator: Evidence of Mr So，HDD-J35開發與製造
+    published_date: '2010-09-28'
+    publisher: 澳洲聯邦法院，UNCITRAL收錄
+    quote_check: found
+    title: Castel Electronics Pty Ltd v Toshiba Singapore Pte Ltd [2010] FCA 1028
+    url: https://www.uncitral.org/docs/clout/AUS/AUS_280910_FT.htm
+  tw.2485#e18:
+    locator: Evidence of Mr Chey，2005年3月31日往來與J35
+    published_date: '2010-09-28'
+    publisher: 澳洲聯邦法院，UNCITRAL收錄
+    quote_check: found
+    title: Castel Electronics Pty Ltd v Toshiba Singapore Pte Ltd [2010] FCA 1028
+    url: https://www.uncitral.org/docs/clout/AUS/AUS_280910_FT.htm
+  tw.2485#e19:
+    locator: 新聞稿標題
+    published_date: '2019-01-15'
+    publisher: MaxLinear, Inc.
+    quote_check: found
+    title: MaxLinear G.hn Wave-2 Technology Selected by Zinwell for New Family of Home Networking Products
+    url: https://investors.maxlinear.com/press-releases/detail/356/maxlinear-g-hn-wave-2-technology-selected-by-zinwell-for
+  tw.2485#e20:
+    locator: 營運概況，主要原料之供應狀況，IC列
+    published_date: '2025-05-22'
+    publisher: 兆赫電子股份有限公司
+    quote_check: found
+    title: 兆赫電子113年度年報
+    url: https://www.zinwell.com.tw/images/uploadpdf/113-stock-tw.pdf
+  tw.2485#e21:
+    locator: 營運概況，主要原料之供應狀況，MODULAR AMP列
+    published_date: '2025-05-22'
+    publisher: 兆赫電子股份有限公司
+    quote_check: found
+    title: 兆赫電子113年度年報
+    url: https://www.zinwell.com.tw/images/uploadpdf/113-stock-tw.pdf
+  tw.2485#e22:
+    locator: 印刷頁95，主要原料供應，P.C.B.列
+    published_date: '2026-05-22'
+    publisher: 兆赫電子股份有限公司
+    quote_check: found
+    title: 兆赫電子2025年度年報英文版
+    url: https://www.zinwell.com.tw/images/uploadpdf/114-stock-en.pdf#page=99
+  tw.2485#e23:
+    locator: 印刷頁95，主要原料供應，IC列
+    published_date: '2026-05-22'
+    publisher: 兆赫電子股份有限公司
+    quote_check: found
+    title: 兆赫電子2025年度年報英文版
+    url: https://www.zinwell.com.tw/images/uploadpdf/114-stock-en.pdf#page=99
+  tw.2485#e24:
+    locator: 內文，達運光電及兆赫的北美出貨
+    published_date: '2026-01-13'
+    publisher: 經濟日報
+    quote_check: found
+    title: 兆赫、中磊北美商機燒
+    url: https://money.udn.com/money/story/5607/9263327?from=edn_editorrelated_story
+  tw.2485#e25:
+    locator: 第14頁，附註四（三）2，直接投資子公司表
     published_date: null
     publisher: 兆赫電子股份有限公司
-    quote_check: unreachable
-    title: 公司簡介
-    url: https://www.zinwell.com.tw/tw/about/company-profile.html
-  tw.2485#e9:
-    locator: 第13頁，附註四（三）2，列入合併財務報告之子公司；投資公司為兆赫電子股份有限公司
+    quote_check: found
+    title: 兆赫電子及子公司民國114年及113年第三季合併財務報告
+    url: https://www.zinwell.com.tw/images/uploadpdf/QR/2025Q3.pdf#page=14
+  tw.2485#e26:
+    locator: 第14頁，附註四（三）2，薩摩亞公司持股列
     published_date: null
     publisher: 兆赫電子股份有限公司
-    quote_check: unreachable
-    title: 民國115年及114年第一季合併財務報告
-    url: https://www.zinwell.com.tw/images/uploadpdf/QR/2026Q1.pdf
+    quote_check: found
+    title: 兆赫電子及子公司民國114年及113年第三季合併財務報告
+    url: https://www.zinwell.com.tw/images/uploadpdf/QR/2025Q3.pdf#page=14
+  tw.2485#e27:
+    locator: 第14頁，附註四（三）2，香港公司持股列
+    published_date: null
+    publisher: 兆赫電子股份有限公司
+    quote_check: found
+    title: 兆赫電子及子公司民國114年及113年第三季合併財務報告
+    url: https://www.zinwell.com.tw/images/uploadpdf/QR/2025Q3.pdf#page=14
+  tw.2485#e28:
+    locator: 第14頁，附註四（三）2，深圳公司持股及業務列
+    published_date: null
+    publisher: 兆赫電子股份有限公司
+    quote_check: found
+    title: 兆赫電子及子公司民國114年及113年第三季合併財務報告
+    url: https://www.zinwell.com.tw/images/uploadpdf/QR/2025Q3.pdf#page=14
+  tw.2485#e29:
+    locator: 印刷頁67，2025年4月30日董事會第4案
+    published_date: '2026-05-22'
+    publisher: 兆赫電子股份有限公司
+    quote_check: found
+    title: 兆赫電子2025年度年報英文版
+    url: https://www.zinwell.com.tw/images/uploadpdf/114-stock-en.pdf#page=71
+  tw.2485#e30:
+    locator: 重大訊息第1至6項
+    published_date: '2025-08-14'
+    publisher: 兆赫電子股份有限公司，MoneyDJ轉載公開資訊觀測站公告
+    quote_check: found
+    title: 兆赫代子公司公告董事會決議辦理現金減資案
+    url: https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=3e23153d-7e82-46c7-aaa6-d44c0d7de4f3
+  tw.2485#e31:
+    locator: 重大訊息第1至6項
+    published_date: '2026-01-21'
+    publisher: 兆赫電子股份有限公司，MoneyDJ轉載公開資訊觀測站公告
+    quote_check: found
+    title: 兆赫代子公司公告董事會決議辦理現金減資案
+    url: https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=e8528cb7-57e4-4082-ac59-4a56deebdea1

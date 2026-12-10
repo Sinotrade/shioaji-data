@@ -26,35 +26,169 @@ chain_stage:
   stage_name: 模組與零組件
   tier: midstream
 primary_chain_position: midstream
-summary_short: 主要銷售無線通訊與數位影像模組，無線模組為最大營收來源。
-summary_long: 海華科技以無線通訊模組與數位影像模組為主要業務，2025年營收占比分別為84.79%與14.82%。無線產品包含Wi-Fi 7及Bluetooth 5.4模組，另有支援NVIDIA Jetson平台的認證模組。影像產品涵蓋具電子快門的FHD電腦攝影機與無人機攝影機。和碩聯合科技為其母公司，子公司包含Azwave Holding、越南子公司及聯寬科技；紘華電子科技（上海）則由Azwave Holding持有。
+summary_short: 研發、製造及銷售無線通訊與數位影像模組，主要營收來自無線通訊模組。
+summary_long: 海華科技研發、製造及銷售無線通訊與數位影像模組。2025年無線通訊模組占營收84.79%，數位影像模組占14.82%，其他產品占0.39%。無線產品包括Wi-Fi與藍牙模組，Wi-Fi 7解決方案由個人電腦延伸至物聯網及車用。影像產品包括筆電、車用與物聯網鏡頭模組，自有DIH製程模組已導入品牌客戶量產。海華已完成面向AI伺服器的3D堆疊SiP電源模組開發及送樣。和碩為最終母公司，海華也有對和碩銷貨。集團透過全資子公司聯寬銷售5G模組及系統產品。
 segments:
 - evidence_ids:
-  - e1
+  - e02
   id: wireless
   name: 無線通訊模組
   period: '2025'
   revenue_share_pct: 84.79
 - evidence_ids:
-  - e2
-  id: camera
+  - e03
+  id: image
   name: 數位影像模組
   period: '2025'
   revenue_share_pct: 14.82
 - evidence_ids:
-  - e3
+  - e04
   id: other
   name: 其他產品
   period: '2025'
   revenue_share_pct: 0.39
+main_theme: theme.ai_server
+themes:
+- also: []
+  stage: components
+  theme: theme.ai_server
+  tier: midstream
+- also:
+  - stage: equipment
+    tier: midstream
+  stage: components
+  theme: theme.5g
+  tier: upstream
+- also: []
+  stage: components
+  theme: theme.drone
+  tier: upstream
+- also: []
+  stage: components
+  theme: theme.nvidia
+  tier: midstream
 relations:
-  parents:
-  - as_of: '2025-12-31'
+  competitors:
+  - as_of: 2026-05
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 母公司及最終控制者
+    detail: Wi-Fi 7與藍牙整合模組
     details:
-    - 母公司及最終控制者
+    - Wi-Fi 7與藍牙整合模組
+    edge: ee30d56aa286a
+    evidence_level: primary
+    id: cn.603236
+    name: Quectel Wireless Solutions Co., Ltd.
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2026-03
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 無線網路卡及模組
+    details:
+    - 無線網路卡及模組
+    edge: e1dc5aa445f83
+    evidence_level: primary
+    id: tw.3062
+    name: 建漢
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2025-08
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 無線通訊模組
+    details:
+    - 無線通訊模組
+    edge: ef191c9b77fb7
+    evidence_level: media
+    id: tw.6546
+    name: 正基
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  customers:
+  - as_of: '2026-09-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 母公司銷貨
+    details:
+    - 母公司銷貨
+    edge: ed3ff3613ea42
+    evidence_level: primary
+    id: tw.4938
+    name: 和碩
+    ranking_basis: disclosed
+    share_basis: revenue
+    share_pct: 3.3
+    weight: 1
+  - as_of: '2009-12-02'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: LGX30筆電藍牙模組
+    details:
+    - LGX30筆電藍牙模組
+    edge: e9e7b3f248eae
+    evidence_level: primary
+    id: kr.066570
+    name: LG Electronics
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2020-07-24'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 筆電Wi-Fi及藍牙模組
+    details:
+    - 筆電Wi-Fi及藍牙模組
+    edge: e5354fadb7d74
+    evidence_level: primary
+    id: tw.2357
+    name: 華碩
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2024-12-31'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 工業電腦Wi-Fi模組
+    details:
+    - 工業電腦Wi-Fi模組
+    edge: e2777f8abe2cc
+    evidence_level: primary
+    id: tw.2395
+    name: 研華
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-06-17'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: DGX Spark及RTX Spark的Wi-Fi模組
+    details:
+    - DGX Spark及RTX Spark的Wi-Fi模組
+    edge: e923a3fbdca09
+    evidence_level: media
+    id: us.NVDA
+    name: NVIDIA
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  parents:
+  - as_of: '2026-09-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 最終母公司
+    details:
+    - 最終母公司
     edge: ec01a41ed7bd1
     evidence_level: primary
     id: tw.4938
@@ -63,41 +197,56 @@ relations:
     share_basis: null
     share_pct: null
     weight: 1
+  partners:
+  - as_of: '2025-09-23'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 無人機AI影像模組共同研發
+    details:
+    - 無人機AI影像模組共同研發
+    edge: e6b928a52265f
+    evidence_level: primary
+    id: org.taiwan-hope-innovation
+    name: 臺灣希望創新股份有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2018-03-20'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 工業物聯網Wi-Fi與藍牙模組合作
+    details:
+    - 工業物聯網Wi-Fi與藍牙模組合作
+    edge: e2a0251fb0f65
+    evidence_level: primary
+    id: tw.2395
+    name: 研華
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2021-06-09'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: i.MX平台Wi-Fi 6模組整合
+    details:
+    - i.MX平台Wi-Fi 6模組整合
+    edge: e717b244ee7bb
+    evidence_level: primary
+    id: us.NXPI
+    name: NXP Semiconductors
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
   subsidiaries:
-  - as_of: '2025-12-31'
+  - as_of: '2026-09-30'
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 直接子公司
+    detail: 越南全資通訊器材子公司
     details:
-    - 直接子公司
-    edge: ee5a2e73b1b02
-    evidence_level: primary
-    id: org.azurenet-technology-taiwan
-    name: 聯寬科技股份有限公司
-    ranking_basis: unranked
-    share_basis: null
-    share_pct: null
-    weight: 1
-  - as_of: '2025-12-31'
-    confidence: ai_cross_checked
-    counterparty_shares: []
-    detail: 透過Azwave Holding間接持有
-    details:
-    - 透過Azwave Holding間接持有
-    edge: eb093c0999225
-    evidence_level: primary
-    id: org.azurewave-shanghai
-    name: 紘華電子科技（上海）有限公司
-    ranking_basis: unranked
-    share_basis: null
-    share_pct: null
-    weight: 1
-  - as_of: '2025-12-31'
-    confidence: ai_cross_checked
-    counterparty_shares: []
-    detail: 越南直接子公司
-    details:
-    - 越南直接子公司
+    - 越南全資通訊器材子公司
     edge: e3a29e727331f
     evidence_level: primary
     id: org.azurewave-technologies-vietnam
@@ -106,12 +255,12 @@ relations:
     share_basis: null
     share_pct: null
     weight: 1
-  - as_of: '2025-12-31'
+  - as_of: '2026-09-30'
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 直接持有的投資控股子公司
+    detail: 薩摩亞全資投資子公司
     details:
-    - 直接持有的投資控股子公司
+    - 薩摩亞全資投資子公司
     edge: e5f597c816491
     evidence_level: primary
     id: org.azwave-holding-samoa
@@ -120,74 +269,534 @@ relations:
     share_basis: null
     share_pct: null
     weight: 1
+  - as_of: '2026-06-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 原全資子公司及清算
+    details:
+    - 原全資子公司及清算
+    edge: e1211111802be
+    evidence_level: primary
+    id: org.easywave-technology-taiwan
+    name: 易威科技股份有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-09-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 上海全資間接製造子公司
+    details:
+    - 上海全資間接製造子公司
+    edge: e7db8155a3d56
+    evidence_level: primary
+    id: org.honghua-electronic-technology-shanghai
+    name: 紘華電子科技(上海)有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-09-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 全資電子材料子公司
+    details:
+    - 全資電子材料子公司
+    edge: e3d4aef0dcddb
+    evidence_level: primary
+    id: org.honghua-optoelectronics-taiwan
+    name: 紘華光電股份有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-09-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 美國全資間接市場開發子公司
+    details:
+    - 美國全資間接市場開發子公司
+    edge: e8ac671d3659e
+    evidence_level: primary
+    id: org.yottawave-global
+    name: YottaWave Global Inc.
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-09-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 全資5G模組及系統子公司
+    details:
+    - 全資5G模組及系統子公司
+    edge: e247990760744
+    evidence_level: primary
+    id: org.yottawave-technology
+    name: 聯寬科技股份有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  suppliers:
+  - as_of: '2026-09-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 集團內進貨及加工
+    details:
+    - 集團內進貨及加工
+    edge: e2e2002685235
+    evidence_level: primary
+    id: org.honghua-electronic-technology-shanghai
+    name: 紘華電子科技(上海)有限公司
+    ranking_basis: disclosed
+    share_basis: purchases
+    share_pct: 42
+    weight: 1
+  - as_of: 2021-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: CMOS影像感測器
+    details:
+    - CMOS影像感測器
+    edge: e159148eaccd7
+    evidence_level: primary
+    id: jp.6758
+    name: Sony
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2025-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: CMOS影像感測器
+    details:
+    - CMOS影像感測器
+    edge: e1f720d008d2e
+    evidence_level: primary
+    id: org.omnivision-technologies
+    name: OMNIVISION Technologies, Inc.
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  transactions:
+  - amount: 3,000,000美元
+    as_of: 2024-08
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 增資越南子公司
+    details:
+    - 增資越南子公司
+    edge: e045bae1f571d
+    event_date: null
+    events:
+    - amount: 3,000,000美元
+      detail: 增資越南子公司
+      event_date: null
+    evidence_level: primary
+    id: org.azurewave-technologies-vietnam
+    name: Azurewave Technologies (Vietnam) Company Limited
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: 新台幣90,000仟元
+    as_of: 2026-04
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 認購海昇微電子普通股
+    details:
+    - 認購海昇微電子普通股
+    edge: e52374f70158e
+    event_date: null
+    events:
+    - amount: 新台幣90,000仟元
+      detail: 認購海昇微電子普通股
+      event_date: null
+    evidence_level: primary
+    id: org.bluvion
+    name: 海昇微電子股份有限公司
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: 58,757,664,449越南盾（約新台幣74,477,279元）
+    as_of: '2024-08-08'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 海防廠房及辦公室使用權資產
+    details:
+    - 海防廠房及辦公室使用權資產
+    - 海防廠房及辦公室增租
+    edge: e514c9388bf1c
+    event_date: '2024-03-08'
+    events:
+    - amount: 3,419,819,223越南盾（約新台幣4,376,855元）
+      detail: 海防廠房及辦公室增租
+      event_date: '2024-08-08'
+    - amount: 58,757,664,449越南盾（約新台幣74,477,279元）
+      detail: 海防廠房及辦公室使用權資產
+      event_date: '2024-03-08'
+    evidence_level: media
+    id: org.pegatron-vietnam
+    name: 越南和碩有限公司
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: 新台幣150,000仟元
+    as_of: 2025-06
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 出資設立聯寬
+    details:
+    - 出資設立聯寬
+    edge: e769727ad7143
+    event_date: null
+    events:
+    - amount: 新台幣150,000仟元
+      detail: 出資設立聯寬
+      event_date: null
+    evidence_level: primary
+    id: org.yottawave-technology
+    name: 聯寬科技股份有限公司
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+unresolved_mentions:
+- 2025年度年報以代號列示的銷貨客戶：Y公司、庚公司、丁公司、S公司
+- 2025年度年報以代號列示的進貨供應商：午公司、D公司、寅公司、亥公司
+- 無線網路模組IC供應商：B公司、C公司、D公司、H公司、丁公司、辛公司
+- 採用自有DIH製程影像模組量產的品牌客戶
+- 共同開發3D堆疊SiP電源模組的晶片廠商
 website: www.azurewave.com
 tax_id: '27667787'
 incorporated: '2005-04-13'
 listed: '2011-05-03'
-as_of: '2026-10-20'
+as_of: '2026-12-03'
 confidence: ai_cross_checked
 has_research: true
 evidence:
-  tw.3694#e1:
-    locator: 印刷第74頁，PDF第78頁，2. Major products；2024與2025營收及占比表
-    published_date: '2026-04-30'
-    publisher: AzureWave Technologies, Inc.
+  tw.3694#e01:
+    locator: 第1頁，基本資料與主要經營業務
+    published_date: '2026-11-01'
+    publisher: 臺灣證券交易所
     quote_check: found
-    title: 2025 Annual Report
-    url: https://www.azurewave.com/azw_web/ServicePDF/2025%20%E8%82%A1%E6%9D%B1%E6%9C%83%E5%B9%B4%E5%A0%B1_%E8%8B%B1.pdf
-  tw.3694#e10:
-    locator: 列入合併財務報表之子公司；投資公司名稱、子公司名稱欄
-    published_date: '2026-03-16'
-    publisher: 海華科技股份有限公司（FinancialFilings轉錄）
-    quote_check: unreachable
-    title: 2025年第4季合併財務報告（公開轉錄）
-    url: https://financialfilings.com/filings/azurewave-3694/annual-report/2026/60570621/
-  tw.3694#e11:
-    locator: 列入合併財務報表之子公司；投資公司名稱、子公司名稱欄
-    published_date: '2026-03-16'
-    publisher: 海華科技股份有限公司（FinancialFilings轉錄）
-    quote_check: unreachable
-    title: 2025年第4季合併財務報告（公開轉錄）
-    url: https://financialfilings.com/filings/azurewave-3694/annual-report/2026/60570621/
-  tw.3694#e12:
-    locator: 列入合併財務報表之子公司；投資公司名稱、子公司名稱欄
-    published_date: '2026-03-16'
-    publisher: 海華科技股份有限公司（FinancialFilings轉錄）
-    quote_check: unreachable
-    title: 2025年第4季合併財務報告（公開轉錄）
-    url: https://financialfilings.com/filings/azurewave-3694/annual-report/2026/60570621/
-  tw.3694#e2:
-    locator: 印刷第74頁，PDF第78頁，2. Major products；2024與2025營收及占比表
-    published_date: '2026-04-30'
-    publisher: AzureWave Technologies, Inc.
+    title: 臺灣證券交易所個股資訊：海華科技股份有限公司
+    url: https://www.twse.com.tw/pdf/ch/3694_ch.pdf#page=1
+  tw.3694#e02:
+    locator: 第66頁，主要產品之營業比重
+    published_date: '2026-05-28'
+    publisher: 海華科技股份有限公司
     quote_check: found
-    title: 2025 Annual Report
-    url: https://www.azurewave.com/azw_web/ServicePDF/2025%20%E8%82%A1%E6%9D%B1%E6%9C%83%E5%B9%B4%E5%A0%B1_%E8%8B%B1.pdf
-  tw.3694#e3:
-    locator: 印刷第74頁，PDF第78頁，2. Major products；2024與2025營收及占比表
-    published_date: '2026-04-30'
-    publisher: AzureWave Technologies, Inc.
+    title: 海華科技一一四年度年報
+    url: https://cdn.financialreports.eu/financialreports/media/filings/52366/2026/RNS/52366_rns_2026-06-23_745eb36e-0bf0-4e86-8301-e9cc557ba2e1.pdf#page=70
+  tw.3694#e03:
+    locator: 第66頁，主要產品之營業比重
+    published_date: '2026-05-28'
+    publisher: 海華科技股份有限公司
     quote_check: found
-    title: 2025 Annual Report
-    url: https://www.azurewave.com/azw_web/ServicePDF/2025%20%E8%82%A1%E6%9D%B1%E6%9C%83%E5%B9%B4%E5%A0%B1_%E8%8B%B1.pdf
-  tw.3694#e4:
-    locator: 產品名稱下方規格
+    title: 海華科技一一四年度年報
+    url: https://cdn.financialreports.eu/financialreports/media/filings/52366/2026/RNS/52366_rns_2026-06-23_745eb36e-0bf0-4e86-8301-e9cc557ba2e1.pdf#page=70
+  tw.3694#e04:
+    locator: 第66頁，主要產品之營業比重
+    published_date: '2026-05-28'
+    publisher: 海華科技股份有限公司
+    quote_check: found
+    title: 海華科技一一四年度年報
+    url: https://cdn.financialreports.eu/financialreports/media/filings/52366/2026/RNS/52366_rns_2026-06-23_745eb36e-0bf0-4e86-8301-e9cc557ba2e1.pdf#page=70
+  tw.3694#e05:
+    locator: 第66頁，公司目前之商品
+    published_date: '2026-05-28'
+    publisher: 海華科技股份有限公司
+    quote_check: found
+    title: 海華科技一一四年度年報
+    url: https://cdn.financialreports.eu/financialreports/media/filings/52366/2026/RNS/52366_rns_2026-06-23_745eb36e-0bf0-4e86-8301-e9cc557ba2e1.pdf#page=70
+  tw.3694#e06:
+    locator: 第66頁，數位影像模組產品
+    published_date: '2026-05-28'
+    publisher: 海華科技股份有限公司
+    quote_check: found
+    title: 海華科技一一四年度年報
+    url: https://cdn.financialreports.eu/financialreports/media/filings/52366/2026/RNS/52366_rns_2026-06-23_745eb36e-0bf0-4e86-8301-e9cc557ba2e1.pdf#page=70
+  tw.3694#e07:
+    locator: 第2頁，致股東報告書
+    published_date: '2026-05-28'
+    publisher: 海華科技股份有限公司
+    quote_check: found
+    title: 海華科技一一四年度年報
+    url: https://cdn.financialreports.eu/financialreports/media/filings/52366/2026/RNS/52366_rns_2026-06-23_745eb36e-0bf0-4e86-8301-e9cc557ba2e1.pdf#page=6
+  tw.3694#e08:
+    locator: 第5頁，產品概述
     published_date: null
     publisher: AzureWave Technologies, Inc.
+    quote_check: unreachable
+    title: AW-EB600NF-NV Datasheet Rev. E
+    url: https://www.azurewave.com/img/nvidia/AW-EB600NF-NV_DS_DF_E_Nvidia.pdf#page=5
+  tw.3694#e09:
+    locator: 第1頁，致股東報告書
+    published_date: '2026-05-28'
+    publisher: 海華科技股份有限公司
+    quote_check: found
+    title: 海華科技一一四年度年報
+    url: https://cdn.financialreports.eu/financialreports/media/filings/52366/2026/RNS/52366_rns_2026-06-23_745eb36e-0bf0-4e86-8301-e9cc557ba2e1.pdf#page=5
+  tw.3694#e10:
+    locator: 第66頁，計畫開發之新商品
+    published_date: '2026-05-28'
+    publisher: 海華科技股份有限公司
+    quote_check: unreachable
+    title: 海華科技一一四年度年報
+    url: https://financialfilings.com/filings/azurewave-3694/annual-report/2026/48322048/
+  tw.3694#e11:
+    locator: 第1頁，研究開發
+    published_date: '2026-05-28'
+    publisher: 海華科技股份有限公司
+    quote_check: found
+    title: 海華科技一一四年度年報
+    url: https://cdn.financialreports.eu/financialreports/media/filings/52366/2026/RNS/52366_rns_2026-06-23_745eb36e-0bf0-4e86-8301-e9cc557ba2e1.pdf#page=5
+  tw.3694#e15:
+    locator: 新聞稿，模組合作廠商段落
+    published_date: '2021-06-09'
+    publisher: NXP Semiconductors
+    quote_check: unreachable
+    title: NXP Integrates Support for its Wi-Fi 6 Solutions Across its i.MX Applications Processors Portfolio
+    url: https://www.nxp.com/company/about-nxp/newsroom/NB-NXP-INTEGRATES-SUPPORT-FOR-ITS-WIFI-6-SOL
+  tw.3694#e16:
+    locator: 第78頁，數位影像模組主要原料供應狀況
+    published_date: '2026-05-28'
+    publisher: 海華科技股份有限公司
+    quote_check: found
+    title: 海華科技一一四年度年報
+    url: https://cdn.financialreports.eu/financialreports/media/filings/52366/2026/RNS/52366_rns_2026-06-23_745eb36e-0bf0-4e86-8301-e9cc557ba2e1.pdf#page=82
+  tw.3694#e17:
+    locator: 第2頁，公司及商標資訊
+    published_date: null
+    publisher: OMNIVISION Technologies, Inc.
+    quote_check: found
+    title: OV10635 Product Brief
+    url: https://www.ovt.com/wp-content/uploads/2024/06/OV10635-PB-v1.3-WEB.pdf#page=2
+  tw.3694#e18:
+    locator: PDF第72頁，數位影像模組主要原料供應狀況。封面列印日期為2022年4月30日
+    published_date: null
+    publisher: 海華科技股份有限公司
+    quote_check: unreachable
+    title: 海華科技一一○年度年報
+    url: https://www.azurewave.com/img/shareholder-service/2021Shareholders-AnnualReport.pdf#page=72
+  tw.3694#e19:
+    locator: 第10頁，附註一公司沿革
+    published_date: '2026-11-12'
+    publisher: 海華科技股份有限公司
+    quote_check: unreachable
+    title: 海華科技民國115及114年第3季合併財務報告
+    url: https://financialfilings.com/filings/azurewave-3694/interim-quarterly-report/2026/76176856/
+  tw.3694#e20:
+    locator: 第67頁，附表四，海華對和碩銷貨列
+    published_date: '2026-11-13'
+    publisher: 和碩聯合科技股份有限公司
+    quote_check: unreachable
+    title: 和碩聯合科技民國115及114年第3季合併財務報告
+    url: https://financialfilings.com/filings/pegatron-4938/interim-quarterly-report/2026/76223252/
+  tw.3694#e21:
+    locator: 新聞稿首段
+    published_date: '2018-03-20'
+    publisher: 研華股份有限公司
+    quote_check: found
+    title: 研華認購海華17,500張私募普通股 加深雙方於無線通訊模組之合作
+    url: https://ableclub.advantech.com.tw/taiwan/zh-tw/Intro/Detail/2472
+  tw.3694#e22:
+    locator: 第4.3節，Wi-Fi模組選配表。版本頁標示2023年11月
+    published_date: null
+    publisher: Advantech Co., Ltd.
+    quote_check: found
+    title: EPC-R5710 User Manual, Edition 1
+    url: https://advdownload.advantech.com/productfile/Downloadfile2/1-2H2H00L/EPC-R5710_User_Manual_Ed.1_FINAL.pdf#page=57
+  tw.3694#e23:
+    locator: 附表四，海華投資聯寬列
+    published_date: '2026-11-12'
+    publisher: 海華科技股份有限公司
+    quote_check: unreachable
+    title: 海華科技民國115及114年第3季合併財務報告
+    url: https://financialfilings.com/filings/azurewave-3694/interim-quarterly-report/2026/76176856/
+  tw.3694#e24:
+    locator: 第58頁，關係人交易之預收貨款
+    published_date: null
+    publisher: 海華科技股份有限公司
+    quote_check: unreachable
+    title: 海華科技民國113及112年度合併財務報告
+    url: https://www.azurewave.com/img/financial-information/2024_4rd_QuarterConsolidatedFinancialReport_Chin.pdf#page=58
+  tw.3694#e25:
+    locator: Annex I，模組表
+    published_date: '2020-07-24'
+    publisher: ASUSTeK COMPUTER INC.
+    quote_check: found
+    title: EU Declaration of Conformity, P2540FAC
+    url: https://dlcdnets.asus.com/pub/ASUS/Commercial_NB/P2540FAC/DOC-20200110008-1-EN-ics.pdf?model=P2540FAC#page=2
+  tw.3694#e26:
+    locator: 第5頁，申請人與受測產品內建模組表
+    published_date: '2009-12-02'
+    publisher: Onetech Corp.
+    quote_check: found
+    title: FCC Test Report, FCC ID BEJ9QK-LGX30
+    url: https://fccid.io/m/2d66b459fa643fc99d32ae7a5690f9e430ffdb8ff43498a97a99bfd56bd3d6ab.pdf#page=5
+  tw.3694#e27:
+    locator: 正文第2段
+    published_date: '2026-06-17'
+    publisher: 經濟日報
+    quote_check: found
+    title: 海華搶吃 AI 推論商機全年拚成長 鄭光志：布局光通訊看3條件
+    url: https://money.udn.com/money/story/11162/9572061
+  tw.3694#e28:
+    locator: Jetson Xavier NX Developer Kit，表1註腳
+    published_date: null
+    publisher: NVIDIA
+    quote_check: found
+    title: Bringing Cloud-Native Agility to Edge AI Devices with the NVIDIA Jetson Xavier NX Developer Kit
+    url: https://developer.nvidia.com/blog/?p=17445
+  tw.3694#e29:
+    locator: 產品簡介
+    published_date: null
+    publisher: Quectel Wireless Solutions Co., Ltd.
+    quote_check: found
+    title: Wi-Fi & Bluetooth FGE576Q
+    url: https://www.quectel.com/product/wi-fi-bluetooth-fge576q/
+  tw.3694#e30:
+    locator: 章程所訂外文公司名稱
+    published_date: null
+    publisher: 經濟部商業發展署
+    quote_check: found
+    title: 聯寬科技股份有限公司商工登記公示資料
+    url: https://findbiz.nat.gov.tw/fts/company/60636950
+  tw.3694#e31:
+    locator: 第5頁，無人機方案
+    published_date: '2024-12-24'
+    publisher: 海華科技股份有限公司
+    quote_check: unreachable
+    title: 海華科技2024法人說明會
+    url: https://www.azurewave.com/img/shareholder-service/2024_Investor-Conference_Chin.pdf#page=5
+  tw.3694#e32:
+    locator: 先進無人機AI影像模組專案段落
+    published_date: '2025-09-23'
+    publisher: 經濟部
+    quote_check: found
+    title: 經濟部無人機關鍵晶片及模組自主開發研發補助計畫新聞稿
+    url: https://www.moea.gov.tw/MNS/Populace/news/News.aspx?kind=1&menu_id=40&news_id=120531
+  tw.3694#e33:
+    locator: 第12頁，項次255與256
+    published_date: null
+    publisher: 經濟部
+    quote_check: found
+    title: 經濟部對縣市政府、民間團體及個人補(捐)助經費彙總表
+    url: https://www.moea.gov.tw/mns/populace/information/wHandInformation_File.ashx?info_id=1518#page=12
+  tw.3694#e34:
+    locator: 第17頁，附註十一子公司
+    published_date: '2026-11-12'
+    publisher: 海華科技股份有限公司
+    quote_check: unreachable
+    title: 海華科技民國115及114年第3季合併財務報告
+    url: https://financialfilings.com/filings/azurewave-3694/interim-quarterly-report/2026/76176856/
+  tw.3694#e35:
+    locator: 第17至18頁，附註十一子公司
+    published_date: '2026-11-12'
+    publisher: 海華科技股份有限公司
+    quote_check: unreachable
+    title: 海華科技民國115及114年第3季合併財務報告
+    url: https://financialfilings.com/filings/azurewave-3694/interim-quarterly-report/2026/76176856/
+  tw.3694#e36:
+    locator: 第17至18頁，附註十一子公司
+    published_date: '2026-11-12'
+    publisher: 海華科技股份有限公司
+    quote_check: unreachable
+    title: 海華科技民國115及114年第3季合併財務報告
+    url: https://financialfilings.com/filings/azurewave-3694/interim-quarterly-report/2026/76176856/
+  tw.3694#e37:
+    locator: 產品類別
+    published_date: null
+    publisher: YottaWave Technology Inc.
     quote_check: not_found
-    title: AW-EB600NF-NV
-    url: https://www.azurewave.com/#/product/wireless/nvidia/106
-  tw.3694#e8:
-    locator: 關係人交易：母公司及最終控制者之名稱
-    published_date: '2026-03-16'
-    publisher: 海華科技股份有限公司（FinancialFilings轉錄）
+    title: YottaWave產品首頁
+    url: https://www.yottawav.com/
+  tw.3694#e38:
+    locator: 第48頁，附表一進銷貨。大陸投資附表另列進貨及加工
+    published_date: '2026-11-12'
+    publisher: 海華科技股份有限公司
     quote_check: unreachable
-    title: 2025年第4季合併財務報告（公開轉錄）
-    url: https://financialfilings.com/filings/azurewave-3694/annual-report/2026/60570621/
-  tw.3694#e9:
-    locator: 列入合併財務報表之子公司；投資公司名稱、子公司名稱欄
-    published_date: '2026-03-16'
-    publisher: 海華科技股份有限公司（FinancialFilings轉錄）
+    title: 海華科技民國115及114年第3季合併財務報告
+    url: https://financialfilings.com/filings/azurewave-3694/interim-quarterly-report/2026/76176856/
+  tw.3694#e39:
+    locator: 第17頁，附註十一子公司
+    published_date: '2026-11-12'
+    publisher: 海華科技股份有限公司
     quote_check: unreachable
-    title: 2025年第4季合併財務報告（公開轉錄）
-    url: https://financialfilings.com/filings/azurewave-3694/annual-report/2026/60570621/
+    title: 海華科技民國115及114年第3季合併財務報告
+    url: https://financialfilings.com/filings/azurewave-3694/interim-quarterly-report/2026/76176856/
+  tw.3694#e40:
+    locator: 第17頁，附註十一子公司
+    published_date: '2026-11-12'
+    publisher: 海華科技股份有限公司
+    quote_check: unreachable
+    title: 海華科技民國115及114年第3季合併財務報告
+    url: https://financialfilings.com/filings/azurewave-3694/interim-quarterly-report/2026/76176856/
+  tw.3694#e41:
+    locator: 第18頁，附註十一註2
+    published_date: '2026-11-12'
+    publisher: 海華科技股份有限公司
+    quote_check: unreachable
+    title: 海華科技民國115及114年第3季合併財務報告
+    url: https://financialfilings.com/filings/azurewave-3694/interim-quarterly-report/2026/76176856/
+  tw.3694#e42:
+    locator: 轉載公開資訊觀測站重大訊息，第1至4項
+    published_date: '2024-03-11'
+    publisher: MoneyDJ理財網
+    quote_check: found
+    title: 海華：海華科技(越南)取得越南海防市使用權資產，計約587.58億越南盾
+    url: https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=d5324910-af76-488a-8c46-585770d14bf9
+  tw.3694#e43:
+    locator: 轉載公開資訊觀測站重大訊息，第1至4項
+    published_date: '2024-08-09'
+    publisher: MoneyDJ理財網
+    quote_check: found
+    title: 海華：海華科技(越南)取得越南海防市使用權資產，計約34.2億越南盾
+    url: https://m.moneydj.com/f1a.aspx?a=c38b0278-e372-43b3-99e9-b90a3643985f
+  tw.3694#e44:
+    locator: 第17頁，子公司註1
+    published_date: null
+    publisher: 海華科技股份有限公司
+    quote_check: unreachable
+    title: 海華科技民國114及113年上半年合併財務報告
+    url: https://www.azurewave.com/img/financial-information/2025_2rd_QuarterConsolidatedFinancialReport_Chin.pdf#page=17
+  tw.3694#e45:
+    locator: 第17頁，子公司註2
+    published_date: null
+    publisher: 海華科技股份有限公司
+    quote_check: unreachable
+    title: 海華科技民國114及113年上半年合併財務報告
+    url: https://www.azurewave.com/img/financial-information/2025_2rd_QuarterConsolidatedFinancialReport_Chin.pdf#page=17
+  tw.3694#e47:
+    locator: 第17至18頁，附註十一子公司及註4
+    published_date: '2026-11-12'
+    publisher: 海華科技股份有限公司
+    quote_check: unreachable
+    title: 海華科技民國115及114年第3季合併財務報告
+    url: https://financialfilings.com/filings/azurewave-3694/interim-quarterly-report/2026/76176856/
+  tw.3694#e48:
+    locator: 附註十二，採用權益法之投資
+    published_date: '2026-11-12'
+    publisher: 海華科技股份有限公司
+    quote_check: unreachable
+    title: 海華科技民國115及114年第3季合併財務報告
+    url: https://financialfilings.com/filings/azurewave-3694/interim-quarterly-report/2026/76176856/
+  tw.3694#e49:
+    locator: 第9頁，序號194
+    published_date: null
+    publisher: 經濟部商業發展署
+    quote_check: found
+    title: 115年05月公司設立登記清冊
+    url: https://serv.gcis.nat.gov.tw/pub/cmpy/reportAction.do?fileName=379100000Gsetup11505.pdf&method=report&reportClass=cmpyCity&subPath=11505#page=9

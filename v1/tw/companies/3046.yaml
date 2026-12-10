@@ -17,30 +17,99 @@ industry:
   l3: hw.industrial_pc
   l3_name: 工業電腦與嵌入式系統
   l3_name_en: Industrial PCs & Embedded Systems
-primary_chain_position: not_applicable
-summary_short: 以工業電腦與工控數位顯示為核心，銷售電腦系統及零組件。
-summary_long: 建碁為宏碁旗下公司，以工業電腦與工控數位顯示為核心，供應電腦系統及零組件。2025年該類產品占營收99.65%，生活型態用品及其他占0.35%。主要產品包括供工業自動化與IoT閘道應用的DEM3133，以及採用ChromeOS、用於數位看板與資訊展示的Chromebox Commercial 5。公司亦曾推出DEX5550-W無風扇寬溫工業電腦，作為電動車充電樁控制主機。子公司包括建碁智見、AOPEN America與AOPEN Computer。
+primary_chain_position: midstream
+summary_short: 以電腦系統及零組件銷售為主，核心產品為工業電腦、數位看板播放器與商用觸控電腦。
+summary_long: 建碁2025年營收有99.65%來自電腦系統及零組件，產品涵蓋嵌入式工業電腦、數位看板播放器、商用觸控電腦與醫用顯示器。宏碁是建碁的母公司，2026年前三季向建碁採購的金額占建碁個體銷貨85.63%，同期間亦向建碁銷售商品。建碁曾取得美國VOLTA Charging的充電樁控制主機訂單。2026年，建碁的美國子公司AOPEN America Inc.與Samsung Electronics America合作，整合可插拔運算模組與互動顯示器，應用於智慧教室。
 segments:
 - evidence_ids:
-  - e1
-  id: seg_computer
+  - e01
+  id: computer_systems
   name: 電腦系統及零組件
   period: '2025'
   revenue_share_pct: 99.65
 - evidence_ids:
-  - e1
-  id: seg_lifestyle
+  - e01
+  id: lifestyle_other
   name: 生活型態用品及其他
   period: '2025'
   revenue_share_pct: 0.35
 main_theme: theme.ev
 themes:
 - also: []
-  stage: parts
+  stage: vehicle
   theme: theme.ev
+  tier: downstream
+- also: []
+  stage: control
+  theme: theme.robotics
   tier: midstream
+- also: []
+  stage: modules
+  theme: theme.drone
+  tier: midstream
+- also: []
+  stage: system
+  theme: theme.nvidia
+  tier: downstream
 relations:
+  competitors:
+  - as_of: 2026-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 商用數位看板媒體播放器
+    details:
+    - 商用數位看板媒體播放器
+    edge: efbfdf57ed78f
+    evidence_level: primary
+    id: org.brightsign
+    name: BrightSign
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2025-09-22'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 商用數位看板媒體播放器
+    details:
+    - 商用數位看板媒體播放器
+    edge: ebddcd93fa69b
+    evidence_level: primary
+    id: tw.2395
+    name: 研華
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
   customers:
+  - as_of: '2026-09-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 對母公司銷售商品
+    details:
+    - 對母公司銷售商品
+    edge: e695a93b14a07
+    evidence_level: primary
+    id: tw.2353
+    name: 宏碁
+    ranking_basis: disclosed
+    share_basis: revenue
+    share_pct: 85.63
+    weight: 1
+  - as_of: '2021-11-17'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 電動車充電樁控制主機DEX5550-W
+    details:
+    - 電動車充電樁控制主機DEX5550-W
+    edge: e9ee0b5d5b4a1
+    evidence_level: primary
+    id: org.volta-charging
+    name: VOLTA Charging
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
   - as_of: '2026-03-04'
     confidence: ai_cross_checked
     counterparty_shares: []
@@ -56,12 +125,12 @@ relations:
     share_pct: null
     weight: 1
   parents:
-  - as_of: '2026-03-31'
+  - as_of: '2026-09-30'
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 母公司
+    detail: 母公司與最終控制者
     details:
-    - 母公司
+    - 母公司與最終控制者
     edge: e7e62bf21a21e
     evidence_level: primary
     id: tw.2353
@@ -70,131 +139,567 @@ relations:
     share_basis: null
     share_pct: null
     weight: 1
-  subsidiaries:
-  - as_of: '2026-03-31'
+  partners:
+  - as_of: 2026-06
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 直接持有並納入合併的子公司
+    detail: 搜救無人機展示合作
     details:
-    - 直接持有並納入合併的子公司
-    edge: e4b592d87be2d
+    - 搜救無人機展示合作
+    edge: eb522964966f3
     evidence_level: primary
-    id: org.aopen-america-inc
+    id: org.autosys
+    name: AutoSys
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-06-16'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 美國子公司智慧教室整合合作
+    details:
+    - 美國子公司智慧教室整合合作
+    edge: ebb8f792647a6
+    evidence_level: primary
+    id: org.samsung-electronics-america
+    name: Samsung Electronics America
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2026-06
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 處理器平台與數位看板技術合作
+    details:
+    - 處理器平台與數位看板技術合作
+    edge: e0eab5f92dd77
+    evidence_level: primary
+    id: us.INTC
+    name: Intel
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  subsidiaries:
+  - as_of: '2026-09-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 日本生活型態用品子公司
+    details:
+    - 日本生活型態用品子公司
+    edge: e315eaaf8518f
+    evidence_level: primary
+    id: org.amadana
+    name: Amadana株式会社
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-09-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 美國全資子公司
+    details:
+    - 美國全資子公司
+    edge: eeeeb992be51b
+    evidence_level: primary
+    id: org.aopen-america
     name: AOPEN America Inc.
     ranking_basis: unranked
     share_basis: null
     share_pct: null
     weight: 1
-  - as_of: '2026-03-31'
+  - as_of: '2026-09-30'
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 直接持有並納入合併的子公司
+    detail: 荷蘭全資子公司
     details:
-    - 直接持有並納入合併的子公司
-    edge: e08306b22fc91
+    - 荷蘭全資子公司
+    edge: e5841412a757c
     evidence_level: primary
-    id: org.aopen-computer-b-v
+    id: org.aopen-computer-bv
     name: AOPEN Computer B.V.
     ranking_basis: unranked
     share_basis: null
     share_pct: null
     weight: 1
-  - as_of: '2026-03-31'
+  - as_of: '2026-09-30'
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 直接持有並納入合併的子公司
+    detail: 澳洲全資子公司
     details:
-    - 直接持有並納入合併的子公司
-    edge: e2e89c0296032
+    - 澳洲全資子公司
+    edge: ef1f85da30480
     evidence_level: primary
-    id: org.建碁智見股份有限公司
+    id: org.aopen-global-solutions
+    name: AOPEN GLOBAL SOLUTIONS PTY LTD.
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-09-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 日本全資子公司
+    details:
+    - 日本全資子公司
+    edge: e6d7ee7ef6927
+    evidence_level: primary
+    id: org.aopen-japan
+    name: AOPEN Japan Inc.
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-09-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 全資投資控股子公司
+    details:
+    - 全資投資控股子公司
+    edge: e0b442b71c38a
+    evidence_level: primary
+    id: org.aopen-technology
+    name: AOPEN Technology Inc.
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-09-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 台灣全資子公司
+    details:
+    - 台灣全資子公司
+    edge: e4ae998066ed1
+    evidence_level: primary
+    id: org.aopen-zhijian
     name: 建碁智見股份有限公司
     ranking_basis: unranked
     share_basis: null
     share_pct: null
     weight: 1
+  - as_of: '2026-09-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 中山間接全資子公司
+    details:
+    - 中山間接全資子公司
+    edge: e3849c6cccfb4
+    evidence_level: primary
+    id: org.aopen-zhongshan
+    name: 建碁科技(中山)有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  suppliers:
+  - as_of: '2026-09-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 母公司供應商品
+    details:
+    - 母公司供應商品
+    edge: ed65154524bef
+    evidence_level: primary
+    id: tw.2353
+    name: 宏碁
+    ranking_basis: disclosed
+    share_basis: purchases
+    share_pct: 4.86
+    weight: 1
+  transactions:
+  - amount: 歐元127,210.72元（約新台幣4,390,958元）
+    as_of: '2024-05-08'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 荷蘭子公司取得辦公室使用權資產
+    details:
+    - 荷蘭子公司取得辦公室使用權資產
+    edge: ef90272532429
+    event_date: '2024-05-08'
+    events:
+    - amount: 歐元127,210.72元（約新台幣4,390,958元）
+      detail: 荷蘭子公司取得辦公室使用權資產
+      event_date: '2024-05-08'
+    evidence_level: primary
+    id: org.acer-computer-bv
+    name: ACER COMPUTER B.V.
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: 日幣90,000千元
+    as_of: '2024-07-03'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 認購日本Amadana現金增資
+    details:
+    - 認購日本Amadana現金增資
+    edge: e052a90c1ae99
+    event_date: '2024-07-03'
+    events:
+    - amount: 日幣90,000千元
+      detail: 認購日本Amadana現金增資
+      event_date: '2024-07-03'
+    evidence_level: primary
+    id: org.amadana
+    name: Amadana株式会社
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: null
+    as_of: 2025-01
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 股權交換取得澳洲子公司剩餘30%股權
+    details:
+    - 股權交換取得澳洲子公司剩餘30%股權
+    edge: e2596f02bcb17
+    event_date: '2024-11-06'
+    events:
+    - amount: null
+      detail: 股權交換取得澳洲子公司剩餘30%股權
+      event_date: '2024-11-06'
+    evidence_level: primary
+    id: org.ellul-diaz-holdings
+    name: Ellul-Diaz Holdings Pty Ltd
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: 澳幣1,796千元
+    as_of: 2026-06
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 出售Bluechip Infotech Pty Ltd.普通股
+    details:
+    - 出售Bluechip Infotech Pty Ltd.普通股
+    edge: e722cae7ba34e
+    event_date: '2025-12-24'
+    events:
+    - amount: 澳幣1,796千元
+      detail: 出售Bluechip Infotech Pty Ltd.普通股
+      event_date: '2025-12-24'
+    evidence_level: primary
+    id: tw.6776
+    name: 展碁國際
+    ranking_basis: unranked
+    role: seller
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: 新台幣66,676千元
+    as_of: '2026-09-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 增持觸控面板關聯企業股權
+    details:
+    - 增持觸控面板關聯企業股權
+    edge: e795172f1ba1e
+    event_date: '2026-03-11'
+    events:
+    - amount: 新台幣66,676千元
+      detail: 增持觸控面板關聯企業股權
+      event_date: '2026-03-11'
+    evidence_level: primary
+    id: tw.6899
+    name: 創為精密
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+unresolved_mentions:
+- 建碁財報合併列示的其他關係人客戶及供應商
+- 採用建碁工業電腦的中東轉運機場
+- 採用AI互動式得來速方案的英國及澳洲連鎖速食業者
+- 採用智慧點餐與備餐方案的荷蘭連鎖速食業者
+- 香港amadana International Co., Ltd股權買方
 website: www.aopen.com
 tax_id: '97306457'
 incorporated: '1996-12-21'
 listed: '2002-08-26'
-as_of: '2026-10-23'
+as_of: '2026-12-03'
 confidence: ai_cross_checked
 has_research: true
 evidence:
-  tw.3046#e1:
-    locator: 印刷頁51，PDF第55頁，肆、營運概況／營業比重
+  tw.3046#e01:
+    locator: 第51頁，業務範圍，營業比重表
+    published_date: '2026-05-07'
+    publisher: 建碁股份有限公司
+    quote_check: found
+    title: 建碁股份有限公司一一四年度年報
+    url: https://www.aopen.com/uploads/files/shares/3%E6%9B%B4%E6%AD%A31150504%E5%BB%BA%E7%A2%81%E5%B9%B4%E5%A0%B1V3-%28%E4%B8%8A%E5%82%B3%E7%89%88%29%201150507.pdf#page=55
+  tw.3046#e02:
+    locator: 第51頁，計劃開發之新產品
+    published_date: '2026-05-07'
+    publisher: 建碁股份有限公司
+    quote_check: found
+    title: 建碁股份有限公司一一四年度年報
+    url: https://www.aopen.com/uploads/files/shares/3%E6%9B%B4%E6%AD%A31150504%E5%BB%BA%E7%A2%81%E5%B9%B4%E5%A0%B1V3-%28%E4%B8%8A%E5%82%B3%E7%89%88%29%201150507.pdf#page=55
+  tw.3046#e03:
+    locator: 第52頁，技術及研發概況
+    published_date: '2026-05-07'
+    publisher: 建碁股份有限公司
+    quote_check: found
+    title: 建碁股份有限公司一一四年度年報
+    url: https://www.aopen.com/uploads/files/shares/3%E6%9B%B4%E6%AD%A31150504%E5%BB%BA%E7%A2%81%E5%B9%B4%E5%A0%B1V3-%28%E4%B8%8A%E5%82%B3%E7%89%88%29%201150507.pdf#page=56
+  tw.3046#e04:
+    locator: 第52頁，產業上、中、下游之關聯性
+    published_date: '2026-05-07'
+    publisher: 建碁股份有限公司
+    quote_check: found
+    title: 建碁股份有限公司一一四年度年報
+    url: https://www.aopen.com/uploads/files/shares/3%E6%9B%B4%E6%AD%A31150504%E5%BB%BA%E7%A2%81%E5%B9%B4%E5%A0%B1V3-%28%E4%B8%8A%E5%82%B3%E7%89%88%29%201150507.pdf#page=56
+  tw.3046#e05:
+    locator: 產品導覽，觸控電腦
     published_date: null
     publisher: 建碁股份有限公司
     quote_check: found
-    title: 建碁股份有限公司114年度年報
-    url: https://www.aopen.com/uploads/files/shares/3%E6%9B%B4%E6%AD%A31150504%E5%BB%BA%E7%A2%81%E5%B9%B4%E5%A0%B1V3-(%E4%B8%8A%E5%82%B3%E7%89%88)%201150507.pdf
+    title: 商用螢幕
+    url: https://www.aopen.com/TW_ch/product_list.html?l1=4&l2=42&l3=114
+  tw.3046#e06:
+    locator: 醫用觸控螢幕
+    published_date: null
+    publisher: 建碁股份有限公司
+    quote_check: found
+    title: 醫用螢幕
+    url: https://www.aopen.com/TW_ch/products/commercial_range/medical-displays
+  tw.3046#e07:
+    locator: 產品介紹
+    published_date: null
+    publisher: 建碁股份有限公司
+    quote_check: found
+    title: DEV2715
+    url: https://www.aopen.com/AU_en/products_info/DEV2715
+  tw.3046#e08:
+    locator: PDF第35頁，附註七，母公司與最終控制者
+    published_date: '2026-11-04'
+    publisher: 建碁股份有限公司
+    quote_check: found
+    title: 建碁股份有限公司及子公司115年第三季合併財務報告
+    url: https://www.aopen.com/uploads/files/shares/3046_115Q3%20%E8%B2%A1%E5%A0%B1.pdf#page=35
+  tw.3046#e09:
+    locator: PDF第39頁，附註十三，與關係人進銷貨
+    published_date: '2026-11-04'
+    publisher: 建碁股份有限公司
+    quote_check: found
+    title: 建碁股份有限公司及子公司115年第三季合併財務報告
+    url: https://www.aopen.com/uploads/files/shares/3046_115Q3%20%E8%B2%A1%E5%A0%B1.pdf#page=39
   tw.3046#e10:
-    locator: 印刷頁10，PDF第12頁，列入合併財務報告之子公司
-    published_date: null
+    locator: PDF第39頁，附註十三，與關係人進銷貨
+    published_date: '2026-11-04'
     publisher: 建碁股份有限公司
     quote_check: found
-    title: 建碁股份有限公司及子公司115年及114年第一季合併財務報告
-    url: https://www.aopen.com/uploads/files/shares/2026-Q1_3046_AOI-C%20%E8%B2%A1%E5%A0%B1.pdf
+    title: 建碁股份有限公司及子公司115年第三季合併財務報告
+    url: https://www.aopen.com/uploads/files/shares/3046_115Q3%20%E8%B2%A1%E5%A0%B1.pdf#page=39
   tw.3046#e11:
-    locator: 印刷頁10，PDF第12頁，列入合併財務報告之子公司
+    locator: 標題與新聞稿首段
+    published_date: '2017-02-08'
+    publisher: AOPEN Inc.，PR Newswire發布
+    quote_check: found
+    title: AOPEN® Partners With Intel® To Unveil Visual Data Reference Design Specification Compliant Device
+    url: https://www.prnewswire.com/news-releases/aopen-partners-with-intel-to-unveil-visual-data-reference-design-specification-compliant-device-300404016.html
+  tw.3046#e12:
+    locator: 新聞稿首段
     published_date: null
-    publisher: 建碁股份有限公司
+    publisher: AOPEN America
     quote_check: found
-    title: 建碁股份有限公司及子公司115年及114年第一季合併財務報告
-    url: https://www.aopen.com/uploads/files/shares/2026-Q1_3046_AOI-C%20%E8%B2%A1%E5%A0%B1.pdf
-  tw.3046#e2:
-    locator: 印刷頁51，PDF第55頁，計劃開發之新產品
+    title: AOPEN and Samsung Partner to Unify Classroom Collaboration with Multi-OS OPS Solutions and AI-Ready Displays, powered by Intel Processors
+    url: https://www.aopen.com/index.php/US_en/about/press/643/article.html
+  tw.3046#e13:
+    locator: 新聞稿首段
     published_date: null
-    publisher: 建碁股份有限公司
-    quote_check: found
-    title: 建碁股份有限公司114年度年報
-    url: https://www.aopen.com/uploads/files/shares/3%E6%9B%B4%E6%AD%A31150504%E5%BB%BA%E7%A2%81%E5%B9%B4%E5%A0%B1V3-(%E4%B8%8A%E5%82%B3%E7%89%88)%201150507.pdf
-  tw.3046#e3:
-    locator: AOPEN DEM3133 特色
-    published_date: '2026-08-31'
-    publisher: 建碁股份有限公司
-    quote_check: found
-    title: AOPEN DEM3133 打造高效益工業 自動化與 IoT Gateway 平台
-    url: https://www.aopen.com/TW_ch/about/press/680/article.html
-  tw.3046#e4:
-    locator: AOPEN DEM3133 特色
-    published_date: '2026-08-31'
-    publisher: 建碁股份有限公司
-    quote_check: found
-    title: AOPEN DEM3133 打造高效益工業 自動化與 IoT Gateway 平台
-    url: https://www.aopen.com/TW_ch/about/press/680/article.html
-  tw.3046#e5:
-    locator: AOPEN Chromebox Commercial 5 特色
-    published_date: '2026-07-30'
-    publisher: 建碁股份有限公司
-    quote_check: found
-    title: AOPEN Chromebox Commercial 5 安全、易管理的 ChromeOS 商用平台
-    url: https://www.aopen.com/TW_ch/about/press/668/article.html
-  tw.3046#e6:
-    locator: 最高支援3組4K UHD顯示輸出
-    published_date: '2026-07-30'
-    publisher: 建碁股份有限公司
-    quote_check: found
-    title: AOPEN Chromebox Commercial 5 安全、易管理的 ChromeOS 商用平台
-    url: https://www.aopen.com/TW_ch/about/press/668/article.html
-  tw.3046#e7:
-    locator: 新聞正文第一段
-    published_date: '2021-11-18'
     publisher: 建碁股份有限公司
     quote_check: found
     title: 建碁再獲美國獨立充電樁訂單
     url: https://www.aopen.com/TW_ch/about/press/517/article.html
-  tw.3046#e8:
-    locator: 印刷頁34，PDF第36頁，七、關係人交易
+  tw.3046#e14:
+    locator: 報導首段
+    published_date: '2021-11-17'
+    publisher: 鉅亨網
+    quote_check: found
+    title: 建碁再奪美國獨立充電樁訂單
+    url: https://anuenews.cnyes.com/news/id/4772818
+  tw.3046#e15:
+    locator: 新聞稿首段
+    published_date: '2026-06-16'
+    publisher: 建碁股份有限公司
+    quote_check: found
+    title: 建碁攜手三星於美國推動智慧教室創新應用
+    url: https://www.aopen.com/index.php/HK_ch/about/press/644/article.html
+  tw.3046#e16:
+    locator: 展會合作方案
     published_date: null
     publisher: 建碁股份有限公司
     quote_check: found
-    title: 建碁股份有限公司及子公司115年及114年第一季合併財務報告
-    url: https://www.aopen.com/uploads/files/shares/2026-Q1_3046_AOI-C%20%E8%B2%A1%E5%A0%B1.pdf
-  tw.3046#e9:
-    locator: 印刷頁10，PDF第12頁，列入合併財務報告之子公司
+    title: 2026 AOPEN Computex Taipei
+    url: https://www.aopen.com/TW_ch/about/press/642/article.html
+  tw.3046#e17:
+    locator: 第16頁，AOPEN- Computex Taipei 2026
+    published_date: '2026-08-21'
+    publisher: 建碁股份有限公司
+    quote_check: found
+    title: 建碁2026年8月21日法人說明會簡報
+    url: https://www.aopen.com/uploads/files/shares/%E4%B8%8A%E5%82%B3%E7%89%88_2026-0821%20aopen%E6%B3%95%E8%AA%AA%E6%9C%83_v1.1%20%28final%29%28%E4%B8%AD%E6%96%87%E7%89%88%29.pdf#page=16
+  tw.3046#e18:
+    locator: PDF第3頁，3.1 Media player vendors
+    published_date: null
+    publisher: Berg Insight
+    quote_check: found
+    title: Digital Signage IoT Applications
+    url: https://media.berginsight.com/2024/09/03155250/bi-digitalsignage4-ps.pdf#page=3
+  tw.3046#e19:
+    locator: Key Takeaway
+    published_date: '2025-09-22'
+    publisher: Advantech Co., Ltd.
+    quote_check: found
+    title: 'Advantech Unveils DS-084: Slim 4K Signage Player with AMD Power'
+    url: https://www.advantech.com/en-us/resources/news/ab814422-0615-475b-b204-8f3981076dab
+  tw.3046#e20:
+    locator: Players與Meet the Players
+    published_date: null
+    publisher: BrightSign
+    quote_check: found
+    title: Media Players for Digital Signage
+    url: https://www.brightsign.biz/brightsign-players/
+  tw.3046#e21:
+    locator: PDF第12頁，附註四，列入合併財務報告之子公司
+    published_date: '2026-11-04'
+    publisher: 建碁股份有限公司
+    quote_check: found
+    title: 建碁股份有限公司及子公司115年第三季合併財務報告
+    url: https://www.aopen.com/uploads/files/shares/3046_115Q3%20%E8%B2%A1%E5%A0%B1.pdf#page=12
+  tw.3046#e22:
+    locator: PDF第40頁，附註十三，轉投資事業相關資訊
+    published_date: '2026-11-04'
+    publisher: 建碁股份有限公司
+    quote_check: found
+    title: 建碁股份有限公司及子公司115年第三季合併財務報告
+    url: https://www.aopen.com/uploads/files/shares/3046_115Q3%20%E8%B2%A1%E5%A0%B1.pdf#page=40
+  tw.3046#e23:
+    locator: PDF第12頁，附註四，列入合併財務報告之子公司
+    published_date: '2026-11-04'
+    publisher: 建碁股份有限公司
+    quote_check: found
+    title: 建碁股份有限公司及子公司115年第三季合併財務報告
+    url: https://www.aopen.com/uploads/files/shares/3046_115Q3%20%E8%B2%A1%E5%A0%B1.pdf#page=12
+  tw.3046#e24:
+    locator: PDF第19頁，附註六，取得子公司部分股權
+    published_date: '2025-05-07'
+    publisher: 建碁股份有限公司
+    quote_check: found
+    title: 建碁股份有限公司及子公司114年第一季合併財務報告
+    url: https://www.aopen.com/uploads/files/shares/3046_114Q1%20%E8%B2%A1%E5%A0%B1%20%28250507%29.pdf#page=19
+  tw.3046#e25:
+    locator: PDF第19頁，附註六，股權交換協議
+    published_date: '2025-05-07'
+    publisher: 建碁股份有限公司
+    quote_check: found
+    title: 建碁股份有限公司及子公司114年第一季合併財務報告
+    url: https://www.aopen.com/uploads/files/shares/3046_114Q1%20%E8%B2%A1%E5%A0%B1%20%28250507%29.pdf#page=19
+  tw.3046#e26:
+    locator: PDF第12頁，附註四，列入合併財務報告之子公司
+    published_date: '2026-11-04'
+    publisher: 建碁股份有限公司
+    quote_check: found
+    title: 建碁股份有限公司及子公司115年第三季合併財務報告
+    url: https://www.aopen.com/uploads/files/shares/3046_115Q3%20%E8%B2%A1%E5%A0%B1.pdf#page=12
+  tw.3046#e27:
+    locator: PDF第40頁，附註十三，轉投資事業相關資訊
+    published_date: '2026-11-04'
+    publisher: 建碁股份有限公司
+    quote_check: found
+    title: 建碁股份有限公司及子公司115年第三季合併財務報告
+    url: https://www.aopen.com/uploads/files/shares/3046_115Q3%20%E8%B2%A1%E5%A0%B1.pdf#page=40
+  tw.3046#e28:
+    locator: 新聞稿首段
+    published_date: '2024-07-03'
+    publisher: 建碁股份有限公司
+    quote_check: found
+    title: 建碁投資日本精品家電品品牌暨創意工作室Amadana
+    url: https://www.aopen.com/TW_ch/about/press/620/article.html
+  tw.3046#e29:
+    locator: PDF第32頁，附註六，企業合併
+    published_date: '2025-03-12'
+    publisher: 建碁股份有限公司
+    quote_check: found
+    title: 建碁股份有限公司及子公司113年度合併財務報告
+    url: https://www.aopen.com/uploads/files/shares/2024%20AOI%20%E5%90%88%E4%BD%B5%E8%B2%A1%E5%A0%B1.pdf#page=32
+  tw.3046#e30:
+    locator: 重大訊息主旨
+    published_date: '2024-05-08'
+    publisher: 建碁股份有限公司，公開資訊觀測站
+    quote_check: found
+    title: 代子公司-AOPEN COMPUTER B.V. 公告向關係人取得使用權資產
+    url: https://mopsov.twse.com.tw/mops/web/ajax_t05st01?firstin=1&TYPEK=sii&step=2&seq_no=1&spoke_time=163220&spoke_date=20240508&co_id=3046&skey=3046202405081
+  tw.3046#e31:
+    locator: 重大訊息說明第3至4項
+    published_date: '2024-05-08'
+    publisher: 建碁股份有限公司，公開資訊觀測站
+    quote_check: found
+    title: 代子公司-AOPEN COMPUTER B.V. 公告向關係人取得使用權資產
+    url: https://mopsov.twse.com.tw/mops/web/ajax_t05st01?firstin=1&TYPEK=sii&step=2&seq_no=1&spoke_time=163220&spoke_date=20240508&co_id=3046&skey=3046202405081
+  tw.3046#e32:
+    locator: 重大決議事項，113年第四次董事會
     published_date: null
     publisher: 建碁股份有限公司
     quote_check: found
-    title: 建碁股份有限公司及子公司115年及114年第一季合併財務報告
-    url: https://www.aopen.com/uploads/files/shares/2026-Q1_3046_AOI-C%20%E8%B2%A1%E5%A0%B1.pdf
+    title: 建碁董事會
+    url: https://www.aopen.com/TW_ch/about/investors/board_of_director/236/article.html
+  tw.3046#e33:
+    locator: PDF第32頁，關聯企業處分
+    published_date: '2025-03-12'
+    publisher: 建碁股份有限公司
+    quote_check: found
+    title: 建碁股份有限公司及子公司113年度合併財務報告
+    url: https://www.aopen.com/uploads/files/shares/2024%20AOI%20%E5%90%88%E4%BD%B5%E8%B2%A1%E5%A0%B1.pdf#page=32
+  tw.3046#e34:
+    locator: PDF第44頁，附註十三，轉投資事業相關資訊
+    published_date: null
+    publisher: 建碁股份有限公司
+    quote_check: found
+    title: 建碁股份有限公司及子公司113年第三季合併財務報告
+    url: https://www.aopen.com/uploads/files/shares/3046_%E7%AC%AC3%E5%AD%A3%E8%B2%A1%E5%A0%B1_20241119.pdf#page=44
+  tw.3046#e35:
+    locator: PDF第38頁，附註十一，重大之期後事項
+    published_date: '2026-05-06'
+    publisher: 建碁股份有限公司
+    quote_check: found
+    title: 建碁股份有限公司及子公司115年第一季合併財務報告
+    url: https://www.aopen.com/uploads/files/shares/2026-Q1_3046_AOI-C%20%E8%B2%A1%E5%A0%B1.pdf#page=38
+  tw.3046#e36:
+    locator: PDF第15頁，附註六，其他綜合損益按公允價值衡量之金融資產
+    published_date: '2026-11-04'
+    publisher: 建碁股份有限公司
+    quote_check: found
+    title: 建碁股份有限公司及子公司115年第三季合併財務報告
+    url: https://www.aopen.com/uploads/files/shares/3046_115Q3%20%E8%B2%A1%E5%A0%B1.pdf#page=15
+  tw.3046#e37:
+    locator: 重大決議事項，115年第一次董事會
+    published_date: null
+    publisher: 建碁股份有限公司
+    quote_check: found
+    title: 建碁董事會
+    url: https://www.aopen.com/TW_ch/about/investors/board_of_director/236/article.html
+  tw.3046#e38:
+    locator: PDF第18頁，附註六，採用權益法之投資
+    published_date: '2026-11-04'
+    publisher: 建碁股份有限公司
+    quote_check: found
+    title: 建碁股份有限公司及子公司115年第三季合併財務報告
+    url: https://www.aopen.com/uploads/files/shares/3046_115Q3%20%E8%B2%A1%E5%A0%B1.pdf#page=18
+  tw.3046#e39:
+    locator: 重大決議事項，115年第五次董事會
+    published_date: null
+    publisher: 建碁股份有限公司
+    quote_check: found
+    title: 建碁董事會
+    url: https://www.aopen.com/TW_ch/about/investors/board_of_director/236/article.html

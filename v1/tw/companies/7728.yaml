@@ -11,12 +11,12 @@ industry:
   l1: tech
   l1_name: 科技
   l1_name_en: Technology
-  l2: tech.hardware
-  l2_name: 電腦與硬體
-  l2_name_en: Computers & Hardware
-  l3: hw.instruments
-  l3_name: 量測、檢測與科學儀器
-  l3_name_en: Test, Measurement & Scientific Instruments
+  l2: tech.semi
+  l2_name: 半導體
+  l2_name_en: Semiconductors
+  l3: semi.equipment
+  l3_name: 半導體設備
+  l3_name_en: Semiconductor Equipment
 chain: chain.semiconductor
 chain_stage:
   agreement: both
@@ -26,32 +26,31 @@ chain_stage:
   stage_name: 設備與廠務
   tier: upstream
 primary_chain_position: upstream
-summary_short: 研製模擬光源、光電轉換效率測試及晶圓級光電檢測設備。
-summary_long: 光焱科技研發、製造及銷售模擬光源、半導體光電轉換測試與晶圓級光電檢測設備。2025年營收以半導體光電轉換測試為主，占51.26%，其次為模擬光源30.26%、晶圓級光電檢測10.75%，其餘為耗材及維修。產品涵蓋太陽能電池量子效率量測，以及NightJar矽光子晶圓測試系統，後者支援CPO封裝前的合格晶粒篩選。子公司包括Molly Ltd.、IRIS Tek Limited及勝焱電子科技(上海)有限公司。
+summary_short: 銷售半導體光電轉換測試儀器、模擬光源與晶圓級光電檢測設備。
+summary_long: 光焱科技研發、製造及銷售光電量測設備。2025年以半導體光電轉換測試為最大產品線，占營收51.26%，模擬光源占30.26%，晶圓級光電檢測占10.75%。QE-R用於量測太陽能電池的量子效率與光譜響應，SG-A用於測試CMOS影像感測器，NightJar則以高光譜成像呈現矽光子晶圓的光損分布。宜特導入NightJar，並與光焱合作建立共同封裝光學驗證平台。光焱向南部科學園區管理局承租路竹新廠用地，新廠於2026年11月動土。
 segments:
 - evidence_ids:
-  - e1
-  id: seg_conversion
+  - e01
+  id: opto_test
   name: 半導體光電轉換測試
   period: '2025'
   revenue_share_pct: 51.26
 - evidence_ids:
-  - e1
-  id: seg_light
+  - e01
+  id: light
   name: 模擬光源
   period: '2025'
   revenue_share_pct: 30.26
 - evidence_ids:
-  - e1
-  id: seg_wafer
+  - e01
+  id: wafer_test
   name: 晶圓級光電檢測
   period: '2025'
   revenue_share_pct: 10.75
 - evidence_ids:
-  - e1
-  - e3
-  id: seg_other
-  name: 其他（耗材及維修）
+  - e01
+  id: other
+  name: 其他，含耗材及維修
   period: '2025'
   revenue_share_pct: 7.73
 main_theme: theme.cpo
@@ -60,7 +59,167 @@ themes:
   stage: packaging
   theme: theme.cpo
   tier: midstream
+- also: []
+  stage: devices
+  theme: theme.silicon_photonics
+  tier: midstream
 relations:
+  competitors:
+  - as_of: 2025-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 影像感測器檢測光源
+    details:
+    - 影像感測器檢測光源
+    edge: e7cc66f95201f
+    evidence_level: primary
+    id: jp.7725
+    name: InterAction 株式會社
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2025-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 太陽能電池量子效率量測
+    details:
+    - 太陽能電池量子效率量測
+    edge: ea1e35054d9f2
+    evidence_level: primary
+    id: org.bentham-instruments
+    name: Bentham Instrument
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2025-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 模擬光源與光電轉換測試儀器
+    details:
+    - 模擬光源與光電轉換測試儀器
+    edge: e0699e1c4cf4a
+    evidence_level: primary
+    id: org.newport-corporation
+    name: Newport Corporation
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2025-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 太陽光模擬器
+    details:
+    - 太陽光模擬器
+    edge: e02f16aa97331
+    evidence_level: primary
+    id: org.san-ei-electric
+    name: San-Ei Electric Co.,Ltd
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2026-11
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 矽光子光損量測與異常定位
+    details:
+    - 矽光子光損量測與異常定位
+    edge: e796fa9302af0
+    evidence_level: primary
+    id: tw.6830
+    name: 汎銓
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  customers:
+  - as_of: '2026-09-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 集團內銷貨
+    details:
+    - 集團內銷貨
+    edge: eb29dfea2666a
+    evidence_level: primary
+    id: org.shengyan-electronic-technology-shanghai
+    name: 勝焱電子科技(上海)有限公司
+    ranking_basis: disclosed
+    share_basis: revenue
+    share_pct: 22
+    weight: 1
+  - as_of: '2026-05-05'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: A++級任意光譜LED太陽光模擬器
+    details:
+    - A++級任意光譜LED太陽光模擬器
+    edge: ec71728b81936
+    evidence_level: primary
+    id: org.academia-sinica
+    name: 中央研究院
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2017-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: RCSIS-3018 影像感測器測試系統
+    details:
+    - RCSIS-3018 影像感測器測試系統
+    edge: e01857c48f5f9
+    evidence_level: primary
+    id: org.isro
+    name: 印度太空研究組織
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-11-20'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: CPO光學檢測設備
+    details:
+    - CPO光學檢測設備
+    edge: e59d9562cf442
+    evidence_level: media
+    id: tw.3587
+    name: 閎康
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2025-02-05'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 太空實驗室量測設備客戶
+    details:
+    - 太空實驗室量測設備客戶
+    edge: ecb8c20047f35
+    evidence_level: media
+    id: us.AMZN
+    name: Amazon
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2020-09-02'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 光電量測設備客戶
+    details:
+    - 光電量測設備客戶
+    edge: e642a1017d5b8
+    evidence_level: media
+    id: us.FSLR
+    name: First Solar
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
   partners:
   - as_of: 2026-02
     confidence: ai_cross_checked
@@ -68,49 +227,78 @@ relations:
     detail: 矽光子光電整合量測平台技術合作
     details:
     - 矽光子光電整合量測平台技術合作
+    - CPO光電驗證平台與NightJar導入
     edge: eb1ef62ce02d9
-    evidence_level: other
+    evidence_level: primary
     id: tw.3289
     name: 宜特
     ranking_basis: unranked
     share_basis: null
     share_pct: null
-    weight: 1
-  subsidiaries:
-  - as_of: '2026-04-30'
+    weight: 2
+  - as_of: 2026-11
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 全資子公司
+    detail: 矽光子技術交流與共同參展
     details:
-    - 全資子公司
+    - 矽光子技術交流與共同參展
+    edge: e551b5d134ebf
+    evidence_level: primary
+    id: org.hispa
+    name: 國際矽光子異質整合聯盟
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2024-11
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 矽光子產業聯盟會員
+    details:
+    - 矽光子產業聯盟會員
+    edge: ec6d30d23e9f2
+    evidence_level: primary
+    id: org.siphia
+    name: SEMI 矽光子產業聯盟
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  subsidiaries:
+  - as_of: '2026-09-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 間接全資子公司
+    details:
+    - 間接全資子公司
     edge: e5e2d7f2e1a2e
     evidence_level: primary
     id: org.iris-tek-limited
-    name: IRIS Tek Limited
+    name: IRIS TEK LIMITED
     ranking_basis: unranked
     share_basis: null
     share_pct: null
     weight: 1
-  - as_of: '2026-04-30'
+  - as_of: '2026-09-30'
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 全資子公司
+    detail: 直接全資子公司
     details:
-    - 全資子公司
+    - 直接全資子公司
     edge: e54f952dab22e
     evidence_level: primary
     id: org.molly-ltd
-    name: Molly Ltd.
+    name: Molly LTD.
     ranking_basis: unranked
     share_basis: null
     share_pct: null
     weight: 1
-  - as_of: '2026-04-30'
+  - as_of: '2026-09-30'
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 全資子公司
+    detail: 上海間接全資子公司
     details:
-    - 全資子公司
+    - 上海間接全資子公司
     edge: ea8602ece8052
     evidence_level: primary
     id: org.shengyan-electronic-technology-shanghai
@@ -119,67 +307,278 @@ relations:
     share_basis: null
     share_pct: null
     weight: 1
+  suppliers:
+  - as_of: '2026-09-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 集團內進貨，品項未揭露
+    details:
+    - 集團內進貨，品項未揭露
+    edge: ece910f55ffea
+    evidence_level: primary
+    id: org.shengyan-electronic-technology-shanghai
+    name: 勝焱電子科技(上海)有限公司
+    ranking_basis: disclosed
+    share_basis: purchases
+    share_pct: 2
+    weight: 1
+  transactions:
+  - amount: 新台幣45,018,184元
+    as_of: '2026-08-05'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 租賃取得路科段61及62地號土地使用權
+    details:
+    - 租賃取得路科段61及62地號土地使用權
+    edge: e1e6a0ed30166
+    event_date: '2026-08-05'
+    events:
+    - amount: 新台幣45,018,184元
+      detail: 租賃取得路科段61及62地號土地使用權
+      event_date: '2026-08-05'
+    evidence_level: primary
+    id: org.stsp
+    name: 國家科學及技術委員會南部科學園區管理局
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+unresolved_mentions:
+- 今周刊報導所稱韓國大型CMOS影像感測器客戶
+- 今周刊報導所稱美國晶圓代工廠及台灣磊晶廠
+- 光焱官網所稱採用SPD2200的全球前三大SPAD晶片晶圓廠之一
+- 光學元件、機構元件、電控元件及電子零組件協力廠商
+- 高雄路科園區廠房新建工程契約相對人
 website: https://enlitechnology.com/zh-hant/
 tax_id: '24362164'
 incorporated: '2009-03-02'
 listed: '2025-03-06'
-as_of: '2026-10-18'
+as_of: '2026-12-03'
 confidence: ai_cross_checked
 has_research: true
 evidence:
-  tw.7728#e1:
-    locator: 第47頁，最近二年度之主要產品種類及其營業比重；欄位依序為2024年及2025年
+  tw.7728#e01:
+    locator: 第47頁，最近二年度之主要產品種類及其營業比重
     published_date: null
     publisher: 光焱科技股份有限公司
     quote_check: found
-    title: 光焱科技2025年報
-    url: https://enlitechnology.com/wp-content/uploads/2026/09/Enlitech_2025_Annual_Report.pdf
-  tw.7728#e2:
-    locator: 第72頁，銷貨集中
+    title: 光焱科技股份有限公司2025年報
+    url: https://enlitechnology.com/wp-content/uploads/2026/09/Enlitech_2025_Annual_Report.pdf#page=51
+  tw.7728#e02:
+    locator: 合併財務報表附註一，公司沿革
+    published_date: '2025-05-06'
+    publisher: 光焱科技股份有限公司
+    quote_check: found
+    title: 光焱科技2025年第一季合併財務報告
+    url: https://enlitechnology.com/wp-content/uploads/2025/05/114Q1_%E5%85%89%E7%84%B1%E5%90%88%E4%BD%B5%E8%B2%A1%E5%A0%B1%E7%94%A8%E5%8D%B0%E7%89%88.pdf#page=8
+  tw.7728#e03:
+    locator: 科研儀器產品，SS-LED220EX
     published_date: null
     publisher: 光焱科技股份有限公司
     quote_check: found
-    title: 光焱科技2025年報
-    url: https://enlitechnology.com/wp-content/uploads/2026/09/Enlitech_2025_Annual_Report.pdf
-  tw.7728#e3:
-    locator: 第47頁，產品營業比重表註
+    title: 光焱科技官網
+    url: https://enlitechnology.com/zh-hant/
+  tw.7728#e04:
+    locator: 高階檢測模擬光源 illuminator
     published_date: null
     publisher: 光焱科技股份有限公司
     quote_check: found
-    title: 光焱科技2025年報
-    url: https://enlitechnology.com/wp-content/uploads/2026/09/Enlitech_2025_Annual_Report.pdf
-  tw.7728#e4:
-    locator: 產品清單
+    title: 半導體檢測解決方案
+    url: https://enlitechnology.com/zh-hant/semiconductor-testing-solution/
+  tw.7728#e05:
+    locator: QE-R 量子效率光學儀功能
     published_date: null
     publisher: 光焱科技股份有限公司
     quote_check: found
-    title: 量子效率檢測
-    url: https://enlitechnology.com/zh-hant/product-category/scientific-research-measuring-instruments-tc/quantum-efficiency-detection-tc/
-  tw.7728#e5:
+    title: QE-R PV/太陽能電池量子效率光學儀
+    url: https://enlitechnology.com/zh-hant/product/qe-r/
+  tw.7728#e06:
+    locator: SG-A 量測參數
+    published_date: null
+    publisher: 光焱科技股份有限公司
+    quote_check: found
+    title: SG-A CMOS影像感測器測試儀
+    url: https://enlitechnology.com/zh-hant/product/sg-a/
+  tw.7728#e07:
+    locator: 矽光子晶圓級檢測設備
+    published_date: '2026-11-30'
+    publisher: 光焱科技股份有限公司
+    quote_check: found
+    title: 光焱科技高雄路竹新廠動土，擴充矽光子晶圓級檢測設備產能
+    url: https://enlitechnology.com/zh-hant/press-center/groundbreaking-ceremony/
+  tw.7728#e08:
+    locator: 從 WAT、CP 到 FT 的全方位 On-Wafer 測試覆蓋
+    published_date: null
+    publisher: 光焱科技股份有限公司
+    quote_check: found
+    title: Night Jar™ 矽光子晶圓測試系統
+    url: https://enlitechnology.com/zh-hant/product/silicon-photonics-wafer-test-system-nightjar/
+  tw.7728#e09:
+    locator: 產品介紹
+    published_date: null
+    publisher: 光焱科技股份有限公司
+    quote_check: found
+    title: FireFox 高功率 1310nm 雷射系統
+    url: https://enlitechnology.com/zh-hant/product/firefox-1310/
+  tw.7728#e10:
+    locator: 2021年，SPD2200
+    published_date: null
+    publisher: 光焱科技股份有限公司
+    quote_check: found
+    title: 光焱大事記
+    url: https://enlitechnology.com/zh-hant/events/
+  tw.7728#e11:
+    locator: 引述南科管理局的具名客戶
+    published_date: '2020-09-02'
+    publisher: 自由時報
+    quote_check: found
+    title: 光焱科技成功打入國際航太市場 將增租南科廠房擴建產能
+    url: https://ec.ltn.com.tw/article/breakingnews/3279395
+  tw.7728#e12:
+    locator: 跨足矽光子技術出貨磊晶廠
+    published_date: '2025-02-05'
+    publisher: 今周刊
+    quote_check: found
+    title: 光焱從太陽能「慘業」攻進半導體，亞馬遜太空實驗室是客戶
+    url: https://www.businesstoday.com.tw/article/category/183015/post/202502050004/
+  tw.7728#e13:
+    locator: 2017年，影像感測器測試設備
+    published_date: null
+    publisher: 光焱科技股份有限公司
+    quote_check: found
+    title: 光焱大事記
+    url: https://enlitechnology.com/zh-hant/events/
+  tw.7728#e14:
+    locator: 瞄準科研市場毛利率翻倍
+    published_date: '2025-02-05'
+    publisher: 今周刊
+    quote_check: found
+    title: 光焱從太陽能「慘業」攻進半導體，亞馬遜太空實驗室是客戶
+    url: https://www.businesstoday.com.tw/article/category/183015/post/202502050004/
+  tw.7728#e15:
+    locator: 案號115001838，採購案名稱、承辦單位與得標廠商
+    published_date: '2026-05-08'
+    publisher: 中央研究院
+    quote_check: found
+    title: A++級任意光譜LED太陽光模擬器決標公告
+    url: https://srp.sinica.edu.tw/InviteBids/AwardDetails/21619
+  tw.7728#e16:
+    locator: 閎康法說會，設備布局
+    published_date: '2026-11-20'
+    publisher: 鏡報
+    quote_check: found
+    title: CPO檢測商機爆發！閎康：複雜度遠超傳統電性測試　手握逾30個潛在專案
+    url: https://www.mirrordaily.news/story/99196
+  tw.7728#e17:
+    locator: 合作公告標題
+    published_date: '2026-01-30'
+    publisher: 光焱科技股份有限公司
+    quote_check: found
+    title: 突破矽光子量產最後一哩路：光焱科技攜手宜特科技，共建高階 CPO 光電驗證平台
+    url: https://enlitechnology.com/zh-hant/press-center/silicon-photonics-cpo-testing-partnership-ist-group/
+  tw.7728#e18:
+    locator: 宜特導入Night Jar與高速光損量測
+    published_date: '2025-12-15'
+    publisher: 宜特科技股份有限公司
+    quote_check: found
+    title: 矽光子CPO量產見曙光！從「漏電」到「漏光」如何迎刃而解？
+    url: https://www.istgroup.com/tw/tech_20251216_siph-cpo/
+  tw.7728#e19:
+    locator: 2024年11月
+    published_date: null
+    publisher: 光焱科技股份有限公司
+    quote_check: found
+    title: 光焱大事記
+    url: https://enlitechnology.com/zh-hant/events/
+  tw.7728#e20:
+    locator: 聯盟介紹
+    published_date: null
+    publisher: SEMI
+    quote_check: found
+    title: SEMI 矽光子產業聯盟
+    url: https://www.semi.org/zh/Silicon_Photonics_Industry_Alliance
+  tw.7728#e21:
+    locator: 共同參展會員名單
+    published_date: '2026-11-03'
+    publisher: 國際矽光子異質整合聯盟
+    quote_check: found
+    title: HiSPA 與會員企業亮相 PIC Summit Europe 2026，深化臺荷矽光子合作
+    url: https://hispa.ntust.edu.tw/archives/4104
+  tw.7728#e22:
+    locator: 第53頁，競爭情形
+    published_date: null
+    publisher: 光焱科技股份有限公司
+    quote_check: found
+    title: 光焱科技股份有限公司2025年報
+    url: https://enlitechnology.com/wp-content/uploads/2026/09/Enlitech_2025_Annual_Report.pdf#page=57
+  tw.7728#e23:
     locator: 產品名稱
     published_date: null
-    publisher: 光焱科技股份有限公司
+    publisher: Bentham Instruments
     quote_check: found
-    title: NightJar 矽光子晶圓測試系統
-    url: https://enlitechnology.com/zh-hant/product/silicon-photonics-wafer-test-system-nightjar/
-  tw.7728#e6:
-    locator: 從WAT、CP到FT的全方位On-Wafer測試覆蓋，CP項目
+    title: PVE300 Photovoltaic EQE (IPCE) and IQE solution
+    url: https://www.bentham.co.uk/products/systems/pve300-photovoltaic-eqe-ipce-and-iqe-solution-16/specifications
+  tw.7728#e24:
+    locator: 第2頁，使用目的
     published_date: null
-    publisher: 光焱科技股份有限公司
-    quote_check: found
-    title: NightJar 矽光子晶圓測試系統
-    url: https://enlitechnology.com/zh-hant/product/silicon-photonics-wafer-test-system-nightjar/
-  tw.7728#e7:
-    locator: 第41頁，轉投資事業持股表，資料日期2026年4月30日
+    publisher: INTER ACTION Corporation
+    quote_check: not_found
+    title: IA-OPT585WXR Illuminator for image sensor testing
+    url: https://www.inter-action.co.jp/en/wp-content/uploads/sites/3/2024/01/de63b0a2aa9eb10e0cd49bde1797ba12.pdf#page=2
+  tw.7728#e25:
+    locator: 第1頁，產品類型
     published_date: null
+    publisher: SAN-EI ELECTRIC CO., LTD
+    quote_check: not_found
+    title: XES-100S Solar Simulator Specifications
+    url: https://www.san-eielectric.co.jp/e/XES-100S%281-5sun%29%20spec.pdf#page=1
+  tw.7728#e26:
+    locator: 光焱說明雙方的光損檢測架構
+    published_date: '2026-03-26'
+    publisher: 中央通訊社
+    quote_check: found
+    title: 汎銓提告侵害專利　光焱：核心產品均為團隊自主研發
+    url: https://www.cna.com.tw/news/afe/202603260297.aspx
+  tw.7728#e27:
+    locator: 汎銓董事長說明MSS HG量測用途
+    published_date: '2026-11-03'
+    publisher: 安立知
+    quote_check: found
+    title: Anritsu 安立知與汎銓科技深化合作，共同推進矽光子檢測方案
+    url: https://www.anritsu.com/zh-tw/test-measurement/news/news-releases/2026/2026-11-03-zh-tw01
+  tw.7728#e28:
+    locator: 第13頁，合併財務報表編製主體
+    published_date: '2026-11-10'
     publisher: 光焱科技股份有限公司
     quote_check: found
-    title: 光焱科技2025年報
-    url: https://enlitechnology.com/wp-content/uploads/2026/09/Enlitech_2025_Annual_Report.pdf
-  tw.7728#e8:
-    locator: 第69頁，最近年度轉投資政策
-    published_date: null
+    title: 光焱科技2026年第三季合併財務報告
+    url: https://enlitechnology.com/wp-content/uploads/2026/11/Q3_2026_Consolidated_Financial_Statements.pdf#page=13
+  tw.7728#e29:
+    locator: 第53頁，附表一，與關係人進銷貨交易
+    published_date: '2026-11-10'
     publisher: 光焱科技股份有限公司
     quote_check: found
-    title: 光焱科技2025年報
-    url: https://enlitechnology.com/wp-content/uploads/2026/09/Enlitech_2025_Annual_Report.pdf
+    title: 光焱科技2026年第三季合併財務報告
+    url: https://enlitechnology.com/wp-content/uploads/2026/11/Q3_2026_Consolidated_Financial_Statements.pdf#page=53
+  tw.7728#e30:
+    locator: 重大訊息第5、6項，金額及交易相對人
+    published_date: '2026-08-05'
+    publisher: 公開資訊觀測站重大訊息，MoneyDJ轉載
+    quote_check: found
+    title: 光焱科技公告本公司租賃取得使用權資產
+    url: https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=e8f9c1b5-6357-43c2-9dcf-ca09de59b040&c=MB00
+  tw.7728#e31:
+    locator: 重大訊息第6項，契約主要內容
+    published_date: '2026-09-22'
+    publisher: 公開資訊觀測站重大訊息，MoneyDJ轉載
+    quote_check: found
+    title: 光焱科技董事會決議高雄路科園區廠房新建工程案
+    url: https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=d7bf077c-fb66-4e82-8b28-4e24cb83c35d
+  tw.7728#e32:
+    locator: 動土日期與地點
+    published_date: '2026-11-30'
+    publisher: 光焱科技股份有限公司
+    quote_check: found
+    title: 光焱科技高雄路竹新廠動土，擴充矽光子晶圓級檢測設備產能
+    url: https://enlitechnology.com/zh-hant/press-center/groundbreaking-ceremony/

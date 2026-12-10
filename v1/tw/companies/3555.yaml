@@ -11,131 +11,680 @@ industry:
   l1: tech
   l1_name: 科技
   l1_name_en: Technology
-  l2: tech.distribution
-  l2_name: 電子通路
-  l2_name_en: Electronics Distribution
-  l3: dist.it
-  l3_name: 資訊產品通路
-  l3_name_en: IT Products Distribution
-primary_chain_position: not_applicable
-summary_short: 主要經營遊戲娛樂產品通路、電子產品買賣及區塊鏈資訊系統開發。
-summary_long: 博士旺的營業收入來自消費性娛樂通路、電子產品銷售、資訊系統開發及生技產品。2026年第一季以消費性娛樂通路收入最高，其次為電子產品及資訊系統開發。消費娛樂業務銷售遊戲主機與軟體；數位金融業務提供資產保管、供應鏈金融及系統整合方案，另有Soteria分散式安全儲存與Pistis DID身分認證產品。集團直接子公司包括天行生技與博斯資訊安全，合流科技則由博斯資訊安全持有；威剛科技為集團最終母公司。
+  l2: tech.semi
+  l2_name: 半導體
+  l2_name_en: Semiconductors
+  l3: semi.distribution
+  l3_name: IC 通路
+  l3_name_en: IC Distribution
+chain: chain.semiconductor
+chain_stage:
+  agreement: both
+  also: []
+  reason: 電子產品銷售占營收67.1%，主要採購並轉售DRAM及Flash IC，屬IC通路。
+  stage: distribution
+  stage_name: IC 通路與模組
+  tier: downstream
+primary_chain_position: downstream
+summary_short: 主要收入來自記憶體IC通路，另銷售遊戲商品及提供區塊鏈系統開發。
+summary_long: 博士旺從現貨市場採購並銷售DRAM與Flash IC。2026年前三季，電子產品銷售占合併營收約67.1%，消費性娛樂產品占23.6%，系統開發服務占9.2%。消費性娛樂業務銷售遊戲主機與軟體。系統開發涵蓋數位資產管理工具，以及與子公司博斯資訊安全共同提供的分散式身分識別方案。博士旺與中國信託商業銀行合作推出區塊鏈供應鏈金融平台。威剛科技為博士旺的最終母公司，也是其具名供應商。
 segments:
 - evidence_ids:
-  - e1
-  id: seg.entertainment
-  name: 消費性娛樂通路
-  period: 2026Q1
-  revenue_share_pct: 48.58
+  - e01
+  - e02
+  id: electronics
+  name: 電子產品銷售
+  period: 2026年前三季
+  revenue_share_pct: 67.1
 - evidence_ids:
-  - e1
-  id: seg.electronics
-  name: 電子產品
-  period: 2026Q1
-  revenue_share_pct: 39.39
+  - e02
+  - e03
+  id: entertainment
+  name: 消費性娛樂產品銷售
+  period: 2026年前三季
+  revenue_share_pct: 23.6
 - evidence_ids:
-  - e1
-  id: seg.systems
-  name: 資訊系統開發
-  period: 2026Q1
-  revenue_share_pct: 11.98
+  - e02
+  - e04
+  - e05
+  id: software
+  name: 系統開發服務
+  period: 2026年前三季
+  revenue_share_pct: 9.2
 - evidence_ids:
-  - e1
-  id: seg.biotech
-  name: 生技及其他
-  period: 2026Q1
-  revenue_share_pct: 0.05
+  - e06
+  - e07
+  id: health
+  name: 生技產品與品牌授權
+  period: 2026年前三季
+  revenue_share_pct: null
 relations:
-  subsidiaries:
+  competitors:
+  - as_of: '2026-10-08'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 銀行資產代幣化開發競標
+    details:
+    - 銀行資產代幣化開發競標
+    edge: e91f8a28c81f2
+    evidence_level: other
+    id: org.blockstudio
+    name: 區塊科技股份有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-10-08'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 銀行資產代幣化開發競標
+    details:
+    - 銀行資產代幣化開發競標
+    edge: eff9c9b7d05c4
+    evidence_level: other
+    id: org.bsos-tech
+    name: 台灣灣谷科技股份有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  customers:
+  - as_of: 2026-04
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 代幣轉換與入金系統
+    details:
+    - 代幣轉換與入金系統
+    edge: e37c5495c08d8
+    evidence_level: primary
+    id: org.mojoy
+    name: Mojoy
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
   - as_of: '2025-12-05'
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 直接持股59.32%的子公司
+    detail: RWA代幣化引擎概念驗證
     details:
-    - 直接持股59.32%的子公司
-    edge: e561e59363ba5
+    - RWA代幣化引擎概念驗證
+    edge: e1960ce358c78
     evidence_level: primary
-    id: org.baasid
+    id: org.tdcc
+    name: 臺灣集中保管結算所
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-09-08'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 虛擬貨幣金流分析軟體授權
+    details:
+    - 虛擬貨幣金流分析軟體授權
+    edge: ebb6ad257d2d1
+    evidence_level: other
+    id: org.tph
+    name: 臺灣高等檢察署
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2025-12-05'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 供應鏈金融平台
+    details:
+    - 供應鏈金融平台
+    edge: eff667753acdd
+    evidence_level: primary
+    id: tw.1907
+    name: 永豐餘
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2024-12-31'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 關係人商品或系統開發服務
+    details:
+    - 關係人商品或系統開發服務
+    edge: e5d12753829d9
+    evidence_level: primary
+    id: tw.3054
+    name: 立萬利
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2025-12-05'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 供應鏈金融平台
+    details:
+    - 供應鏈金融平台
+    edge: ee552b95186d1
+    evidence_level: primary
+    id: tw.3260
+    name: 威剛
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2025-12-05'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 供應鏈金融平台
+    details:
+    - 供應鏈金融平台
+    edge: ec7cae2d80953
+    evidence_level: primary
+    id: tw.3680
+    name: 家登
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2025-12-05'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 供應鏈金融平台
+    details:
+    - 供應鏈金融平台
+    edge: ed8fc562f7372
+    evidence_level: primary
+    id: tw.4175
+    name: 杏一
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  parents:
+  - as_of: 2026-06
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 最終母公司
+    details:
+    - 最終母公司
+    edge: edacd0d3d7463
+    evidence_level: primary
+    id: tw.3260
+    name: 威剛
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  partners:
+  - as_of: '2024-12-31'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 生技品牌生產與銷售授權
+    details:
+    - 生技品牌生產與銷售授權
+    - 生技品牌授權
+    edge: e1b79cd78c481
+    evidence_level: primary
+    id: tw.3054
+    name: 立萬利
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 2
+  - as_of: '2026-09-08'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 穩定幣暨虛擬資產安全聯盟
+    details:
+    - 穩定幣暨虛擬資產安全聯盟
+    - 虛擬資產安全與區塊鏈整合
+    edge: efef376c2e811
+    evidence_level: primary
+    id: tw.7765
+    name: 中華資安
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 2
+  - as_of: '2025-05-15'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 供應鏈融資平台合作
+    details:
+    - 供應鏈融資平台合作
+    edge: edde7ad89fb42
+    evidence_level: media
+    id: org.ctbc-bank
+    name: 中國信託商業銀行
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-09-08'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 穩定幣暨虛擬資產安全聯盟
+    details:
+    - 穩定幣暨虛擬資產安全聯盟
+    edge: e712d120eabee
+    evidence_level: media
+    id: org.cycatena
+    name: 凱特納科技
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-09-14'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 數位資產錢包與託管技術
+    details:
+    - 數位資產錢包與託管技術
+    edge: ee6bade89814e
+    evidence_level: primary
+    id: org.liminal
+    name: Liminal
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2026-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 博斯資訊安全的Azure雲端儲存合作案例
+    details:
+    - 博斯資訊安全的Azure雲端儲存合作案例
+    edge: e37d94216f6a9
+    evidence_level: primary
+    id: org.microsoft-taiwan
+    name: 台灣微軟
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2026-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 博斯資訊安全的Azure雲端儲存合作案例
+    details:
+    - 博斯資訊安全的Azure雲端儲存合作案例
+    edge: e4a398a43cfc6
+    evidence_level: primary
+    id: tw.3029
+    name: 零壹
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-09-08'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 穩定幣暨虛擬資產安全聯盟
+    details:
+    - 穩定幣暨虛擬資產安全聯盟
+    edge: e4c377358168a
+    evidence_level: media
+    id: tw.6590
+    name: 普鴻
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  subsidiaries:
+  - as_of: 2026-06
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 直接持有的資訊系統開發子公司
+    details:
+    - 直接持有的資訊系統開發子公司
+    edge: e003606ecea82
+    evidence_level: primary
+    id: org.baasid-taiwan
     name: 博斯資訊安全股份有限公司
     ranking_basis: unranked
     share_basis: null
     share_pct: null
     weight: 1
-  - as_of: '2025-12-05'
+  - as_of: 2026-06
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 由博斯資訊安全全資持有的間接子公司
+    detail: 間接持有的資訊系統開發子公司
     details:
-    - 由博斯資訊安全全資持有的間接子公司
-    edge: ef2e6f525ec30
+    - 間接持有的資訊系統開發子公司
+    edge: e9f9100b0d801
     evidence_level: primary
-    id: org.croxlink
+    id: org.flowchain
     name: 合流科技股份有限公司
     ranking_basis: unranked
     share_basis: null
     share_pct: null
     weight: 1
-  - as_of: '2025-12-05'
+  - as_of: 2026-06
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 直接持股100%的子公司
+    detail: 香港投資子公司
     details:
-    - 直接持股100%的子公司
-    edge: ec62844c65294
+    - 香港投資子公司
+    edge: e5765abbecf5b
     evidence_level: primary
-    id: org.tianxing-biotech
+    id: org.skyline-biotech
     name: 天行生技有限公司
     ranking_basis: unranked
     share_basis: null
     share_pct: null
     weight: 1
+  suppliers:
+  - as_of: 2025-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 關係人商品進貨
+    details:
+    - 關係人商品進貨
+    edge: ef3e0966def98
+    evidence_level: primary
+    id: tw.3260
+    name: 威剛
+    ranking_basis: disclosed
+    share_basis: purchases
+    share_pct: 41
+    weight: 1
+  transactions:
+  - amount: 新台幣24,860,000元
+    as_of: '2025-07-18'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 認購私募普通股
+    details:
+    - 認購私募普通股
+    - 2025年私募普通股認購
+    edge: e361788cff67e
+    event_date: '2025-07-18'
+    events:
+    - amount: 新台幣24,860,000元
+      detail: 認購私募普通股
+      event_date: '2025-07-18'
+    evidence_level: primary
+    id: tw.3054
+    name: 立萬利
+    ranking_basis: unranked
+    role: seller
+    share_basis: null
+    share_pct: null
+    weight: 2
+  - amount: 新台幣10,000仟元
+    as_of: 2025-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 參與博斯資訊安全現金增資
+    details:
+    - 參與博斯資訊安全現金增資
+    edge: e71d5bf3450f7
+    event_date: '2025-04-28'
+    events:
+    - amount: 新台幣10,000仟元
+      detail: 參與博斯資訊安全現金增資
+      event_date: '2025-04-28'
+    evidence_level: primary
+    id: org.baasid-taiwan
+    name: 博斯資訊安全股份有限公司
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: 新台幣10,000仟元
+    as_of: '2025-05-27'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 子公司博斯資訊安全對合流科技增資
+    details:
+    - 子公司博斯資訊安全對合流科技增資
+    edge: ef23e2e49c50c
+    event_date: null
+    events:
+    - amount: 新台幣10,000仟元
+      detail: 子公司博斯資訊安全對合流科技增資
+      event_date: null
+    evidence_level: primary
+    id: org.flowchain
+    name: 合流科技股份有限公司
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: 新台幣92,800仟元
+    as_of: '2025-07-16'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 2024年增資及控制權取得
+    details:
+    - 2024年增資及控制權取得
+    - 2025年私募普通股認購
+    edge: e57c47ffa4587
+    event_date: '2024-06-12'
+    events:
+    - amount: 新台幣99,440,000元
+      detail: 2025年私募普通股認購
+      event_date: '2025-07-16'
+    - amount: 新台幣92,800仟元
+      detail: 2024年增資及控制權取得
+      event_date: '2024-06-12'
+    evidence_level: primary
+    id: tw.3260
+    name: 威剛
+    ranking_basis: unranked
+    role: seller
+    share_basis: null
+    share_pct: null
+    weight: 1
+unresolved_mentions:
+- 已採用企業私鑰管理或虛擬資產保管解決方案的未具名台灣金融機構
+- 記憶體IC現貨市場的個別供貨商及其品項
+- 永豐餘供應鏈金融平台的個別採購或付款法人
+- 法說會所列回音樹、Atrix及Mojoy各服務的簽約法人
 website: https://www.i-baas.com/
 tax_id: '80551862'
 incorporated: '2003-09-25'
 listed: '2011-11-08'
-as_of: '2026-10-20'
+as_of: '2026-12-03'
 confidence: ai_cross_checked
 has_research: true
 evidence:
-  tw.3555#e1:
-    locator: 第47頁，十四、營運部門資訊；欄序為消費性娛樂通路、資訊系統、電子、生技及其他、總計；單位為新台幣仟元
-    published_date: '2026-04-28'
+  tw.3555#e01:
+    locator: 第52頁，主要營業產品／服務項目，電子類產品
+    published_date: null
     publisher: 博士旺創新股份有限公司
-    quote_check: not_found
-    title: 博士旺創新股份有限公司及子公司115年第一季合併財務報告
-    url: https://drive.google.com/file/d/1PlNLUF_uTnY6Oy_C7jj6Qg9GB_9swF2H/view
-  tw.3555#e3:
-    locator: 第13頁，消費娛樂事業新品上市
+    quote_check: found
+    title: 博士旺2024永續報告書
+    url: https://zh.i-baas.com/wp-content/uploads/2025/08/114.07.28-%E5%8D%9A%E5%A3%AB%E6%97%BA2024%E6%B0%B8%E7%BA%8C%E5%A0%B1%E5%91%8A%E6%9B%B8.pdf#page=56
+  tw.3555#e02:
+    locator: 第4.1節主營業務及第4.3節營收
+    published_date: null
+    publisher: 前進智能投顧
+    quote_check: found
+    title: 博士旺（3555）基本面與財務資訊
+    url: https://ifa.ai/research/3555tt/
+  tw.3555#e03:
+    locator: 第12頁，消費娛樂事業
     published_date: '2025-12-05'
     publisher: 博士旺創新股份有限公司
     quote_check: found
-    title: 博士旺創新2025年12月5日法人說明會簡報
-    url: https://www.i-baas.com/wp-content/uploads/2025/12/114.12.05_2025-Q4%E6%B3%95%E8%AA%AA%E6%9C%83%E7%B0%A1%E5%A0%B1%E4%B8%AD%E6%96%87.pdf
-  tw.3555#e4:
-    locator: 第8頁，銀行數位資產基礎設施
+    title: 博士旺創新法人說明會
+    url: https://www.i-baas.com/wp-content/uploads/2025/12/114.12.05_2025-Q4%E6%B3%95%E8%AA%AA%E6%9C%83%E7%B0%A1%E5%A0%B1%E4%B8%AD%E6%96%87.pdf#page=12
+  tw.3555#e04:
+    locator: 第11頁，軟體開發事業
+    published_date: '2025-12-05'
+    publisher: 博士旺創新股份有限公司
+    quote_check: found
+    title: 博士旺創新法人說明會
+    url: https://www.i-baas.com/wp-content/uploads/2025/12/114.12.05_2025-Q4%E6%B3%95%E8%AA%AA%E6%9C%83%E7%B0%A1%E5%A0%B1%E4%B8%AD%E6%96%87.pdf#page=11
+  tw.3555#e05:
+    locator: 核心技術與BaaSid
+    published_date: null
+    publisher: 博士旺創新股份有限公司
+    quote_check: found
+    title: 博士旺創新官網
+    url: https://www.i-baas.com/
+  tw.3555#e06:
+    locator: 第52頁，主要營業產品／服務項目，生技類產品
+    published_date: null
+    publisher: 博士旺創新股份有限公司
+    quote_check: found
+    title: 博士旺2024永續報告書
+    url: https://zh.i-baas.com/wp-content/uploads/2025/08/114.07.28-%E5%8D%9A%E5%A3%AB%E6%97%BA2024%E6%B0%B8%E7%BA%8C%E5%A0%B1%E5%91%8A%E6%9B%B8.pdf#page=56
+  tw.3555#e07:
+    locator: 第51頁，第4.1節博士旺產品介紹與價值鏈
+    published_date: null
+    publisher: 博士旺創新股份有限公司
+    quote_check: found
+    title: 博士旺2024永續報告書
+    url: https://zh.i-baas.com/wp-content/uploads/2025/08/114.07.28-%E5%8D%9A%E5%A3%AB%E6%97%BA2024%E6%B0%B8%E7%BA%8C%E5%A0%B1%E5%91%8A%E6%9B%B8.pdf#page=55
+  tw.3555#e08:
+    locator: 顧問服務形塑一站式服務
+    published_date: null
+    publisher: 資策會數位轉型研究院
+    quote_check: found
+    title: 數位轉型個案4：博士旺創新攜手資策會
+    url: https://ideas-dtri.iii.org.tw/%E7%94%A2%E6%A5%AD%E8%B3%87%E8%A8%8A/web3-2/
+  tw.3555#e09:
+    locator: 合作公告與平台說明
+    published_date: '2025-05-15'
+    publisher: Knowing新聞
+    quote_check: found
+    title: 博士旺創新攜手中國信託打造區塊鏈金融平台
+    url: https://news.knowing.asia/news/9b27ef5a-333b-45c7-8706-3480433fd9ce
+  tw.3555#e10:
+    locator: 第11頁，軟體開發事業
+    published_date: '2025-12-05'
+    publisher: 博士旺創新股份有限公司
+    quote_check: found
+    title: 博士旺創新法人說明會
+    url: https://www.i-baas.com/wp-content/uploads/2025/12/114.12.05_2025-Q4%E6%B3%95%E8%AA%AA%E6%9C%83%E7%B0%A1%E5%A0%B1%E4%B8%AD%E6%96%87.pdf#page=11
+  tw.3555#e11:
+    locator: 應用案例，MOJOY
+    published_date: null
+    publisher: 資策會數位轉型研究院
+    quote_check: found
+    title: 數位轉型個案4：博士旺創新攜手資策會
+    url: https://ideas-dtri.iii.org.tw/%E7%94%A2%E6%A5%AD%E8%B3%87%E8%A8%8A/web3-2/
+  tw.3555#e12:
+    locator: 案號1150805SC，決標報告，得標廠商
+    published_date: '2026-09-18'
+    publisher: 台灣政府採購與標案情報站
+    quote_check: not_found
+    title: 臺灣高等檢察署115年度虛擬貨幣金流分析軟體授權採購案
+    url: https://www.ezbid.tw/detail/A.11.10/1150805SC
+  tw.3555#e13:
+    locator: 附表三第2頁，博士旺向威剛進貨列
+    published_date: null
+    publisher: 威剛科技股份有限公司
+    quote_check: found
+    title: 威剛科技及子公司2025年度合併財務報告
+    url: https://webapi3.adata.com/storage/ir/202504_3260_ai1_20260327_142226.pdf
+  tw.3555#e14:
+    locator: 第6頁，集團控股架構圖
+    published_date: '2025-12-05'
+    publisher: 博士旺創新股份有限公司
+    quote_check: found
+    title: 博士旺創新法人說明會
+    url: https://www.i-baas.com/wp-content/uploads/2025/12/114.12.05_2025-Q4%E6%B3%95%E8%AA%AA%E6%9C%83%E7%B0%A1%E5%A0%B1%E4%B8%AD%E6%96%87.pdf#page=6
+  tw.3555#e15:
+    locator: 企業合併，取得博士旺控制權
+    published_date: null
+    publisher: 威剛科技股份有限公司
+    quote_check: found
+    title: 威剛科技及子公司2025年第二季合併財務報告
+    url: https://webapi3.adata.com/storage/ir/202502_3260_ai1_20250815_130938.pdf#page=61
+  tw.3555#e16:
+    locator: 合併基礎，列入合併財務報告之子公司，及轉投資事業相關資訊
+    published_date: null
+    publisher: 威剛科技股份有限公司
+    quote_check: unreachable
+    title: 威剛科技及子公司2026年第二季合併財務報告
+    url: https://financialfilings.com/filings/adata-technology-co-ltd/interim-quarterly-report/2026/57135899/
+  tw.3555#e17:
+    locator: 公開資訊觀測站重大訊息轉載，第1至3項
+    published_date: '2025-07-16'
+    publisher: 威剛科技股份有限公司
+    quote_check: found
+    title: 威剛公告本公司取得私募普通股
+    url: https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=523f180b-636c-438b-8aa9-e9520ee3377b
+  tw.3555#e18:
+    locator: 公開資訊觀測站重大訊息轉載，第1至3項
+    published_date: '2025-07-18'
+    publisher: 立萬利創新股份有限公司
+    quote_check: found
+    title: 立萬利取得博士旺私募普通股110萬股
+    url: https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=50e9b2d3-c2ff-49a9-bb14-68b772b5ce76
+  tw.3555#e19:
+    locator: 公開資訊觀測站重大訊息轉載，第12項
+    published_date: '2025-04-28'
+    publisher: 博士旺創新股份有限公司
+    quote_check: found
+    title: 博士旺代博斯資訊安全公告董事會決議現金增資發行新股及增資基準日
+    url: https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=ec0010db-4444-4e0e-9f95-39ef0e59e5b0
+  tw.3555#e20:
+    locator: 附表八，博士旺對博斯資訊安全之原始投資
+    published_date: null
+    publisher: 威剛科技股份有限公司
+    quote_check: found
+    title: 威剛科技及子公司2025年度合併財務報告
+    url: https://webapi3.adata.com/storage/ir/202504_3260_ai1_20260327_142226.pdf#page=120
+  tw.3555#e21:
+    locator: 附表八，博斯資訊安全對合流科技之原始投資
+    published_date: null
+    publisher: 威剛科技股份有限公司
+    quote_check: found
+    title: 威剛科技及子公司2025年度合併財務報告
+    url: https://webapi3.adata.com/storage/ir/202504_3260_ai1_20260327_142226.pdf#page=120
+  tw.3555#e22:
+    locator: 歷史資料，第3筆
+    published_date: null
+    publisher: 經濟部
+    quote_check: found
+    title: 合流科技股份有限公司商工登記公示資料
+    url: https://findbiz.nat.gov.tw/fts/company/52648063
+  tw.3555#e23:
+    locator: 第1頁，聯盟成員
+    published_date: '2022-10-11'
+    publisher: 中國信託金融控股股份有限公司
+    quote_check: found
+    title: 中國信託與永豐餘共創區塊鏈供應鏈金融平臺
+    url: https://www.ctbcholding.com/content/dam/twhoo/file/news/2022/20221011.pdf#page=1
+  tw.3555#e24:
+    locator: 零壹科技，Zerone Storage
+    published_date: null
+    publisher: 博士旺創新股份有限公司
+    quote_check: found
+    title: 博士旺創新成功案例
+    url: https://www.i-baas.com/%E6%88%90%E5%8A%9F%E6%A1%88%E4%BE%8B/
+  tw.3555#e25:
+    locator: 聯盟成立與平台使用技術
+    published_date: '2020-12-17'
+    publisher: 永豐餘集團
+    quote_check: found
+    title: 永豐餘成立區塊鏈供應鏈金融聯盟
+    url: https://www.yfy.com/m/en/news_818.html
+  tw.3555#e26:
+    locator: 第12頁，國際技術夥伴
     published_date: '2026-09-14'
     publisher: 博士旺創新股份有限公司
     quote_check: found
-    title: 博士旺創新2026年9月14日法人說明會簡報
-    url: https://www.i-baas.com/wp-content/uploads/2026/09/%E5%8D%9A%E5%A3%AB%E6%97%BA_Q2%E6%B3%95%E8%AA%AA%E6%9C%83%E7%B0%A1%E5%A0%B1_%E4%B8%AD%E6%96%87-_260911.pdf
-  tw.3555#e5:
-    locator: 產品介紹
-    published_date: null
-    publisher: 博士旺創新股份有限公司
+    title: 博士旺創新法人說明會
+    url: https://www.i-baas.com/wp-content/uploads/2026/09/%E5%8D%9A%E5%A3%AB%E6%97%BA_Q2%E6%B3%95%E8%AA%AA%E6%9C%83%E7%B0%A1%E5%A0%B1_%E4%B8%AD%E6%96%87-_260911.pdf#page=12
+  tw.3555#e27:
+    locator: 首段，聯盟首波成員
+    published_date: '2026-09-08'
+    publisher: 中央社
     quote_check: found
-    title: BaaSid Soteria
-    url: https://www.i-baas.com/baasid-soteria/
-  tw.3555#e6:
-    locator: 符合W3C國際組織DID制定標準
-    published_date: null
-    publisher: 博士旺創新股份有限公司
-    quote_check: found
-    title: BaaSid Pistis DID
-    url: https://www.i-baas.com/baasid-pistis-did/
-  tw.3555#e7:
-    locator: 第6頁，集團控股架構圖；合流科技位於博斯資訊安全之下
-    published_date: '2025-12-05'
-    publisher: 博士旺創新股份有限公司
-    quote_check: found
-    title: 博士旺創新2025年12月5日法人說明會簡報
-    url: https://www.i-baas.com/wp-content/uploads/2025/12/114.12.05_2025-Q4%E6%B3%95%E8%AA%AA%E6%9C%83%E7%B0%A1%E5%A0%B1%E4%B8%AD%E6%96%87.pdf
+    title: 穩定幣暨虛擬資產安全聯盟成立
+    url: https://www.cna.com.tw/news/afe/202609080267.aspx
+  tw.3555#e28:
+    locator: 案號133-115-B150，投標廠商及得標註記
+    published_date: '2026-10-13'
+    publisher: 標案輕鬆查
+    quote_check: not_found
+    title: 臺灣銀行黃金存摺代幣區塊鏈智能合約開發採購案決標公告
+    url: https://www.twtendercase.com/awardbid/biddetail?bid=3642578

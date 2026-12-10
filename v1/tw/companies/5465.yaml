@@ -26,26 +26,26 @@ chain_stage:
   stage_name: 板卡、電源、散熱、機構件
   tier: midstream
 primary_chain_position: midstream
-summary_short: 主要生產銷售電腦與伺服器機殼、零組件及電源供應器。
-summary_long: 富驊以電腦、伺服器機殼及零組件、電源供應器為主要營收來源。2025年合併營收組成為機殼及零組件56%、電源供應器42%、其他2%。機構產品涵蓋伺服器、電腦、網路交換器及POS機殼，另有電動升降桌，並規劃開發Cougar品牌辦公家具。公司已承接AI伺服器與交換器相關訂單，也投入電動車電池托盤、底板沖壓件及車用周邊產品開發。偉訓科技為最終母公司；Axxion為直接子公司，東莞東驊為間接子公司。
+summary_short: 富驊主要製造與銷售電腦、伺服器機殼及零組件，合併業務另有電源供應器。
+summary_long: 富驊個體營收主要來自伺服器機殼及零組件的生產與銷售，並為電腦廠及系統廠提供伺服器與儲存設備機殼的委託設計及製造服務。2025年合併營收以電腦、伺服器機殼及其零組件為主，占56%，電源供應器占42%，其他占2%。同年合併銷貨中，偉碩電子占54%，母公司偉訓科技占20%，Celestica占11%。富驊於2026年法說揭露，AI機櫃與充電機櫃已出貨，機櫃用液冷分歧管及管路仍在開發。
 segments:
 - evidence_ids:
-  - e2
-  id: seg_chassis
+  - e03
+  id: chassis
   name: 電腦、伺服器機殼及其零組件
-  period: '2025'
+  period: 2025年度合併
   revenue_share_pct: 56
 - evidence_ids:
-  - e2
-  id: seg_power
+  - e03
+  id: power_supply
   name: 電源供應器
-  period: '2025'
+  period: 2025年度合併
   revenue_share_pct: 42
 - evidence_ids:
-  - e2
-  id: seg_other
+  - e03
+  id: other
   name: 其他
-  period: '2025'
+  period: 2025年度合併
   revenue_share_pct: 2
 main_theme: theme.ev
 themes:
@@ -57,14 +57,137 @@ themes:
   stage: components
   theme: theme.ai_server
   tier: midstream
+- also: []
+  stage: it
+  theme: theme.data_center
+  tier: midstream
+- also: []
+  stage: parts
+  theme: theme.liquid_cooling
+  tier: upstream
 relations:
-  parents:
-  - as_of: '2026-03-31'
+  competitors:
+  - as_of: '2026-04-25'
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 持股50.62%的子公司
+    detail: 伺服器機殼
     details:
-    - 持股50.62%的子公司
+    - 伺服器機殼
+    edge: e9c401a11358e
+    evidence_level: primary
+    id: tw.3013
+    name: 晟銘電
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-04-25'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 伺服器機殼
+    details:
+    - 伺服器機殼
+    edge: e6fad64b07a28
+    evidence_level: primary
+    id: tw.8210
+    name: 勤誠
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  customers:
+  - as_of: '2025-12-31'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 東莞東驊銷貨
+    details:
+    - 東莞東驊銷貨
+    edge: e163d20eaa1cb
+    evidence_level: primary
+    id: org.weishuo-electronics-shenzhen
+    name: 偉碩電子（深圳）有限公司
+    ranking_basis: disclosed
+    share_basis: revenue
+    share_pct: 54
+    weight: 1
+  - as_of: '2025-12-31'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 集團內銷貨
+    details:
+    - 集團內銷貨
+    - 集團銷貨
+    edge: e866ddd675939
+    evidence_level: primary
+    id: tw.3032
+    name: 偉訓
+    ranking_basis: disclosed
+    share_basis: revenue
+    share_pct: 20
+    weight: 2
+  - as_of: '2025-12-31'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 集團銷貨
+    details:
+    - 集團銷貨
+    edge: e61ddc0f21aee
+    evidence_level: primary
+    id: org.celestica
+    name: Celestica
+    ranking_basis: disclosed
+    share_basis: revenue
+    share_pct: 11
+    weight: 1
+  - as_of: '2025-12-31'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 東莞東驊銷貨
+    details:
+    - 東莞東驊銷貨
+    edge: e923a13d54a99
+    evidence_level: primary
+    id: org.weiyu-international-trading-shenzhen
+    name: 偉裕國際貿易（深圳）有限公司
+    ranking_basis: disclosed
+    share_basis: revenue
+    share_pct: 3
+    weight: 1
+  - as_of: '2025-12-31'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 集團銷貨
+    details:
+    - 集團銷貨
+    edge: e34b6e49b2467
+    evidence_level: primary
+    id: org.jabil
+    name: Jabil
+    ranking_basis: disclosed
+    share_basis: revenue
+    share_pct: 2
+    weight: 1
+  - as_of: '2025-11-20'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 2U工業電腦機種量產訂單
+    details:
+    - 2U工業電腦機種量產訂單
+    edge: ec6faa4b27138
+    evidence_level: primary
+    id: eu.SIE
+    name: 西門子（Siemens）
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  parents:
+  - as_of: '2026-04-24'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 電腦與伺服器機殼子公司
+    details:
+    - 電腦與伺服器機殼子公司
     - 最終母公司
     edge: e6d50a843d989
     evidence_level: primary
@@ -74,13 +197,28 @@ relations:
     share_basis: null
     share_pct: null
     weight: 2
-  subsidiaries:
-  - as_of: '2026-03-31'
+  partners:
+  - as_of: '2025-11-20'
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 直接持有100%股權之子公司
+    detail: 網路交換器共同設計
     details:
-    - 直接持有100%股權之子公司
+    - 網路交換器共同設計
+    edge: e4c73a47155d3
+    evidence_level: primary
+    id: eu.SIE
+    name: 西門子（Siemens）
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  subsidiaries:
+  - as_of: '2025-12-31'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 美國機殼銷售子公司
+    details:
+    - 美國機殼銷售子公司
     edge: e487343411ce4
     evidence_level: primary
     id: org.axxion-group
@@ -89,12 +227,26 @@ relations:
     share_basis: null
     share_pct: null
     weight: 1
-  - as_of: '2026-03-31'
+  - as_of: '2025-12-31'
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 透過香港富驊間接持有79.87%股權之子公司
+    detail: 墨西哥子公司
     details:
-    - 透過香港富驊間接持有79.87%股權之子公司
+    - 墨西哥子公司
+    edge: ecd190e6ff831
+    evidence_level: primary
+    id: org.axxion-mexico-lfe
+    name: Axxion Mexico-LFE S.A. de C.V.
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2025-12-31'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 東莞製造子公司
+    details:
+    - 東莞製造子公司
     edge: eb428494ba57a
     evidence_level: primary
     id: org.dongguan-donghua-electronic-technology
@@ -103,83 +255,495 @@ relations:
     share_basis: null
     share_pct: null
     weight: 1
+  - as_of: '2025-12-31'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 開曼控股子公司
+    details:
+    - 開曼控股子公司
+    edge: e5c2abdbde133
+    evidence_level: primary
+    id: org.loyalty-founder-enterprise-cayman
+    name: Loyalty Founder Enterprise Corp. Ltd.
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2025-12-31'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 香港間接子公司
+    details:
+    - 香港間接子公司
+    edge: ec1da4b684d85
+    evidence_level: primary
+    id: org.loyalty-founder-enterprise-hk
+    name: Loyalty Founder Enterprise Co.（H.K.）Ltd.
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-08-11'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 泰國子公司
+    details:
+    - 泰國子公司
+    edge: e8838c4d937ba
+    evidence_level: primary
+    id: org.loyalty-founder-thailand
+    name: Loyalty Founder (Thailand) Co., Ltd.
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  suppliers:
+  - as_of: '2025-12-31'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 集團進貨
+    details:
+    - 集團進貨
+    edge: e76e476aafb93
+    evidence_level: primary
+    id: org.東莞市康喜塑膠電纜
+    name: 東莞市康喜塑膠電纜
+    ranking_basis: disclosed
+    share_basis: purchases
+    share_pct: 6
+    weight: 1
+  - as_of: '2025-12-31'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 集團進貨
+    details:
+    - 集團進貨
+    edge: e5636f0db19f7
+    evidence_level: primary
+    id: org.聯傑科技
+    name: 聯傑科技
+    ranking_basis: disclosed
+    share_basis: purchases
+    share_pct: 4
+    weight: 1
+  - as_of: '2025-12-31'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 集團進貨
+    details:
+    - 集團進貨
+    edge: ea0b0f2f83c00
+    evidence_level: primary
+    id: org.鴻昌精密工業
+    name: 鴻昌精密工業
+    ranking_basis: disclosed
+    share_basis: purchases
+    share_pct: 4
+    weight: 1
+  - as_of: '2025-12-31'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 集團內部進貨
+    details:
+    - 集團內部進貨
+    edge: e55fc60fc28ee
+    evidence_level: primary
+    id: org.dongguan-donghua-electronic-technology
+    name: 東莞東驊電子科技有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2025-12-31'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 集團關係人進貨
+    details:
+    - 集團關係人進貨
+    edge: e10abdecfec97
+    evidence_level: primary
+    id: tw.3032
+    name: 偉訓
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  transactions:
+  - amount: 新臺幣1,068千元
+    as_of: '2024-12-31'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 集團內取得不動產、廠房及設備類資產
+    details:
+    - 集團內取得不動產、廠房及設備類資產
+    edge: edac78cbc1861
+    event_date: null
+    events:
+    - amount: 新臺幣1,068千元
+      detail: 集團內取得不動產、廠房及設備類資產
+      event_date: null
+    evidence_level: primary
+    id: org.dongguan-donghua-electronic-technology
+    name: 東莞東驊電子科技有限公司
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: 新臺幣20,599千元
+    as_of: '2025-12-31'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 取得不動產、廠房及設備類資產
+    details:
+    - 取得不動產、廠房及設備類資產
+    edge: e69149deaa2f5
+    event_date: null
+    events:
+    - amount: 新臺幣20,599千元
+      detail: 取得不動產、廠房及設備類資產
+      event_date: null
+    evidence_level: primary
+    id: org.guangdong-fengde-machinery-technology
+    name: 廣東峰德機械科技有限公司
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: 美金500萬額度
+    as_of: '2026-03-11'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 擬設立全資泰國子公司
+    details:
+    - 擬設立全資泰國子公司
+    edge: e00b849263bf5
+    event_date: '2026-03-11'
+    events:
+    - amount: 美金500萬額度
+      detail: 擬設立全資泰國子公司
+      event_date: '2026-03-11'
+    evidence_level: primary
+    id: org.lfe-thailand-co-ltd
+    name: LFE Thailand Co., Ltd.
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: 美金760千元
+    as_of: 2025-05
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 開曼子公司增資
+    details:
+    - 開曼子公司增資
+    edge: e613191a0edbc
+    event_date: null
+    events:
+    - amount: 美金760千元
+      detail: 開曼子公司增資
+      event_date: null
+    evidence_level: primary
+    id: org.loyalty-founder-enterprise-cayman
+    name: Loyalty Founder Enterprise Corp. Ltd.
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: 美金1,000千元
+    as_of: 2025-05
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 開曼子公司對香港子公司增資
+    details:
+    - 開曼子公司對香港子公司增資
+    edge: e352cf140880b
+    event_date: null
+    events:
+    - amount: 美金1,000千元
+      detail: 開曼子公司對香港子公司增資
+      event_date: null
+    evidence_level: primary
+    id: org.loyalty-founder-enterprise-hk
+    name: Loyalty Founder Enterprise Co.（H.K.）Ltd.
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: 美金800萬元的等值泰銖
+    as_of: '2026-08-11'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 泰國子公司現金增資決議
+    details:
+    - 泰國子公司現金增資決議
+    edge: e5750066c9ed2
+    event_date: '2026-08-11'
+    events:
+    - amount: 美金800萬元的等值泰銖
+      detail: 泰國子公司現金增資決議
+      event_date: '2026-08-11'
+    evidence_level: primary
+    id: org.loyalty-founder-thailand
+    name: Loyalty Founder (Thailand) Co., Ltd.
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
 unresolved_mentions:
-- 電動車領導品牌
+- 美系IT品牌客戶，2025年法說揭露其4U與8U伺服器產品已量產
+- 北美硬碟品牌大廠，與富驊合作開發高密度4U及2U伺服器產品
+- 與富驊共同開發AI系統相關產品的電子製造服務廠商
+- 參與AI機櫃專案的國際客戶
+- 向富驊採購機電設備產品的電動車品牌
 website: http://lfe-ww.com/zh-hant/
 tax_id: '36270626'
 incorporated: '1984-07-23'
 listed: '2000-11-08'
-as_of: '2026-10-20'
+as_of: '2026-12-03'
 confidence: ai_cross_checked
 has_research: true
 evidence:
+  tw.5465#e03:
+    locator: PDF第69頁，業務範圍，合併營業比重
+    published_date: '2026-06-04'
+    publisher: 富驊企業股份有限公司
+    quote_check: unreachable
+    title: 富驊企業一一四年度年報
+    url: https://doc.twse.com.tw/pdf/2025_5465_20260623F04_20261130_034210.pdf#page=69
+  tw.5465#e04:
+    locator: PDF第5頁，致股東報告書
+    published_date: '2026-06-04'
+    publisher: 富驊企業股份有限公司
+    quote_check: unreachable
+    title: 富驊企業一一四年度年報
+    url: https://doc.twse.com.tw/pdf/2025_5465_20260623F04_20261130_034210.pdf#page=5
+  tw.5465#e05:
+    locator: PDF第76頁，主要產品之用途及產製過程
+    published_date: '2026-06-04'
+    publisher: 富驊企業股份有限公司
+    quote_check: unreachable
+    title: 富驊企業一一四年度年報
+    url: https://doc.twse.com.tw/pdf/2025_5465_20260623F04_20261130_034210.pdf#page=76
+  tw.5465#e06:
+    locator: PDF第74頁，主要商品之銷售地區
+    published_date: '2026-06-04'
+    publisher: 富驊企業股份有限公司
+    quote_check: unreachable
+    title: 富驊企業一一四年度年報
+    url: https://doc.twse.com.tw/pdf/2025_5465_20260623F04_20261130_034210.pdf#page=74
+  tw.5465#e07:
+    locator: 第6頁，里程碑
+    published_date: '2026-11-18'
+    publisher: 富驊企業股份有限公司
+    quote_check: found
+    title: 富驊企業2026線上法人說明會
+    url: https://lfe-ww.com/investor/fin_report/115_5465_cht.pdf#page=6
+  tw.5465#e08:
+    locator: 第7頁，里程碑
+    published_date: '2026-11-18'
+    publisher: 富驊企業股份有限公司
+    quote_check: found
+    title: 富驊企業2026線上法人說明會
+    url: https://lfe-ww.com/investor/fin_report/115_5465_cht.pdf#page=7
+  tw.5465#e09:
+    locator: 第15頁，液冷散熱零組件
+    published_date: '2026-11-18'
+    publisher: 富驊企業股份有限公司
+    quote_check: found
+    title: 富驊企業2026線上法人說明會
+    url: https://lfe-ww.com/investor/fin_report/115_5465_cht.pdf#page=15
   tw.5465#e10:
-    locator: 第19頁，附註十一，列入合併財務報告之子公司
-    published_date: null
+    locator: 第10頁，高效能運算與AI伺服器
+    published_date: '2026-11-18'
     publisher: 富驊企業股份有限公司
     quote_check: found
-    title: 富驊115年第一季合併財務報告
-    url: https://lfe-ww.com/investor/fin_report/115Q1-IFRS%E5%90%88%E4%BD%B5%E8%B2%A1%E5%8B%99%E5%A0%B1%E5%91%8A.pdf
+    title: 富驊企業2026線上法人說明會
+    url: https://lfe-ww.com/investor/fin_report/115_5465_cht.pdf#page=10
   tw.5465#e11:
-    locator: 第19頁子公司表及第50頁背書保證附表
-    published_date: null
+    locator: 第14頁，AI與資料中心機櫃
+    published_date: '2026-11-18'
     publisher: 富驊企業股份有限公司
     quote_check: found
-    title: 富驊115年第一季合併財務報告
-    url: https://lfe-ww.com/investor/fin_report/115Q1-IFRS%E5%90%88%E4%BD%B5%E8%B2%A1%E5%8B%99%E5%A0%B1%E5%91%8A.pdf
-  tw.5465#e2:
-    locator: 營收分布－產品組合－114年度
-    published_date: null
-    publisher: Treelazy
-    quote_check: found
-    title: 富驊年報查詢－114年度營收分布
-    url: https://treelazy.com/stock/5465
-  tw.5465#e3:
-    locator: 印刷頁56，商品項目
-    published_date: '2025-04-22'
+    title: 富驊企業2026線上法人說明會
+    url: https://lfe-ww.com/investor/fin_report/115_5465_cht.pdf#page=14
+  tw.5465#e12:
+    locator: 第12頁，新產品開發
+    published_date: '2023-03-30'
     publisher: 富驊企業股份有限公司
     quote_check: found
-    title: 富驊企業股份有限公司113年度年報
-    url: https://lfe-ww.com/investor/fin_report/LFE113Y_Annual_Report_cht.pdf
-  tw.5465#e4:
-    locator: 第5頁，主要產品
+    title: 富驊企業2023年3月法人說明會
+    url: https://ic.tpex.org.tw/uploads/5465/7ebc3ca7d782501b71b3fd9bb090cf153c792a05.pdf#page=12
+  tw.5465#e13:
+    locator: 內文，新能源產品
+    published_date: '2024-08-19'
+    publisher: 鉅亨網
+    quote_check: found
+    title: 富驊各產品線穩定出貨 訂單能見度已看到Q4
+    url: https://news.cnyes.com/news/id/5688288
+  tw.5465#e14:
+    locator: PDF第66頁，主要股東名單，截至115年4月24日
+    published_date: '2026-06-04'
+    publisher: 富驊企業股份有限公司
+    quote_check: unreachable
+    title: 富驊企業一一四年度年報
+    url: https://doc.twse.com.tw/pdf/2025_5465_20260623F04_20261130_034210.pdf#page=66
+  tw.5465#e15:
+    locator: 第59頁，附註二十八，關係人名稱及其關係
+    published_date: '2026-03-11'
+    publisher: 富驊企業股份有限公司
+    quote_check: found
+    title: 富驊企業及子公司114年度合併財務報告
+    url: https://lfe-ww.com/investor/fin_report/114%E5%B9%B4%E5%BA%A6%E5%90%88%E4%BD%B5%E8%B2%A1%E5%8B%99%E5%A0%B1%E5%91%8A.pdf#page=59
+  tw.5465#e16:
+    locator: PDF第78頁，114年主要銷貨客戶資料
+    published_date: '2026-06-04'
+    publisher: 富驊企業股份有限公司
+    quote_check: unreachable
+    title: 富驊企業一一四年度年報
+    url: https://doc.twse.com.tw/pdf/2025_5465_20260623F04_20261130_034210.pdf#page=78
+  tw.5465#e17:
+    locator: 第71頁，附表三，東莞東驊對偉訓、偉碩與偉裕銷貨列
+    published_date: '2026-03-11'
+    publisher: 富驊企業股份有限公司
+    quote_check: found
+    title: 富驊企業及子公司114年度合併財務報告
+    url: https://lfe-ww.com/investor/fin_report/114%E5%B9%B4%E5%BA%A6%E5%90%88%E4%BD%B5%E8%B2%A1%E5%8B%99%E5%A0%B1%E5%91%8A.pdf#page=71
+  tw.5465#e18:
+    locator: 第60頁，附註二十八，進貨
+    published_date: '2026-03-11'
+    publisher: 富驊企業股份有限公司
+    quote_check: found
+    title: 富驊企業及子公司114年度合併財務報告
+    url: https://lfe-ww.com/investor/fin_report/114%E5%B9%B4%E5%BA%A6%E5%90%88%E4%BD%B5%E8%B2%A1%E5%8B%99%E5%A0%B1%E5%91%8A.pdf#page=60
+  tw.5465#e19:
+    locator: 第59頁，附註二十八，關係人名稱及其關係
+    published_date: '2026-03-11'
+    publisher: 富驊企業股份有限公司
+    quote_check: found
+    title: 富驊企業及子公司114年度合併財務報告
+    url: https://lfe-ww.com/investor/fin_report/114%E5%B9%B4%E5%BA%A6%E5%90%88%E4%BD%B5%E8%B2%A1%E5%8B%99%E5%A0%B1%E5%91%8A.pdf#page=59
+  tw.5465#e20:
+    locator: PDF第77頁，114年主要供應商資料
+    published_date: '2026-06-04'
+    publisher: 富驊企業股份有限公司
+    quote_check: unreachable
+    title: 富驊企業一一四年度年報
+    url: https://doc.twse.com.tw/pdf/2025_5465_20260623F04_20261130_034210.pdf#page=77
+  tw.5465#e21:
+    locator: 第48頁，附註二十三，進貨
+    published_date: '2026-03-11'
+    publisher: 富驊企業股份有限公司
+    quote_check: found
+    title: 富驊企業114年度個體財務報告
+    url: https://lfe-ww.com/investor/fin_report/114%E5%B9%B4%E5%BA%A6%E5%80%8B%E9%AB%94%E8%B2%A1%E5%8B%99%E5%A0%B1%E5%91%8A.pdf#page=48
+  tw.5465#e22:
+    locator: PDF第71頁，競爭情形
+    published_date: '2026-06-04'
+    publisher: 富驊企業股份有限公司
+    quote_check: unreachable
+    title: 富驊企業一一四年度年報
+    url: https://doc.twse.com.tw/pdf/2025_5465_20260623F04_20261130_034210.pdf#page=71
+  tw.5465#e23:
+    locator: 第12頁，拓展歐洲市場與新客戶
     published_date: '2025-11-20'
     publisher: 富驊企業股份有限公司
     quote_check: found
-    title: 富驊2025線上法人說明會
-    url: https://lfe-ww.com/investor/fin_report/1141120-5465-cht.pdf
-  tw.5465#e5:
-    locator: 印刷頁2，114年度營業計畫概要
-    published_date: '2025-04-22'
+    title: 富驊企業2025線上法人說明會
+    url: https://lfe-ww.com/investor/fin_report/1141120-5465-cht.pdf#page=12
+  tw.5465#e24:
+    locator: 第28頁，投資子公司，所有權權益及表決權百分比
+    published_date: '2026-03-11'
     publisher: 富驊企業股份有限公司
     quote_check: found
-    title: 富驊企業股份有限公司113年度年報
-    url: https://lfe-ww.com/investor/fin_report/LFE113Y_Annual_Report_cht.pdf
-  tw.5465#e6:
-    locator: 第12頁，從傳統Server跨入AI Server
-    published_date: '2025-11-20'
+    title: 富驊企業114年度個體財務報告
+    url: https://lfe-ww.com/investor/fin_report/114%E5%B9%B4%E5%BA%A6%E5%80%8B%E9%AB%94%E8%B2%A1%E5%8B%99%E5%A0%B1%E5%91%8A.pdf#page=28
+  tw.5465#e25:
+    locator: 第32頁，子公司表，開曼子公司投資香港富驊
+    published_date: '2026-03-11'
     publisher: 富驊企業股份有限公司
     quote_check: found
-    title: 富驊2025線上法人說明會
-    url: https://lfe-ww.com/investor/fin_report/1141120-5465-cht.pdf
-  tw.5465#e7:
-    locator: 新能源產品業務段落
-    published_date: '2024-03-14'
-    publisher: MoneyDJ理財網
+    title: 富驊企業及子公司114年度合併財務報告
+    url: https://lfe-ww.com/investor/fin_report/114%E5%B9%B4%E5%BA%A6%E5%90%88%E4%BD%B5%E8%B2%A1%E5%8B%99%E5%A0%B1%E5%91%8A.pdf#page=32
+  tw.5465#e26:
+    locator: 第32頁，子公司表，Axxion及開曼子公司
+    published_date: '2026-03-11'
+    publisher: 富驊企業股份有限公司
     quote_check: found
-    title: 各產品線添正向動能，富驊今年拚雙位數成長
-    url: https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=cec17ca0-61b0-432b-8d10-6e7602c8f221
-  tw.5465#e8:
-    locator: 第11頁，公司沿革
+    title: 富驊企業及子公司114年度合併財務報告
+    url: https://lfe-ww.com/investor/fin_report/114%E5%B9%B4%E5%BA%A6%E5%90%88%E4%BD%B5%E8%B2%A1%E5%8B%99%E5%A0%B1%E5%91%8A.pdf#page=32
+  tw.5465#e27:
+    locator: 第32頁，子公司表，香港富驊投資東莞東驊
+    published_date: '2026-03-11'
+    publisher: 富驊企業股份有限公司
+    quote_check: found
+    title: 富驊企業及子公司114年度合併財務報告
+    url: https://lfe-ww.com/investor/fin_report/114%E5%B9%B4%E5%BA%A6%E5%90%88%E4%BD%B5%E8%B2%A1%E5%8B%99%E5%A0%B1%E5%91%8A.pdf#page=32
+  tw.5465#e28:
+    locator: 第32頁，子公司表，墨西哥子公司
+    published_date: '2026-03-11'
+    publisher: 富驊企業股份有限公司
+    quote_check: found
+    title: 富驊企業及子公司114年度合併財務報告
+    url: https://lfe-ww.com/investor/fin_report/114%E5%B9%B4%E5%BA%A6%E5%90%88%E4%BD%B5%E8%B2%A1%E5%8B%99%E5%A0%B1%E5%91%8A.pdf#page=32
+  tw.5465#e29:
+    locator: 公告主旨、第1至4項
+    published_date: '2026-08-11'
+    publisher: 公開資訊觀測站公告，MoneyDJ轉載
+    quote_check: found
+    title: 富驊代泰國子公司公告辦理現金增資事宜
+    url: https://5850web.moneydj.com/z/zf/zufzVIP_8E2CBA87-EA03-460E-9D25-67D39D069130_E_.djhtm
+  tw.5465#e30:
+    locator: 公告第1至6項，事實發生日、公司名稱、持股與投資額度
+    published_date: '2026-03-12'
+    publisher: 公開資訊觀測站公告，MoneyDJ轉載
+    quote_check: found
+    title: 富驊董事會決議擬設立泰國子公司，額度500萬美元
+    url: https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=e606bbb1-27a3-499a-8a44-a7fa36bf00f9
+  tw.5465#e31:
+    locator: 公告第4、11、14項，發行總額、原股東認購比例與資金用途
+    published_date: '2026-08-11'
+    publisher: 公開資訊觀測站公告，MoneyDJ轉載
+    quote_check: found
+    title: 富驊代泰國子公司公告辦理現金增資事宜
+    url: https://5850web.moneydj.com/z/zf/zufzVIP_8E2CBA87-EA03-460E-9D25-67D39D069130_E_.djhtm
+  tw.5465#e32:
+    locator: 2026年第3季大陸投資與海外子公司，海外子公司投資餘額表
     published_date: null
+    publisher: ToAlpha
+    quote_check: found
+    title: 富驊申報資料
+    url: https://toalpha.tw/stock/5465/filings
+  tw.5465#e33:
+    locator: 第62頁，附註二十八，取得不動產、廠房及設備
+    published_date: '2026-03-11'
     publisher: 富驊企業股份有限公司
     quote_check: found
-    title: 富驊115年第一季合併財務報告
-    url: https://lfe-ww.com/investor/fin_report/115Q1-IFRS%E5%90%88%E4%BD%B5%E8%B2%A1%E5%8B%99%E5%A0%B1%E5%91%8A.pdf
-  tw.5465#e9:
-    locator: 印刷頁6，法人董監事之主要股東
-    published_date: '2025-04-22'
+    title: 富驊企業及子公司114年度合併財務報告
+    url: https://lfe-ww.com/investor/fin_report/114%E5%B9%B4%E5%BA%A6%E5%90%88%E4%BD%B5%E8%B2%A1%E5%8B%99%E5%A0%B1%E5%91%8A.pdf#page=62
+  tw.5465#e34:
+    locator: 第60頁，附註二十八，關係人名稱及其關係
+    published_date: '2026-03-11'
     publisher: 富驊企業股份有限公司
     quote_check: found
-    title: 富驊企業股份有限公司113年度年報
-    url: https://lfe-ww.com/investor/fin_report/LFE113Y_Annual_Report_cht.pdf
+    title: 富驊企業及子公司114年度合併財務報告
+    url: https://lfe-ww.com/investor/fin_report/114%E5%B9%B4%E5%BA%A6%E5%90%88%E4%BD%B5%E8%B2%A1%E5%8B%99%E5%A0%B1%E5%91%8A.pdf#page=60
+  tw.5465#e35:
+    locator: 第28頁，投資子公司，增資註記
+    published_date: '2026-03-11'
+    publisher: 富驊企業股份有限公司
+    quote_check: found
+    title: 富驊企業114年度個體財務報告
+    url: https://lfe-ww.com/investor/fin_report/114%E5%B9%B4%E5%BA%A6%E5%80%8B%E9%AB%94%E8%B2%A1%E5%8B%99%E5%A0%B1%E5%91%8A.pdf#page=28
+  tw.5465#e36:
+    locator: 第49頁，附註二十三，取得不動產、廠房及設備
+    published_date: '2026-03-11'
+    publisher: 富驊企業股份有限公司
+    quote_check: found
+    title: 富驊企業114年度個體財務報告
+    url: https://lfe-ww.com/investor/fin_report/114%E5%B9%B4%E5%BA%A6%E5%80%8B%E9%AB%94%E8%B2%A1%E5%8B%99%E5%A0%B1%E5%91%8A.pdf#page=49

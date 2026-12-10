@@ -26,23 +26,27 @@ chain_stage:
   stage_name: 模組與零組件
   tier: midstream
 primary_chain_position: midstream
-summary_short: 研發、製造與銷售通訊天線、電感、濾波器及靜電保護元件。
-summary_long: 佳邦研發、製造與銷售天線及電子元件，主要產品包括射頻天線、靜電保護元件、射頻電感、電磁干擾濾波器與功率電感。2024年度合併營收中，天線占57.01%、元件占42.99%，以天線為最大收入來源。公司開發5G陣列天線模組，並投入低軌衛星與非地面網路相關天線及射頻技術研發。一體成型功率電感列有AI伺服器、高速運算平台及高速網通等應用。依2024年底財報，華新科技為其最終母公司，Inpaq (BVI) Ltd.及禾邦電子中國、蘇州公司為直接或間接子公司。
+summary_short: 設計、製造及銷售射頻天線與模組，並供應功率電感、高頻元件及電路保護元件。
+summary_long: 佳邦研發、製造及銷售射頻天線與電子元件。2025年天線占合併營收約59.66%，2026年前三季占54.22%，仍是最大營收來源，元件則占45.78%。天線產品涵蓋定位與無線通訊，公司開發5G固定無線接取天線模組及低軌衛星陣列天線單元。元件產品包括功率電感、高頻電感、濾波器及靜電保護元件，一體成型功率電感可用於AI伺服器。華新科技為最終母公司，佳邦在2024年參與台灣晶技私募，並於2025年增持。全資馬來西亞子公司的檳城廠於2025年7月啟用。
 segments:
 - evidence_ids:
-  - e_segments
-  id: seg_antenna
-  name: 天線
-  period: 2024年度
-  revenue_share_pct: 57.01
+  - e01
+  id: antenna
+  name: 天線部門
+  period: 2026年前三季
+  revenue_share_pct: 54.22
 - evidence_ids:
-  - e_segments
-  id: seg_components
-  name: 元件
-  period: 2024年度
-  revenue_share_pct: 42.99
-main_theme: theme.ai_server
+  - e01
+  id: components
+  name: 元件部門
+  period: 2026年前三季
+  revenue_share_pct: 45.78
+main_theme: theme.ev
 themes:
+- also: []
+  stage: parts
+  theme: theme.ev
+  tier: midstream
 - also: []
   stage: components
   theme: theme.ai_server
@@ -56,8 +60,37 @@ themes:
   theme: theme.leo_satellite
   tier: upstream
 relations:
+  customers:
+  - as_of: '2026-09-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 佳邦個體對母公司銷貨
+    details:
+    - 佳邦個體對母公司銷貨
+    edge: e6b8e6f6ab707
+    evidence_level: primary
+    id: tw.2492
+    name: 華新科
+    ranking_basis: disclosed
+    share_basis: revenue
+    share_pct: 4
+    weight: 1
+  - as_of: '2026-09-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 禾邦電子（蘇州）對關係人銷貨
+    details:
+    - 禾邦電子（蘇州）對關係人銷貨
+    edge: e82b3bc2520a9
+    evidence_level: primary
+    id: org.walsin-passive-components-hong-kong
+    name: 香港華新被動元件有限公司
+    ranking_basis: disclosed
+    share_basis: revenue
+    share_pct: 3
+    weight: 1
   parents:
-  - as_of: '2025-12-31'
+  - as_of: '2026-09-30'
     confidence: ai_cross_checked
     counterparty_shares: []
     detail: 列入合併財報之子公司
@@ -73,6 +106,34 @@ relations:
     share_pct: null
     weight: 2
   partners:
+  - as_of: 2026-11
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 電子元件及射頻產品經銷
+    details:
+    - 電子元件及射頻產品經銷
+    edge: e7c3624092f17
+    evidence_level: primary
+    id: org.digikey
+    name: DigiKey
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2026-11
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: INPAQ產品通路代理
+    details:
+    - INPAQ產品通路代理
+    edge: e91e211a8979b
+    evidence_level: primary
+    id: org.scopetech
+    name: 力禾科技股份有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
   - as_of: '2024-06-20'
     confidence: ai_cross_checked
     counterparty_shares: []
@@ -88,12 +149,40 @@ relations:
     share_pct: null
     weight: 1
   subsidiaries:
-  - as_of: '2024-12-31'
+  - as_of: '2025-12-31'
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 直接持有的控股子公司
+    detail: 電子零組件子公司
     details:
-    - 直接持有的控股子公司
+    - 電子零組件子公司
+    edge: e151a67c3e2a8
+    evidence_level: primary
+    id: org.huancen-technology
+    name: 寰辰科技股份有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2025-12-31'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 變壓器、線圈及磁性元件子公司
+    details:
+    - 變壓器、線圈及磁性元件子公司
+    edge: e003beab932ea
+    evidence_level: primary
+    id: org.hunan-hongdian
+    name: 湖南弘電電子有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2025-12-31'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 全資控股子公司
+    details:
+    - 全資控股子公司
     edge: e0d4eac394d1f
     evidence_level: primary
     id: org.inpaq-bvi
@@ -102,152 +191,626 @@ relations:
     share_basis: null
     share_pct: null
     weight: 1
-  - as_of: '2024-12-31'
+  - as_of: '2025-12-31'
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 透過境外控股架構間接持有的子公司
+    detail: 電子元件製造及銷售子公司
     details:
-    - 透過境外控股架構間接持有的子公司
-    edge: ee12d06c683d2
+    - 電子元件製造及銷售子公司
+    edge: e214174f79f48
     evidence_level: primary
-    id: org.inpaq-electronics-china
+    id: org.inpaq-china
     name: 禾邦電子(中國)有限公司
     ranking_basis: unranked
     share_basis: null
     share_pct: null
     weight: 1
-  - as_of: '2024-12-31'
+  - as_of: '2025-12-31'
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 透過境外控股架構間接持有的子公司
+    detail: 馬來西亞子公司與檳城廠
     details:
-    - 透過境外控股架構間接持有的子公司
-    edge: e835584c220da
+    - 馬來西亞子公司與檳城廠
+    edge: e98764575d051
     evidence_level: primary
-    id: org.inpaq-electronics-suzhou
+    id: org.inpaq-malaysia
+    name: Inpaq Malaysia Sdn.Bhd.
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2025-12-31'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 蘇州電子元件製造及銷售子公司
+    details:
+    - 蘇州電子元件製造及銷售子公司
+    edge: e69b97150264a
+    evidence_level: primary
+    id: org.inpaq-suzhou
     name: 禾邦電子(蘇州)有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2025-12-31'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 2024年第二季新設日本銷售子公司
+    details:
+    - 2024年第二季新設日本銷售子公司
+    edge: e8724635382aa
+    evidence_level: primary
+    id: org.inpaq-technology-japan
+    name: Inpaq Technology Japan Co., Ltd.
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2025-12-31'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 2025年第三季新設新加坡銷售子公司
+    details:
+    - 2025年第三季新設新加坡銷售子公司
+    edge: e1b1727d38d5e
+    evidence_level: primary
+    id: org.inpaq-technology-singapore
+    name: Inpaq Technology Singapore Pte.Ltd.
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2025-12-31'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 台灣電子零組件製造及銷售子公司
+    details:
+    - 台灣電子零組件製造及銷售子公司
+    edge: e47b6990cd6cf
+    evidence_level: primary
+    id: org.taiwan-inpaq-electronics
+    name: 台灣禾邦電子有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  suppliers:
+  - as_of: '2025-12-31'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 合併集團關係人進貨
+    details:
+    - 合併集團關係人進貨
+    edge: ef5c2b9c0088b
+    evidence_level: primary
+    id: org.pdc-suzhou
+    name: 信昌電子(蘇州)有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2025-12-31'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 母公司供貨
+    details:
+    - 母公司供貨
+    edge: e8a53a14f7b03
+    evidence_level: primary
+    id: tw.2492
+    name: 華新科
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2026-09
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 合併財報所列銷貨
+    details:
+    - 合併財報所列銷貨
+    edge: ec64210b34608
+    evidence_level: primary
+    id: tw.6153
+    name: 嘉聯益
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-09-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 合併集團關係人進貨
+    details:
+    - 合併集團關係人進貨
+    edge: e16399f02d27c
+    evidence_level: primary
+    id: tw.6173
+    name: 信昌電
     ranking_basis: unranked
     share_basis: null
     share_pct: null
     weight: 1
   transactions:
   - amount: 新台幣3.927億元
-    as_of: '2024-06-20'
+    as_of: '2026-03-29'
     confidence: ai_cross_checked
     counterparty_shares: []
     detail: 認購晶技私募普通股
     details:
     - 認購晶技私募普通股
+    - 認購台灣晶技私募普通股
+    - 2025年度增持台灣晶技普通股
+    - 2026年第一季增持台灣晶技普通股
     edge: e63893f3c28d9
     event_date: '2024-06-20'
     events:
     - amount: 新台幣3.927億元
       detail: 認購晶技私募普通股
       event_date: '2024-06-20'
-    evidence_level: media
+    - amount: 新台幣187,097千元
+      detail: 2025年度增持台灣晶技普通股
+      event_date: null
+    - amount: null
+      detail: 2026年第一季增持台灣晶技普通股
+      event_date: null
+    evidence_level: primary
     id: tw.3042
     name: 晶技
     ranking_basis: unranked
     role: buyer
     share_basis: null
     share_pct: null
+    weight: 2
+  - amount: 新台幣2,894千元
+    as_of: '2025-12-31'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 取得機器設備
+    details:
+    - 取得機器設備
+    edge: e1a7d3fae0efb
+    event_date: null
+    events:
+    - amount: 新台幣2,894千元
+      detail: 取得機器設備
+      event_date: null
+    evidence_level: primary
+    id: org.huacheng-automation
+    name: 華成自動化設備股份有限公司
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
     weight: 1
+  - amount: 新台幣6,650千元
+    as_of: '2024-12-31'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 處分機器設備予子公司
+    details:
+    - 處分機器設備予子公司
+    edge: eed05160b6beb
+    event_date: null
+    events:
+    - amount: 新台幣6,650千元
+      detail: 處分機器設備予子公司
+      event_date: null
+    evidence_level: primary
+    id: org.inpaq-china
+    name: 禾邦電子(中國)有限公司
+    ranking_basis: unranked
+    role: seller
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: null
+    as_of: '2026-09-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 增加對馬來西亞子公司的股權投資
+    details:
+    - 增加對馬來西亞子公司的股權投資
+    edge: e3a4a1569e210
+    event_date: null
+    events:
+    - amount: null
+      detail: 增加對馬來西亞子公司的股權投資
+      event_date: null
+    evidence_level: primary
+    id: org.inpaq-malaysia
+    name: Inpaq Malaysia Sdn.Bhd.
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: 新台幣1,568,165元
+    as_of: '2026-10-06'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 承租桃園楊梅部分廠房
+    details:
+    - 承租桃園楊梅部分廠房
+    edge: e0c1fc12cb83d
+    event_date: '2026-10-05'
+    events:
+    - amount: 新台幣1,568,165元
+      detail: 承租桃園楊梅部分廠房
+      event_date: '2026-10-05'
+    evidence_level: primary
+    id: org.joyin
+    name: 久尹股份有限公司
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: 新台幣4,850千元
+    as_of: '2025-12-31'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 台灣禾邦提前終止日本廠房租約
+    details:
+    - 台灣禾邦提前終止日本廠房租約
+    - 佳邦個體取得租賃使用權資產
+    edge: e7360fd1d5b95
+    event_date: '2025-05-05'
+    events:
+    - amount: null
+      detail: 台灣禾邦提前終止日本廠房租約
+      event_date: '2025-05-05'
+    - amount: 新台幣4,850千元
+      detail: 佳邦個體取得租賃使用權資產
+      event_date: null
+    evidence_level: primary
+    id: org.kamaya-electric
+    name: 釜屋電機株式會社
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: 新台幣11,532千元
+    as_of: '2026-06-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 投資加拿大銷售公司
+    details:
+    - 投資加拿大銷售公司
+    edge: e5e5be91fcb44
+    event_date: null
+    events:
+    - amount: 新台幣11,532千元
+      detail: 投資加拿大銷售公司
+      event_date: null
+    evidence_level: primary
+    id: org.psa-group-technologies
+    name: PSA Group Technologies Inc.
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: null
+    as_of: 2024-06
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 控股子公司投資日本公司股權
+    details:
+    - 控股子公司投資日本公司股權
+    edge: e1a5eaebea9e6
+    event_date: null
+    events:
+    - amount: null
+      detail: 控股子公司投資日本公司股權
+      event_date: null
+    evidence_level: primary
+    id: org.psa-japan-investment
+    name: PSA Japan Investment 合同會社
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: null
+    as_of: '2025-11-21'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 台灣禾邦提前終止楊梅廠房租約
+    details:
+    - 台灣禾邦提前終止楊梅廠房租約
+    edge: e164b399c98a0
+    event_date: '2025-11-21'
+    events:
+    - amount: null
+      detail: 台灣禾邦提前終止楊梅廠房租約
+      event_date: '2025-11-21'
+    evidence_level: primary
+    id: tw.2492
+    name: 華新科
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: 新台幣2,220千元
+    as_of: '2025-12-31'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 處分機器設備予母公司
+    details:
+    - 處分機器設備予母公司
+    edge: eef50e35266f7
+    event_date: null
+    events:
+    - amount: 新台幣2,220千元
+      detail: 處分機器設備予母公司
+      event_date: null
+    evidence_level: primary
+    id: tw.2492
+    name: 華新科
+    ranking_basis: unranked
+    role: seller
+    share_basis: null
+    share_pct: null
+    weight: 1
+unresolved_mentions:
+- 美系低軌衛星大廠
+- 國際品牌客戶
+- ODM合作客戶
+- 國際IC合作廠商
 website: www.inpaq.com.tw
 tax_id: '16599215'
 incorporated: '1998-06-23'
 listed: '2004-06-29'
-as_of: '2026-10-18'
+as_of: '2026-11-27'
 confidence: ai_cross_checked
 has_research: true
 evidence:
-  tw.6284#e_5g:
-    locator: 印刷頁63，開發之新產品第2項
-    published_date: null
+  tw.6284#e01:
+    locator: 第48頁，附註三十七部門資訊，2026年前三季
+    published_date: '2026-11-04'
     publisher: 佳邦科技股份有限公司
-    quote_check: found
-    title: 佳邦科技113年度年報
-    url: https://www.inpaq.com.tw/upload/file/202509051511091505546846.pdf
-  tw.6284#e_ai:
-    locator: 被動元件領域段落
+    quote_check: unreachable
+    title: 佳邦科技股份有限公司及子公司2026年第三季合併財務報告
+    url: https://www.inpaq.com.tw/upload/file/202611201844538722080529.pdf
+  tw.6284#e02:
+    locator: 第48頁，客戶合約之收入，主要地區市場及產品
+    published_date: '2026-02-25'
+    publisher: 佳邦科技股份有限公司
+    quote_check: unreachable
+    title: 佳邦科技股份有限公司及子公司2025年度合併財務報告
+    url: https://www.inpaq.com.tw/upload/file/202603181033454492155488.pdf
+  tw.6284#e03:
+    locator: 首段，主要產品
     published_date: '2026-06-12'
     publisher: 佳邦科技股份有限公司
     quote_check: found
     title: 佳邦科技2026年股東會新聞稿
     url: https://www.inpaq.com.tw/events-01.php?eventsID=174&secureChk=75cd6dd7a655fac1b503e18d9474dafc
-  tw.6284#e_antenna:
-    locator: 關於佳邦，產品組合段落
+  tw.6284#e04:
+    locator: 關於佳邦 INPAQ，產品組合
     published_date: null
     publisher: 佳邦科技股份有限公司
     quote_check: found
-    title: 公司簡介－關於佳邦 INPAQ
+    title: 佳邦科技公司簡介
     url: https://www.inpaq.com.tw/whos.php
-  tw.6284#e_bvi:
-    locator: 印刷頁12，列入合併財務報告之子公司表
-    published_date: '2025-02-20'
-    publisher: 佳邦科技股份有限公司
-    quote_check: found
-    title: 佳邦科技股份有限公司及子公司113年度合併財務報告
-    url: https://www.inpaq.com.tw/upload/file/202503141031109133383361.pdf
-  tw.6284#e_china:
-    locator: 印刷頁12，子公司表；投資公司Inpaq Cayman列
-    published_date: '2025-02-20'
-    publisher: 佳邦科技股份有限公司
-    quote_check: found
-    title: 佳邦科技股份有限公司及子公司113年度合併財務報告
-    url: https://www.inpaq.com.tw/upload/file/202503141031109133383361.pdf
-  tw.6284#e_emi:
-    locator: 關於佳邦，產品組合段落
+  tw.6284#e05:
+    locator: 第2頁，致股東報告書，研發技術重點第14項
     published_date: null
     publisher: 佳邦科技股份有限公司
     quote_check: found
-    title: 公司簡介－關於佳邦 INPAQ
-    url: https://www.inpaq.com.tw/whos.php
-  tw.6284#e_esd:
-    locator: 關於佳邦，產品組合段落
+    title: 佳邦科技股份有限公司2024年年報
+    url: https://www.inpaq.com.tw/upload/file/202509051511091505546846.pdf
+  tw.6284#e06:
+    locator: 第2頁，致股東報告書，研發技術重點第9項
     published_date: null
     publisher: 佳邦科技股份有限公司
     quote_check: found
-    title: 公司簡介－關於佳邦 INPAQ
-    url: https://www.inpaq.com.tw/whos.php
-  tw.6284#e_leo:
-    locator: 天線事業段落
+    title: 佳邦科技股份有限公司2024年年報
+    url: https://www.inpaq.com.tw/upload/file/202509051511091505546846.pdf
+  tw.6284#e07:
+    locator: 被動元件段
     published_date: '2026-06-12'
     publisher: 佳邦科技股份有限公司
     quote_check: found
     title: 佳邦科技2026年股東會新聞稿
     url: https://www.inpaq.com.tw/events-01.php?eventsID=174&secureChk=75cd6dd7a655fac1b503e18d9474dafc
-  tw.6284#e_parent:
-    locator: 印刷頁58，附註七（一）母公司與最終控制者
-    published_date: '2025-02-20'
+  tw.6284#e08:
+    locator: 第32頁，研發技術重點
+    published_date: null
+    publisher: 佳邦科技股份有限公司
+    quote_check: unreachable
+    title: 佳邦科技2024年永續報告書
+    url: https://www.inpaq.com.tw/file/%E4%BD%B3%E9%82%A6%E7%A7%91%E6%8A%80%20%E6%B0%B8%E7%BA%8C%E7%99%BC%E5%B1%95%E5%A0%B1%E5%91%8A%E6%9B%B8%202024.pdf
+  tw.6284#e09:
+    locator: 第52頁，關係人交易，母公司與最終控制者
+    published_date: '2026-02-25'
     publisher: 佳邦科技股份有限公司
     quote_check: found
-    title: 佳邦科技股份有限公司及子公司113年度合併財務報告
-    url: https://www.inpaq.com.tw/upload/file/202503141031109133383361.pdf
-  tw.6284#e_power_inductor:
-    locator: 關於佳邦，產品組合段落
+    title: 佳邦科技股份有限公司2025年度個體財務報告
+    url: https://www.inpaq.com.tw/upload/file/202603181033456232133979.pdf
+  tw.6284#e10:
+    locator: 第10頁，公司沿革
+    published_date: '2026-11-04'
+    publisher: 佳邦科技股份有限公司
+    quote_check: found
+    title: 佳邦科技股份有限公司及子公司2026年第三季合併財務報告
+    url: https://www.inpaq.com.tw/upload/file/202611201844538722080529.pdf
+  tw.6284#e11:
+    locator: 第52頁，附表四，華新科技與香港華新被動元件銷貨列
+    published_date: '2026-11-04'
+    publisher: 佳邦科技股份有限公司
+    quote_check: found
+    title: 佳邦科技股份有限公司及子公司2026年第三季合併財務報告
+    url: https://www.inpaq.com.tw/upload/file/202611201844538722080529.pdf
+  tw.6284#e12:
+    locator: 第54頁，關係人交易，進貨
+    published_date: '2026-02-25'
+    publisher: 佳邦科技股份有限公司
+    quote_check: found
+    title: 佳邦科技股份有限公司2025年度個體財務報告
+    url: https://www.inpaq.com.tw/upload/file/202603181033456232133979.pdf
+  tw.6284#e13:
+    locator: 第41至42頁，關係人名稱及營業交易，進貨
+    published_date: '2026-11-04'
+    publisher: 佳邦科技股份有限公司
+    quote_check: found
+    title: 佳邦科技股份有限公司及子公司2026年第三季合併財務報告
+    url: https://www.inpaq.com.tw/upload/file/202611201844538722080529.pdf
+  tw.6284#e14:
+    locator: 第59至60頁，關係人名稱及重大交易，進貨
+    published_date: '2026-02-25'
+    publisher: 佳邦科技股份有限公司
+    quote_check: found
+    title: 佳邦科技股份有限公司及子公司2025年度合併財務報告
+    url: https://www.inpaq.com.tw/upload/file/202603181033454492155488.pdf
+  tw.6284#e15:
+    locator: 關於 INPAQ，代理資料與產品類別
+    published_date: null
+    publisher: 日電貿集團
+    quote_check: found
+    title: INPAQ 佳邦
+    url: https://www.ndb-group.com/inpaq/
+  tw.6284#e16:
+    locator: 第12頁，列入合併財務報告之子公司
+    published_date: '2026-02-25'
+    publisher: 佳邦科技股份有限公司
+    quote_check: found
+    title: 佳邦科技股份有限公司及子公司2025年度合併財務報告
+    url: https://www.inpaq.com.tw/upload/file/202603181033454492155488.pdf
+  tw.6284#e17:
+    locator: 美國明尼蘇達州 DigiKey 經銷欄
     published_date: null
     publisher: 佳邦科技股份有限公司
     quote_check: found
-    title: 公司簡介－關於佳邦 INPAQ
-    url: https://www.inpaq.com.tw/whos.php
-  tw.6284#e_rf_inductor:
-    locator: 關於佳邦，產品組合段落
+    title: 佳邦聯絡我們與全球位置，美國經銷據點
+    url: https://www.inpaq.com.tw/rw_edd5cc4cfddc65e58fa08716dab2016c
+  tw.6284#e18:
+    locator: 第12至13頁，列入合併財報之子公司表及註1
+    published_date: '2026-02-25'
+    publisher: 佳邦科技股份有限公司
+    quote_check: found
+    title: 佳邦科技股份有限公司及子公司2025年度合併財務報告
+    url: https://www.inpaq.com.tw/upload/file/202603181033454492155488.pdf
+  tw.6284#e19:
+    locator: 第11頁，合併基礎，子公司表註2及註3
     published_date: null
     publisher: 佳邦科技股份有限公司
     quote_check: found
-    title: 公司簡介－關於佳邦 INPAQ
-    url: https://www.inpaq.com.tw/whos.php
-  tw.6284#e_segments:
-    locator: 印刷頁63，營業比重（合併），113年度欄
+    title: 佳邦科技股份有限公司及子公司2025年第一季合併財務報告
+    url: https://www.inpaq.com.tw/upload/file/202505151235523077152617.pdf
+  tw.6284#e20:
+    locator: 檳城新廠啟用及初期製程規劃
     published_date: null
     publisher: 佳邦科技股份有限公司
     quote_check: found
-    title: 佳邦科技113年度年報
-    url: https://www.inpaq.com.tw/upload/file/202509051511091505546846.pdf
-  tw.6284#e_suzhou:
-    locator: 印刷頁12，子公司表；投資公司Inpaq Cayman列
-    published_date: '2025-02-20'
+    title: 佳邦科技馬來西亞檳城新廠正式啟用
+    url: https://www.inpaq.com.tw/rw_305be166493d48bc621692eb07b90b78
+  tw.6284#e21:
+    locator: 首段，認購股數與單價
+    published_date: '2024-06-20'
     publisher: 佳邦科技股份有限公司
     quote_check: found
-    title: 佳邦科技股份有限公司及子公司113年度合併財務報告
-    url: https://www.inpaq.com.tw/upload/file/202503141031109133383361.pdf
+    title: 強化產品縱深與廣度 佳邦科技擬參與台灣晶技私募
+    url: https://www.inpaq.com.tw/rw_c73918279f44bf0387e812e4904723b1
+  tw.6284#e22:
+    locator: 第3段，佳邦認購金額
+    published_date: '2024-06-20'
+    publisher: 中央社
+    quote_check: found
+    title: 華新科攜佳邦認購晶技私募 將成最大法人股東
+    url: https://www.cna.com.tw/news/afe/202406200208.aspx
+  tw.6284#e23:
+    locator: 第24頁，透過其他綜合損益按公允價值衡量之權益工具投資
+    published_date: '2026-02-25'
+    publisher: 佳邦科技股份有限公司
+    quote_check: found
+    title: 佳邦科技股份有限公司2025年度個體財務報告
+    url: https://www.inpaq.com.tw/upload/file/202603181033456232133979.pdf
+  tw.6284#e24:
+    locator: 第69頁，非流動金融資產明細表，台灣晶技股票列
+    published_date: '2026-02-25'
+    publisher: 佳邦科技股份有限公司
+    quote_check: found
+    title: 佳邦科技股份有限公司2025年度個體財務報告
+    url: https://www.inpaq.com.tw/upload/file/202603181033456232133979.pdf
+  tw.6284#e25:
+    locator: 2026年3月29日主要股東表
+    published_date: null
+    publisher: 台灣晶技股份有限公司
+    quote_check: found
+    title: 台灣晶技主要股東名單
+    url: https://www.txccorp.com/investor/shareholdercolumn/shareholders/
+  tw.6284#e26:
+    locator: 第27頁，權益工具投資
+    published_date: null
+    publisher: 佳邦科技股份有限公司
+    quote_check: found
+    title: 佳邦科技股份有限公司及子公司2024年度合併財務報告
+    url: https://www.inpaq.com.tw/upload/file/202503141030172502699676.pdf
+  tw.6284#e27:
+    locator: 期末持有重大有價證券，Inpaq BVI持有PSA Japan Investment列
+    published_date: null
+    publisher: 佳邦科技股份有限公司
+    quote_check: found
+    title: 佳邦科技股份有限公司及子公司2024年度合併財務報告
+    url: https://www.inpaq.com.tw/upload/file/202503141030172502699676.pdf
+  tw.6284#e28:
+    locator: 第45頁，轉投資事業，PSA Group Technologies與Inpaq Malaysia列
+    published_date: '2026-07-31'
+    publisher: 佳邦科技股份有限公司
+    quote_check: found
+    title: 佳邦科技股份有限公司及子公司2026年第二季合併財務報告
+    url: https://www.inpaq.com.tw/upload/file/202608171743373217243411.pdf
+  tw.6284#e29:
+    locator: 第55頁，附表七，Inpaq Malaysia與PSA Group Technologies列
+    published_date: '2026-11-04'
+    publisher: 佳邦科技股份有限公司
+    quote_check: found
+    title: 佳邦科技股份有限公司及子公司2026年第三季合併財務報告
+    url: https://www.inpaq.com.tw/upload/file/202611201844538722080529.pdf
+  tw.6284#e30:
+    locator: 公告第1、3、5、6項
+    published_date: '2026-10-06'
+    publisher: 佳邦科技股份有限公司，非凡新聞轉載重大訊息
+    quote_check: found
+    title: 更正公告本公司向關係人取得使用權資產(更正交易金額)
+    url: https://news.ustv.com.tw/companynews/260125
+  tw.6284#e31:
+    locator: 公告第2、3項
+    published_date: '2025-05-05'
+    publisher: 佳邦科技股份有限公司，鉅亨網轉載重大訊息
+    quote_check: found
+    title: 佳邦代子公司台灣禾邦電子有限公司公告向關係人取得使用權資產提前終止租約
+    url: https://news.cnyes.com/news/id/5960770
+  tw.6284#e32:
+    locator: 公告第2、3項，楊梅租賃標的及提前終止日
+    published_date: '2025-11-21'
+    publisher: 佳邦科技股份有限公司，MoneyDJ轉載重大訊息
+    quote_check: found
+    title: 佳邦代子公司台灣禾邦電子有限公司公告向關係人取得使用權資產提前終止租約
+    url: https://www.moneydj.com/KMDJ/news/newsviewer.aspx?a=a24be7e5-05a8-43eb-b15a-7597cc745657
+  tw.6284#e33:
+    locator: 公告第1、4項，楊梅租賃標的及交易相對人
+    published_date: '2022-05-03'
+    publisher: 華新科技股份有限公司，Goodinfo!轉載重大訊息
+    quote_check: unreachable
+    title: 華新科向關係人處分使用權資產（轉租）
+    url: https://goodinfo.tw/tw/StockAnnounceDetail.asp?CLAIM_TIME=2022%2F05%2F03+17%3A19%3A59&STOCK_ID=2492&SUBJECT=%E5%85%AC%E5%91%8A%E6%9C%AC%E5%85%AC%E5%8F%B8%E5%90%91%E9%97%9C%E4%BF%82%E4%BA%BA%E8%99%95%E5%88%86%E4%BD%BF%E7%94%A8%E6%AC%8A%E8%B3%87%E7%94%A2%28%E8%BD%89%E7%A7%9F%29
+  tw.6284#e34:
+    locator: 第53頁，關係人名稱
+    published_date: '2026-02-25'
+    publisher: 佳邦科技股份有限公司
+    quote_check: found
+    title: 佳邦科技股份有限公司2025年度個體財務報告
+    url: https://www.inpaq.com.tw/upload/file/202603181033456232133979.pdf
+  tw.6284#e35:
+    locator: 第55頁，關係人交易第5至7項
+    published_date: '2026-02-25'
+    publisher: 佳邦科技股份有限公司
+    quote_check: found
+    title: 佳邦科技股份有限公司2025年度個體財務報告
+    url: https://www.inpaq.com.tw/upload/file/202603181033456232133979.pdf

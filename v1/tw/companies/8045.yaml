@@ -28,25 +28,25 @@ chain_stage:
   stage: equipment
   stage_name: 網通設備與系統
   tier: downstream
-primary_chain_position: midstream
-summary_short: 以智慧聯網系統整合及寬頻網路傳輸設備為主要收入來源。
-summary_long: 達運光電以智慧聯網與寬頻網路設備為兩大業務，2025年營收占比分別為69.02%及28.15%，其他業務占2.83%。智慧聯網提供物聯網智慧監測服務平台及複雜系統建置，寬頻產品涵蓋GaN射頻放大器、頭端光傳輸設備、光纖節點工作站，以及GPON光纖到戶設備。官網另列無人機偵測與反制系統，整合多感測器、光學追蹤與定向干擾。艾斯特物聯科技為旗下子公司，專注智慧聯網應用與國防工業。
+primary_chain_position: downstream
+summary_short: 以智慧聯網系統整合為主要營收來源，另銷售ACI寬頻傳輸設備。
+summary_long: 達運光電的兩大業務是智慧聯網系統整合與寬頻網路設備。2025年合併營收中，智慧聯網占69.02%，寬頻網路設備占28.15%。2026年前三季，智慧聯網對外營收為新台幣10.45億元，仍是最大業務。智慧聯網服務涵蓋AI車牌辨識、雲端影像監控及科技執法，子公司艾斯特物聯科技也從事智慧聯網系統整合。寬頻業務以ACI品牌銷售射頻放大器、頭端光傳輸設備及光節點工作站，另提供GPON光纖到戶設備與建置服務。公司官網列Charter Communications與Comcast Corporation為主要客戶。
 segments:
 - evidence_ids:
-  - e2
-  id: seg_aiot
+  - e01
+  id: aiot
   name: 智慧聯網（AIoT）
   period: '2025'
   revenue_share_pct: 69.02
 - evidence_ids:
-  - e2
-  id: seg_broadband
+  - e02
+  id: broadband
   name: 寬頻網路設備
   period: '2025'
   revenue_share_pct: 28.15
 - evidence_ids:
-  - e2
-  id: seg_other
+  - e03
+  id: other
   name: 其他
   period: '2025'
   revenue_share_pct: 2.83
@@ -57,31 +57,360 @@ themes:
   theme: theme.drone
   tier: upstream
 - also: []
+  stage: equipment
+  theme: theme.leo_satellite
+  tier: midstream
+- also: []
   stage: application
   theme: theme.gan
   tier: downstream
 relations:
-  subsidiaries:
-  - as_of: '2026-10-20'
+  competitors:
+  - as_of: 2026-12
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 美國子公司
+    detail: HFC射頻放大器及光節點
     details:
-    - 美國子公司
-    edge: e7f3d11b469a2
+    - HFC射頻放大器及光節點
+    edge: e468ed6327479
     evidence_level: primary
-    id: org.aci-communications
-    name: ACI Communications, Inc.
+    id: org.atx-networks
+    name: ATX Networks
     ranking_basis: unranked
     share_basis: null
     share_pct: null
     weight: 1
-  - as_of: '2026-10-20'
+  - as_of: '2026-01-13'
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 2025年成立之菲律賓子公司
+    detail: 北美1.8 GHz有線寬頻骨幹設備
     details:
-    - 2025年成立之菲律賓子公司
+    - 北美1.8 GHz有線寬頻骨幹設備
+    edge: e70204cd518f5
+    evidence_level: media
+    id: tw.2485
+    name: 兆赫
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-09-29'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 有線寬頻射頻放大器
+    details:
+    - 有線寬頻射頻放大器
+    edge: eb3428b6341b6
+    evidence_level: primary
+    id: us.AAOI
+    name: Applied Optoelectronics
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2026-09
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: HFC放大器及接取網路設備
+    details:
+    - HFC放大器及接取網路設備
+    edge: ee1b69d9db743
+    evidence_level: primary
+    id: us.VISN
+    name: Vistance Networks, Inc.
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  customers:
+  - as_of: '2025-12-31'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 母公司銷貨予美國孫公司
+    details:
+    - 母公司銷貨予美國孫公司
+    edge: ee28dfb830560
+    evidence_level: primary
+    id: org.aci-communications-us
+    name: ACI COMMUNICATIONS, INC.
+    ranking_basis: disclosed
+    share_basis: revenue
+    share_pct: 17
+    weight: 1
+  - as_of: 2026-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 電信業客戶
+    details:
+    - 電信業客戶
+    edge: e5ab6dc714291
+    evidence_level: primary
+    id: eu.TEF
+    name: Telefónica S.A.
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2026-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 印尼有線寬頻業務客戶
+    details:
+    - 印尼有線寬頻業務客戶
+    edge: e2ca9de2ff2cd
+    evidence_level: primary
+    id: org.linknet
+    name: LinkNet
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-08-24'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 寬頻視訊傳輸系統採購
+    details:
+    - 寬頻視訊傳輸系統採購
+    edge: e924da7b0fc7e
+    evidence_level: other
+    id: org.npa-first-special-police-corps
+    name: 內政部警政署保安警察第一總隊
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2024-11-27'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 歷史HFC設備供應
+    details:
+    - 歷史HFC設備供應
+    edge: e0a00c79dbe1d
+    evidence_level: primary
+    id: org.time-warner-cable
+    name: Time Warner Cable
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2026-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 有線電視網路設備
+    details:
+    - 有線電視網路設備
+    edge: e24e70cc59cae
+    evidence_level: primary
+    id: org.true-visions-tv
+    name: True Visions TV
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2026-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 寬頻光傳輸設備
+    details:
+    - 寬頻光傳輸設備
+    edge: e5ab2502f8c62
+    evidence_level: primary
+    id: org.viettel-telecom
+    name: Viettel Telecom
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2026-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 有線寬頻業務客戶
+    details:
+    - 有線寬頻業務客戶
+    edge: ea3670ade3ba7
+    evidence_level: primary
+    id: us.CABO
+    name: Cable One, Inc.
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2025-09-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 有線寬頻傳輸設備
+    details:
+    - 有線寬頻傳輸設備
+    edge: ebe8022cc63c8
+    evidence_level: primary
+    id: us.CHTR
+    name: Charter Communications
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2026-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 有線寬頻網路設備
+    details:
+    - 有線寬頻網路設備
+    edge: e5cafdda86e7d
+    evidence_level: primary
+    id: us.CMCSA
+    name: Comcast
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2026-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 有線寬頻業務客戶
+    details:
+    - 有線寬頻業務客戶
+    edge: e96be8990e8c9
+    evidence_level: primary
+    id: us.RCI
+    name: Rogers Communications
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  partners:
+  - as_of: '2025-02-19'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 衛星物聯網合作備忘錄
+    details:
+    - 衛星物聯網合作備忘錄
+    edge: ed8ab0de57dc0
+    evidence_level: media
+    id: org.galaxy-stars-space
+    name: 名星太空科技股份有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2026-10
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 工業3D列印技術合作及越南代理
+    details:
+    - 工業3D列印技術合作及越南代理
+    edge: eaa26a403a1ff
+    evidence_level: primary
+    id: org.markforged
+    name: Markforged
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2025-02-19'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 衛星物聯網合作備忘錄
+    details:
+    - 衛星物聯網合作備忘錄
+    edge: e137e4e180063
+    evidence_level: media
+    id: org.oq-technology
+    name: OQ Technology
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2025-09-23'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 智慧監控試辦計畫
+    details:
+    - 智慧監控試辦計畫
+    edge: ee4191bc021b2
+    evidence_level: media
+    id: tw.4904
+    name: 遠傳
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-04-23'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: HFC放大器與cOS寬頻平台整合
+    details:
+    - HFC放大器與cOS寬頻平台整合
+    edge: e73d8d0686399
+    evidence_level: primary
+    id: us.HLIT
+    name: Harmonic
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  subsidiaries:
+  - as_of: '2025-12-31'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 泰國通訊設備孫公司
+    details:
+    - 泰國通訊設備孫公司
+    edge: ed783c0a2ffa5
+    evidence_level: primary
+    id: org.aci-communications-thailand
+    name: ACI COMMUNICATIONS, (THAILAND) CO., LTD.
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-11-04'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 美國寬頻設備全資孫公司
+    details:
+    - 美國寬頻設備全資孫公司
+    edge: e8c3de64c56fe
+    evidence_level: primary
+    id: org.aci-communications-us
+    name: ACI COMMUNICATIONS, INC.
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2025-12-31'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 越南全資通訊設備子公司
+    details:
+    - 越南全資通訊設備子公司
+    edge: eaad964939e72
+    evidence_level: primary
+    id: org.aci-communications-vietnam
+    name: ACI COMMUNICATIONS, VIETNAM CO., LTD.
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-11-04'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 美國全資投資子公司
+    details:
+    - 美國全資投資子公司
+    edge: e51e407d3c780
+    evidence_level: primary
+    id: org.aci-holdings
+    name: ACI HOLDINGS, LLC
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2025-12-31'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 菲律賓通訊設備間接子公司
+    details:
+    - 菲律賓通訊設備間接子公司
     edge: ecc4f3c8e0573
     evidence_level: primary
     id: org.aci-solution-philippines
@@ -90,12 +419,12 @@ relations:
     share_basis: null
     share_pct: null
     weight: 1
-  - as_of: '2026-10-20'
+  - as_of: '2026-06-30'
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 智慧聯網與國防應用子公司
+    detail: 全資智慧聯網子公司
     details:
-    - 智慧聯網與國防應用子公司
+    - 全資智慧聯網子公司
     edge: e6d0e3006c539
     evidence_level: primary
     id: org.aster-technology
@@ -104,102 +433,522 @@ relations:
     share_basis: null
     share_pct: null
     weight: 1
+  - as_of: '2025-12-31'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 印尼通訊設備孫公司
+    details:
+    - 印尼通訊設備孫公司
+    edge: e430c29fd5251
+    evidence_level: primary
+    id: org.pt-global-twoway
+    name: PT. GLOBAL TWOWAY
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2025-12-31'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 全資農業子公司
+    details:
+    - 全資農業子公司
+    edge: ebe803814a064
+    evidence_level: primary
+    id: org.sinfong-agricultural-technology
+    name: 心豐農業科技有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2025-12-31'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 薩摩亞全資投資子公司
+    details:
+    - 薩摩亞全資投資子公司
+    edge: ee977c99fae7b
+    evidence_level: primary
+    id: org.twoway-communications-samoa
+    name: TWOWAY COMMUNICATIONS, INC. (Samoa)
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2025-12-31'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 菲律賓通訊器材孫公司
+    details:
+    - 菲律賓通訊器材孫公司
+    edge: e28f666090d59
+    evidence_level: primary
+    id: org.weco-communications
+    name: WECO COMMUNICATIONS, INC.
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  suppliers:
+  - as_of: '2025-12-31'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 母公司向子公司進貨
+    details:
+    - 母公司向子公司進貨
+    edge: eabb25c506688
+    evidence_level: primary
+    id: org.aster-technology
+    name: 艾斯特物聯科技股份有限公司
+    ranking_basis: disclosed
+    share_basis: purchases
+    share_pct: 40
+    weight: 1
+  transactions:
+  - amount: 新台幣8,730仟元
+    as_of: 2025-10
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 美國ACI出資設立菲律賓公司
+    details:
+    - 美國ACI出資設立菲律賓公司
+    edge: ecb44354e215f
+    event_date: null
+    events:
+    - amount: 新台幣8,730仟元
+      detail: 美國ACI出資設立菲律賓公司
+      event_date: null
+    evidence_level: primary
+    id: org.aci-solution-philippines
+    name: ACI Solution Philippines Inc.
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: 新台幣200,000,000元
+    as_of: '2026-06-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 認購全資子公司現金增資
+    details:
+    - 認購全資子公司現金增資
+    edge: e202bce0bd958
+    event_date: '2025-11-05'
+    events:
+    - amount: 新台幣200,000,000元
+      detail: 認購全資子公司現金增資
+      event_date: '2025-11-05'
+    evidence_level: primary
+    id: org.aster-technology
+    name: 艾斯特物聯科技股份有限公司
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: 新台幣3,150,000元
+    as_of: '2025-12-31'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 艾斯特物聯科技取得寶星科技股權
+    details:
+    - 艾斯特物聯科技取得寶星科技股權
+    edge: e038a238ff9d6
+    event_date: null
+    events:
+    - amount: 新台幣3,150,000元
+      detail: 艾斯特物聯科技取得寶星科技股權
+      event_date: null
+    evidence_level: primary
+    id: org.baoxing-technology-tw
+    name: 寶星科技股份有限公司
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: 新台幣1,500,000元
+    as_of: '2025-12-31'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 取得未上市公司股權
+    details:
+    - 取得未上市公司股權
+    edge: e8ed6e481ba0a
+    event_date: null
+    events:
+    - amount: 新台幣1,500,000元
+      detail: 取得未上市公司股權
+      event_date: null
+    evidence_level: primary
+    id: org.global-shield-robotics
+    name: 環球防衛科技股份有限公司
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+unresolved_mentions:
+- 114年度年報以A、B、C、E代稱的銷貨客戶
+- 114年度年報以P10205、P10173、P30015代稱的IC供應商
+- 114年度年報以P30245等代碼揭露的其他進貨對象
+- 2026年公司新聞稿所述美國奧克拉荷馬州採購團的實際簽約法人
 website: www.twoway.com.tw
 tax_id: '86880449'
 incorporated: '1992-10-15'
 listed: '2024-12-11'
-as_of: '2026-10-20'
+as_of: '2026-12-03'
 confidence: ai_cross_checked
 has_research: true
 evidence:
-  tw.8045#e1:
-    locator: 公司基本資料
+  tw.8045#e01:
+    locator: 第49頁，營業比重，113及114年度
+    published_date: '2026-04-03'
+    publisher: 達運光電股份有限公司
+    quote_check: found
+    title: 達運光電114年度年報
+    url: https://www.twoway.com.tw/_files/ugd/916edb_e0a9dfeae0244d28ba7a188f08c7e0e6.pdf#page=52
+  tw.8045#e02:
+    locator: 第49頁，營業比重，113及114年度
+    published_date: '2026-04-03'
+    publisher: 達運光電股份有限公司
+    quote_check: found
+    title: 達運光電114年度年報
+    url: https://www.twoway.com.tw/_files/ugd/916edb_e0a9dfeae0244d28ba7a188f08c7e0e6.pdf#page=52
+  tw.8045#e03:
+    locator: 第49頁，營業比重，114年度其他項目
+    published_date: '2026-04-03'
+    publisher: 達運光電股份有限公司
+    quote_check: found
+    title: 達運光電114年度年報
+    url: https://www.twoway.com.tw/_files/ugd/916edb_e0a9dfeae0244d28ba7a188f08c7e0e6.pdf#page=52
+  tw.8045#e04:
+    locator: 開啟202603_8045_AI1.pdf，第41頁，115年1至9月客戶合約收入
+    published_date: '2026-11-11'
+    publisher: 達運光電股份有限公司
+    quote_check: not_found
+    title: 達運光電115年第三季合併財務報告
+    url: https://doc.twse.com.tw/server-java/t57sb01?co_id=8045&colorchg=1&kind=A&step=9&filename=202603_8045_AI1.pdf
+  tw.8045#e05:
+    locator: 第51頁，智慧聯網現有商品服務表
+    published_date: '2026-04-03'
+    publisher: 達運光電股份有限公司
+    quote_check: found
+    title: 達運光電114年度年報
+    url: https://www.twoway.com.tw/_files/ugd/916edb_e0a9dfeae0244d28ba7a188f08c7e0e6.pdf#page=54
+  tw.8045#e06:
+    locator: 公司介紹，智慧聯網業務
+    published_date: null
+    publisher: 達運光電股份有限公司
+    quote_check: found
+    title: 人才招募
+    url: https://www.twoway.com.tw/recruit
+  tw.8045#e07:
+    locator: 寬頻網路業務與美國子公司
+    published_date: null
+    publisher: 達運光電股份有限公司
+    quote_check: found
+    title: 關於我們
+    url: https://www.twoway.com.tw/about-twoway
+  tw.8045#e08:
+    locator: 公司基本資料，主要經營業務
     published_date: null
     publisher: 達運光電股份有限公司
     quote_check: found
     title: 公司資訊
     url: https://www.twoway.com.tw/company-profile
+  tw.8045#e09:
+    locator: DSIM產品介紹
+    published_date: null
+    publisher: 達運光電股份有限公司
+    quote_check: not_found
+    title: DSIM可調式自動增益模組
+    url: https://www.twoway.com.tw/dsim
   tw.8045#e10:
-    locator: 主文首段，無人機通訊模組
-    published_date: null
+    locator: 第50頁，FTTX PON網路傳輸設備
+    published_date: '2026-04-03'
     publisher: 達運光電股份有限公司
     quote_check: found
-    title: 艾斯特物聯科技
-    url: https://www.twoway.com.tw/registration
+    title: 達運光電114年度年報
+    url: https://www.twoway.com.tw/_files/ugd/916edb_e0a9dfeae0244d28ba7a188f08c7e0e6.pdf#page=53
   tw.8045#e11:
-    locator: 重要發展記事，2020年
-    published_date: null
-    publisher: 達運光電股份有限公司
-    quote_check: found
-    title: 關於我們
-    url: https://www.twoway.com.tw/about-twoway
-  tw.8045#e12:
-    locator: 美國據點
-    published_date: null
-    publisher: 達運光電股份有限公司
-    quote_check: found
-    title: 全球據點
-    url: https://www.twoway.com.tw/global-office
-  tw.8045#e13:
-    locator: 重要發展記事，2025年
-    published_date: null
-    publisher: 達運光電股份有限公司
-    quote_check: found
-    title: 關於我們
-    url: https://www.twoway.com.tw/about-twoway
-  tw.8045#e2:
-    locator: 印刷頁49，營業比重；欄位依序為113年度收入、比重及114年度收入、比重
-    published_date: '2026-05-14'
-    publisher: 達運光電股份有限公司
-    quote_check: found
-    title: 114年度年報（公司原件鏡像）
-    url: https://cdn.financialreports.eu/financialreports/media/filings/52711/2026/RNS/52711_rns_2026-05-14_00533870-8370-4c08-93ea-0d1f2111f84a.pdf
-  tw.8045#e3:
-    locator: 印刷頁50，目前之商品服務項目
-    published_date: '2026-05-14'
-    publisher: 達運光電股份有限公司
-    quote_check: found
-    title: 114年度年報（公司原件鏡像）
-    url: https://cdn.financialreports.eu/financialreports/media/filings/52711/2026/RNS/52711_rns_2026-05-14_00533870-8370-4c08-93ea-0d1f2111f84a.pdf
-  tw.8045#e4:
-    locator: 印刷頁62，產業上、中、下游之關聯性
-    published_date: '2026-05-14'
-    publisher: 達運光電股份有限公司
-    quote_check: unreachable
-    title: 114年度年報文字版
-    url: https://financialfilings.com/filings/twoway-8045/annual-report/2026/46370519/
-  tw.8045#e5:
     locator: 重要發展記事，2022年
     published_date: null
     publisher: 達運光電股份有限公司
     quote_check: found
     title: 關於我們
     url: https://www.twoway.com.tw/about-twoway
-  tw.8045#e6:
-    locator: SDA系列產品資料表
+  tw.8045#e12:
+    locator: Infinity 1.8 GHz產品系列
+    published_date: null
+    publisher: ACI Communications, Inc.
+    quote_check: found
+    title: Amplifiers
+    url: https://acicomms.com/amplifiers/
+  tw.8045#e13:
+    locator: 低軌衛星通訊系統
+    published_date: '2025-09-19'
+    publisher: 達運光電股份有限公司
+    quote_check: unreachable
+    title: 達運光電TADTE 2025展示新聞稿
+    url: https://www.twoway.com.tw/post/%E9%81%94%E9%81%8B%E5%85%89%E9%9B%BB%E9%A6%96%E5%BA%A6%E8%B5%B4tadte-2025%E5%B1%95%E5%A4%A7%E7%A7%80-%E5%9C%8B%E9%98%B2%E9%9F%8C%E6%80%A7-%E7%B3%BB%E5%88%97%E8%A7%A3%E6%B1%BA%E6%96%B9%E6%A1%88%E8%B7%A8%E8%B6%B3%E5%9C%8B%E9%98%B2%E8%88%AA%E5%A4%AA%E7%94%A2%E6%A5%AD%EF%BC%8C%E5%B1%95%E7%8F%BE%E4%BB%A5%E5%89%B5%E6%96%B0%E7%A7%91%E6%8A%80%E5%AE%88%E8%AD%B7%E5%9C%8B%E5%9C%9F%E5%AE%89%E5%85%A8%E7%9A%84%E6%B1%BA%E5%BF%83
+  tw.8045#e14:
+    locator: 智慧聯網領域與通訊模組
     published_date: null
     publisher: 達運光電股份有限公司
     quote_check: found
-    title: 室外型射頻放大器
-    url: https://www.twoway.com.tw/outdoor-amplifier
-  tw.8045#e7:
-    locator: 光纖線路終端產品系列，LT500 Series
+    title: 關於我們
+    url: https://www.twoway.com.tw/about-twoway
+  tw.8045#e15:
+    locator: 世界肯定，主要客戶，北美名單
     published_date: null
     publisher: 達運光電股份有限公司
     quote_check: found
-    title: 光纖到家GPON系列產品
-    url: https://www.twoway.com.tw/ftth-gpon
-  tw.8045#e8:
-    locator: 可擴充的空域防禦系統整合方案
+    title: 人才招募
+    url: https://www.twoway.com.tw/recruit
+  tw.8045#e16:
+    locator: 重要發展記事，2017年
     published_date: null
     publisher: 達運光電股份有限公司
     quote_check: found
-    title: 無人機反制系統
-    url: https://www.twoway.com.tw/%E5%85%A8%E5%9F%9F%E7%84%A1%E4%BA%BA%E6%A9%9F%E5%8F%8D%E5%88%B6%E7%B3%BB%E7%B5%B1
-  tw.8045#e9:
-    locator: 主文首段
+    title: 關於我們
+    url: https://www.twoway.com.tw/about-twoway
+  tw.8045#e17:
+    locator: 法說會報導，首段
+    published_date: '2025-09-30'
+    publisher: 鉅亨網
+    quote_check: found
+    title: 達運光電受美國關稅影響延後出貨 積極布局智慧聯網分散風險
+    url: https://news.cnyes.com/news/id/6173411
+  tw.8045#e18:
+    locator: 世界肯定，主要客戶，歐洲與亞洲名單
     published_date: null
     publisher: 達運光電股份有限公司
     quote_check: found
-    title: 艾斯特物聯科技
-    url: https://www.twoway.com.tw/registration
+    title: 人才招募
+    url: https://www.twoway.com.tw/recruit
+  tw.8045#e19:
+    locator: 第112頁，主要客戶及產品認證
+    published_date: '2024-11-27'
+    publisher: 達運光電股份有限公司
+    quote_check: unreachable
+    title: 達運光電初次上市公開說明書
+    url: https://www.entrust.com.tw/upload/entrust/otherInfo/202411_8045_B04_20241129_083118.pdf#page=125
+  tw.8045#e20:
+    locator: 第69頁，附表四，達運光電向艾斯特進貨
+    published_date: '2026-03-11'
+    publisher: 達運光電股份有限公司
+    quote_check: found
+    title: 達運光電114年度合併財務報告
+    url: https://www.twoway.com.tw/_files/ugd/916edb_7bd0642555e543d7a5a001f4f68ecac3.pdf#page=69
+  tw.8045#e21:
+    locator: 第69頁，附表四，達運光電對美國ACI銷貨
+    published_date: '2026-03-11'
+    publisher: 達運光電股份有限公司
+    quote_check: found
+    title: 達運光電114年度合併財務報告
+    url: https://www.twoway.com.tw/_files/ugd/916edb_7bd0642555e543d7a5a001f4f68ecac3.pdf#page=69
+  tw.8045#e22:
+    locator: 第72頁，市場及產銷概況，競爭業者
+    published_date: '2026-04-03'
+    publisher: 達運光電股份有限公司
+    quote_check: found
+    title: 達運光電114年度年報
+    url: https://www.twoway.com.tw/_files/ugd/916edb_e0a9dfeae0244d28ba7a188f08c7e0e6.pdf#page=75
+  tw.8045#e23:
+    locator: 接取網路業務更名段
+    published_date: '2026-01-12'
+    publisher: Vistance Networks, Inc.
+    quote_check: unreachable
+    title: CommScope Completes Divestiture of Connectivity and Cable Solutions Segment and Rebrands Parent Company
+    url: https://ir.vistancenetworks.com/news-releases/news-release-details/commscope-completes-divestiture-connectivity-and-cable-solutions/
+  tw.8045#e24:
+    locator: Amplifiers產品介紹
+    published_date: null
+    publisher: ATX Networks
+    quote_check: found
+    title: Products
+    url: https://atx.com/products/
+  tw.8045#e25:
+    locator: 公告標題
+    published_date: '2026-09-29'
+    publisher: Applied Optoelectronics, Inc.
+    quote_check: found
+    title: AOI Marks 1 Millionth 1.8GHz Amplifier Shipped, Unveils New Broadband & Optical Product Demos at SCTE TechExpo 2026
+    url: https://investors.ao-inc.com/news-releases/news-release-details/aoi-marks-1-millionth-18ghz-amplifier-shipped-unveils-new
+  tw.8045#e26:
+    locator: 新聞稿首段
+    published_date: '2026-04-23'
+    publisher: ACI Communications, Inc.
+    quote_check: found
+    title: ACI Communications Joins Harmonic's Growing Multi-Vendor Connected Amplifier Ecosystem
+    url: https://www.prweb.com/releases/aci-communications-joins-harmonics-growing-multi-vendor-connected-amplifier-ecosystem-302751345.html
+  tw.8045#e27:
+    locator: 內文，試辦計畫
+    published_date: '2025-09-23'
+    publisher: MoneyDJ理財網
+    quote_check: found
+    title: 政府推海巡智慧監控計畫，達運光電瞄準續標商機
+    url: https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=9d32d892-f18e-400d-b991-9cdf9ad77d01
+  tw.8045#e28:
+    locator: 衛星物聯網合作備忘錄段
+    published_date: '2025-02-19'
+    publisher: 鉅亨網
+    quote_check: found
+    title: 達運光電1.8GHz寬頻放大器Q1出貨擴大北美市占 今年來股價翻倍漲
+    url: https://news.cnyes.com/news/id/5866633
+  tw.8045#e29:
+    locator: 與Markforged合作介紹
+    published_date: null
+    publisher: 達運光電股份有限公司
+    quote_check: found
+    title: 未來架構主義：3D列印
+    url: https://www.twoway.com.tw/%E6%9C%AA%E4%BE%86%E6%9E%B6%E6%A7%8B%E4%B8%BB%E7%BE%A9-3d%E5%88%97%E5%8D%B0
+  tw.8045#e30:
+    locator: 越南總代理段
+    published_date: '2026-10-27'
+    publisher: 經濟日報
+    quote_check: found
+    title: 達運光電攜手美商 Markforged 搶進國防商機
+    url: https://money.udn.com/money/amp/story/5612/9840438
+  tw.8045#e31:
+    locator: GF4-115071，決標結果，政府採購公告轉載
+    published_date: '2026-08-25'
+    publisher: 台灣採購公報網
+    quote_check: found
+    title: 115年度寬頻視訊傳輸系統決標公告
+    url: https://www.taiwanbuying.com.tw/ShowCCDetailOri.ASP?RecNo=5332739
+  tw.8045#e32:
+    locator: GF4-115071，招標公告附加說明第5項
+    published_date: null
+    publisher: 台灣政府採購與標案情報站
+    quote_check: found
+    title: 115年度寬頻視訊傳輸系統
+    url: https://ezbid.tw/detail/A.7.31.1/GF4-115071
+  tw.8045#e33:
+    locator: 附表七，第68頁，達運光電投資艾斯特物聯科技列，原始投資與持股
+    published_date: '2026-08-12'
+    publisher: 達運光電股份有限公司
+    quote_check: found
+    title: 達運光電115年第二季合併財務報告
+    url: https://www.twoway.com.tw/_files/ugd/916edb_ada9ed361a714c78866e031da38582fd.pdf#page=68
+  tw.8045#e34:
+    locator: 第19頁，列入合併財務報表之子公司
+    published_date: '2026-03-11'
+    publisher: 達運光電股份有限公司
+    quote_check: found
+    title: 達運光電114年度合併財務報告
+    url: https://www.twoway.com.tw/_files/ugd/916edb_7bd0642555e543d7a5a001f4f68ecac3.pdf#page=19
+  tw.8045#e35:
+    locator: 第71頁，附表六，ACI HOLDINGS投資美國ACI
+    published_date: '2026-03-11'
+    publisher: 達運光電股份有限公司
+    quote_check: found
+    title: 達運光電114年度合併財務報告
+    url: https://www.twoway.com.tw/_files/ugd/916edb_7bd0642555e543d7a5a001f4f68ecac3.pdf#page=71
+  tw.8045#e36:
+    locator: 第19頁，列入合併財務報表之子公司，薩摩亞公司列
+    published_date: '2026-03-11'
+    publisher: 達運光電股份有限公司
+    quote_check: found
+    title: 達運光電114年度合併財務報告
+    url: https://www.twoway.com.tw/_files/ugd/916edb_7bd0642555e543d7a5a001f4f68ecac3.pdf#page=19
+  tw.8045#e37:
+    locator: 服務據點，越南子公司，持股見114年度合併財報第19頁
+    published_date: null
+    publisher: 達運光電股份有限公司
+    quote_check: found
+    title: 人才招募
+    url: https://www.twoway.com.tw/recruit
+  tw.8045#e38:
+    locator: 第19頁，列入合併財務報表之子公司，註2
+    published_date: '2026-03-11'
+    publisher: 達運光電股份有限公司
+    quote_check: found
+    title: 達運光電114年度合併財務報告
+    url: https://www.twoway.com.tw/_files/ugd/916edb_7bd0642555e543d7a5a001f4f68ecac3.pdf#page=19
+  tw.8045#e39:
+    locator: 第19頁，列入合併財務報表之子公司，註1
+    published_date: '2026-03-11'
+    publisher: 達運光電股份有限公司
+    quote_check: found
+    title: 達運光電114年度合併財務報告
+    url: https://www.twoway.com.tw/_files/ugd/916edb_7bd0642555e543d7a5a001f4f68ecac3.pdf#page=19
+  tw.8045#e40:
+    locator: 第19至20頁，列入合併財務報表之子公司，註3
+    published_date: '2026-03-11'
+    publisher: 達運光電股份有限公司
+    quote_check: found
+    title: 達運光電114年度合併財務報告
+    url: https://www.twoway.com.tw/_files/ugd/916edb_7bd0642555e543d7a5a001f4f68ecac3.pdf#page=20
+  tw.8045#e41:
+    locator: 首頁頁尾，母公司關係
+    published_date: null
+    publisher: ACI Solution Philippines Inc.
+    quote_check: unreachable
+    title: ACI Solution Philippines
+    url: https://www.acisolution.ph/
+  tw.8045#e42:
+    locator: 第20頁，合併子公司附註4，2025年10月設立與出資比例
+    published_date: '2026-03-11'
+    publisher: 達運光電股份有限公司
+    quote_check: found
+    title: 達運光電114年度合併財務報告
+    url: https://www.twoway.com.tw/_files/ugd/916edb_7bd0642555e543d7a5a001f4f68ecac3.pdf#page=20
+  tw.8045#e43:
+    locator: 第19頁，列入合併財務報表之子公司
+    published_date: '2026-03-11'
+    publisher: 達運光電股份有限公司
+    quote_check: found
+    title: 達運光電114年度合併財務報告
+    url: https://www.twoway.com.tw/_files/ugd/916edb_7bd0642555e543d7a5a001f4f68ecac3.pdf#page=19
+  tw.8045#e44:
+    locator: 公開資訊觀測站重大訊息轉載，第3、5、6項
+    published_date: '2026-11-04'
+    publisher: 達運光電股份有限公司
+    quote_check: not_found
+    title: 本公司董事會決議透過增資子公司ACI HOLDINGS,LLC間接增資孫公司ACI COMMUNICATIONS,INC.
+    url: https://stock.pchome.com.tw/m/news/cat2/20261104/9700008045202611042.html
+  tw.8045#e46:
+    locator: 附表七，第68頁，艾斯特物聯科技投資寶星科技列
+    published_date: '2026-08-12'
+    publisher: 達運光電股份有限公司
+    quote_check: found
+    title: 達運光電115年第二季合併財務報告
+    url: https://www.twoway.com.tw/_files/ugd/916edb_ada9ed361a714c78866e031da38582fd.pdf#page=68
+  tw.8045#e47:
+    locator: 第53頁，關係人交易，寶星科技股權取得
+    published_date: '2026-03-11'
+    publisher: 達運光電股份有限公司
+    quote_check: found
+    title: 達運光電114年度合併財務報告
+    url: https://www.twoway.com.tw/_files/ugd/916edb_7bd0642555e543d7a5a001f4f68ecac3.pdf#page=53
+  tw.8045#e48:
+    locator: 公開資訊觀測站重大訊息轉載，第3至6項
+    published_date: '2025-11-05'
+    publisher: 達運光電股份有限公司
+    quote_check: found
+    title: 達運光電董事會決議參與艾斯特物聯科技現金增資
+    url: https://www.moneydj.com/KMDJ/news/newsviewer.aspx?a=7a1dfa7d-6918-4d17-abac-f9e8a3b92c58
+  tw.8045#e49:
+    locator: 第71頁，附表六，美國ACI投資ACI Solution Philippines列，原始投資金額以歷史匯率換算
+    published_date: '2026-03-11'
+    publisher: 達運光電股份有限公司
+    quote_check: found
+    title: 達運光電114年度合併財務報告
+    url: https://www.twoway.com.tw/_files/ugd/916edb_7bd0642555e543d7a5a001f4f68ecac3.pdf#page=71
+  tw.8045#e50:
+    locator: 第62頁，第3等級非衍生權益工具變動表及環球防衛估值表，114年與113年欄
+    published_date: '2026-03-11'
+    publisher: 達運光電股份有限公司
+    quote_check: found
+    title: 達運光電114年度合併財務報告
+    url: https://www.twoway.com.tw/_files/ugd/916edb_7bd0642555e543d7a5a001f4f68ecac3.pdf#page=62
+  tw.8045#e51:
+    locator: 第68頁，附表三，達運光電持有環球防衛科技證券列
+    published_date: '2026-03-11'
+    publisher: 達運光電股份有限公司
+    quote_check: found
+    title: 達運光電114年度合併財務報告
+    url: https://www.twoway.com.tw/_files/ugd/916edb_7bd0642555e543d7a5a001f4f68ecac3.pdf#page=68

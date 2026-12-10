@@ -29,17 +29,17 @@ chain_stage:
   stage_name: IP 與 IC 設計
   tier: upstream
 primary_chain_position: upstream
-summary_short: 設計、銷售智慧影像SoC，並提供ISP矽智財與視覺模組。
-summary_long: 芯鼎科技以智慧影像處理系統晶片的設計與銷售為主要業務，2025年度此類產品占營收92%，其他業務占8%。主要產品包括車用錄影的CR系列SoC、支援邊緣影像分析的消費性4K系列SoC，以及整合HDR影像處理與神經網路引擎的Vi系列安防晶片。公司亦提供可授權的ThetaEye.AI ISP矽智財。其V9 VOA H4C4D立體視覺模組適用於無人機與機器人的導航及避障，對應相關感測零組件題材。
+summary_short: 銷售消費、車用與安防影像處理晶片，並提供客製化 ASIC 設計服務
+summary_long: 芯鼎是無晶圓廠 IC 設計公司，2025 年智慧影像處理系統晶片占營收 92%。產品涵蓋數位相機、行車紀錄器、電子後視鏡、駕駛與車艙監控及居家安防攝影機。公司也提供以 ThetaEye AI 為基礎的客製化 ASIC 設計服務，首款視覺 ASIC 已完成量產並交付日本客戶。其 4K 安防晶片 Vi57 已導入北美品牌的電池式智慧門鈴，V9 視覺平台則延伸至無人機與機器人的環境感知模組。
 segments:
 - evidence_ids:
-  - e1
-  id: image_soc
+  - e02
+  id: imaging_soc
   name: 智慧影像處理系統晶片
   period: '2025'
   revenue_share_pct: 92
 - evidence_ids:
-  - e2
+  - e04
   id: other
   name: 其他
   period: '2025'
@@ -50,22 +50,24 @@ themes:
   stage: components
   theme: theme.robotics
   tier: upstream
-- also: []
+- also:
+  - stage: modules
+    tier: midstream
   stage: components
   theme: theme.drone
   tier: upstream
 relations:
-  subsidiaries:
+  competitors:
   - as_of: '2025-12-31'
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 直接持股100%的海外子公司
+    detail: 中階視覺影像處理 SoC
     details:
-    - 直接持股100%的海外子公司
-    edge: e82ab105aea69
+    - 中階視覺影像處理 SoC
+    edge: ec0b2cc1bc46f
     evidence_level: primary
-    id: org.icatch-global-inc
-    name: iCatch Global Inc.
+    id: tw.3034
+    name: 聯詠
     ranking_basis: unranked
     share_basis: null
     share_pct: null
@@ -73,28 +75,247 @@ relations:
   - as_of: '2025-12-31'
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 經iCatch Global Inc.間接持股100%的海外子公司
+    detail: 高階影像 SoC 與車用攝影機晶片
     details:
-    - 經iCatch Global Inc.間接持股100%的海外子公司
-    edge: e974fef4cb569
+    - 高階影像 SoC 與車用攝影機晶片
+    edge: e2b3b69b0dd37
     evidence_level: primary
-    id: org.icatch-holdings-inc
+    id: us.AMBA
+    name: Ambarella, Inc.
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  customers:
+  - as_of: 2022-10
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 車隊管理用智慧聯網行車紀錄器 IC
+    details:
+    - 車隊管理用智慧聯網行車紀錄器 IC
+    edge: e7243240b6648
+    evidence_level: other
+    id: org.motive-technologies
+    name: MOTIVE
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  partners:
+  - as_of: '2026-05-19'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: Di1／V9 邊緣 AI 視覺 SoC 共同開發
+    details:
+    - Di1／V9 邊緣 AI 視覺 SoC 共同開發
+    edge: e29f626f72a7e
+    evidence_level: primary
+    id: jp.3652
+    name: Digital Media Professionals Inc.
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-05-08'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 無人機全視覺避障系統整合
+    details:
+    - 無人機全視覺避障系統整合
+    edge: ee537465a2eb0
+    evidence_level: primary
+    id: org.avilon-intelligence
+    name: 奧榮科技股份有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2025-09-23'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 無人機 AI 影像晶片共同研發
+    details:
+    - 無人機 AI 影像晶片共同研發
+    edge: e442e4d9e5893
+    evidence_level: primary
+    id: org.coretronic-intelligent-robotics
+    name: 中光電智能機器人股份有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-02-09'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 影像品質效能評測實驗室
+    details:
+    - 影像品質效能評測實驗室
+    edge: e4302eaf5cb34
+    evidence_level: primary
+    id: org.dxomark
+    name: DXOMARK
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2025-12-24'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 無人機雙光譜 AI 影像方案
+    details:
+    - 無人機雙光譜 AI 影像方案
+    edge: eb1221591c6ec
+    evidence_level: primary
+    id: org.liqxtal
+    name: 源奇科技股份有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2026-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 中國地區授權經銷
+    details:
+    - 中國地區授權經銷
+    edge: e3bcc2e21e7d2
+    evidence_level: primary
+    id: org.silicon-application
+    name: 品佳股份有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-01-22'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 4K 原廠行車影像方案
+    details:
+    - 4K 原廠行車影像方案
+    edge: ef0bc2ad44545
+    evidence_level: primary
+    id: tw.2255
+    name: 凱銳光電股份有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2024-06-21'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: V2C 多路 AI 車聯網影像分析記錄器
+    details:
+    - V2C 多路 AI 車聯網影像分析記錄器
+    edge: eeefc85461b39
+    evidence_level: primary
+    id: tw.2374
+    name: 佳能
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  subsidiaries:
+  - as_of: '2026-09-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 薩摩亞直屬投資子公司
+    details:
+    - 薩摩亞直屬投資子公司
+    edge: eeb2c3d4eaf34
+    evidence_level: primary
+    id: org.icatch-global
+    name: iCatch Global Inc.
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-09-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 塞席爾間接投資子公司
+    details:
+    - 塞席爾間接投資子公司
+    edge: e598344ad29d0
+    evidence_level: primary
+    id: org.icatch-holdings
     name: iCatch Holdings Inc.
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  suppliers:
+  - as_of: '2026-09-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 技術授權
+    details:
+    - 技術授權
+    edge: e3620e49c49e5
+    evidence_level: primary
+    id: org.invsight
+    name: 乾瞻科技股份有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2022-10-06'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 晶圓代工
+    details:
+    - 晶圓代工
+    edge: ebb2cf2191a0f
+    evidence_level: media
+    id: tw.2330
+    name: 台積電
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-03-31'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 智慧財產權授權
+    details:
+    - 智慧財產權授權
+    edge: e617ec93f49f4
+    evidence_level: primary
+    id: tw.2401
+    name: 凌陽
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2026-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 矽智財與晶片設計驗證工具
+    details:
+    - 矽智財與晶片設計驗證工具
+    edge: e2ef6a1b2b495
+    evidence_level: primary
+    id: us.SNPS
+    name: Synopsys
     ranking_basis: unranked
     share_basis: null
     share_pct: null
     weight: 1
   transactions:
   - amount: 新台幣400,000,000元
-    as_of: '2026-04-28'
+    as_of: '2026-10-16'
     confidence: ai_cross_checked
     counterparty_shares: []
     detail: 認購私募普通股作策略投資
     details:
     - 認購私募普通股作策略投資
+    - 祥碩認購芯鼎首筆私募普通股
+    - 祥碩再次認購芯鼎私募普通股
     edge: e63f7b786c133
     event_date: '2026-04-28'
     events:
+    - amount: 新台幣240,000,000元
+      detail: 祥碩再次認購芯鼎私募普通股
+      event_date: '2026-10-16'
     - amount: 新台幣400,000,000元
       detail: 認購私募普通股作策略投資
       event_date: '2026-04-28'
@@ -105,96 +326,337 @@ relations:
     role: seller
     share_basis: null
     share_pct: null
+    weight: 2
+  - amount: 新台幣23,371,300元
+    as_of: '2025-12-23'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 新竹科學園區四樓辦公室續租
+    details:
+    - 新竹科學園區四樓辦公室續租
+    - 新竹科學園區一樓庫房續租
+    - 四樓辦公室續租與使用權資產重估
+    edge: e03ce9b1fdf85
+    event_date: '2024-12-17'
+    events:
+    - amount: 新台幣16,297,119元
+      detail: 四樓辦公室續租與使用權資產重估
+      event_date: '2025-12-23'
+    - amount: 新台幣1,340,750元
+      detail: 新竹科學園區一樓庫房續租
+      event_date: '2025-12-23'
+    - amount: 新台幣23,371,300元
+      detail: 新竹科學園區四樓辦公室續租
+      event_date: '2024-12-17'
+    - amount: null
+      detail: 新竹科學園區一樓庫房續租
+      event_date: '2024-12-17'
+    evidence_level: primary
+    id: tw.2401
+    name: 凌陽
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
     weight: 1
+unresolved_mentions:
+- 2025 年報以 A、B、C 代稱的晶圓及記憶體主要供應商
+- 2025 年報以甲、乙、丙、丁、己等代稱的銷貨客戶
+- 採用 Vi57 量產 4K 電池式智慧門鈴的北美居家安防品牌
+- 導入首款量產 Vision-ASIC 的日本智慧零售分析系統客戶
+- 導入芯鼎與凱銳光電 4K 原廠行車影像方案的歐洲車廠
 website: http://www.icatchtek.com/
 tax_id: '28112890'
 incorporated: '2009-12-23'
 listed: '2022-11-04'
-as_of: '2026-10-20'
+as_of: '2026-12-03'
 confidence: ai_cross_checked
 has_research: true
 evidence:
-  tw.6695#e1:
-    locator: 第93頁（PDF第97頁），現有產品種類及營業比重；最後兩欄為114年度銷售金額及營業比重。
-    published_date: '2026-03-31'
+  tw.6695#e02:
+    locator: 印刷第 93 頁，現有產品種類及營業比重
+    published_date: '2026-05-07'
     publisher: 芯鼎科技股份有限公司
     quote_check: found
     title: 芯鼎科技股份有限公司一一四年年報
-    url: https://www.icatchtek.com/Upload/202605111305192237581.pdf
+    url: https://cdn.financialreports.eu/financialreports/media/filings/52612/2026/RNS/52612_rns_2026-06-11_7f7e0ebb-8aa1-4bc4-a043-9a36972b25be.pdf#page=97
+  tw.6695#e03:
+    locator: 印刷第 95 頁，產業上、中、下游之關聯性
+    published_date: '2026-05-07'
+    publisher: 芯鼎科技股份有限公司
+    quote_check: found
+    title: 芯鼎科技股份有限公司一一四年年報
+    url: https://cdn.financialreports.eu/financialreports/media/filings/52612/2026/RNS/52612_rns_2026-06-11_7f7e0ebb-8aa1-4bc4-a043-9a36972b25be.pdf#page=99
+  tw.6695#e04:
+    locator: 印刷第 93 頁，現有產品種類及營業比重
+    published_date: '2026-05-07'
+    publisher: 芯鼎科技股份有限公司
+    quote_check: found
+    title: 芯鼎科技股份有限公司一一四年年報
+    url: https://cdn.financialreports.eu/financialreports/media/filings/52612/2026/RNS/52612_rns_2026-06-11_7f7e0ebb-8aa1-4bc4-a043-9a36972b25be.pdf#page=97
+  tw.6695#e05:
+    locator: 印刷第 93 頁，公司目前之商品
+    published_date: '2026-05-07'
+    publisher: 芯鼎科技股份有限公司
+    quote_check: unreachable
+    title: 芯鼎科技股份有限公司一一四年年報
+    url: https://financialfilings.com/filings/icatchtek-6695/annual-report/2026/48038303/
+  tw.6695#e06:
+    locator: 新聞稿首段
+    published_date: '2025-05-05'
+    publisher: 芯鼎科技股份有限公司
+    quote_check: found
+    title: 芯鼎科技首顆基於「ThetaEye AI™ Solution SoC」V-ASIC量產，交付日本智慧零售市場
+    url: https://www.icatchtek.com/NewsContent/04513e71a2fb43bdbd355c0fa6d0b362
+  tw.6695#e07:
+    locator: 新聞稿首段
+    published_date: '2024-11-28'
+    publisher: 芯鼎科技股份有限公司
+    quote_check: found
+    title: 北美安防品牌採用芯鼎科技AI智慧監控晶片量產智慧門鈴
+    url: https://www.icatchtek.com/NewsContent/0fcd5f52f33b4665bc354816946748b7
+  tw.6695#e08:
+    locator: 4K 原廠行車影像方案說明
+    published_date: '2026-01-22'
+    publisher: 芯鼎科技股份有限公司
+    quote_check: found
+    title: 芯鼎科技攜手凱銳光電發表4K車用AI影像解決方案 導入歐洲車廠供應鏈
+    url: https://www.icatchtek.com/NewsContent/6440ec88edc7460a8bc40b32b87d9c24
+  tw.6695#e09:
+    locator: 產品說明首段
+    published_date: null
+    publisher: 芯鼎科技股份有限公司
+    quote_check: found
+    title: V9 VOA H4C4D Module
+    url: https://www.icatchtek.com/ProductContent/640fef983c7644c7896920a478f2c10a
   tw.6695#e10:
-    locator: 第120頁（PDF第124頁），關係企業組織圖；由芯鼎向下連接Global，再連接Holding，兩層連線均標100%。
-    published_date: '2026-03-31'
+    locator: 產品說明首段
+    published_date: null
     publisher: 芯鼎科技股份有限公司
-    quote_check: not_found
-    title: 芯鼎科技股份有限公司一一四年年報
-    url: https://www.icatchtek.com/Upload/202605111305192237581.pdf
+    quote_check: found
+    title: PAISB-E1
+    url: https://www.icatchtek.com/ProductContent/665bdbf0d89441018993fcee6bcb495f
   tw.6695#e11:
-    locator: 第120頁（PDF第124頁），關係企業基本資料表，公司名稱欄。
-    published_date: '2026-03-31'
-    publisher: 芯鼎科技股份有限公司
+    locator: 第二案，無人機視覺避障與高畫質空拍之 AI 影像晶片及系統模組開發計畫
+    published_date: '2025-09-23'
+    publisher: 經濟部
     quote_check: found
-    title: 芯鼎科技股份有限公司一一四年年報
-    url: https://www.icatchtek.com/Upload/202605111305192237581.pdf
+    title: 經濟部公布無人機關鍵晶片及模組自主開發研發補助計畫
+    url: https://www.moea.gov.tw/MNS/Populace/news/News.aspx?kind=1&menu_id=40&news_id=120531
   tw.6695#e12:
-    locator: 第120頁（PDF第124頁），關係企業基本資料表下方註記。
-    published_date: '2026-03-31'
+    locator: 新聞稿首段
+    published_date: '2026-05-08'
+    publisher: 芯鼎科技股份有限公司
+    quote_check: found
+    title: 芯鼎科技 (iCatch Technology) 360度全視覺避障系統導入奧榮科技（Avilon Intelligence）無人機平台
+    url: https://www.icatchtek.com/NewsContent/4748ff5f671c43c9a60c5ad317ddfaa5
+  tw.6695#e13:
+    locator: 印刷第 97 頁，高階智慧影像處理監視錄影應用
+    published_date: '2026-05-07'
     publisher: 芯鼎科技股份有限公司
     quote_check: found
     title: 芯鼎科技股份有限公司一一四年年報
-    url: https://www.icatchtek.com/Upload/202605111305192237581.pdf
-  tw.6695#e2:
-    locator: 第93頁（PDF第97頁），現有產品種類及營業比重；最後兩欄為114年度銷售金額及營業比重。
-    published_date: '2026-03-31'
+    url: https://cdn.financialreports.eu/financialreports/media/filings/52612/2026/RNS/52612_rns_2026-06-11_7f7e0ebb-8aa1-4bc4-a043-9a36972b25be.pdf#page=101
+  tw.6695#e14:
+    locator: Item 1, Business, Competition
+    published_date: '2025-03-28'
+    publisher: Ambarella, Inc.
+    quote_check: unreachable
+    title: Ambarella, Inc. Form 10-K for the Fiscal Year Ended January 31, 2025
+    url: https://www.sec.gov/Archives/edgar/data/1280263/000095017025046499/amba-20250131.htm
+  tw.6695#e15:
+    locator: 印刷第 97 頁，中階視覺影像處理系統晶片應用
+    published_date: '2026-05-07'
     publisher: 芯鼎科技股份有限公司
     quote_check: found
     title: 芯鼎科技股份有限公司一一四年年報
-    url: https://www.icatchtek.com/Upload/202605111305192237581.pdf
-  tw.6695#e3:
-    locator: 關於芯鼎科技
+    url: https://cdn.financialreports.eu/financialreports/media/filings/52612/2026/RNS/52612_rns_2026-06-11_7f7e0ebb-8aa1-4bc4-a043-9a36972b25be.pdf#page=101
+  tw.6695#e16:
+    locator: 製程及晶圓代工段落
+    published_date: '2022-10-06'
+    publisher: MoneyDJ 理財網
+    quote_check: found
+    title: 芯鼎11月上旬掛牌；明年拚營收增逾兩成
+    url: https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=2bf96055-0f78-4549-b1ec-6da88f2a5f31
+  tw.6695#e17:
+    locator: 第 42 頁，附註二九（六）取得其他資產，單位為新台幣仟元
+    published_date: '2026-11-11'
+    publisher: 芯鼎科技股份有限公司
+    quote_check: unreachable
+    title: 芯鼎科技股份有限公司及子公司 2026 年第三季合併財務報告
+    url: https://financialfilings.com/filings/icatchtek-6695/interim-quarterly-report/2026/76113517/
+  tw.6695#e18:
+    locator: 印刷第 110 頁，重要契約
+    published_date: '2026-05-07'
+    publisher: 芯鼎科技股份有限公司
+    quote_check: found
+    title: 芯鼎科技股份有限公司一一四年年報
+    url: https://cdn.financialreports.eu/financialreports/media/filings/52612/2026/RNS/52612_rns_2026-06-11_7f7e0ebb-8aa1-4bc4-a043-9a36972b25be.pdf#page=114
+  tw.6695#e19:
+    locator: 新聞稿標題
+    published_date: '2015-12-17'
+    publisher: Synopsys, Inc.
+    quote_check: found
+    title: iCatch Technology Selects Synopsys' DesignWare IP Portfolio for Digital Video and Image SoCs
+    url: https://news.synopsys.com/2015-12-17-iCatch-Technology-Selects-Synopsys-DesignWare-IP-Portfolio-for-Digital-Video-and-Image-SoCs
+  tw.6695#e20:
+    locator: iCatch 系統級驗證案例
+    published_date: null
+    publisher: Synopsys, Inc.
+    quote_check: found
+    title: Automotive AI Vision Chip Design
+    url: https://www.synopsys.com/blogs/chip-design/automotive-ai-vision-chip-design.html
+  tw.6695#e21:
+    locator: 第 4 頁，車隊管理（商用車）
+    published_date: null
+    publisher: 芯鼎科技投資人專區
+    quote_check: not_found
+    title: 芯鼎科技 2022 年投資人資料
+    url: https://www.icatchtek.com/download/Investor_Conference.pdf#page=4
+  tw.6695#e22:
+    locator: 第 21 頁，Q1 與 Q2
+    published_date: '2026-05-19'
+    publisher: Digital Media Professionals Inc.
+    quote_check: not_found
+    title: Digital Media Professionals Investor Q&A
+    url: https://www.dmprof.com/wp-content/uploads/2026/05/20260519-r37fnh-en.pdf#page=21
+  tw.6695#e23:
+    locator: 第 21 頁，Q2
+    published_date: '2026-05-19'
+    publisher: Digital Media Professionals Inc.
+    quote_check: found
+    title: Digital Media Professionals Investor Q&A
+    url: https://www.dmprof.com/wp-content/uploads/2026/05/20260519-r37fnh-en.pdf#page=21
+  tw.6695#e24:
+    locator: 第 2 頁，合作與導入說明
+    published_date: '2026-01-21'
+    publisher: 凱銳光電股份有限公司
+    quote_check: unreachable
+    title: 凱銳光電與芯鼎科技發表 4K 車用 AI 影像解決方案
+    url: https://www.jet-opto.com.tw/tc/images/news/pdf/press-release-20260121.pdf#page=2
+  tw.6695#e25:
+    locator: 新聞稿首段
+    published_date: '2024-06-21'
+    publisher: 芯鼎科技股份有限公司
+    quote_check: found
+    title: 芯鼎科技與佳能企業攜手推出多路AI車聯網影像分析記錄器，正式進軍日本車隊管理系統
+    url: https://www.icatchtek.com/NewsContent/0a25af9b75be46a581b1c2b576b3adad
+  tw.6695#e26:
+    locator: 聯合新聞稿首段
     published_date: '2025-12-24'
     publisher: 芯鼎科技股份有限公司
     quote_check: found
     title: 奇景光電子公司源奇科技攜手芯鼎科技CES 2026發表全新無人機AI影像解決方案
     url: https://www.icatchtek.com/NewsContent/c2075c67147346ca8522c2a6fd1456b4
-  tw.6695#e4:
-    locator: CR系列產品介紹
-    published_date: null
+  tw.6695#e27:
+    locator: 新聞稿首段
+    published_date: '2026-02-09'
     publisher: 芯鼎科技股份有限公司
     quote_check: found
-    title: 芯鼎科技－CR系列
-    url: https://www.icatchtek.com/ProductOverview?subID=9eb2305be36042b58b281e234449364e
-  tw.6695#e5:
-    locator: 消費性影像／4K系列產品介紹
+    title: 芯鼎科技攜手 DXOMARK 於台灣成立首座新世代影像品質評測實驗室
+    url: https://www.icatchtek.com/NewsContent/734c519e0e1648dba4af6b7462893fc5
+  tw.6695#e28:
+    locator: 關於 Icatch，製造廠商、授權經銷商及代理地區
     published_date: null
-    publisher: 芯鼎科技股份有限公司
+    publisher: 詮鼎集團
     quote_check: found
-    title: 芯鼎科技－4K系列
-    url: https://www.icatchtek.com/ProductOverview?subID=c3a9fe191ac048ab90da381aa7e10b05
-  tw.6695#e6:
-    locator: 安防監控影像／Vi系列產品介紹
+    title: 芯鼎科技｜代理產線｜詮鼎集團
+    url: https://www.wpgholdings.com/aitg/pline_detail/zhtw/Icatch
+  tw.6695#e31:
+    locator: 重大訊息說明第 3 項
+    published_date: '2024-12-18'
+    publisher: 芯鼎科技股份有限公司，MoneyDJ 轉載
+    quote_check: found
+    title: 芯鼎向凌陽取得新竹科學工業園區創新一路19之1號四樓使用權資產，估約2337萬元
+    url: https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=c30bb0c4-d12e-4646-9abd-63f934966f72
+  tw.6695#e32:
+    locator: 重大訊息說明第 4 項
+    published_date: '2024-12-18'
+    publisher: 芯鼎科技股份有限公司，MoneyDJ 轉載
+    quote_check: found
+    title: 芯鼎向凌陽取得新竹科學工業園區創新一路19之1號四樓使用權資產，估約2337萬元
+    url: https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=c30bb0c4-d12e-4646-9abd-63f934966f72
+  tw.6695#e33:
+    locator: 重大訊息說明第 3 項，一樓庫房
+    published_date: '2024-12-17'
+    publisher: 芯鼎科技股份有限公司，鉅亨網轉載
+    quote_check: found
+    title: 芯鼎公告本公司向關係人取得使用權資產
+    url: https://news.cnyes.com/news/id/5811780
+  tw.6695#e34:
+    locator: 重大訊息說明第 4 項，一樓庫房
+    published_date: '2024-12-17'
+    publisher: 芯鼎科技股份有限公司，銀行證券資料庫轉載
+    quote_check: unreachable
+    title: 芯鼎公告本公司向關係人取得使用權資產
+    url: https://www.1458.com.tw/newsD421671.html
+  tw.6695#e35:
+    locator: 重大訊息說明第 5 項，四樓辦公室
+    published_date: '2025-12-23'
+    publisher: 芯鼎科技股份有限公司，MoneyDJ 轉載
+    quote_check: found
+    title: 芯鼎公告本公司向關係人取得使用權資產
+    url: https://www.moneydj.com/KMDJ/news/newsviewer.aspx?a=83a3487e-ceee-434d-b8ef-130a7e1f3b57
+  tw.6695#e36:
+    locator: 重大訊息說明第 6 項，四樓辦公室
+    published_date: '2025-12-23'
+    publisher: 芯鼎科技股份有限公司，銀行證券資料庫轉載
+    quote_check: unreachable
+    title: 芯鼎公告本公司向關係人取得使用權資產
+    url: https://www.1458.com.tw/newsD503553.html
+  tw.6695#e37:
+    locator: 重大訊息說明第 5 項，一樓庫房
+    published_date: '2025-12-23'
+    publisher: 芯鼎科技股份有限公司，非凡新聞轉載
+    quote_check: found
+    title: 芯鼎公告本公司向關係人取得使用權資產
+    url: https://news.ustv.com.tw/companynews/180824
+  tw.6695#e38:
+    locator: 重大訊息說明第 6 項，一樓庫房
+    published_date: '2025-12-23'
+    publisher: 芯鼎科技股份有限公司，非凡新聞轉載
+    quote_check: found
+    title: 芯鼎公告本公司向關係人取得使用權資產
+    url: https://news.ustv.com.tw/companynews/180824
+  tw.6695#e39:
+    locator: 重大訊息說明第 3 項，應募人
+    published_date: '2026-04-28'
+    publisher: 芯鼎科技股份有限公司，MoneyDJ 轉載
+    quote_check: found
+    title: 芯鼎董事會決議辦理114年度私募1千萬股案，每股40元、應募人祥碩
+    url: https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=cd9da260-498d-4229-911c-9e60b185203a&c=MB00
+  tw.6695#e40:
+    locator: 第 47 頁，附註十一重大之期後事項，金額單位為新台幣仟元
     published_date: null
+    publisher: 祥碩科技股份有限公司
+    quote_check: unreachable
+    title: 祥碩科技股份有限公司及子公司 2026 年第一季合併財務報告
+    url: https://financialfilings.com/filings/asmedia-5269/interim-quarterly-report/2026/46374928/
+  tw.6695#e41:
+    locator: 第 53 頁，附註十一重大之期後事項，金額單位為新台幣仟元
+    published_date: '2026-11-11'
+    publisher: 祥碩科技股份有限公司
+    quote_check: unreachable
+    title: 祥碩科技股份有限公司及子公司 2026 年第三季合併財務報告
+    url: https://financialfilings.com/filings/asmedia-5269/interim-quarterly-report/2026/76131877/
+  tw.6695#e42:
+    locator: 第 16 頁，附註十二子公司
+    published_date: '2026-11-11'
     publisher: 芯鼎科技股份有限公司
-    quote_check: found
-    title: 芯鼎科技－Vi系列
-    url: https://www.icatchtek.com/ProductOverview?subID=e3da282b144c4370a2bed2edfbd36b73
-  tw.6695#e7:
-    locator: ThetaEye.AI ISP
-    published_date: null
+    quote_check: unreachable
+    title: 芯鼎科技股份有限公司及子公司 2026 年第三季合併財務報告
+    url: https://financialfilings.com/filings/icatchtek-6695/interim-quarterly-report/2026/76113517/
+  tw.6695#e43:
+    locator: 第 17 頁，附註十二子公司
+    published_date: '2026-11-11'
     publisher: 芯鼎科技股份有限公司
-    quote_check: found
-    title: 芯鼎科技－視覺矽平台
-    url: https://www.icatchtek.com/CustomSoC
-  tw.6695#e8:
-    locator: V9 VOA H4C4D Module規格
-    published_date: null
+    quote_check: unreachable
+    title: 芯鼎科技股份有限公司及子公司 2026 年第三季合併財務報告
+    url: https://financialfilings.com/filings/icatchtek-6695/interim-quarterly-report/2026/76113517/
+  tw.6695#e44:
+    locator: 第 48 頁，附表二被投資公司資訊
+    published_date: '2026-11-11'
     publisher: 芯鼎科技股份有限公司
-    quote_check: found
-    title: 芯鼎科技－3D相機
-    url: https://www.icatchtek.com/ProductOverview?subID=6cbb71332694475c9810d77c053ce328
-  tw.6695#e9:
-    locator: V9 VOA H4C4D Module用途
-    published_date: null
-    publisher: 芯鼎科技股份有限公司
-    quote_check: found
-    title: 芯鼎科技－3D相機
-    url: https://www.icatchtek.com/ProductOverview?subID=6cbb71332694475c9810d77c053ce328
+    quote_check: unreachable
+    title: 芯鼎科技股份有限公司及子公司 2026 年第三季合併財務報告
+    url: https://financialfilings.com/filings/icatchtek-6695/interim-quarterly-report/2026/76113517/

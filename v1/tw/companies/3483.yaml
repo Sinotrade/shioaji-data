@@ -26,17 +26,47 @@ chain_stage:
   stage_name: 板卡、電源、散熱、機構件
   tier: midstream
 primary_chain_position: midstream
-summary_short: 主要製造銷售散熱模組與風扇，並提供水冷板、CDU及浸沒式液冷產品。
-summary_long: 力致科技以散熱模組及風扇為主要業務，2025年度兩者合計占營收100%。主要產品用於筆記型電腦、桌上型電腦及高階伺服器，另有熱導管與均溫板系列。液冷產品包括處理CPU與GPU熱量的水冷板、冷卻液分配裝置，以及將電子設備浸入不導電液體的浸沒式系統。官網將AI與雲端運算列為伺服器應用，並展示資料中心液冷產品。年報列有毛里求斯、越南與美國直接子公司，以及蘇州、重慶、四川與安徽的間接子公司，均為全資持有。
+summary_short: 設計製造散熱模組與風扇，主要應用於個人電腦，另提供伺服器與資料中心液冷產品。
+summary_long: 力致科技設計與製造散熱模組及風扇，這類產品占2025年營收100%。個人電腦是主要應用，2025年上半年占營收78%。公司產品包含軸流扇、離心扇、熱導管及均溫板，也提供智慧手機用的超薄均溫板。伺服器與資料中心產品涵蓋水冷板、冷卻液分配裝置及浸沒式冷卻系統，日本KDDI已採用其浸沒式方案。公司與英特爾合作開發資料中心浸沒式冷卻系統，並設立美國子公司服務當地客戶。
 segments:
 - evidence_ids:
-  - e2
-  id: seg_thermal
-  name: 散熱模組及風扇
+  - e_revenue
+  id: thermal
+  name: 散熱模組及風扇（產品別合計）
   period: '2025'
   revenue_share_pct: 100
-main_theme: theme.ai_server
+- evidence_ids:
+  - e_pc
+  id: pc
+  name: 個人電腦散熱（應用別）
+  period: 2025H1
+  revenue_share_pct: 78
+- evidence_ids:
+  - e_server
+  - e_cdu
+  - e_ai
+  id: server
+  name: 伺服器與資料中心散熱（應用別）
+  period: null
+  revenue_share_pct: null
+- evidence_ids:
+  - e_mobile
+  id: mobile
+  name: 智慧手機散熱（應用別）
+  period: null
+  revenue_share_pct: null
+- evidence_ids:
+  - e_auto
+  id: automotive
+  name: 車用散熱（應用別）
+  period: null
+  revenue_share_pct: null
+main_theme: theme.ev
 themes:
+- also: []
+  stage: parts
+  theme: theme.ev
+  tier: midstream
 - also: []
   stage: components
   theme: theme.ai_server
@@ -48,70 +78,913 @@ themes:
 - also:
   - stage: modules
     tier: midstream
+  - stage: system
+    tier: downstream
   stage: parts
   theme: theme.liquid_cooling
   tier: upstream
+- also: []
+  stage: components
+  theme: theme.nvidia
+  tier: midstream
+relations:
+  competitors:
+  - as_of: '2024-12-31'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 散熱風扇
+    details:
+    - 散熱風扇
+    edge: e27a819c3f62c
+    evidence_level: primary
+    id: tw.2308
+    name: 台達電
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2024-12-31'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 散熱風扇
+    details:
+    - 散熱風扇
+    edge: e9f644e1ecc46
+    evidence_level: primary
+    id: tw.2421
+    name: 建準
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2024-12-31'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 散熱模組
+    details:
+    - 散熱模組
+    edge: ede33a16a4e7b
+    evidence_level: primary
+    id: tw.3324
+    name: 雙鴻
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2024-12-31'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 散熱模組
+    details:
+    - 散熱模組
+    edge: e1365b9ba001e
+    evidence_level: primary
+    id: tw.6230
+    name: 尼得科超眾
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  customers:
+  - as_of: '2025-08-20'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 浸沒式液冷方案
+    details:
+    - 浸沒式液冷方案
+    edge: e6a992858c02c
+    evidence_level: media
+    id: jp.9433
+    name: KDDI
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2025-08-20'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 散熱產品客戶
+    details:
+    - 散熱產品客戶
+    edge: ed95cbbeee2a8
+    evidence_level: media
+    id: org.google
+    name: Google LLC
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2026-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 散熱模組OEM訂單
+    details:
+    - 散熱模組OEM訂單
+    edge: edd15a50e49a7
+    evidence_level: primary
+    id: org.samsung
+    name: Samsung
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2024-12-31'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 散熱產品客戶
+    details:
+    - 散熱產品客戶
+    edge: efc9f08d276b3
+    evidence_level: primary
+    id: tw.2317
+    name: 鴻海
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2025-12-31'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 散熱產品客戶
+    details:
+    - 散熱產品客戶
+    edge: e9f0f690866ff
+    evidence_level: primary
+    id: tw.2324
+    name: 仁寶
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2024-09-09'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 筆電散熱產品供應
+    details:
+    - 筆電散熱產品供應
+    edge: e316c09d4c503
+    evidence_level: media
+    id: tw.2353
+    name: 宏碁
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2025-12-31'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 散熱產品客戶
+    details:
+    - 散熱產品客戶
+    edge: e4aa8254d18d7
+    evidence_level: primary
+    id: tw.2356
+    name: 英業達
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2024-09-09'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 筆電散熱產品供應
+    details:
+    - 筆電散熱產品供應
+    edge: e370effc505d5
+    evidence_level: media
+    id: tw.2357
+    name: 華碩
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2024-09-09'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 筆電散熱產品供應
+    details:
+    - 筆電散熱產品供應
+    edge: e423800fc58e7
+    evidence_level: media
+    id: tw.2377
+    name: 微星
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2025-12-31'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 散熱產品客戶
+    details:
+    - 散熱產品客戶
+    edge: e88a593f4aca5
+    evidence_level: primary
+    id: tw.2382
+    name: 廣達
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2024-12-31'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 散熱產品客戶
+    details:
+    - 散熱產品客戶
+    edge: e118ba555d60c
+    evidence_level: primary
+    id: tw.3231
+    name: 緯創
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2024-09-09'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 筆電散熱產品供應
+    details:
+    - 筆電散熱產品供應
+    edge: e2ba932953364
+    evidence_level: primary
+    id: us.DELL
+    name: Dell
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2024-09-09'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 筆電散熱產品供應
+    details:
+    - 筆電散熱產品供應
+    edge: ed660277a3f8b
+    evidence_level: primary
+    id: us.HPQ
+    name: HP
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2025-08-20'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 散熱產品客戶
+    details:
+    - 散熱產品客戶
+    edge: eeab5d96122d7
+    evidence_level: media
+    id: us.META
+    name: Meta
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  partners:
+  - as_of: '2025-05-22'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 浸沒式散熱系統與自動機櫃搬運整合
+    details:
+    - 浸沒式散熱系統與自動機櫃搬運整合
+    edge: efb24bf33fc55
+    evidence_level: media
+    id: tw.2464
+    name: 盟立
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2023-12-02'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 先進散熱聯合實驗室與浸沒式液冷開發
+    details:
+    - 先進散熱聯合實驗室與浸沒式液冷開發
+    edge: e04ddd853c927
+    evidence_level: primary
+    id: us.INTC
+    name: Intel
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2025-08-20'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 水冷板打樣
+    details:
+    - 水冷板打樣
+    edge: e48d1d6f23bef
+    evidence_level: media
+    id: us.MSFT
+    name: Microsoft
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-11-12'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 大型液冷開發案
+    details:
+    - 大型液冷開發案
+    edge: ead1330bf0bc6
+    evidence_level: media
+    id: us.NVDA
+    name: NVIDIA
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  subsidiaries:
+  - as_of: '2026-06-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 蘇州聚力持有的全資子公司
+    details:
+    - 蘇州聚力持有的全資子公司
+    edge: e7b2e01eb1bb6
+    evidence_level: primary
+    id: org.anhui-forcecon
+    name: 安徽聚積電子有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-06-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 蘇州聚力持有的全資子公司
+    details:
+    - 蘇州聚力持有的全資子公司
+    edge: ef9d6ed654ede
+    evidence_level: primary
+    id: org.chongqing-forcecon
+    name: 重慶力耀科技有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-06-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 美國全資服務子公司
+    details:
+    - 美國全資服務子公司
+    edge: e94dba8a3b03e
+    evidence_level: primary
+    id: org.fcna-corporation
+    name: FCNA Corporation
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-06-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 直接全資投資子公司
+    details:
+    - 直接全資投資子公司
+    edge: eea9469a62128
+    evidence_level: primary
+    id: org.forcecon-mauritius
+    name: Forcecon Technology Co., Ltd.（毛里求斯）
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-06-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 越南全資製造子公司
+    details:
+    - 越南全資製造子公司
+    edge: e08fe222b20ba
+    evidence_level: primary
+    id: org.forcecon-vietnam
+    name: Forcecon Technology Vietnam Co., Ltd.
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-06-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 重慶力耀持有的全資子公司
+    details:
+    - 重慶力耀持有的全資子公司
+    edge: e34e6d52af721
+    evidence_level: primary
+    id: org.sichuan-forcecon
+    name: 四川力泓電子科技有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-06-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 間接全資散熱元件子公司
+    details:
+    - 間接全資散熱元件子公司
+    edge: e4f609c8f1f61
+    evidence_level: primary
+    id: org.suzhou-forcecon
+    name: 蘇州聚力電機有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  suppliers:
+  - as_of: '2025-12-31'
+    confidence: ai_cross_checked
+    counterparty_shares:
+    - as_of: 2025-12
+      basis: revenue
+      of: tw.6124
+      pct: 9.25
+    detail: 對力致集團銷貨
+    details:
+    - 對力致集團銷貨
+    - 熱導事業銷貨
+    edge: ea9fa097c69ff
+    evidence_level: primary
+    id: tw.6124
+    name: 業強
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 2
+  - as_of: '2025-12-03'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 散熱模組零件
+    details:
+    - 散熱模組零件
+    edge: e2179d146dcd7
+    evidence_level: primary
+    id: tw.5223
+    name: 安力-KY
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-04-15'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 奈科潔淨科技客戶實績
+    details:
+    - 奈科潔淨科技客戶實績
+    edge: eef7165e36925
+    evidence_level: primary
+    id: tw.6199
+    name: 天品
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  transactions:
+  - amount: null
+    as_of: '2026-06-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 集團內股權投資增加
+    details:
+    - 集團內股權投資增加
+    edge: e13c9b850fb70
+    event_date: null
+    events:
+    - amount: null
+      detail: 集團內股權投資增加
+      event_date: null
+    evidence_level: primary
+    id: org.anhui-forcecon
+    name: 安徽聚積電子有限公司
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: null
+    as_of: '2025-12-31'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 集團內股權投資增加
+    details:
+    - 集團內股權投資增加
+    edge: e39c83a09b6a1
+    event_date: null
+    events:
+    - amount: null
+      detail: 集團內股權投資增加
+      event_date: null
+    evidence_level: primary
+    id: org.chongqing-forcecon
+    name: 重慶力耀科技有限公司
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: 美元300仟元
+    as_of: 2025-11
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 設立並出資美國子公司
+    details:
+    - 設立並出資美國子公司
+    edge: e0911bcb51ea7
+    event_date: null
+    events:
+    - amount: 美元300仟元
+      detail: 設立並出資美國子公司
+      event_date: null
+    evidence_level: primary
+    id: org.fcna-corporation
+    name: FCNA Corporation
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: 新臺幣50,000仟元
+    as_of: '2024-06-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 取得創投公司少數股權
+    details:
+    - 取得創投公司少數股權
+    edge: efefd9b974dec
+    event_date: null
+    events:
+    - amount: 新臺幣50,000仟元
+      detail: 取得創投公司少數股權
+      event_date: null
+    evidence_level: primary
+    id: org.phoenix-venture-capital
+    name: 鳳凰陸創新創業投資股份有限公司
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: 人民幣1.5億元
+    as_of: '2024-08-07'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 集團內分批現金增資案
+    details:
+    - 集團內分批現金增資案
+    edge: e93e2bd0945c4
+    event_date: '2024-08-07'
+    events:
+    - amount: 人民幣1.5億元
+      detail: 集團內分批現金增資案
+      event_date: '2024-08-07'
+    evidence_level: primary
+    id: org.sichuan-forcecon
+    name: 四川力泓電子科技有限公司
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+unresolved_mentions:
+- 2025年度年報以代號揭露的銷貨客戶A、C、D、E
+- 銅材及其他散熱用金屬原料供應商
+- 風扇馬達的外部供應商
+- 資料中心應用的未具名營運商與雲端服務供應商
+- 雙相浸沒式液冷方案的未具名美系出貨客戶
 website: http://www.forcecon.com
 tax_id: '16266820'
 incorporated: '1997-11-13'
 listed: '2006-12-18'
-as_of: '2026-10-18'
+as_of: '2026-12-03'
 confidence: ai_cross_checked
 has_research: true
 evidence:
-  tw.3483#e2:
-    locator: 印刷頁53，主要產品之營業比重，114年度
-    published_date: '2026-04-28'
-    publisher: 力致科技股份有限公司
-    quote_check: unreachable
-    title: 力致科技股份有限公司民國一一四年度年報
-    url: https://doc.twse.com.tw/pdf/2025_3483_20260525F04_20261005_144438.pdf
-  tw.3483#e3:
-    locator: 印刷頁53，公司目前之商品（服務）項目
-    published_date: '2026-04-28'
-    publisher: 力致科技股份有限公司
-    quote_check: unreachable
-    title: 力致科技股份有限公司民國一一四年度年報
-    url: https://doc.twse.com.tw/pdf/2025_3483_20260525F04_20261005_144438.pdf
-  tw.3483#e4:
-    locator: 產品介紹
+  tw.3483#e_ai:
+    locator: 第82頁，計畫執行，液冷產品列
     published_date: null
     publisher: 力致科技股份有限公司
     quote_check: found
-    title: 散熱模組 (PC/AIO/電競/AI PC)
-    url: https://www.forcecon.com/zh-hant/product/thermal-module/
-  tw.3483#e5:
-    locator: 技術介紹
+    title: 力致科技2024永續報告書
+    url: https://www.forcecon.com/wp-content/uploads/2024-ESG-Report_FCN-3483_Chinese.pdf#page=83
+  tw.3483#e_anhui:
+    locator: 第47頁，附表七，蘇州聚力持有安徽聚積列
+    published_date: '2026-08-12'
+    publisher: 力致科技股份有限公司
+    quote_check: found
+    title: 力致科技及子公司2026年第二季合併財務報告
+    url: https://www.forcecon.com/wp-content/uploads/%E5%8A%9B%E8%87%B4%E5%90%88%E4%BD%B5%E8%B2%A1%E5%A0%B1-115Q2.pdf#page=47
+  tw.3483#e_anhui_q1:
+    locator: 第48頁，附表七，安徽聚積原始投資額，期末與2025年底欄
+    published_date: '2026-05-13'
+    publisher: 力致科技股份有限公司
+    quote_check: found
+    title: 力致科技及子公司2026年第一季合併財務報告
+    url: https://www.forcecon.com/wp-content/uploads/%E5%8A%9B%E8%87%B4%E5%90%88%E4%BD%B5%E8%B2%A1%E5%A0%B1-115Q1.pdf#page=48
+  tw.3483#e_anhui_q2:
+    locator: 第47頁，附表七，安徽聚積原始投資額，期末與2025年底欄
+    published_date: '2026-08-12'
+    publisher: 力致科技股份有限公司
+    quote_check: found
+    title: 力致科技及子公司2026年第二季合併財務報告
+    url: https://www.forcecon.com/wp-content/uploads/%E5%8A%9B%E8%87%B4%E5%90%88%E4%BD%B5%E8%B2%A1%E5%A0%B1-115Q2.pdf#page=47
+  tw.3483#e_anli:
+    locator: 第9頁，直接客戶欄，力致名稱及標誌
+    published_date: '2025-12-03'
+    publisher: 安力國際股份有限公司
+    quote_check: not_found
+    title: 安力-KY 2025年12月3日法說會簡報
+    url: https://www.anli-group.com/sites/default/files/attachments/%E5%AE%89%E5%8A%9B-KY%20%E6%B3%95%E8%AA%AA%E6%9C%83%E7%B0%A1%E5%A0%B1-%E4%B8%AD%E6%96%87%E7%89%88v2_1.pdf#page=10
+  tw.3483#e_auto:
+    locator: 市場介紹，車載散熱產品及應用範圍
     published_date: null
     publisher: 力致科技股份有限公司
     quote_check: found
-    title: 水冷板液冷技術
-    url: https://www.forcecon.com/zh-hant/product/direct-to-chip-cooling/
-  tw.3483#e6:
-    locator: 液冷產品展示
+    title: 車載
+    url: https://www.forcecon.com/zh-hant/product/automotives/
+  tw.3483#e_cdu:
+    locator: 產品應用，列間式冷卻液分配裝置
     published_date: null
     publisher: 力致科技股份有限公司
     quote_check: found
     title: 資料中心
     url: https://www.forcecon.com/zh-hant/product/datacenters/
-  tw.3483#e7:
-    locator: 技術介紹
+  tw.3483#e_charger:
+    locator: 內文，車用產品段
+    published_date: '2024-08-21'
+    publisher: MoneyDJ理財網
+    quote_check: found
+    title: 力致看水冷散熱需求逐步增；浸沒式已送樣機
+    url: https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=0ce38117-c885-42bc-9642-cc3970283abd
+  tw.3483#e_chongqing:
+    locator: 第47頁，附表七，蘇州聚力持有重慶力耀列
+    published_date: '2026-08-12'
+    publisher: 力致科技股份有限公司
+    quote_check: found
+    title: 力致科技及子公司2026年第二季合併財務報告
+    url: https://www.forcecon.com/wp-content/uploads/%E5%8A%9B%E8%87%B4%E5%90%88%E4%BD%B5%E8%B2%A1%E5%A0%B1-115Q2.pdf#page=47
+  tw.3483#e_chongqing_2024:
+    locator: 第67頁，附表七，重慶力耀原始投資額，2024年底與2023年底欄
+    published_date: '2025-03-11'
+    publisher: 力致科技股份有限公司
+    quote_check: found
+    title: 力致科技及子公司2024年度合併財務報告
+    url: https://www.forcecon.com/wp-content/uploads/%E5%8A%9B%E8%87%B4%E5%90%88%E4%BD%B5%E8%B2%A1%E5%A0%B1-113Q4.pdf#page=67
+  tw.3483#e_chongqing_2025:
+    locator: 第47頁，附表七，重慶力耀原始投資額，期末與2025年底欄
+    published_date: '2026-08-12'
+    publisher: 力致科技股份有限公司
+    quote_check: found
+    title: 力致科技及子公司2026年第二季合併財務報告
+    url: https://www.forcecon.com/wp-content/uploads/%E5%8A%9B%E8%87%B4%E5%90%88%E4%BD%B5%E8%B2%A1%E5%A0%B1-115Q2.pdf#page=47
+  tw.3483#e_cloud:
+    locator: 內文，具名客戶及打樣合作
+    published_date: '2025-08-20'
+    publisher: MoneyDJ理財網
+    quote_check: found
+    title: 力致:9月下旬起缺料逐步緩解，拚10月營收再創高
+    url: https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=15d3c34c-4878-4881-b612-4f2cb7305737
+  tw.3483#e_copper_rd:
+    locator: 第102頁，成功開發的技術或產品，2025年散熱模組
+    published_date: '2026-08-12'
+    publisher: 力致科技股份有限公司
+    quote_check: unreachable
+    title: Forcecon Tech. Co., Ltd. 2025 Annual Report
+    url: https://doc.twse.com.tw/pdf/2025_3483_20260525FE4_20261130_234747.pdf#page=106
+  tw.3483#e_customers_2024:
+    locator: 市場及產銷概況，競爭利基，穩定的客戶群及完整的售後服務
+    published_date: '2025-04-28'
+    publisher: 力致科技股份有限公司
+    quote_check: found
+    title: 力致科技民國一一三年度年報
+    url: https://www.forcecon.com/wp-content/uploads/114%E5%B9%B4%E5%8A%9B%E8%87%B4%E8%82%A1%E6%9D%B1%E5%B8%B8%E6%9C%83-113%E5%B9%B4%E5%BA%A6%E8%82%A1%E6%9D%B1%E6%9C%83%E5%B9%B4%E5%A0%B1.pdf#page=74
+  tw.3483#e_customers_2025:
+    locator: 第112頁，競爭利基，穩定客戶群與售後服務
+    published_date: '2026-08-12'
+    publisher: 力致科技股份有限公司
+    quote_check: unreachable
+    title: Forcecon Tech. Co., Ltd. 2025 Annual Report
+    url: https://doc.twse.com.tw/pdf/2025_3483_20260525FE4_20261130_234747.pdf#page=116
+  tw.3483#e_design:
+    locator: 公司簡介
+    published_date: null
+    publisher: 力致科技股份有限公司
+    quote_check: found
+    title: 關於力致
+    url: https://www.forcecon.com/zh-hant/about/
+  tw.3483#e_fan_peers:
+    locator: 第68頁，市場佔有率，散熱風扇廠
+    published_date: '2025-04-28'
+    publisher: 力致科技股份有限公司
+    quote_check: found
+    title: 力致科技民國一一三年度年報
+    url: https://www.forcecon.com/wp-content/uploads/114%E5%B9%B4%E5%8A%9B%E8%87%B4%E8%82%A1%E6%9D%B1%E5%B8%B8%E6%9C%83-113%E5%B9%B4%E5%BA%A6%E8%82%A1%E6%9D%B1%E6%9C%83%E5%B9%B4%E5%A0%B1.pdf#page=72
+  tw.3483#e_fcna:
+    locator: 第47頁，附表七，FCNA Corporation列，持有比率100%
+    published_date: '2026-08-12'
+    publisher: 力致科技股份有限公司
+    quote_check: found
+    title: 力致科技及子公司2026年第二季合併財務報告
+    url: https://www.forcecon.com/wp-content/uploads/%E5%8A%9B%E8%87%B4%E5%90%88%E4%BD%B5%E8%B2%A1%E5%A0%B1-115Q2.pdf#page=47
+  tw.3483#e_fcna_deal:
+    locator: 第17頁，附註十一，備註1
+    published_date: '2026-08-12'
+    publisher: 力致科技股份有限公司
+    quote_check: found
+    title: 力致科技及子公司2026年第二季合併財務報告
+    url: https://www.forcecon.com/wp-content/uploads/%E5%8A%9B%E8%87%B4%E5%90%88%E4%BD%B5%E8%B2%A1%E5%A0%B1-115Q2.pdf#page=17
+  tw.3483#e_immersion:
+    locator: 優勢特色及資料中心專家
     published_date: null
     publisher: 力致科技股份有限公司
     quote_check: found
     title: 浸沒式液冷系統
     url: https://www.forcecon.com/zh-hant/product/immersion-cooling/
-  tw.3483#e8:
-    locator: 研發布局介紹
+  tw.3483#e_intel:
+    locator: 新聞稿內文
+    published_date: '2023-12-02'
+    publisher: 力致科技股份有限公司
+    quote_check: found
+    title: 力致科技與英特爾Intel共同建立〖力致 英特爾先進散熱技術聯合實驗室〗
+    url: https://www.forcecon.com/zh-hant/news/forcecon-intel-advanced-cooling-technology-joint-lab-established-by-forcecon-technology-and-intel/
+  tw.3483#e_kddi:
+    locator: 內文，浸沒式客戶及日本裝機
+    published_date: '2025-08-20'
+    publisher: MoneyDJ理財網
+    quote_check: found
+    title: 力致:9月下旬起缺料逐步緩解，拚10月營收再創高
+    url: https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=15d3c34c-4878-4881-b612-4f2cb7305737
+  tw.3483#e_liquid_parts:
+    locator: 公司簡介下方，產品目錄
     published_date: null
     publisher: 力致科技股份有限公司
     quote_check: found
-    title: 資料中心
-    url: https://www.forcecon.com/zh-hant/product/datacenters/
-  tw.3483#e9:
-    locator: 伺服器應用介紹
+    title: 關於力致
+    url: https://www.forcecon.com/zh-hant/about/
+  tw.3483#e_mauritius:
+    locator: 第47頁，附表七，力致直接投資項下毛里求斯公司列
+    published_date: '2026-08-12'
+    publisher: 力致科技股份有限公司
+    quote_check: found
+    title: 力致科技及子公司2026年第二季合併財務報告
+    url: https://www.forcecon.com/wp-content/uploads/%E5%8A%9B%E8%87%B4%E5%90%88%E4%BD%B5%E8%B2%A1%E5%A0%B1-115Q2.pdf#page=47
+  tw.3483#e_mirle:
+    locator: 內文，雙相浸沒式系統與機櫃搬運
+    published_date: '2025-05-22'
+    publisher: MoneyDJ理財網
+    quote_check: found
+    title: 力致聚焦雙相浸沒式散熱，出貨美系客戶並已送測試
+    url: https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=b86eb7c7-364a-49c4-a391-0a50ffb5f28d&c=MB07
+  tw.3483#e_mobile:
+    locator: 市場介紹及產品應用
+    published_date: null
+    publisher: 力致科技股份有限公司
+    quote_check: found
+    title: 手機
+    url: https://www.forcecon.com/zh-hant/product/smart-phonee/
+  tw.3483#e_module_peers:
+    locator: 第68頁，市場佔有率，散熱模組廠
+    published_date: '2025-04-28'
+    publisher: 力致科技股份有限公司
+    quote_check: found
+    title: 力致科技民國一一三年度年報
+    url: https://www.forcecon.com/wp-content/uploads/114%E5%B9%B4%E5%8A%9B%E8%87%B4%E8%82%A1%E6%9D%B1%E5%B8%B8%E6%9C%83-113%E5%B9%B4%E5%BA%A6%E8%82%A1%E6%9D%B1%E6%9C%83%E5%B9%B4%E5%A0%B1.pdf#page=72
+  tw.3483#e_motor:
+    locator: 第102頁，成功開發的技術或產品，2025年散熱風扇
+    published_date: '2026-08-12'
+    publisher: 力致科技股份有限公司
+    quote_check: unreachable
+    title: Forcecon Tech. Co., Ltd. 2025 Annual Report
+    url: https://doc.twse.com.tw/pdf/2025_3483_20260525FE4_20261130_234747.pdf#page=106
+  tw.3483#e_new_liquid:
+    locator: 內文，新液冷產品驗證及客戶
+    published_date: '2026-11-13'
+    publisher: MoneyDJ理財網
+    quote_check: found
+    title: 力致續布局液冷市場，拚明年Q1後量產
+    url: https://www.moneydj.com/KMDJ/News/NewsViewer.aspx?a=60a7c24f-b70f-4ca1-a4f2-560de8eeab27
+  tw.3483#e_nvidia_project:
+    locator: 內文，CDU及大型液冷合作案
+    published_date: '2026-11-13'
+    publisher: MoneyDJ理財網
+    quote_check: found
+    title: 力致續布局液冷市場，拚明年Q1後量產
+    url: https://www.moneydj.com/KMDJ/News/NewsViewer.aspx?a=60a7c24f-b70f-4ca1-a4f2-560de8eeab27
+  tw.3483#e_nvidia_rvl:
+    locator: 內文，液冷產品開發與認可供應商名單
+    published_date: '2026-11-13'
+    publisher: 優分析（鉅亨網授權刊載）
+    quote_check: found
+    title: 力致(3483) 連 6 個月營收年減！10 月降至 5.08 億，液冷下一階段的水冷板仍在打樣
+    url: https://news.cnyes.com/news/print/6661074
+  tw.3483#e_oem:
+    locator: 關於我們，散熱模組與OEM訂單
+    published_date: null
+    publisher: 力致科技股份有限公司（LinkedIn企業專頁）
+    quote_check: found
+    title: 力致科技股份有限公司
+    url: https://tw.linkedin.com/company/forcecontech
+  tw.3483#e_pc:
+    locator: 內文第4段，董事長說明應用別營收比重
+    published_date: '2025-08-20'
+    publisher: 中央通訊社
+    quote_check: found
+    title: 力致看下半年中性偏樂觀　加速布局液冷散熱
+    url: https://www.cna.com.tw/news/afe/202508200320.aspx
+  tw.3483#e_pc_brands:
+    locator: 內文第2段，筆電品牌供應關係
+    published_date: '2024-09-09'
+    publisher: 財訊快報（富聯網刊載）
+    quote_check: found
+    title: 潛力股：力致(3483)
+    url: https://ww2.money-link.com.tw/RealtimeNews/NewsContent.aspx?PU=0010&SN=2109288002
+  tw.3483#e_pc_module:
+    locator: 市場介紹
+    published_date: null
+    publisher: 力致科技股份有限公司
+    quote_check: found
+    title: 筆記型電腦
+    url: https://www.forcecon.com/zh-hant/product/ai-nb/
+  tw.3483#e_portfolio:
+    locator: 公司簡介，產品範圍
+    published_date: null
+    publisher: 力致科技股份有限公司
+    quote_check: found
+    title: 關於力致
+    url: https://www.forcecon.com/zh-hant/about/
+  tw.3483#e_raw:
+    locator: 第9頁，上游供應商
+    published_date: null
+    publisher: 力致科技股份有限公司
+    quote_check: found
+    title: 力致科技2024永續報告書
+    url: https://www.forcecon.com/wp-content/uploads/2024-ESG-Report_FCN-3483_Chinese.pdf#page=10
+  tw.3483#e_revenue:
+    locator: 第82頁，主要產品營業比重，2025年度欄
+    published_date: '2026-08-12'
+    publisher: 力致科技股份有限公司
+    quote_check: unreachable
+    title: Forcecon Tech. Co., Ltd. 2025 Annual Report
+    url: https://doc.twse.com.tw/pdf/2025_3483_20260525FE4_20261130_234747.pdf#page=86
+  tw.3483#e_server:
+    locator: 產品應用，軸流扇、水冷板及散熱模組
     published_date: null
     publisher: 力致科技股份有限公司
     quote_check: found
     title: 伺服器
     url: https://www.forcecon.com/zh-hant/product/server/
+  tw.3483#e_sichuan:
+    locator: 第47頁，附表七，重慶力耀持有四川力泓列
+    published_date: '2026-08-12'
+    publisher: 力致科技股份有限公司
+    quote_check: found
+    title: 力致科技及子公司2026年第二季合併財務報告
+    url: https://www.forcecon.com/wp-content/uploads/%E5%8A%9B%E8%87%B4%E5%90%88%E4%BD%B5%E8%B2%A1%E5%A0%B1-115Q2.pdf#page=47
+  tw.3483#e_sichuan_deal:
+    locator: 重大訊息第1至6、19、22、38項
+    published_date: '2024-08-08'
+    publisher: 力致科技股份有限公司（公開資訊觀測站重大訊息，MoneyDJ轉載）
+    quote_check: found
+    title: 力致：蘇州聚力電機、重慶力耀科技增資四川力泓電子科技案，計1.5億人民幣
+    url: https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=ae741306-237a-4243-b361-9cadf19b070e
+  tw.3483#e_suzhou:
+    locator: 第47頁，附表七，毛里求斯公司持有蘇州聚力列
+    published_date: '2026-08-12'
+    publisher: 力致科技股份有限公司
+    quote_check: found
+    title: 力致科技及子公司2026年第二季合併財務報告
+    url: https://www.forcecon.com/wp-content/uploads/%E5%8A%9B%E8%87%B4%E5%90%88%E4%BD%B5%E8%B2%A1%E5%A0%B1-115Q2.pdf#page=47
+  tw.3483#e_venture_holding:
+    locator: 第42頁，附表二，期末持有有價證券表，500萬股及2.54%欄
+    published_date: '2024-08-07'
+    publisher: 力致科技股份有限公司
+    quote_check: found
+    title: 力致科技及子公司2024年第二季合併財務報告
+    url: https://www.forcecon.com/wp-content/uploads/%E5%8A%9B%E8%87%B4%E5%90%88%E4%BD%B5%E8%B2%A1%E5%A0%B1-113Q2.pdf#page=42
+  tw.3483#e_venture_price:
+    locator: 第49頁，附註二八，第三等級公允價值衡量變動表，單位新臺幣仟元
+    published_date: '2025-03-11'
+    publisher: 力致科技股份有限公司
+    quote_check: found
+    title: 力致科技及子公司2024年度合併財務報告
+    url: https://www.forcecon.com/wp-content/uploads/%E5%8A%9B%E8%87%B4%E5%90%88%E4%BD%B5%E8%B2%A1%E5%A0%B1-113Q4.pdf#page=49
+  tw.3483#e_vietnam:
+    locator: 第16頁，附註十一，越南力致列
+    published_date: '2026-08-12'
+    publisher: 力致科技股份有限公司
+    quote_check: found
+    title: 力致科技及子公司2026年第二季合併財務報告
+    url: https://www.forcecon.com/wp-content/uploads/%E5%8A%9B%E8%87%B4%E5%90%88%E4%BD%B5%E8%B2%A1%E5%A0%B1-115Q2.pdf#page=16
+  tw.3483#e_yctc:
+    locator: 第72頁，主要銷貨客戶，114年度欄
+    published_date: null
+    publisher: 業強科技股份有限公司
+    quote_check: found
+    title: 業強科技2025年度年報
+    url: https://www.yctc.com.tw/upload/files/%E8%82%A1%E6%9D%B1%E6%9C%83%E6%96%87%E4%BB%B6/2026/70%20R1505000024%E6%A5%AD%E5%BC%B7%E7%A7%91%E6%8A%80%E5%B9%B4%E5%A0%B1(%E6%A5%AD)(2).pdf#page=72

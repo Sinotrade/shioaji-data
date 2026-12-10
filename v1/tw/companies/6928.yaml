@@ -17,47 +17,80 @@ industry:
   l3: hw.industrial_pc
   l3_name: 工業電腦與嵌入式系統
   l3_name_en: Industrial PCs & Embedded Systems
-primary_chain_position: not_applicable
-summary_short: 以強固型產業電腦、嵌入式板卡及衛星通訊設備的設計製造與銷售為主。
-summary_long: 攸泰科技主要從事強固型產業電腦與嵌入式板卡的設計、製造及銷售；2025年產業電腦占營收80.40%，嵌入式板卡占1.18%，其他占18.42%。產品包括強固型平板、衛星地面設備及無人機地面控制站，海事方案涵蓋船舶管理顯示與漁業探測。公司亦開發低軌衛星通訊用Ku-Band ESA天線。攸泰為大眾全球投資控股旗下子公司，並透過睿剛電訊經營RuggON強固型電腦品牌。
+primary_chain_position: midstream
+summary_short: 設計、製造及銷售強固型工業電腦與嵌入式板卡，並經營RuggON品牌。
+summary_long: 攸泰科技以強固型產業電腦的設計、製造及銷售為主，2025年產業電腦占合併營收80.40%，嵌入式板卡占1.18%，其餘產品及業務占18.42%。公司提供從設計到生產的客製化服務，並透過睿剛電訊及美國、德國子公司推廣RuggON品牌。產品涵蓋海事魚探機、船舶顯示器、移動式衛星地面設備與無人機地面控制站。公司與工研院共同開發衛星地面終端設備，並於2025年透過美國控股子公司取得E3 Displays全部持份，納入客製化顯示器設計與製造業務。
 segments:
 - evidence_ids:
-  - e2
-  id: seg.industrial_computers
+  - e01
+  id: industrial_pc
   name: 產業電腦
   period: '2025'
   revenue_share_pct: 80.4
 - evidence_ids:
-  - e2
-  id: seg.embedded_boards
+  - e02
+  id: embedded_boards
   name: 嵌入式板卡
   period: '2025'
   revenue_share_pct: 1.18
 - evidence_ids:
-  - e2
-  id: seg.other
-  name: 其他
+  - e03
+  id: other
+  name: 其它
   period: '2025'
   revenue_share_pct: 18.42
-main_theme: theme.drone
+main_theme: theme.5g
 themes:
 - also: []
-  stage: system
+  stage: equipment
+  theme: theme.5g
+  tier: midstream
+- also: []
+  stage: modules
   theme: theme.drone
-  tier: downstream
+  tier: midstream
 - also: []
   stage: equipment
   theme: theme.leo_satellite
   tier: midstream
 relations:
-  parents:
-  - as_of: '2026-10-23'
+  customers:
+  - as_of: 2023-12
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 主要子公司
+    detail: 嵌入式板卡及包裝設計
     details:
-    - 主要子公司
-    - 母公司
+    - 嵌入式板卡及包裝設計
+    edge: e31d9fdded6d9
+    evidence_level: primary
+    id: org.first-international-computer
+    name: 大眾電腦
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2023-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 集團內RuggON產品採購
+    details:
+    - 集團內RuggON產品採購
+    edge: e7aaa9a7a4fdf
+    evidence_level: primary
+    id: org.ruggon
+    name: 睿剛電訊股份有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  parents:
+  - as_of: '2026-10-28'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 產業電腦與衛星應用事業子公司
+    details:
+    - 產業電腦與衛星應用事業子公司
+    - 控制母公司
     edge: eb0f9225e09f9
     evidence_level: primary
     id: tw.3701
@@ -66,27 +99,84 @@ relations:
     share_basis: null
     share_pct: null
     weight: 2
-  subsidiaries:
-  - as_of: '2025-12-31'
+  partners:
+  - as_of: 2024-11
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 旗下客製化顯示器事業
+    detail: 海事衛星通訊與強固型移動方案
     details:
-    - 旗下客製化顯示器事業
-    edge: e6e7cd874caa1
-    evidence_level: primary
-    id: org.e3-displays
-    name: E3 Displays, LLC.
+    - 海事衛星通訊與強固型移動方案
+    edge: eaa142deb91cb
+    evidence_level: media
+    id: org.inmarsat
+    name: Inmarsat
     ranking_basis: unranked
     share_basis: null
     share_pct: null
     weight: 1
-  - as_of: '2026-10-23'
+  - as_of: 2024-02
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: RuggON強固型電腦品牌
+    detail: 低軌衛星地面終端共同研發與技術移轉
     details:
-    - RuggON強固型電腦品牌
+    - 低軌衛星地面終端共同研發與技術移轉
+    edge: e66f2168908a2
+    evidence_level: primary
+    id: org.itri
+    name: 工業技術研究院
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2024-03
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 共同開發衛星通訊設備量產檢測設備
+    details:
+    - 共同開發衛星通訊設備量產檢測設備
+    edge: e3817b3e3d405
+    evidence_level: primary
+    id: org.ohmplus
+    name: 歐姆佳科技股份有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2026-11
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 臺灣太空國際年會贊助合作
+    details:
+    - 臺灣太空國際年會贊助合作
+    edge: e8f1788ae98d9
+    evidence_level: primary
+    id: org.tasa
+    name: 國家太空中心
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  subsidiaries:
+  - as_of: 2025-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 客製化顯示器間接子公司
+    details:
+    - 客製化顯示器間接子公司
+    edge: e6e7cd874caa1
+    evidence_level: primary
+    id: org.e3-displays
+    name: E3 Displays,LLC
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2025-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: RuggON品牌與強固型行動設備
+    details:
+    - RuggON品牌與強固型行動設備
     edge: e40da853dc784
     evidence_level: primary
     id: org.ruggon
@@ -95,12 +185,12 @@ relations:
     share_basis: null
     share_pct: null
     weight: 1
-  - as_of: '2025-12-31'
+  - as_of: 2025-12
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 歐洲產品推廣與銷售子公司
+    detail: 2024年設立德國銷售子公司
     details:
-    - 歐洲產品推廣與銷售子公司
+    - 2024年設立德國銷售子公司
     edge: e7693d11685c6
     evidence_level: primary
     id: org.ubiqconn-technology-europe
@@ -109,12 +199,26 @@ relations:
     share_basis: null
     share_pct: null
     weight: 1
-  - as_of: '2025-12-31'
+  - as_of: 2025-12
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 美國產品推廣與銷售子公司
+    detail: 美國投資控股子公司
     details:
-    - 美國產品推廣與銷售子公司
+    - 美國投資控股子公司
+    edge: e66e02628da77
+    evidence_level: primary
+    id: org.ubiqconn-technology-holding
+    name: Ubiqconn Technology Holding Inc.
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2025-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 北美產品銷售與品牌推廣
+    details:
+    - 北美產品銷售與品牌推廣
     edge: ecf9f9abcfa75
     evidence_level: primary
     id: org.ubiqconn-technology-usa
@@ -123,81 +227,401 @@ relations:
     share_basis: null
     share_pct: null
     weight: 1
+  suppliers:
+  - as_of: 2023-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 主機板原料供應
+    details:
+    - 主機板原料供應
+    edge: e17fbb2004d2f
+    evidence_level: primary
+    id: org.broad-technology-guangzhou
+    name: 廣上科技（廣州）股份有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2023-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 嵌入式板卡委外加工
+    details:
+    - 嵌入式板卡委外加工
+    edge: e683033619f76
+    evidence_level: primary
+    id: org.fic-shenzhen
+    name: 才眾電腦（深圳）有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2023-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 主機板成品供應及代工
+    details:
+    - 主機板成品供應及代工
+    edge: ede92fb807fef
+    evidence_level: primary
+    id: org.prime-base
+    name: Prime Base Inc.
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  transactions:
+  - amount: 美金6,294,814.40元
+    as_of: '2025-11-27'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 透過美國控股子公司收購E3 Displays全部持份
+    details:
+    - 透過美國控股子公司收購E3 Displays全部持份
+    edge: eae3b8e41bfa7
+    event_date: '2025-03-12'
+    events:
+    - amount: 美金6,294,814.40元
+      detail: 透過美國控股子公司收購E3 Displays全部持份
+      event_date: '2025-03-12'
+    evidence_level: primary
+    id: org.e3-innovation
+    name: E3 Innovation, Inc.
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: 新台幣75,147,520元
+    as_of: '2026-11-05'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 攸泰續租辦公室與車位
+    details:
+    - 攸泰續租辦公室與車位
+    - 子公司睿剛電訊續租辦公室
+    edge: e9d8ce700e48a
+    event_date: '2026-11-05'
+    events:
+    - amount: 新台幣75,147,520元
+      detail: 攸泰續租辦公室與車位
+      event_date: '2026-11-05'
+    - amount: 新台幣2,299,711元
+      detail: 子公司睿剛電訊續租辦公室
+      event_date: '2026-11-05'
+    evidence_level: primary
+    id: org.first-international-computer
+    name: 大眾電腦
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: 美金10,000仟元
+    as_of: 2025-07
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 投資設立美國控股子公司
+    details:
+    - 投資設立美國控股子公司
+    edge: e4c22ee65be12
+    event_date: '2025-03-12'
+    events:
+    - amount: 美金10,000仟元
+      detail: 投資設立美國控股子公司
+      event_date: '2025-03-12'
+    evidence_level: primary
+    id: org.ubiqconn-technology-holding
+    name: Ubiqconn Technology Holding Inc.
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+unresolved_mentions:
+- 2025年年報僅以代號揭露的主要銷貨客戶，包括S-01與S-01-1
+- 2025年年報僅以P-01代號揭露的主要進貨供應商
+- 公司法說資料提到的全球大型海事電子設備製造商
+- 2025年年報提到共同開發衛星通訊裝置的國際衛星通訊系統設備業者
+- 睿剛電訊所稱位於烏茲別克的露天金礦開採商
 website: https://www.ubiqconn.com
 tax_id: '53347451'
 incorporated: '2011-06-10'
 listed: '2024-05-16'
-as_of: '2026-10-23'
+as_of: '2026-12-03'
 confidence: ai_cross_checked
 has_research: true
 evidence:
-  tw.6928#e1:
-    locator: 第62頁，肆、營運概況／公司所營業務之主要內容
+  tw.6928#e01:
+    locator: 第62頁，營業比重
     published_date: '2026-05-13'
-    publisher: 攸泰科技股份有限公司；FinancialFilings轉錄
-    quote_check: unreachable
-    title: 攸泰科技114年度年報
-    url: https://financialfilings.com/filings/uti-6928/annual-report/2026/46361601/
-  tw.6928#e10:
-    locator: 第62頁，公司所營業務之主要內容
-    published_date: '2026-05-13'
-    publisher: 攸泰科技股份有限公司；FinancialFilings轉錄
-    quote_check: unreachable
-    title: 攸泰科技114年度年報
-    url: https://financialfilings.com/filings/uti-6928/annual-report/2026/46361601/
-  tw.6928#e2:
-    locator: 第62頁，營業比重表；欄位依序為113年度收入、比重及114年度收入、比重
-    published_date: '2026-05-13'
-    publisher: 攸泰科技股份有限公司；FinancialFilings轉錄
-    quote_check: unreachable
-    title: 攸泰科技114年度年報
-    url: https://financialfilings.com/filings/uti-6928/annual-report/2026/46361601/
-  tw.6928#e3:
-    locator: 第74頁，114年度產品技術開發項目
-    published_date: '2026-05-13'
-    publisher: 攸泰科技股份有限公司；FinancialFilings轉錄
-    quote_check: unreachable
-    title: 攸泰科技114年度年報
-    url: https://financialfilings.com/filings/uti-6928/annual-report/2026/46361601/
-  tw.6928#e4:
-    locator: 第74頁，114年度產品技術開發項目
-    published_date: '2026-05-13'
-    publisher: 攸泰科技股份有限公司；FinancialFilings轉錄
-    quote_check: unreachable
-    title: 攸泰科技114年度年報
-    url: https://financialfilings.com/filings/uti-6928/annual-report/2026/46361601/
-  tw.6928#e5:
-    locator: RuggON品牌介紹
-    published_date: null
-    publisher: 攸泰科技
+    publisher: 攸泰科技股份有限公司
     quote_check: found
-    title: 睿剛電訊｜攸泰科技旗下強固型平板與車載電腦領導品牌
+    title: 攸泰科技114年度年報
+    url: https://cdn.financialreports.eu/financialreports/media/filings/52665/2026/RNS/52665_rns_2026-05-13_0f27ba9c-cee3-459f-aa52-e515a914937c.pdf#page=66
+  tw.6928#e02:
+    locator: 第62頁，營業比重
+    published_date: '2026-05-13'
+    publisher: 攸泰科技股份有限公司
+    quote_check: found
+    title: 攸泰科技114年度年報
+    url: https://cdn.financialreports.eu/financialreports/media/filings/52665/2026/RNS/52665_rns_2026-05-13_0f27ba9c-cee3-459f-aa52-e515a914937c.pdf#page=66
+  tw.6928#e03:
+    locator: 第62頁，營業比重
+    published_date: '2026-05-13'
+    publisher: 攸泰科技股份有限公司
+    quote_check: found
+    title: 攸泰科技114年度年報
+    url: https://cdn.financialreports.eu/financialreports/media/filings/52665/2026/RNS/52665_rns_2026-05-13_0f27ba9c-cee3-459f-aa52-e515a914937c.pdf#page=66
+  tw.6928#e04:
+    locator: 第62頁，業務範圍
+    published_date: '2026-05-13'
+    publisher: 攸泰科技股份有限公司
+    quote_check: unreachable
+    title: 攸泰科技114年度年報
+    url: https://financialfilings.com/filings/uti-6928/annual-report/2026/46361601/
+  tw.6928#e05:
+    locator: 品牌精神
+    published_date: null
+    publisher: 攸泰科技股份有限公司
+    quote_check: found
+    title: 攸泰科技｜關於我們
+    url: https://www.ubiqconn.com/tw/about-us
+  tw.6928#e06:
+    locator: 第63頁，公司目前之商品，海事
+    published_date: '2026-05-13'
+    publisher: 攸泰科技股份有限公司
+    quote_check: found
+    title: 攸泰科技114年度年報
+    url: https://cdn.financialreports.eu/financialreports/media/filings/52665/2026/RNS/52665_rns_2026-05-13_0f27ba9c-cee3-459f-aa52-e515a914937c.pdf#page=67
+  tw.6928#e07:
+    locator: 第74頁，113年度研發項目
+    published_date: '2026-05-13'
+    publisher: 攸泰科技股份有限公司
+    quote_check: found
+    title: 攸泰科技114年度年報
+    url: https://cdn.financialreports.eu/financialreports/media/filings/52665/2026/RNS/52665_rns_2026-05-13_0f27ba9c-cee3-459f-aa52-e515a914937c.pdf#page=78
+  tw.6928#e08:
+    locator: 第74頁，113年度研發項目
+    published_date: '2026-05-13'
+    publisher: 攸泰科技股份有限公司
+    quote_check: found
+    title: 攸泰科技114年度年報
+    url: https://cdn.financialreports.eu/financialreports/media/filings/52665/2026/RNS/52665_rns_2026-05-13_0f27ba9c-cee3-459f-aa52-e515a914937c.pdf#page=78
+  tw.6928#e09:
+    locator: 客製化衛星通訊解決方案
+    published_date: null
+    publisher: 攸泰科技股份有限公司
+    quote_check: not_found
+    title: 攸泰科技宣布於CES 2024推出最新可客製化衛星通訊解決方案
+    url: https://www.ubiqconn.com/tw/about-us/news/satcom-solutions-at-ces2024
+  tw.6928#e10:
+    locator: 第74頁，114年度研發項目
+    published_date: '2026-05-13'
+    publisher: 攸泰科技股份有限公司
+    quote_check: found
+    title: 攸泰科技114年度年報
+    url: https://cdn.financialreports.eu/financialreports/media/filings/52665/2026/RNS/52665_rns_2026-05-13_0f27ba9c-cee3-459f-aa52-e515a914937c.pdf#page=78
+  tw.6928#e11:
+    locator: 第74頁，114年度研發項目
+    published_date: '2026-05-13'
+    publisher: 攸泰科技股份有限公司
+    quote_check: found
+    title: 攸泰科技114年度年報
+    url: https://cdn.financialreports.eu/financialreports/media/filings/52665/2026/RNS/52665_rns_2026-05-13_0f27ba9c-cee3-459f-aa52-e515a914937c.pdf#page=78
+  tw.6928#e12:
+    locator: 第1頁，致股東報告書，研究發展狀況
+    published_date: '2026-05-13'
+    publisher: 攸泰科技股份有限公司
+    quote_check: found
+    title: 攸泰科技114年度年報
+    url: https://cdn.financialreports.eu/financialreports/media/filings/52665/2026/RNS/52665_rns_2026-05-13_0f27ba9c-cee3-459f-aa52-e515a914937c.pdf#page=5
+  tw.6928#e13:
+    locator: 第74頁，113年度研發項目
+    published_date: '2026-05-13'
+    publisher: 攸泰科技股份有限公司
+    quote_check: found
+    title: 攸泰科技114年度年報
+    url: https://cdn.financialreports.eu/financialreports/media/filings/52665/2026/RNS/52665_rns_2026-05-13_0f27ba9c-cee3-459f-aa52-e515a914937c.pdf#page=78
+  tw.6928#e14:
+    locator: 第39頁，母公司與最終控制者
+    published_date: null
+    publisher: 攸泰科技股份有限公司
+    quote_check: not_found
+    title: 攸泰科技112年度合併財務報告
+    url: https://www.ubiqconn.com/upload/inv_fin_year/%E6%94%B8%E6%B3%B0_112%E5%B9%B4%E5%BA%A6_%E5%90%88%E4%BD%B5%E8%B2%A1%E5%8B%99%E5%A0%B1%E5%91%8A.pdf#page=39
+  tw.6928#e15:
+    locator: 第18頁，列入合併財務報告之子公司，註1
+    published_date: '2026-05-15'
+    publisher: 大眾全球投資控股股份有限公司
+    quote_check: unreachable
+    title: 大眾全球投資控股115年第一季合併財務報告
+    url: https://financialfilings.com/filings/ficg-3701/interim-quarterly-report/2026/46375025/
+  tw.6928#e16:
+    locator: RuggON品牌
+    published_date: null
+    publisher: 攸泰科技股份有限公司
+    quote_check: found
+    title: 睿剛電訊｜攸泰科技子公司
     url: https://www.ubiqconn.com/tw/about-us/ruggon
-  tw.6928#e6:
-    locator: 集團介紹，第2段
+  tw.6928#e17:
+    locator: 合併個體，註6
     published_date: null
     publisher: 大眾全球投資控股股份有限公司
     quote_check: found
-    title: 集團介紹
-    url: https://www.ficg.com.tw/company-profile/
-  tw.6928#e7:
-    locator: 第5頁，關於攸泰／主要產品
-    published_date: '2026-07-21'
+    title: 大眾全球投資控股114年第一季合併財務報告
+    url: https://www.ficg.com.tw/cn/wp-content/uploads/2025/05/Final%E7%94%A8%E5%8D%B0%E5%A4%A7%E7%9C%BE%E6%8A%95%E6%8E%A7.2025%E5%90%88%E4%BD%B5%E7%AC%AC%E4%B8%80%E5%AD%A3.20250331.FS_.AllReport.CHT_.pdf#page=19
+  tw.6928#e18:
+    locator: 第19頁，列入合併財務報告之子公司，註6
+    published_date: '2026-05-15'
+    publisher: 大眾全球投資控股股份有限公司
+    quote_check: unreachable
+    title: 大眾全球投資控股115年第一季合併財務報告
+    url: https://financialfilings.com/filings/ficg-3701/interim-quarterly-report/2026/46375025/
+  tw.6928#e19:
+    locator: 第19頁，列入合併財務報告之子公司，註7
+    published_date: '2026-05-15'
+    publisher: 大眾全球投資控股股份有限公司
+    quote_check: unreachable
+    title: 大眾全球投資控股115年第一季合併財務報告
+    url: https://financialfilings.com/filings/ficg-3701/interim-quarterly-report/2026/46375025/
+  tw.6928#e20:
+    locator: 第62頁，業務範圍
+    published_date: '2026-05-13'
     publisher: 攸泰科技股份有限公司
+    quote_check: unreachable
+    title: 攸泰科技114年度年報
+    url: https://financialfilings.com/filings/uti-6928/annual-report/2026/46361601/
+  tw.6928#e21:
+    locator: 簽約照片說明
+    published_date: '2024-02-27'
+    publisher: 自由財經
     quote_check: found
-    title: 攸泰科技2026年Q1法人說明會
-    url: https://mopsov.twse.com.tw/nas/STR/692820260720M001.pdf
-  tw.6928#e8:
-    locator: 第5頁，關於攸泰／主要產品
-    published_date: '2026-07-21'
-    publisher: 攸泰科技股份有限公司
-    quote_check: found
-    title: 攸泰科技2026年Q1法人說明會
-    url: https://mopsov.twse.com.tw/nas/STR/692820260720M001.pdf
-  tw.6928#e9:
-    locator: 海事應用介紹及解決方案
+    title: 大眾控旗下攸泰攜手工研院 明年Q2斬獲衛星設備新進度
+    url: https://ec.ltn.com.tw/article/breakingnews/4591093
+  tw.6928#e22:
+    locator: 提升台灣衛星產業韌性 建立自研自產能力
     published_date: null
-    publisher: 攸泰科技
+    publisher: 攸泰科技股份有限公司，刊於中央社訊息平台
     quote_check: found
-    title: 攸泰科技：您的海事應用解決方案專家，驅動航行連結與安全
-    url: https://www.ubiqconn.com/tw/applications/maritime
+    title: 攸泰科技躍上2024 APSCC國際舞台 宣揚台灣科技競爭力
+    url: https://www.cna.com.tw/postwrite/chi/386598
+  tw.6928#e23:
+    locator: 新聞稿末段，贊助合作夥伴名單
+    published_date: '2026-11-09'
+    publisher: 國家太空中心
+    quote_check: not_found
+    title: 台灣太空國際年會TASTI 2026開幕
+    url: https://www.tasa.org.tw/zh-TW/announcements/detail/bddc1ad7-5086-4b72-9d6a-e15daa86062b
+  tw.6928#e24:
+    locator: 內文，主辦單位與贊助夥伴
+    published_date: '2026-11-09'
+    publisher: 經濟日報
+    quote_check: found
+    title: 投資太空！台灣TASTI 2026登場
+    url: https://udn.com/news/story/7240/9866868
+  tw.6928#e25:
+    locator: 內文首段
+    published_date: '2024-03-26'
+    publisher: 歐姆佳科技股份有限公司
+    quote_check: found
+    title: 攸泰科技攜手歐姆佳科技開發衛星效能質檢測設備
+    url: https://www.ohmplus.com/zh-tw/news/%E6%90%B6%E6%94%BB%E5%A4%9A%E8%BB%8C%E9%81%93%E8%A1%9B%E6%98%9F%E9%80%9A%E8%A8%8A%E5%95%86%E6%A9%9F-%E6%94%B8%E6%B3%B0%E6%94%9C%E6%89%8B%E6%AD%90%E5%A7%86%E4%BD%B3%E9%96%8B%E7%99%BC%E8%A1%9B%E6%98%9F%E6%95%88%E8%83%BD%E8%B3%AA%E6%AA%A2%E6%B8%AC%E8%A8%AD%E5%82%99
+  tw.6928#e26:
+    locator: 內文，海事衛星通訊合作
+    published_date: '2024-11-04'
+    publisher: 知新聞
+    quote_check: found
+    title: 攸泰科技低軌衛星通訊產品 將前進商用船舶國際展覽搶商機
+    url: https://www.knews.com.tw/news/81E22E18AE3915C27306C30451D61DF5
+  tw.6928#e27:
+    locator: 新聞稿副標
+    published_date: '2025-03-12'
+    publisher: 攸泰科技股份有限公司
+    quote_check: found
+    title: 攸泰科技：透過收購E3 Displays擴大全球市場版圖
+    url: https://www.ubiqconn.com/tw/about-us/news/acquires-e3-displays
+  tw.6928#e28:
+    locator: 公告第3至4項，收購標的與交易相對人
+    published_date: '2025-11-28'
+    publisher: 攸泰科技股份有限公司，MoneyDJ轉載公開資訊觀測站公告
+    quote_check: found
+    title: 補充公告代子公司公告收購E3 Displays, LLC公司
+    url: https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=0d9d4ecf-9f60-43f0-9344-09692e1c947c
+  tw.6928#e29:
+    locator: 公告第7項，交易價金
+    published_date: '2025-11-28'
+    publisher: 攸泰科技股份有限公司，MoneyDJ轉載公開資訊觀測站公告
+    quote_check: found
+    title: 補充公告代子公司公告收購E3 Displays, LLC公司
+    url: https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=0d9d4ecf-9f60-43f0-9344-09692e1c947c
+  tw.6928#e30:
+    locator: 第42頁，重大之期後事項第2項
+    published_date: null
+    publisher: 大眾全球投資控股股份有限公司
+    quote_check: found
+    title: 大眾全球投資控股113年度個體財務報告
+    url: https://www.ficg.com.tw/wp-content/uploads/2025/04/%E5%A4%A7%E7%9C%BE%E6%8A%95%E6%8E%A7113Q4%E5%80%8B%E9%AB%94%E8%B2%A1%E5%A0%B1.pdf#page=42
+  tw.6928#e31:
+    locator: 公告第5至7項，使用權資產及租賃對象
+    published_date: '2026-11-05'
+    publisher: 攸泰科技股份有限公司，MoneyDJ轉載公開資訊觀測站公告
+    quote_check: found
+    title: 攸泰科技公告向關係人取得不動產使用權資產
+    url: https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=25e6fe23-e62f-4eea-bc54-bbe7fbee8eee
+  tw.6928#e32:
+    locator: 公告第5至7項，使用權資產及租賃對象
+    published_date: '2026-11-05'
+    publisher: 攸泰科技股份有限公司，MoneyDJ轉載公開資訊觀測站公告
+    quote_check: found
+    title: 攸泰科技代子公司睿剛電訊公告向關係人取得不動產使用權資產
+    url: https://tcfhcsec.moneydj.com/z/zf/zfz/zfz_A90890A1-6E2E-45D1-9D3C-032DE63C2FD6.djhtm
+  tw.6928#e33:
+    locator: 公告第1、2及5項，證券、交易期間與金額
+    published_date: '2026-03-18'
+    publisher: 攸泰科技股份有限公司，MoneyDJ轉載公開資訊觀測站公告
+    quote_check: found
+    title: 攸泰科技公告一年內累積取得同一有價證券達實收資本額20%
+    url: https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=ea7f7253-e832-4e44-b57b-f3dad2674501
+  tw.6928#e34:
+    locator: 主旨，證券種類及代號
+    published_date: '2025-07-22'
+    publisher: 臺灣證券交易所
+    quote_check: found
+    title: 台新金公司辛種記名式特別股上市開始買賣公告
+    url: https://www.twse.com.tw/rwd/zh/announcement/announcement_detail?id=47CFA14B66E411F0AC832D9568472C08&response=html
+  tw.6928#e35:
+    locator: 承銷商評估報告，關係人銷貨，大眾電腦
+    published_date: null
+    publisher: 攸泰科技股份有限公司
+    quote_check: found
+    title: 攸泰科技股票初次上市公開說明書
+    url: https://www.kgi.com.tw/zh-tw/-/media/files/kgis/3_2_6_ipo/competitive-bidding/6928-3.pdf#page=709
+  tw.6928#e36:
+    locator: 承銷商評估報告，攸泰科技對睿剛電訊之銷貨
+    published_date: null
+    publisher: 攸泰科技股份有限公司
+    quote_check: found
+    title: 攸泰科技股票初次上市公開說明書
+    url: https://www.kgi.com.tw/zh-tw/-/media/files/kgis/3_2_6_ipo/competitive-bidding/6928-3.pdf#page=709
+  tw.6928#e37:
+    locator: 承銷商評估報告，關係人進貨，PBI
+    published_date: null
+    publisher: 攸泰科技股份有限公司
+    quote_check: found
+    title: 攸泰科技股票初次上市公開說明書
+    url: https://www.kgi.com.tw/zh-tw/-/media/files/kgis/3_2_6_ipo/competitive-bidding/6928-3.pdf#page=710
+  tw.6928#e38:
+    locator: 承銷商評估報告，關係人進貨，廣上
+    published_date: null
+    publisher: 攸泰科技股份有限公司
+    quote_check: found
+    title: 攸泰科技股票初次上市公開說明書
+    url: https://www.kgi.com.tw/zh-tw/-/media/files/kgis/3_2_6_ipo/competitive-bidding/6928-3.pdf#page=710
+  tw.6928#e39:
+    locator: 承銷商評估報告，製造費用與委外加工費，才眾
+    published_date: null
+    publisher: 攸泰科技股份有限公司
+    quote_check: found
+    title: 攸泰科技股票初次上市公開說明書
+    url: https://www.kgi.com.tw/zh-tw/-/media/files/kgis/3_2_6_ipo/competitive-bidding/6928-3.pdf#page=711

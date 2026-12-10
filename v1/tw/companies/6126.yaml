@@ -18,130 +18,874 @@ industry:
   l3_name: 連接器與線材
   l3_name_en: Connectors & Cables
 primary_chain_position: midstream
-summary_short: 製造與銷售電子連接器，涵蓋電源、USB、影音及防水產品。
-summary_long: 信音以電子連接器製造與銷售為主，產品涵蓋直流電源、USB Type-C、影音及防水連接器。2026年上半年，筆電等個人電腦應用占營收40%，汽車與交通占34%，消費電子與智慧家電占16%，能源與儲能占9%。防水產品另有圓形連接器、儲能大電流及電動自行車用系列，其中電動自行車與LEV系列具高電流與防水設計。集團子公司包括信音電子（中國）股份有限公司，官網說明其負責大陸工廠營運中心的日常營運與組織管理。
+summary_short: 研發、製造及銷售電子連接器，主要應用於筆電、消費電子及車用電子。
+summary_long: 信音研發、製造及銷售電源與訊號連接器，產品應用涵蓋筆記型電腦、消費性電子、車用電子及新能源設備。2025年電子連接器占集團營收98.39%，電子模組類產品占1.61%。依2026年上半年應用別營收，筆電占40%，車用電子占34%。信音提供AI伺服器用高速連接器，低軌衛星接收器用RJ45跳線亦已進入量產。信音電子（中國）於2025年收購東莞市國聯電子八成股權，台灣信音於2026年取得高速電子零件設計公司宣帆電子的控制權。
 segments:
 - evidence_ids:
-  - e2
-  id: seg_pc
-  name: 筆電等個人電腦
-  period: 2026H1
-  revenue_share_pct: 40
+  - e_mix
+  id: connectors
+  name: 電子連接器
+  period: '2025'
+  revenue_share_pct: 98.39
 - evidence_ids:
-  - e2
-  id: seg_auto
-  name: 汽車與交通
-  period: 2026H1
-  revenue_share_pct: 34
-- evidence_ids:
-  - e2
-  id: seg_consumer
-  name: 消費電子與智慧家電
-  period: 2026H1
-  revenue_share_pct: 16
-- evidence_ids:
-  - e2
-  id: seg_energy
-  name: 能源與儲能
-  period: 2026H1
-  revenue_share_pct: 9
+  - e_mix
+  id: modules
+  name: 電子模組類產品
+  period: '2025'
+  revenue_share_pct: 1.61
 main_theme: theme.ev
 themes:
 - also: []
   stage: parts
   theme: theme.ev
   tier: midstream
+- also: []
+  stage: components
+  theme: theme.robotics
+  tier: upstream
+- also: []
+  stage: components
+  theme: theme.ai_server
+  tier: midstream
+- also: []
+  stage: it
+  theme: theme.data_center
+  tier: midstream
+- also: []
+  stage: components
+  theme: theme.leo_satellite
+  tier: upstream
 relations:
-  subsidiaries:
-  - as_of: 2026-10
+  customers:
+  - as_of: '2025-12-22'
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 中國營運子公司
+    detail: 車用連接器及模組的終端車廠
     details:
-    - 中國營運子公司
-    edge: e5770c5457f47
-    evidence_level: primary
-    id: org.信音電子-中國-股份有限公司
-    name: 信音電子（中國）股份有限公司
+    - 車用連接器及模組的終端車廠
+    edge: effb06205f68b
+    evidence_level: media
+    id: eu.BMW
+    name: ＢＭＷ
     ranking_basis: unranked
     share_basis: null
     share_pct: null
     weight: 1
+  - as_of: '2025-12-22'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 車用連接器及模組的終端車廠
+    details:
+    - 車用連接器及模組的終端車廠
+    edge: e9f460e2f4186
+    evidence_level: media
+    id: eu.MBG
+    name: 賓士
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2025-12-22'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 車用連接器及模組的終端車廠
+    details:
+    - 車用連接器及模組的終端車廠
+    edge: e7afbab36f8e7
+    evidence_level: media
+    id: eu.P911
+    name: 保時捷（Porsche）
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2026-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 電子連接器品牌客戶
+    details:
+    - 電子連接器品牌客戶
+    edge: e604d611b04e1
+    evidence_level: primary
+    id: org.dyson
+    name: Dyson
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2026-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 電子連接器品牌客戶
+    details:
+    - 電子連接器品牌客戶
+    edge: e897d37938d77
+    evidence_level: primary
+    id: org.jabra
+    name: Jabra
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2026-10
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 電子零件批發通路
+    details:
+    - 電子零件批發通路
+    edge: e6ad997f92557
+    evidence_level: primary
+    id: org.singatron-enterprise-usa
+    name: Singatron Enterprise Co. Ltd. (USA)
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2025-12-22'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 車用連接器及模組的終端車廠
+    details:
+    - 車用連接器及模組的終端車廠
+    edge: ea5084af619b7
+    evidence_level: media
+    id: org.skoda-auto
+    name: Skoda
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2026-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 筆電連接器代工客戶
+    details:
+    - 筆電連接器代工客戶
+    edge: e7ac49b66256a
+    evidence_level: primary
+    id: org.富士康
+    name: 富士康
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2026-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 官網列名的品牌與代工客戶
+    details:
+    - 官網列名的品牌與代工客戶
+    edge: e4bbdf47c41fd
+    evidence_level: primary
+    id: org.華寶
+    name: 華寶
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2026-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 筆電連接器代工客戶
+    details:
+    - 筆電連接器代工客戶
+    edge: e1ff2a743e667
+    evidence_level: primary
+    id: tw.2324
+    name: 仁寶
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2026-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 筆電連接器品牌客戶
+    details:
+    - 筆電連接器品牌客戶
+    edge: e5f7fc4116f86
+    evidence_level: primary
+    id: tw.2357
+    name: 華碩
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2026-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 筆電連接器代工客戶
+    details:
+    - 筆電連接器代工客戶
+    edge: e50332f26fd60
+    evidence_level: primary
+    id: tw.2382
+    name: 廣達
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2026-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 筆電連接器代工客戶
+    details:
+    - 筆電連接器代工客戶
+    edge: e5407ff75034b
+    evidence_level: primary
+    id: tw.3231
+    name: 緯創
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2023-08-11'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 電子連接器客戶
+    details:
+    - 電子連接器客戶
+    edge: e6c4a856d16cc
+    evidence_level: media
+    id: us.AMZN
+    name: Amazon
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2023-08-11'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 電子連接器品牌客戶
+    details:
+    - 電子連接器品牌客戶
+    edge: e442e966aff0e
+    evidence_level: primary
+    id: us.DELL
+    name: Dell
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2023-08-11'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 電子連接器品牌客戶
+    details:
+    - 電子連接器品牌客戶
+    edge: e97628e0eb45f
+    evidence_level: primary
+    id: us.HPQ
+    name: HP
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  partners:
+  - as_of: 2026-10
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 美國及加拿大商標授權
+    details:
+    - 美國及加拿大商標授權
+    edge: ee6a71751c12b
+    evidence_level: primary
+    id: org.singatron-enterprise-usa
+    name: Singatron Enterprise Co. Ltd. (USA)
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  subsidiaries:
+  - as_of: 2026-06
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 間接持股的連接器製造及銷售子公司
+    details:
+    - 間接持股的連接器製造及銷售子公司
+    edge: e38ac870bf3d3
+    evidence_level: primary
+    id: cn.301329
+    name: 信音電子(中國)股份有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2026-06
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 車用連接器與線束子公司
+    details:
+    - 車用連接器與線束子公司
+    edge: e8f184f855e01
+    evidence_level: primary
+    id: org.dongguan-guolian-electronics
+    name: 東莞市國聯電子有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2026-06
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 泰國連接器製造及銷售子公司
+    details:
+    - 泰國連接器製造及銷售子公司
+    edge: e9e28fc8ada1a
+    evidence_level: primary
+    id: org.singatron-electronic-thailand
+    name: SINGATRON ELECTRONIC (THAILAND) CO., LTD.
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2026-06
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 香港投資控股子公司
+    details:
+    - 香港投資控股子公司
+    edge: e9be84da52ecb
+    evidence_level: primary
+    id: org.singatron-hong-kong-international-holding
+    name: SINGATRON (HONG KONG) INTERNATIONAL HOLDING LIMITED
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2026-06
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 高速應用電子零件設計子公司
+    details:
+    - 高速應用電子零件設計子公司
+    edge: e87805d27248f
+    evidence_level: primary
+    id: org.xuanfan-electronics
+    name: 宣帆電子股份有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  suppliers:
+  - as_of: 2025-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 連接器原料
+    details:
+    - 連接器原料
+    edge: e3b360ad3c0ab
+    evidence_level: primary
+    id: org.suzhou-wuren-electronic-technology
+    name: 蘇州伍仁電子科技有限公司
+    ranking_basis: disclosed
+    share_basis: purchases
+    share_pct: 4.05
+    weight: 1
+  - as_of: 2026-10
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 自動化設備
+    details:
+    - 自動化設備
+    edge: e411ef2a9719b
+    evidence_level: primary
+    id: org.sufengping-automation-kunshan
+    name: 素丰平自動化設備（昆山）有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2025-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 連接器原料
+    details:
+    - 連接器原料
+    edge: e69da365dc19b
+    evidence_level: primary
+    id: org.世勳
+    name: 世勳
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2025-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 連接器原料
+    details:
+    - 連接器原料
+    edge: ecdce38c952e0
+    evidence_level: primary
+    id: org.森聯精密
+    name: 森聯精密
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2025-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 連接器原料
+    details:
+    - 連接器原料
+    edge: e5cdfc373d2f3
+    evidence_level: primary
+    id: org.沃崎
+    name: 沃崎
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2025-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 連接器原料
+    details:
+    - 連接器原料
+    edge: edc673feabe05
+    evidence_level: primary
+    id: org.禾創
+    name: 禾創
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-09-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 關係人銷貨
+    details:
+    - 關係人銷貨
+    edge: e18c39b358f1b
+    evidence_level: primary
+    id: tw.3338
+    name: 泰碩
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  transactions:
+  - amount: 新台幣659,954,630元
+    as_of: 2026-06
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 信音公開市場投資泰碩案結案
+    details:
+    - 信音公開市場投資泰碩案結案
+    - 信音追加股權投資案
+    - 泰碩電子初始股權投資結案
+    - 董事會通過加碼泰碩電子
+    edge: e86e96e60bf45
+    event_date: '2024-08-06'
+    events:
+    - amount: 新台幣250,000仟元（核准上限）
+      detail: 信音追加股權投資案
+      event_date: '2024-08-13'
+    - amount: 不超過新台幣250,000仟元
+      detail: 董事會通過加碼泰碩電子
+      event_date: '2024-08-13'
+    - amount: 新台幣659,954,630元
+      detail: 信音公開市場投資泰碩案結案
+      event_date: '2024-08-06'
+    evidence_level: primary
+    id: tw.3338
+    name: 泰碩
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 2
+  - amount: 人民幣2.2億元
+    as_of: 2026-06
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 信音電子（中國）收購東莞國聯80%股權
+    details:
+    - 信音電子（中國）收購東莞國聯80%股權
+    edge: ee2a2dd09ef0e
+    event_date: '2025-10-23'
+    events:
+    - amount: 人民幣2.2億元
+      detail: 信音電子（中國）收購東莞國聯80%股權
+      event_date: '2025-10-23'
+    evidence_level: primary
+    id: org.dongguan-guolian-electronics
+    name: 東莞市國聯電子有限公司
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: 泰銖3,600萬元
+    as_of: '2024-05-16'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 間接投資設立泰國子公司
+    details:
+    - 間接投資設立泰國子公司
+    edge: eea956cff66fd
+    event_date: '2024-04-29'
+    events:
+    - amount: 泰銖3,600萬元
+      detail: 間接投資設立泰國子公司
+      event_date: '2024-04-29'
+    evidence_level: primary
+    id: org.singatron-electronic-thailand
+    name: SINGATRON ELECTRONIC (THAILAND) CO., LTD.
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: 人民幣8,700仟元
+    as_of: 2025-10
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 信音電子（中國）投資自動化設備廠
+    details:
+    - 信音電子（中國）投資自動化設備廠
+    edge: e63ad0cdac671
+    event_date: '2025-08-07'
+    events:
+    - amount: 人民幣8,700仟元
+      detail: 信音電子（中國）投資自動化設備廠
+      event_date: '2025-08-07'
+    evidence_level: primary
+    id: org.sufengping-automation-kunshan
+    name: 素丰平自動化設備（昆山）有限公司
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: 新台幣4,000萬元
+    as_of: 2026-06
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 現金收購宣帆電子58.37%股權
+    details:
+    - 現金收購宣帆電子58.37%股權
+    edge: e5fb8df4f36d8
+    event_date: '2025-10-30'
+    events:
+    - amount: 新台幣4,000萬元
+      detail: 現金收購宣帆電子58.37%股權
+      event_date: '2025-10-30'
+    evidence_level: primary
+    id: org.xuanfan-electronics
+    name: 宣帆電子股份有限公司
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: 新台幣580,000,000元（不含營業稅）
+    as_of: '2026-01-14'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 新竹湖口土地及建物
+    details:
+    - 新竹湖口土地及建物
+    edge: ed6e4ee88fc6a
+    event_date: '2026-01-14'
+    events:
+    - amount: 新台幣580,000,000元（不含營業稅）
+      detail: 新竹湖口土地及建物
+      event_date: '2026-01-14'
+    evidence_level: primary
+    id: tw.1593
+    name: 祺驊
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+unresolved_mentions:
+- 信音2025年年報的電子連接器客戶A公司，占2025年集團銷貨淨額14.86%。
+- 信音2025年年報的電子連接器客戶B公司，占2024年集團銷貨淨額10.55%…
+- 信音2025年年報所稱導入智慧倉儲及低軌衛星應用的美系品牌客戶。
+- 東莞市國聯電子新聞稿所稱中國主要新能源車品牌及國際連接器大廠。
+- 泰國廠用地的出售方及交易對價。
 website: www.singatron.com.tw
 tax_id: '47122187'
 incorporated: '1976-08-25'
 listed: '2002-01-18'
-as_of: '2026-10-23'
+as_of: '2026-12-03'
 confidence: ai_cross_checked
 has_research: true
 evidence:
-  tw.6126#e10:
-    locator: 應用介紹前摘要
-    published_date: null
-    publisher: 信音企業股份有限公司
-    quote_check: found
-    title: 應用範疇－電動自行車
-    url: https://www.singatron.com.tw/tw/application-detail/EBike
-  tw.6126#e11:
-    locator: 李岳峯總經理介紹
-    published_date: null
-    publisher: 信音企業股份有限公司
-    quote_check: found
-    title: 公司治理－經營團隊
-    url: https://www.singatron.com.tw/tw/investor/governance
-  tw.6126#e2:
-    locator: 第7頁WECAN應用定義；第8頁產業營收占比趨勢，E、C、A、N依序對應能源、消費電子、汽車及個人電腦
+  tw.6126#e_application_mix:
+    locator: 第27頁，2026年及2025年上半年產業營收金額及占比
     published_date: '2026-10-08'
     publisher: 信音企業股份有限公司
+    quote_check: not_found
+    title: 信音2026法說會簡報
+    url: https://www.singatron.com.tw/upload/2026_10_08/3_20261008014301nt8vfh87Z0.pdf#page=27
+  tw.6126#e_auto_customers:
+    locator: 正文車用市場段
+    published_date: '2025-12-22'
+    publisher: 經濟日報
     quote_check: found
-    title: 信音企業股份有限公司2026Q2法說會簡報
-    url: https://www.singatron.com.tw/upload/2026_10_08/3_20261008014301nt8vfh87Z0.pdf
-  tw.6126#e3:
-    locator: 第4頁／集團里程碑
-    published_date: '2026-10-08'
+    title: 信音多路並進 推升獲利
+    url: https://money.udn.com/money/amp/story/11074/9217513
+  tw.6126#e_business:
+    locator: 第106頁，營業範圍
+    published_date: '2026-04-10'
     publisher: 信音企業股份有限公司
     quote_check: found
-    title: 信音企業股份有限公司2026Q2法說會簡報
-    url: https://www.singatron.com.tw/upload/2026_10_08/3_20261008014301nt8vfh87Z0.pdf
-  tw.6126#e4:
-    locator: 產品介紹／DIP型式
+    title: 信音企業股份有限公司民國一一四年度年報
+    url: https://www.singatron.com.tw/public/upload/2026_07_15/3_20260715035834q6cmjltm80.pdf#page=110
+  tw.6126#e_chain:
+    locator: 中游說明及連接器設計、組裝及製造公司列表的信音條目
+    published_date: null
+    publisher: 證券櫃檯買賣中心
+    quote_check: found
+    title: 產業價值鏈資訊平台　連接器產業鏈簡介
+    url: https://ic.tpex.org.tw/introduce.php?ic=K000
+  tw.6126#e_china_sub:
+    locator: 第15頁，合併概況，列入合併財務報告之子公司
+    published_date: '2026-08-07'
+    publisher: 信音企業股份有限公司
+    quote_check: found
+    title: 信音企業股份有限公司及子公司2026年第二季合併財務報告
+    url: https://www.singatron.com.tw/download/0326102707pw771646?open=1#page=15
+  tw.6126#e_group_customers:
+    locator: 關於信音
     published_date: null
     publisher: 信音企業股份有限公司
     quote_check: found
-    title: DC Power Jack連接器－產品介紹
-    url: https://www.singatron.com.tw/tw/product-detail/item1
-  tw.6126#e5:
-    locator: 首頁產品分類
+    title: 信音企業人才招募
+    url: https://www.singatron.com.tw/public/tw/career
+  tw.6126#e_guolian_business:
+    locator: 國聯電子專注車用連接技術，具備深厚產業基礎
+    published_date: '2025-11-13'
+    publisher: 信音企業股份有限公司
+    quote_check: found
+    title: 信音入股國聯電子推進高頻高速連接技術，邁向新能源車時代
+    url: https://www.singatron.com.tw/public/tw/news-detail/grow-link?category=AllNews
+  tw.6126#e_guolian_china_date:
+    locator: 第1頁，股份收購基本情況
+    published_date: '2026-04-11'
+    publisher: 信音電子（中國）股份有限公司
+    quote_check: found
+    title: 關于東莞市國聯電子有限公司2025年度業績承諾實現情況的公告
+    url: https://static.cninfo.com.cn/finalpage/2026-04-11/1225095181.PDF#page=1
+  tw.6126#e_guolian_close:
+    locator: 第53頁，東莞市國聯電子有限公司之收購
+    published_date: '2026-08-07'
+    publisher: 信音企業股份有限公司
+    quote_check: found
+    title: 信音企業股份有限公司及子公司2026年第二季合併財務報告
+    url: https://www.singatron.com.tw/download/0326102707pw771646?open=1#page=53
+  tw.6126#e_guolian_deal:
+    locator: 第53頁，企業合併，東莞市國聯電子有限公司之收購
+    published_date: '2026-08-07'
+    publisher: 信音企業股份有限公司
+    quote_check: found
+    title: 信音企業股份有限公司及子公司2026年第二季合併財務報告
+    url: https://www.singatron.com.tw/download/0326102707pw771646?open=1#page=53
+  tw.6126#e_guolian_sub:
+    locator: 第15至16頁，子公司表所列國聯公司與收購註2
+    published_date: '2026-08-07'
+    publisher: 信音企業股份有限公司
+    quote_check: found
+    title: 信音企業股份有限公司及子公司2026年第二季合併財務報告
+    url: https://www.singatron.com.tw/download/0326102707pw771646?open=1#page=15
+  tw.6126#e_hk_sub:
+    locator: 第14至15頁，子公司表，BVI持有香港控股100%，香港控股持有信音電子（中國）61.1986%
+    published_date: '2026-08-07'
+    publisher: 信音企業股份有限公司
+    quote_check: found
+    title: 信音企業股份有限公司及子公司2026年第二季合併財務報告
+    url: https://www.singatron.com.tw/download/0326102707pw771646?open=1#page=15
+  tw.6126#e_hukou_annual:
+    locator: 第132頁，未來一年投資計畫，標的與交易總額
+    published_date: '2026-04-10'
+    publisher: 信音企業股份有限公司
+    quote_check: found
+    title: 信音企業股份有限公司民國一一四年度年報
+    url: https://www.singatron.com.tw/public/upload/2026_07_15/3_20260715035834q6cmjltm80.pdf#page=136
+  tw.6126#e_hukou_seller:
+    locator: 標題及公告第5至6項
+    published_date: '2026-01-14'
+    publisher: 財訊新聞
+    quote_check: found
+    title: 董事會：信音(6126)通過以總價5.8億元取得祺驊新竹湖口中勢段不動產
+    url: https://ww2.money-link.com.tw/RealtimeNews/NewsContent.aspx?PU=0009&SN=2310539002
+  tw.6126#e_leo_product:
+    locator: 第3頁，2025年度之研發計畫與成果第1項，進展欄列量產階段
+    published_date: '2026-04-10'
+    publisher: 信音企業股份有限公司
+    quote_check: found
+    title: 信音企業股份有限公司民國一一四年度年報
+    url: https://www.singatron.com.tw/public/upload/2026_07_15/3_20260715035834q6cmjltm80.pdf#page=7
+  tw.6126#e_leo_sales:
+    locator: 第1頁，致股東報告書，2025年度合併營運成果
+    published_date: '2026-04-10'
+    publisher: 信音企業股份有限公司
+    quote_check: found
+    title: 信音企業股份有限公司民國一一四年度年報
+    url: https://www.singatron.com.tw/public/upload/2026_07_15/3_20260715035834q6cmjltm80.pdf#page=5
+  tw.6126#e_mix:
+    locator: 第106頁，集團公司目前之商品項目及其營業比重
+    published_date: '2026-04-10'
+    publisher: 信音企業股份有限公司
+    quote_check: found
+    title: 信音企業股份有限公司民國一一四年度年報
+    url: https://www.singatron.com.tw/public/upload/2026_08_26/3_202608260337216nenljBV20.pdf#page=110
+  tw.6126#e_pc_customers:
+    locator: 正文信音主要產品及客戶段，元大證券收錄
+    published_date: '2023-08-11'
+    publisher: 時報資訊
+    quote_check: not_found
+    title: 《電零組》信音收購泰碩 可望成單一最大股東
+    url: https://www.yuanta.com.tw/eYuanta/Securities/News/GetAPItem?Type=StockTodayNews&id=202308110090451
+  tw.6126#e_robotics:
+    locator: 正文首段，信音說明已切入的市場
+    published_date: '2025-12-22'
+    publisher: 經濟日報
+    quote_check: found
+    title: 信音多路並進 推升獲利
+    url: https://money.udn.com/money/amp/story/11074/9217513
+  tw.6126#e_server_products:
+    locator: 技術與產品優勢
     published_date: null
     publisher: 信音企業股份有限公司
     quote_check: found
-    title: 信音企業官方網站－產品專區
-    url: https://www.singatron.com.tw/tw
-  tw.6126#e6:
-    locator: 首頁產品分類
+    title: 伺服器與資料中心應用
+    url: https://www.singatron.com.tw/tw/application-detail/AIServer
+  tw.6126#e_server_scope:
+    locator: 應用概述
     published_date: null
     publisher: 信音企業股份有限公司
     quote_check: found
-    title: 信音企業官方網站－產品專區
-    url: https://www.singatron.com.tw/tw
-  tw.6126#e7:
-    locator: 首頁產品分類
-    published_date: null
+    title: 伺服器與資料中心應用
+    url: https://www.singatron.com.tw/tw/application-detail/AIServer
+  tw.6126#e_sufengping_deal:
+    locator: 第22頁，投資關聯企業，素丰平自動化設備
+    published_date: '2026-08-07'
     publisher: 信音企業股份有限公司
     quote_check: found
-    title: 信音企業官方網站－產品專區
-    url: https://www.singatron.com.tw/tw
-  tw.6126#e8:
-    locator: 首頁產品分類
-    published_date: null
+    title: 信音企業股份有限公司及子公司2026年第二季合併財務報告
+    url: https://www.singatron.com.tw/download/0326102707pw771646?open=1#page=22
+  tw.6126#e_sufengping_stake:
+    locator: 第2頁，關聯關係
+    published_date: '2025-10-30'
+    publisher: 信音電子（中國）股份有限公司
+    quote_check: found
+    title: 關于新增2025年度日常關聯交易預計的公告
+    url: https://disc.static.szse.cn/download/disc/disk03/finalpage/2025-10-30/c7ad1903-7143-45ce-8d84-3e28fdce10b3.PDF#page=2
+  tw.6126#e_sufengping_supply:
+    locator: 第二節第二項，2026年1至10月實際發生情況，公告轉載
+    published_date: '2026-12-01'
+    publisher: 信音電子（中國）股份有限公司
+    quote_check: found
+    title: 信音電子（中國）股份有限公司關于2027年度日常關聯交易預計的公告
+    url: https://money.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?id=12731050&stockid=301329
+  tw.6126#e_suppliers:
+    locator: 第122頁，主要原料供應狀況
+    published_date: '2026-04-10'
     publisher: 信音企業股份有限公司
     quote_check: found
-    title: 信音企業官方網站－產品專區
-    url: https://www.singatron.com.tw/tw
-  tw.6126#e9:
-    locator: 首頁產品分類
-    published_date: null
+    title: 信音企業股份有限公司民國一一四年度年報
+    url: https://www.singatron.com.tw/public/upload/2026_08_26/3_202608260337216nenljBV20.pdf#page=126
+  tw.6126#e_taisol_add:
+    locator: 第21頁，採用權益法之投資，投資關聯企業
+    published_date: '2026-08-07'
     publisher: 信音企業股份有限公司
     quote_check: found
-    title: 信音企業官方網站－產品專區
-    url: https://www.singatron.com.tw/tw
+    title: 信音企業股份有限公司及子公司2026年第二季合併財務報告
+    url: https://www.singatron.com.tw/download/0326102707pw771646?open=1#page=21
+  tw.6126#e_taisol_close:
+    locator: 公開資訊觀測站重大訊息轉載，第2至7項，MoneyDJ刊登於2024年8月7日
+    published_date: '2024-08-06'
+    publisher: 信音企業股份有限公司
+    quote_check: found
+    title: 信音對泰碩股權投資案執行情形結案，實際投資金額為約6.6億元(補充)
+    url: https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=4b771fb5-bb57-4a68-a0f6-76abbec5e910
+  tw.6126#e_taisol_stake:
+    locator: 第22頁，泰碩電子期末持股及投資款
+    published_date: '2026-08-07'
+    publisher: 信音企業股份有限公司
+    quote_check: found
+    title: 信音企業股份有限公司及子公司2026年第二季合併財務報告
+    url: https://www.singatron.com.tw/download/0326102707pw771646?open=1#page=22
+  tw.6126#e_terminal_brands:
+    locator: 第1-1-29頁，對終端品牌商集中度較高的風險
+    published_date: '2023-07-07'
+    publisher: 信音電子（中國）股份有限公司
+    quote_check: found
+    title: 信音電子（中國）股份有限公司首次公開發行股票並在創業板上市招股說明書
+    url: https://static.cninfo.com.cn/finalpage/2023-07-07/1217229545.PDF#page=29
+  tw.6126#e_thailand_established:
+    locator: 第26頁，投資狀況分析
+    published_date: '2025-04-11'
+    publisher: 信音電子（中國）股份有限公司
+    quote_check: found
+    title: 信音電子（中國）股份有限公司2024年年度報告
+    url: https://disc.static.szse.cn/disc/disk03/finalpage/2025-04-11/c18ddd8e-85e5-4fbc-a343-73a94f9f6fa4.PDF#page=26
+  tw.6126#e_thailand_setup:
+    locator: 第26頁，投資狀況分析
+    published_date: '2025-04-11'
+    publisher: 信音電子（中國）股份有限公司
+    quote_check: found
+    title: 信音電子（中國）股份有限公司2024年年度報告
+    url: https://disc.static.szse.cn/disc/disk03/finalpage/2025-04-11/c18ddd8e-85e5-4fbc-a343-73a94f9f6fa4.PDF#page=26
+  tw.6126#e_thailand_sub:
+    locator: 第16頁，合併概況，泰國子公司持股表及註1
+    published_date: '2026-08-07'
+    publisher: 信音企業股份有限公司
+    quote_check: found
+    title: 信音企業股份有限公司及子公司2026年第二季合併財務報告
+    url: https://www.singatron.com.tw/download/0326102707pw771646?open=1#page=16
+  tw.6126#e_us_license:
+    locator: 第四節，商標授權說明，公告轉載
+    published_date: '2026-12-01'
+    publisher: 信音電子（中國）股份有限公司
+    quote_check: found
+    title: 信音電子（中國）股份有限公司關于2027年度日常關聯交易預計的公告
+    url: https://money.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?id=12731050&stockid=301329
+  tw.6126#e_us_sales:
+    locator: 第二節第二項，2026年1至10月實際發生情況，公告轉載
+    published_date: '2026-12-01'
+    publisher: 信音電子（中國）股份有限公司
+    quote_check: found
+    title: 信音電子（中國）股份有限公司關于2027年度日常關聯交易預計的公告
+    url: https://money.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?id=12731050&stockid=301329
+  tw.6126#e_wuren:
+    locator: 第18頁，前五名供應商資料
+    published_date: '2026-04-11'
+    publisher: 信音電子（中國）股份有限公司
+    quote_check: found
+    title: 信音電子（中國）股份有限公司2025年年度報告
+    url: https://disc.static.szse.cn/disc/disk03/finalpage/2026-04-11/3786084a-0a35-4e13-a876-c27e2a03cb24.PDF#page=18
+  tw.6126#e_xuanfan_close:
+    locator: 第57頁，宣帆電子股份有限公司之收購
+    published_date: '2026-08-07'
+    publisher: 信音企業股份有限公司
+    quote_check: found
+    title: 信音企業股份有限公司及子公司2026年第二季合併財務報告
+    url: https://www.singatron.com.tw/download/0326102707pw771646?open=1#page=57
+  tw.6126#e_xuanfan_deal:
+    locator: 第56頁，宣帆電子股份有限公司之收購
+    published_date: '2026-08-07'
+    publisher: 信音企業股份有限公司
+    quote_check: found
+    title: 信音企業股份有限公司及子公司2026年第二季合併財務報告
+    url: https://www.singatron.com.tw/download/0326102707pw771646?open=1#page=56
+  tw.6126#e_xuanfan_price:
+    locator: 第57頁，宣帆電子收購對價表，單位為新台幣仟元
+    published_date: '2026-08-07'
+    publisher: 信音企業股份有限公司
+    quote_check: not_found
+    title: 信音企業股份有限公司及子公司2026年第二季合併財務報告
+    url: https://www.singatron.com.tw/download/0326102707pw771646?open=1#page=57
+  tw.6126#e_xuanfan_sub:
+    locator: 第14頁，列入合併財務報告之子公司，宣帆電子列
+    published_date: '2026-08-07'
+    publisher: 信音企業股份有限公司
+    quote_check: found
+    title: 信音企業股份有限公司及子公司2026年第二季合併財務報告
+    url: https://www.singatron.com.tw/download/0326102707pw771646?open=1#page=14

@@ -18,33 +18,33 @@ industry:
   l3_name: 工業電腦與嵌入式系統
   l3_name_en: Industrial PCs & Embedded Systems
 primary_chain_position: not_applicable
-summary_short: 主要銷售強固型無風扇工業電腦、邊緣AI電腦及垂直應用運算產品。
-summary_long: 宸曜主要銷售工業電腦與嵌入式運算產品。2024年營收以AI邊緣運算電腦占41.20%最多，強固型無風扇寬溫工業電腦占39.67%，另有垂直市場應用電腦及I/O卡、週邊產品。NRU系列採用Jetson Orin NX，提供無風扇邊緣AI運算，官網亦將其列入自主移動機器人應用。FLYC-300是針對無人機與無人地面載具設計的任務電腦。年報並列有美國、德國子公司，以及間接持有的上海子公司。
+summary_short: 設計製造工業電腦，主要營收來自AI邊緣運算與強固型無風扇電腦。
+summary_long: 宸曜設計製造工業電腦。2025年營收以AI邊緣運算電腦占41.02%居首，強固型無風扇寬溫工業電腦占33.86%，垂直市場應用電腦占20.25%，I/O卡、週邊產品及其他占4.87%。旗下Jetson Orin強固電腦支援TIER IV車用相機，另有供倉儲、物流與農業自主移動機器人使用的邊緣運算平台。美國、德國及韓國子公司從事工業電腦銷售相關服務，上海子公司從事工業電腦製造及銷售相關服務。
 segments:
 - evidence_ids:
-  - e1
-  id: seg_rugged
-  name: 強固型無風扇寬溫工業電腦
-  period: '2024'
-  revenue_share_pct: 39.67
-- evidence_ids:
-  - e2
-  id: seg_edge_ai
+  - e02
+  id: edge_ai
   name: AI邊緣運算電腦
-  period: '2024'
-  revenue_share_pct: 41.2
+  period: '2025'
+  revenue_share_pct: 41.02
 - evidence_ids:
-  - e3
-  id: seg_vertical
+  - e02
+  id: rugged_fanless
+  name: 強固型無風扇寬溫工業電腦
+  period: '2025'
+  revenue_share_pct: 33.86
+- evidence_ids:
+  - e02
+  id: vertical
   name: 垂直市場應用電腦
-  period: '2024'
-  revenue_share_pct: 11.66
+  period: '2025'
+  revenue_share_pct: 20.25
 - evidence_ids:
-  - e4
-  id: seg_io
+  - e02
+  id: io_other
   name: I/O卡、週邊產品及其他
-  period: '2024'
-  revenue_share_pct: 7.47
+  period: '2025'
+  revenue_share_pct: 4.87
 main_theme: theme.robotics
 themes:
 - also: []
@@ -52,31 +52,182 @@ themes:
   theme: theme.robotics
   tier: midstream
 - also: []
+  stage: assembly
+  theme: theme.ai_server
+  tier: downstream
+- also: []
   stage: modules
   theme: theme.drone
   tier: midstream
+- also: []
+  stage: system
+  theme: theme.nvidia
+  tier: downstream
 relations:
-  subsidiaries:
-  - as_of: '2024-12-31'
+  competitors:
+  - as_of: '2026-12-03'
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 境外控股子公司
+    detail: 強固型邊緣AI工業電腦
     details:
-    - 境外控股子公司
-    edge: ed0ea326fe995
+    - 強固型邊緣AI工業電腦
+    edge: eea7b9b1d3560
     evidence_level: primary
-    id: org.innovation-path-intl
-    name: INNOVATION PATH INT’L LTD.
+    id: tw.6166
+    name: 凌華
     ranking_basis: unranked
     share_basis: null
     share_pct: null
     weight: 1
-  - as_of: '2024-12-31'
+  - as_of: '2026-12-03'
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 間接持有的上海子公司
+    detail: 嵌入式車載與邊緣運算電腦
     details:
-    - 間接持有的上海子公司
+    - 嵌入式車載與邊緣運算電腦
+    edge: ebf583762bff6
+    evidence_level: primary
+    id: tw.6680
+    name: 鑫創電子
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  customers:
+  - as_of: '2026-09-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 母公司對美國子公司銷貨
+    details:
+    - 母公司對美國子公司銷貨
+    edge: ec52299953e03
+    evidence_level: primary
+    id: org.neousys-technology-america
+    name: Neousys Technology America Inc.
+    ranking_basis: disclosed
+    share_basis: revenue
+    share_pct: 22.41
+    weight: 1
+  - as_of: '2026-09-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 母公司對上海子公司銷貨
+    details:
+    - 母公司對上海子公司銷貨
+    edge: eed817ef3bef2
+    evidence_level: primary
+    id: org.neousys-shanghai
+    name: 宸聯科技(上海)有限公司
+    ranking_basis: disclosed
+    share_basis: revenue
+    share_pct: 4.72
+    weight: 1
+  partners:
+  - as_of: '2026-05-13'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: GMSL2車用相機相容與應用合作
+    details:
+    - GMSL2車用相機相容與應用合作
+    edge: e2d79b9b22d61
+    evidence_level: primary
+    id: jp.593A
+    name: TIER IV, Inc.
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-12-03'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 英國工業電腦經銷
+    details:
+    - 英國工業電腦經銷
+    edge: e616286529d0b
+    evidence_level: primary
+    id: org.impulse-embedded
+    name: Impulse Embedded Limited
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2024-11-26'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 3D機器視覺整合
+    details:
+    - 3D機器視覺整合
+    edge: e8be8a2a439d5
+    evidence_level: primary
+    id: org.photoneo
+    name: Photoneo s. r. o.
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-12-03'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: Intel合作夥伴方案與嵌入式電腦展示
+    details:
+    - Intel合作夥伴方案與嵌入式電腦展示
+    edge: ed516ecc2209b
+    evidence_level: primary
+    id: us.INTC
+    name: Intel
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-04-15'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 邊緣AI軟硬體整合
+    details:
+    - 邊緣AI軟硬體整合
+    edge: ea49c72326af9
+    evidence_level: primary
+    id: us.NVDA
+    name: NVIDIA
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  subsidiaries:
+  - as_of: '2026-09-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 貝里斯投資子公司
+    details:
+    - 貝里斯投資子公司
+    edge: ed0ea326fe995
+    evidence_level: primary
+    id: org.innovation-path-intl
+    name: INNOVATION PATH INT'L LTD.
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-09-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 韓國工業電腦銷售服務子公司
+    details:
+    - 韓國工業電腦銷售服務子公司
+    edge: eeefde4b733a6
+    evidence_level: primary
+    id: org.neousys-korea
+    name: Neousys Korea Co.,Ltd.
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-09-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 上海工業電腦製造與銷售子公司
+    details:
+    - 上海工業電腦製造與銷售子公司
     edge: ed3dd3ffe3f42
     evidence_level: primary
     id: org.neousys-shanghai
@@ -85,40 +236,40 @@ relations:
     share_basis: null
     share_pct: null
     weight: 1
-  - as_of: '2024-12-31'
+  - as_of: '2026-09-30'
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 美國子公司
+    detail: 美國工業電腦銷售服務子公司
     details:
-    - 美國子公司
+    - 美國工業電腦銷售服務子公司
     edge: e95fef8363c17
     evidence_level: primary
     id: org.neousys-technology-america
-    name: NEOUSYS TECHNOLOGY AMERICA, INC.
+    name: Neousys Technology America Inc.
     ranking_basis: unranked
     share_basis: null
     share_pct: null
     weight: 1
-  - as_of: '2024-12-31'
+  - as_of: '2026-09-30'
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 德國子公司
+    detail: 德國工業電腦銷售服務子公司
     details:
-    - 德國子公司
+    - 德國工業電腦銷售服務子公司
     edge: ed350e42fbda9
     evidence_level: primary
     id: org.neousys-technology-germany
-    name: NEOUSYS TECHNOLOGY GERMANY GMBH
+    name: Neousys Technology Germany GmbH
     ranking_basis: unranked
     share_basis: null
     share_pct: null
     weight: 1
-  - as_of: '2024-12-31'
+  - as_of: '2026-09-30'
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 境外控股子公司
+    detail: 塞席爾投資子公司
     details:
-    - 境外控股子公司
+    - 塞席爾投資子公司
     edge: e59e4edb67dcd
     evidence_level: primary
     id: org.system-innovation-enterprise
@@ -127,95 +278,506 @@ relations:
     share_basis: null
     share_pct: null
     weight: 1
+  suppliers:
+  - as_of: '2025-12-31'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 中央處理器、控制與電源IC、電腦周邊
+    details:
+    - 中央處理器、控制與電源IC、電腦周邊
+    edge: e15cd0e3b33a5
+    evidence_level: primary
+    id: tw.2347
+    name: 聯強
+    ranking_basis: disclosed
+    share_basis: purchases
+    share_pct: 13.93
+    weight: 1
+  - as_of: '2025-12-31'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: IC、連接器及被動元件
+    details:
+    - IC、連接器及被動元件
+    edge: e6abea59be458
+    evidence_level: primary
+    id: org.avnet-singapore
+    name: 新加坡商安富利股份有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2025-12-31'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 中央處理器
+    details:
+    - 中央處理器
+    edge: efb2f1e50ca60
+    evidence_level: primary
+    id: org.fu-wei-technology
+    name: 富威科技股份有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2025-12-31'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 控制器、IC及其他電子元件
+    details:
+    - 控制器、IC及其他電子元件
+    edge: ea57c4855ab2f
+    evidence_level: primary
+    id: org.ju-xing-technology
+    name: 聚興科技股份有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2025-12-31'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 電腦周邊
+    details:
+    - 電腦周邊
+    edge: ef236a932149b
+    evidence_level: primary
+    id: org.nvidia-singapore
+    name: NVIDIA Singapore Pte Ltd.
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2025-12-31'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 電腦周邊
+    details:
+    - 電腦周邊
+    edge: e2a1b43c8d779
+    evidence_level: primary
+    id: org.shang-yue-technology
+    name: 商越科技股份有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2025-12-31'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 被動元件
+    details:
+    - 被動元件
+    edge: e995925c7d3b8
+    evidence_level: primary
+    id: tw.3090
+    name: 日電貿
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2025-12-31'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 電腦周邊
+    details:
+    - 電腦周邊
+    edge: eaf66c1390b27
+    evidence_level: primary
+    id: tw.5289
+    name: 宜鼎
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2025-12-31'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 印刷電路板
+    details:
+    - 印刷電路板
+    edge: ee3d01f780bef
+    evidence_level: primary
+    id: tw.6141
+    name: 柏承
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  transactions:
+  - amount: 新台幣597,300,000元
+    as_of: '2024-06-27'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 購置建八路營運總部廠辦
+    details:
+    - 購置建八路營運總部廠辦
+    edge: e0e64bfd3603d
+    event_date: '2024-05-10'
+    events:
+    - amount: 新台幣597,300,000元
+      detail: 購置建八路營運總部廠辦
+      event_date: '2024-05-10'
+    evidence_level: primary
+    id: org.he-quan-investment
+    name: 河銓投資有限公司
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: 新台幣7,329千元
+    as_of: '2026-07-06'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 投資設立韓國子公司
+    details:
+    - 投資設立韓國子公司
+    edge: e13e39c4b5143
+    event_date: null
+    events:
+    - amount: 新台幣7,329千元
+      detail: 投資設立韓國子公司
+      event_date: null
+    evidence_level: primary
+    id: org.neousys-korea
+    name: Neousys Korea Co.,Ltd.
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: 新台幣17,350千元
+    as_of: '2024-07-12'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 投資設立德國子公司
+    details:
+    - 投資設立德國子公司
+    edge: ed43fe9c7f523
+    event_date: null
+    events:
+    - amount: 新台幣17,350千元
+      detail: 投資設立德國子公司
+      event_date: null
+    evidence_level: primary
+    id: org.neousys-technology-germany
+    name: Neousys Technology Germany GmbH
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+unresolved_mentions:
+- 宸曜案例中採用Nuvo-8108GC的加州自動駕駛技術開發商（e48）
+- 與宸曜合作的未具名韓國設備商（e50）
 website: https://www.neousys-tech.com/
 tax_id: '29169532'
 incorporated: '2010-07-14'
 listed: '2023-11-09'
-as_of: '2026-10-20'
+as_of: '2026-12-03'
 confidence: ai_cross_checked
 has_research: true
 evidence:
-  tw.6922#e1:
-    locator: 印刷頁67，主要產品之營業比重，113年度，強固型無風扇寬溫工業電腦列；金額單位千元、比重單位%
-    published_date: null
+  tw.6922#e02:
+    locator: 印刷頁78，主要產品之營業比重
+    published_date: '2026-05-07'
+    publisher: 宸曜科技股份有限公司
+    quote_check: not_found
+    title: 宸曜科技一一四年度年報
+    url: https://neousys-web-bucket.s3.us-west-1.amazonaws.com/investor/annual-report-2025.pdf#page=82
+  tw.6922#e03:
+    locator: 第33頁，部門資訊
+    published_date: '2026-11-10'
     publisher: 宸曜科技股份有限公司
     quote_check: found
-    title: 宸曜科技股份有限公司2024年報
-    url: https://neousys-web-bucket.s3.us-west-1.amazonaws.com/investor/annual-report-2024.pdf
+    title: 宸曜科技115年及114年第三季合併財務報告
+    url: https://neousys-web-bucket.s3.us-west-1.amazonaws.com/investor/consolidate-report-2026q3.pdf#page=33
+  tw.6922#e04:
+    locator: 新聞稿首段
+    published_date: '2025-11-18'
+    publisher: 宸曜科技股份有限公司
+    quote_check: found
+    title: 宸曜科技推出 Nuvo-11501無風扇電腦，搭載 Intel® Core™ Ultra 200S 處理器
+    url: https://www.neousys-tech.com/tw/news/press-room/2025/536-nuvo-11501-intel-core-ultra-200s
+  tw.6922#e05:
+    locator: 新聞稿首段
+    published_date: '2024-11-07'
+    publisher: 宸曜科技股份有限公司
+    quote_check: found
+    title: 宸曜科技支援 Tier IV C1與C2 GMSL2車用相機，為自主機器與車輛拓展視覺能力
+    url: https://www.neousys-tech.com/tw/news/press-room/2024/438-neousys-nvidia-jetson-orin-rugged-computer-now-supports-tier-iv-c1-and-c2-gmsl2-cameras-expanding-vision-capabilities-for-autonomous-machines-and-vehicles
+  tw.6922#e06:
+    locator: 新聞稿首段
+    published_date: '2026-06-29'
+    publisher: 宸曜科技股份有限公司
+    quote_check: found
+    title: 宸曜推出支援 4× GMSL2 車載相機的邊緣 AI GPU 平台，滿足 AMR 應用需求
+    url: https://www.neousys-tech.com/tw/news/press-room/2026/597-neousys-launches-edge-ai-gpu-platform-with-4-gmsl2-automotive-camera-support-for-amr-applications
+  tw.6922#e07:
+    locator: 產品概述
+    published_date: null
+    publisher: 宸曜科技股份有限公司
+    quote_check: unreachable
+    title: PCIe-NPL54 無風扇4埠GMSL2相機影像擷取卡
+    url: https://www.neousys-tech.com/tw/product/product-lines/in-vehicle-computing/pcie-npl54
+  tw.6922#e08:
+    locator: 新聞稿首段
+    published_date: '2026-07-14'
+    publisher: Neousys Technology Inc.
+    quote_check: found
+    title: Neousys Launches Rugged HPC Server for Physical AI
+    url: https://www.neousys-tech.com/en/news/press-room/2026/616-neousys-launches-rugged-hpc-server-for-physical-ai-supports-amd-epyc-9005-dual-rtx-pro-6000
+  tw.6922#e09:
+    locator: 展出產品介紹後的技術合作說明
+    published_date: '2026-04-15'
+    publisher: Neousys Technology Inc.
+    quote_check: found
+    title: Neousys Technology Showcases Computers for Real-World AI Applications at SEMICON Southeast Asia 2026
+    url: https://www.neousys-tech.com/en/news/press-room/2026/595-neousys-technology-showcases-computers-for-real-world-ai-applications-at-semicon-southeast-asia-2026
   tw.6922#e10:
-    locator: Introduction首段
+    locator: 產品概述
     published_date: null
-    publisher: Neousys Technology
-    quote_check: found
-    title: NRU-154PoE-FT / NRU-156U3-FT產品介紹
-    url: https://www.neousys-tech.com/en/product/product-lines/intelligent-video-analytics/nru-150-ft
+    publisher: 宸曜科技股份有限公司
+    quote_check: unreachable
+    title: FLYC-300系列
+    url: https://www.neousys-tech.com/tw/product/product-lines/intelligent-video-analytics/flyc-300
   tw.6922#e11:
-    locator: Product Lines／Intelligent Video Analytics／AMR分類，下列NRU-154PoE/156U3-FT等產品
-    published_date: null
-    publisher: Neousys Technology
+    locator: 印刷頁90，主要供應商表，電腦周邊
+    published_date: '2026-05-07'
+    publisher: 宸曜科技股份有限公司
     quote_check: found
-    title: NRU-154PoE-FT / NRU-156U3-FT產品介紹
-    url: https://www.neousys-tech.com/en/product/product-lines/intelligent-video-analytics/nru-150-ft
+    title: 宸曜科技一一四年度年報
+    url: https://neousys-web-bucket.s3.us-west-1.amazonaws.com/investor/annual-report-2025.pdf#page=94
   tw.6922#e12:
-    locator: Introduction首句
-    published_date: null
-    publisher: Neousys Technology
+    locator: Subsidiaries of Registrant，Singapore列
+    published_date: '2026-02-25'
+    publisher: U.S. Securities and Exchange Commission
+    quote_check: unreachable
+    title: NVIDIA Corporation Form 10-K Exhibit 21.1
+    url: https://www.sec.gov/Archives/edgar/data/1045810/000104581026000021/subsidiariesofregistrantfy.htm
+  tw.6922#e13:
+    locator: 印刷頁90，主要供應商表，聯強列
+    published_date: '2026-05-07'
+    publisher: 宸曜科技股份有限公司
+    quote_check: not_found
+    title: 宸曜科技一一四年度年報
+    url: https://neousys-web-bucket.s3.us-west-1.amazonaws.com/investor/annual-report-2025.pdf#page=94
+  tw.6922#e14:
+    locator: 印刷頁91，主要進銷貨客戶名單，114年度進貨表
+    published_date: '2026-05-07'
+    publisher: 宸曜科技股份有限公司
+    quote_check: not_found
+    title: 宸曜科技一一四年度年報
+    url: https://neousys-web-bucket.s3.us-west-1.amazonaws.com/investor/annual-report-2025.pdf#page=95
+  tw.6922#e15:
+    locator: 印刷頁90，主要供應商表
+    published_date: '2026-05-07'
+    publisher: 宸曜科技股份有限公司
+    quote_check: not_found
+    title: 宸曜科技一一四年度年報
+    url: https://neousys-web-bucket.s3.us-west-1.amazonaws.com/investor/annual-report-2025.pdf#page=94
+  tw.6922#e16:
+    locator: 印刷頁90，主要供應商表
+    published_date: '2026-05-07'
+    publisher: 宸曜科技股份有限公司
+    quote_check: not_found
+    title: 宸曜科技一一四年度年報
+    url: https://neousys-web-bucket.s3.us-west-1.amazonaws.com/investor/annual-report-2025.pdf#page=94
+  tw.6922#e17:
+    locator: 印刷頁90，主要供應商表，控制器、IC和連接器等料件
+    published_date: '2026-05-07'
+    publisher: 宸曜科技股份有限公司
+    quote_check: not_found
+    title: 宸曜科技一一四年度年報
+    url: https://neousys-web-bucket.s3.us-west-1.amazonaws.com/investor/annual-report-2025.pdf#page=94
+  tw.6922#e18:
+    locator: 印刷頁90，主要供應商表
+    published_date: '2026-05-07'
+    publisher: 宸曜科技股份有限公司
+    quote_check: not_found
+    title: 宸曜科技一一四年度年報
+    url: https://neousys-web-bucket.s3.us-west-1.amazonaws.com/investor/annual-report-2025.pdf#page=94
+  tw.6922#e19:
+    locator: 印刷頁90，主要供應商表
+    published_date: '2026-05-07'
+    publisher: 宸曜科技股份有限公司
+    quote_check: not_found
+    title: 宸曜科技一一四年度年報
+    url: https://neousys-web-bucket.s3.us-west-1.amazonaws.com/investor/annual-report-2025.pdf#page=94
+  tw.6922#e20:
+    locator: 印刷頁90，主要供應商表，控制器、IC及其他電子元件
+    published_date: '2026-05-07'
+    publisher: 宸曜科技股份有限公司
+    quote_check: not_found
+    title: 宸曜科技一一四年度年報
+    url: https://neousys-web-bucket.s3.us-west-1.amazonaws.com/investor/annual-report-2025.pdf#page=94
+  tw.6922#e21:
+    locator: 印刷頁90，主要供應商表
+    published_date: '2026-05-07'
+    publisher: 宸曜科技股份有限公司
+    quote_check: not_found
+    title: 宸曜科技一一四年度年報
+    url: https://neousys-web-bucket.s3.us-west-1.amazonaws.com/investor/annual-report-2025.pdf#page=94
+  tw.6922#e22:
+    locator: 相機系列介紹後的合作夥伴說明
+    published_date: '2026-05-13'
+    publisher: TIER IV, Inc.
     quote_check: found
-    title: FLYC-300低尺寸、重量與功耗AI任務電腦
-    url: https://www.neousys-tech.com/en/product/product-lines/intelligent-video-analytics/flyc-300
-  tw.6922#e2:
-    locator: 印刷頁67，主要產品之營業比重，113年度，AI邊緣運算電腦列；金額單位千元、比重單位%
+    title: ティアフォー、自動運転レベル4に最適化した量産向けの車載カメラMPシリーズを提供開始
+    url: https://tier4.co.jp/updates/press-release/20260513
+  tw.6922#e23:
+    locator: Neousys Technology Inc.合作夥伴頁首，會員等級
     published_date: null
+    publisher: Intel Corporation
+    quote_check: unreachable
+    title: Neousys Technology Inc.｜Intel Partner Showcase
+    url: https://www.intel.com/content/www/us/en/partner/showcase/storefront/a5S3b0000016Nm3EAE/neousys-technology-inc.html
+  tw.6922#e24:
+    locator: 解決方案頁標題，頁面標示最後更新2026-03-10
+    published_date: null
+    publisher: Intel Industry Solution Builders
+    quote_check: found
+    title: 'Neousys Nuvo-9000 Series: High-Performance Rugged Embedded Computer for Industrial IoT'
+    url: https://builders.intel.com/solutionslibrary/neousys-nuvo-9000-series-high-performance-rugged-embedded-computer-for-industrial-iot
+  tw.6922#e25:
+    locator: Rugged Industrial Computers Powered By 3D Vision
+    published_date: '2024-11-26'
+    publisher: Photoneo
+    quote_check: found
+    title: 'Photoneo Partners With Neousys: 3D Vision-Guided Robotics, Even In Extreme Conditions'
+    url: https://www.photoneo.com/neousys-partnership-announcement/
+  tw.6922#e26:
+    locator: Neousys Rugged Embedded Computing Solutions
+    published_date: null
+    publisher: Impulse Embedded Limited
+    quote_check: found
+    title: Neousys｜Our Partners
+    url: https://www.impulse-embedded.co.uk/partners/Neousys
+  tw.6922#e27:
+    locator: 英國經銷商
+    published_date: null
+    publisher: Neousys Technology Inc.
+    quote_check: found
+    title: United Kingdom｜Worldwide Distributor
+    url: https://www.neousys-tech.com/en/contact/worldwide-distributor/wheretobuy-gb
+  tw.6922#e28:
+    locator: 開拓 AI 領域的 DLAP 系列
+    published_date: null
+    publisher: 凌華科技股份有限公司
+    quote_check: found
+    title: DLAP深度學習加速平台
+    url: https://www.adlinktech.com/tw/DLAP.aspx
+  tw.6922#e29:
+    locator: 公司基本資料，所營業務之主要內容
+    published_date: null
+    publisher: 鑫創電子股份有限公司
+    quote_check: found
+    title: 公司簡介
+    url: https://www.sintrones.com.tw/InvestorRelations/company-profile/
+  tw.6922#e30:
+    locator: 第10頁，合併基礎，美國子公司列
+    published_date: '2026-11-10'
     publisher: 宸曜科技股份有限公司
     quote_check: found
-    title: 宸曜科技股份有限公司2024年報
-    url: https://neousys-web-bucket.s3.us-west-1.amazonaws.com/investor/annual-report-2024.pdf
-  tw.6922#e3:
-    locator: 印刷頁67，主要產品之營業比重，113年度，垂直市場應用電腦列；金額單位千元、比重單位%
-    published_date: null
+    title: 宸曜科技115年及114年第三季合併財務報告
+    url: https://neousys-web-bucket.s3.us-west-1.amazonaws.com/investor/consolidate-report-2026q3.pdf#page=10
+  tw.6922#e31:
+    locator: 第10頁，合併基礎，德國子公司列
+    published_date: '2026-11-10'
     publisher: 宸曜科技股份有限公司
     quote_check: found
-    title: 宸曜科技股份有限公司2024年報
-    url: https://neousys-web-bucket.s3.us-west-1.amazonaws.com/investor/annual-report-2024.pdf
-  tw.6922#e4:
-    locator: 印刷頁67，主要產品之營業比重，113年度，I/O卡、週邊產品及其他列；金額單位千元、比重單位%
-    published_date: null
+    title: 宸曜科技115年及114年第三季合併財務報告
+    url: https://neousys-web-bucket.s3.us-west-1.amazonaws.com/investor/consolidate-report-2026q3.pdf#page=10
+  tw.6922#e32:
+    locator: 第10頁，合併基礎，韓國子公司列與表註
+    published_date: '2026-11-10'
     publisher: 宸曜科技股份有限公司
     quote_check: found
-    title: 宸曜科技股份有限公司2024年報
-    url: https://neousys-web-bucket.s3.us-west-1.amazonaws.com/investor/annual-report-2024.pdf
-  tw.6922#e5:
-    locator: 印刷頁60，113年12月31日轉投資表，美國公司列；印刷頁88，轉投資獲利或虧損情形
-    published_date: null
+    title: 宸曜科技115年及114年第三季合併財務報告
+    url: https://neousys-web-bucket.s3.us-west-1.amazonaws.com/investor/consolidate-report-2026q3.pdf#page=10
+  tw.6922#e33:
+    locator: 第32頁，轉投資事業相關資訊，韓國子公司列
+    published_date: '2026-11-10'
     publisher: 宸曜科技股份有限公司
     quote_check: found
-    title: 宸曜科技股份有限公司2024年報
-    url: https://neousys-web-bucket.s3.us-west-1.amazonaws.com/investor/annual-report-2024.pdf
-  tw.6922#e6:
-    locator: 印刷頁60，轉投資表；印刷頁88，宸曜透過境外公司間接投資上海公司的說明
-    published_date: null
+    title: 宸曜科技115年及114年第三季合併財務報告
+    url: https://neousys-web-bucket.s3.us-west-1.amazonaws.com/investor/consolidate-report-2026q3.pdf#page=32
+  tw.6922#e34:
+    locator: 第10頁，合併基礎，上海子公司列
+    published_date: '2026-11-10'
     publisher: 宸曜科技股份有限公司
     quote_check: found
-    title: 宸曜科技股份有限公司2024年報
-    url: https://neousys-web-bucket.s3.us-west-1.amazonaws.com/investor/annual-report-2024.pdf
-  tw.6922#e7:
-    locator: 印刷頁60，轉投資表；印刷頁88，宸曜透過境外公司間接投資上海公司的說明
-    published_date: null
+    title: 宸曜科技115年及114年第三季合併財務報告
+    url: https://neousys-web-bucket.s3.us-west-1.amazonaws.com/investor/consolidate-report-2026q3.pdf#page=10
+  tw.6922#e35:
+    locator: PDF第105頁，轉投資獲利或虧損情形及改善計畫
+    published_date: '2026-05-07'
+    publisher: 宸曜科技股份有限公司
+    quote_check: not_found
+    title: 宸曜科技一一四年度年報
+    url: https://neousys-web-bucket.s3.us-west-1.amazonaws.com/investor/annual-report-2025.pdf#page=105
+  tw.6922#e36:
+    locator: 第10頁，合併基礎，貝里斯投資子公司列
+    published_date: '2026-11-10'
     publisher: 宸曜科技股份有限公司
     quote_check: found
-    title: 宸曜科技股份有限公司2024年報
-    url: https://neousys-web-bucket.s3.us-west-1.amazonaws.com/investor/annual-report-2024.pdf
-  tw.6922#e8:
-    locator: 印刷頁60，轉投資表上海公司列；印刷頁88，間接投資上海公司的說明
-    published_date: null
+    title: 宸曜科技115年及114年第三季合併財務報告
+    url: https://neousys-web-bucket.s3.us-west-1.amazonaws.com/investor/consolidate-report-2026q3.pdf#page=10
+  tw.6922#e37:
+    locator: 第10頁，合併基礎，塞席爾投資子公司列
+    published_date: '2026-11-10'
     publisher: 宸曜科技股份有限公司
     quote_check: found
-    title: 宸曜科技股份有限公司2024年報
-    url: https://neousys-web-bucket.s3.us-west-1.amazonaws.com/investor/annual-report-2024.pdf
-  tw.6922#e9:
-    locator: 印刷頁60，113年12月31日轉投資表，德國公司列；印刷頁88，轉投資獲利或虧損情形
-    published_date: null
+    title: 宸曜科技115年及114年第三季合併財務報告
+    url: https://neousys-web-bucket.s3.us-west-1.amazonaws.com/investor/consolidate-report-2026q3.pdf#page=10
+  tw.6922#e38:
+    locator: 第32頁，母子公司間業務關係及重大交易往來，美國子公司銷貨列及註四
+    published_date: '2026-11-10'
     publisher: 宸曜科技股份有限公司
     quote_check: found
-    title: 宸曜科技股份有限公司2024年報
-    url: https://neousys-web-bucket.s3.us-west-1.amazonaws.com/investor/annual-report-2024.pdf
+    title: 宸曜科技115年及114年第三季合併財務報告
+    url: https://neousys-web-bucket.s3.us-west-1.amazonaws.com/investor/consolidate-report-2026q3.pdf#page=32
+  tw.6922#e39:
+    locator: 第32頁，母子公司間業務關係及重大交易往來，上海子公司銷貨列及註四
+    published_date: '2026-11-10'
+    publisher: 宸曜科技股份有限公司
+    quote_check: found
+    title: 宸曜科技115年及114年第三季合併財務報告
+    url: https://neousys-web-bucket.s3.us-west-1.amazonaws.com/investor/consolidate-report-2026q3.pdf#page=32
+  tw.6922#e40:
+    locator: 重大訊息第一點，標的物
+    published_date: '2024-05-10'
+    publisher: 鉅亨網刊載宸曜重大訊息
+    quote_check: found
+    title: 宸曜：公告本公司董事會通過購置辦公用不動產以建構營運總部
+    url: https://news.cnyes.com/news/id/5558683
+  tw.6922#e41:
+    locator: PDF第48頁，取得不動產，建八路廠房列
+    published_date: '2025-03-07'
+    publisher: 宸曜科技股份有限公司
+    quote_check: found
+    title: 宸曜科技113年度及112年度合併財務報告
+    url: https://neousys-web-bucket.s3.us-west-1.amazonaws.com/investor/consolidate-report-2024q4.pdf#page=48
+  tw.6922#e44:
+    locator: PDF第105頁，轉投資獲利或虧損情形及改善計畫，德國子公司列
+    published_date: '2026-05-07'
+    publisher: 宸曜科技股份有限公司
+    quote_check: not_found
+    title: 宸曜科技一一四年度年報
+    url: https://neousys-web-bucket.s3.us-west-1.amazonaws.com/investor/annual-report-2025.pdf#page=105
+  tw.6922#e45:
+    locator: PDF第50頁，轉投資事業相關資訊，德國子公司列
+    published_date: '2025-03-07'
+    publisher: 宸曜科技股份有限公司
+    quote_check: found
+    title: 宸曜科技113年度及112年度合併財務報告
+    url: https://neousys-web-bucket.s3.us-west-1.amazonaws.com/investor/consolidate-report-2024q4.pdf#page=50
+  tw.6922#e46:
+    locator: PDF第70頁，115年3月6日董事會決議事項
+    published_date: '2026-05-07'
+    publisher: 宸曜科技股份有限公司
+    quote_check: not_found
+    title: 宸曜科技一一四年度年報
+    url: https://neousys-web-bucket.s3.us-west-1.amazonaws.com/investor/annual-report-2025.pdf#page=70

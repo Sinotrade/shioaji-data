@@ -18,29 +18,81 @@ industry:
   l3_name: 系統整合與資訊服務
   l3_name_en: System Integration & IT Services
 primary_chain_position: not_applicable
-summary_short: 以企業簡訊發送及金融看盤交易系統服務為主要收入來源。
-summary_long: 三竹資訊以簡訊發送與金融看盤服務為主要營收來源，2026年上半年營收占比分別為73.15%與24.94%。企業簡訊提供API串接，支援驗證、警示及帳務通知；金融看盤產品涵蓋行動交易與電腦看盤，電腦版整合即時報價及技術分析功能。公司另提供客製化App與Web系統開發及維護，以及CoLine企業通訊平台，支援私有雲或公有雲部署。官網沿革記載，新華財經與簡訊王於2024年成為其子公司。
+summary_short: 以企業及行銷簡訊發送為主要收入，另提供金融看盤下單系統及客製化軟體。
+summary_long: 三竹以簡訊發送為最大營收來源，2026年上半年占合併營收73.15%，金融看盤占24.94%。簡訊平台供企業發送會員驗證、交易通知與行銷訊息。金融看盤業務提供券商行動交易系統，元大與富邦採用國內看盤下單服務，凱基與富邦採用海外股票複委託看盤下單服務。三竹也承接客製化應用程式開發，並提供CoLine企業即時通訊。三竹於2024年收購新華財經與簡訊王，兩家公司在2026年6月底仍為全資子公司。
 segments:
 - evidence_ids:
-  - e2
-  id: seg_sms
+  - e01
+  - e02
+  id: sms
   name: 簡訊發送
   period: 2026年上半年
   revenue_share_pct: 73.15
 - evidence_ids:
-  - e2
-  id: seg_financial
+  - e01
+  - e03
+  id: financial
   name: 金融看盤
   period: 2026年上半年
   revenue_share_pct: 24.94
 - evidence_ids:
-  - e2
-  id: seg_other
-  name: APP開發及企業即時通
+  - e01
+  - e05
+  id: app
+  name: APP開發
+  period: 2026年上半年
+  revenue_share_pct: null
+- evidence_ids:
+  - e01
+  - e06
+  id: messaging
+  name: 企業即時通
   period: 2026年上半年
   revenue_share_pct: null
 relations:
   customers:
+  - as_of: '2025-08-21'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 國內及海外股票行動看盤下單系統
+    details:
+    - 國內及海外股票行動看盤下單系統
+    edge: ed6a8df6017d4
+    evidence_level: primary
+    id: org.fubon-securities
+    name: 富邦綜合證券股份有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2025-08-21'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 海外股票複委託行動看盤下單
+    details:
+    - 海外股票複委託行動看盤下單
+    edge: e88efea97f5ec
+    evidence_level: primary
+    id: org.kgi-securities
+    name: 凱基證券股份有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2025-08-21'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 國內行動看盤下單系統
+    details:
+    - 國內行動看盤下單系統
+    edge: e5beaca76bd0a
+    evidence_level: primary
+    id: org.yuanta-securities
+    name: 元大證券股份有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
   - as_of: '2026-10-14'
     confidence: ai_cross_checked
     counterparty_shares: []
@@ -83,96 +135,418 @@ relations:
     share_basis: null
     share_pct: null
     weight: 1
+  - as_of: '2026-10-21'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 大展證券-e指贏行動看盤及下單軟體
+    details:
+    - 大展證券-e指贏行動看盤及下單軟體
+    edge: efef83d29c834
+    evidence_level: primary
+    id: tw.6020
+    name: 大展證
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2026-11
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 股期移動網看盤及下單軟體
+    details:
+    - 股期移動網看盤及下單軟體
+    edge: e9b238c0f965c
+    evidence_level: primary
+    id: tw.6026
+    name: 福邦證
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  partners:
+  - as_of: 2019-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 智慧電視預載即時看盤軟體
+    details:
+    - 智慧電視預載即時看盤軟體
+    edge: ec570745e7e3b
+    evidence_level: primary
+    id: jp.6758
+    name: Sony
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2020-07-09'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 智慧電視內建看盤服務
+    details:
+    - 智慧電視內建看盤服務
+    edge: ebc79cc21eacc
+    evidence_level: media
+    id: org.panasonic
+    name: Panasonic
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2013-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 共同推出電視看盤系統
+    details:
+    - 共同推出電視看盤系統
+    edge: ec804a8832e44
+    evidence_level: primary
+    id: tw.1604
+    name: 聲寶
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
   subsidiaries:
-  - as_of: '2026-10-23'
+  - as_of: '2026-06-30'
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 金融資訊服務子公司
+    detail: 全資子公司，提供企業簡訊服務
     details:
-    - 金融資訊服務子公司
-    edge: ea004fc931e96
+    - 全資子公司，提供企業簡訊服務
+    edge: eda6d7324bcf1
     evidence_level: primary
-    id: org.新華財經
-    name: 新華財經
+    id: org.smsking
+    name: 簡訊王數位媒體股份有限公司
     ranking_basis: unranked
     share_basis: null
     share_pct: null
     weight: 1
-  - as_of: '2026-10-23'
+  - as_of: '2026-06-30'
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 簡訊服務子公司
+    detail: 全資子公司，提供金融市場資料
     details:
-    - 簡訊服務子公司
-    edge: ec71813f44c3c
+    - 全資子公司，提供金融市場資料
+    edge: ef8567024c393
     evidence_level: primary
-    id: org.簡訊王
-    name: 簡訊王
+    id: org.xinhua-finance-tw
+    name: 新華財經股份有限公司
     ranking_basis: unranked
     share_basis: null
     share_pct: null
     weight: 1
+  suppliers:
+  - as_of: 2025-03
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 日本股票即時報價資料授權
+    details:
+    - 日本股票即時報價資料授權
+    edge: ed000c03084d7
+    evidence_level: media
+    id: org.tokyo-stock-exchange
+    name: 東京證券交易所
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2026-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 櫃檯買賣市場即時交易報價資料
+    details:
+    - 櫃檯買賣市場即時交易報價資料
+    edge: e969f6440f979
+    evidence_level: primary
+    id: org.tpex
+    name: 證券櫃檯買賣中心
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2020-05
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 集中市場即時交易報價資料
+    details:
+    - 集中市場即時交易報價資料
+    edge: e739710b1734b
+    evidence_level: primary
+    id: org.twse
+    name: 台灣證券交易所
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2020-05
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 企業簡訊通數與發送通道
+    details:
+    - 企業簡訊通數與發送通道
+    edge: e7d3152265389
+    evidence_level: primary
+    id: tw.2412
+    name: 中華電
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2020-05
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 企業簡訊通數與發送通道
+    details:
+    - 企業簡訊通數與發送通道
+    edge: e1ed1336b8708
+    evidence_level: primary
+    id: tw.4904
+    name: 遠傳
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  transactions:
+  - amount: 新台幣10,900,000元
+    as_of: '2024-10-01'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 收購簡訊王數位媒體全部股權
+    details:
+    - 收購簡訊王數位媒體全部股權
+    edge: e709e3b291304
+    event_date: '2024-09-27'
+    events:
+    - amount: 新台幣10,900,000元
+      detail: 收購簡訊王數位媒體全部股權
+      event_date: '2024-09-27'
+    evidence_level: primary
+    id: org.smsking
+    name: 簡訊王數位媒體股份有限公司
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: 新台幣3,000,000元
+    as_of: '2024-01-10'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 收購新華財經全部股權
+    details:
+    - 收購新華財經全部股權
+    edge: e38464022cc7e
+    event_date: '2024-01-10'
+    events:
+    - amount: 新台幣3,000,000元
+      detail: 收購新華財經全部股權
+      event_date: '2024-01-10'
+    evidence_level: primary
+    id: org.xinhua-finance-tw
+    name: 新華財經股份有限公司
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+unresolved_mentions:
+- 113年度年報以A、B、C代稱的主要進貨供應商
+- 中山區長春路不動產案的非關係人自然人賣方
+- CoLine公有雲部署的實際服務供應商
 website: https://www.mitake.com.tw/
 tax_id: '86136982'
 incorporated: '1991-05-30'
 listed: '2020-05-18'
-as_of: '2026-10-23'
+as_of: '2026-12-03'
 confidence: ai_cross_checked
 has_research: true
 evidence:
-  tw.8284#e2:
-    locator: 內文第二段，2026年上半年營收組成
+  tw.8284#e01:
+    locator: 法說報導，營收來源
     published_date: '2026-08-26'
-    publisher: 工商時報（三竹資訊官網轉載）
+    publisher: 工商時報，三竹資訊官網轉載
     quote_check: found
     title: 《資服股》三竹資訊加碼AI、資安布局，打造第四代看盤系統
     url: https://www.mitake.com.tw/news-Post-13.html
-  tw.8284#e3:
-    locator: 大量傳送 首選API串接
+  tw.8284#e02:
+    locator: 大量傳送
     published_date: null
     publisher: 三竹資訊股份有限公司
     quote_check: found
-    title: 企業簡訊產品介紹
+    title: 產品資訊｜企業簡訊
     url: https://www.mitake.com.tw/products3-1.html
-  tw.8284#e4:
-    locator: 產品資訊列表
+  tw.8284#e03:
+    locator: 第9頁，國內行動看盤下單
+    published_date: '2025-08-21'
+    publisher: 三竹資訊股份有限公司
+    quote_check: found
+    title: 三竹資訊114年度法人說明會
+    url: https://www.mitake.com.tw/files/114-investor-conference-presentation-tw.pdf#page=11
+  tw.8284#e04:
+    locator: 內文，企業簡訊與行銷簡訊
+    published_date: '2026-08-26'
+    publisher: 時報新聞，nStock刊載
+    quote_check: found
+    title: 《資服股》三竹資訊加碼AI、資安布局 打造第四代看盤系統
+    url: https://www.nstock.tw/news/article_c?id=20260826-045504550000
+  tw.8284#e05:
+    locator: 客製化 App 解決方案
     published_date: null
     publisher: 三竹資訊股份有限公司
     quote_check: found
-    title: 證券金融產品資訊
-    url: https://www.mitake.com.tw/products-1.html
-  tw.8284#e5:
-    locator: 產品介紹首段
-    published_date: null
-    publisher: 三竹資訊股份有限公司
-    quote_check: found
-    title: 電腦看盤交易系統
-    url: https://www.mitake.com.tw/products1-7.html
-  tw.8284#e6:
-    locator: APP應用事業群／客製化App解決方案
-    published_date: null
-    publisher: 三竹資訊股份有限公司
-    quote_check: found
-    title: 客製化App解決方案
+    title: 產品資訊｜客製化 App 解決方案
     url: https://www.mitake.com.tw/products2-1.html
-  tw.8284#e7:
-    locator: 產品介紹／為企業而生，在地研發更安心
+  tw.8284#e06:
+    locator: 產品介紹
     published_date: null
     publisher: 三竹資訊股份有限公司
     quote_check: found
-    title: CoLine企業通訊產品介紹
+    title: 產品資訊｜CoLine
     url: https://www.mitake.com.tw/products4-1.html
-  tw.8284#e8:
-    locator: 2024年
+  tw.8284#e07:
+    locator: 第9頁，國內行動看盤下單
+    published_date: '2025-08-21'
+    publisher: 三竹資訊股份有限公司
+    quote_check: found
+    title: 三竹資訊114年度法人說明會
+    url: https://www.mitake.com.tw/files/114-investor-conference-presentation-tw.pdf#page=11
+  tw.8284#e08:
+    locator: 第9頁，國外股票看盤下單
+    published_date: '2025-08-21'
+    publisher: 三竹資訊股份有限公司
+    quote_check: found
+    title: 三竹資訊114年度法人說明會
+    url: https://www.mitake.com.tw/files/114-investor-conference-presentation-tw.pdf#page=11
+  tw.8284#e09:
+    locator: 第18頁，企業即時通
+    published_date: '2025-08-21'
+    publisher: 三竹資訊股份有限公司
+    quote_check: found
+    title: 三竹資訊114年度法人說明會
+    url: https://www.mitake.com.tw/files/114-investor-conference-presentation-tw.pdf#page=20
+  tw.8284#e10:
+    locator: 第84頁，主要業務運作模式，行動看盤
+    published_date: '2020-05-04'
+    publisher: 三竹資訊股份有限公司
+    quote_check: found
+    title: 三竹資訊股份有限公司初次上櫃公開說明書
+    url: https://www.megasec.com.tw/emega/upload/bulletin/171e26afe1d000008835.pdf#page=102
+  tw.8284#e11:
+    locator: 簽約資訊廠商名單，國內資訊廠商第8項
+    published_date: null
+    publisher: 證券櫃檯買賣中心
+    quote_check: found
+    title: 資訊購買專區
+    url: https://www.tpex.org.tw/zh-tw/service/data/other/list.html
+  tw.8284#e12:
+    locator: 第83頁，主要業務運作模式，簡訊發送
+    published_date: '2020-05-04'
+    publisher: 三竹資訊股份有限公司
+    quote_check: found
+    title: 三竹資訊股份有限公司初次上櫃公開說明書
+    url: https://www.megasec.com.tw/emega/upload/bulletin/171e26afe1d000008835.pdf#page=101
+  tw.8284#e13:
+    locator: 內文首段
+    published_date: '2025-03-17'
+    publisher: 中央社
+    quote_check: found
+    title: 三竹資訊取得東證交易所授權 免費提供日股即時報價
+    url: https://howlife.cna.com.tw/life/20250317s001.aspx
+  tw.8284#e14:
+    locator: 2019年
     published_date: null
     publisher: 三竹資訊股份有限公司
     quote_check: found
-    title: 三竹資訊大事紀要
+    title: 大事紀要
     url: https://www.mitake.com.tw/about-History.html
-  tw.8284#e9:
-    locator: 2024年
+  tw.8284#e15:
+    locator: 內文末段，智慧電視看盤合作業者
+    published_date: '2020-07-09'
+    publisher: 自由財經
+    quote_check: found
+    title: 三竹「報價生態圈」 打造居家翹腳看盤新體驗
+    url: https://ec.ltn.com.tw/article/breakingnews/3223320
+  tw.8284#e16:
+    locator: 2013年
     published_date: null
     publisher: 三竹資訊股份有限公司
     quote_check: found
-    title: 三竹資訊大事紀要
+    title: 大事紀要
     url: https://www.mitake.com.tw/about-History.html
+  tw.8284#e17:
+    locator: 附表三，新華財經列
+    published_date: null
+    publisher: 三竹資訊股份有限公司
+    quote_check: found
+    title: 三竹資訊115年第2季合併財務報告更正版
+    url: https://www.mitake.com.tw/files/115-q2-financial-report-consolidated-corrected.pdf#page=44
+  tw.8284#e18:
+    locator: 附表三，簡訊王數位媒體列
+    published_date: null
+    publisher: 三竹資訊股份有限公司
+    quote_check: found
+    title: 三竹資訊115年第2季合併財務報告更正版
+    url: https://www.mitake.com.tw/files/115-q2-financial-report-consolidated-corrected.pdf#page=44
+  tw.8284#e19:
+    locator: 新華財經
+    published_date: null
+    publisher: 三竹資訊股份有限公司
+    quote_check: found
+    title: 關係企業
+    url: https://www.mitake.com.tw/about-Affiliated.html
+  tw.8284#e20:
+    locator: 簡訊王數位媒體
+    published_date: null
+    publisher: 三竹資訊股份有限公司
+    quote_check: found
+    title: 關係企業
+    url: https://www.mitake.com.tw/about-Affiliated.html
+  tw.8284#e21:
+    locator: 第7項，併購目的及條件
+    published_date: '2024-01-10'
+    publisher: 公開資訊觀測站，MoneyDJ理財網轉載
+    quote_check: found
+    title: 公告本公司收購新華財經有限公司乙案
+    url: https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=10025942-0330-4edb-84f0-6a85de37cd1e
+  tw.8284#e22:
+    locator: 第6項，選定收購之原因
+    published_date: '2024-01-10'
+    publisher: 公開資訊觀測站，MoneyDJ理財網轉載
+    quote_check: found
+    title: 公告本公司收購新華財經有限公司乙案
+    url: https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=10025942-0330-4edb-84f0-6a85de37cd1e
+  tw.8284#e23:
+    locator: 第7項，併購目的及條件
+    published_date: '2024-09-27'
+    publisher: 公開資訊觀測站，MoneyDJ理財網轉載
+    quote_check: found
+    title: 公告本公司收購簡訊王數位媒體有限公司乙案
+    url: https://taishinbankrwd.moneydj.com/ETFWeb/HTML/ETKMDJNEWSContent.DJHTM?A=%7B90774461-588B-4004-835E-3C86D4D1E78B%7D&cls=SPX,HW00&type=1
+  tw.8284#e24:
+    locator: 列入合併財務報表之子公司，簡訊王數位媒體註2
+    published_date: '2026-03-11'
+    publisher: 三竹資訊股份有限公司，FinancialFilings刊載
+    quote_check: unreachable
+    title: 三竹資訊2025年第4季合併財務報告
+    url: https://financialfilings.com/filings/mitake-information-corporation/annual-report/2026/60569155/
+  tw.8284#e25:
+    locator: 第1項，標的物
+    published_date: '2024-11-15'
+    publisher: 公開資訊觀測站，MoneyDJ理財網轉載
+    quote_check: found
+    title: 公告本公司取得不動產
+    url: https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=22434560-73c8-495d-81a8-587d95808af7
+  tw.8284#e26:
+    locator: 第3及第4項，交易總金額及相對人
+    published_date: '2024-11-15'
+    publisher: 公開資訊觀測站，MoneyDJ理財網轉載
+    quote_check: found
+    title: 公告本公司取得不動產
+    url: https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=22434560-73c8-495d-81a8-587d95808af7
+  tw.8284#e27:
+    locator: 其他應敘明事項
+    published_date: '2025-10-20'
+    publisher: 公開資訊觀測站，nStock轉載
+    quote_check: not_found
+    title: （更正）公告本公司取得不動產
+    url: https://www.nstock.tw/news/article_m?id=368526

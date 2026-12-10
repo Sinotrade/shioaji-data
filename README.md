@@ -28,6 +28,8 @@ v1/tw/financials/<code>.md         同一份資料的 Markdown 頁面（月營�
 v1/tw/companies/<code>.yaml          每家公司一個 YAML（固定檔名，方便閱讀與看歷史變更）
 v1/tw/companies/<code>.md            同一份資料的 Markdown 頁面；README.md 是全部公司索引
 v1/tw/themes/<id>.yaml               每個產業鏈與題材一個 YAML
+v1/us/companies/info.json            美股個股（含 ADR、REIT）的台灣常用中文名稱：code、exchange、name_zh、aliases
+v1/us/etfs/info.json                 美股 ETF／ETN 的台灣常用中文名稱（欄位同上）
 （.yaml 與 .md 給人看，App 讀 manifest 列出的 JSON）
 ```
 
@@ -47,6 +49,7 @@ v1/tw/themes/<id>.yaml               每個產業鏈與題材一個 YAML
 | 收盤價、市值 | 證交所、櫃買中心開放資料；市值＝收盤價 × 已發行普通股數 | 每個交易日 |
 | 月營收 | 證交所、櫃買中心開放資料；2023-10 起的歷史由公開資訊觀測站每月營業收入彙總表回補，之後每天以開放資料更新當月（有更正時覆蓋該月） | 每月 |
 | 季度財報（綜合損益表、資產負債表、現金流量表） | 公開資訊觀測站採 IFRSs 後彙總報表，合併報表（無子公司者為個體報表）；2023 年第 1 季起回補，之後每天抓最近兩季（有更正時覆蓋該季） | 每季財報公告期間 |
+| 美股中文名稱 | 代碼與交易所依 Shioaji SDK 美股商品檔（英文名稱、類型等其他欄位請以 SDK 為準）；中文名稱由 AI 依台灣中文公開來源研究，再由另一次獨立審閱核對，意見不同時第三次判定；沒有台灣常用中文名稱的商品不列 | 新上市代碼 |
 | 業務、關係、分類、題材 | AI 依公開文件研究（`rules/research.md`），每筆附出處與逐字引文；再由另一個模型逐條核對、程式驗證引文確實在來源中，意見不同時由第三個模型判定 | 每季與重大事件 |
 
 研究線索參考自 [My-TW-Coverage](https://github.com/Timeverse/My-TW-Coverage)（MIT License），所有內容都經重新查證，不直接沿用其文字；其財務資料（來自 Yahoo Finance）完全不使用。

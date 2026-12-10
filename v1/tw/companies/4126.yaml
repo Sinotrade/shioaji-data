@@ -26,42 +26,73 @@ chain_stage:
   stage_name: 製造與代工
   tier: midstream
 primary_chain_position: midstream
-summary_short: 製造與銷售醫療管類、密閉式抽痰管、傷口引流套等醫療耗材。
-summary_long: 太醫以醫療耗材的製造與銷售為核心，產品涵蓋醫療管類、密閉式抽痰管、傷口引流套、客製化套組與袋類。2026年上半年，管類營收占比約26%、密閉式抽痰管約20%、傷口引流約13%、客製化套組約10%。密閉式抽痰套由接頭組件、真空控制閥及覆保護膜的抽痰管組成；真空傷口引流套供單一病人使用，用於收集傷口廢液。袋類產品包括用於收集尿液的精密尿袋。2026年第2季財報明列可成科技為母公司。
+summary_short: 以自有品牌與受託製造銷售醫療耗材，另供應醫用氣體設備及工程服務。
+summary_long: 太平洋醫材以醫療耗材為主要收入來源。2025 年醫療耗材收入約新臺幣 22.82 億元，占全年約 94.84%，其餘為醫療儀器及其他收入。耗材涵蓋密閉式抽痰套、尿液收集器、手術抽吸及傷口引流產品。公司以 PAHSCO 自有品牌銷售，也提供從設計、驗證到製造與出貨的受託服務，並承作醫院氣體系統的規劃與施工。臺北榮民總醫院曾向太醫採購抽痰管，臺大醫院曾採購負壓抽吸壓力指示錶。可成科技於 2025 年 1 月取得太醫實質控制權，將太醫納入合併財報。
 segments:
 - evidence_ids:
-  - e3
-  id: tubings
-  name: 管類
-  period: 2026年上半年
-  revenue_share_pct: 26
+  - e02
+  id: medical_consumables
+  name: 醫療耗材
+  period: '2025'
+  revenue_share_pct: 94.84
 - evidence_ids:
-  - e3
-  id: closed_suction
-  name: 密閉式抽痰管
-  period: 2026年上半年
-  revenue_share_pct: 20
-- evidence_ids:
-  - e3
-  id: wound_drainage
-  name: 傷口引流
-  period: 2026年上半年
-  revenue_share_pct: 13
-- evidence_ids:
-  - e4
-  id: custom_kits
-  name: 客製化套組
-  period: 2026年上半年
-  revenue_share_pct: 10
+  - e02
+  id: medical_instruments_other
+  name: 醫療儀器及其他
+  period: '2025'
+  revenue_share_pct: 5.16
 relations:
+  customers:
+  - as_of: 2026-11
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 負壓抽吸壓力指示錶
+    details:
+    - 負壓抽吸壓力指示錶
+    edge: e7bc955870af9
+    evidence_level: other
+    id: org.national-taiwan-university-hospital
+    name: 國立臺灣大學醫學院附設醫院
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2024-12-27'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 抽痰管二年單價開口契約
+    details:
+    - 抽痰管二年單價開口契約
+    edge: e9ad2223dbb2d
+    evidence_level: other
+    id: org.taipei-veterans-general-hospital
+    name: 臺北榮民總醫院
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2021-10-27'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: Frazier 手術抽吸頭代工
+    details:
+    - Frazier 手術抽吸頭代工
+    edge: e22be55c4f6d4
+    evidence_level: primary
+    id: org.tz-medical
+    name: TZ Medical Inc.
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
   parents:
-  - as_of: '2026-06-30'
+  - as_of: '2026-09-30'
     confidence: ai_cross_checked
     counterparty_shares: []
     detail: 實質控制並納入合併的醫療器材子公司
     details:
     - 實質控制並納入合併的醫療器材子公司
-    - 財報揭露之母公司
+    - 具實質控制力的母公司
     edge: e59d1e7100f10
     evidence_level: primary
     id: tw.2474
@@ -70,60 +101,350 @@ relations:
     share_basis: null
     share_pct: null
     weight: 2
+  partners:
+  - as_of: 2026-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: BeaconMedaes 醫用氣體系統代理
+    details:
+    - BeaconMedaes 醫用氣體系統代理
+    edge: ef03ac4e5d14b
+    evidence_level: primary
+    id: org.beaconmedaes
+    name: BeaconMedaes LLC
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2026-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: Evolution 預抽真空引流瓶通路
+    details:
+    - Evolution 預抽真空引流瓶通路
+    edge: ee2c53095fbff
+    evidence_level: primary
+    id: org.uresil
+    name: URESIL, LLC
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  suppliers:
+  - as_of: 2026-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 產線資料與 ERP 系統整合
+    details:
+    - 產線資料與 ERP 系統整合
+    edge: e5f81434f06f7
+    evidence_level: primary
+    id: org.beijer-electronics-taiwan
+    name: 北爾電子股份有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  transactions:
+  - amount: 新臺幣5,947,182元
+    as_of: 2025-10
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 取得臺北辦公室及車位使用權資產
+    details:
+    - 取得臺北辦公室及車位使用權資產
+    edge: e3f1693ebf2ea
+    event_date: '2025-08-06'
+    events:
+    - amount: 新臺幣5,947,182元
+      detail: 取得臺北辦公室及車位使用權資產
+      event_date: '2025-08-06'
+    evidence_level: primary
+    id: org.yawa-investment
+    name: 亞瓦投資股份有限公司
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: 新臺幣313,374,138元
+    as_of: '2024-07-03'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 累積取得太醫普通股
+    details:
+    - 累積取得太醫普通股
+    edge: edf4847424f69
+    event_date: '2024-07-03'
+    events:
+    - amount: 新臺幣313,374,138元
+      detail: 累積取得太醫普通股
+      event_date: '2024-07-03'
+    evidence_level: primary
+    id: org.yifa-catcher
+    name: 益發股份有限公司
+    ranking_basis: unranked
+    role: seller
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: 約新臺幣360,000元
+    as_of: 2025-01
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 向關係人續租辦公室
+    details:
+    - 向關係人續租辦公室
+    edge: ec04e56521f28
+    event_date: '2024-12-17'
+    events:
+    - amount: 約新臺幣360,000元
+      detail: 向關係人續租辦公室
+      event_date: '2024-12-17'
+    evidence_level: primary
+    id: org.張賢素
+    name: 張賢素
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: 新臺幣2,232,652千元
+    as_of: '2025-07-07'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 取得太醫實質控制權
+    details:
+    - 取得太醫實質控制權
+    - 可成旗下六家子公司增持太醫
+    edge: e7d55f4071b78
+    event_date: '2025-08-05'
+    events:
+    - amount: null
+      detail: 可成旗下六家子公司增持太醫
+      event_date: '2025-08-05'
+    - amount: 新臺幣2,232,652千元
+      detail: 取得太醫實質控制權
+      event_date: null
+    evidence_level: primary
+    id: tw.2474
+    name: 可成
+    ranking_basis: unranked
+    role: seller
+    share_basis: null
+    share_pct: null
+    weight: 1
+unresolved_mentions:
+- 太醫對外說明提及的國際醫材品牌代工客戶，未逐一具名。
+- 太醫供應商管理揭露涵蓋原物料與勞務供應商，主要原料供應商及採購占比未具名揭露。
 website: http://www.pahsco.com.tw
 tax_id: '20765714'
 incorporated: '1977-08-06'
 listed: '2004-02-09'
-as_of: '2026-10-20'
+as_of: '2026-12-03'
 confidence: ai_cross_checked
 has_research: true
 evidence:
-  tw.4126#e2:
-    locator: 關於我們首段
+  tw.4126#e02:
+    locator: 第40頁，附註十九、收入
+    published_date: '2026-03-04'
+    publisher: 太平洋醫材股份有限公司
+    quote_check: found
+    title: 民國114及113年度財務報告暨會計師查核報告
+    url: https://www.pahsco.com.tw/tw/investors/finance-download/3/finance-2025/data_file_individual_q4/#page=40
+  tw.4126#e03:
+    locator: 公司介紹首段
     published_date: null
     publisher: 太平洋醫材股份有限公司
     quote_check: found
     title: 關於我們
     url: https://www.pahsco.com.tw/tw/about/
-  tw.4126#e3:
-    locator: 產品組合段落
-    published_date: '2026-08-18'
-    publisher: 東森財經新聞／財訊快報，記者何美如
-    quote_check: found
-    title: 個股：太醫(4126)上半年EPS 2.97元，聚焦北美拓展，下半年步旺季展望正向
-    url: https://fnc.ebc.net.tw/fncnews/stock/216545
-  tw.4126#e4:
-    locator: 產品組合段落
-    published_date: '2026-08-18'
-    publisher: 東森財經新聞／財訊快報，記者何美如
-    quote_check: found
-    title: 個股：太醫(4126)上半年EPS 2.97元，聚焦北美拓展，下半年步旺季展望正向
-    url: https://fnc.ebc.net.tw/fncnews/stock/216545
-  tw.4126#e5:
-    locator: 產品說明
+  tw.4126#e04:
+    locator: 密閉式抽痰套
     published_date: null
     publisher: 太平洋醫材股份有限公司
     quote_check: found
-    title: 密閉式抽痰套
-    url: https://www.pahsco.com.tw/tw/product-detail/Closed-Suction-System-tn/
-  tw.4126#e6:
-    locator: 真空傷口引流套（漢堡型）產品說明
+    title: 重症一般照護類
+    url: https://www.pahsco.com.tw/tw/application-detail/intensive-general-care/
+  tw.4126#e05:
+    locator: 尿液收集器及附件
     published_date: null
     publisher: 太平洋醫材股份有限公司
     quote_check: found
-    title: 真空傷口引流套
-    url: https://www.pahsco.com.tw/tw/product/respiratory-therapy/
-  tw.4126#e7:
-    locator: 精密尿袋產品說明
+    title: 產品介紹
+    url: https://www.pahsco.com.tw/tw/product/
+  tw.4126#e06:
+    locator: 手術抽吸類
     published_date: null
     publisher: 太平洋醫材股份有限公司
     quote_check: found
-    title: 袋類－產品介紹
-    url: https://www.pahsco.com.tw/tw/product/bags/
-  tw.4126#e8:
-    locator: 第33頁，附註二六「關係人交易」
+    title: 產品介紹
+    url: https://www.pahsco.com.tw/tw/product/
+  tw.4126#e07:
+    locator: PAHSCO TOTAL SOLUTION
     published_date: null
     publisher: 太平洋醫材股份有限公司
     quote_check: found
-    title: 民國115及114年第2季財務報告暨會計師核閱報告
-    url: https://www.pahsco.com.tw/tw/investors/finance-download/1/finance-2026/data_file_individual_q2/
+    title: 核心優勢
+    url: https://www.pahsco.com.tw/tw/advantage/core_advantages/
+  tw.4126#e08:
+    locator: 公司業務說明
+    published_date: '2024-01-30'
+    publisher: 太平洋醫材股份有限公司
+    quote_check: found
+    title: 太平洋醫材榮獲第七屆卓越中堅企業獎
+    url: https://www.pahsco.com.tw/tw/news-detail/141_tn/
+  tw.4126#e09:
+    locator: 拓展美國市場、啟動智慧醫療裝置開發
+    published_date: '2024-05-10'
+    publisher: 環球生技月刊
+    quote_check: found
+    title: 太平洋醫材首創「密閉式抽痰管」全球市佔第三大隱形冠軍
+    url: https://news.gbimonthly.com/tw/article/show.php?num=67545
+  tw.4126#e10:
+    locator: 案號1130697H，頁首決標結果與機關
+    published_date: null
+    publisher: EZBid
+    quote_check: found
+    title: 臺北榮民總醫院抽痰管二年單價開口契約決標紀錄
+    url: https://ezbid.tw/detail/3.32.80/1130697H
+  tw.4126#e11:
+    locator: 案號PA2601024，投標與決標結果
+    published_date: '2026-11-11'
+    publisher: 標案智庫
+    quote_check: found
+    title: 國立臺灣大學醫學院附設醫院負壓抽吸壓力指示錶決標紀錄
+    url: https://tenders.insightarise.com/tender/3.9.20.1/PA2601024
+  tw.4126#e12:
+    locator: 第1頁下方，左欄製造商標示
+    published_date: '2021-10-27'
+    publisher: TZ Medical Inc.
+    quote_check: found
+    title: Suction Tip IFU
+    url: https://www.tzmedical.com/hubfs/Product%20Literature/Neurosurgery/0.4-Suction%20Tip%20IFU.pdf#page=1
+  tw.4126#e13:
+    locator: 第1頁下方，右欄委託方標示
+    published_date: '2021-10-27'
+    publisher: TZ Medical Inc.
+    quote_check: not_found
+    title: Suction Tip IFU
+    url: https://www.tzmedical.com/hubfs/Product%20Literature/Neurosurgery/0.4-Suction%20Tip%20IFU.pdf#page=1
+  tw.4126#e14:
+    locator: 第1頁，製造商標示，文件版本LB010874.F.2021.04
+    published_date: null
+    publisher: UreSil, LLC
+    quote_check: not_found
+    title: Evolution PRE-VAC WOUND DRAINAGE BOTTLE
+    url: https://uresil.com/wp-content/uploads/2023/01/LB010874.F.2021.04-Evolution-Bottle-IFU.pdf#page=1
+  tw.4126#e15:
+    locator: 第1頁，經銷商標示
+    published_date: null
+    publisher: UreSil, LLC
+    quote_check: not_found
+    title: Evolution PRE-VAC WOUND DRAINAGE BOTTLE
+    url: https://uresil.com/wp-content/uploads/2023/01/LB010874.F.2021.04-Evolution-Bottle-IFU.pdf#page=1
+  tw.4126#e16:
+    locator: All Product IFUs
+    published_date: null
+    publisher: UreSil, LLC
+    quote_check: found
+    title: Library
+    url: https://uresil.com/library/
+  tw.4126#e17:
+    locator: 案例首段
+    published_date: null
+    publisher: 北爾電子股份有限公司
+    quote_check: found
+    title: 拉近太平洋醫材產線與企業ERP系統的距離
+    url: https://www.beijerelectronics.tw/zh-TW/industries--applications/Success___stories/PAHSCO
+  tw.4126#e18:
+    locator: PDF第11頁，產品線及市場說明
+    published_date: null
+    publisher: 太平洋醫材股份有限公司
+    quote_check: unreachable
+    title: 太醫2017企業社會責任報告書
+    url: https://sustaihubtokyo.s3-ap-northeast-1.amazonaws.com/CSRreport/Mops/20765714_%E5%A4%AA%E9%86%AB_4126/20765714_4126_106_CSRreport.pdf#page=11
+  tw.4126#e19:
+    locator: Beacon產品目錄
+    published_date: null
+    publisher: 太平洋醫材股份有限公司
+    quote_check: found
+    title: Beacon產品
+    url: https://www.pahsco.com.tw/tw/product/Medical-gas-system/88/
+  tw.4126#e20:
+    locator: 公司認證名稱
+    published_date: null
+    publisher: BeaconMedaes
+    quote_check: found
+    title: Our Certifications
+    url: https://www.beaconmedaes.com/en-apac/about-us/quality/certifications
+  tw.4126#e21:
+    locator: 第50頁，附註二十六、關係人交易
+    published_date: '2026-03-04'
+    publisher: 太平洋醫材股份有限公司
+    quote_check: found
+    title: 民國114及113年度財務報告暨會計師查核報告
+    url: https://www.pahsco.com.tw/tw/investors/finance-download/3/finance-2025/data_file_individual_q4/#page=50
+  tw.4126#e22:
+    locator: 附註十三、子公司，註3
+    published_date: '2026-11-09'
+    publisher: 可成科技股份有限公司
+    quote_check: unreachable
+    title: 可成科技民國115及114年第3季合併財務報告
+    url: https://financialfilings.com/filings/catcher-2474/interim-quarterly-report/2026/76044024/
+  tw.4126#e23:
+    locator: 重大訊息標題及第2、3、6項
+    published_date: '2024-07-03'
+    publisher: 可成科技股份有限公司
+    quote_check: found
+    title: 可成代子公司益發公告一年內累積取得太平洋醫材普通股達新臺幣三億元以上
+    url: https://news.cnyes.com/news/id/5624306
+  tw.4126#e24:
+    locator: 第46頁，附註二十九、企業合併，收購子公司表
+    published_date: null
+    publisher: 可成科技股份有限公司
+    quote_check: found
+    title: 可成科技民國114及113年第3季合併財務報告
+    url: https://www.catcher-group.com/Uploads/IR/202511/%E5%8F%AF%E6%88%90%E7%A7%91%E6%8A%80114Q3%E5%90%88%E4%BD%B5%E8%B2%A1%E5%8B%99%E5%A0%B1%E5%91%8A.pdf#page=46
+  tw.4126#e25:
+    locator: 第46頁，附註二十九、企業合併，移轉對價
+    published_date: null
+    publisher: 可成科技股份有限公司
+    quote_check: found
+    title: 可成科技民國114及113年第3季合併財務報告
+    url: https://www.catcher-group.com/Uploads/IR/202511/%E5%8F%AF%E6%88%90%E7%A7%91%E6%8A%80114Q3%E5%90%88%E4%BD%B5%E8%B2%A1%E5%8B%99%E5%A0%B1%E5%91%8A.pdf#page=46
+  tw.4126#e26:
+    locator: 公開資訊觀測站重大訊息第1至5項
+    published_date: '2025-08-05'
+    publisher: 太平洋醫材股份有限公司
+    quote_check: found
+    title: 太醫接獲可成科技通知取得已發行股份總數超過三分之一
+    url: https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=08046873-977b-4277-b4ce-a87be7910cbe
+  tw.4126#e27:
+    locator: 重大訊息轉載，交易總金額
+    published_date: '2024-12-17'
+    publisher: 太平洋醫材股份有限公司
+    quote_check: unreachable
+    title: 太醫公告本公司向關係人取得不動產使用權資產（續租）
+    url: https://www.1458.com.tw/newsD421633.html
+  tw.4126#e28:
+    locator: 第51頁，附註二十六、承租協議
+    published_date: '2026-03-04'
+    publisher: 太平洋醫材股份有限公司
+    quote_check: found
+    title: 民國114及113年度財務報告暨會計師查核報告
+    url: https://www.pahsco.com.tw/tw/investors/finance-download/3/finance-2025/data_file_individual_q4/#page=51
+  tw.4126#e29:
+    locator: 重大訊息第1至6項，標的、事實發生日、金額及相對人
+    published_date: '2025-08-06'
+    publisher: 太平洋醫材股份有限公司
+    quote_check: found
+    title: 太醫公告向關係人取得不動產使用權資產
+    url: https://news.cnyes.com/news/id/6094215
+  tw.4126#e30:
+    locator: 第51頁，附註二十六、承租協議
+    published_date: '2026-03-04'
+    publisher: 太平洋醫材股份有限公司
+    quote_check: found
+    title: 民國114及113年度財務報告暨會計師查核報告
+    url: https://www.pahsco.com.tw/tw/investors/finance-download/3/finance-2025/data_file_individual_q4/#page=51

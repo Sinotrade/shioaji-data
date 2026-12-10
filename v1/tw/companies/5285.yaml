@@ -25,31 +25,31 @@ chain_stage:
   stage: wafer_materials
   stage_name: 矽晶圓與材料
   tier: upstream
-primary_chain_position: upstream
-summary_short: 研發、製造與銷售功率半導體封裝用導線架及搭接元件架。
-summary_long: 界霖主要研發、製造與銷售功率半導體封裝用導線架，產品涵蓋高功率與微型電晶體、二極體、整流器、功率模組及搭接元件架，並具沖壓至電鍍的一貫製程。2025年營收組成為TO導線架29.19%、其他分離式元件26.01%、模組12.02%及其他32.78%。公司開發新能源車用功率模組導線架與Clip，並配合AI伺服器電源需求開發相關導線架，以及SiC、GaN功率元件封裝應用。主要直接子公司包括界立科技、SH Precision及Malaysian SH Precision。
+primary_chain_position: midstream
+summary_short: 研發、製造及銷售功率半導體封裝用導線架，供應元件製造商與封裝代工廠。
+summary_long: 界霖研發、製造與銷售客製化功率半導體導線架，產品包括TO導線架、其他分離式元件導線架及功率模組導線架。2025年合併營收中，這三類分別占29.19%、26.01%及12.02%，其他產品占32.78%。公司以銅合金或鎳鐵合金沖壓、電鍍製成導線架，供應整合元件製造商與封裝代工廠，具名客戶包括英飛凌、安森美及三菱電機。新能源車用產品包括功率模組導線架與銅夾，銅夾式產品也用於AI伺服器電源管理。
 segments:
 - evidence_ids:
-  - e3
-  id: seg_to
+  - e02
+  id: to_leadframes
   name: TO導線架
   period: '2025'
   revenue_share_pct: 29.19
 - evidence_ids:
-  - e3
-  id: seg_discrete
+  - e02
+  id: other_discrete
   name: 其他分離式元件
   period: '2025'
   revenue_share_pct: 26.01
 - evidence_ids:
-  - e3
-  id: seg_module
+  - e02
+  id: module_leadframes
   name: 模組
   period: '2025'
   revenue_share_pct: 12.02
 - evidence_ids:
-  - e3
-  id: seg_other
+  - e02
+  id: other
   name: 其他
   period: '2025'
   revenue_share_pct: 32.78
@@ -63,6 +63,10 @@ themes:
   stage: components
   theme: theme.ai_server
   tier: midstream
+- also: []
+  stage: equipment
+  theme: theme.data_center
+  tier: upstream
 - also: []
   stage: application
   theme: theme.sic
@@ -79,6 +83,7 @@ relations:
     detail: 半導體導線架市場
     details:
     - 半導體導線架市場
+    - 功率導線架
     edge: ebaded6d3b6d4
     evidence_level: primary
     id: tw.2351
@@ -86,7 +91,7 @@ relations:
     ranking_basis: unranked
     share_basis: null
     share_pct: null
-    weight: 1
+    weight: 2
   - as_of: 2018-12
     confidence: ai_cross_checked
     counterparty_shares: []
@@ -101,13 +106,182 @@ relations:
     share_basis: null
     share_pct: null
     weight: 1
-  subsidiaries:
   - as_of: '2026-04-30'
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 直接持股100%的子公司
+    detail: 半導體封裝導線架
     details:
-    - 直接持股100%的子公司
+    - 半導體封裝導線架
+    edge: e0ffd42652165
+    evidence_level: primary
+    id: tw.6548
+    name: 長科*
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  customers:
+  - as_of: '2026-06-24'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 功率半導體導線架
+    details:
+    - 功率半導體導線架
+    edge: e422f7baae19b
+    evidence_level: primary
+    id: eu.IFX
+    name: Infineon Technologies AG
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-06-24'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 功率半導體導線架
+    details:
+    - 功率半導體導線架
+    edge: e6fd4bf0b3233
+    evidence_level: primary
+    id: jp.6503
+    name: 三菱電機株式会社
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-06-24'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 功率半導體導線架
+    details:
+    - 功率半導體導線架
+    edge: e46cdf9d398c4
+    evidence_level: primary
+    id: jp.6723
+    name: Renesas
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-06-24'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 功率半導體導線架
+    details:
+    - 功率半導體導線架
+    edge: eee4e5cc48d37
+    evidence_level: primary
+    id: jp.6963
+    name: ROHM
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-06-24'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 封裝代工用導線架
+    details:
+    - 封裝代工用導線架
+    edge: e402972106789
+    evidence_level: primary
+    id: org.atx
+    name: 日月新集團（ATX）
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-09-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 集團內銷貨
+    details:
+    - 集團內銷貨
+    edge: e8c58b686cfb8
+    evidence_level: primary
+    id: org.malaysian-sh-precision
+    name: Malaysian SH Precision Sdn. Bhd.
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-09-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 集團內銷貨
+    details:
+    - 集團內銷貨
+    edge: e1b4563e7f95c
+    evidence_level: primary
+    id: org.sh-precision-japan
+    name: SH Precision Co., Ltd.
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-06-24'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 封裝代工用導線架
+    details:
+    - 封裝代工用導線架
+    edge: e76d2c35be833
+    evidence_level: primary
+    id: us.AMKR
+    name: Amkor Technology
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-06-24'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 功率半導體導線架
+    details:
+    - 功率半導體導線架
+    edge: e026c795c4a23
+    evidence_level: primary
+    id: us.ON
+    name: onsemi
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-06-24'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 功率半導體導線架
+    details:
+    - 功率半導體導線架
+    edge: e5314dd5b1f54
+    evidence_level: primary
+    id: us.STM
+    name: STMicro
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-06-24'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 功率半導體導線架
+    details:
+    - 功率半導體導線架
+    edge: eba630f5dc8e0
+    evidence_level: primary
+    id: us.VSH
+    name: Vishay
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  subsidiaries:
+  - as_of: '2026-09-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 台灣導線架製造及銷售子公司
+    details:
+    - 台灣導線架製造及銷售子公司
     edge: e8157dcf4adf5
     evidence_level: primary
     id: org.jih-li-technology
@@ -116,12 +290,12 @@ relations:
     share_basis: null
     share_pct: null
     weight: 1
-  - as_of: '2026-04-30'
+  - as_of: '2026-09-30'
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 直接持股100%的投資子公司
+    detail: 投資控股子公司
     details:
-    - 直接持股100%的投資子公司
+    - 投資控股子公司
     edge: e5c7921cc2c46
     evidence_level: primary
     id: org.jih-linchpin
@@ -130,137 +304,368 @@ relations:
     share_basis: null
     share_pct: null
     weight: 1
-  - as_of: '2026-04-30'
+  - as_of: '2026-09-30'
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 直接持股100%的投資子公司
+    detail: 濟南導線架製造及銷售孫公司
     details:
-    - 直接持股100%的投資子公司
-    edge: ec1b798fe475d
+    - 濟南導線架製造及銷售孫公司
+    edge: e2864a75ef6dc
     evidence_level: primary
-    id: org.jihlin-speedy-investment
-    name: SPEEDY INVESTMENT LIMITED
+    id: org.jinan-jih-long-technology
+    name: 濟南界龍科技有限公司
     ranking_basis: unranked
     share_basis: null
     share_pct: null
     weight: 1
-  - as_of: '2026-04-30'
+  - as_of: '2026-09-30'
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 直接持股100%的子公司
+    detail: 馬來西亞導線架製造及銷售子公司
     details:
-    - 直接持股100%的子公司
+    - 馬來西亞導線架製造及銷售子公司
     edge: e40d48f167d89
     evidence_level: primary
     id: org.malaysian-sh-precision
-    name: Malaysian SH Precision Sdn. Bhd
+    name: Malaysian SH Precision Sdn. Bhd.
     ranking_basis: unranked
     share_basis: null
     share_pct: null
     weight: 1
-  - as_of: '2026-04-30'
+  - as_of: '2026-09-30'
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 直接持股100%的子公司
+    detail: 日本導線架製造及銷售子公司
     details:
-    - 直接持股100%的子公司
-    edge: ed026ed1f03f0
+    - 日本導線架製造及銷售子公司
+    edge: eb16452e8e14a
     evidence_level: primary
-    id: org.sh-precision
-    name: SH Precision Co.,Ltd
+    id: org.sh-precision-japan
+    name: SH Precision Co., Ltd.
     ranking_basis: unranked
     share_basis: null
     share_pct: null
     weight: 1
+  - as_of: '2026-09-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 投資控股子公司
+    details:
+    - 投資控股子公司
+    edge: e69c70e778ae7
+    evidence_level: primary
+    id: org.speedy-investment
+    name: Speedy Investment Limited
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-09-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 蘇州導線架製造及銷售孫公司
+    details:
+    - 蘇州導線架製造及銷售孫公司
+    edge: e0e9cd31730c6
+    evidence_level: primary
+    id: org.suzhou-sh-precision
+    name: 蘇州住立精工有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  suppliers:
+  - as_of: '2026-09-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 集團內進貨
+    details:
+    - 集團內進貨
+    edge: e01445f658e5e
+    evidence_level: primary
+    id: org.suzhou-sh-precision
+    name: 蘇州住立精工有限公司
+    ranking_basis: disclosed
+    share_basis: purchases
+    share_pct: 16
+    weight: 1
+  - as_of: '2026-09-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 集團內導線架委託加工
+    details:
+    - 集團內導線架委託加工
+    edge: ee034fe4ac7fb
+    evidence_level: primary
+    id: org.jih-li-technology
+    name: 界立科技股份有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-09-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 集團內供貨
+    details:
+    - 集團內供貨
+    edge: e4da1f2d1243e
+    evidence_level: primary
+    id: org.jinan-jih-long-technology
+    name: 濟南界龍科技有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  transactions:
+  - amount: 新台幣2,722,933元
+    as_of: '2024-12-17'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 界立科技續租桃園楊梅營業場地
+    details:
+    - 界立科技續租桃園楊梅營業場地
+    edge: e78d481e959bb
+    event_date: '2026-11-11'
+    events:
+    - amount: 新台幣2,722,933元
+      detail: 界立科技續租桃園楊梅營業場地
+      event_date: '2026-11-11'
+    evidence_level: primary
+    id: org.hongxiu-international-investment
+    name: 宏修國際投資股份有限公司
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: 新台幣17,699,093元
+    as_of: '2024-12-17'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 界立科技續租高雄阿蓮廠房
+    details:
+    - 界立科技續租高雄阿蓮廠房
+    edge: e721e1c270071
+    event_date: '2026-11-11'
+    events:
+    - amount: 新台幣17,699,093元
+      detail: 界立科技續租高雄阿蓮廠房
+      event_date: '2026-11-11'
+    evidence_level: primary
+    id: org.jih-hong-technology
+    name: 界宏科技股份有限公司
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: 新台幣135,669仟元
+    as_of: '2017-06-01'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 收購日本、蘇州及馬來西亞三家導線架公司
+    details:
+    - 收購日本、蘇州及馬來西亞三家導線架公司
+    edge: e8552cac4adea
+    event_date: '2017-03-22'
+    events:
+    - amount: 新台幣135,669仟元
+      detail: 收購日本、蘇州及馬來西亞三家導線架公司
+      event_date: '2017-03-22'
+    evidence_level: primary
+    id: org.sh-materials
+    name: SH Materials Co., Ltd.
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+unresolved_mentions:
+- 年報以甲、乙、丙及丁公司代稱2024至2025年間曾達進貨揭露門檻的外部供應商…
+- 公司供應商管理頁提及其他國際整合元件製造商及封裝代工廠，個別名稱未揭露。
+- 聯合報報導與界霖集團共同開發SiC逆變器導線架的日本車廠，未公開公司名稱。
+- 日月新集團（ATX）為法說會列示的客戶品牌，實際採購法人未揭露。
 website: http://www.jihlin.com.tw
 tax_id: '12636560'
 incorporated: '2000-10-18'
 listed: '2014-02-25'
-as_of: '2026-10-18'
+as_of: '2026-12-03'
 confidence: ai_cross_checked
 has_research: true
 evidence:
-  tw.5285#e1:
-    locator: 關於界霖
+  tw.5285#e01:
+    locator: 第87頁，業務範圍及目前之商品項目
+    published_date: '2026-04-30'
+    publisher: 界霖科技股份有限公司
+    quote_check: found
+    title: 界霖科技民國114年度年報
+    url: https://www.jihlin.com.tw/cms/upload/investor/files/01_%E7%95%8C%E9%9C%96%E7%A7%91%E6%8A%80114%E5%B9%B4%E5%A0%B1-%E5%AE%8C%E7%A8%BF%20%E4%B8%AD%E6%96%87%E7%89%88.pdf
+  tw.5285#e02:
+    locator: 第87頁，主要產品內容及營業比重，民國114年度欄
+    published_date: '2026-04-30'
+    publisher: 界霖科技股份有限公司
+    quote_check: found
+    title: 界霖科技民國114年度年報
+    url: https://www.jihlin.com.tw/cms/upload/investor/files/01_%E7%95%8C%E9%9C%96%E7%A7%91%E6%8A%80114%E5%B9%B4%E5%A0%B1-%E5%AE%8C%E7%A8%BF%20%E4%B8%AD%E6%96%87%E7%89%88.pdf
+  tw.5285#e03:
+    locator: 供應商管理首段及供應鏈關係圖
     published_date: null
     publisher: 界霖科技股份有限公司
     quote_check: found
-    title: 企業簡介
-    url: https://www.jihlin.com.tw/about
-  tw.5285#e10:
-    locator: 第81頁，轉投資事業持股表，本公司投資欄
-    published_date: '2026-04-30'
+    title: 供應商管理
+    url: https://www.jihlin.com.tw/esg_info?id=102
+  tw.5285#e04:
+    locator: 產品頁標題與產品分類
+    published_date: null
     publisher: 界霖科技股份有限公司
     quote_check: found
-    title: 民國114年度年報
-    url: https://www.jihlin.com.tw/cms/upload/investor/files/01_%E7%95%8C%E9%9C%96%E7%A7%91%E6%8A%80114%E5%B9%B4%E5%A0%B1-%E5%AE%8C%E7%A8%BF%20%E4%B8%AD%E6%96%87%E7%89%88.pdf
-  tw.5285#e11:
-    locator: 第81頁，轉投資事業持股表，本公司投資欄
-    published_date: '2026-04-30'
-    publisher: 界霖科技股份有限公司
-    quote_check: found
-    title: 民國114年度年報
-    url: https://www.jihlin.com.tw/cms/upload/investor/files/01_%E7%95%8C%E9%9C%96%E7%A7%91%E6%8A%80114%E5%B9%B4%E5%A0%B1-%E5%AE%8C%E7%A8%BF%20%E4%B8%AD%E6%96%87%E7%89%88.pdf
-  tw.5285#e12:
-    locator: 第81頁，轉投資事業持股表，本公司投資欄
-    published_date: '2026-04-30'
-    publisher: 界霖科技股份有限公司
-    quote_check: found
-    title: 民國114年度年報
-    url: https://www.jihlin.com.tw/cms/upload/investor/files/01_%E7%95%8C%E9%9C%96%E7%A7%91%E6%8A%80114%E5%B9%B4%E5%A0%B1-%E5%AE%8C%E7%A8%BF%20%E4%B8%AD%E6%96%87%E7%89%88.pdf
-  tw.5285#e2:
-    locator: 第87頁，目前之商品（服務）項目
-    published_date: '2026-04-30'
-    publisher: 界霖科技股份有限公司
-    quote_check: found
-    title: 民國114年度年報
-    url: https://www.jihlin.com.tw/cms/upload/investor/files/01_%E7%95%8C%E9%9C%96%E7%A7%91%E6%8A%80114%E5%B9%B4%E5%A0%B1-%E5%AE%8C%E7%A8%BF%20%E4%B8%AD%E6%96%87%E7%89%88.pdf
-  tw.5285#e3:
-    locator: 第87頁，主要產品內容及營業比重；114年度欄
-    published_date: '2026-04-30'
-    publisher: 界霖科技股份有限公司
-    quote_check: found
-    title: 民國114年度年報
-    url: https://www.jihlin.com.tw/cms/upload/investor/files/01_%E7%95%8C%E9%9C%96%E7%A7%91%E6%8A%80114%E5%B9%B4%E5%A0%B1-%E5%AE%8C%E7%A8%BF%20%E4%B8%AD%E6%96%87%E7%89%88.pdf
-  tw.5285#e4:
-    locator: 首頁，產品介紹
+    title: TO-3P、TO-247(專利型)
+    url: https://www.jihlin.com.tw/product_info?id=29
+  tw.5285#e05:
+    locator: 產品分類，微型電晶體、二極體及橋式整流器導線架
     published_date: null
     publisher: 界霖科技股份有限公司
     quote_check: found
     title: 產品介紹
-    url: https://www.jihlin.com.tw/
-  tw.5285#e5:
-    locator: 第92頁，民國114年度研發成果第7項
+    url: https://www.jihlin.com.tw/product_list
+  tw.5285#e06:
+    locator: 第92頁，研發成果，民國114年度第7項
     published_date: '2026-04-30'
     publisher: 界霖科技股份有限公司
     quote_check: found
-    title: 民國114年度年報
+    title: 界霖科技民國114年度年報
     url: https://www.jihlin.com.tw/cms/upload/investor/files/01_%E7%95%8C%E9%9C%96%E7%A7%91%E6%8A%80114%E5%B9%B4%E5%A0%B1-%E5%AE%8C%E7%A8%BF%20%E4%B8%AD%E6%96%87%E7%89%88.pdf
-  tw.5285#e6:
-    locator: 第2頁，研究發展狀況第1項
+  tw.5285#e07:
+    locator: 第97頁，主要產品之重要用途，其他產品列
     published_date: '2026-04-30'
     publisher: 界霖科技股份有限公司
     quote_check: found
-    title: 民國114年度年報
+    title: 界霖科技民國114年度年報
     url: https://www.jihlin.com.tw/cms/upload/investor/files/01_%E7%95%8C%E9%9C%96%E7%A7%91%E6%8A%80114%E5%B9%B4%E5%A0%B1-%E5%AE%8C%E7%A8%BF%20%E4%B8%AD%E6%96%87%E7%89%88.pdf
-  tw.5285#e7:
-    locator: 第2頁，研究發展狀況第1項，e6同段前文
+  tw.5285#e08:
+    locator: 內文，董事長說明銅片夾合應用
+    published_date: '2026-06-24'
+    publisher: 中央社
+    quote_check: found
+    title: 界霖：攻AI伺服器電源管理關鍵件　6月啟動漲價
+    url: https://www.cna.com.tw/news/afe/202606240030.aspx
+  tw.5285#e09:
+    locator: 內文，界霖說明AI資料中心電源產品
+    published_date: '2026-11-24'
+    publisher: 時報新聞
+    quote_check: found
+    title: 《半導體》界霖：AI電源產品明年營收占比雙位數 營運拚升10%至15%
+    url: https://www.moneylink.com.tw/RealtimeNews/NewsContent.aspx?PU=1002&SN=6370671001
+  tw.5285#e10:
+    locator: 第110頁，研發計畫
     published_date: '2026-04-30'
     publisher: 界霖科技股份有限公司
     quote_check: found
-    title: 民國114年度年報
+    title: 界霖科技民國114年度年報
     url: https://www.jihlin.com.tw/cms/upload/investor/files/01_%E7%95%8C%E9%9C%96%E7%A7%91%E6%8A%80114%E5%B9%B4%E5%A0%B1-%E5%AE%8C%E7%A8%BF%20%E4%B8%AD%E6%96%87%E7%89%88.pdf
-  tw.5285#e8:
-    locator: 第81頁，轉投資事業持股表，本公司投資欄
+  tw.5285#e11:
+    locator: 內文，車用SiC逆變器導線架段落
+    published_date: '2026-06-24'
+    publisher: 聯合報
+    quote_check: found
+    title: 功率導線架群燕飛至 界霖6月起視不同客戶調漲報價一到三成
+    url: https://money.udn.com/money/story/11162/9585148
+  tw.5285#e12:
+    locator: 第10頁，主要客戶商標圖
+    published_date: '2025-06-18'
+    publisher: 界霖科技股份有限公司
+    quote_check: found
+    title: 界霖科技2025年6月法人說明會簡報
+    url: https://www.jihlin.com.tw/cms/upload/ckeditor/files/%E7%95%8C%E9%9C%96%E5%85%AC%E5%8F%B8%E7%B0%A1%E5%A0%B1-%E7%B5%B1%E4%B8%80%E8%AD%89%E5%88%B8%E7%B7%9A%E4%B8%8A%E6%B3%95%E8%AA%AA20250618-%E4%B8%AD%E6%96%87.pdf
+  tw.5285#e13:
+    locator: 內文末段，主要客戶名單
+    published_date: '2026-06-24'
+    publisher: 中央社
+    quote_check: found
+    title: 界霖：攻AI伺服器電源管理關鍵件　6月啟動漲價
+    url: https://www.cna.com.tw/news/afe/202606240030.aspx
+  tw.5285#e14:
+    locator: 第89頁，市場競爭情形
     published_date: '2026-04-30'
     publisher: 界霖科技股份有限公司
     quote_check: found
-    title: 民國114年度年報
+    title: 界霖科技民國114年度年報
     url: https://www.jihlin.com.tw/cms/upload/investor/files/01_%E7%95%8C%E9%9C%96%E7%A7%91%E6%8A%80114%E5%B9%B4%E5%A0%B1-%E5%AE%8C%E7%A8%BF%20%E4%B8%AD%E6%96%87%E7%89%88.pdf
-  tw.5285#e9:
-    locator: 第81頁，轉投資事業持股表，本公司投資欄
+  tw.5285#e15:
+    locator: 功率導線架產品介紹
+    published_date: null
+    publisher: 順德工業股份有限公司
+    quote_check: found
+    title: 電子事業處
+    url: https://www.sdi.com.tw/products/leadframe
+  tw.5285#e16:
+    locator: 公司概況及產業鏈位置
+    published_date: null
+    publisher: 長華科技股份有限公司
+    quote_check: found
+    title: 長華科技2023 ESG報告書
+    url: https://www.cwtcglobal.com/archive/CSR/%E9%95%B7%E8%8F%AF%E7%A7%91%E6%8A%802023ESG%E5%A0%B1%E5%91%8A%E6%9B%B8.pdf
+  tw.5285#e17:
+    locator: 第13頁，列入合併財務報告之子公司表，115年9月30日持股欄及附表三、四
+    published_date: '2026-11-12'
+    publisher: 界霖科技股份有限公司
+    quote_check: unreachable
+    title: 界霖科技民國115年及114年第三季合併財務報告暨會計師核閱報告
+    url: https://financialfilings.com/filings/jih-lin-5285/interim-quarterly-report/2026/76164031/
+  tw.5285#e18:
+    locator: 附表一，界霖對蘇州住立精工的進貨金額與比率列
+    published_date: '2026-11-12'
+    publisher: 界霖科技股份有限公司
+    quote_check: unreachable
+    title: 界霖科技民國115年及114年第三季合併財務報告暨會計師核閱報告
+    url: https://financialfilings.com/filings/jih-lin-5285/interim-quarterly-report/2026/76164031/
+  tw.5285#e19:
+    locator: 附表二，交易人為界霖科技，交易對象為界立科技、濟南界龍、日本住立或馬來西亞住立之各列
+    published_date: '2026-11-12'
+    publisher: 界霖科技股份有限公司
+    quote_check: unreachable
+    title: 界霖科技民國115年及114年第三季合併財務報告暨會計師核閱報告
+    url: https://financialfilings.com/filings/jih-lin-5285/interim-quarterly-report/2026/76164031/
+  tw.5285#e20:
+    locator: 第108頁，轉投資政策，界立科技列
     published_date: '2026-04-30'
     publisher: 界霖科技股份有限公司
     quote_check: found
-    title: 民國114年度年報
+    title: 界霖科技民國114年度年報
     url: https://www.jihlin.com.tw/cms/upload/investor/files/01_%E7%95%8C%E9%9C%96%E7%A7%91%E6%8A%80114%E5%B9%B4%E5%A0%B1-%E5%AE%8C%E7%A8%BF%20%E4%B8%AD%E6%96%87%E7%89%88.pdf
+  tw.5285#e21:
+    locator: 公開資訊觀測站重大訊息全文轉載，第1、2、5、6及10項
+    published_date: '2026-11-11'
+    publisher: 界霖科技股份有限公司
+    quote_check: found
+    title: 界霖補公告代子公司界立科技公告向關係人取得使用權資產
+    url: https://tcfhcsec.moneydj.com/z/zf/zfz/zfz_302856B2-2418-41F0-8A10-0ACFE32E2898.djhtm
+  tw.5285#e22:
+    locator: 公開資訊觀測站重大訊息全文轉載，第1、2、5、6及10項
+    published_date: '2026-11-11'
+    publisher: 界霖科技股份有限公司
+    quote_check: found
+    title: 界霖補公告代子公司界立科技公告向關係人取得使用權資產
+    url: https://tcfhcsec.moneydj.com/z/zf/zfz/zfz_EFDAC3A4-CDD6-4F50-BDF7-70122B10B837.djhtm
+  tw.5285#e23:
+    locator: 第1頁，簽約及SH Materials持股說明
+    published_date: '2017-03-22'
+    publisher: Sumitomo Metal Mining Co., Ltd.
+    quote_check: found
+    title: Conclusion of Stock Purchase Agreement for Sale of Lead Frame Business Companies with Jih Lin Technology
+    url: https://www.smm.co.jp/en/news/release/uploaded_files/20170322_e.pdf
+  tw.5285#e24:
+    locator: 第50頁，附註六第21項企業合併
+    published_date: null
+    publisher: 界霖科技股份有限公司
+    quote_check: found
+    title: 界霖科技2017年合併財務報告暨會計師查核報告
+    url: https://www.jihlin.com.tw/cms/upload/investor/files/2017%E5%90%88%E4%BD%B5%E8%B2%A1%E5%8B%99%E5%A0%B1%E5%91%8A.pdf
+  tw.5285#e25:
+    locator: 第51頁，企業合併現金對價，新台幣仟元
+    published_date: null
+    publisher: 界霖科技股份有限公司
+    quote_check: found
+    title: 界霖科技2017年合併財務報告暨會計師查核報告
+    url: https://www.jihlin.com.tw/cms/upload/investor/files/2017%E5%90%88%E4%BD%B5%E8%B2%A1%E5%8B%99%E5%A0%B1%E5%91%8A.pdf

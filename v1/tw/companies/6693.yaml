@@ -26,36 +26,52 @@ chain_stage:
   stage_name: IP 與 IC 設計
   tier: upstream
 primary_chain_position: upstream
-summary_short: 設計、銷售功率MOSFET、無刷馬達驅動系統與散熱風扇IC。
-summary_long: 廣閎科技設計、銷售功率元件與馬達驅動產品，核心包括MOSFET、BLDC驅動系統及SoC散熱風扇IC。2025年營收中，MOSFET占67.82%、BLDC占21.74%，其他產品占10.44%。其功率元件已導入AI伺服器電源系統，iU6398則提供風扇與水冷幫浦驅動方案，另有碳化矽二極體與人形機器人電源元件方案。旗下全資子公司為廣閎動力驅動(深圳)電子研發科技有限公司。
+summary_short: 設計銷售功率MOSFET、無刷直流馬達驅動系統及散熱風扇IC。
+summary_long: 廣閎科技設計與銷售節能用功率半導體及馬達驅動晶片，晶圓製造、封裝與測試採委外。2025年Power MOSFET占營收67.82%，無刷直流馬達驅動系統占21.74%，其餘10.44%包括SoC散熱風扇驅動IC。功率元件已導入AI伺服器電源，馬達驅動晶片可用於伺服器風扇與液冷幫浦。2025年揚州揚杰電子占銷貨淨額11.58%。截至2026年9月底，廣閎直接持有從事電子產品銷售的深圳子公司100%股權。
 segments:
 - evidence_ids:
-  - e3
-  id: seg_mosfet
-  name: 功率半導體元件（Power MOSFET功率元件）
+  - e03
+  id: power_mosfet
+  name: 功率半導體元件（Power MOSFET）
   period: '2025'
   revenue_share_pct: 67.82
 - evidence_ids:
-  - e4
-  id: seg_bldc
-  name: BLDC Motor Driver無刷直流馬達驅動系統
+  - e04
+  id: bldc_driver
+  name: 無刷直流馬達驅動系統
   period: '2025'
   revenue_share_pct: 21.74
 - evidence_ids:
-  - e5
-  id: seg_other
-  name: 其他（SoC散熱風扇驅動IC等）
+  - e05
+  id: other_including_fan_ic
+  name: 其他（含SoC散熱風扇驅動IC）
   period: '2025'
   revenue_share_pct: 10.44
-main_theme: theme.robotics
+main_theme: theme.ev
 themes:
+- also: []
+  stage: materials
+  theme: theme.ev
+  tier: upstream
 - also: []
   stage: components
   theme: theme.robotics
   tier: upstream
 - also: []
-  stage: chips
+  stage: components
   theme: theme.ai_server
+  tier: midstream
+- also: []
+  stage: components
+  theme: theme.5g
+  tier: upstream
+- also: []
+  stage: components
+  theme: theme.drone
+  tier: upstream
+- also: []
+  stage: equipment
+  theme: theme.data_center
   tier: upstream
 - also: []
   stage: devices
@@ -66,103 +82,542 @@ themes:
   theme: theme.liquid_cooling
   tier: upstream
 relations:
-  subsidiaries:
-  - as_of: '2026-06-30'
+  competitors:
+  - as_of: '2022-01-26'
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 從事電子產品銷售的全資子公司
+    detail: 日本電產馬達驅動開案競爭
     details:
-    - 從事電子產品銷售的全資子公司
-    edge: e3532ec23de89
+    - 日本電產馬達驅動開案競爭
+    edge: e1732cbfe54c1
+    evidence_level: media
+    id: org.東芝
+    name: 東芝
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2022-01-26'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 日本電產馬達驅動開案競爭
+    details:
+    - 日本電產馬達驅動開案競爭
+    edge: e228f75ff05a3
+    evidence_level: media
+    id: us.TXN
+    name: Texas Instruments
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  customers:
+  - as_of: '2025-12-31'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 主要銷貨客戶
+    details:
+    - 主要銷貨客戶
+    edge: ee28d1b718db8
     evidence_level: primary
-    id: org.廣閎動力驅動-深圳-電子研發科技有限公司
+    id: cn.300373
+    name: 揚州揚杰電子科技股份有限公司
+    ranking_basis: disclosed
+    share_basis: revenue
+    share_pct: 11.58
+    weight: 1
+  - as_of: '2026-06-02'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 無刷直流馬達驅動晶片與方案
+    details:
+    - 無刷直流馬達驅動晶片與方案
+    edge: e589e9c4469b3
+    evidence_level: primary
+    id: jp.6594
+    name: 日本電產株式會社
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2025-12-31'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: MOSFET組件用晶片採購
+    details:
+    - MOSFET組件用晶片採購
+    edge: e7c5f4a8a6e11
+    evidence_level: primary
+    id: tw.2481
+    name: 強茂
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  partners:
+  - as_of: '2022-01-26'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 馬達及驅動IC模組共同開發
+    details:
+    - 馬達及驅動IC模組共同開發
+    edge: eeed5febe6b5b
+    evidence_level: primary
+    id: jp.6594
+    name: 日本電產株式會社
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-11-04'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 產學合作及學術回饋機制
+    details:
+    - 產學合作及學術回饋機制
+    edge: e7b0eeb6da6b5
+    evidence_level: primary
+    id: org.national-taipei-university-of-business
+    name: 國立臺北商業大學
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  subsidiaries:
+  - as_of: '2026-09-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 全資深圳銷售子公司
+    details:
+    - 全資深圳銷售子公司
+    edge: e140b52d1641a
+    evidence_level: primary
+    id: org.inergy-shenzhen
     name: 廣閎動力驅動(深圳)電子研發科技有限公司
     ranking_basis: unranked
     share_basis: null
     share_pct: null
     weight: 1
+  suppliers:
+  - as_of: '2026-03-31'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 晶圓代工
+    details:
+    - 晶圓代工
+    edge: e6f758e2b5b59
+    evidence_level: primary
+    id: tw.6770
+    name: 力積電
+    ranking_basis: disclosed
+    share_basis: purchases
+    share_pct: 49.79
+    weight: 1
+  - as_of: '2026-03-31'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 晶圓代工
+    details:
+    - 晶圓代工
+    edge: e4e3eabe87252
+    evidence_level: primary
+    id: tw.5347
+    name: 世界
+    ranking_basis: disclosed
+    share_basis: purchases
+    share_pct: 18.29
+    weight: 1
+  - as_of: '2026-03-31'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 半導體封裝測試供應商
+    details:
+    - 半導體封裝測試供應商
+    - 半導體後段代工採購
+    edge: e53aae73a4544
+    evidence_level: primary
+    id: tw.8162
+    name: 微矽電子-創
+    ranking_basis: disclosed
+    share_basis: purchases
+    share_pct: 8.51
+    weight: 2
+  - as_of: '2026-03-31'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 晶圓代工
+    details:
+    - 晶圓代工
+    edge: ea2d6c520b180
+    evidence_level: primary
+    id: tw.2330
+    name: 台積電
+    ranking_basis: disclosed
+    share_basis: purchases
+    share_pct: 4.89
+    weight: 1
+  - as_of: '2025-09-11'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 公司公告列為供應商
+    details:
+    - 公司公告列為供應商
+    edge: eaefeccca81f3
+    evidence_level: media
+    id: org.master-analog-technology
+    name: 美斯特類比科技有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  transactions:
+  - amount: 新臺幣7,900萬元以內（董事會授權議價上限）
+    as_of: '2025-09-11'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 台元科技園區八期辦公室購置案
+    details:
+    - 台元科技園區八期辦公室購置案
+    edge: eea43052a85c7
+    event_date: '2025-09-11'
+    events:
+    - amount: 新臺幣7,900萬元以內（董事會授權議價上限）
+      detail: 台元科技園區八期辦公室購置案
+      event_date: '2025-09-11'
+    evidence_level: primary
+    id: org.master-analog-technology
+    name: 美斯特類比科技有限公司
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: null
+    as_of: '2026-09-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 既有長期策略持股
+    details:
+    - 既有長期策略持股
+    edge: e4d381a49bb36
+    event_date: null
+    events:
+    - amount: null
+      detail: 既有長期策略持股
+      event_date: null
+    evidence_level: primary
+    id: tw.8162
+    name: 微矽電子-創
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+unresolved_mentions:
+- 2025年年報主要銷貨客戶表的A公司、B公司及D公司
+- 2025年年報主要進貨供應商表的乙公司
+- 公司官網沿革提到的CPU大廠與韓國手機大廠
+- 公司通訊基地台應用頁提到採用48V單相馬達驅動方案的國際公司
+- 2026年第三季合併財報所述簽訂產能預約協議的原料供應商及簽訂供貨協議的銷售客戶
 website: http://www.inergy.com.tw/
 tax_id: '28870892'
 incorporated: '2007-11-01'
 listed: '2022-03-01'
-as_of: '2026-10-18'
+as_of: '2026-12-03'
 confidence: ai_cross_checked
 has_research: true
 evidence:
-  tw.6693#e1:
+  tw.6693#e02:
+    locator: 第76頁，主要產品之產製過程
+    published_date: '2026-04-17'
+    publisher: 廣閎科技股份有限公司
+    quote_check: found
+    title: 廣閎科技股份有限公司2025年度年報
+    url: https://www.inergy.com.tw/investor_document-detail/380/#page=77
+  tw.6693#e03:
+    locator: 第65頁，營業比重，Power MOSFET功率元件列，114年度
+    published_date: '2026-04-17'
+    publisher: 廣閎科技股份有限公司
+    quote_check: found
+    title: 廣閎科技股份有限公司2025年度年報
+    url: https://www.inergy.com.tw/investor_document-detail/380/#page=66
+  tw.6693#e04:
+    locator: 第65頁，營業比重，BLDC Motor Driver無刷直流馬達驅動系統列，114年度
+    published_date: '2026-04-17'
+    publisher: 廣閎科技股份有限公司
+    quote_check: found
+    title: 廣閎科技股份有限公司2025年度年報
+    url: https://www.inergy.com.tw/investor_document-detail/380/#page=66
+  tw.6693#e05:
+    locator: 第65頁，營業比重，其他（SoC散熱風扇驅動IC等）列，114年度
+    published_date: '2026-04-17'
+    publisher: 廣閎科技股份有限公司
+    quote_check: found
+    title: 廣閎科技股份有限公司2025年度年報
+    url: https://www.inergy.com.tw/investor_document-detail/380/#page=66
+  tw.6693#e06:
+    locator: 第25頁，附註六（十八），按產品細分的客戶合約收入
+    published_date: '2026-11-04'
+    publisher: 廣閎科技股份有限公司
+    quote_check: found
+    title: 廣閎科技股份有限公司及子公司2026年第三季合併財務報告
+    url: https://www.inergy.com.tw/investor_document-detail/390/#page=25
+  tw.6693#e07:
     locator: 認識廣閎科技
     published_date: null
     publisher: 廣閎科技股份有限公司
     quote_check: found
-    title: 關於廣閎｜廣閎科技｜專注於節能應用之IC設計公司
+    title: 關於廣閎
     url: https://www.inergy.com.tw/about/
+  tw.6693#e08:
+    locator: 產品系列介紹
+    published_date: null
+    publisher: 廣閎科技股份有限公司
+    quote_check: found
+    title: SoC Cooling Fan IC
+    url: https://www.inergy.com.tw/products/SoC-cooling-fan-ic/
+  tw.6693#e09:
+    locator: 標題與產品發布首段
+    published_date: '2026-11-27'
+    publisher: 廣閎科技股份有限公司
+    quote_check: found
+    title: 廣閎科技散熱風扇驅動IC iT8500E：18V/0.6A高效驅動 助力CPU與GPU顯卡散熱升級
+    url: https://www.inergy.com.tw/news-detail/inergyNews_261127_inergy_it8500e_fan_driver_ic_cpu_gpu_cooling/
   tw.6693#e10:
-    locator: 方案介紹
-    published_date: null
+    locator: 產品發布首段
+    published_date: '2026-04-27'
     publisher: 廣閎科技股份有限公司
     quote_check: found
-    title: 機器人BMS－廣閎科技高效能方案助力人形機器人長續航設計
-    url: https://www.inergy.com.tw/application-detail/Humanoid_Robot_BMS_/
+    title: 廣閎科技推出碳化矽蕭特基二極體(SiC SBD)：以高功率、低漏電助力高效電源設計
+    url: https://www.inergy.com.tw/news-detail/inergyNews_260427_inergy_Launches_SiC_SBD_Series_High_Power_and_Ultra-Low_Leakage_for_High-Efficiency_Power_Designs/
   tw.6693#e11:
-    locator: 第10頁／附註四（二）合併基礎；股權欄依序為2026年6月底、2025年底及2025年6月底
-    published_date: '2026-08-05'
-    publisher: 廣閎科技股份有限公司
-    quote_check: found
-    title: 廣閎科技股份有限公司及子公司民國一一五年第二季合併財務報告
-    url: https://www.inergy.com.tw/investor_document-detail/384/
-  tw.6693#e2:
-    locator: 認識廣閎科技／三大核心產品
+    locator: 歷史沿革，2025年
     published_date: null
     publisher: 廣閎科技股份有限公司
     quote_check: found
-    title: 關於廣閎｜廣閎科技｜專注於節能應用之IC設計公司
+    title: 關於廣閎
     url: https://www.inergy.com.tw/about/
-  tw.6693#e3:
-    locator: 第65頁／營業比重／Power MOSFET列；依序為2024年金額、占比及2025年金額、占比
+  tw.6693#e12:
+    locator: 氣冷方案
+    published_date: null
+    publisher: 廣閎科技股份有限公司
+    quote_check: found
+    title: AI 資料中心電源與散熱驅動 IC
+    url: https://file.inergy.com.tw/AI/index-tw.html
+  tw.6693#e13:
+    locator: 液冷幫浦馬達驅動IC
+    published_date: null
+    publisher: 廣閎科技股份有限公司
+    quote_check: found
+    title: AI 資料中心電源與散熱驅動 IC
+    url: https://file.inergy.com.tw/AI/index-tw.html
+  tw.6693#e14:
+    locator: AI機櫃電源功率MOSFET
+    published_date: null
+    publisher: 廣閎科技股份有限公司
+    quote_check: found
+    title: AI 資料中心電源與散熱驅動 IC
+    url: https://file.inergy.com.tw/AI/index-tw.html
+  tw.6693#e15:
+    locator: 電動二輪車BMS產品應用第二段
+    published_date: null
+    publisher: 廣閎科技股份有限公司
+    quote_check: found
+    title: 電動二輪車BMS
+    url: https://www.inergy.com.tw/application-detail/bms/
+  tw.6693#e16:
+    locator: 人形機器人BMS應用說明
+    published_date: null
+    publisher: 廣閎科技股份有限公司
+    quote_check: found
+    title: 機器人BMS
+    url: https://www.inergy.com.tw/application-detail/Humanoid_Robot_BMS_/
+  tw.6693#e17:
+    locator: 應用方案小標
+    published_date: null
+    publisher: 廣閎科技股份有限公司
+    quote_check: found
+    title: 無人機
+    url: https://www.inergy.com.tw/application-detail/drone/
+  tw.6693#e18:
+    locator: 第65頁，目前之商品項目，功率半導體元件的主要用途
     published_date: '2026-04-17'
     publisher: 廣閎科技股份有限公司
     quote_check: found
-    title: 廣閎科技股份有限公司一一四年度年報
-    url: https://www.inergy.com.tw/investor_document-detail/380/
-  tw.6693#e4:
-    locator: 第65頁／營業比重／BLDC列；依序為2024年金額、占比及2025年金額、占比
+    title: 廣閎科技股份有限公司2025年度年報
+    url: https://www.inergy.com.tw/investor_document-detail/380/#page=66
+  tw.6693#e19:
+    locator: 48V通訊與工控設備散熱應用
+    published_date: null
+    publisher: 廣閎科技股份有限公司
+    quote_check: found
+    title: 通訊基站
+    url: https://www.inergy.com.tw/application-detail/telecom/
+  tw.6693#e20:
+    locator: 第78頁，主要銷貨客戶名單，113年度客戶欄
     published_date: '2026-04-17'
     publisher: 廣閎科技股份有限公司
     quote_check: found
-    title: 廣閎科技股份有限公司一一四年度年報
-    url: https://www.inergy.com.tw/investor_document-detail/380/
-  tw.6693#e5:
-    locator: 第65頁／營業比重／其他產品列；依序為2024年金額、占比及2025年金額、占比
+    title: 廣閎科技股份有限公司2025年度年報
+    url: https://www.inergy.com.tw/investor_document-detail/380/#page=79
+  tw.6693#e21:
+    locator: 第78頁，主要銷貨客戶名單，114年度第2列揚州揚杰電子
     published_date: '2026-04-17'
     publisher: 廣閎科技股份有限公司
     quote_check: found
-    title: 廣閎科技股份有限公司一一四年度年報
-    url: https://www.inergy.com.tw/investor_document-detail/380/
-  tw.6693#e6:
-    locator: SiC Schottky Barrier Diode／產品介紹
+    title: 廣閎科技股份有限公司2025年度年報
+    url: https://www.inergy.com.tw/investor_document-detail/380/#page=79
+  tw.6693#e22:
+    locator: 第2頁，董事履歷中的揚州揚杰電子全名及股份代號
+    published_date: '2021-06-16'
+    publisher: 香港交易及結算所有限公司披露易
+    quote_check: not_found
+    title: 委任獨立非執行董事公告
+    url: https://www1.hkexnews.hk/listedco/listconews/sehk/2021/0616/2021061601380_c.pdf#page=2
+  tw.6693#e23:
+    locator: 第98頁，明細表15，2025年12月31日應付帳款
+    published_date: '2026-03-10'
+    publisher: 強茂股份有限公司
+    quote_check: found
+    title: 強茂股份有限公司2025年度及2024年度個體財務報告
+    url: https://www.panjit.com.tw/upload/2026_03_1712/20260317161105yj1l2n2OD2.pdf#page=98
+  tw.6693#e24:
+    locator: 事實及理由一㈠，原告強茂股份有限公司之陳述
+    published_date: '2025-11-28'
+    publisher: 司法院
+    quote_check: found
+    title: 智慧財產及商業法院113年度民公訴字第7號民事判決
+    url: https://judgment.judicial.gov.tw/FJUD/printData.aspx?id=IPCV%2C113%2C%E6%B0%91%E5%85%AC%E8%A8%B4%2C7%2C20251128%2C2
+  tw.6693#e25:
+    locator: BLDC興起段落
+    published_date: '2026-06-02'
+    publisher: 新電子科技雜誌（廣閎科技官網刊載）
+    quote_check: found
+    title: 廣閎科技林明璋：類比IC產業全靠一步一腳印
+    url: https://www.inergy.com.tw/news-detail/News_2606/
+  tw.6693#e26:
+    locator: 公司資訊，正式名稱與上市代號
+    published_date: null
+    publisher: NIDEC CORPORATION
+    quote_check: found
+    title: Company Profile
+    url: https://www.nidec.com/en/corporate/about/outline/
+  tw.6693#e27:
+    locator: 導言，日本電產與廣閎的合作內容
+    published_date: '2022-01-26'
+    publisher: 今周刊
+    quote_check: found
+    title: 這家竹北小公司董座，為了做日本大咖生意，還考日語3級檢定！ 原來都是為了「這機會」
+    url: https://www.businesstoday.com.tw/article/category/183015/post/202201260024/
+  tw.6693#e28:
+    locator: 第77頁，主要進貨供應商，115年度截至第一季止
+    published_date: '2026-04-17'
+    publisher: 廣閎科技股份有限公司
+    quote_check: found
+    title: 廣閎科技股份有限公司2025年度年報
+    url: https://www.inergy.com.tw/investor_document-detail/380/#page=78
+  tw.6693#e29:
+    locator: 第77頁，主要進貨供應商，115年度截至第一季止
+    published_date: '2026-04-17'
+    publisher: 廣閎科技股份有限公司
+    quote_check: found
+    title: 廣閎科技股份有限公司2025年度年報
+    url: https://www.inergy.com.tw/investor_document-detail/380/#page=78
+  tw.6693#e30:
+    locator: 第77頁，主要進貨供應商，115年度截至第一季止
+    published_date: '2026-04-17'
+    publisher: 廣閎科技股份有限公司
+    quote_check: found
+    title: 廣閎科技股份有限公司2025年度年報
+    url: https://www.inergy.com.tw/investor_document-detail/380/#page=78
+  tw.6693#e31:
+    locator: 第77頁，主要進貨供應商，115年度截至第一季止
+    published_date: '2026-04-17'
+    publisher: 廣閎科技股份有限公司
+    quote_check: found
+    title: 廣閎科技股份有限公司2025年度年報
+    url: https://www.inergy.com.tw/investor_document-detail/380/#page=78
+  tw.6693#e32:
+    locator: 第6頁，致股東報告書，生產政策所列晶圓代工廠商
+    published_date: '2025-04-08'
+    publisher: 廣閎科技股份有限公司
+    quote_check: found
+    title: 廣閎科技股份有限公司2024年度年報
+    url: https://www.inergy.com.tw/investor_document-detail/339/#page=7
+  tw.6693#e33:
+    locator: 第5頁，業務介紹
+    published_date: null
+    publisher: 微矽電子股份有限公司
+    quote_check: found
+    title: 微矽電子股份有限公司業績發表會簡報
+    url: https://www.twse.com.tw/staticFiles/news/event/ff8080818cfcdc3f018d0bb417e1001b.pdf#page=5
+  tw.6693#e34:
+    locator: 公告第6項，交易相對人及其與公司之關係
+    published_date: '2025-09-11'
+    publisher: 鉅亨網（刊載重大訊息）
+    quote_check: found
+    title: 廣閎科董事會決議通過購置不動產，並授權董事長進行斡旋及全權處理後續相關事宜
+    url: https://anuenews.cnyes.com/news/id/6151361
+  tw.6693#e35:
+    locator: 第10頁，附註四（二），合併子公司及所持股權
+    published_date: '2026-11-04'
+    publisher: 廣閎科技股份有限公司
+    quote_check: found
+    title: 廣閎科技股份有限公司及子公司2026年第三季合併財務報告
+    url: https://www.inergy.com.tw/investor_document-detail/390/#page=10
+  tw.6693#e36:
+    locator: 2025年9月11日，第七屆第三次董事會第1案
     published_date: null
     publisher: 廣閎科技股份有限公司
     quote_check: found
-    title: SiC Schottky Barrier Diode－產品
-    url: https://www.inergy.com.tw/products/SiC_Schottky_Barrier_Diode/
-  tw.6693#e7:
-    locator: 歷史沿革／2025年
+    title: 2025年董事會重要決議
+    url: https://www.inergy.com.tw/corporate-detail/52/
+  tw.6693#e37:
+    locator: 公告第1及第5項，標的與預計購入價格
+    published_date: '2025-09-11'
+    publisher: 鉅亨網（刊載重大訊息）
+    quote_check: found
+    title: 廣閎科董事會決議通過購置不動產，並授權董事長進行斡旋及全權處理後續相關事宜
+    url: https://anuenews.cnyes.com/news/id/6151361
+  tw.6693#e38:
+    locator: 2025年6月3日，第六屆第十四次董事會第1案
     published_date: null
     publisher: 廣閎科技股份有限公司
     quote_check: found
-    title: 關於廣閎｜廣閎科技｜專注於節能應用之IC設計公司
-    url: https://www.inergy.com.tw/about/
-  tw.6693#e8:
-    locator: 結語
+    title: 2025年董事會重要決議
+    url: https://www.inergy.com.tw/corporate-detail/52/
+  tw.6693#e39:
+    locator: 第34頁，附註十三（一），期末持有之重大有價證券，微矽電子列
+    published_date: '2026-11-04'
+    publisher: 廣閎科技股份有限公司
+    quote_check: found
+    title: 廣閎科技股份有限公司及子公司2026年第三季合併財務報告
+    url: https://www.inergy.com.tw/investor_document-detail/390/#page=34
+  tw.6693#e40:
+    locator: 第12頁，附註六（二），金融資產
+    published_date: '2026-11-04'
+    publisher: 廣閎科技股份有限公司
+    quote_check: found
+    title: 廣閎科技股份有限公司及子公司2026年第三季合併財務報告
+    url: https://www.inergy.com.tw/investor_document-detail/390/#page=12
+  tw.6693#e41:
+    locator: 第50頁，透過其他綜合損益按公允價值衡量之金融資產變動明細表
     published_date: null
     publisher: 廣閎科技股份有限公司
     quote_check: found
-    title: 伺服器－實現伺服器散熱最佳能效，廣閎科技iU6398高整合FOC驅動方案
-    url: https://www.inergy.com.tw/application-detail/server/
-  tw.6693#e9:
-    locator: iU6398產品方案介紹
+    title: 廣閎科技股份有限公司2023年度個體財務報告
+    url: https://www.inergy.com.tw/investor_document-detail/39/#page=50
+  tw.6693#e42:
+    locator: 2026年11月4日，第七屆第九次董事會第4案
     published_date: null
     publisher: 廣閎科技股份有限公司
     quote_check: found
-    title: 伺服器－實現伺服器散熱最佳能效，廣閎科技iU6398高整合FOC驅動方案
-    url: https://www.inergy.com.tw/application-detail/server/
+    title: 2026年董事會重要決議
+    url: https://www.inergy.com.tw/corporate-detail/60/
+  tw.6693#e43:
+    locator: 專心做馬達段落，日本電產合作案的競爭廠商
+    published_date: '2022-01-26'
+    publisher: 今周刊
+    quote_check: found
+    title: 這家竹北小公司董座，為了做日本大咖生意，還考日語3級檢定！ 原來都是為了「這機會」
+    url: https://www.businesstoday.com.tw/article/category/183015/post/202201260024/

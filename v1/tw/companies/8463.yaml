@@ -18,16 +18,48 @@ industry:
   l3_name: 建材
   l3_name_en: Building Materials
 primary_chain_position: not_applicable
-summary_short: 製造銷售水泥、美特耐預拌砂漿及特殊建材，並經營木門產品。
-summary_long: 潤泰材的建材產品涵蓋水泥、美特耐預拌泥作砂漿及特殊材料。水泥產品包括卜特蘭高爐水泥，利用水泥與爐碴粉配比製成；美特耐提供砂漿、粉光、黏著、填縫、自平泥與防水等泥作材料。特殊建材包含供離岸風機基礎使用的ShifuGrout高強度灌漿材料，以及由回收玻璃再製、具隔熱隔音與防火特性的RenÄce輕質微珠。官網另列有NIHON FLUSH木門產品。公司亦曾將潤德室內裝修設計工程納為子公司，擴展室內設計與施工業務。
+summary_short: 主要製售泰固美特耐預拌砂漿與水泥，並代理木門，子公司承作室內裝修。
+summary_long: 潤泰材以泰固美特耐品牌製售預拌式泥作砂漿，另以潤泰水泥品牌生產卜特蘭水泥及卜特蘭高爐水泥。2025年合併營收中，建材事業占37.93%，工程事業占34.95%，水泥事業占27.12%。工程事業涵蓋子公司潤德的室內裝修與景觀設計施工。潤泰材在台獨家代理日本NIHON FLUSH室內木門，也開發用於離岸風機水下基礎的ShifuGrout灌漿材。公司於2024年取得預鑄混凝土製造商德欣先進35%股權。
 segments:
 - evidence_ids:
-  - e8
-  id: seg_mortar
-  name: 美特耐預拌泥作砂漿
-  period: 2024-09報導，未明示統計期間
-  revenue_share_pct: null
+  - e01
+  - e03
+  id: building_materials
+  name: 建材事業
+  period: '2025'
+  revenue_share_pct: 37.93
+- evidence_ids:
+  - e01
+  - e07
+  - e08
+  id: engineering
+  name: 工程事業
+  period: '2025'
+  revenue_share_pct: 34.95
+- evidence_ids:
+  - e01
+  - e03
+  - e04
+  id: cement
+  name: 水泥事業
+  period: '2025'
+  revenue_share_pct: 27.12
 relations:
+  competitors:
+  - as_of: 2026-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 台灣水泥成品市場
+    details:
+    - 台灣水泥成品市場
+    edge: e1ef8b074e398
+    evidence_level: primary
+    id: tw.1101
+    name: 台泥
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
   customers:
   - as_of: '2025-10-15'
     confidence: ai_cross_checked
@@ -35,10 +67,53 @@ relations:
     detail: 水泥原料
     details:
     - 水泥原料
+    - 預拌混凝土用水泥
     edge: eac39dcec75ff
-    evidence_level: media
+    evidence_level: primary
     id: tw.2504
     name: 國產
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 2
+  - as_of: '2025-12-12'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 新建住宅採用室內木門門組
+    details:
+    - 新建住宅採用室內木門門組
+    edge: ec714907a7a5b
+    evidence_level: media
+    id: tw.2501
+    name: 國建
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-09-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 關係人進貨及工程投入
+    details:
+    - 關係人進貨及工程投入
+    edge: eafd62216395f
+    evidence_level: primary
+    id: tw.6881
+    name: 潤德
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2025-12-31'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 焚化底渣再利用處理
+    details:
+    - 焚化底渣再利用處理
+    edge: e4bf3ffc66ecb
+    evidence_level: primary
+    id: tw.8341
+    name: 日友
     ranking_basis: unranked
     share_basis: null
     share_pct: null
@@ -58,12 +133,13 @@ relations:
     share_pct: null
     weight: 1
   parents:
-  - as_of: 2025-03
+  - as_of: '2026-09-30'
     confidence: ai_cross_checked
     counterparty_shares: []
     detail: 建材事業子公司
     details:
     - 建材事業子公司
+    - 直接母公司
     edge: e77ab3feb7d1c
     evidence_level: primary
     id: tw.2597
@@ -71,12 +147,13 @@ relations:
     ranking_basis: unranked
     share_basis: null
     share_pct: null
-    weight: 1
+    weight: 2
   - as_of: '2026-10-14'
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 建材子公司
+    detail: 最終母公司
     details:
+    - 最終母公司
     - 建材子公司
     edge: e0428c1d99631
     evidence_level: primary
@@ -85,15 +162,58 @@ relations:
     ranking_basis: unranked
     share_basis: null
     share_pct: null
+    weight: 2
+  partners:
+  - as_of: 2025-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 日本室內木門台灣獨家代理
+    details:
+    - 日本室內木門台灣獨家代理
+    edge: e5a55f7a36efd
+    evidence_level: primary
+    id: jp.7820
+    name: NIHON FLUSH CO., LTD.
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2018-05
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 離岸風電水下基礎灌漿合作意向
+    details:
+    - 離岸風電水下基礎灌漿合作意向
+    edge: ef9504d314a5b
+    evidence_level: primary
+    id: org.deme-offshore-holding
+    name: DEME Offshore Holding N.V.
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2018-05
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 離岸風電水下基礎灌漿合作意向
+    details:
+    - 離岸風電水下基礎灌漿合作意向
+    edge: e49928d8d5f19
+    evidence_level: media
+    id: tw.2208
+    name: 台船
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
     weight: 1
   subsidiaries:
-  - as_of: '2023-04-20'
+  - as_of: '2026-09-30'
     confidence: ai_cross_checked
     counterparty_shares: []
     detail: 直接母公司
     details:
     - 直接母公司
-    - 室內設計與施工子公司，歷史關係
+    - 室內裝修及景觀設計施工子公司
     edge: e3922e216e3ad
     evidence_level: primary
     id: tw.6881
@@ -102,74 +222,315 @@ relations:
     share_basis: null
     share_pct: null
     weight: 2
+  suppliers:
+  - as_of: '2026-11-06'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 委外加工服務
+    details:
+    - 委外加工服務
+    edge: e29d8585cff30
+    evidence_level: primary
+    id: tw.2597
+    name: 潤弘
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  transactions:
+  - amount: 新台幣2,084仟元
+    as_of: '2026-09-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 宜蘭冬山廠美特耐倉庫擴建
+    details:
+    - 宜蘭冬山廠美特耐倉庫擴建
+    - 屏東里港廠停車場新建工程承攬
+    edge: e52a1235b9e9f
+    event_date: '2024-03-13'
+    events:
+    - amount: 新台幣17,045仟元
+      detail: 屏東里港廠停車場新建工程承攬
+      event_date: '2025-08-13'
+    - amount: 新台幣2,084仟元
+      detail: 宜蘭冬山廠美特耐倉庫擴建
+      event_date: '2024-03-13'
+    evidence_level: primary
+    id: org.ruen-yang-construction
+    name: 潤陽營造股份有限公司
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: 新台幣1,564,347,967元
+    as_of: '2024-11-15'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 取得德欣先進35%股權
+    details:
+    - 取得德欣先進35%股權
+    edge: e4437b9142638
+    event_date: '2024-09-20'
+    events:
+    - amount: 新台幣1,564,347,967元
+      detail: 取得德欣先進35%股權
+      event_date: '2024-09-20'
+    evidence_level: primary
+    id: org.teh-hsin-enterprise
+    name: 德欣先進股份有限公司
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: 新台幣30,761仟元
+    as_of: '2026-09-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 屏東里港廠停車場新建工程承攬
+    details:
+    - 屏東里港廠停車場新建工程承攬
+    edge: e8633df4f715c
+    event_date: '2025-08-13'
+    events:
+    - amount: 新台幣30,761仟元
+      detail: 屏東里港廠停車場新建工程承攬
+      event_date: '2025-08-13'
+    evidence_level: primary
+    id: tw.2597
+    name: 潤弘
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+unresolved_mentions:
+- 2025年年報以甲客戶及乙客戶揭露主要銷貨對象，未公開公司名稱。
+- 石灰石、天然石膏及砂石等原料供應商。
+- 導熱泥漿風場實績的採購方。
 website: http://www.rtm.com.tw
 tax_id: '86871981'
 incorporated: '1992-09-23'
 listed: '2015-07-13'
-as_of: '2026-10-23'
+as_of: '2026-12-03'
 confidence: ai_cross_checked
 has_research: true
 evidence:
-  tw.8463#e10:
-    locator: 2022年6月24日公告標題
-    published_date: '2022-06-24'
+  tw.8463#e01:
+    locator: 印刷第75頁，目前主要產品之營業比重
+    published_date: '2026-04-24'
     publisher: 潤泰精密材料股份有限公司
-    quote_check: found
-    title: 重大訊息公告－潤泰精密材料
-    url: https://www.rtm.com.tw/chinese/ir/news-list.php
-  tw.8463#e2:
-    locator: 卜特蘭高爐水泥
+    quote_check: not_found
+    title: 潤泰精密材料114年度年報
+    url: https://www.rtm.com.tw/chinese/down.php?hFFile=menu01777252870.pdf#page=78
+  tw.8463#e02:
+    locator: 第35頁，115年1月1日至9月30日按產品線分列之外部客戶合約收入，建材事業欄
+    published_date: '2026-11-06'
+    publisher: 潤泰精密材料股份有限公司
+    quote_check: not_found
+    title: 潤泰精密材料及子公司115年第三季合併財務報告
+    url: https://www.rtm.com.tw/chinese/down.php?hFFile=menu21794785642.pdf#page=35
+  tw.8463#e03:
+    locator: 兩大事業主軸
     published_date: null
     publisher: 潤泰精密材料股份有限公司
     quote_check: found
-    title: 水泥－潤泰精密材料
+    title: 潤泰精材企業社會責任
+    url: https://rtm.com.tw/chinese/esg/development.php?CID=2
+  tw.8463#e04:
+    locator: 卜特蘭高爐水泥產品說明
+    published_date: null
+    publisher: 潤泰精密材料股份有限公司
+    quote_check: found
+    title: 水泥產品
     url: https://www.rtm.com.tw/chinese/cement/detail.php
-  tw.8463#e3:
-    locator: 全方位先進泥作建材解決方案
+  tw.8463#e05:
+    locator: ShifuGrout 風電產品簡介
     published_date: null
     publisher: 潤泰精密材料股份有限公司
     quote_check: found
-    title: 美特耐－潤泰精密材料
-    url: https://rtm.com.tw/chinese/emix/list.php
-  tw.8463#e4:
-    locator: ShifuGrout風電產品描述
-    published_date: null
-    publisher: 潤泰精密材料股份有限公司
-    quote_check: found
-    title: ShifuGrout風電－潤泰精密材料
+    title: ShifuGrout 風電
     url: https://www.rtm.com.tw/chinese/special/list.php?cpid=2
-  tw.8463#e5:
-    locator: 產品描述
-    published_date: null
+  tw.8463#e06:
+    locator: 公告標題
+    published_date: '2019-09-21'
     publisher: 潤泰精密材料股份有限公司
     quote_check: found
-    title: RenÄce輕質微珠－潤泰精密材料
-    url: https://rtm.com.tw/chinese/special/list.php?cpid=6
-  tw.8463#e6:
+    title: ShifuGrout U799通過DNV GL認證公告
+    url: https://www.rtm.com.tw/chinese/ir/news-detail.php?NID=85
+  tw.8463#e07:
+    locator: 第13頁，公司沿革，業務與直接母公司
+    published_date: null
+    publisher: 潤德室內裝修設計工程股份有限公司
+    quote_check: found
+    title: 潤德室內裝修設計工程113年度財務報告
+    url: https://rd.ruentex.com.tw/uploads/investor/finances/2024/finances_2024_s4.pdf#page=13
+  tw.8463#e08:
+    locator: 附註四，列入合併財務報告之子公司及持股比例表，潤泰精材與潤德列
+    published_date: null
+    publisher: 潤弘精密工程事業股份有限公司
+    quote_check: unreachable
+    title: 潤弘精密工程事業及子公司115年第三季合併財務報告
+    url: https://financialfilings.com/filings/rec-2597/interim-quarterly-report/2026/76225091/
+  tw.8463#e09:
     locator: 產品特性與應用
     published_date: null
     publisher: 潤泰精密材料股份有限公司
     quote_check: found
-    title: RenÄce輕質微珠－潤泰精密材料
-    url: https://rtm.com.tw/chinese/special/list.php?cpid=6
-  tw.8463#e7:
-    locator: 產品頁主標題
+    title: RenÄce 輕質微珠
+    url: https://www.rtm.com.tw/chinese/special/list.php?cpid=6
+  tw.8463#e10:
+    locator: 第13頁，公司沿革，上櫃日期
     published_date: null
+    publisher: 潤德室內裝修設計工程股份有限公司
+    quote_check: found
+    title: 潤德室內裝修設計工程113年度財務報告
+    url: https://rd.ruentex.com.tw/uploads/investor/finances/2024/finances_2024_s4.pdf#page=13
+  tw.8463#e11:
+    locator: 第5項，契約相對人及其與公司之關係
+    published_date: '2025-08-13'
     publisher: 潤泰精密材料股份有限公司
     quote_check: found
-    title: NIHON FLUSH木門－潤泰精密材料
-    url: https://www.rtm.com.tw/chinese/special/list.php?cpid=1
-  tw.8463#e8:
-    locator: 報導首段
-    published_date: '2024-09-23'
-    publisher: 潤泰精密材料官網轉載富比世地產王
-    quote_check: found
-    title: 獨家解密4／缺工竟成最佳營銷利器！潤泰材靠這產品撐起近半營收
-    url: https://www.rtm.com.tw/chinese/blog/detail.php?MID=2&SID=187
-  tw.8463#e9:
-    locator: 大事紀要，2014年1月
+    title: 屏東里港廠停車場新建工程承攬契約公告
+    url: https://www.rtm.com.tw/chinese/ir/news-detail.php?NID=222
+  tw.8463#e12:
+    locator: 第14頁，公司沿革，最終母公司
     published_date: null
     publisher: 潤泰精密材料股份有限公司
+    quote_check: not_found
+    title: 潤泰精密材料個體財務報告
+    url: https://www.rtm.com.tw/chinese/down.php?hFFile=menu31724316091.pdf#page=14
+  tw.8463#e13:
+    locator: 第7項，代理地區
+    published_date: '2023-12-07'
+    publisher: 潤泰精密材料股份有限公司
     quote_check: found
-    title: 關於潤泰－潤泰精密材料
-    url: https://rtm.com.tw/chinese/about/detail.php
+    title: 本公司與日本NIHON FLUSH公司簽訂台灣獨家代理合約
+    url: https://www.rtm.com.tw/chinese/ir/news-detail.php?NID=178
+  tw.8463#e14:
+    locator: 文章標題
+    published_date: '2025-12-11'
+    publisher: 潤泰精密材料股份有限公司
+    quote_check: found
+    title: 潤泰精密材料邀日本木門品牌「NIHON FLUSH」共同參加2025台北國際建材展
+    url: https://www.rtm.com.tw/chinese/blog/detail.php?SID=193
+  tw.8463#e15:
+    locator: 首段，台船與GeoSea團隊及潤泰材的分工
+    published_date: '2018-04-21'
+    publisher: 工商時報，潤泰精密材料官網刊載
+    quote_check: found
+    title: 離岸風電本土化 潤泰精密材料積極參與
+    url: https://www.rtm.com.tw/chinese/blog/detail.php?SID=103
+  tw.8463#e16:
+    locator: 股東會後董事長談話，離岸風電合作意向
+    published_date: '2018-05-22'
+    publisher: 工商時報，工研院產科國際所刊載
+    quote_check: found
+    title: 潤泰材攻離岸風電 目標國際盃
+    url: https://ieknet.iek.org.tw/ieknews/news_open.aspx?nsl_id=49cde0df917541d5b31de95439fd5257
+  tw.8463#e17:
+    locator: 第33頁，台船環海風電工程合資說明
+    published_date: null
+    publisher: 台灣國際造船股份有限公司
+    quote_check: not_found
+    title: 台灣國際造船及子公司合併財務報告
+    url: https://www.csbcnet.com.tw/FileDownLoad/FileUpload/20240314160917274140.pdf#page=33
+  tw.8463#e20:
+    locator: 第49至50頁，重大之期後事項，直接母公司委外加工合約，金額單位為新台幣仟元
+    published_date: '2026-11-06'
+    publisher: 潤泰精密材料股份有限公司
+    quote_check: not_found
+    title: 潤泰精密材料及子公司115年第三季合併財務報告
+    url: https://www.rtm.com.tw/chinese/down.php?hFFile=menu21794785642.pdf#page=49
+  tw.8463#e21:
+    locator: 冬山廠照片圖說
+    published_date: '2018-08-28'
+    publisher: 潤泰精密材料股份有限公司
+    quote_check: found
+    title: 國產、潤泰水泥強強聯手，打造台灣最頂尖建築
+    url: https://www.rtm.com.tw/chinese/blog/detail.php?SID=114
+  tw.8463#e22:
+    locator: 首段，水泥料源
+    published_date: '2025-10-15'
+    publisher: 經濟日報
+    quote_check: unreachable
+    title: 從原料到成品全程溯源　國產建材構築低碳建築新標準
+    url: https://money.udn.com/money/story/11799/9071042
+  tw.8463#e23:
+    locator: 第二段，國泰建設門組採用情形
+    published_date: '2025-12-12'
+    publisher: MoneyDJ理財網
+    quote_check: found
+    title: 潤泰材代理木門品牌業績貢獻增 擬續拓新品布局
+    url: https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=cf9b0f8b-4712-4ed4-a104-d0b3fc085da4
+  tw.8463#e24:
+    locator: 水泥成品，本國上市公司列
+    published_date: null
+    publisher: 證券櫃檯買賣中心
+    quote_check: not_found
+    title: 產業價值鏈資訊平台：水泥產業鏈簡介
+    url: https://ic.tpex.org.tw/introduce.php?ic=1000&stk_code=1108
+  tw.8463#e25:
+    locator: 低碳產品，產品名稱
+    published_date: null
+    publisher: 臺灣水泥股份有限公司
+    quote_check: unreachable
+    title: 卜特蘭石灰石水泥
+    url: https://www.tccgroupholdings.com/lime-cement
+  tw.8463#e26:
+    locator: 第1至3項，交易標的、事實發生日、交易數量與金額
+    published_date: '2024-09-26'
+    publisher: 潤泰精密材料股份有限公司
+    quote_check: found
+    title: 補充公告本公司購買德欣先進股份有限公司股權事宜
+    url: https://www.rtm.com.tw/chinese/ir/news-detail.php?NID=191
+  tw.8463#e27:
+    locator: 附註七，關係人交易，註1
+    published_date: '2026-04-24'
+    publisher: 潤泰精密材料股份有限公司
+    quote_check: unreachable
+    title: 潤泰精密材料114年度英文個體財務報告
+    url: https://financialfilings.com/filings/rtm-8463/annual-report/2026/36042601/
+  tw.8463#e28:
+    locator: 內文，德欣先進營業項目及交易背景
+    published_date: '2024-09-20'
+    publisher: 中央社
+    quote_check: not_found
+    title: 潤泰材砸17.9億入股台泥加盟廠德欣先進 最高持股4成
+    url: https://www.cna.com.tw/news/afe/202409200331.aspx
+  tw.8463#e29:
+    locator: 第3至4項，契約相對人及原合約
+    published_date: '2024-03-13'
+    publisher: 潤泰精密材料股份有限公司
+    quote_check: found
+    title: 冬山廠美特耐倉庫擴建工程承攬契約公告
+    url: https://www.rtm.com.tw/chinese/ir/news-detail.php?NID=182
+  tw.8463#e30:
+    locator: 第48頁，關係人財產交易，冬山廠倉庫擴建工程，金額單位為新台幣仟元
+    published_date: '2026-11-06'
+    publisher: 潤泰精密材料股份有限公司
+    quote_check: not_found
+    title: 潤泰精密材料及子公司115年第三季合併財務報告
+    url: https://www.rtm.com.tw/chinese/down.php?hFFile=menu21794785642.pdf#page=48
+  tw.8463#e31:
+    locator: 第5至6項，潤弘精密工程事業原合約
+    published_date: '2025-08-13'
+    publisher: 潤泰精密材料股份有限公司
+    quote_check: found
+    title: 屏東里港廠停車場新建工程承攬契約公告
+    url: https://www.rtm.com.tw/chinese/ir/news-detail.php?NID=222
+  tw.8463#e32:
+    locator: 第5至6項，潤陽營造原合約
+    published_date: '2025-08-13'
+    publisher: 潤泰精密材料股份有限公司
+    quote_check: found
+    title: 屏東里港廠停車場新建工程承攬契約公告
+    url: https://www.rtm.com.tw/chinese/ir/news-detail.php?NID=221
+  tw.8463#e33:
+    locator: 第48頁，關係人財產交易，潤弘精密與潤陽營造之里港廠停車場新建工程，金額單位為新台幣仟元
+    published_date: '2026-11-06'
+    publisher: 潤泰精密材料股份有限公司
+    quote_check: not_found
+    title: 潤泰精密材料及子公司115年第三季合併財務報告
+    url: https://www.rtm.com.tw/chinese/down.php?hFFile=menu21794785642.pdf#page=48

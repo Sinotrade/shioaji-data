@@ -18,29 +18,106 @@ industry:
   l3_name: 電子零組件通路
   l3_name_en: Electronic Components Distribution
 primary_chain_position: midstream
-summary_short: 以積層陶瓷電容與電感為核心，從事電子零組件代理銷售。
-summary_long: 蜜望實主要從事電子零組件代理銷售，核心產品為積層陶瓷電容與電感，營運性質屬電子零組件通路。官網另列有E-Bike系統、MEMS麥克風及薄膜精密電阻等代理產品，產品範圍涵蓋被動元件、聲學元件與電動輔助自行車系統。截至2026年3月底，公司直接持有OUTRANGE STAR LIMITED及蜜望實香港有限公司，並透過前者間接持有蜜望實電子國際貿易（上海）有限公司。財報另按台灣與亞洲等營運部門揭露收入。
+summary_short: 電子零組件通路商，主要代理銷售太陽誘電積層陶瓷電容與電感。
+summary_long: 蜜望實以電子零組件代理經銷為主，2025年合併營收約新台幣54.26億元，全數來自電子零組件。核心產品為太陽誘電的積層陶瓷電容與高頻電感，公司也在客戶開發產品時提供技術支援。其代理元件應用於伺服器主板與機櫃供電，表面聲波濾波器則可用於5G相關產品。公司在2025年12月法說會揭露，AI伺服器與一般伺服器合計約占應用結構四成，個人電腦與筆電約占四分之一，通訊及車用各約占一成。集團透過香港子公司及上海間接子公司經營電子零件買賣。
 segments:
 - evidence_ids:
-  - e9
-  id: seg_tw
-  name: 台灣營運部門
-  period: 2026-Q1
-  revenue_share_pct: null
-- evidence_ids:
-  - e9
-  id: seg_asia
-  name: 亞洲營運部門
-  period: 2026-Q1
-  revenue_share_pct: null
+  - e01
+  - e02
+  - e03
+  id: electronic_components
+  name: 電子零組件代理與經銷
+  period: '2025'
+  revenue_share_pct: 100
+main_theme: theme.robotics
+themes:
+- also: []
+  stage: components
+  theme: theme.robotics
+  tier: upstream
+- also: []
+  stage: components
+  theme: theme.ai_server
+  tier: midstream
+- also: []
+  stage: components
+  theme: theme.5g
+  tier: upstream
+- also: []
+  stage: components
+  theme: theme.drone
+  tier: upstream
+- also: []
+  stage: application
+  theme: theme.gan
+  tier: downstream
 relations:
-  subsidiaries:
-  - as_of: '2026-03-31'
+  competitors:
+  - as_of: '2026-03-24'
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 直接持有的電子零件買賣子公司
+    detail: 台灣被動元件經銷
     details:
-    - 直接持有的電子零件買賣子公司
+    - 台灣被動元件經銷
+    edge: ea9495ab17a86
+    evidence_level: primary
+    id: tw.3090
+    name: 日電貿
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  customers:
+  - as_of: '2026-06-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 集團內銷貨
+    details:
+    - 集團內銷貨
+    edge: e3cc925f798b0
+    evidence_level: primary
+    id: org.honey-hope-honesty-hong-kong
+    name: 蜜望實香港有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-06-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 集團內銷貨
+    details:
+    - 集團內銷貨
+    edge: e9a2f6524f675
+    evidence_level: primary
+    id: org.honey-hope-honesty-shanghai
+    name: 蜜望實電子國際貿易(上海)有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  partners:
+  - as_of: '2025-12-24'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: MEMS 麥克風通路代理
+    details:
+    - MEMS 麥克風通路代理
+    edge: e493a6ef98b2f
+    evidence_level: primary
+    id: tw.6679
+    name: 鈺太
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  subsidiaries:
+  - as_of: '2026-09-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 香港電子零件買賣
+    details:
+    - 香港電子零件買賣
     edge: ee52fa1027804
     evidence_level: primary
     id: org.honey-hope-honesty-hong-kong
@@ -49,12 +126,12 @@ relations:
     share_basis: null
     share_pct: null
     weight: 1
-  - as_of: '2026-03-31'
+  - as_of: '2026-09-30'
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 透過OUTRANGE STAR LIMITED間接持有的孫公司
+    detail: 上海電子零件買賣與倉儲
     details:
-    - 透過OUTRANGE STAR LIMITED間接持有的孫公司
+    - 上海電子零件買賣與倉儲
     edge: e0d2914cced1c
     evidence_level: primary
     id: org.honey-hope-honesty-shanghai
@@ -63,16 +140,157 @@ relations:
     share_basis: null
     share_pct: null
     weight: 1
-  - as_of: '2026-03-31'
+  - as_of: '2026-09-30'
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 直接持有的投資控股子公司
+    detail: 英屬維京群島投資控股
     details:
-    - 直接持有的投資控股子公司
-    edge: efe7e00c1d41c
+    - 英屬維京群島投資控股
+    edge: e783c6d159039
     evidence_level: primary
-    id: org.outrange-star-limited
+    id: org.outrange-star
     name: OUTRANGE STAR LIMITED
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  suppliers:
+  - as_of: '2026-05-11'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 馬達
+    details:
+    - 馬達
+    edge: ec0b025741ff4
+    evidence_level: primary
+    id: jp.6594
+    name: 日本電產株式會社
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-05-11'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 影像感測模組
+    details:
+    - 影像感測模組
+    edge: eba33bc8c0f6b
+    evidence_level: primary
+    id: org.isp-solution
+    name: ISP Solution Co., Ltd.
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-05-11'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 記憶體及音效功率放大器
+    details:
+    - 記憶體及音效功率放大器
+    edge: e1f2556313bb8
+    evidence_level: primary
+    id: org.lyontek
+    name: Lyontek Inc.（來揚科技）
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-05-11'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 熱敏電阻
+    details:
+    - 熱敏電阻
+    edge: ed51356c06e5a
+    evidence_level: primary
+    id: org.shanghai-lingee
+    name: 上海領技
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-05-11'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 電阻及電源保護用電阻
+    details:
+    - 電阻及電源保護用電阻
+    edge: e904f845afeef
+    evidence_level: primary
+    id: org.stackpole-technology
+    name: Stackpole Technology, Inc.（世達柏科技）
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-05-11'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 薄膜精密電阻
+    details:
+    - 薄膜精密電阻
+    edge: e98b4f0bde1a8
+    evidence_level: primary
+    id: org.susumu
+    name: 進工業株式會社
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-06-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 被動元件供貨與經銷
+    details:
+    - 被動元件供貨與經銷
+    edge: ef752eae5a4ad
+    evidence_level: primary
+    id: org.taiwan-taiyo-yuden
+    name: 台灣太陽誘電股份有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-06-26'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 商品採購
+    details:
+    - 商品採購
+    edge: e0d325d98730b
+    evidence_level: primary
+    id: tw.3048
+    name: 益登
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-05-11'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 影像信號處理器晶片
+    details:
+    - 影像信號處理器晶片
+    edge: e06274fa55667
+    evidence_level: primary
+    id: tw.5236
+    name: 凌陽創新
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-05-11'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 微機電麥克風
+    details:
+    - 微機電麥克風
+    edge: ef7a411828848
+    evidence_level: primary
+    id: tw.6679
+    name: 鈺太
     ranking_basis: unranked
     share_basis: null
     share_pct: null
@@ -85,6 +303,7 @@ relations:
     detail: 於櫃檯買賣市場取得蜜望實股票
     details:
     - 於櫃檯買賣市場取得蜜望實股票
+    - 益登取得蜜望實普通股
     edge: e655db6debb49
     event_date: '2024-07-22'
     events:
@@ -98,7 +317,7 @@ relations:
     role: seller
     share_basis: null
     share_pct: null
-    weight: 1
+    weight: 2
   - amount: 新台幣317,321,500元
     as_of: '2026-07-15'
     confidence: ai_cross_checked
@@ -120,74 +339,234 @@ relations:
     share_basis: null
     share_pct: null
     weight: 1
+unresolved_mentions:
+- 2025年報以ABC、CHI及DEF代稱的主要進貨對象
+- 2025年報以GHI代稱的銷貨客戶
+- 未具名的國內主機板、筆記型電腦及智慧型手機製造商
+- 未具名的AI伺服器及5G相關產品客戶
+- E-Bike控制器模組的加拿大供應商
 website: WWW.THREEHHH.COM.TW
 tax_id: '23310983'
 incorporated: '1989-05-20'
 listed: '2003-10-24'
-as_of: '2026-10-18'
+as_of: '2026-12-03'
 confidence: ai_cross_checked
 has_research: true
 evidence:
-  tw.8043#e1:
-    locator: 公司簡介第一段
+  tw.8043#e01:
+    locator: 首頁公司簡介
     published_date: null
     publisher: 蜜望實企業股份有限公司
     quote_check: found
-    title: 關於本公司
-    url: https://www.threehhh.com.tw/topic/about/preview/108
-  tw.8043#e2:
-    locator: 投資人專區選單
-    published_date: null
+    title: 蜜望實企業官網
+    url: https://www.threehhh.com.tw/
+  tw.8043#e02:
+    locator: 第39頁，營業比重表
+    published_date: '2026-05-11'
     publisher: 蜜望實企業股份有限公司
     quote_check: found
-    title: 股東會資料
-    url: https://www.threehhh.com.tw/topic/investor/dlist/135
-  tw.8043#e3:
-    locator: Nidec E Bike System產品項目
+    title: 蜜望實企業股份有限公司114年度年報
+    url: https://www.threehhh.com.tw/download/article/265/eyJpdiI6IlQ1d3NBcWFKWE5YYW5JNVA1VUdmZUE9PSIsInZhbHVlIjoiem91bGluYmljTksvZ2RWWFVwdmpIQT09IiwibWFjIjoiMWI3NTgxMGRhY2VkZjhlY2E0ZDZmNTUzM2NjOGU3YzcxMjc3YzEwYmU0ZDExNGZiYTQ3MjAxMjFmMTc3OWNhZSIsInRhZyI6IiJ9#page=43
+  tw.8043#e03:
+    locator: 第40頁，產業上、中、下游之關聯性
+    published_date: '2026-05-11'
+    publisher: 蜜望實企業股份有限公司
+    quote_check: found
+    title: 蜜望實企業股份有限公司114年度年報
+    url: https://www.threehhh.com.tw/download/article/265/eyJpdiI6IlQ1d3NBcWFKWE5YYW5JNVA1VUdmZUE9PSIsInZhbHVlIjoiem91bGluYmljTksvZ2RWWFVwdmpIQT09IiwibWFjIjoiMWI3NTgxMGRhY2VkZjhlY2E0ZDZmNTUzM2NjOGU3YzcxMjc3YzEwYmU0ZDExNGZiYTQ3MjAxMjFmMTc3OWNhZSIsInRhZyI6IiJ9#page=44
+  tw.8043#e04:
+    locator: 第39頁，主要產品及其用途表
+    published_date: '2026-05-11'
+    publisher: 蜜望實企業股份有限公司
+    quote_check: found
+    title: 蜜望實企業股份有限公司114年度年報
+    url: https://www.threehhh.com.tw/download/article/265/eyJpdiI6IlQ1d3NBcWFKWE5YYW5JNVA1VUdmZUE9PSIsInZhbHVlIjoiem91bGluYmljTksvZ2RWWFVwdmpIQT09IiwibWFjIjoiMWI3NTgxMGRhY2VkZjhlY2E0ZDZmNTUzM2NjOGU3YzcxMjc3YzEwYmU0ZDExNGZiYTQ3MjAxMjFmMTc3OWNhZSIsInRhZyI6IiJ9#page=43
+  tw.8043#e05:
+    locator: 第40頁，附註八質押之資產
+    published_date: '2026-08-04'
+    publisher: 蜜望實企業股份有限公司
+    quote_check: found
+    title: 蜜望實企業股份有限公司及子公司115年第二季合併財務報告
+    url: https://www.threehhh.com.tw/download/article/273/eyJpdiI6IjVrUFhvYjFsRHc5T2N3VENLYk1kRkE9PSIsInZhbHVlIjoiQktGRVpDdUVHQ2xLNllvSisycnE1QT09IiwibWFjIjoiNGM2NzY2ZTlmZTk5ODUxMDNmZDgyM2FhNzBhOGZlNTM4YzQ3MWJkZDcyNjMwYzdiNmNjNmEwOTc1NzYwZGY4YyIsInRhZyI6IiJ9#page=40
+  tw.8043#e06:
+    locator: 第56頁，Major products and their usage，Taiyo Yuden欄
+    published_date: '2026-05-11'
+    publisher: 蜜望實企業股份有限公司
+    quote_check: found
+    title: Honey Hope Honesty Enterprise Co., Ltd. 2025 Annual Report
+    url: https://www.threehhh.com.tw/download/article/264/eyJpdiI6IjhMMXNMTG1iNHhiUVp1alFHTTRPeVE9PSIsInZhbHVlIjoiOHJtdG85Y3d1Y21icW5rMGM3cUNJdz09IiwibWFjIjoiNGZkZjhmYjQ5ZTI1ZGQ3MzIwYTcyZDFlZDdiYzA5NTE0M2EzOTBjMWExZjIzZWEzMzA0NzBjNGVjYTQ3YjZkZSIsInRhZyI6IiJ9#page=60
+  tw.8043#e07:
+    locator: 第43頁，專業之技術服務能力
+    published_date: '2026-05-11'
+    publisher: 蜜望實企業股份有限公司
+    quote_check: found
+    title: 蜜望實企業股份有限公司114年度年報
+    url: https://www.threehhh.com.tw/download/article/265/eyJpdiI6IlQ1d3NBcWFKWE5YYW5JNVA1VUdmZUE9PSIsInZhbHVlIjoiem91bGluYmljTksvZ2RWWFVwdmpIQT09IiwibWFjIjoiMWI3NTgxMGRhY2VkZjhlY2E0ZDZmNTUzM2NjOGU3YzcxMjc3YzEwYmU0ZDExNGZiYTQ3MjAxMjFmMTc3OWNhZSIsInRhZyI6IiJ9#page=47
+  tw.8043#e08:
+    locator: 末段蜜望實業務說明
+    published_date: '2026-12-01'
+    publisher: 經濟日報
+    quote_check: found
+    title: 三星電機吹響被動元件賣方市場 通路商身價水漲船高
+    url: https://money.udn.com/money/story/5612/9911830
+  tw.8043#e09:
+    locator: 法說會應用結構段
+    published_date: '2025-12-30'
+    publisher: 經濟日報
+    quote_check: found
+    title: 蜜望實11月 EPS 0.25元
+    url: https://money.udn.com/money/story/11074/9233113
+  tw.8043#e10:
+    locator: 第40頁，主要產品及其用途表
+    published_date: '2026-05-11'
+    publisher: 蜜望實企業股份有限公司
+    quote_check: found
+    title: 蜜望實企業股份有限公司114年度年報
+    url: https://www.threehhh.com.tw/download/article/265/eyJpdiI6IlQ1d3NBcWFKWE5YYW5JNVA1VUdmZUE9PSIsInZhbHVlIjoiem91bGluYmljTksvZ2RWWFVwdmpIQT09IiwibWFjIjoiMWI3NTgxMGRhY2VkZjhlY2E0ZDZmNTUzM2NjOGU3YzcxMjc3YzEwYmU0ZDExNGZiYTQ3MjAxMjFmMTc3OWNhZSIsInRhZyI6IiJ9#page=44
+  tw.8043#e11:
+    locator: 第39頁，附註七關係人交易，進貨表
+    published_date: '2026-08-04'
+    publisher: 蜜望實企業股份有限公司
+    quote_check: found
+    title: 蜜望實企業股份有限公司及子公司115年第二季合併財務報告
+    url: https://www.threehhh.com.tw/download/article/273/eyJpdiI6IjVrUFhvYjFsRHc5T2N3VENLYk1kRkE9PSIsInZhbHVlIjoiQktGRVpDdUVHQ2xLNllvSisycnE1QT09IiwibWFjIjoiNGM2NzY2ZTlmZTk5ODUxMDNmZDgyM2FhNzBhOGZlNTM4YzQ3MWJkZDcyNjMwYzdiNmNjNmEwOTc1NzYwZGY4YyIsInRhZyI6IiJ9#page=39
+  tw.8043#e12:
+    locator: 第39頁，附註七關係人交易
+    published_date: '2026-08-04'
+    publisher: 蜜望實企業股份有限公司
+    quote_check: found
+    title: 蜜望實企業股份有限公司及子公司115年第二季合併財務報告
+    url: https://www.threehhh.com.tw/download/article/273/eyJpdiI6IjVrUFhvYjFsRHc5T2N3VENLYk1kRkE9PSIsInZhbHVlIjoiQktGRVpDdUVHQ2xLNllvSisycnE1QT09IiwibWFjIjoiNGM2NzY2ZTlmZTk5ODUxMDNmZDgyM2FhNzBhOGZlNTM4YzQ3MWJkZDcyNjMwYzdiNmNjNmEwOTc1NzYwZGY4YyIsInRhZyI6IiJ9#page=39
+  tw.8043#e13:
+    locator: 第39頁，主要產品及其用途表
+    published_date: '2026-05-11'
+    publisher: 蜜望實企業股份有限公司
+    quote_check: found
+    title: 蜜望實企業股份有限公司114年度年報
+    url: https://www.threehhh.com.tw/download/article/265/eyJpdiI6IlQ1d3NBcWFKWE5YYW5JNVA1VUdmZUE9PSIsInZhbHVlIjoiem91bGluYmljTksvZ2RWWFVwdmpIQT09IiwibWFjIjoiMWI3NTgxMGRhY2VkZjhlY2E0ZDZmNTUzM2NjOGU3YzcxMjc3YzEwYmU0ZDExNGZiYTQ3MjAxMjFmMTc3OWNhZSIsInRhZyI6IiJ9#page=43
+  tw.8043#e14:
+    locator: 第39頁，主要產品及其用途表
+    published_date: '2026-05-11'
+    publisher: 蜜望實企業股份有限公司
+    quote_check: found
+    title: 蜜望實企業股份有限公司114年度年報
+    url: https://www.threehhh.com.tw/download/article/265/eyJpdiI6IlQ1d3NBcWFKWE5YYW5JNVA1VUdmZUE9PSIsInZhbHVlIjoiem91bGluYmljTksvZ2RWWFVwdmpIQT09IiwibWFjIjoiMWI3NTgxMGRhY2VkZjhlY2E0ZDZmNTUzM2NjOGU3YzcxMjc3YzEwYmU0ZDExNGZiYTQ3MjAxMjFmMTc3OWNhZSIsInRhZyI6IiJ9#page=43
+  tw.8043#e15:
+    locator: Lyontek Inc.產品欄
     published_date: null
     publisher: 蜜望實企業股份有限公司
     quote_check: found
     title: 專業代理
     url: https://www.threehhh.com.tw/topic/products/plist/114
-  tw.8043#e4:
-    locator: MEMS Microphones產品項目
-    published_date: null
+  tw.8043#e16:
+    locator: 第39頁，主要產品及其用途表
+    published_date: '2026-05-11'
     publisher: 蜜望實企業股份有限公司
     quote_check: found
-    title: 專業代理
-    url: https://www.threehhh.com.tw/topic/products/plist/114
-  tw.8043#e5:
-    locator: 薄膜精密電阻產品項目
-    published_date: null
+    title: 蜜望實企業股份有限公司114年度年報
+    url: https://www.threehhh.com.tw/download/article/265/eyJpdiI6IlQ1d3NBcWFKWE5YYW5JNVA1VUdmZUE9PSIsInZhbHVlIjoiem91bGluYmljTksvZ2RWWFVwdmpIQT09IiwibWFjIjoiMWI3NTgxMGRhY2VkZjhlY2E0ZDZmNTUzM2NjOGU3YzcxMjc3YzEwYmU0ZDExNGZiYTQ3MjAxMjFmMTc3OWNhZSIsInRhZyI6IiJ9#page=43
+  tw.8043#e17:
+    locator: 第56頁，Major products and their usage
+    published_date: '2026-05-11'
     publisher: 蜜望實企業股份有限公司
     quote_check: found
-    title: 專業代理
-    url: https://www.threehhh.com.tw/topic/products/plist/114
-  tw.8043#e6:
-    locator: 第14頁，附註四（三）合併基礎，列入合併財務報告之子公司表
-    published_date: '2026-05-08'
+    title: Honey Hope Honesty Enterprise Co., Ltd. 2025 Annual Report
+    url: https://www.threehhh.com.tw/download/article/264/eyJpdiI6IjhMMXNMTG1iNHhiUVp1alFHTTRPeVE9PSIsInZhbHVlIjoiOHJtdG85Y3d1Y21icW5rMGM3cUNJdz09IiwibWFjIjoiNGZkZjhmYjQ5ZTI1ZGQ3MzIwYTcyZDFlZDdiYzA5NTE0M2EzOTBjMWExZjIzZWEzMzA0NzBjNGVjYTQ3YjZkZSIsInRhZyI6IiJ9#page=60
+  tw.8043#e18:
+    locator: 第40頁，主要產品及其用途表
+    published_date: '2026-05-11'
     publisher: 蜜望實企業股份有限公司
     quote_check: found
-    title: 115年第一季合併財務報告
-    url: https://www.threehhh.com.tw/download/article/269/eyJpdiI6IlFiNWVLWmgxa09jNkpqTVZZN29wM0E9PSIsInZhbHVlIjoiWGI4dTRRYjd0SWRIaGV5MCtaVmZOdz09IiwibWFjIjoiNmY1NWU5MDNhZmY5MDM1YTYwOTFjNTVlZDQzZjRlMTExZWE0NTMwYmUxODUwZDQwOWYzYzJlNDMyZjI2Zjc3MyIsInRhZyI6IiJ9
-  tw.8043#e7:
-    locator: 第14頁，附註四（三）合併基礎，列入合併財務報告之子公司表
-    published_date: '2026-05-08'
+    title: 蜜望實企業股份有限公司114年度年報
+    url: https://www.threehhh.com.tw/download/article/265/eyJpdiI6IlQ1d3NBcWFKWE5YYW5JNVA1VUdmZUE9PSIsInZhbHVlIjoiem91bGluYmljTksvZ2RWWFVwdmpIQT09IiwibWFjIjoiMWI3NTgxMGRhY2VkZjhlY2E0ZDZmNTUzM2NjOGU3YzcxMjc3YzEwYmU0ZDExNGZiYTQ3MjAxMjFmMTc3OWNhZSIsInRhZyI6IiJ9#page=44
+  tw.8043#e19:
+    locator: 第40頁，主要產品及其用途表
+    published_date: '2026-05-11'
     publisher: 蜜望實企業股份有限公司
     quote_check: found
-    title: 115年第一季合併財務報告
-    url: https://www.threehhh.com.tw/download/article/269/eyJpdiI6IlFiNWVLWmgxa09jNkpqTVZZN29wM0E9PSIsInZhbHVlIjoiWGI4dTRRYjd0SWRIaGV5MCtaVmZOdz09IiwibWFjIjoiNmY1NWU5MDNhZmY5MDM1YTYwOTFjNTVlZDQzZjRlMTExZWE0NTMwYmUxODUwZDQwOWYzYzJlNDMyZjI2Zjc3MyIsInRhZyI6IiJ9
-  tw.8043#e8:
-    locator: 第14至15頁，附註四（三）子公司表及註3
-    published_date: '2026-05-08'
+    title: 蜜望實企業股份有限公司114年度年報
+    url: https://www.threehhh.com.tw/download/article/265/eyJpdiI6IlQ1d3NBcWFKWE5YYW5JNVA1VUdmZUE9PSIsInZhbHVlIjoiem91bGluYmljTksvZ2RWWFVwdmpIQT09IiwibWFjIjoiMWI3NTgxMGRhY2VkZjhlY2E0ZDZmNTUzM2NjOGU3YzcxMjc3YzEwYmU0ZDExNGZiYTQ3MjAxMjFmMTc3OWNhZSIsInRhZyI6IiJ9#page=44
+  tw.8043#e20:
+    locator: 第56頁，Major products and their usage
+    published_date: '2026-05-11'
     publisher: 蜜望實企業股份有限公司
     quote_check: found
-    title: 115年第一季合併財務報告
-    url: https://www.threehhh.com.tw/download/article/269/eyJpdiI6IlFiNWVLWmgxa09jNkpqTVZZN29wM0E9PSIsInZhbHVlIjoiWGI4dTRRYjd0SWRIaGV5MCtaVmZOdz09IiwibWFjIjoiNmY1NWU5MDNhZmY5MDM1YTYwOTFjNTVlZDQzZjRlMTExZWE0NTMwYmUxODUwZDQwOWYzYzJlNDMyZjI2Zjc3MyIsInRhZyI6IiJ9
-  tw.8043#e9:
-    locator: 第47頁，附註十四（三）部門損益、資產及負債之資訊
-    published_date: '2026-05-08'
+    title: Honey Hope Honesty Enterprise Co., Ltd. 2025 Annual Report
+    url: https://www.threehhh.com.tw/download/article/264/eyJpdiI6IjhMMXNMTG1iNHhiUVp1alFHTTRPeVE9PSIsInZhbHVlIjoiOHJtdG85Y3d1Y21icW5rMGM3cUNJdz09IiwibWFjIjoiNGZkZjhmYjQ5ZTI1ZGQ3MzIwYTcyZDFlZDdiYzA5NTE0M2EzOTBjMWExZjIzZWEzMzA0NzBjNGVjYTQ3YjZkZSIsInRhZyI6IiJ9#page=60
+  tw.8043#e21:
+    locator: 第74頁，產品競爭情形
+    published_date: '2026-03-24'
+    publisher: 日電貿股份有限公司
+    quote_check: found
+    title: 日電貿股份有限公司114年度年報
+    url: https://www.ndb.com.tw/file/shareholders/2026/2026SM03.pdf#page=78
+  tw.8043#e22:
+    locator: 列入合併財務報表之子公司，註1
+    published_date: '2026-11-09'
+    publisher: 蜜望實企業股份有限公司（FinancialFilings重刊申報資料）
+    quote_check: unreachable
+    title: 蜜望實企業股份有限公司及子公司115年第三季財務報告書
+    url: https://financialfilings.com/filings/honey-hope-honesty-enterprise-coltd/interim-quarterly-report/2026/76053736/
+  tw.8043#e23:
+    locator: 列入合併財務報表之子公司，註2
+    published_date: '2026-11-09'
+    publisher: 蜜望實企業股份有限公司（FinancialFilings重刊申報資料）
+    quote_check: unreachable
+    title: 蜜望實企業股份有限公司及子公司115年第三季財務報告書
+    url: https://financialfilings.com/filings/honey-hope-honesty-enterprise-coltd/interim-quarterly-report/2026/76053736/
+  tw.8043#e24:
+    locator: 列入合併財務報表之子公司，註3
+    published_date: '2026-11-09'
+    publisher: 蜜望實企業股份有限公司（FinancialFilings重刊申報資料）
+    quote_check: unreachable
+    title: 蜜望實企業股份有限公司及子公司115年第三季財務報告書
+    url: https://financialfilings.com/filings/honey-hope-honesty-enterprise-coltd/interim-quarterly-report/2026/76053736/
+  tw.8043#e25:
+    locator: 第54頁，母子公司間重要交易往來
+    published_date: '2026-08-04'
     publisher: 蜜望實企業股份有限公司
     quote_check: found
-    title: 115年第一季合併財務報告
-    url: https://www.threehhh.com.tw/download/article/269/eyJpdiI6IlFiNWVLWmgxa09jNkpqTVZZN29wM0E9PSIsInZhbHVlIjoiWGI4dTRRYjd0SWRIaGV5MCtaVmZOdz09IiwibWFjIjoiNmY1NWU5MDNhZmY5MDM1YTYwOTFjNTVlZDQzZjRlMTExZWE0NTMwYmUxODUwZDQwOWYzYzJlNDMyZjI2Zjc3MyIsInRhZyI6IiJ9
+    title: 蜜望實企業股份有限公司及子公司115年第二季合併財務報告
+    url: https://www.threehhh.com.tw/download/article/273/eyJpdiI6IjVrUFhvYjFsRHc5T2N3VENLYk1kRkE9PSIsInZhbHVlIjoiQktGRVpDdUVHQ2xLNllvSisycnE1QT09IiwibWFjIjoiNGM2NzY2ZTlmZTk5ODUxMDNmZDgyM2FhNzBhOGZlNTM4YzQ3MWJkZDcyNjMwYzdiNmNjNmEwOTc1NzYwZGY4YyIsInRhZyI6IiJ9#page=54
+  tw.8043#e26:
+    locator: 第54頁，母子公司間重要交易往來
+    published_date: '2026-08-04'
+    publisher: 蜜望實企業股份有限公司
+    quote_check: found
+    title: 蜜望實企業股份有限公司及子公司115年第二季合併財務報告
+    url: https://www.threehhh.com.tw/download/article/273/eyJpdiI6IjVrUFhvYjFsRHc5T2N3VENLYk1kRkE9PSIsInZhbHVlIjoiQktGRVpDdUVHQ2xLNllvSisycnE1QT09IiwibWFjIjoiNGM2NzY2ZTlmZTk5ODUxMDNmZDgyM2FhNzBhOGZlNTM4YzQ3MWJkZDcyNjMwYzdiNmNjNmEwOTc1NzYwZGY4YyIsInRhZyI6IiJ9#page=54
+  tw.8043#e27:
+    locator: 第47頁，關係人交易附註
+    published_date: '2026-02-24'
+    publisher: 蜜望實企業股份有限公司
+    quote_check: found
+    title: 蜜望實企業股份有限公司及子公司114年度合併財務報告
+    url: https://www.threehhh.com.tw/download/article/257/eyJpdiI6IkFkdlpmTE5GNnpLTDd4VGcyYUlaU3c9PSIsInZhbHVlIjoiWkM5WU8zWG5BOThmQUsra3ZMajNFQT09IiwibWFjIjoiMDU1YWQzMGE2MmU5NzVkZDQ2NTlkNGFlZmI3YjE1NDNlODFhNWE1YjUzNDM4OTM2NjEzMTE2MzJiMDVjNjc3NCIsInRhZyI6IiJ9#page=47
+  tw.8043#e28:
+    locator: 公告第3項，交易金額
+    published_date: '2024-07-22'
+    publisher: 益登科技股份有限公司（MoneyDJ重刊公開資訊觀測站重大訊息）
+    quote_check: found
+    title: 益登取得蜜望實11,048,398股，計約2.78億元
+    url: https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=3a0efe1c-e5ac-43f4-8c7d-5ccf31093294
+  tw.8043#e29:
+    locator: 第50頁，重大之期後事項
+    published_date: '2024-08-13'
+    publisher: 益登科技股份有限公司
+    quote_check: found
+    title: 益登科技股份有限公司及子公司113年第二季合併財務報告
+    url: https://www.edomtech.com/zh-tw/investor/information-download/0/2024Q2-financial-report/#page=50
+  tw.8043#e30:
+    locator: 公告第1至5項，標的、交易日期與金額
+    published_date: '2026-01-16'
+    publisher: 蜜望實企業股份有限公司（MoneyDJ重刊公開資訊觀測站重大訊息）
+    quote_check: found
+    title: 蜜望實公告本公司最近一年累積處分有價證券達公告標準
+    url: https://www.moneydj.com/KMDJ/news/newsviewer.aspx?a=9ecab418-a16a-4b6f-abb4-0328b179d302
+  tw.8043#e31:
+    locator: 公告第1至5項，標的、交易日期與金額
+    published_date: '2026-04-13'
+    publisher: 蜜望實企業股份有限公司（鉅亨網重刊公開資訊觀測站重大訊息）
+    quote_check: found
+    title: 蜜望實公告本公司最近一年累積處分有價證券達公告標準
+    url: https://news.cnyes.com/news/print/6418653

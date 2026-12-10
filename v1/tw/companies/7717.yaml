@@ -25,25 +25,25 @@ chain_stage:
   stage: chips
   stage_name: 網通晶片與光電元件
   tier: upstream
-primary_chain_position: upstream
-summary_short: 集團主要研發、製造及銷售光纖被動元件、衛星雷射通訊元件與相關設備。
-summary_long: 萊德光電-KY集團以光纖及光電應用產品為營收主體，2025年占營收89.96%，LED燈管占8.72%，其他占1.32%。主要產品涵蓋光纖通訊被動元件、光纖雷射被動元件、衛星雷射通訊被動元件、光纖端面檢測儀與製造設備，以及智慧照明。衛星雷射通訊元件用於光束合束、監控及隔離反射光，對應低軌衛星通訊零組件題材。光通訊業務由Lightel Technologies, Inc.等子公司營運，LED照明則由間接子公司Aleddra Inc.銷售。
+primary_chain_position: midstream
+summary_short: 以銷售衛星雷射通訊、光纖通訊及光纖雷射被動元件為主，另銷售檢測設備與LED燈管。
+summary_long: 萊德光電-KY透過全資子公司Lightel Technologies, Inc.經營光通訊產品及電子零件。2025年合併營收中，光纖及光電應用占89.96%，LED燈管占8.72%，其餘占1.32%。2026年上半年，衛星雷射通訊被動元件是主要營收來源，產品包括用於雷射通訊終端光放大器的合束器與光纖隔離器。集團也銷售光纖通訊用波長多工器、光纖雷射用光柵及剝模器，以及光纖端面檢測儀和熔融拉錐設備。間接子公司Aleddra Inc.經營LED照明。2026年，美國子公司投資設立泰國全資子公司，並於4月完成注資。
 segments:
 - evidence_ids:
-  - e2
-  id: s1
+  - e02
+  id: fiber_optics
   name: 光纖及光電應用
   period: '2025'
   revenue_share_pct: 89.96
 - evidence_ids:
-  - e2
-  id: s2
+  - e03
+  id: led_lighting
   name: 發光二極體燈管（LED）
   period: '2025'
   revenue_share_pct: 8.72
 - evidence_ids:
-  - e2
-  id: s3
+  - e04
+  id: other
   name: 其他
   period: '2025'
   revenue_share_pct: 1.32
@@ -54,13 +54,114 @@ themes:
   theme: theme.leo_satellite
   tier: upstream
 relations:
+  competitors:
+  - as_of: 2026-11
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 美國緊急照明LED燈管
+    details:
+    - 美國緊急照明LED燈管
+    edge: e4b9be1d2d311
+    evidence_level: primary
+    id: org.rab-lighting
+    name: RAB Lighting Inc.
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  customers:
+  - as_of: 2026-06
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 關係人商品銷售
+    details:
+    - 關係人商品銷售
+    edge: e5cc27613ddc3
+    evidence_level: primary
+    id: org.lailing-technology
+    name: 萊凌科技股份有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  partners:
+  - as_of: 2026-04
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 專利授權
+    details:
+    - 專利授權
+    edge: e73cd5e6f508d
+    evidence_level: primary
+    id: eu.phia
+    name: Koninklijke Philips N.V.
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2026-11
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: Lightel Technologies日本代理通路
+    details:
+    - Lightel Technologies日本代理通路
+    edge: e631cb3f329e9
+    evidence_level: primary
+    id: jp.5887
+    name: 株式会社光響
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2026-04
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 專利授權契約
+    details:
+    - 專利授權契約
+    edge: eacc03b2af665
+    evidence_level: primary
+    id: org.lailing-technology
+    name: 萊凌科技股份有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2025-04-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 三方系統合作開發
+    details:
+    - 三方系統合作開發
+    edge: eebc50990a053
+    evidence_level: primary
+    id: org.sichuang-imaging-technology
+    name: 思創影像科技股份有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2026-11
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: Lightel Technologies法國經銷
+    details:
+    - Lightel Technologies法國經銷
+    edge: e1045fa169c19
+    evidence_level: primary
+    id: org.wavetel-france
+    name: WAVETEL
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
   subsidiaries:
   - as_of: '2026-06-30'
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 間接子公司；LED照明產品銷售
+    detail: 美國LED照明間接子公司
     details:
-    - 間接子公司；LED照明產品銷售
+    - 美國LED照明間接子公司
     edge: e71bc233e54fb
     evidence_level: primary
     id: org.aleddra
@@ -72,9 +173,23 @@ relations:
   - as_of: '2026-06-30'
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 直接子公司；光通訊產品及電子器件
+    detail: 台灣LED照明研發子公司
     details:
-    - 直接子公司；光通訊產品及電子器件
+    - 台灣LED照明研發子公司
+    edge: e880e4361c6d2
+    evidence_level: primary
+    id: org.aleddra-taiwan
+    name: 曄力加股份有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-06-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 美國全資營運子公司
+    details:
+    - 美國全資營運子公司
     edge: e0da1b56b07ad
     evidence_level: primary
     id: org.lightel-technologies
@@ -86,9 +201,9 @@ relations:
   - as_of: '2026-06-30'
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 間接子公司；控股公司
+    detail: 香港間接控股子公司
     details:
-    - 間接子公司；控股公司
+    - 香港間接控股子公司
     edge: edefea25b1c7c
     evidence_level: primary
     id: org.lightel-technologies-hong-kong
@@ -100,9 +215,9 @@ relations:
   - as_of: '2026-06-30'
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 間接子公司；光通訊產品及電子器件
+    detail: 深圳光通訊營運子公司
     details:
-    - 間接子公司；光通訊產品及電子器件
+    - 深圳光通訊營運子公司
     edge: e183bcf5eee6b
     evidence_level: primary
     id: org.lightel-technologies-shenzhen
@@ -114,9 +229,9 @@ relations:
   - as_of: '2026-06-30'
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 間接子公司；光通訊產品及電子器件
+    detail: 泰國光通訊間接子公司
     details:
-    - 間接子公司；光通訊產品及電子器件
+    - 泰國光通訊間接子公司
     edge: ef91d0b42e770
     evidence_level: primary
     id: org.lightel-technologies-thailand
@@ -125,96 +240,474 @@ relations:
     share_basis: null
     share_pct: null
     weight: 1
+  - as_of: '2024-10-10'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 原深圳LED照明子公司，已清算
+    details:
+    - 原深圳LED照明子公司，已清算
+    edge: eef7c697a2d3f
+    evidence_level: primary
+    id: org.meilaide-technology-shenzhen
+    name: 美萊德科技（深圳）有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-01-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 原香港間接控股子公司，已清算
+    details:
+    - 原香港間接控股子公司，已清算
+    edge: eaf585f4d20f1
+    evidence_level: primary
+    id: org.tobillion
+    name: 德億股份有限公司 (Tobillion)
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  suppliers:
+  - as_of: 2026-06
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 商品、研發工程服務及代工
+    details:
+    - 商品、研發工程服務及代工
+    edge: e74aeb3733dc6
+    evidence_level: primary
+    id: org.lailing-technology
+    name: 萊凌科技股份有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2026-04
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 貨品採購與委託產品開發
+    details:
+    - 貨品採購與委託產品開發
+    edge: ed2be850d9fc2
+    evidence_level: primary
+    id: org.zhejiang-shangguang-lighting
+    name: 浙江上光照明有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2024-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 2024年度關係人商品供應
+    details:
+    - 2024年度關係人商品供應
+    edge: e4de7cc8de539
+    evidence_level: primary
+    id: tw.2413
+    name: 環科
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  transactions:
+  - amount: null
+    as_of: '2026-06-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 歷史現金增資認購及期末持股
+    details:
+    - 歷史現金增資認購及期末持股
+    edge: e9d0e256a61c4
+    event_date: '2023-05-24'
+    events:
+    - amount: null
+      detail: 歷史現金增資認購及期末持股
+      event_date: '2023-05-24'
+    evidence_level: primary
+    id: org.lailing-technology
+    name: 萊凌科技股份有限公司
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: 美金1,200仟元
+    as_of: '2024-10-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 全資子公司減資退還股款
+    details:
+    - 全資子公司減資退還股款
+    edge: e753b4d4d355b
+    event_date: null
+    events:
+    - amount: 美金1,200仟元
+      detail: 全資子公司減資退還股款
+      event_date: null
+    evidence_level: primary
+    id: org.lightel-technologies
+    name: Lightel Technologies, Inc.
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: 美金200萬元
+    as_of: '2026-04-27'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 美國子公司投資泰國全資子公司
+    details:
+    - 美國子公司投資泰國全資子公司
+    edge: e412bc5af9131
+    event_date: '2026-03-30'
+    events:
+    - amount: 美金200萬元
+      detail: 美國子公司投資泰國全資子公司
+      event_date: '2026-03-30'
+    evidence_level: primary
+    id: org.lightel-technologies-thailand
+    name: Lightel Technologies (Thailand) Co., Ltd.
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: null
+    as_of: '2024-08-01'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 深圳子公司承租廠辦
+    details:
+    - 深圳子公司承租廠辦
+    edge: e0f66bff22717
+    event_date: null
+    events:
+    - amount: null
+      detail: 深圳子公司承租廠辦
+      event_date: null
+    evidence_level: primary
+    id: org.shenzhen-funing-industrial
+    name: 深圳市福寧工業有限公司
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+unresolved_mentions:
+- 2025年度年報匿名客戶H公司及L集團
+- 2025年度年報匿名供應商A廠商、H廠商及Z廠商
+- 國內外光纖及濾波器供應商
+- 低軌衛星雷射通訊產品的未具名營運商與設備客戶
 website: http://www.lightel-ky.com
 tax_id: '93676577'
 incorporated: '2014-08-08'
 listed: '2025-11-17'
 foreign_registration: KY 開曼群島
-as_of: '2026-10-18'
+as_of: '2026-11-26'
 confidence: ai_cross_checked
 has_research: true
 evidence:
-  tw.7717#e10:
-    locator: 第18頁，合併子公司表Aleddra列及註（二）；投資公司為Lightel Technologies, Inc.
-    published_date: null
-    publisher: 萊德光電-KY
-    quote_check: found
-    title: 2026年第二季合併財務報告
-    url: https://file.lightel-ky.com/FinancialStatements/Group2026Q2.pdf
-  tw.7717#e11:
-    locator: 第18頁，合併子公司表香港公司列；投資公司為Lightel Technologies, Inc.，持股100%
-    published_date: null
-    publisher: 萊德光電-KY
-    quote_check: found
-    title: 2026年第二季合併財務報告
-    url: https://file.lightel-ky.com/FinancialStatements/Group2026Q2.pdf
-  tw.7717#e12:
-    locator: 第18頁，合併子公司表深圳公司列；投資公司為香港商萊特爾股份有限公司，持股100%
-    published_date: null
-    publisher: 萊德光電-KY
-    quote_check: found
-    title: 2026年第二季合併財務報告
-    url: https://file.lightel-ky.com/FinancialStatements/Group2026Q2.pdf
-  tw.7717#e13:
-    locator: 第18頁，合併子公司表泰國公司列；投資公司為Lightel Technologies, Inc.，持股100%
-    published_date: null
-    publisher: 萊德光電-KY
-    quote_check: found
-    title: 2026年第二季合併財務報告
-    url: https://file.lightel-ky.com/FinancialStatements/Group2026Q2.pdf
-  tw.7717#e2:
-    locator: 第53頁，營業比重表；右側為2025年度
+  tw.7717#e02:
+    locator: 第53頁，營業比重
     published_date: '2026-04-30'
     publisher: 萊德光電-KY
     quote_check: found
     title: 2025年度年報
     url: https://file.lightel-ky.com/ShareholdersMeeting/2026/2025AnnualReport_CH.pdf
-  tw.7717#e3:
-    locator: 主要產品介紹
+  tw.7717#e03:
+    locator: 第53頁，營業比重，發光二極體燈管列
+    published_date: '2026-04-30'
+    publisher: 萊德光電-KY
+    quote_check: found
+    title: 2025年度年報
+    url: https://file.lightel-ky.com/ShareholdersMeeting/2026/2025AnnualReport_CH.pdf
+  tw.7717#e04:
+    locator: 第53頁，營業比重
+    published_date: '2026-04-30'
+    publisher: 萊德光電-KY
+    quote_check: found
+    title: 2025年度年報
+    url: https://file.lightel-ky.com/ShareholdersMeeting/2026/2025AnnualReport_CH.pdf
+  tw.7717#e05:
+    locator: 第1頁，營收及產品線
+    published_date: '2026-08-28'
+    publisher: 萊德光電-KY
+    quote_check: found
+    title: 7717 萊德光電 2026 年上半年損益
+    url: https://file.lightel-ky.com/LatestNews/AuditedPressRelease2026Q2.pdf
+  tw.7717#e06:
+    locator: 產品分類說明
+    published_date: null
+    publisher: 萊德光電-KY
+    quote_check: found
+    title: 衛星雷射通訊
+    url: https://www.lightel-ky.com/catalog/63/
+  tw.7717#e07:
+    locator: 產品分類說明及產品列表
+    published_date: null
+    publisher: 萊德光電-KY
+    quote_check: found
+    title: 光纖通訊
+    url: https://www.lightel-ky.com/catalog/59/
+  tw.7717#e08:
+    locator: 產品分類說明
+    published_date: null
+    publisher: 萊德光電-KY
+    quote_check: found
+    title: 光纖雷射
+    url: https://www.lightel-ky.com/catalog/62/
+  tw.7717#e09:
+    locator: 主要產品
     published_date: null
     publisher: 萊德光電-KY
     quote_check: found
     title: 公司簡介
     url: https://www.lightel-ky.com/about/company_lightel/
-  tw.7717#e4:
-    locator: 光纖通訊被動元件用途
-    published_date: null
+  tw.7717#e10:
+    locator: Description
+    published_date: '2025-03-13'
+    publisher: Aleddra Inc.
+    quote_check: found
+    title: G4 PRO Emergency T8產品規格書
+    url: https://www.aleddra.com/spec/CutSheet-Emergency-G4PRO-EM-T8-3CCT.pdf
+  tw.7717#e11:
+    locator: 第1頁，低軌衛星出貨
+    published_date: '2026-08-28'
     publisher: 萊德光電-KY
     quote_check: found
-    title: 產品介紹：光纖通訊
-    url: https://www.lightel-ky.com/catalog/59/
-  tw.7717#e5:
-    locator: 光纖雷射被動光元件介紹
-    published_date: null
+    title: 7717 萊德光電 2026 年上半年損益
+    url: https://file.lightel-ky.com/LatestNews/AuditedPressRelease2026Q2.pdf
+  tw.7717#e12:
+    locator: 附表三，美國營運子公司及100%持股列
+    published_date: '2026-08-27'
     publisher: 萊德光電-KY
     quote_check: found
-    title: 產品介紹：光纖雷射
-    url: https://www.lightel-ky.com/catalog/62/
-  tw.7717#e6:
-    locator: 衛星雷射通訊被動光元件用途
-    published_date: null
+    title: 2026年第二季合併財務報告
+    url: https://file.lightel-ky.com/FinancialStatements/Group2026Q2.pdf
+  tw.7717#e13:
+    locator: 附表三，Aleddra Inc.列
+    published_date: '2026-08-27'
     publisher: 萊德光電-KY
     quote_check: found
-    title: 產品介紹：衛星雷射通訊
-    url: https://www.lightel-ky.com/catalog/63/
-  tw.7717#e7:
-    locator: 熔融接錐機台介紹
-    published_date: null
+    title: 2026年第二季合併財務報告
+    url: https://file.lightel-ky.com/FinancialStatements/Group2026Q2.pdf
+  tw.7717#e14:
+    locator: 第18頁，合併基礎註二
+    published_date: '2026-03-10'
     publisher: 萊德光電-KY
     quote_check: found
-    title: 產品介紹：設備與儀器
-    url: https://www.lightel-ky.com/catalog/60/
-  tw.7717#e8:
-    locator: 第1頁，致股東報告書首段；低軌衛星與太空通訊業務
+    title: 2025年度合併財務報告
+    url: https://file.lightel-ky.com/FinancialStatements/Group2025.pdf
+  tw.7717#e15:
+    locator: 附表三，香港商萊特爾列
+    published_date: '2026-08-27'
+    publisher: 萊德光電-KY
+    quote_check: found
+    title: 2026年第二季合併財務報告
+    url: https://file.lightel-ky.com/FinancialStatements/Group2026Q2.pdf
+  tw.7717#e16:
+    locator: 附註四合併基礎及附表四，深圳公司與100%間接持股
+    published_date: '2026-08-27'
+    publisher: 萊德光電-KY
+    quote_check: found
+    title: 2026年第二季合併財務報告
+    url: https://file.lightel-ky.com/FinancialStatements/Group2026Q2.pdf
+  tw.7717#e17:
+    locator: 附表三，曄力加列
+    published_date: '2026-08-27'
+    publisher: 萊德光電-KY
+    quote_check: found
+    title: 2026年第二季合併財務報告
+    url: https://file.lightel-ky.com/FinancialStatements/Group2026Q2.pdf
+  tw.7717#e18:
+    locator: 重大訊息第1至3項及第6項
+    published_date: '2026-03-30'
+    publisher: 公開資訊觀測站，MoneyDJ轉載
+    quote_check: found
+    title: 代子公司Lightel Technologies Inc.公告董事會決議投資設立泰國子公司
+    url: https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=3d61495a-37da-4836-971b-0243aa7ef55b
+  tw.7717#e19:
+    locator: 附表三，泰國公司業務及100%持股列
+    published_date: '2026-08-27'
+    publisher: 萊德光電-KY
+    quote_check: found
+    title: 2026年第二季合併財務報告
+    url: https://file.lightel-ky.com/FinancialStatements/Group2026Q2.pdf
+  tw.7717#e20:
+    locator: 重大訊息第5項，交易總金額
+    published_date: '2026-03-30'
+    publisher: 公開資訊觀測站，MoneyDJ轉載
+    quote_check: found
+    title: 代子公司Lightel Technologies Inc.公告董事會決議投資設立泰國子公司
+    url: https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=3d61495a-37da-4836-971b-0243aa7ef55b
+  tw.7717#e21:
+    locator: 附表三註3
+    published_date: '2026-08-27'
+    publisher: 萊德光電-KY
+    quote_check: found
+    title: 2026年第二季合併財務報告
+    url: https://file.lightel-ky.com/FinancialStatements/Group2026Q2.pdf
+  tw.7717#e22:
+    locator: 第46頁，關係人交易，2026年上半年欄
+    published_date: '2026-08-27'
+    publisher: 萊德光電-KY
+    quote_check: found
+    title: 2026年第二季合併財務報告
+    url: https://file.lightel-ky.com/FinancialStatements/Group2026Q2.pdf
+  tw.7717#e23:
+    locator: 第46至47頁，關係人交易，商品、勞務及加工費
+    published_date: '2026-08-27'
+    publisher: 萊德光電-KY
+    quote_check: found
+    title: 2026年第二季合併財務報告
+    url: https://file.lightel-ky.com/FinancialStatements/Group2026Q2.pdf
+  tw.7717#e24:
+    locator: 第73至74頁，與萊凌科技之工程服務及供銷契約
     published_date: '2026-04-30'
     publisher: 萊德光電-KY
     quote_check: found
     title: 2025年度年報
     url: https://file.lightel-ky.com/ShareholdersMeeting/2026/2025AnnualReport_CH.pdf
-  tw.7717#e9:
-    locator: 第18頁，附註四（三）2合併子公司表；投資公司為本公司，2026年6月30日持股100%
+  tw.7717#e25:
+    locator: 第73頁，重要契約，萊凌科技專利授權
+    published_date: '2026-04-30'
+    publisher: 萊德光電-KY
+    quote_check: found
+    title: 2025年度年報
+    url: https://file.lightel-ky.com/ShareholdersMeeting/2026/2025AnnualReport_CH.pdf
+  tw.7717#e26:
+    locator: 第51頁，重大之期後事項第一項
     published_date: null
+    publisher: 萊德光電-KY
+    quote_check: not_found
+    title: 合併財務報告，萊凌科技現金增資事項
+    url: https://www.lightel-ky.com/investor_document-detail/0/36/
+  tw.7717#e27:
+    locator: 第46頁及附表三，萊凌科技關聯企業與持股比率
+    published_date: '2026-08-27'
     publisher: 萊德光電-KY
     quote_check: found
     title: 2026年第二季合併財務報告
     url: https://file.lightel-ky.com/FinancialStatements/Group2026Q2.pdf
+  tw.7717#e28:
+    locator: 第73頁，思創影像科技及萊凌科技合作開發列
+    published_date: '2026-04-30'
+    publisher: 萊德光電-KY
+    quote_check: found
+    title: 2025年度年報
+    url: https://file.lightel-ky.com/ShareholdersMeeting/2026/2025AnnualReport_CH.pdf
+  tw.7717#e29:
+    locator: 第74頁，浙江上光照明採購合約
+    published_date: '2026-04-30'
+    publisher: 萊德光電-KY
+    quote_check: found
+    title: 2025年度年報
+    url: https://file.lightel-ky.com/ShareholdersMeeting/2026/2025AnnualReport_CH.pdf
+  tw.7717#e30:
+    locator: 第74頁，浙江上光照明產品開發合約
+    published_date: '2026-04-30'
+    publisher: 萊德光電-KY
+    quote_check: found
+    title: 2025年度年報
+    url: https://file.lightel-ky.com/ShareholdersMeeting/2026/2025AnnualReport_CH.pdf
+  tw.7717#e31:
+    locator: 主要產品及美國營運據點
+    published_date: null
+    publisher: 萊德光電-KY
+    quote_check: found
+    title: 公司簡介
+    url: https://www.lightel-ky.com/about/company_lightel/
+  tw.7717#e32:
+    locator: 第73頁，Koninklijke Philips N.V.專利授權契約
+    published_date: '2026-04-30'
+    publisher: 萊德光電-KY
+    quote_check: found
+    title: 2025年度年報
+    url: https://file.lightel-ky.com/ShareholdersMeeting/2026/2025AnnualReport_CH.pdf
+  tw.7717#e33:
+    locator: 經銷聲明及產品列表
+    published_date: null
+    publisher: WAVETEL
+    quote_check: found
+    title: Partenaire LIGHTEL
+    url: https://www.wavetel.fr/formulaire-de-contact-1/lightel
+  tw.7717#e34:
+    locator: 美國營運據點
+    published_date: null
+    publisher: 萊德光電-KY
+    quote_check: found
+    title: 公司簡介
+    url: https://www.lightel-ky.com/about/company_lightel/
+  tw.7717#e35:
+    locator: Lightel Technologiesについて
+    published_date: null
+    publisher: 株式会社光響
+    quote_check: found
+    title: Lightel（代理店）
+    url: https://www.symphotony.com/manufacturers/lightel/
+  tw.7717#e36:
+    locator: 第1頁，公司名稱與代號
+    published_date: '2025-01-27'
+    publisher: 株式会社光響
+    quote_check: found
+    title: 日本マイクロ光器株式会社の株式取得（子会社化）に関するお知らせ
+    url: https://ir.symphotony.com/wp-content/uploads/SGDPgm4jpBhbiFsR8aXfYWJ53ZLxSjmNcmAi9fDM-ksjwUEr2J2QrRwEyzJ7P7n6.pdf
+  tw.7717#e37:
+    locator: 第1頁，SBR10 Key Features
+    published_date: null
+    publisher: RAB Lighting Inc.
+    quote_check: found
+    title: CCT-Adjustable Emergency Tube
+    url: https://www.rablighting.com/downloads/familyspecsheet/sbr10_family_spec_sheet.pdf
+  tw.7717#e38:
+    locator: 第49至50頁，環隆科技關係人名稱及商品購買明細，金額依序為2025及2024年度
+    published_date: '2026-03-10'
+    publisher: 萊德光電-KY
+    quote_check: not_found
+    title: 2025年度合併財務報告
+    url: https://file.lightel-ky.com/FinancialStatements/Group2025.pdf
+  tw.7717#e39:
+    locator: 第74頁末，深圳市福寧工業有限公司租賃契約
+    published_date: '2026-04-30'
+    publisher: 萊德光電-KY
+    quote_check: found
+    title: 2025年度年報
+    url: https://file.lightel-ky.com/ShareholdersMeeting/2026/2025AnnualReport_CH.pdf
+  tw.7717#e40:
+    locator: 第17頁，列入合併財務報告之子公司
+    published_date: '2026-03-10'
+    publisher: 萊德光電-KY
+    quote_check: found
+    title: 2025年度合併財務報告
+    url: https://file.lightel-ky.com/FinancialStatements/Group2025.pdf
+  tw.7717#e41:
+    locator: 附表三註2
+    published_date: '2026-08-27'
+    publisher: 萊德光電-KY
+    quote_check: found
+    title: 2026年第二季合併財務報告
+    url: https://file.lightel-ky.com/FinancialStatements/Group2026Q2.pdf
+  tw.7717#e42:
+    locator: 附表五，投資方式說明
+    published_date: null
+    publisher: 萊德光電-KY
+    quote_check: found
+    title: 2024年度合併財務報告
+    url: https://file.lightel-ky.com/FinancialStatements/Group2024.pdf
+  tw.7717#e43:
+    locator: 附表五註6
+    published_date: null
+    publisher: 萊德光電-KY
+    quote_check: found
+    title: 2024年度合併財務報告
+    url: https://file.lightel-ky.com/FinancialStatements/Group2024.pdf
+  tw.7717#e44:
+    locator: 附表四註3
+    published_date: null
+    publisher: 萊德光電-KY
+    quote_check: found
+    title: 2024年度合併財務報告
+    url: https://file.lightel-ky.com/FinancialStatements/Group2024.pdf

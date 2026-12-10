@@ -17,44 +17,162 @@ industry:
   l3: tel.operator
   l3_name: 電信業者
   l3_name_en: Telecom Operators
-primary_chain_position: not_applicable
-summary_short: 提供光傳輸網路服務，並銷售行車紀錄器與衛星導航產品。
-summary_long: 天瀚科技的營收分為光通訊服務與數位影像產品，2025 年占比分別為 54.09% 與 45.91%。公司合併財報列示光傳輸網路服務、行車紀錄器及微型投影機業務。官網產品包括 M58L 機車行車紀錄器、CM911 汽車行車紀錄器與 K800C 智能行車衛星導航機，涵蓋行車影像紀錄與導航用途。依 2025 年第三季合併財報，公司直接持有 A-Link(B.V.I)Co., Ltd. 及炬福股份有限公司全部股權，兩者業務性質均為一般投資業。
+chain: chain.networking
+chain_stage:
+  agreement: both
+  also: []
+  reason: 最大營收為企業專網與光傳輸服務，並提供光傳輸設備整合建置及網管系統，屬下游系統端。
+  stage: equipment
+  stage_name: 網通設備與系統
+  tier: downstream
+primary_chain_position: downstream
+summary_short: 以企業光傳輸與私有網路服務為主要收入，另銷售汽機車行車紀錄器及導航機。
+summary_long: 天瀚於2025年第一季開始提供光通訊服務，該業務占2025年營收54.09%，數位影像產品占45.91%。2026年上半年，光通訊服務收入為新台幣1,984.4萬元，仍是最大營收來源。公司提供企業加密路由與骨幹光波長訂閱，並提供光傳輸設備整合建置及網路管理軟體授權。數位影像業務涵蓋汽機車行車紀錄器與衛星導航機，天瀚主導產品定義與外觀規格設計，再委由供應商開發及量產。
 segments:
 - evidence_ids:
-  - e2
-  id: seg_optical_service
+  - e01
+  id: optical_network
   name: 光通訊服務
   period: '2025'
   revenue_share_pct: 54.09
 - evidence_ids:
-  - e2
-  id: seg_digital_imaging
+  - e02
+  id: digital_imaging
   name: 數位影像產品
   period: '2025'
   revenue_share_pct: 45.91
+main_theme: theme.5g
+themes:
+- also: []
+  stage: devices
+  theme: theme.5g
+  tier: downstream
+- also: []
+  stage: it
+  theme: theme.data_center
+  tier: midstream
 relations:
-  subsidiaries:
-  - as_of: '2025-09-30'
+  customers:
+  - as_of: 2026-03
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 直接持有全部股權的一般投資業子公司
+    detail: 主要銷貨客戶
     details:
-    - 直接持有全部股權的一般投資業子公司
-    edge: ebd541ba6cbb3
+    - 主要銷貨客戶
+    edge: e903a74de9172
     evidence_level: primary
-    id: org.a-link-bvi
-    name: A-Link(B.V.I)Co., Ltd.
+    id: org.dai-yu-electronic
+    name: 代宇電子
+    ranking_basis: disclosed
+    share_basis: revenue
+    share_pct: 11.29
+    weight: 1
+  partners:
+  - as_of: 2026-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 海底電纜合作
+    details:
+    - 海底電纜合作
+    edge: ee06f7751470b
+    evidence_level: primary
+    id: org.console-connect
+    name: Console Connect
     ranking_basis: unranked
     share_basis: null
     share_pct: null
     weight: 1
-  - as_of: '2025-09-30'
+  - as_of: 2026-12
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 直接持有全部股權的一般投資業子公司
+    detail: 網路基礎設施設備合作
     details:
-    - 直接持有全部股權的一般投資業子公司
+    - 網路基礎設施設備合作
+    edge: e977a0b4521ff
+    evidence_level: primary
+    id: org.druid-software
+    name: Druid Software
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2026-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 網路基礎設施設備合作
+    details:
+    - 網路基礎設施設備合作
+    edge: ece3bf5e7e70f
+    evidence_level: primary
+    id: org.packetlight-networks
+    name: Packetlight
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2026-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 網路基礎設施設備合作
+    details:
+    - 網路基礎設施設備合作
+    edge: eb1633087bb7f
+    evidence_level: primary
+    id: org.rad-data-communications
+    name: RAD
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2026-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 海底電纜合作
+    details:
+    - 海底電纜合作
+    edge: e301f5f3d76e1
+    evidence_level: primary
+    id: org.telstra
+    name: Telstra
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2026-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 網路基礎設施設備合作
+    details:
+    - 網路基礎設施設備合作
+    edge: ef285e36659f0
+    evidence_level: primary
+    id: us.CIEN
+    name: Ciena
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  subsidiaries:
+  - as_of: 2026-06
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 英屬維京群島投資子公司
+    details:
+    - 英屬維京群島投資子公司
+    edge: ebd541ba6cbb3
+    evidence_level: primary
+    id: org.a-link-bvi
+    name: A-LINK(B.V.I.) Co., Ltd.
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2026-06
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 台灣投資子公司
+    details:
+    - 台灣投資子公司
     edge: ee728b993a646
     evidence_level: primary
     id: org.ju-fu
@@ -63,60 +181,432 @@ relations:
     share_basis: null
     share_pct: null
     weight: 1
+  suppliers:
+  - as_of: 2025-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 數位影像產品供應
+    details:
+    - 數位影像產品供應
+    edge: ea3d070e31e9c
+    evidence_level: primary
+    id: org.shenzhen-jado-technology
+    name: 深圳捷渡科技有限公司
+    ranking_basis: disclosed
+    share_basis: purchases
+    share_pct: 25.49
+    weight: 1
+  - as_of: 2025-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 主要進貨供應商
+    details:
+    - 主要進貨供應商
+    edge: e1d217ce9f627
+    evidence_level: primary
+    id: org.勝楊
+    name: 勝楊
+    ranking_basis: disclosed
+    share_basis: purchases
+    share_pct: 18.09
+    weight: 1
+  - as_of: 2026-03
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 主要進貨供應商
+    details:
+    - 主要進貨供應商
+    edge: e7bd69e8b9ca0
+    evidence_level: primary
+    id: org.裕興隆香港
+    name: 裕興隆香港
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2025-04
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 車載導航王圖資軟體授權
+    details:
+    - 車載導航王圖資軟體授權
+    edge: ee6e7fbc0d3de
+    evidence_level: primary
+    id: tw.6516
+    name: 勤崴國際
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  transactions:
+  - amount: 美元1元
+    as_of: 2026-06
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 全資子公司購回並註銷股份
+    details:
+    - 全資子公司購回並註銷股份
+    edge: e7559515dd701
+    event_date: '2026-02-25'
+    events:
+    - amount: 美元1元
+      detail: 全資子公司購回並註銷股份
+      event_date: '2026-02-25'
+    evidence_level: primary
+    id: org.a-link-bvi
+    name: A-LINK(B.V.I.) Co., Ltd.
+    ranking_basis: unranked
+    role: seller
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: 新台幣990萬元
+    as_of: 2026-06
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 全資子公司現金減資退還股款
+    details:
+    - 全資子公司現金減資退還股款
+    edge: e73c1f058e81a
+    event_date: '2026-05-14'
+    events:
+    - amount: 新台幣990萬元
+      detail: 全資子公司現金減資退還股款
+      event_date: '2026-05-14'
+    evidence_level: primary
+    id: org.ju-fu
+    name: 炬福股份有限公司
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: 新台幣1,000萬元
+    as_of: '2024-04-01'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 參與現金增資
+    details:
+    - 參與現金增資
+    edge: eae7b7979dfc6
+    event_date: '2024-04-01'
+    events:
+    - amount: 新台幣1,000萬元
+      detail: 參與現金增資
+      event_date: '2024-04-01'
+    evidence_level: primary
+    id: org.yun-nuo-sports-education
+    name: 雲諾運動文教股份有限公司
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: 新台幣500萬元
+    as_of: '2024-12-13'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 處分部分持股
+    details:
+    - 處分部分持股
+    edge: ed6826645ce31
+    event_date: '2024-12-13'
+    events:
+    - amount: 新台幣500萬元
+      detail: 處分部分持股
+      event_date: '2024-12-13'
+    evidence_level: primary
+    id: org.yun-nuo-sports-education
+    name: 雲諾運動文教股份有限公司
+    ranking_basis: unranked
+    role: seller
+    share_basis: null
+    share_pct: null
+    weight: 1
+unresolved_mentions:
+- 2025年公開說明書主要銷貨客戶表的A公司及B公司
+- 2026年第一季主要銷貨客戶表的A公司及C公司
+- 公開說明書列示的其他客戶簡稱，包括大缸國際、雙華國際、冒程及小雲雀，完整法人身…
+- 公開說明書主要進貨表中深圳鐵目睜及晨暴國際的法人身分待核，文件副本的文字辨識仍…
+- 自有品牌導航硬體的中國大陸代工商
 website: www.aiptek.com.tw
 tax_id: '16253228'
 incorporated: '1997-10-27'
 listed: '2004-09-27'
-as_of: '2026-10-20'
+as_of: '2026-12-03'
 confidence: ai_cross_checked
 has_research: true
 evidence:
-  tw.6225#e2:
-    locator: 基本資料－營收比重
+  tw.6225#e01:
+    locator: 貳、營運概況，一、公司之經營，營業比重表，114年度欄
+    published_date: '2026-08-12'
+    publisher: 天瀚科技股份有限公司
+    quote_check: unreachable
+    title: 天瀚科技股份有限公司115年8月公開說明書
+    url: https://financialfilings.com/filings/aiptek-6225/transaction-in-own-shares/2026/55914853/
+  tw.6225#e02:
+    locator: 貳、營運概況，一、公司之經營，營業比重表，114年度欄
+    published_date: '2026-08-12'
+    publisher: 天瀚科技股份有限公司
+    quote_check: unreachable
+    title: 天瀚科技股份有限公司115年8月公開說明書
+    url: https://financialfilings.com/filings/aiptek-6225/transaction-in-own-shares/2026/55914853/
+  tw.6225#e03:
+    locator: 第31頁，附註十四，115年上半年光通訊服務及數位影像部門收入
+    published_date: '2026-08-12'
+    publisher: 天瀚科技股份有限公司
+    quote_check: found
+    title: 天瀚科技股份有限公司及子公司115年第2季合併財務報告
+    url: https://cdn.financialreports.eu/financialreports/media/filings/52538/2026/RNS/52538_rns_2026-08-13_26ea8aa2-9a09-4445-8f0f-3e2c33c1cc23.pdf#page=31
+  tw.6225#e04:
+    locator: 第3頁，115年5月4日製表，序號117
     published_date: null
-    publisher: 富邦證券
+    publisher: 國家通訊傳播委員會
     quote_check: found
-    title: 天瀚（6225）個股基本資料
-    url: https://fubon-ebrokerdj.fbs.com.tw/z/zc/zca/zca_6225.djhtm
-  tw.6225#e3:
-    locator: 第9頁，附註一、公司沿革
-    published_date: '2025-11-13'
+    title: 已登記電信事業清單
+    url: https://api.ncc.gov.tw/chncc/app/data/doc?aplistdn=undefined&detailNo=1500670997383090176&id=225&module=commonMessage225&preview=undefined&serno=3d03dd7c-1a9d-4e53-a4cc-80de35e281b8&type=s#page=3
+  tw.6225#e05:
+    locator: 貳、營運概況，業務範圍，公司目前之商品項目E
+    published_date: '2026-08-12'
+    publisher: 天瀚科技股份有限公司
+    quote_check: unreachable
+    title: 天瀚科技股份有限公司115年8月公開說明書
+    url: https://financialfilings.com/filings/aiptek-6225/transaction-in-own-shares/2026/55914853/
+  tw.6225#e06:
+    locator: 貳、營運概況，市場及產銷概況，主要銷貨客戶變動說明
+    published_date: '2026-08-12'
+    publisher: 天瀚科技股份有限公司
+    quote_check: unreachable
+    title: 天瀚科技股份有限公司115年8月公開說明書
+    url: https://financialfilings.com/filings/aiptek-6225/transaction-in-own-shares/2026/55914853/
+  tw.6225#e07:
+    locator: 第1頁，致股東報告書
+    published_date: '2025-04-25'
     publisher: 天瀚科技股份有限公司
     quote_check: found
-    title: 天瀚科技股份有限公司及子公司民國114及113年第3季合併財務報告
-    url: https://www.aiptek.com.tw/uploads/information_season/tw/114Q3.pdf
-  tw.6225#e4:
-    locator: 第11頁，附註四（三）2、列入合併財務報告之子公司
-    published_date: '2025-11-13'
+    title: 天瀚科技股份有限公司一一三年度年報
+    url: https://www.aiptek.com.tw/uploads/information_year/tw/113%E5%B9%B4%E5%A0%B1.pdf#page=5
+  tw.6225#e08:
+    locator: 貳、營運概況，主要進貨供應商變動說明
+    published_date: '2026-08-12'
     publisher: 天瀚科技股份有限公司
-    quote_check: found
-    title: 天瀚科技股份有限公司及子公司民國114及113年第3季合併財務報告
-    url: https://www.aiptek.com.tw/uploads/information_season/tw/114Q3.pdf
-  tw.6225#e5:
-    locator: 第11頁，附註四（三）2、列入合併財務報告之子公司
-    published_date: '2025-11-13'
-    publisher: 天瀚科技股份有限公司
-    quote_check: found
-    title: 天瀚科技股份有限公司及子公司民國114及113年第3季合併財務報告
-    url: https://www.aiptek.com.tw/uploads/information_season/tw/114Q3.pdf
-  tw.6225#e6:
-    locator: 產品介紹－機車行車紀錄器產品清單
+    quote_check: unreachable
+    title: 天瀚科技股份有限公司115年8月公開說明書
+    url: https://financialfilings.com/filings/aiptek-6225/transaction-in-own-shares/2026/55914853/
+  tw.6225#e09:
+    locator: 關於天瀚
     published_date: null
     publisher: 天瀚科技股份有限公司
     quote_check: found
-    title: 天瀚科技－機車行車紀錄器
-    url: https://www.aiptek.com.tw/web/product/product.jsp?dmid=DM1680841017034&lang=tw
-  tw.6225#e7:
-    locator: 產品名稱
+    title: 天瀚科技官網
+    url: https://www.aiptek.com.tw/home.jsp?lang=tw
+  tw.6225#e10:
+    locator: 關於天瀚，2008年產品沿革
     published_date: null
     publisher: 天瀚科技股份有限公司
     quote_check: found
-    title: 天瀚科技－CM911汽車行車紀錄器
-    url: https://www.aiptek.com.tw/web/product/product_in.jsp?pdid=PD1701141989452
-  tw.6225#e8:
-    locator: 產品名稱與說明
+    title: 天瀚科技官網
+    url: https://www.aiptek.com.tw/home.jsp?lang=tw
+  tw.6225#e11:
+    locator: 產品規格介紹
+    published_date: null
+    publisher: DIGITIMES
+    quote_check: found
+    title: 天瀚科技Z3極限運動型行車記錄器熱力上市
+    url: https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000301008_U3T1PM5VLBVHZX9FT0T1C
+  tw.6225#e12:
+    locator: SM-Gatallia產品介紹，pEDGE與gEDGE
+    published_date: null
+    publisher: aiPlex Corporation
+    quote_check: found
+    title: SM-Gatallia
+    url: https://www.aiplex.ai/products/sme/sm-gatallia
+  tw.6225#e13:
+    locator: SP-Lync
+    published_date: null
+    publisher: aiPlex Corporation
+    quote_check: found
+    title: SP-Backbone
+    url: https://www.aiplex.ai/products/spf/sp-backbone
+  tw.6225#e14:
+    locator: pEDGE，MeowGo G50 Max規格
+    published_date: null
+    publisher: aiPlex Corporation
+    quote_check: found
+    title: SM-Gatallia
+    url: https://www.aiplex.ai/products/sme/sm-gatallia
+  tw.6225#e15:
+    locator: Global presence & partners
+    published_date: null
+    publisher: aiPlex Corporation
+    quote_check: found
+    title: About Us
+    url: https://www.aiplex.ai/about-us
+  tw.6225#e16:
+    locator: Partners，Ciena
+    published_date: null
+    publisher: aiPlex Corporation
+    quote_check: found
+    title: aiPlex官網
+    url: https://www.aiplex.ai/
+  tw.6225#e17:
+    locator: Partners，Packetlight
+    published_date: null
+    publisher: aiPlex Corporation
+    quote_check: found
+    title: aiPlex官網
+    url: https://www.aiplex.ai/
+  tw.6225#e18:
+    locator: Partners，RAD
+    published_date: null
+    publisher: aiPlex Corporation
+    quote_check: found
+    title: aiPlex官網
+    url: https://www.aiplex.ai/
+  tw.6225#e19:
+    locator: Partners，Druid Software
+    published_date: null
+    publisher: aiPlex Corporation
+    quote_check: found
+    title: aiPlex官網
+    url: https://www.aiplex.ai/
+  tw.6225#e20:
+    locator: Partners，Telstra
+    published_date: null
+    publisher: aiPlex Corporation
+    quote_check: found
+    title: aiPlex官網
+    url: https://www.aiplex.ai/
+  tw.6225#e21:
+    locator: Partners，Console Connect
+    published_date: null
+    publisher: aiPlex Corporation
+    quote_check: found
+    title: aiPlex官網
+    url: https://www.aiplex.ai/
+  tw.6225#e23:
+    locator: 貳、營運概況，主要銷貨客戶表，115年第一季欄
+    published_date: '2026-08-12'
+    publisher: 天瀚科技股份有限公司
+    quote_check: unreachable
+    title: 天瀚科技股份有限公司115年8月公開說明書
+    url: https://financialfilings.com/filings/aiptek-6225/transaction-in-own-shares/2026/55914853/
+  tw.6225#e24:
+    locator: 公司基本資料，公司名稱
+    published_date: null
+    publisher: 經濟部
+    quote_check: found
+    title: 代宇電子實業股份有限公司商工登記
+    url: https://findbiz.nat.gov.tw/fts/company/86941656
+  tw.6225#e25:
+    locator: 貳、營運概況，主要進貨供應商表，114年度欄
+    published_date: '2026-08-12'
+    publisher: 天瀚科技股份有限公司
+    quote_check: unreachable
+    title: 天瀚科技股份有限公司115年8月公開說明書
+    url: https://financialfilings.com/filings/aiptek-6225/transaction-in-own-shares/2026/55914853/
+  tw.6225#e26:
+    locator: 律師聲明，受委託公司及第二點
+    published_date: '2017-02-07'
+    publisher: 深圳捷渡科技有限公司
+    quote_check: found
+    title: 法律聲明 - 捷渡智能
+    url: https://www.jadosmart.com/page/192.htm
+  tw.6225#e27:
+    locator: 風險事項，進貨集中所面臨之風險及因應措施
+    published_date: '2026-08-12'
+    publisher: 天瀚科技股份有限公司
+    quote_check: unreachable
+    title: 天瀚科技股份有限公司115年8月公開說明書
+    url: https://financialfilings.com/filings/aiptek-6225/transaction-in-own-shares/2026/55914853/
+  tw.6225#e28:
+    locator: 風險事項，進貨集中所面臨之風險及因應措施
+    published_date: '2026-08-12'
+    publisher: 天瀚科技股份有限公司
+    quote_check: unreachable
+    title: 天瀚科技股份有限公司115年8月公開說明書
+    url: https://financialfilings.com/filings/aiptek-6225/transaction-in-own-shares/2026/55914853/
+  tw.6225#e29:
+    locator: 第35頁，自有品牌導航機商品產製過程
+    published_date: '2025-04-25'
+    publisher: 天瀚科技股份有限公司
+    quote_check: found
+    title: 天瀚科技股份有限公司一一三年度年報
+    url: https://www.aiptek.com.tw/uploads/information_year/tw/113%E5%B9%B4%E5%A0%B1.pdf#page=39
+  tw.6225#e30:
+    locator: 車載導航王授權方式
+    published_date: null
+    publisher: 勤崴國際科技股份有限公司
+    quote_check: found
+    title: 導航王 FAQ
+    url: https://naviking.localking.com.tw/faq/
+  tw.6225#e31:
+    locator: 服務條款開頭
+    published_date: null
+    publisher: 勤崴國際科技股份有限公司
+    quote_check: unreachable
+    title: 導航王服務條款
+    url: https://naviking.naviart.idv.tw/terms/terms.html
+  tw.6225#e32:
+    locator: 第11頁，附註四，合併子公司及持股比例
+    published_date: '2026-08-12'
+    publisher: 天瀚科技股份有限公司
+    quote_check: found
+    title: 天瀚科技股份有限公司及子公司115年第2季合併財務報告
+    url: https://cdn.financialreports.eu/financialreports/media/filings/52538/2026/RNS/52538_rns_2026-08-13_26ea8aa2-9a09-4445-8f0f-3e2c33c1cc23.pdf#page=11
+  tw.6225#e33:
+    locator: 第11頁，附註四，合併子公司及持股比例
+    published_date: '2026-08-12'
+    publisher: 天瀚科技股份有限公司
+    quote_check: found
+    title: 天瀚科技股份有限公司及子公司115年第2季合併財務報告
+    url: https://cdn.financialreports.eu/financialreports/media/filings/52538/2026/RNS/52538_rns_2026-08-13_26ea8aa2-9a09-4445-8f0f-3e2c33c1cc23.pdf#page=11
+  tw.6225#e34:
+    locator: 公開資訊觀測站重大訊息全文，第3至12項
+    published_date: '2026-05-14'
+    publisher: 天瀚科技股份有限公司
+    quote_check: found
+    title: 代子公司炬福股份有限公司公告董事會決議現金減資事宜
+    url: https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=352e89d5-fead-40b5-872d-28769955f2b4
+  tw.6225#e35:
+    locator: 第22頁，附註六，非流動金融資產之權益工具投資
     published_date: null
     publisher: 天瀚科技股份有限公司
     quote_check: found
-    title: 天瀚科技－K800C
-    url: https://www.aiptek.com.tw/web/product/product_in.jsp?pdid=PD1701140697754
+    title: 天瀚科技股份有限公司及子公司113年度合併財務報告
+    url: https://www.aiptek.com.tw/uploads/information_season/tw/113Q4.pdf#page=22
+  tw.6225#e36:
+    locator: 附件，114年度個體財務報告，附註六，雲諾運動文教認購及出售
+    published_date: '2026-08-12'
+    publisher: 天瀚科技股份有限公司
+    quote_check: unreachable
+    title: 天瀚科技股份有限公司115年8月公開說明書
+    url: https://financialfilings.com/filings/aiptek-6225/transaction-in-own-shares/2026/55914853/
+  tw.6225#e38:
+    locator: 第25頁，附註七，關係人股權交易
+    published_date: '2026-08-12'
+    publisher: 天瀚科技股份有限公司
+    quote_check: found
+    title: 天瀚科技股份有限公司及子公司115年第2季合併財務報告
+    url: https://cdn.financialreports.eu/financialreports/media/filings/52538/2026/RNS/52538_rns_2026-08-13_26ea8aa2-9a09-4445-8f0f-3e2c33c1cc23.pdf#page=25
+  tw.6225#e39:
+    locator: 第25頁，附註七，關係人股權交易
+    published_date: '2026-08-12'
+    publisher: 天瀚科技股份有限公司
+    quote_check: found
+    title: 天瀚科技股份有限公司及子公司115年第2季合併財務報告
+    url: https://cdn.financialreports.eu/financialreports/media/filings/52538/2026/RNS/52538_rns_2026-08-13_26ea8aa2-9a09-4445-8f0f-3e2c33c1cc23.pdf#page=25
+  tw.6225#e40:
+    locator: 重大訊息全文，第5項發生緣由
+    published_date: '2026-09-17'
+    publisher: 天瀚科技股份有限公司
+    quote_check: unreachable
+    title: 公告本公司115年現金增資收足股款暨增資基準日
+    url: https://goodinfo.tw/tw/StockAnnounceDetail.asp?CLAIM_TIME=2026%2F09%2F17+13%3A00%3A59&STOCK_ID=6225&SUBJECT=%E5%85%AC%E5%91%8A%E6%9C%AC%E5%85%AC%E5%8F%B8115%E5%B9%B4%E7%8F%BE%E9%87%91%E5%A2%9E%E8%B3%87%E6%94%B6%E8%B6%B3%E8%82%A1%E6%AC%BE%E6%9A%A8%E5%A2%9E%E8%B3%87%E5%9F%BA%E6%BA%96%E6%97%A5
+  tw.6225#e41:
+    locator: 115年11月24日重大訊息，第8項其他應敘明事項
+    published_date: '2026-11-25'
+    publisher: 天瀚科技股份有限公司
+    quote_check: found
+    title: 天瀚科技重大訊息與公告
+    url: https://www.aiptek.com.tw/web/information/important.jsp
