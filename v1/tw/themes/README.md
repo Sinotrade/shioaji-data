@@ -8,7 +8,7 @@
 | [生技醫療產業鏈](chain.biotech.md) | 產業鏈 | 160 |
 | [顯示器產業鏈](chain.display.md) | 產業鏈 | 60 |
 | [金融](chain.finance.md) | 產業鏈 | 51 |
-| [通信網路產業鏈](chain.networking.md) | 產業鏈 | 89 |
+| [通信網路產業鏈](chain.networking.md) | 產業鏈 | 88 |
 | [印刷電路板產業鏈](chain.pcb.md) | 產業鏈 | 80 |
 | [石化產業鏈](chain.petrochem.md) | 產業鏈 | 60 |
 | [半導體產業鏈](chain.semiconductor.md) | 產業鏈 | 288 |
@@ -16,7 +16,7 @@
 | [太陽能產業鏈](chain.solar.md) | 產業鏈 | 18 |
 | [鋼鐵產業鏈](chain.steel.md) | 產業鏈 | 54 |
 | [紡織產業鏈](chain.textile.md) | 產業鏈 | 71 |
-| [5G 通訊](theme.5g.md) | 題材 | 178 |
+| [5G 通訊](theme.5g.md) | 題材 | 177 |
 | [ABF 載板](theme.abf.md) | 題材 | 28 |
 | [AI 伺服器](theme.ai_server.md) | 題材 | 334 |
 | [Apple 供應鏈](theme.apple.md) | 題材 | 42 |
@@ -29,7 +29,7 @@
 | [氮化鎵](theme.gan.md) | 題材 | 50 |
 | [HBM 高頻寬記憶體](theme.hbm.md) | 題材 | 14 |
 | [磷化銦](theme.inp.md) | 題材 | 12 |
-| [低軌衛星](theme.leo_satellite.md) | 題材 | 79 |
+| [低軌衛星](theme.leo_satellite.md) | 題材 | 78 |
 | [液冷散熱](theme.liquid_cooling.md) | 題材 | 113 |
 | [Mini／Micro LED](theme.mini_led.md) | 題材 | 61 |
 | [NVIDIA 供應鏈](theme.nvidia.md) | 題材 | 78 |
