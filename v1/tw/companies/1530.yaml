@@ -18,29 +18,78 @@ industry:
   l3_name: 工具機
   l3_name_en: Machine Tools
 primary_chain_position: not_applicable
-summary_short: 以製造及銷售CNC加工中心機為主，營收以龍門型與C型立式機種為大宗。
-summary_long: 亞崴以CNC加工中心機的研發、生產及銷售為主要業務，產品涵蓋龍門型、立式、臥式、五軸與臥式搪銑加工中心。2025年營收組成以龍門型立式綜合加工中心機為最大項，占50.69%；C型立式綜合加工中心機占43.51%，其他業務占5.80%，包括機台維修、零組件及外購商品買賣。程泰機械為其最終母公司；主要子公司包括直接持股六成的益全機械工業，以及透過境外控股公司間接持有的亞崴機電（蘇州）。
+summary_short: 研發、製造及銷售CNC工具機，營收以龍門型與C型立式加工中心機為主。
+summary_long: 亞崴研發、製造及銷售電腦數值控制（CNC）工具機。2025年合併營收以龍門型立式綜合加工中心機為主，占50.69%，C型立式占43.51%，其餘5.80%包括機台維修及零組件與外購商品買賣。產品另有五軸、五面與臥式搪銑加工中心機，應用於航太零件、汽車模具及中大型零件加工。程泰機械是亞崴的母公司，亞崴並透過關聯企業YAMA SEIKI USA在北美銷售工具機。2026年，亞崴與新代科技簽署智慧製造合作備忘錄，並認購鑽全實業私募普通股。
 segments:
 - evidence_ids:
-  - e2
-  id: seg_bridge
+  - e02
+  id: gantry
   name: 龍門型立式綜合加工中心機
   period: '2025'
   revenue_share_pct: 50.69
 - evidence_ids:
-  - e2
-  id: seg_c_type
+  - e03
+  id: c_frame
   name: C型立式綜合加工中心機
   period: '2025'
   revenue_share_pct: 43.51
 - evidence_ids:
-  - e2
-  - e3
-  id: seg_other
-  name: 其他：機台維修、零組件及外購商品買賣
+  - e04
+  id: other
+  name: 機台維修、零組件及外購商品買賣等
   period: '2025'
   revenue_share_pct: 5.8
+main_theme: theme.robotics
+themes:
+- also: []
+  stage: system
+  theme: theme.robotics
+  tier: downstream
 relations:
+  competitors:
+  - as_of: '2025-12-31'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 中小型五軸加工中心機
+    details:
+    - 中小型五軸加工中心機
+    edge: e1f98aff7c8f2
+    evidence_level: primary
+    id: org.maschinenfabrik-berthold-hermle-ag
+    name: Maschinenfabrik Berthold HERMLE AG
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  customers:
+  - as_of: '2025-12-31'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 北美工具機銷售通路
+    details:
+    - 北美工具機銷售通路
+    edge: e72bc74750636
+    evidence_level: primary
+    id: org.yama-seiki-usa
+    name: YAMA SEIKI USA, INC.
+    ranking_basis: disclosed
+    share_basis: revenue
+    share_pct: 18.33
+    weight: 1
+  - as_of: '2025-12-31'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 母公司關係人銷貨
+    details:
+    - 母公司關係人銷貨
+    edge: eecbce85982df
+    evidence_level: primary
+    id: tw.1583
+    name: 程泰
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
   parents:
   - as_of: '2026-09-30'
     confidence: ai_cross_checked
@@ -61,8 +110,9 @@ relations:
   - as_of: '2026-06-10'
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 工具機、自動化、機器人與智慧製造合作備忘錄
+    detail: 工具機自動化與機器人應用合作
     details:
+    - 工具機自動化與機器人應用合作
     - 工具機、自動化、機器人與智慧製造合作備忘錄
     edge: ea2066567b600
     evidence_level: primary
@@ -71,44 +121,116 @@ relations:
     ranking_basis: unranked
     share_basis: null
     share_pct: null
-    weight: 1
-  subsidiaries:
-  - as_of: '2025-12-31'
+    weight: 2
+  - as_of: '2014-12-11'
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 透過境外控股公司間接持有的子公司
+    detail: 航太級加工設備研發聯盟
     details:
-    - 透過境外控股公司間接持有的子公司
-    edge: e8df0e9b0fd98
-    evidence_level: primary
-    id: org.awea-suzhou
-    name: 亞崴機電（蘇州）有限公司
+    - 航太級加工設備研發聯盟
+    edge: e0a7a60fe4bd8
+    evidence_level: other
+    id: tw.2634
+    name: 漢翔
     ranking_basis: unranked
     share_basis: null
     share_pct: null
     weight: 1
+  subsidiaries:
+  - as_of: '2026-09-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 機械設備製造、銷售及安裝
+    details:
+    - 機械設備製造、銷售及安裝
+    edge: e8df0e9b0fd98
+    evidence_level: primary
+    id: org.awea-suzhou
+    name: 亞崴機電(蘇州)有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-09-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 直接持有的國際投資與貿易子公司
+    details:
+    - 直接持有的國際投資與貿易子公司
+    edge: e89268a08627b
+    evidence_level: primary
+    id: org.b-way-cayman
+    name: B-Way (Cayman) Co., Ltd.
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-09-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 工業機械製造及買賣
+    details:
+    - 工業機械製造及買賣
+    edge: e8d58fe6abe9f
+    evidence_level: primary
+    id: org.ecom-machinery
+    name: 益全機械工業股份有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-09-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 機械設備銷售與安裝
+    details:
+    - 機械設備銷售與安裝
+    edge: e979bfffa724b
+    evidence_level: primary
+    id: org.shanghai-zhuwei
+    name: 上海竹崴機電有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  suppliers:
   - as_of: '2025-12-31'
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 直接持股60%的工業機械製造子公司
+    detail: CNC控制器
     details:
-    - 直接持股60%的工業機械製造子公司
-    edge: e37ec2efcdf31
+    - CNC控制器
+    edge: e31acee0a5aa8
     evidence_level: primary
-    id: org.eumach
-    name: 益全機械工業股份有限公司
+    id: org.發那科
+    name: 發那科
+    ranking_basis: disclosed
+    share_basis: purchases
+    share_pct: 4.88
+    weight: 1
+  - as_of: 2019-11
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: CNC控制系統、伺服驅動及位置回授元件
+    details:
+    - CNC控制系統、伺服驅動及位置回授元件
+    edge: e1a8e86dda72e
+    evidence_level: primary
+    id: org.fagor-automation
+    name: Fagor Automation
     ranking_basis: unranked
     share_basis: null
     share_pct: null
     weight: 1
   transactions:
   - amount: 新台幣380,100,000元
-    as_of: '2026-11-19'
+    as_of: '2026-12-03'
     confidence: ai_cross_checked
     counterparty_shares: []
     detail: 亞崴認購鑽全私募普通股
     details:
     - 亞崴認購鑽全私募普通股
+    - 認購私募普通股
     edge: e6a90c3085dc0
     event_date: '2026-11-19'
     events:
@@ -118,6 +240,90 @@ relations:
     evidence_level: primary
     id: tw.1527
     name: 鑽全
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 2
+  - amount: 新台幣10,350仟元
+    as_of: 2024-06
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 追加股權投資
+    details:
+    - 追加股權投資
+    edge: efa0891537b24
+    event_date: null
+    events:
+    - amount: 新台幣10,350仟元
+      detail: 追加股權投資
+      event_date: null
+    evidence_level: primary
+    id: org.huahan-leasing
+    name: 華瀚租賃股份有限公司
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: 新台幣17,961仟元
+    as_of: 2025-07
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 出售所持華瀚租賃股權
+    details:
+    - 出售所持華瀚租賃股權
+    edge: e04665f8e99f0
+    event_date: null
+    events:
+    - amount: 新台幣17,961仟元
+      detail: 出售所持華瀚租賃股權
+      event_date: null
+    evidence_level: primary
+    id: org.jiajin-investment
+    name: 嘉晉投資股份有限公司
+    ranking_basis: unranked
+    role: seller
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: null
+    as_of: 2026-05
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 嘉義大埔美二期廠辦新建工程
+    details:
+    - 嘉義大埔美二期廠辦新建工程
+    edge: e05584f0cb8e1
+    event_date: null
+    events:
+    - amount: null
+      detail: 嘉義大埔美二期廠辦新建工程
+      event_date: null
+    evidence_level: primary
+    id: org.sanmin-construction
+    name: 三民營造股份有限公司
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: null
+    as_of: '2024-12-31'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 承租中科分公司用地
+    details:
+    - 承租中科分公司用地
+    edge: eb485f8987bc9
+    event_date: null
+    events:
+    - amount: null
+      detail: 承租中科分公司用地
+      event_date: null
+    evidence_level: primary
+    id: org.中部科學工業園區管理局
+    name: 中部科學工業園區管理局
     ranking_basis: unranked
     role: buyer
     share_basis: null
@@ -144,60 +350,310 @@ relations:
     share_basis: null
     share_pct: null
     weight: 1
+  - amount: 新台幣354,830,500元
+    as_of: '2025-08-12'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 處分宇隆普通股
+    details:
+    - 處分宇隆普通股
+    edge: ed95cc35ff841
+    event_date: '2025-08-12'
+    events:
+    - amount: 新台幣354,830,500元
+      detail: 處分宇隆普通股
+      event_date: '2025-08-12'
+    evidence_level: primary
+    id: tw.2233
+    name: 宇隆
+    ranking_basis: unranked
+    role: seller
+    share_basis: null
+    share_pct: null
+    weight: 1
+unresolved_mentions:
+- 2025年年報代稱G客戶的非關係人，2024年占合併銷貨淨額10.97%。
+- 年報所稱的長期往來鑄件與線性滑軌供應商。
+- 型錄所列SIEMENS及HEIDENHAIN控制器的實際採購交易方。
+- 2025年8月公告處分宇隆普通股的市場買方。
 website: www.awea.com
 tax_id: '22224692'
 incorporated: '1986-07-16'
 listed: '2000-09-11'
-as_of: '2026-10-23'
+as_of: '2026-12-20'
 confidence: ai_cross_checked
 has_research: true
 evidence:
-  tw.1530#e1:
-    locator: 公司沿革第二段；公司名稱與股票代號欄
-    published_date: null
-    publisher: 亞崴機電股份有限公司
-    quote_check: found
-    title: 公司沿革－亞崴機電
-    url: https://www.awea.com/awea_tw/company_profile/
-  tw.1530#e2:
-    locator: 第57頁，業務內容／主要產品營業比重；PDF第61頁
+  tw.1530#e02:
+    locator: 印刷頁57，主要產品營業比重表
     published_date: '2026-05-06'
     publisher: 亞崴機電股份有限公司
     quote_check: found
-    title: 亞崴機電股份有限公司2025年度年報
-    url: https://www.awea.com/tw/investor/annual/2025%E4%BA%9E%E5%B4%B4%E5%B9%B4%E5%A0%B1%28%E4%B8%AD%E6%96%87%29.pdf
-  tw.1530#e3:
-    locator: 第57頁，主要產品營業比重表註；PDF第61頁
+    title: 亞崴機電股份有限公司一一四年度年報
+    url: https://www.awea.com/zh-tw/investor/annual/2025%E4%BA%9E%E5%B4%B4%E5%B9%B4%E5%A0%B1%28%E4%B8%AD%E6%96%87%29.pdf#page=61
+  tw.1530#e03:
+    locator: 印刷頁57，主要產品營業比重表
     published_date: '2026-05-06'
     publisher: 亞崴機電股份有限公司
     quote_check: found
-    title: 亞崴機電股份有限公司2025年度年報
-    url: https://www.awea.com/tw/investor/annual/2025%E4%BA%9E%E5%B4%B4%E5%B9%B4%E5%A0%B1%28%E4%B8%AD%E6%96%87%29.pdf
-  tw.1530#e4:
-    locator: 總公司
+    title: 亞崴機電股份有限公司一一四年度年報
+    url: https://www.awea.com/zh-tw/investor/annual/2025%E4%BA%9E%E5%B4%B4%E5%B9%B4%E5%A0%B1%28%E4%B8%AD%E6%96%87%29.pdf#page=61
+  tw.1530#e04:
+    locator: 印刷頁57，營業比重表其他列及表註
+    published_date: '2026-05-06'
+    publisher: 亞崴機電股份有限公司
+    quote_check: found
+    title: 亞崴機電股份有限公司一一四年度年報
+    url: https://www.awea.com/zh-tw/investor/annual/2025%E4%BA%9E%E5%B4%B4%E5%B9%B4%E5%A0%B1%28%E4%B8%AD%E6%96%87%29.pdf#page=61
+  tw.1530#e05:
+    locator: 行銷全球的工具機品牌
     published_date: null
     publisher: 亞崴機電股份有限公司
     quote_check: found
-    title: 營運中心－亞崴機電
-    url: https://www.awea.com/awea_tw/company_profile/advantage/
-  tw.1530#e5:
-    locator: 附註七（二），第54頁；PDF第56頁
+    title: 公司簡介
+    url: https://www.awea.com/zh-tw/company/profile.html
+  tw.1530#e06:
+    locator: 印刷頁68，主要產品重要用途
+    published_date: '2026-05-06'
+    publisher: 亞崴機電股份有限公司
+    quote_check: found
+    title: 亞崴機電股份有限公司一一四年度年報
+    url: https://www.awea.com/zh-tw/investor/annual/2025%E4%BA%9E%E5%B4%B4%E5%B9%B4%E5%A0%B1%28%E4%B8%AD%E6%96%87%29.pdf#page=72
+  tw.1530#e07:
+    locator: 印刷頁68，主要產品重要用途
+    published_date: '2026-05-06'
+    publisher: 亞崴機電股份有限公司
+    quote_check: found
+    title: 亞崴機電股份有限公司一一四年度年報
+    url: https://www.awea.com/zh-tw/investor/annual/2025%E4%BA%9E%E5%B4%B4%E5%B9%B4%E5%A0%B1%28%E4%B8%AD%E6%96%87%29.pdf#page=72
+  tw.1530#e08:
+    locator: 五軸加工
+    published_date: null
+    publisher: 亞崴機電股份有限公司
+    quote_check: found
+    title: 先進設計
+    url: https://www.awea.com/zh-tw/technology/design.html
+  tw.1530#e09:
+    locator: 一般規格，控制器列
+    published_date: null
+    publisher: 亞崴機電股份有限公司
+    quote_check: found
+    title: 超高性能五軸加工機FCV-620系列規格
+    url: https://www.awea.com/awea_tw/milling/5-axes/fcv/specifications.htm
+  tw.1530#e10:
+    locator: 多樣化的控制器系統
+    published_date: null
+    publisher: 亞崴機電股份有限公司
+    quote_check: found
+    title: 鑽孔攻牙機AT-510系列
+    url: https://www.awea.com/awea_tw/milling/tapping/at-510/performance.htm
+  tw.1530#e11:
+    locator: 印刷頁69，主要進貨廠商表
+    published_date: '2026-05-06'
+    publisher: 亞崴機電股份有限公司
+    quote_check: found
+    title: 亞崴機電股份有限公司一一四年度年報
+    url: https://www.awea.com/zh-tw/investor/annual/2025%E4%BA%9E%E5%B4%B4%E5%B9%B4%E5%A0%B1%28%E4%B8%AD%E6%96%87%29.pdf#page=73
+  tw.1530#e12:
+    locator: 第17頁，AWEA案例
+    published_date: null
+    publisher: Fagor Automation
+    quote_check: found
+    title: Fagor Automation Magazine No. 6
+    url: https://www.fagorautomation.com.cn/downloads/boletines/en/Magazine_6.pdf#page=17
+  tw.1530#e13:
+    locator: 印刷頁68，主要客戶表
+    published_date: '2026-05-06'
+    publisher: 亞崴機電股份有限公司
+    quote_check: found
+    title: 亞崴機電股份有限公司一一四年度年報
+    url: https://www.awea.com/zh-tw/investor/annual/2025%E4%BA%9E%E5%B4%B4%E5%B9%B4%E5%A0%B1%28%E4%B8%AD%E6%96%87%29.pdf#page=72
+  tw.1530#e14:
+    locator: PDF第35頁，2025年度關係人交易執行情形
+    published_date: '2026-05-27'
+    publisher: 亞崴機電股份有限公司
+    quote_check: found
+    title: 亞崴機電股份有限公司115年股東常會議事錄
+    url: https://www.awea.com/zh-tw/investor/annual/115%E5%B9%B4%E8%82%A1%E6%9D%B1%E6%9C%83%E8%AD%B0%E4%BA%8B%E9%8C%84.pdf#page=35
+  tw.1530#e15:
+    locator: International市場分工
+    published_date: null
+    publisher: YAMA SEIKI USA, INC.
+    quote_check: found
+    title: Official Yama Seiki Website — International
+    url: https://www.yamaseiki.com/international.htm
+  tw.1530#e16:
+    locator: 第39頁，附註七母公司與最終控制者
+    published_date: '2026-11-06'
+    publisher: 亞崴機電股份有限公司
+    quote_check: found
+    title: 亞崴機電及子公司2026年第三季合併財務報告
+    url: https://www.awea.com/zh-tw/investor/reports/115%E5%B9%B4%E7%AC%AC3%E5%AD%A3IFRSs%E5%90%88%E4%BD%B5%E8%B2%A1%E5%A0%B1.pdf#page=39
+  tw.1530#e17:
+    locator: 印刷頁52，附註七重大關係人交易，銷貨表
     published_date: '2026-03-10'
     publisher: 亞崴機電股份有限公司
     quote_check: found
-    title: 亞崴機電股份有限公司及其子公司民國114及113年度合併財務報告
-    url: https://www.awea.com/tw/investor/reports/114%E5%B9%B4%E7%AC%AC4%E5%AD%A3IFRSs%E5%90%88%E4%BD%B5%E8%B2%A1%E5%A0%B1.pdf
-  tw.1530#e6:
-    locator: 附註四（四），列入合併財報之子公司表，益全列；第15頁，PDF第17頁
+    title: 亞崴機電2025年度個體財務報告
+    url: https://www.awea.com/tw/investor/reports/114%E5%B9%B4%E7%AC%AC4%E5%AD%A3IFRSs%E5%80%8B%E9%AB%94%E8%B2%A1%E5%A0%B1.pdf#page=54
+  tw.1530#e18:
+    locator: 第14頁，列入合併財報之子公司及持股百分比表
+    published_date: '2026-11-06'
+    publisher: 亞崴機電股份有限公司
+    quote_check: found
+    title: 亞崴機電及子公司2026年第三季合併財務報告
+    url: https://www.awea.com/zh-tw/investor/reports/115%E5%B9%B4%E7%AC%AC3%E5%AD%A3IFRSs%E5%90%88%E4%BD%B5%E8%B2%A1%E5%A0%B1.pdf#page=14
+  tw.1530#e19:
+    locator: 公告內文，貸與對象及關係
+    published_date: '2024-05-07'
+    publisher: 亞崴機電股份有限公司，鉅亨網轉載
+    quote_check: found
+    title: 亞崴公告對益全機械資金貸與
+    url: https://m.cnyes.com/news/id/5550446
+  tw.1530#e20:
+    locator: PDF第86頁，關係企業組織圖
+    published_date: null
+    publisher: 亞崴機電股份有限公司
+    quote_check: found
+    title: 亞崴機電股份有限公司一一三年度年報
+    url: https://www.awea.com/tw/investor/annual/2024%E4%BA%9E%E5%B4%B4%E5%B9%B4%E5%A0%B1.pdf#page=86
+  tw.1530#e21:
+    locator: 印刷頁52，附註七關係人名稱及關係
     published_date: '2026-03-10'
     publisher: 亞崴機電股份有限公司
     quote_check: found
-    title: 亞崴機電股份有限公司及其子公司民國114及113年度合併財務報告
-    url: https://www.awea.com/tw/investor/reports/114%E5%B9%B4%E7%AC%AC4%E5%AD%A3IFRSs%E5%90%88%E4%BD%B5%E8%B2%A1%E5%A0%B1.pdf
-  tw.1530#e7:
-    locator: 附註四（四），子公司表Billion-Way投資亞崴機電（蘇州）列及上層持股鏈；第15頁，PDF第17頁
+    title: 亞崴機電2025年度個體財務報告
+    url: https://www.awea.com/tw/investor/reports/114%E5%B9%B4%E7%AC%AC4%E5%AD%A3IFRSs%E5%80%8B%E9%AB%94%E8%B2%A1%E5%A0%B1.pdf#page=54
+  tw.1530#e22:
+    locator: 連結工研院 重量級研發聯盟
+    published_date: '2014-12-11'
+    publisher: 台灣區航太工業同業公會
+    quote_check: found
+    title: 程泰集團領軍 迎航太代工百億商機
+    url: https://www.taia.org.tw/news_d.asp?navno=2&newsno=321&secno=200
+  tw.1530#e23:
+    locator: 連結工研院 重量級研發聯盟
+    published_date: '2014-12-11'
+    publisher: 台灣區航太工業同業公會
+    quote_check: found
+    title: 程泰集團領軍 迎航太代工百億商機
+    url: https://www.taia.org.tw/news_d.asp?navno=2&newsno=321&secno=200
+  tw.1530#e24:
+    locator: 公告主旨
+    published_date: '2026-06-10'
+    publisher: 亞崴機電股份有限公司，Goodinfo!轉載
+    quote_check: unreachable
+    title: 亞崴公告與新代科技簽訂合作備忘錄
+    url: https://goodinfo.tw/tw/StockAnnounceDetail.asp?CLAIM_TIME=2026%2F06%2F10+16%3A49%3A33&STOCK_ID=1530&SUBJECT=%E5%85%AC%E5%91%8A%E6%9C%AC%E5%85%AC%E5%8F%B8%E5%8F%8A%E6%AF%8D%E5%85%AC%E5%8F%B8%E7%A8%8B%E6%B3%B0%E6%A9%9F%E6%A2%B0%E8%82%A1%E4%BB%BD%E6%9C%89%E9%99%90%E5%85%AC%E5%8F%B8%E8%88%87%E6%96%B0%E4%BB%A3%E7%A7%91%E6%8A%80%E5%85%AC%E5%8F%B8%E7%B0%BD%E8%A8%82%E5%90%88%E4%BD%9C%E5%82%99%E5%BF%98%E9%8C%84%28MOU%29
+  tw.1530#e25:
+    locator: 合作內容及亮點
+    published_date: '2026-06-10'
+    publisher: 亞崴機電股份有限公司
+    quote_check: found
+    title: 程泰亞崴集團與新代集團簽署MOU
+    url: https://www.awea.com/awea_tw/news/newshow.php?news_id=53
+  tw.1530#e26:
+    locator: 影片標題及00:28起的托盤系統示範
+    published_date: '2024-07-02'
+    publisher: 亞崴機電 AWEA
+    quote_check: not_found
+    title: AWEA FCV-620 MPC High Speed 5 axes Machining Centers with Multi-Pallet Coordinator
+    url: https://www.youtube.com/watch?v=99MiB7F3gcU
+  tw.1530#e27:
+    locator: 印刷頁27，FCV-620 MPC Features
+    published_date: null
+    publisher: TDT Machine Tools
+    quote_check: found
+    title: AWEA General Range
+    url: https://www.tdt-machinetools.co.uk/wp-content/uploads/2025/03/AWEA-General-Range-JOURNAL-10-TDT-Machine-Tools-compressed.pdf#page=15
+  tw.1530#e28:
+    locator: 印刷頁60，競爭情形，五軸機段落
+    published_date: '2026-05-06'
+    publisher: 亞崴機電股份有限公司
+    quote_check: found
+    title: 亞崴機電股份有限公司一一四年度年報
+    url: https://www.awea.com/zh-tw/investor/annual/2025%E4%BA%9E%E5%B4%B4%E5%B9%B4%E5%A0%B1%28%E4%B8%AD%E6%96%87%29.pdf#page=64
+  tw.1530#e29:
+    locator: HERMLE machining centres and automation solutions
+    published_date: null
+    publisher: Maschinenfabrik Berthold HERMLE AG
+    quote_check: found
+    title: Sector get-together with technology transfer at the HERMLE Open House 2024
+    url: https://www.hermle.de/en/news-media/news/detail/sector-get-together-with-technology-transfer-at-the-hermle-open-house-2024/
+  tw.1530#e30:
+    locator: 重大訊息第1至3項
+    published_date: '2026-11-19'
+    publisher: 亞崴機電股份有限公司，MoneyDJ轉載
+    quote_check: found
+    title: 亞崴董事會決議認購鑽全私募股1500萬股
+    url: https://m.moneydj.com/f1a.aspx?a=A044A833-2AA7-472E-BC3D-D318731C93C7
+  tw.1530#e31:
+    locator: 應募人及配售股數
+    published_date: '2026-11-19'
+    publisher: 鑽全實業股份有限公司，MoneyDJ轉載
+    quote_check: found
+    title: 鑽全董事會決議私募普通股之發行價格及相關事宜
+    url: https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=dc1348ea-eec2-477a-a278-467ccaf63b0d
+  tw.1530#e32:
+    locator: 重大訊息第5項第3至4款
+    published_date: '2026-12-03'
+    publisher: 鑽全實業股份有限公司，元富證券轉載
+    quote_check: found
+    title: 鑽全公告私募普通股收足股款暨訂立增資基準日
+    url: https://newjust.masterlink.com.tw/z/zf/zfz/zfz_2602D4A8-E6BC-4830-8569-0AA15DDCBFE8.djhtm
+  tw.1530#e33:
+    locator: 重大訊息第1至5項
+    published_date: '2025-08-12'
+    publisher: 亞崴機電股份有限公司，MoneyDJ轉載
+    quote_check: found
+    title: 亞崴公告處分有價證券
+    url: https://www.moneydj.com/KMDJ/news/newsviewer.aspx?a=b53ac44a-5b7e-46f5-a00c-4eeeb98b74d9
+  tw.1530#e34:
+    locator: 第21頁，附註六採用權益法之投資
+    published_date: '2026-11-06'
+    publisher: 亞崴機電股份有限公司
+    quote_check: found
+    title: 亞崴機電及子公司2026年第三季合併財務報告
+    url: https://www.awea.com/zh-tw/investor/reports/115%E5%B9%B4%E7%AC%AC3%E5%AD%A3IFRSs%E5%90%88%E4%BD%B5%E8%B2%A1%E5%A0%B1.pdf#page=21
+  tw.1530#e35:
+    locator: 印刷頁33，採用權益法之投資
     published_date: '2026-03-10'
     publisher: 亞崴機電股份有限公司
     quote_check: found
-    title: 亞崴機電股份有限公司及其子公司民國114及113年度合併財務報告
-    url: https://www.awea.com/tw/investor/reports/114%E5%B9%B4%E7%AC%AC4%E5%AD%A3IFRSs%E5%90%88%E4%BD%B5%E8%B2%A1%E5%A0%B1.pdf
+    title: 亞崴機電2025年度個體財務報告
+    url: https://www.awea.com/tw/investor/reports/114%E5%B9%B4%E7%AC%AC4%E5%AD%A3IFRSs%E5%80%8B%E9%AB%94%E8%B2%A1%E5%A0%B1.pdf#page=35
+  tw.1530#e36:
+    locator: 印刷頁74，重要契約，工程承攬列
+    published_date: '2026-05-06'
+    publisher: 亞崴機電股份有限公司
+    quote_check: found
+    title: 亞崴機電股份有限公司一一四年度年報
+    url: https://www.awea.com/zh-tw/investor/annual/2025%E4%BA%9E%E5%B4%B4%E5%B9%B4%E5%A0%B1%28%E4%B8%AD%E6%96%87%29.pdf#page=78
+  tw.1530#e37:
+    locator: 印刷頁77，重大資本支出，單位新台幣仟元
+    published_date: '2026-05-06'
+    publisher: 亞崴機電股份有限公司
+    quote_check: found
+    title: 亞崴機電股份有限公司一一四年度年報
+    url: https://www.awea.com/zh-tw/investor/annual/2025%E4%BA%9E%E5%B4%B4%E5%B9%B4%E5%A0%B1%28%E4%B8%AD%E6%96%87%29.pdf#page=81
+  tw.1530#e38:
+    locator: 工程實績，業主、地點及日期
+    published_date: null
+    publisher: 桂田營造及三民營造工程實績網站
+    quote_check: found
+    title: 亞崴機電(股)有限公司廠辦新建工程(二期)
+    url: https://www.greatenconst.com.tw/productdetail_tw.php?id=180
+  tw.1530#e39:
+    locator: 印刷頁74，重要契約，土地租賃合約列
+    published_date: '2026-05-06'
+    publisher: 亞崴機電股份有限公司
+    quote_check: found
+    title: 亞崴機電股份有限公司一一四年度年報
+    url: https://www.awea.com/zh-tw/investor/annual/2025%E4%BA%9E%E5%B4%B4%E5%B9%B4%E5%A0%B1%28%E4%B8%AD%E6%96%87%29.pdf#page=78
+  tw.1530#e40:
+    locator: 印刷頁36，2024年度土地使用權資產成本變動表，單位新台幣仟元
+    published_date: '2026-03-10'
+    publisher: 亞崴機電股份有限公司
+    quote_check: not_found
+    title: 亞崴機電2025年度個體財務報告
+    url: https://www.awea.com/tw/investor/reports/114%E5%B9%B4%E7%AC%AC4%E5%AD%A3IFRSs%E5%80%8B%E9%AB%94%E8%B2%A1%E5%A0%B1.pdf#page=38

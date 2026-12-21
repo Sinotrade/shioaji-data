@@ -18,25 +18,26 @@ industry:
   l3_name: 電子零組件通路
   l3_name_en: Electronic Components Distribution
 primary_chain_position: midstream
-summary_short: 以電容等被動電子零組件代理經銷為主，另銷售熱泵及自動化設備。
-summary_long: 堡達以電子零組件代理與經銷為主要業務，產品包括電容、電感、電阻及感知器。2025年合併營收中，被動元件占98.23%、主動元件占0.09%，其他產品占1.68%。其產品銷售涵蓋筆記型電腦、主機板及AI伺服器等市場，另銷售二氧化碳熱泵、機械手臂與自動化細胞培養設備，並提供系統整合服務。截至2026年6月底，公司全資持有Kai Ta International Limited，並透過該公司持有香港、上海及深圳的電子零件貿易子公司。
+summary_short: 代理及經銷電子零組件，營收以松下電容等被動元件為主，另銷售二氧化碳熱泵與自動化培養設備。
+summary_long: 堡達以電子零組件代理與經銷為主，2025 年被動元件占合併營收 98.23%，主動元件占 0.09%，其他商品占 1.68%。主力商品包括松下 SP-Cap 與 POSCAP 高分子固態電容，銷售市場涵蓋筆記型電腦、網通設備、工業電腦和 AI 伺服器。2025 年松下產業占堡達進貨淨額 96.40%，智邦占銷貨淨額 14.83%。公司也銷售自有品牌二氧化碳熱泵，已在 Google 台灣板橋研發大樓設置，並代理松下與 SINFONIA 的自動化細胞培養設備。
 segments:
 - evidence_ids:
-  - e2
-  id: seg_passive
+  - e02
+  id: passive
   name: 被動元件
   period: '2025'
   revenue_share_pct: 98.23
 - evidence_ids:
-  - e2
-  id: seg_active
+  - e02
+  id: active
   name: 主動元件
   period: '2025'
   revenue_share_pct: 0.09
 - evidence_ids:
-  - e2
-  id: seg_other
-  name: 其他產品
+  - e02
+  - e04
+  id: other
+  name: 其他商品
   period: '2025'
   revenue_share_pct: 1.68
 main_theme: theme.robotics
@@ -50,27 +51,184 @@ themes:
   theme: theme.ai_server
   tier: midstream
 relations:
-  subsidiaries:
-  - as_of: '2026-06-30'
+  competitors:
+  - as_of: 2025-12
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 直接持有100%的投資公司
+    detail: 電容等被動元件經銷
     details:
-    - 直接持有100%的投資公司
-    edge: e51ab0af087b4
+    - 電容等被動元件經銷
+    edge: eb05b4ae122c1
     evidence_level: primary
-    id: org.kai-ta-international-limited
+    id: tw.3026
+    name: 禾伸堂
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2025-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 被動元件通路
+    details:
+    - 被動元件通路
+    edge: edbc5c346cbfb
+    evidence_level: primary
+    id: tw.3090
+    name: 日電貿
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2025-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 電容等被動元件經銷
+    details:
+    - 電容等被動元件經銷
+    edge: e8c0c410bdbb4
+    evidence_level: primary
+    id: tw.8043
+    name: 蜜望實
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  customers:
+  - as_of: 2025-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 網通業客戶
+    details:
+    - 網通業客戶
+    edge: e726e501d1e5e
+    evidence_level: primary
+    id: tw.2345
+    name: 智邦
+    ranking_basis: disclosed
+    share_basis: revenue
+    share_pct: 14.83
+    weight: 1
+  - as_of: 2025-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 母公司對香港孫公司的集團內銷貨
+    details:
+    - 母公司對香港孫公司的集團內銷貨
+    edge: e09f6aad740b0
+    evidence_level: primary
+    id: org.podak-hk
+    name: Podak(H.K.) Co., Ltd.
+    ranking_basis: disclosed
+    share_basis: revenue
+    share_pct: 13.37
+    weight: 1
+  - as_of: 2025-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 年報揭露的銷貨客戶
+    details:
+    - 年報揭露的銷貨客戶
+    edge: e30ddf5084fcd
+    evidence_level: primary
+    id: org.tong-san-electric
+    name: 東三積體電子股份有限公司
+    ranking_basis: disclosed
+    share_basis: revenue
+    share_pct: 12.72
+    weight: 1
+  - as_of: 2025-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 年報揭露的銷貨客戶
+    details:
+    - 年報揭露的銷貨客戶
+    edge: e5269254d40c5
+    evidence_level: primary
+    id: org.micro-star-kunshan
+    name: 微盟電子(昆山)有限公司
+    ranking_basis: disclosed
+    share_basis: revenue
+    share_pct: 8.66
+    weight: 1
+  - as_of: 2009-06
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 積體電路、二極體等歷史銷售
+    details:
+    - 積體電路、二極體等歷史銷售
+    edge: e288d9fa5ad9a
+    evidence_level: primary
+    id: org.quanta-storage-shanghai
+    name: 達研(上海)光電有限公司
+    ranking_basis: disclosed
+    share_basis: revenue
+    share_pct: 1.59
+    weight: 1
+  - as_of: 2009-06
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 筆記型電腦用被動元件歷史銷售
+    details:
+    - 筆記型電腦用被動元件歷史銷售
+    edge: e1d7b91f62c4a
+    evidence_level: primary
+    id: org.仁寶集團
+    name: 仁寶集團
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2026-06
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 板橋研發大樓二氧化碳熱泵安裝案
+    details:
+    - 板橋研發大樓二氧化碳熱泵安裝案
+    edge: e5760ef011d0c
+    evidence_level: primary
+    id: us.GOOGL
+    name: Alphabet
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  partners:
+  - as_of: '2024-11-26'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: iPSC 自動化先導中心合作
+    details:
+    - iPSC 自動化先導中心合作
+    edge: eff02922e6b53
+    evidence_level: media
+    id: org.lumistar-biotechnology
+    name: 昱星生物科技股份有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  subsidiaries:
+  - as_of: 2025-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 模里西斯全資投資子公司
+    details:
+    - 模里西斯全資投資子公司
+    edge: e85f3add18dea
+    evidence_level: primary
+    id: org.kai-ta-international
     name: Kai Ta International Limited
     ranking_basis: unranked
     share_basis: null
     share_pct: null
     weight: 1
-  - as_of: '2026-06-30'
+  - as_of: 2025-12
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 透過Kai Ta間接全資持有的香港孫公司
+    detail: 香港電子零件貿易孫公司
     details:
-    - 透過Kai Ta間接全資持有的香港孫公司
+    - 香港電子零件貿易孫公司
     edge: e716ff957223d
     evidence_level: primary
     id: org.podak-hk
@@ -79,12 +237,12 @@ relations:
     share_basis: null
     share_pct: null
     weight: 1
-  - as_of: '2026-06-30'
+  - as_of: 2025-12
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 透過Kai Ta間接全資持有的上海孫公司
+    detail: 上海電子零件貿易孫公司
     details:
-    - 透過Kai Ta間接全資持有的上海孫公司
+    - 上海電子零件貿易孫公司
     edge: ed59029b17fcb
     evidence_level: primary
     id: org.podak-shanghai
@@ -93,12 +251,12 @@ relations:
     share_basis: null
     share_pct: null
     weight: 1
-  - as_of: '2026-06-30'
+  - as_of: 2025-12
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 透過Kai Ta間接全資持有的深圳孫公司
+    detail: 深圳電子零件貿易孫公司
     details:
-    - 透過Kai Ta間接全資持有的深圳孫公司
+    - 深圳電子零件貿易孫公司
     edge: e02012631e04f
     evidence_level: primary
     id: org.podak-shenzhen
@@ -107,88 +265,354 @@ relations:
     share_basis: null
     share_pct: null
     weight: 1
+  suppliers:
+  - as_of: 2025-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 主動與被動電子零組件、FA 維修零件代理
+    details:
+    - 主動與被動電子零組件、FA 維修零件代理
+    edge: e4566377d1917
+    evidence_level: primary
+    id: org.松下產業-panasonic
+    name: 松下產業（Panasonic）
+    ranking_basis: disclosed
+    share_basis: purchases
+    share_pct: 96.4
+    weight: 1
+  - as_of: 2026-06
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 指月電機塑膠電容代理
+    details:
+    - 指月電機塑膠電容代理
+    edge: e25c79bf8b21f
+    evidence_level: primary
+    id: jp.6994
+    name: 株式会社 指月電機製作所
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  transactions:
+  - amount: 新台幣239.9萬元
+    as_of: 2024-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 認購既有全資子公司現金增資
+    details:
+    - 認購既有全資子公司現金增資
+    edge: e2ad836603880
+    event_date: null
+    events:
+    - amount: 新台幣239.9萬元
+      detail: 認購既有全資子公司現金增資
+      event_date: null
+    evidence_level: primary
+    id: org.kai-ta-international
+    name: Kai Ta International Limited
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: 新台幣1,500萬元
+    as_of: 2026-06
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 策略性投資未上市櫃公司股權
+    details:
+    - 策略性投資未上市櫃公司股權
+    edge: efa0c2e5b23bb
+    event_date: '2024-03-22'
+    events:
+    - amount: 新台幣1,500萬元
+      detail: 策略性投資未上市櫃公司股權
+      event_date: '2024-03-22'
+    evidence_level: primary
+    id: org.lumistar-biotechnology
+    name: 昱星生物科技股份有限公司
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+unresolved_mentions:
+- 採用堡達超純水恆溫系統的國內半導體大廠
+- 採用堡達二氧化碳熱泵供應南部新廠宿舍熱水的台灣晶圓大廠
+- 與堡達進行自動化培養驗證的多家未具名生技業者
+- Google 板橋研發大樓熱泵案的簽約與付款法人
 website: www.podak.com.tw
 tax_id: '22625795'
 incorporated: '1987-08-14'
 listed: '2010-01-25'
-as_of: '2026-10-23'
+as_of: '2026-12-20'
 confidence: ai_cross_checked
 has_research: true
 evidence:
-  tw.3537#e1:
-    locator: 中文內容 pdk_300_about_us2；對應官網「關於堡達」
-    published_date: null
+  tw.3537#e01:
+    locator: 第 73 頁，所營業務之主要內容
+    published_date: '2026-06-03'
     publisher: 堡達實業股份有限公司
     quote_check: found
-    title: 堡達官網公司簡介與產品資訊多語系文字檔
-    url: https://www.podak.com.tw/js/pdk-language-20260629.js
+    title: 堡達實業股份有限公司一一四年度年報
+    url: https://www.podak.com.tw/shareholder_related/Shareholder_financial_2025.pdf#page=73
+  tw.3537#e02:
+    locator: 第 73 頁，營業比重表，金額單位為新台幣仟元
+    published_date: '2026-06-03'
+    publisher: 堡達實業股份有限公司
+    quote_check: found
+    title: 堡達實業股份有限公司一一四年度年報
+    url: https://www.podak.com.tw/shareholder_related/Shareholder_financial_2025.pdf#page=73
+  tw.3537#e03:
+    locator: 第 73 頁，公司目前之商品及服務項目
+    published_date: '2026-06-03'
+    publisher: 堡達實業股份有限公司
+    quote_check: found
+    title: 堡達實業股份有限公司一一四年度年報
+    url: https://www.podak.com.tw/shareholder_related/Shareholder_financial_2025.pdf#page=73
+  tw.3537#e04:
+    locator: 第 73 頁，營業比重表註 1
+    published_date: '2026-06-03'
+    publisher: 堡達實業股份有限公司
+    quote_check: found
+    title: 堡達實業股份有限公司一一四年度年報
+    url: https://www.podak.com.tw/shareholder_related/Shareholder_financial_2025.pdf#page=73
+  tw.3537#e05:
+    locator: 台灣地區主要商品及服務，松下被動元件
+    published_date: null
+    publisher: 堡達實業股份有限公司
+    quote_check: not_found
+    title: 關於堡達
+    url: https://www.podak.com.tw/about_us/about_us.html
+  tw.3537#e06:
+    locator: 第 77 頁，市場分析與主要商品銷售地區
+    published_date: '2026-06-03'
+    publisher: 堡達實業股份有限公司
+    quote_check: found
+    title: 堡達實業股份有限公司一一四年度年報
+    url: https://www.podak.com.tw/shareholder_related/Shareholder_financial_2025.pdf#page=77
+  tw.3537#e07:
+    locator: 第 82 頁，占進貨總額百分之十以上供應商，松下產業列的 113 年與 114 年進貨欄
+    published_date: '2026-06-03'
+    publisher: 堡達實業股份有限公司
+    quote_check: found
+    title: 堡達實業股份有限公司一一四年度年報
+    url: https://www.podak.com.tw/shareholder_related/Shareholder_financial_2025.pdf#page=82
+  tw.3537#e08:
+    locator: 第 73 頁，已著手開發之新產品，非松下品牌
+    published_date: '2026-06-03'
+    publisher: 堡達實業股份有限公司
+    quote_check: found
+    title: 堡達實業股份有限公司一一四年度年報
+    url: https://www.podak.com.tw/shareholder_related/Shareholder_financial_2025.pdf#page=73
+  tw.3537#e09:
+    locator: 公司概要，商號
+    published_date: null
+    publisher: 株式会社 指月電機製作所
+    quote_check: found
+    title: 會社概要
+    url: https://www.shizuki.co.jp/about/outline/
   tw.3537#e10:
-    locator: 第10頁，附註四（二）列入合併財務報告之子公司
-    published_date: null
+    locator: 第 82 頁，主要銷貨客戶表，智邦列的 113 年與 114 年銷貨欄
+    published_date: '2026-06-03'
     publisher: 堡達實業股份有限公司
     quote_check: found
-    title: 堡達實業股份有限公司及子公司一一五年第二季合併財務報告
-    url: https://www.podak.com.tw/shareholder_financial/Shareholder_financial_2026Q2_merge.pdf
+    title: 堡達實業股份有限公司一一四年度年報
+    url: https://www.podak.com.tw/shareholder_related/Shareholder_financial_2025.pdf#page=82
   tw.3537#e11:
-    locator: 第10頁，附註四（二）列入合併財務報告之子公司
+    locator: 公司基本資料
     published_date: null
-    publisher: 堡達實業股份有限公司
+    publisher: 臺灣證券交易所
     quote_check: found
-    title: 堡達實業股份有限公司及子公司一一五年第二季合併財務報告
-    url: https://www.podak.com.tw/shareholder_financial/Shareholder_financial_2026Q2_merge.pdf
-  tw.3537#e2:
-    locator: 第73頁，營業概況／業務範圍／營業比重；表列合併資訊
+    title: 臺灣證券交易所個股資訊 2345
+    url: https://www.twse.com.tw/pdf/ch/2345_ch.pdf#page=1
+  tw.3537#e12:
+    locator: 第 82 頁，主要銷貨客戶表，東三積體列的 113 年與 114 年銷貨欄
     published_date: '2026-06-03'
     publisher: 堡達實業股份有限公司
     quote_check: found
     title: 堡達實業股份有限公司一一四年度年報
-    url: https://www.podak.com.tw/shareholder_related/Shareholder_financial_2025.pdf
-  tw.3537#e3:
-    locator: 中文內容 pdk_300_about_us5，被動元件
+    url: https://www.podak.com.tw/shareholder_related/Shareholder_financial_2025.pdf#page=82
+  tw.3537#e13:
+    locator: 公司名稱
     published_date: null
-    publisher: 堡達實業股份有限公司
+    publisher: 經濟部
     quote_check: found
-    title: 堡達官網公司簡介與產品資訊多語系文字檔
-    url: https://www.podak.com.tw/js/pdk-language-20260629.js
-  tw.3537#e4:
-    locator: 中文內容 pdk_300_about_us5，主動元件
-    published_date: null
-    publisher: 堡達實業股份有限公司
-    quote_check: found
-    title: 堡達官網公司簡介與產品資訊多語系文字檔
-    url: https://www.podak.com.tw/js/pdk-language-20260629.js
-  tw.3537#e5:
-    locator: 中文內容 pdk_300_about_us5，其他代理線產品與系統整合
-    published_date: null
-    publisher: 堡達實業股份有限公司
-    quote_check: found
-    title: 堡達官網公司簡介與產品資訊多語系文字檔
-    url: https://www.podak.com.tw/js/pdk-language-20260629.js
-  tw.3537#e6:
-    locator: 中文內容 pdk_300_about_us5，細胞培養設備
-    published_date: null
-    publisher: 堡達實業股份有限公司
-    quote_check: found
-    title: 堡達官網公司簡介與產品資訊多語系文字檔
-    url: https://www.podak.com.tw/js/pdk-language-20260629.js
-  tw.3537#e7:
-    locator: 第77頁，市場分析／本公司主要商品之銷售地區
+    title: 東三積體電子股份有限公司商工登記
+    url: https://findbiz.nat.gov.tw/fts/company/04452820
+  tw.3537#e14:
+    locator: 第 82 頁，主要銷貨客戶表，微盟昆山列的 113 年與 114 年銷貨欄
     published_date: '2026-06-03'
     publisher: 堡達實業股份有限公司
     quote_check: found
     title: 堡達實業股份有限公司一一四年度年報
-    url: https://www.podak.com.tw/shareholder_related/Shareholder_financial_2025.pdf
-  tw.3537#e8:
-    locator: 第10頁，附註四（二）合併基礎；所持股權百分比115.6.30、114.12.31、114.6.30
+    url: https://www.podak.com.tw/shareholder_related/Shareholder_financial_2025.pdf#page=82
+  tw.3537#e15:
+    locator: PDF 第 16 頁，列入合併財務報告的子公司
     published_date: null
+    publisher: 微星科技股份有限公司
+    quote_check: found
+    title: 微星科技股份有限公司及子公司 115 年第一季合併財務報告
+    url: https://storage-asset.msi.com/file/pdf/investor/financial/115Q1_AI1.pdf#page=16
+  tw.3537#e16:
+    locator: 第 82 頁，主要銷貨客戶表，香港堡達列的 113 年與 114 年銷貨欄
+    published_date: '2026-06-03'
     publisher: 堡達實業股份有限公司
     quote_check: found
-    title: 堡達實業股份有限公司及子公司一一五年第二季合併財務報告
-    url: https://www.podak.com.tw/shareholder_financial/Shareholder_financial_2026Q2_merge.pdf
-  tw.3537#e9:
-    locator: 第10頁，附註四（二）列入合併財務報告之子公司
-    published_date: null
+    title: 堡達實業股份有限公司一一四年度年報
+    url: https://www.podak.com.tw/shareholder_related/Shareholder_financial_2025.pdf#page=82
+  tw.3537#e17:
+    locator: 附註四，合併基礎，香港子公司列
+    published_date: '2026-03-02'
     publisher: 堡達實業股份有限公司
     quote_check: found
-    title: 堡達實業股份有限公司及子公司一一五年第二季合併財務報告
-    url: https://www.podak.com.tw/shareholder_financial/Shareholder_financial_2026Q2_merge.pdf
+    title: 堡達實業及子公司 114 年度合併財務報告
+    url: https://www.podak.com.tw/shareholder_financial/Shareholder_financial_2025Q4_merge.pdf#page=13
+  tw.3537#e18:
+    locator: 附註四，合併基礎
+    published_date: '2026-03-02'
+    publisher: 堡達實業股份有限公司
+    quote_check: found
+    title: 堡達實業及子公司 114 年度合併財務報告
+    url: https://www.podak.com.tw/shareholder_financial/Shareholder_financial_2025Q4_merge.pdf#page=13
+  tw.3537#e19:
+    locator: 第 15 頁，堡達產品安裝實績
+    published_date: '2025-06-12'
+    publisher: 堡達實業股份有限公司
+    quote_check: found
+    title: 堡達 2025 年 6 月 12 日法人說明會簡報
+    url: https://www.podak.com.tw/shareholder_related/corporate_seminar_20250612_chinese.pdf#page=15
+  tw.3537#e20:
+    locator: 總經理說明新品布局與熱泵設置地點
+    published_date: '2025-06-12'
+    publisher: 中央社
+    quote_check: found
+    title: 堡達：高階被動元件需求回溫 今年拚成長觀察匯率
+    url: https://www.cna.com.tw/news/afe/202506120207.aspx
+  tw.3537#e21:
+    locator: 市場與產品發展動態，CO2 熱泵
+    published_date: null
+    publisher: 富果
+    quote_check: found
+    title: 堡達法說會重點內容備忘錄 20260605
+    url: https://blog.fugle.tw/post/earnings-call-3537-2026-06-05
+  tw.3537#e22:
+    locator: 第 73 頁，已著手開發之新產品，松下品牌
+    published_date: '2026-06-03'
+    publisher: 堡達實業股份有限公司
+    quote_check: found
+    title: 堡達實業股份有限公司一一四年度年報
+    url: https://www.podak.com.tw/shareholder_related/Shareholder_financial_2025.pdf#page=73
+  tw.3537#e23:
+    locator: 第 11 頁，高分子電容應用圖
+    published_date: '2026-06-05'
+    publisher: 堡達實業股份有限公司
+    quote_check: found
+    title: 堡達 2026 年 6 月 5 日法人說明會簡報
+    url: https://www.podak.com.tw/shareholder_related/corporate_seminar_20260605_chinese.pdf#page=11
+  tw.3537#e24:
+    locator: 第 81 頁，主要產品用途，自動化列
+    published_date: '2026-06-03'
+    publisher: 堡達實業股份有限公司
+    quote_check: found
+    title: 堡達實業股份有限公司一一四年度年報
+    url: https://www.podak.com.tw/shareholder_related/Shareholder_financial_2025.pdf#page=81
+  tw.3537#e25:
+    locator: PDF 第 78 頁，產品競爭情形
+    published_date: '2026-03-24'
+    publisher: 日電貿股份有限公司
+    quote_check: found
+    title: 日電貿股份有限公司 114 年度年報
+    url: https://www.ndb.com.tw/file/shareholders/2026/2026SM03.pdf#page=78
+  tw.3537#e26:
+    locator: PDF 第 395 頁，承銷商對公司營運風險的主要競爭者分析
+    published_date: '2010-01-18'
+    publisher: 堡達實業股份有限公司
+    quote_check: found
+    title: 堡達實業股份有限公司上櫃公開說明書
+    url: https://www.podak.com.tw/shareholder_open/podak_prospectus_2010.pdf#page=395
+  tw.3537#e27:
+    locator: 壹-28，仁寶集團交易沿革
+    published_date: '2010-01-18'
+    publisher: 堡達實業股份有限公司
+    quote_check: found
+    title: 堡達實業股份有限公司上櫃公開說明書
+    url: https://www.podak.com.tw/shareholder_open/podak_prospectus_2010.pdf#page=36
+  tw.3537#e28:
+    locator: 壹-28，孫公司惠陽國際前十大銷貨客戶，仁寶集團項
+    published_date: '2010-01-18'
+    publisher: 堡達實業股份有限公司
+    quote_check: found
+    title: 堡達實業股份有限公司上櫃公開說明書
+    url: https://www.podak.com.tw/shareholder_open/podak_prospectus_2010.pdf#page=36
+  tw.3537#e29:
+    locator: 壹-27，達研上海的銷售金額、比重與商品
+    published_date: '2010-01-18'
+    publisher: 堡達實業股份有限公司
+    quote_check: found
+    title: 堡達實業股份有限公司上櫃公開說明書
+    url: https://www.podak.com.tw/shareholder_open/podak_prospectus_2010.pdf#page=35
+  tw.3537#e30:
+    locator: PDF 第 10 頁，關係企業往來分工，達研上海列
+    published_date: null
+    publisher: 廣達電腦股份有限公司
+    quote_check: found
+    title: 廣達電腦關係企業合併營業報告書
+    url: https://www.quantatw.com/quanta/chinese/about/organize25cn.pdf#page=10
+  tw.3537#e31:
+    locator: 附註六，透過其他綜合損益按公允價值衡量之金融資產
+    published_date: '2025-03-04'
+    publisher: 堡達實業股份有限公司
+    quote_check: found
+    title: 堡達實業 113 年度個體財務報告
+    url: https://www.podak.com.tw/shareholder_financial/Shareholder_financial_2024Q4.pdf#page=26
+  tw.3537#e32:
+    locator: 第 29 頁，期末持有之重大有價證券，昱星生物科技列
+    published_date: '2026-08-04'
+    publisher: 堡達實業股份有限公司
+    quote_check: found
+    title: 堡達實業及子公司 115 年第二季合併財務報告
+    url: https://www.podak.com.tw/shareholder_financial/Shareholder_financial_2026Q2_merge.pdf#page=29
+  tw.3537#e33:
+    locator: 報導首段，昱星生技執行長說明中心合作對象
+    published_date: '2024-11-26'
+    publisher: 環球生技月刊
+    quote_check: found
+    title: 昱星iPSC自動化先導中心啟用 結盟Panasonic、堡達、分子儀器啖細胞商機
+    url: https://news.gbimonthly.com/tw/article/show.php?num=72888
+  tw.3537#e34:
+    locator: 財報第 54 頁，採用權益法之投資變動明細表，凱達國際列
+    published_date: '2025-03-04'
+    publisher: 堡達實業股份有限公司
+    quote_check: found
+    title: 堡達實業 113 年度個體財務報告
+    url: https://www.podak.com.tw/shareholder_financial/Shareholder_financial_2024Q4.pdf#page=57
+  tw.3537#e35:
+    locator: 財報第 54 頁，採用權益法之投資變動明細表，凱達國際列註 1
+    published_date: '2025-03-04'
+    publisher: 堡達實業股份有限公司
+    quote_check: found
+    title: 堡達實業 113 年度個體財務報告
+    url: https://www.podak.com.tw/shareholder_financial/Shareholder_financial_2024Q4.pdf#page=57
+  tw.3537#e36:
+    locator: 附註四，合併基礎，直接持股子公司列
+    published_date: '2026-03-02'
+    publisher: 堡達實業股份有限公司
+    quote_check: found
+    title: 堡達實業及子公司 114 年度合併財務報告
+    url: https://www.podak.com.tw/shareholder_financial/Shareholder_financial_2025Q4_merge.pdf#page=13
+  tw.3537#e37:
+    locator: 附註四，合併基礎，上海子公司列
+    published_date: '2026-03-02'
+    publisher: 堡達實業股份有限公司
+    quote_check: found
+    title: 堡達實業及子公司 114 年度合併財務報告
+    url: https://www.podak.com.tw/shareholder_financial/Shareholder_financial_2025Q4_merge.pdf#page=13
+  tw.3537#e38:
+    locator: 附註四，合併基礎，深圳子公司列
+    published_date: '2026-03-02'
+    publisher: 堡達實業股份有限公司
+    quote_check: found
+    title: 堡達實業及子公司 114 年度合併財務報告
+    url: https://www.podak.com.tw/shareholder_financial/Shareholder_financial_2025Q4_merge.pdf#page=13

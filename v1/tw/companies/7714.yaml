@@ -11,123 +11,941 @@ industry:
   l1: tech
   l1_name: 科技
   l1_name_en: Technology
-  l2: tech.software
-  l2_name: 軟體與資訊服務
-  l2_name_en: Software & IT Services
-  l3: sw.security
-  l3_name: 資訊安全
-  l3_name_en: Cybersecurity
-primary_chain_position: not_applicable
-summary_short: 以資安軟硬體加值銷售、授權保固及技術顧問服務取得收入。
-summary_long: 創泓科技主要從事資安軟硬體加值銷售與資安顧問服務，收入來源包括產品銷售、授權保固及人力技術服務。2025年網路資訊安全硬體占營收36.90%，軟體占29.32%，授權保固占26.82%，人力技術服務占6.96%。除資安業務外，公司亦提供反無人機防禦方案的代理與整合，運用通訊特徵辨識與控制權接管技術，引導無人機安全降落。紘瑒科技為其全資子公司。
+  l2: tech.distribution
+  l2_name: 電子通路
+  l2_name_en: Electronics Distribution
+  l3: dist.it
+  l3_name: 資訊產品通路
+  l3_name_en: IT Products Distribution
+primary_chain_position: midstream
+summary_short: 代理銷售網路資安軟硬體、授權保固，並提供資安技術與監控服務。
+summary_long: 創泓科技以代理國內外資訊安全產品為主要業務，提供網路基礎架構、資安防護、雲端應用及技術顧問服務。2025年合併營收中，網路資訊安全硬體占36.90%、軟體占29.32%、資安授權保固占26.82%、人力技術服務占6.96%。主要代理品牌包括Arista Networks、Check Point、F5 Networks、Tenable及Trellix。子公司紘瑒科技自行開發DevaEye資安監控平台，提供全天候偵測及回應服務。創泓亦發展無人機防禦系統，並透過孫公司群安智能布局無人載具零組件與AI軟體解決方案。2026年9月底，創泓持有紘瑒科技94.64%股權，紘瑒科技持有群安智能99.55%股權。
 segments:
 - evidence_ids:
-  - e2
-  id: seg_hardware
+  - e02
+  id: hardware
   name: 網路資訊安全硬體
   period: '2025'
   revenue_share_pct: 36.9
 - evidence_ids:
-  - e3
-  id: seg_software
+  - e02
+  id: software
   name: 網路資訊安全軟體
   period: '2025'
   revenue_share_pct: 29.32
 - evidence_ids:
-  - e4
-  id: seg_license
+  - e02
+  id: license
   name: 資安授權保固銷售
   period: '2025'
   revenue_share_pct: 26.82
 - evidence_ids:
-  - e5
-  id: seg_services
+  - e02
+  id: service
   name: 資安人力技術服務
   period: '2025'
   revenue_share_pct: 6.96
-main_theme: theme.drone
+main_theme: theme.robotics
 themes:
 - also: []
   stage: system
+  theme: theme.robotics
+  tier: downstream
+- also:
+  - stage: modules
+    tier: midstream
+  stage: system
   theme: theme.drone
   tier: downstream
+- also: []
+  stage: it
+  theme: theme.data_center
+  tier: midstream
+- also: []
+  stage: application
+  theme: theme.gan
+  tier: downstream
 relations:
-  subsidiaries:
-  - as_of: '2026-03-20'
+  customers:
+  - as_of: '2025-06-30'
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 直接持股100%的子公司
+    detail: 母子公司間銷貨交易
     details:
-    - 直接持股100%的子公司
-    edge: e9f7eda717d02
+    - 母子公司間銷貨交易
+    edge: e8259dd02ed92
     evidence_level: primary
-    id: org.紘瑒科技股份有限公司
+    id: org.hongyang-technology
+    name: 紘瑒科技股份有限公司
+    ranking_basis: disclosed
+    share_basis: revenue
+    share_pct: 5.14
+    weight: 1
+  - as_of: '2024-01-03'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 端點電腦資安監控
+    details:
+    - 端點電腦資安監控
+    edge: eef39940fdb18
+    evidence_level: primary
+    id: org.taipower
+    name: 台灣電力公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2024-01-03'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 資訊中心資安設備專案
+    details:
+    - 資訊中心資安設備專案
+    edge: ea9204abaf73b
+    evidence_level: primary
+    id: org.中國信託
+    name: 中國信託
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2024-01-03'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 航廈機房資安設備
+    details:
+    - 航廈機房資安設備
+    edge: e71eb6275bba9
+    evidence_level: primary
+    id: org.桃園國際機場
+    name: 桃園國際機場
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2024-01-03'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 資料中心網路設備專案
+    details:
+    - 資料中心網路設備專案
+    edge: e696c1c10cc37
+    evidence_level: primary
+    id: org.美光半導體
+    name: 美光半導體
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2024-01-03'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 全球資安防禦專案
+    details:
+    - 全球資安防禦專案
+    edge: e27af30fcd1b3
+    evidence_level: primary
+    id: tw.2308
+    name: 台達電
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2024-01-03'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 行動及固定網路DNS服務建置
+    details:
+    - 行動及固定網路DNS服務建置
+    edge: e0812c561bc7c
+    evidence_level: primary
+    id: tw.3045
+    name: 台灣大
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2024-01-03'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 行動及固定網路DNS服務建置
+    details:
+    - 行動及固定網路DNS服務建置
+    edge: eccef5ea48104
+    evidence_level: primary
+    id: tw.4904
+    name: 遠傳
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  parents:
+  - as_of: '2026-09-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 母公司持股41.58%
+    details:
+    - 母公司持股41.58%
+    edge: e013109b39201
+    evidence_level: primary
+    id: org.qingrui-investment
+    name: 擎睿投資股份有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  partners:
+  - as_of: '2026-04-29'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 網路資訊安全國際證照培訓
+    details:
+    - 網路資訊安全國際證照培訓
+    edge: eac69f4d5acd5
+    evidence_level: primary
+    id: org.nsit-taiwan
+    name: 網安智慧科技
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-12-17'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 無人機反制產品全系列代理及空域監控合作
+    details:
+    - 無人機反制產品全系列代理及空域監控合作
+    edge: ec4b044bbd8a6
+    evidence_level: primary
+    id: org.veccraft
+    name: 奧義維度科技股份有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2025-07-03'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 無人機應用及產業技術合作
+    details:
+    - 無人機應用及產業技術合作
+    edge: e3047792985fd
+    evidence_level: media
+    id: org.xianglong-aerospace
+    name: 翔隆航太
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2025-04-14'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 無人機AI智慧應用及產品整合
+    details:
+    - 無人機AI智慧應用及產品整合
+    edge: e88124f1a83e9
+    evidence_level: primary
+    id: org.其昜先進科技
+    name: 其昜先進科技
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  subsidiaries:
+  - as_of: '2026-09-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 資訊安全服務子公司
+    details:
+    - 資訊安全服務子公司
+    edge: ea2039fc9f472
+    evidence_level: primary
+    id: org.hongyang-technology
     name: 紘瑒科技股份有限公司
     ranking_basis: unranked
     share_basis: null
     share_pct: null
     weight: 1
+  - as_of: '2026-09-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 透過紘瑒科技持有的無人載具及AI軟體孫公司
+    details:
+    - 透過紘瑒科技持有的無人載具及AI軟體孫公司
+    edge: eb765198adcc0
+    evidence_level: primary
+    id: org.qunan-intelligence
+    name: 群安智能股份有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  suppliers:
+  - as_of: '2026-06-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 網路基礎架構及資料中心網路設備代理
+    details:
+    - 網路基礎架構及資料中心網路設備代理
+    edge: eb679755c64f3
+    evidence_level: primary
+    id: us.ANET
+    name: Arista
+    ranking_basis: disclosed
+    share_basis: purchases
+    share_pct: 26.2
+    weight: 1
+  - as_of: '2026-06-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 網路資安防護產品代理
+    details:
+    - 網路資安防護產品代理
+    edge: ea47c0c6e2814
+    evidence_level: primary
+    id: us.CHKP
+    name: Check Point
+    ranking_basis: disclosed
+    share_basis: purchases
+    share_pct: 25.6
+    weight: 1
+  - as_of: '2026-06-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 應用交付、負載平衡及網站防護產品代理
+    details:
+    - 應用交付、負載平衡及網站防護產品代理
+    edge: e747b3830a015
+    evidence_level: primary
+    id: us.FFIV
+    name: F5 Networks
+    ranking_basis: disclosed
+    share_basis: purchases
+    share_pct: 15.3
+    weight: 1
+  - as_of: '2026-06-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 資安風險管理產品代理
+    details:
+    - 資安風險管理產品代理
+    edge: e755d13b74ce7
+    evidence_level: primary
+    id: us.TENB
+    name: Tenable
+    ranking_basis: disclosed
+    share_basis: purchases
+    share_pct: 13.2
+    weight: 1
+  - as_of: '2026-06-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 資安防護產品代理
+    details:
+    - 資安防護產品代理
+    edge: e834233bc51e3
+    evidence_level: primary
+    id: org.trellix
+    name: Trellix
+    ranking_basis: disclosed
+    share_basis: purchases
+    share_pct: 7.5
+    weight: 1
+  - as_of: '2024-07-23'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 雲原生安全產品台灣區加值服務
+    details:
+    - 雲原生安全產品台灣區加值服務
+    edge: e217f6c83e76f
+    evidence_level: primary
+    id: org.aqua-security
+    name: Aqua Security
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2024-07-23'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 端點資安產品銷售代理
+    details:
+    - 端點資安產品銷售代理
+    edge: e384410befdc7
+    evidence_level: primary
+    id: org.endblock
+    name: EndBlock
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-05-25'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 企業儲存及混合雲基礎架構授權經銷
+    details:
+    - 企業儲存及混合雲基礎架構授權經銷
+    edge: eb1cff3cb15fe
+    evidence_level: primary
+    id: org.hitachi-vantara
+    name: Hitachi Vantara
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-09-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 母子公司間進貨交易
+    details:
+    - 母子公司間進貨交易
+    edge: e2f3325634044
+    evidence_level: primary
+    id: org.hongyang-technology
+    name: 紘瑒科技股份有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-01-14'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 前端安全防護平台台灣代理
+    details:
+    - 前端安全防護平台台灣代理
+    edge: e8c2242454ff6
+    evidence_level: primary
+    id: org.jscrambler
+    name: Jscrambler
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2025-11-19'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 無人機反制系統台灣獨家代理
+    details:
+    - 無人機反制系統台灣獨家代理
+    edge: e88747abd805d
+    evidence_level: media
+    id: org.sentrycs
+    name: Sentrycs
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2024-12-19'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 網路效能管理產品代理
+    details:
+    - 網路效能管理產品代理
+    edge: ef0896cfa0cff
+    evidence_level: primary
+    id: org.solarwinds
+    name: Solarwinds
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  transactions:
+  - amount: 以不超過新台幣50,000,000元為限
+    as_of: '2026-03-02'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 增資資訊安全服務子公司
+    details:
+    - 增資資訊安全服務子公司
+    - 董事會決議參與子公司現金增資
+    edge: e9f0a767f6f01
+    event_date: '2025-03-28'
+    events:
+    - amount: 以不超過新台幣50,000,000元為限
+      detail: 董事會決議參與子公司現金增資
+      event_date: '2026-03-02'
+    - amount: null
+      detail: 增資資訊安全服務子公司
+      event_date: '2025-03-28'
+    evidence_level: primary
+    id: org.hongyang-technology
+    name: 紘瑒科技股份有限公司
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: 新台幣300仟元
+    as_of: 2026-01
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 投資群安智能30%股權
+    details:
+    - 投資群安智能30%股權
+    - 子公司紘瑒科技取得群安智能95%股權
+    - 紘瑒科技全數認購群安智能現金增資
+    edge: e6e6eb69a8a42
+    event_date: null
+    events:
+    - amount: 新台幣300仟元
+      detail: 投資群安智能30%股權
+      event_date: null
+    - amount: null
+      detail: 子公司紘瑒科技取得群安智能95%股權
+      event_date: null
+    evidence_level: primary
+    id: org.qunan-intelligence
+    name: 群安智能股份有限公司
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: 新台幣7,500仟元
+    as_of: 2025-05
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 投資未上市櫃公司普通股
+    details:
+    - 投資未上市櫃公司普通股
+    edge: ea5af19083c4e
+    event_date: null
+    events:
+    - amount: 新台幣7,500仟元
+      detail: 投資未上市櫃公司普通股
+      event_date: null
+    evidence_level: primary
+    id: org.tianyuan-industrial
+    name: 天淵實業股份有限公司
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: 新台幣7,820仟元
+    as_of: 2026-02
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 投資未上市櫃公司普通股
+    details:
+    - 投資未上市櫃公司普通股
+    edge: edaaa3c4b2ec6
+    event_date: null
+    events:
+    - amount: 新台幣7,820仟元
+      detail: 投資未上市櫃公司普通股
+      event_date: null
+    evidence_level: primary
+    id: org.yidatong-technology
+    name: 易達通科技股份有限公司
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+unresolved_mentions:
+- 114年度年報第75頁以A廠商、B廠商、C廠商、D廠商揭露主要供應商，未公開對…
+- 114年度年報第76頁以A客戶揭露占銷貨淨額14.41%的主要客戶，未公開其名…
+- 2025年6月及2026年1月翔隆航太普通股處分的受讓人。
+- 2025年11月董事會擬出售群安智能股權的受讓人。
+- 部分專案客戶所使用的系統整合商與實際簽約採購法人未揭露。
 website: www.uniforce.com.tw
 tax_id: '53120898'
 incorporated: '2010-12-29'
 listed: '2025-01-15'
-as_of: '2026-10-23'
+as_of: '2026-12-20'
 confidence: ai_cross_checked
 has_research: true
 evidence:
-  tw.7714#e1:
-    locator: 關於創泓，公司業務介紹第二段
+  tw.7714#e01:
+    locator: 附註一、公司沿革
+    published_date: '2026-11-13'
+    publisher: 創泓科技股份有限公司（FinancialFilings收錄）
+    quote_check: unreachable
+    title: 創泓科技股份有限公司及子公司115年第3季合併財務報告
+    url: https://financialfilings.com/filings/uniforce-technology-corporation/interim-quarterly-report/2026/76223081/
+  tw.7714#e02:
+    locator: 第54頁，主要產品之營業比重，113及114年度欄
+    published_date: '2026-04-29'
+    publisher: 創泓科技股份有限公司
+    quote_check: found
+    title: 創泓科技股份有限公司一一四年度年報
+    url: https://www.uniforce.com.tw/include/download.php?dl=MjAyMDAwMjkwX158ZmlsZXNhcHBlbmRzXnwwMDAwMDAwMjU0&view=raw
+  tw.7714#e03:
+    locator: 公司介紹首段
     published_date: null
     publisher: 創泓科技股份有限公司
-    quote_check: unreachable
+    quote_check: found
     title: 關於創泓
     url: https://www.uniforce.com.tw/edcontent_d.php?id=50&lang=tw&tb=8
-  tw.7714#e2:
-    locator: 印刷第54頁，主要產品之營業比重；網路資訊安全硬體列、114年度營業收入淨額與營收比重欄
+  tw.7714#e04:
+    locator: Arista Networks產品介紹
+    published_date: null
+    publisher: 創泓科技股份有限公司
+    quote_check: found
+    title: Arista資料中心網路解決方案
+    url: https://www.uniforce.com.tw/product.php?cid=30&lang=tw&tb=1
+  tw.7714#e05:
+    locator: 解決方案，資料中心專用網路
+    published_date: '2024-12-19'
+    publisher: 創泓科技股份有限公司
+    quote_check: not_found
+    title: 創泓科技上櫃前業績發表會
+    url: https://www.uniforce.com.tw/archive/doc/filesappends/%E5%89%B5%E6%B3%93%E7%A7%91%E6%8A%80%20%E6%A5%AD%E7%B8%BE%E7%99%BC%E8%A1%A8%E6%9C%831219-v2.pdf#page=10
+  tw.7714#e06:
+    locator: 第6頁，專業加值服務
+    published_date: '2026-09-02'
+    publisher: 創泓科技股份有限公司
+    quote_check: found
+    title: 創泓科技115年法人說明會
+    url: https://www.uniforce.com.tw/include/download.php?dl=MjAyMDAwMjkwX158ZmlsZXNhcHBlbmRzXnwwMDAwMDAwMjc1&view=raw
+  tw.7714#e07:
+    locator: 從代理到自主開發
+    published_date: null
+    publisher: 創泓科技股份有限公司
+    quote_check: found
+    title: AI持續帶動資安需求，創泓以資安為盾融入AI、雲端與無人科技開創智慧未來！
+    url: https://www.uniforce.com.tw/edcontent_d.php?id=2383&lang=tw&tb=1
+  tw.7714#e08:
+    locator: 新聞稿首段，官網最新公告列表日期
+    published_date: '2026-07-22'
+    publisher: 創泓科技股份有限公司
+    quote_check: found
+    title: 創泓科技發表「C2 無人機防禦系統」，全方位守護國家關鍵基礎設施空域安全
+    url: https://www.uniforce.com.tw/edcontent_d.php?id=2769&lang=tw&tb=1
+  tw.7714#e09:
+    locator: 第6頁，企業AI導入
+    published_date: '2026-09-02'
+    publisher: 創泓科技股份有限公司
+    quote_check: found
+    title: 創泓科技115年法人說明會
+    url: https://www.uniforce.com.tw/include/download.php?dl=MjAyMDAwMjkwX158ZmlsZXNhcHBlbmRzXnwwMDAwMDAwMjc1&view=raw
+  tw.7714#e10:
+    locator: 第9頁，公司沿革，民國107年
+    published_date: '2024-07-23'
+    publisher: 創泓科技股份有限公司
+    quote_check: found
+    title: 創泓科技股份有限公司法人說明會
+    url: https://www.uniforce.com.tw/archive/doc/filesappends/20240723_%E5%89%B5%E6%B3%93%E7%A7%91%E6%8A%80%E6%B3%95%E8%AA%AA%E6%9C%83_final.pdf#page=9
+  tw.7714#e11:
+    locator: 第9頁，115H1營收品牌組成，依圖例順序
+    published_date: '2026-09-02'
+    publisher: 創泓科技股份有限公司
+    quote_check: found
+    title: 創泓科技115年法人說明會
+    url: https://www.uniforce.com.tw/include/download.php?dl=MjAyMDAwMjkwX158ZmlsZXNhcHBlbmRzXnwwMDAwMDAwMjc1&view=raw
+  tw.7714#e12:
+    locator: 第9頁，115H1營收品牌組成圓環圖，前五大品牌
+    published_date: '2026-09-02'
+    publisher: 創泓科技股份有限公司
+    quote_check: found
+    title: 創泓科技115年法人說明會
+    url: https://www.uniforce.com.tw/include/download.php?dl=MjAyMDAwMjkwX158ZmlsZXNhcHBlbmRzXnwwMDAwMDAwMjc1&view=raw
+  tw.7714#e13:
+    locator: 第9頁，公司沿革，民國109年
+    published_date: '2024-07-23'
+    publisher: 創泓科技股份有限公司
+    quote_check: found
+    title: 創泓科技股份有限公司法人說明會
+    url: https://www.uniforce.com.tw/archive/doc/filesappends/20240723_%E5%89%B5%E6%B3%93%E7%A7%91%E6%8A%80%E6%B3%95%E8%AA%AA%E6%9C%83_final.pdf#page=9
+  tw.7714#e14:
+    locator: 合作公告首段
+    published_date: null
+    publisher: 創泓科技股份有限公司
+    quote_check: found
+    title: 創泓科技代理雲原生安全領導品牌Aqua Security
+    url: https://uniforce.com.tw/edcontent_d.php?id=1299&lang=tw&tb=1
+  tw.7714#e15:
+    locator: 第9頁，資料中心解決方案品牌
+    published_date: '2024-12-19'
+    publisher: 創泓科技股份有限公司
+    quote_check: found
+    title: 創泓科技上櫃前業績發表會
+    url: https://www.uniforce.com.tw/archive/doc/filesappends/%E5%89%B5%E6%B3%93%E7%A7%91%E6%8A%80%20%E6%A5%AD%E7%B8%BE%E7%99%BC%E8%A1%A8%E6%9C%831219-v2.pdf#page=9
+  tw.7714#e16:
+    locator: 第9頁，公司沿革，民國110年
+    published_date: '2024-07-23'
+    publisher: 創泓科技股份有限公司
+    quote_check: found
+    title: 創泓科技股份有限公司法人說明會
+    url: https://www.uniforce.com.tw/archive/doc/filesappends/20240723_%E5%89%B5%E6%B3%93%E7%A7%91%E6%8A%80%E6%B3%95%E8%AA%AA%E6%9C%83_final.pdf#page=9
+  tw.7714#e17:
+    locator: 代理公告首段
+    published_date: '2026-01-14'
+    publisher: 創泓科技股份有限公司
+    quote_check: found
+    title: 創泓科技宣布代理全球知名前端保護平台 Jscrambler
+    url: https://www.uniforce.com.tw/edcontent_d.php?id=2680&lang=tw&tb=1
+  tw.7714#e18:
+    locator: 公告首段
+    published_date: '2026-05-25'
+    publisher: 創泓科技股份有限公司
+    quote_check: found
+    title: 創泓科技宣布成為 Hitachi Vantara，台灣授權Distributor之一
+    url: https://www.uniforce.com.tw/edcontent_d.php?id=2737&lang=tw&tb=1
+  tw.7714#e19:
+    locator: 秦鈺翔報導，首段
+    published_date: '2025-11-19'
+    publisher: 經濟日報
+    quote_check: unreachable
+    title: 創泓攻無人機 報捷
+    url: https://money.udn.com/money/story/11074/9148007
+  tw.7714#e20:
+    locator: 附表一，母子公司間交易，創泓對紘瑒進貨
+    published_date: '2026-11-13'
+    publisher: 創泓科技股份有限公司（FinancialFilings收錄）
+    quote_check: unreachable
+    title: 創泓科技股份有限公司及子公司115年第3季合併財務報告
+    url: https://financialfilings.com/filings/uniforce-technology-corporation/interim-quarterly-report/2026/76223081/
+  tw.7714#e21:
+    locator: 附註十一，列入合併財務報告之子公司，115年9月30日欄
+    published_date: '2026-11-13'
+    publisher: 創泓科技股份有限公司（FinancialFilings收錄）
+    quote_check: unreachable
+    title: 創泓科技股份有限公司及子公司115年第3季合併財務報告
+    url: https://financialfilings.com/filings/uniforce-technology-corporation/interim-quarterly-report/2026/76223081/
+  tw.7714#e22:
+    locator: 第13頁，產業客戶專案實績，製造業
+    published_date: '2024-01-03'
+    publisher: 創泓科技股份有限公司
+    quote_check: found
+    title: 創泓科技股份有限公司興櫃前法人說明會
+    url: https://www.uniforce.com.tw/archive/doc/filesappends/20231229-%E5%89%B5%E6%B3%93%E7%A7%91%E6%8A%80%E6%B3%95%E8%AA%AA%E6%9C%83-final%20version.pdf#page=13
+  tw.7714#e23:
+    locator: 第13頁，產業客戶專案實績，高科技業
+    published_date: '2024-01-03'
+    publisher: 創泓科技股份有限公司
+    quote_check: found
+    title: 創泓科技股份有限公司興櫃前法人說明會
+    url: https://www.uniforce.com.tw/archive/doc/filesappends/20231229-%E5%89%B5%E6%B3%93%E7%A7%91%E6%8A%80%E6%B3%95%E8%AA%AA%E6%9C%83-final%20version.pdf#page=13
+  tw.7714#e24:
+    locator: 第13頁，產業客戶專案實績，金融單位
+    published_date: '2024-01-03'
+    publisher: 創泓科技股份有限公司
+    quote_check: found
+    title: 創泓科技股份有限公司興櫃前法人說明會
+    url: https://www.uniforce.com.tw/archive/doc/filesappends/20231229-%E5%89%B5%E6%B3%93%E7%A7%91%E6%8A%80%E6%B3%95%E8%AA%AA%E6%9C%83-final%20version.pdf#page=13
+  tw.7714#e25:
+    locator: 第13頁，產業客戶專案實績，公共事業
+    published_date: '2024-01-03'
+    publisher: 創泓科技股份有限公司
+    quote_check: found
+    title: 創泓科技股份有限公司興櫃前法人說明會
+    url: https://www.uniforce.com.tw/archive/doc/filesappends/20231229-%E5%89%B5%E6%B3%93%E7%A7%91%E6%8A%80%E6%B3%95%E8%AA%AA%E6%9C%83-final%20version.pdf#page=13
+  tw.7714#e26:
+    locator: 第13頁，產業客戶專案實績，政府機關
+    published_date: '2024-01-03'
+    publisher: 創泓科技股份有限公司
+    quote_check: found
+    title: 創泓科技股份有限公司興櫃前法人說明會
+    url: https://www.uniforce.com.tw/archive/doc/filesappends/20231229-%E5%89%B5%E6%B3%93%E7%A7%91%E6%8A%80%E6%B3%95%E8%AA%AA%E6%9C%83-final%20version.pdf#page=13
+  tw.7714#e27:
+    locator: 第13頁，產業客戶專案實績，電信業
+    published_date: '2024-01-03'
+    publisher: 創泓科技股份有限公司
+    quote_check: found
+    title: 創泓科技股份有限公司興櫃前法人說明會
+    url: https://www.uniforce.com.tw/archive/doc/filesappends/20231229-%E5%89%B5%E6%B3%93%E7%A7%91%E6%8A%80%E6%B3%95%E8%AA%AA%E6%9C%83-final%20version.pdf#page=13
+  tw.7714#e28:
+    locator: 公司簡介，合作客戶
+    published_date: null
+    publisher: 創泓科技股份有限公司（104人力銀行刊載）
+    quote_check: not_found
+    title: 創泓科技股份有限公司公司介紹
+    url: https://www.104.com.tw/company/oeit780?page=1
+  tw.7714#e29:
+    locator: 附表一，與關係人進銷貨交易
+    published_date: null
+    publisher: 創泓科技股份有限公司
+    quote_check: not_found
+    title: 創泓科技股份有限公司及子公司114年第2季合併財務報告
+    url: https://www.uniforce.com.tw/archive/doc/filesappends/114%E5%B9%B4%E7%AC%AC%E4%BA%8C%E5%AD%A3%28%E5%90%88%E4%BD%B5%29.pdf#page=37
+  tw.7714#e30:
+    locator: 附註二十七，關係人交易
+    published_date: '2026-11-13'
+    publisher: 創泓科技股份有限公司（FinancialFilings收錄）
+    quote_check: unreachable
+    title: 創泓科技股份有限公司及子公司115年第3季合併財務報告
+    url: https://financialfilings.com/filings/uniforce-technology-corporation/interim-quarterly-report/2026/76223081/
+  tw.7714#e31:
+    locator: 附註十一，列入合併財務報告之子公司，115年9月30日欄
+    published_date: '2026-11-13'
+    publisher: 創泓科技股份有限公司（FinancialFilings收錄）
+    quote_check: unreachable
+    title: 創泓科技股份有限公司及子公司115年第3季合併財務報告
+    url: https://financialfilings.com/filings/uniforce-technology-corporation/interim-quarterly-report/2026/76223081/
+  tw.7714#e32:
+    locator: 合作說明
+    published_date: null
+    publisher: 創泓科技股份有限公司
+    quote_check: found
+    title: 創泓科技正式與網安智慧科技攜手合作「網路資訊安全國際頂尖證照培訓課程」
+    url: https://www.uniforce.com.tw/edcontent_d.php?id=2073&lang=tw&tb=1
+  tw.7714#e33:
+    locator: 第71頁，教育訓練
     published_date: '2026-04-29'
     publisher: 創泓科技股份有限公司
-    quote_check: unreachable
-    title: 創泓科技114年度年報
-    url: https://www.uniforce.com.tw/archive/doc/filesappends/1150320_%E5%89%B5%E6%B3%93%E7%A7%91%E6%8A%80114%E5%B9%B4%E5%A0%B1_Final.pdf
-  tw.7714#e3:
-    locator: 印刷第54頁，主要產品之營業比重；網路資訊安全軟體列、114年度營業收入淨額與營收比重欄
+    quote_check: found
+    title: 創泓科技股份有限公司一一四年度年報
+    url: https://www.uniforce.com.tw/include/download.php?dl=MjAyMDAwMjkwX158ZmlsZXNhcHBlbmRzXnwwMDAwMDAwMjU0&view=raw
+  tw.7714#e34:
+    locator: 合作簽約公告首段及結語
+    published_date: '2025-04-23'
+    publisher: 創泓科技股份有限公司
+    quote_check: found
+    title: 創泓科技與其昜先進科技強強聯手，開啟智慧空域新篇章
+    url: https://www.uniforce.com.tw/edcontent_d.php?id=2408&lang=tw&tb=1
+  tw.7714#e35:
+    locator: 新聞稿首段
+    published_date: '2026-12-17'
+    publisher: 奧義賽博科技
+    quote_check: found
+    title: 奧義賽博旗下奧義維度與創泓科技簽署戰略代理合作
+    url: https://www.cycraft.com/news/uniforce-20261217
+  tw.7714#e36:
+    locator: 董事長黃健寧訪談
+    published_date: '2025-07-03'
+    publisher: 商業週刊（創泓科技官網刊載）
+    quote_check: found
+    title: 無人機、機器狗都可能造反　資安廠主動出擊拚硬體整合方案
+    url: https://www.uniforce.com.tw/edcontent_d.php?id=2513&lang=tw&tb=1
+  tw.7714#e37:
+    locator: 第37至38頁，114年3月28日董事會重要決議第4案
     published_date: '2026-04-29'
     publisher: 創泓科技股份有限公司
-    quote_check: unreachable
-    title: 創泓科技114年度年報
-    url: https://www.uniforce.com.tw/archive/doc/filesappends/1150320_%E5%89%B5%E6%B3%93%E7%A7%91%E6%8A%80114%E5%B9%B4%E5%A0%B1_Final.pdf
-  tw.7714#e4:
-    locator: 印刷第54頁，主要產品之營業比重；資安授權保固銷售列、114年度營業收入淨額與營收比重欄
+    quote_check: found
+    title: 創泓科技股份有限公司一一四年度年報
+    url: https://www.uniforce.com.tw/include/download.php?dl=MjAyMDAwMjkwX158ZmlsZXNhcHBlbmRzXnwwMDAwMDAwMjU0&view=raw
+  tw.7714#e38:
+    locator: 附表三，被投資公司資訊，紘瑒科技原始投資金額
+    published_date: null
+    publisher: 創泓科技股份有限公司
+    quote_check: not_found
+    title: 創泓科技股份有限公司及子公司114年第2季合併財務報告
+    url: https://www.uniforce.com.tw/archive/doc/filesappends/114%E5%B9%B4%E7%AC%AC%E4%BA%8C%E5%AD%A3%28%E5%90%88%E4%BD%B5%29.pdf#page=39
+  tw.7714#e39:
+    locator: 第13頁，透過其他綜合損益按公允價值衡量之金融資產
+    published_date: null
+    publisher: 創泓科技股份有限公司
+    quote_check: found
+    title: 創泓科技股份有限公司及子公司114年第2季合併財務報告
+    url: https://www.uniforce.com.tw/include/download.php?dl=MjAyMDAwMjkwX158ZmlsZXNhcHBlbmRzXnwwMDAwMDAwMjM1&view=raw#page=13
+  tw.7714#e40:
+    locator: 第13頁，翔隆航太股權處分
+    published_date: null
+    publisher: 創泓科技股份有限公司
+    quote_check: found
+    title: 創泓科技股份有限公司及子公司114年第2季合併財務報告
+    url: https://www.uniforce.com.tw/include/download.php?dl=MjAyMDAwMjkwX158ZmlsZXNhcHBlbmRzXnwwMDAwMDAwMjM1&view=raw#page=13
+  tw.7714#e41:
+    locator: 第18頁，預付投資款附註
+    published_date: null
+    publisher: 創泓科技股份有限公司
+    quote_check: found
+    title: 創泓科技股份有限公司及子公司114年第2季合併財務報告
+    url: https://www.uniforce.com.tw/include/download.php?dl=MjAyMDAwMjkwX158ZmlsZXNhcHBlbmRzXnwwMDAwMDAwMjM1&view=raw#page=18
+  tw.7714#e42:
+    locator: 第18頁，其他資產，預付投資款，單位為新台幣仟元
+    published_date: null
+    publisher: 創泓科技股份有限公司
+    quote_check: found
+    title: 創泓科技股份有限公司及子公司114年第2季合併財務報告
+    url: https://www.uniforce.com.tw/archive/doc/filesappends/114%E5%B9%B4%E7%AC%AC%E4%BA%8C%E5%AD%A3%28%E5%90%88%E4%BD%B5%29.pdf#page=18
+  tw.7714#e43:
+    locator: 第38頁，114年11月7日董事會重要決議第6案
     published_date: '2026-04-29'
     publisher: 創泓科技股份有限公司
-    quote_check: unreachable
-    title: 創泓科技114年度年報
-    url: https://www.uniforce.com.tw/archive/doc/filesappends/1150320_%E5%89%B5%E6%B3%93%E7%A7%91%E6%8A%80114%E5%B9%B4%E5%A0%B1_Final.pdf
-  tw.7714#e5:
-    locator: 印刷第54頁，主要產品之營業比重；資安人力技術服務列、114年度營業收入淨額與營收比重欄
-    published_date: '2026-04-29'
+    quote_check: found
+    title: 創泓科技股份有限公司一一四年度年報
+    url: https://www.uniforce.com.tw/include/download.php?dl=MjAyMDAwMjkwX158ZmlsZXNhcHBlbmRzXnwwMDAwMDAwMjU0&view=raw
+  tw.7714#e44:
+    locator: 第17頁，附註十一，註3
+    published_date: null
     publisher: 創泓科技股份有限公司
+    quote_check: found
+    title: 創泓科技股份有限公司及子公司115年第2季合併財務報告
+    url: https://www.uniforce.com.tw/include/download.php?dl=MjAyMDAwMjkwX158ZmlsZXNhcHBlbmRzXnwwMDAwMDAwMjgw&view=raw
+  tw.7714#e45:
+    locator: 附註二十七（五），取得子公司股權
+    published_date: '2026-11-13'
+    publisher: 創泓科技股份有限公司（FinancialFilings收錄）
     quote_check: unreachable
-    title: 創泓科技114年度年報
-    url: https://www.uniforce.com.tw/archive/doc/filesappends/1150320_%E5%89%B5%E6%B3%93%E7%A7%91%E6%8A%80114%E5%B9%B4%E5%A0%B1_Final.pdf
-  tw.7714#e6:
-    locator: 印刷第44頁，2026年3月20日轉投資事業持股表；本公司投資及綜合投資欄
-    published_date: '2026-04-29'
+    title: 創泓科技股份有限公司及子公司115年第3季合併財務報告
+    url: https://financialfilings.com/filings/uniforce-technology-corporation/interim-quarterly-report/2026/76223081/
+  tw.7714#e46:
+    locator: 附註十一，註2
+    published_date: '2026-11-13'
+    publisher: 創泓科技股份有限公司（FinancialFilings收錄）
+    quote_check: unreachable
+    title: 創泓科技股份有限公司及子公司115年第3季合併財務報告
+    url: https://financialfilings.com/filings/uniforce-technology-corporation/interim-quarterly-report/2026/76223081/
+  tw.7714#e47:
+    locator: 附註八，翔隆航太普通股處分
+    published_date: '2026-11-13'
+    publisher: 創泓科技股份有限公司（FinancialFilings收錄）
+    quote_check: unreachable
+    title: 創泓科技股份有限公司及子公司115年第3季合併財務報告
+    url: https://financialfilings.com/filings/uniforce-technology-corporation/interim-quarterly-report/2026/76223081/
+  tw.7714#e48:
+    locator: 附註八，非流動金融資產
+    published_date: '2026-11-13'
+    publisher: 創泓科技股份有限公司（FinancialFilings收錄）
+    quote_check: unreachable
+    title: 創泓科技股份有限公司及子公司115年第3季合併財務報告
+    url: https://financialfilings.com/filings/uniforce-technology-corporation/interim-quarterly-report/2026/76223081/
+  tw.7714#e49:
+    locator: 重大訊息第3、5、6點
+    published_date: '2026-03-02'
+    publisher: 公開資訊觀測站（MoneyDJ刊載）
+    quote_check: found
+    title: 創泓科技公告本公司董事會決議增資子公司紘瑒科技股份有限公司
+    url: https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=bb84c0d5-ebf0-48e3-b7dc-584149e3a1a9
+  tw.7714#e50:
+    locator: 重大訊息第6點，交易相對人
+    published_date: '2026-03-02'
+    publisher: 公開資訊觀測站（MoneyDJ刊載）
+    quote_check: found
+    title: 創泓科技公告本公司董事會決議增資子公司紘瑒科技股份有限公司
+    url: https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=bb84c0d5-ebf0-48e3-b7dc-584149e3a1a9
+  tw.7714#e51:
+    locator: 創泓科技業務介紹
+    published_date: '2025-04-23'
     publisher: 創泓科技股份有限公司
-    quote_check: unreachable
-    title: 創泓科技114年度年報
-    url: https://www.uniforce.com.tw/archive/doc/filesappends/1150320_%E5%89%B5%E6%B3%93%E7%A7%91%E6%8A%80114%E5%B9%B4%E5%A0%B1_Final.pdf
-  tw.7714#e7:
-    locator: 亮點一，反無人機產品代理與整合說明
-    published_date: '2026-09-17'
+    quote_check: found
+    title: 創泓科技與其昜先進科技強強聯手，開啟智慧空域新篇章
+    url: https://www.uniforce.com.tw/edcontent_d.php?id=2408&lang=tw&tb=1
+  tw.7714#e52:
+    locator: 第16頁，無人載具反制體系
+    published_date: '2026-09-02'
     publisher: 創泓科技股份有限公司
-    quote_check: unreachable
-    title: 創泓科技以無人機反制及資安整合，推進台灣防禦安全新布局
-    url: https://www.uniforce.com.tw/edcontent_d.php?id=2879&lang=tw&tb=1
-  tw.7714#e8:
-    locator: 亮點二，協定破解與控制權接管功能
-    published_date: '2026-09-17'
+    quote_check: found
+    title: 創泓科技115年法人說明會
+    url: https://www.uniforce.com.tw/include/download.php?dl=MjAyMDAwMjkwX158ZmlsZXNhcHBlbmRzXnwwMDAwMDAwMjc1&view=raw
+  tw.7714#e53:
+    locator: 無人機零組件整合業務
+    published_date: '2025-07-03'
+    publisher: 商業週刊（創泓科技官網刊載）
+    quote_check: found
+    title: 無人機、機器狗都可能造反　資安廠主動出擊拚硬體整合方案
+    url: https://www.uniforce.com.tw/edcontent_d.php?id=2513&lang=tw&tb=1
+  tw.7714#e54:
+    locator: 掌握關鍵核心技術，MIT研發能量
+    published_date: '2026-07-22'
     publisher: 創泓科技股份有限公司
-    quote_check: unreachable
-    title: 創泓科技以無人機反制及資安整合，推進台灣防禦安全新布局
-    url: https://www.uniforce.com.tw/edcontent_d.php?id=2879&lang=tw&tb=1
+    quote_check: found
+    title: 創泓科技發表「C2 無人機防禦系統」，全方位守護國家關鍵基礎設施空域安全
+    url: https://www.uniforce.com.tw/edcontent_d.php?id=2769&lang=tw&tb=1
+  tw.7714#e55:
+    locator: 機器狗測試段落
+    published_date: '2025-07-03'
+    publisher: 商業週刊（創泓科技官網刊載）
+    quote_check: found
+    title: 無人機、機器狗都可能造反　資安廠主動出擊拚硬體整合方案
+    url: https://www.uniforce.com.tw/edcontent_d.php?id=2513&lang=tw&tb=1
+  tw.7714#e56:
+    locator: 第15頁，AI賦能
+    published_date: '2026-09-02'
+    publisher: 創泓科技股份有限公司
+    quote_check: found
+    title: 創泓科技115年法人說明會
+    url: https://www.uniforce.com.tw/include/download.php?dl=MjAyMDAwMjkwX158ZmlsZXNhcHBlbmRzXnwwMDAwMDAwMjc1&view=raw

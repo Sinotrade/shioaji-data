@@ -8,67 +8,115 @@ industry:
   l0_code: '15'
   l0_name: 航運業
   l0_name_en: Shipping and Transportation
-  l1: consumer
-  l1_name: 消費
-  l1_name_en: Consumer
-  l2: cons.discretionary
-  l2_name: 非必需消費
-  l2_name_en: Consumer Discretionary
-  l3: tourism.hotel
-  l3_name: 觀光飯店
-  l3_name_en: Hotels
-primary_chain_position: not_applicable
-summary_short: 以美麗信花園酒店餐旅及內陸貨櫃運輸為主要收入來源，兼營不動產開發。
-summary_long: 志信國際主要經營餐旅及內陸運輸，2025年度合併營收中，餐旅占53.21%，運輸占46.79%，餐旅為最大收入來源。公司透過子公司美麗信酒店經營美麗信花園酒店，提供住宿服務，酒店設有203間客房。運輸業務提供進出口貨櫃承運，以及港區碼頭、貨櫃場與貨主倉庫間的貨櫃拖運，並涵蓋化學品、危險品及汽柴油運輸。營建業務包括商業大樓、住宅大樓及車位的興建、出售與出租，2025年度尚無建案入帳。
+  l1: realestate
+  l1_name: 不動產
+  l1_name_en: Real Estate
+  l2: re.dev
+  l2_name: 不動產
+  l2_name_en: Real Estate
+  l3: re.developer
+  l3_name: 建設開發
+  l3_name_en: Property Development
+primary_chain_position: midstream
+summary_short: 經營不動產開發銷售、內陸貨櫃運輸及觀光旅館，近一期以建案交屋收入居首。
+summary_long: 志信國際開發及銷售不動產，並提供進出口貨櫃內陸拖運、船邊轉運及油槽櫃運輸。2026年前三季，苗栗竹南「志信耘豊」交屋帶動營建收入，占合併營收38.60%，為當期最大來源，其次為飯店32.84%、運輸27.44%及租賃1.12%。2025年全年則以餐旅收入居首，占53.21%。子公司美麗信酒店經營台北美麗信花園酒店，提供商務與觀光旅客住宿及餐飲。另一家子公司新海運輸倉儲經營汽車貨櫃運輸，2025年向正暉交通提供運輸服務。
 segments:
 - evidence_ids:
-  - e2
-  id: hospitality
-  name: 餐旅
-  period: 2025年度
-  revenue_share_pct: 53.21
+  - e05
+  - e09
+  - e11
+  id: development
+  name: 營建開發
+  period: 2026年前三季
+  revenue_share_pct: 38.6
 - evidence_ids:
-  - e2
+  - e06
+  - e09
+  id: hospitality
+  name: 飯店餐旅
+  period: 2026年前三季
+  revenue_share_pct: 32.84
+- evidence_ids:
+  - e07
+  - e09
   id: transport
-  name: 運輸（年報產品組合口徑）
-  period: 2025年度
-  revenue_share_pct: 46.79
+  name: 貨櫃與汽車貨運
+  period: 2026年前三季
+  revenue_share_pct: 27.44
+- evidence_ids:
+  - e08
+  - e09
+  id: leasing
+  name: 租賃
+  period: 2026年前三季
+  revenue_share_pct: 1.12
 relations:
-  subsidiaries:
-  - as_of: '2025-12-31'
+  customers:
+  - as_of: 2025-12
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 汽車貨櫃相關業務子公司
+    detail: 向子公司新海運輸倉儲採購運輸服務
     details:
-    - 汽車貨櫃相關業務子公司
-    edge: e3615bb169991
+    - 向子公司新海運輸倉儲採購運輸服務
+    edge: ea51b5f88a8b2
     evidence_level: primary
-    id: org.hsin-hai-transport
-    name: 新海運輸倉儲股份有限公司
+    id: org.zheng-hui-transportation
+    name: 正暉交通股份有限公司
+    ranking_basis: disclosed
+    share_basis: revenue
+    share_pct: 48
+    weight: 1
+  partners:
+  - as_of: 2025-09
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 美麗信花園酒店餐飲進駐合作
+    details:
+    - 美麗信花園酒店餐飲進駐合作
+    edge: e1179c560a4b1
+    evidence_level: primary
+    id: tw.2758
+    name: 路易莎職人咖啡股份有限公司
     ranking_basis: unranked
     share_basis: null
     share_pct: null
     weight: 1
-  - as_of: '2025-12-31'
+  subsidiaries:
+  - as_of: '2024-08-21'
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 觀光旅館開發經營子公司
+    detail: 已清算的國際貿易子公司
     details:
-    - 觀光旅館開發經營子公司
-    edge: ec93142b855c0
+    - 已清算的國際貿易子公司
+    edge: ef4063fdcee07
     evidence_level: primary
-    id: org.miramar-hotel
+    id: org.da-yu-trading
+    name: 達裕貿易股份有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2026-09
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 觀光旅館營運子公司
+    details:
+    - 觀光旅館營運子公司
+    - 終止興櫃交易及停止公開發行
+    edge: e642ed0cfc912
+    evidence_level: primary
+    id: org.miramar-hospitality
     name: 美麗信酒店股份有限公司
     ranking_basis: unranked
     share_basis: null
     share_pct: null
     weight: 1
-  - as_of: '2025-12-31'
+  - as_of: 2026-09
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 列入合併財報的渡假村子公司
+    detail: 旅館與水域遊憩轉投資
     details:
-    - 列入合併財報的渡假村子公司
+    - 旅館與水域遊憩轉投資
     edge: e39f06bb90748
     evidence_level: primary
     id: org.miramar-resort
@@ -77,67 +125,584 @@ relations:
     share_basis: null
     share_pct: null
     weight: 1
+  - as_of: 2026-09
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 汽車貨櫃運輸子公司
+    details:
+    - 汽車貨櫃運輸子公司
+    - 新海運輸倉儲現金減資
+    edge: e699d92a04661
+    evidence_level: primary
+    id: org.shin-hai-transportation
+    name: 新海運輸倉儲股份有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  suppliers:
+  - as_of: 2025-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 美麗信花園酒店資訊系統建置及維運
+    details:
+    - 美麗信花園酒店資訊系統建置及維運
+    edge: e2be0989f89c7
+    evidence_level: primary
+    id: org.athena-information-systems
+    name: 德安資訊股份有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2025-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 志信耘豊在建房地信託
+    details:
+    - 志信耘豊在建房地信託
+    edge: e9df7cb13ba54
+    evidence_level: primary
+    id: org.bao-guo-building-management
+    name: 寶國建築經理股份有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2026-09
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 竹南志信耘豊營造工程
+    details:
+    - 竹南志信耘豊營造工程
+    edge: e50b596632385
+    evidence_level: primary
+    id: org.minsheng-construction
+    name: 民生營造有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2025-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 合併範圍內的運輸服務採購
+    details:
+    - 合併範圍內的運輸服務採購
+    edge: ea810ace529aa
+    evidence_level: primary
+    id: org.zheng-hui-transportation
+    name: 正暉交通股份有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  transactions:
+  - amount: 新臺幣27,362仟元
+    as_of: 2025-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 2024年度增購美麗信酒店股權
+    details:
+    - 2024年度增購美麗信酒店股權
+    - 2025年度增購美麗信酒店股權
+    edge: e2d77dc1979f1
+    event_date: null
+    events:
+    - amount: 新臺幣27,362仟元
+      detail: 2024年度增購美麗信酒店股權
+      event_date: null
+    - amount: 新臺幣950仟元
+      detail: 2025年度增購美麗信酒店股權
+      event_date: null
+    evidence_level: primary
+    id: org.miramar-hospitality
+    name: 美麗信酒店股份有限公司
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: 新臺幣204,350仟元
+    as_of: 2025-09
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 向美麗華大飯店出售源泉鋼鐵普通股
+    details:
+    - 向美麗華大飯店出售源泉鋼鐵普通股
+    edge: e01b0e56e2014
+    event_date: null
+    events:
+    - amount: 新臺幣204,350仟元
+      detail: 向美麗華大飯店出售源泉鋼鐵普通股
+      event_date: null
+    evidence_level: primary
+    id: org.miramar-hotel
+    name: 美麗華大飯店股份有限公司
+    ranking_basis: unranked
+    role: seller
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: 新臺幣5,457仟元
+    as_of: 2026-09
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 向美亞鋼管取得美亞鋼管普通股
+    details:
+    - 向美亞鋼管取得美亞鋼管普通股
+    edge: e489f90376821
+    event_date: null
+    events:
+    - amount: 新臺幣5,457仟元
+      detail: 向美亞鋼管取得美亞鋼管普通股
+      event_date: null
+    evidence_level: primary
+    id: tw.2020
+    name: 美亞
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+unresolved_mentions:
+- 內陸貨櫃運輸服務的進出口貨主、航商及貿易商
+- 美麗信花園酒店的商務客、觀光客、企業客戶及配合促銷的旅行社
+- 年報以T供應商及G供應商代稱的供應商
+- 年報以T客戶及V客戶代稱的客戶
+- 未揭露直接採購對象的營建建材
 website: www.tsgroup.com.tw
 tax_id: '33853232'
 incorporated: '1973-11-15'
 listed: '1993-10-28'
-as_of: '2026-10-23'
+as_of: '2026-12-20'
 confidence: ai_cross_checked
 has_research: true
 evidence:
-  tw.2611#e2:
-    locator: 第46頁，合併營業收入比重
-    published_date: '2026-04-06'
-    publisher: 志信國際股份有限公司
-    quote_check: found
-    title: 志信國際股份有限公司114年度年報
-    url: https://www.tsgroup.com.tw/upload/files/114%E5%B9%B4%E5%A0%B1.pdf
-  tw.2611#e3:
-    locator: 第47頁，餐旅業
-    published_date: '2026-04-06'
-    publisher: 志信國際股份有限公司
-    quote_check: found
-    title: 志信國際股份有限公司114年度年報
-    url: https://www.tsgroup.com.tw/upload/files/114%E5%B9%B4%E5%A0%B1.pdf
-  tw.2611#e4:
-    locator: 運輸事業部介紹及服務項目
+  tw.2611#e03:
+    locator: 事業部業務說明
     published_date: null
     publisher: 志信國際股份有限公司
     quote_check: found
-    title: 志信國際－運輸事業部
-    url: https://www.tsgroup.com.tw/menu/21.htm
-  tw.2611#e5:
-    locator: 運輸事業部業務介紹
+    title: 營建事業部
+    url: https://www.tsgroup.com.tw/service/2
+  tw.2611#e04:
+    locator: 第17頁，營建業
+    published_date: null
+    publisher: 志信國際股份有限公司
+    quote_check: unreachable
+    title: 2024年度永續報告書
+    url: https://en.tsgroup.com.tw/upload/files/2025_08%E7%B6%B2%E7%AB%99%E5%A2%9E%E4%BF%AE%20-%20%E9%99%84%E4%BB%B624%282024%E5%B9%B4%E5%BA%A6%E6%B0%B8%E7%BA%8C%E5%A0%B1%E5%91%8A%E6%9B%B8%29%284%29.pdf#page=19
+  tw.2611#e05:
+    locator: 附註六、18營業收入，115年1至9月營建收入列
+    published_date: '2026-11-13'
+    publisher: 志信國際股份有限公司
+    quote_check: unreachable
+    title: 志信國際115年第3季合併財務報告
+    url: https://financialfilings.com/filings/tsi-2611/interim-quarterly-report/2026/76221109/
+  tw.2611#e06:
+    locator: 附註六、18營業收入，115年1至9月餐旅收入列
+    published_date: '2026-11-13'
+    publisher: 志信國際股份有限公司
+    quote_check: unreachable
+    title: 志信國際115年第3季合併財務報告
+    url: https://financialfilings.com/filings/tsi-2611/interim-quarterly-report/2026/76221109/
+  tw.2611#e07:
+    locator: 附註六、18營業收入，115年1至9月運輸收入列
+    published_date: '2026-11-13'
+    publisher: 志信國際股份有限公司
+    quote_check: unreachable
+    title: 志信國際115年第3季合併財務報告
+    url: https://financialfilings.com/filings/tsi-2611/interim-quarterly-report/2026/76221109/
+  tw.2611#e08:
+    locator: 附註六、18營業收入，115年1至9月租賃收入列
+    published_date: '2026-11-13'
+    publisher: 志信國際股份有限公司
+    quote_check: unreachable
+    title: 志信國際115年第3季合併財務報告
+    url: https://financialfilings.com/filings/tsi-2611/interim-quarterly-report/2026/76221109/
+  tw.2611#e09:
+    locator: 附註六、18營業收入，115年1至9月合計列
+    published_date: '2026-11-13'
+    publisher: 志信國際股份有限公司
+    quote_check: unreachable
+    title: 志信國際115年第3季合併財務報告
+    url: https://financialfilings.com/filings/tsi-2611/interim-quarterly-report/2026/76221109/
+  tw.2611#e10:
+    locator: 苗栗竹南別墅社區
     published_date: null
     publisher: 志信國際股份有限公司
     quote_check: found
-    title: 志信國際－運輸事業部
-    url: https://www.tsgroup.com.tw/menu/21.htm
-  tw.2611#e6:
-    locator: 第37頁，附註十二、列入合併財務報告之子公司
+    title: 志信耘豊
+    url: https://www.tsgroup.com.tw/service/4
+  tw.2611#e11:
+    locator: 財務與營運績效，驅動與挑戰
+    published_date: '2026-12-14'
+    publisher: 富果直送
+    quote_check: found
+    title: 志信2026年12月14日法說會重點內容備忘錄
+    url: https://blog.fugle.tw/post/earnings-call-2611-2026-12-14
+  tw.2611#e12:
+    locator: 第14頁，附註一公司沿革
+    published_date: '2026-03-12'
+    publisher: 志信國際股份有限公司
+    quote_check: unreachable
+    title: 志信國際114年度合併財務報告
+    url: https://www.tsgroup.com.tw/upload/files/114%E5%B9%B4%E5%BA%A6%E5%BF%97%E4%BF%A1%E5%90%88%E4%BD%B5%E8%B2%A1%E5%A0%B1_Final.pdf#page=14
+  tw.2611#e13:
+    locator: 服務項目1至3
     published_date: null
     publisher: 志信國際股份有限公司
     quote_check: found
-    title: 志信國際股份有限公司及子公司民國114及113年度合併財務報告
-    url: https://www.tsgroup.com.tw/upload/files/114%E5%B9%B4%E5%BA%A6%E5%BF%97%E4%BF%A1%E5%90%88%E4%BD%B5%E8%B2%A1%E5%A0%B1_Final.pdf
-  tw.2611#e7:
-    locator: 第37頁，附註十二、列入合併財務報告之子公司
+    title: 運輸事業部
+    url: https://www.tsgroup.com.tw/service/3
+  tw.2611#e14:
+    locator: 合併綜合損益表，營收組成
+    published_date: '2026-12-14'
+    publisher: 股感法說會
+    quote_check: found
+    title: 志信2026年12月14日法人說明會簡報頁
+    url: https://finmoconf.diveinvest.net/presentation/6b1fc2d530e03f681df9c61d
+  tw.2611#e15:
+    locator: 品牌介紹
+    published_date: null
+    publisher: 美麗信花園酒店
+    quote_check: found
+    title: 關於美麗信花園酒店
+    url: https://www.miramargarden.com.tw/zh-tw/%E5%8F%B0%E5%8C%97%E7%BE%8E%E9%BA%97%E4%BF%A1/About
+  tw.2611#e16:
+    locator: 第49頁，附註二三收入，114年度餐旅收入列
+    published_date: '2026-03-12'
+    publisher: 志信國際股份有限公司
+    quote_check: unreachable
+    title: 志信國際114年度合併財務報告
+    url: https://www.tsgroup.com.tw/upload/files/114%E5%B9%B4%E5%BA%A6%E5%BF%97%E4%BF%A1%E5%90%88%E4%BD%B5%E8%B2%A1%E5%A0%B1_Final.pdf#page=49
+  tw.2611#e17:
+    locator: 第49頁，附註二三收入，114年度合計列
+    published_date: '2026-03-12'
+    publisher: 志信國際股份有限公司
+    quote_check: unreachable
+    title: 志信國際114年度合併財務報告
+    url: https://www.tsgroup.com.tw/upload/files/114%E5%B9%B4%E5%BA%A6%E5%BF%97%E4%BF%A1%E5%90%88%E4%BD%B5%E8%B2%A1%E5%A0%B1_Final.pdf#page=49
+  tw.2611#e18:
+    locator: 酒店沿革
+    published_date: null
+    publisher: 美麗信花園酒店
+    quote_check: found
+    title: 美麗信花園酒店人才招募
+    url: https://www.miramargarden.com.tw/zh-tw/%E5%8F%B0%E5%8C%97%E7%BE%8E%E9%BA%97%E4%BF%A1/About/recruit
+  tw.2611#e19:
+    locator: 第64頁，出租協議
+    published_date: '2026-03-12'
+    publisher: 志信國際股份有限公司
+    quote_check: unreachable
+    title: 志信國際114年度合併財務報告
+    url: https://www.tsgroup.com.tw/upload/files/114%E5%B9%B4%E5%BA%A6%E5%BF%97%E4%BF%A1%E5%90%88%E4%BD%B5%E8%B2%A1%E5%A0%B1_Final.pdf#page=64
+  tw.2611#e20:
+    locator: 第15頁，附註三、3，子公司註5
+    published_date: '2026-11-13'
+    publisher: 志信國際股份有限公司
+    quote_check: unreachable
+    title: 志信國際115年第3季合併財務報告
+    url: https://financialfilings.com/filings/tsi-2611/interim-quarterly-report/2026/76221109/
+  tw.2611#e21:
+    locator: 第18頁，餐旅業及產業供應鏈圖
     published_date: null
     publisher: 志信國際股份有限公司
-    quote_check: found
-    title: 志信國際股份有限公司及子公司民國114及113年度合併財務報告
-    url: https://www.tsgroup.com.tw/upload/files/114%E5%B9%B4%E5%BA%A6%E5%BF%97%E4%BF%A1%E5%90%88%E4%BD%B5%E8%B2%A1%E5%A0%B1_Final.pdf
-  tw.2611#e8:
-    locator: 第37頁，附註十二、列入合併財務報告之子公司
+    quote_check: unreachable
+    title: 2024年度永續報告書
+    url: https://en.tsgroup.com.tw/upload/files/2025_08%E7%B6%B2%E7%AB%99%E5%A2%9E%E4%BF%AE%20-%20%E9%99%84%E4%BB%B624%282024%E5%B9%B4%E5%BA%A6%E6%B0%B8%E7%BA%8C%E5%A0%B1%E5%91%8A%E6%9B%B8%29%284%29.pdf#page=19
+  tw.2611#e22:
+    locator: 第37頁，附註十二，列入合併財報之子公司持股表
+    published_date: '2026-03-12'
+    publisher: 志信國際股份有限公司
+    quote_check: unreachable
+    title: 志信國際114年度合併財務報告
+    url: https://www.tsgroup.com.tw/upload/files/114%E5%B9%B4%E5%BA%A6%E5%BF%97%E4%BF%A1%E5%90%88%E4%BD%B5%E8%B2%A1%E5%A0%B1_Final.pdf#page=37
+  tw.2611#e23:
+    locator: 第14至15頁，附註三、3，子公司持股表及註4
+    published_date: '2026-11-13'
+    publisher: 志信國際股份有限公司
+    quote_check: unreachable
+    title: 志信國際115年第3季合併財務報告
+    url: https://financialfilings.com/filings/tsi-2611/interim-quarterly-report/2026/76221109/
+  tw.2611#e24:
+    locator: 第14至15頁，附註三、3，子公司持股表及註3
+    published_date: '2026-11-13'
+    publisher: 志信國際股份有限公司
+    quote_check: unreachable
+    title: 志信國際115年第3季合併財務報告
+    url: https://financialfilings.com/filings/tsi-2611/interim-quarterly-report/2026/76221109/
+  tw.2611#e25:
+    locator: 第34頁，附註十二，子公司及持股
     published_date: null
     publisher: 志信國際股份有限公司
-    quote_check: found
-    title: 志信國際股份有限公司及子公司民國114及113年度合併財務報告
-    url: https://www.tsgroup.com.tw/upload/files/114%E5%B9%B4%E5%BA%A6%E5%BF%97%E4%BF%A1%E5%90%88%E4%BD%B5%E8%B2%A1%E5%A0%B1_Final.pdf
-  tw.2611#e9:
-    locator: 第47頁，營建業
-    published_date: '2026-04-06'
+    quote_check: unreachable
+    title: 志信國際113年度合併財務報告
+    url: https://www.tsgroup.com.tw/upload/files/113Q4%E5%90%88%E4%BD%B5%E8%B2%A1%E5%A0%B1.pdf#page=34
+  tw.2611#e26:
+    locator: 第70頁，附表四註4
+    published_date: null
     publisher: 志信國際股份有限公司
+    quote_check: unreachable
+    title: 志信國際113年度合併財務報告
+    url: https://www.tsgroup.com.tw/upload/files/113Q4%E5%90%88%E4%BD%B5%E8%B2%A1%E5%A0%B1.pdf#page=70
+  tw.2611#e27:
+    locator: 第71頁，附表二，新海運輸公司對正暉交通股份有限公司的運輸收入列，金額144,042及占比48%
+    published_date: '2026-03-12'
+    publisher: 志信國際股份有限公司
+    quote_check: unreachable
+    title: 志信國際114年度合併財務報告
+    url: https://www.tsgroup.com.tw/upload/files/114%E5%B9%B4%E5%BA%A6%E5%BF%97%E4%BF%A1%E5%90%88%E4%BD%B5%E8%B2%A1%E5%A0%B1_Final.pdf#page=71
+  tw.2611#e28:
+    locator: 第62頁，附註二九，關係人名稱
+    published_date: '2026-03-12'
+    publisher: 志信國際股份有限公司
+    quote_check: unreachable
+    title: 志信國際114年度合併財務報告
+    url: https://www.tsgroup.com.tw/upload/files/114%E5%B9%B4%E5%BA%A6%E5%BF%97%E4%BF%A1%E5%90%88%E4%BD%B5%E8%B2%A1%E5%A0%B1_Final.pdf#page=62
+  tw.2611#e29:
+    locator: 第63頁，附註二九（三）及（四），正暉運輸成本及德安資訊餐旅成本、費用
+    published_date: '2026-03-12'
+    publisher: 志信國際股份有限公司
+    quote_check: unreachable
+    title: 志信國際114年度合併財務報告
+    url: https://www.tsgroup.com.tw/upload/files/114%E5%B9%B4%E5%BA%A6%E5%BF%97%E4%BF%A1%E5%90%88%E4%BD%B5%E8%B2%A1%E5%A0%B1_Final.pdf#page=63
+  tw.2611#e30:
+    locator: 美麗信花園酒店資訊系統導入案例
+    published_date: null
+    publisher: 精品科技股份有限公司
     quote_check: found
-    title: 志信國際股份有限公司114年度年報
-    url: https://www.tsgroup.com.tw/upload/files/114%E5%B9%B4%E5%A0%B1.pdf
+    title: 美麗信酒店客戶案例
+    url: https://www.fineart-tech.com/index.php/ch/customer-reference/18-story-xf/435-miramargarden
+  tw.2611#e31:
+    locator: 第61頁，重要契約，工程合約列
+    published_date: '2025-04-22'
+    publisher: 志信國際股份有限公司
+    quote_check: unreachable
+    title: 志信國際113年度年報
+    url: https://www.tsgroup.com.tw/upload/files/%E5%BF%97%E4%BF%A1113%E5%B9%B4%E5%A0%B1%281%29.pdf#page=65
+  tw.2611#e32:
+    locator: 特色說明及建築設計
+    published_date: null
+    publisher: 591新建案
+    quote_check: found
+    title: 志信耘豊建案詳情
+    url: https://newhouse.591.com.tw/138275/detail
+  tw.2611#e33:
+    locator: 餐廳介紹
+    published_date: null
+    publisher: 美麗信花園酒店
+    quote_check: found
+    title: 青焰炭火熟成牛排
+    url: https://www.miramargarden.com.tw/public/index.php/zh-tw/%E5%8F%B0%E5%8C%97%E7%BE%8E%E9%BA%97%E4%BF%A1/Restaurant/%E9%9D%92%E7%84%B0%E7%82%AD%E7%81%AB%E7%86%9F%E6%88%90%E7%89%9B%E6%8E%92
+  tw.2611#e34:
+    locator: 正文首段
+    published_date: '2025-09-08'
+    publisher: 經濟日報
+    quote_check: unreachable
+    title: 咖啡、牛排自助餐到健身房！路易莎黃銘賢三路齊攻拚明年營收翻倍
+    url: https://money.udn.com/money/story/5612/8990899
+  tw.2611#e35:
+    locator: 第20頁，附註六、8，在建房地信託，志信耘豐列
+    published_date: '2026-11-13'
+    publisher: 志信國際股份有限公司
+    quote_check: unreachable
+    title: 志信國際115年第3季合併財務報告
+    url: https://financialfilings.com/filings/tsi-2611/interim-quarterly-report/2026/76221109/
+  tw.2611#e36:
+    locator: 第23頁，附註六、12，待出售非流動資產
+    published_date: '2026-11-13'
+    publisher: 志信國際股份有限公司
+    quote_check: unreachable
+    title: 志信國際115年第3季合併財務報告
+    url: https://financialfilings.com/filings/tsi-2611/interim-quarterly-report/2026/76221109/
+  tw.2611#e37:
+    locator: 第5項發生緣由
+    published_date: '2026-09-14'
+    publisher: 公開資訊觀測站，PChome股市轉載
+    quote_check: not_found
+    title: 志信公告出售台北市中山區辦公室後續執行情形
+    url: https://stock.pchome.com.tw/m/news/cat2/20260914/9700002611202609141.html
+  tw.2611#e38:
+    locator: 正文首段，12月14日法說會
+    published_date: '2026-12-15'
+    publisher: 好新聞，轉載張佩芬報導
+    quote_check: found
+    title: 志信明年Q2推竹南科學園區兩棟住宅大樓　售北市辦公室獲利2億
+    url: https://www.wellnewss.com/post/1087974.html
+  tw.2611#e39:
+    locator: 第20頁，附註六、8，竹南購地
+    published_date: '2026-11-13'
+    publisher: 志信國際股份有限公司
+    quote_check: unreachable
+    title: 志信國際115年第3季合併財務報告
+    url: https://financialfilings.com/filings/tsi-2611/interim-quarterly-report/2026/76221109/
+  tw.2611#e40:
+    locator: 第1頁，114年3月19日及4月29日決議
+    published_date: null
+    publisher: 志信國際股份有限公司
+    quote_check: unreachable
+    title: 志信國際114年董事會決議事項
+    url: https://www.tsgroup.com.tw/upload/files/114%E5%B9%B4%E8%91%A3%E4%BA%8B%E6%9C%83%E6%B1%BA%E8%AD%B0%E4%BA%8B%E9%A0%85%284%29.pdf#page=1
+  tw.2611#e41:
+    locator: 第36頁，存貨附註，112年12月簽約購地
+    published_date: '2026-03-12'
+    publisher: 志信國際股份有限公司
+    quote_check: unreachable
+    title: 志信國際114年度合併財務報告
+    url: https://www.tsgroup.com.tw/upload/files/114%E5%B9%B4%E5%BA%A6%E5%BF%97%E4%BF%A1%E5%90%88%E4%BD%B5%E8%B2%A1%E5%A0%B1_Final.pdf#page=36
+  tw.2611#e42:
+    locator: 第20頁，附註六、8，受贈萬里區土地
+    published_date: '2026-11-13'
+    publisher: 志信國際股份有限公司
+    quote_check: unreachable
+    title: 志信國際115年第3季合併財務報告
+    url: https://financialfilings.com/filings/tsi-2611/interim-quarterly-report/2026/76221109/
+  tw.2611#e43:
+    locator: 第1頁，113年8月13日董事會決議
+    published_date: null
+    publisher: 志信國際股份有限公司
+    quote_check: unreachable
+    title: 志信國際113年董事會決議事項
+    url: https://www.tsgroup.com.tw/upload/files/2024_12%E7%B6%B2%E7%AB%99%E5%A2%9E%E4%BF%AE%20-%20%E9%99%84%E4%BB%B63%28113%E5%B9%B4%E8%91%A3%E4%BA%8B%E6%9C%83%E6%B1%BA%E8%AD%B0%E4%BA%8B%E9%A0%85%29.pdf#page=1
+  tw.2611#e44:
+    locator: 第61頁，重要契約，文山區合建及竹南購地列
+    published_date: '2025-04-22'
+    publisher: 志信國際股份有限公司
+    quote_check: unreachable
+    title: 志信國際113年度年報
+    url: https://www.tsgroup.com.tw/upload/files/%E5%BF%97%E4%BF%A1113%E5%B9%B4%E5%A0%B1%281%29.pdf#page=65
+  tw.2611#e45:
+    locator: 正文首段
+    published_date: '2024-10-07'
+    publisher: 自由財經
+    quote_check: found
+    title: 志信斥資28.7億元 開發三重土地案
+    url: https://ec.ltn.com.tw/article/breakingnews/4823149
+  tw.2611#e46:
+    locator: 第2至3項，原計畫及終止原因
+    published_date: '2025-08-13'
+    publisher: 公開資訊觀測站，MoneyDJ轉載
+    quote_check: found
+    title: 志信終止開發新北市三重區興華段土地
+    url: https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=1ac184f6-df05-4381-a27e-c847e591171c
+  tw.2611#e47:
+    locator: 第37頁，附註十二註1，113及114年度美麗信酒店股權取得
+    published_date: '2026-03-12'
+    publisher: 志信國際股份有限公司
+    quote_check: unreachable
+    title: 志信國際114年度合併財務報告
+    url: https://www.tsgroup.com.tw/upload/files/114%E5%B9%B4%E5%BA%A6%E5%BF%97%E4%BF%A1%E5%90%88%E4%BD%B5%E8%B2%A1%E5%A0%B1_Final.pdf#page=37
+  tw.2611#e48:
+    locator: 第65頁，附註二九（十一），股權交易
+    published_date: '2026-03-12'
+    publisher: 志信國際股份有限公司
+    quote_check: unreachable
+    title: 志信國際114年度合併財務報告
+    url: https://www.tsgroup.com.tw/upload/files/114%E5%B9%B4%E5%BA%A6%E5%BF%97%E4%BF%A1%E5%90%88%E4%BD%B5%E8%B2%A1%E5%A0%B1_Final.pdf#page=65
+  tw.2611#e49:
+    locator: 第15頁，附註三、3，子公司註1
+    published_date: '2026-11-13'
+    publisher: 志信國際股份有限公司
+    quote_check: unreachable
+    title: 志信國際115年第3季合併財務報告
+    url: https://financialfilings.com/filings/tsi-2611/interim-quarterly-report/2026/76221109/
+  tw.2611#e50:
+    locator: 主旨
+    published_date: null
+    publisher: 證券櫃檯買賣中心
+    quote_check: found
+    title: 美麗信酒店終止興櫃股票櫃檯買賣公告
+    url: https://www.tpex.org.tw/storage/eb_data/11303/11300011301.html
+  tw.2611#e51:
+    locator: 第67頁，其他事項
+    published_date: '2026-03-12'
+    publisher: 志信國際股份有限公司
+    quote_check: unreachable
+    title: 志信國際114年度合併財務報告
+    url: https://www.tsgroup.com.tw/upload/files/114%E5%B9%B4%E5%BA%A6%E5%BF%97%E4%BF%A1%E5%90%88%E4%BD%B5%E8%B2%A1%E5%A0%B1_Final.pdf#page=67
+  tw.2611#e52:
+    locator: 公告第1至6項
+    published_date: '2025-03-10'
+    publisher: 公開資訊觀測站，第一銀行轉載
+    quote_check: found
+    title: 志信：新海運輸倉儲董事會決議現金減資41.9325%
+    url: https://wealth.firstbank.com.tw/investment-tips/trend-insight/news/news-detail?id=%7BCEC183A5-EBD2-4F66-9CB4-0D8FB5AE4C69%7D
+  tw.2611#e53:
+    locator: 第38頁，處分金融資產表，美麗華大飯店、源泉鋼鐵普通股列
+    published_date: null
+    publisher: 志信國際股份有限公司
+    quote_check: unreachable
+    title: 志信國際114年第3季合併財務報告
+    url: https://www.tsgroup.com.tw/upload/files/114Q3%E8%B2%A1%E5%8B%99%E5%A0%B1%E8%A1%A8.pdf#page=38
+  tw.2611#e54:
+    locator: 第65頁，附註二九（十二），美麗華大飯店處分金融資產列
+    published_date: '2026-03-12'
+    publisher: 志信國際股份有限公司
+    quote_check: unreachable
+    title: 志信國際114年度合併財務報告
+    url: https://www.tsgroup.com.tw/upload/files/114%E5%B9%B4%E5%BA%A6%E5%BF%97%E4%BF%A1%E5%90%88%E4%BD%B5%E8%B2%A1%E5%A0%B1_Final.pdf#page=65
+  tw.2611#e55:
+    locator: 第42頁，附註七、14，取得金融資產列，美亞鋼管及價款5,457仟元
+    published_date: '2026-11-13'
+    publisher: 志信國際股份有限公司
+    quote_check: unreachable
+    title: 志信國際115年第3季合併財務報告
+    url: https://financialfilings.com/filings/tsi-2611/interim-quarterly-report/2026/76221109/
+  tw.2611#e56:
+    locator: 合併現金流量表，115年1至9月，B02800處分不動產、廠房及設備
+    published_date: '2026-11-13'
+    publisher: 志信國際股份有限公司
+    quote_check: unreachable
+    title: 志信國際115年第3季合併財務報告
+    url: https://financialfilings.com/filings/tsi-2611/interim-quarterly-report/2026/76221109/
+  tw.2611#e57:
+    locator: 附註六、9，自用不動產、廠房及設備，115年土地成本處分列
+    published_date: '2026-11-13'
+    publisher: 志信國際股份有限公司
+    quote_check: unreachable
+    title: 志信國際115年第3季合併財務報告
+    url: https://financialfilings.com/filings/tsi-2611/interim-quarterly-report/2026/76221109/
+  tw.2611#e60:
+    locator: 廣達電腦股票，第3項交易數量及總金額
+    published_date: '2024-07-15'
+    publisher: 公開資訊觀測站，鉅亨網轉載
+    quote_check: found
+    title: 志信一年內累積取得同一有價證券金額公告
+    url: https://news.cnyes.com/news/id/5639172
+  tw.2611#e62:
+    locator: 台灣積體電路製造股票，第5項交易數量及總金額
+    published_date: '2025-09-16'
+    publisher: 公開資訊觀測站，鉅亨網轉載
+    quote_check: found
+    title: 志信一年內累積處分同一有價證券金額公告
+    url: https://news.cnyes.com/news/id/6156658
+  tw.2611#e63:
+    locator: 第5項交易數量及總金額
+    published_date: '2026-03-30'
+    publisher: 公開資訊觀測站，MoneyDJ轉載
+    quote_check: found
+    title: 志信一年內累積取得台積電股票公告
+    url: https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=6cc569ec-a41a-4c8c-899e-4f10abe77844
+  tw.2611#e64:
+    locator: 第5項交易數量及總金額
+    published_date: '2026-05-13'
+    publisher: 公開資訊觀測站，財訊快報轉載
+    quote_check: found
+    title: 志信一年內累積處分廣達電腦股票公告
+    url: https://www.moneylink.com.tw/RealtimeNews/NewsContent.aspx?pu=News_0046&sn=2365793002
+  tw.2611#e65:
+    locator: 台灣積體電路製造股票，第5項交易數量及總金額
+    published_date: '2026-06-12'
+    publisher: 公開資訊觀測站，MoneyDJ轉載
+    quote_check: found
+    title: 志信一年內累積處分同一有價證券金額公告
+    url: https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=5420f5de-dc6d-4e8b-9d39-3089aee4a907&c=MB00
+  tw.2611#e66:
+    locator: 國巨股票，第5項交易數量及總金額
+    published_date: '2026-07-20'
+    publisher: 公開資訊觀測站，PChome股市轉載
+    quote_check: not_found
+    title: 志信一年內累積取得同一有價證券金額公告
+    url: https://pchome.megatime.com.tw/news/cat1/20260720/9700002611202607201.html

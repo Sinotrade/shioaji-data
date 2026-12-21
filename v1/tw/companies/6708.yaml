@@ -26,22 +26,135 @@ chain_stage:
   stage_name: IP 與 IC 設計
   tier: upstream
 primary_chain_position: upstream
-summary_short: 設計無線影音晶片，並提供雲端整合、MES訂閱與數位光明燈服務。
-summary_long: 天擎從事長距離、高頻寬無線影音晶片設計，晶片結合數位無線與私有WiFi協議，整合MJPEG、MPEG4及H.264影像壓縮與解壓縮技術，應用於監控、車載及嬰兒監視器。公司也提供雲端系統整合與客製化服務，搭配自行開發晶片的設備，應用涵蓋工業物聯網、交通、農業及水利。雲端產品包含針對中小企業、採訂閱制的MES智慧製造系統，以及提供點燈、尋燈與祈禱文上傳功能的宮廟數位光明燈平台。
+summary_short: 設計並銷售無線監控晶片，以車用監控為最大收入來源，另提供雲端訂閱服務。
+summary_long: 天擎設計並銷售無線影音系統單晶片，整合自研的 pWiFi 私有無線通訊協定，並將晶圓製造、封裝及測試委外。2025 年無線車用監控晶片占營收 64.49%，無線網路安防監控錄影晶片占 22.83%，其餘來自無線嬰兒監視器晶片、工控晶片、雲端應用服務及其他收入。雲端服務包括中小企業工廠的製造執行系統與宮廟互動式光明燈平台，技航科技已導入其製造執行系統。天擎另與金麗科技合作開發工業電腦用 x86 周邊 I/O 晶片，並以工程樣品推動邊緣管理晶片 eBMC 的客戶設計導入。
+segments:
+- evidence_ids:
+  - e01
+  id: automotive_soc
+  name: 無線車用監控SoC
+  period: '2025'
+  revenue_share_pct: 64.49
+- evidence_ids:
+  - e01
+  id: security_soc
+  name: 無線網路安防監控錄影SoC
+  period: '2025'
+  revenue_share_pct: 22.83
+- evidence_ids:
+  - e01
+  id: baby_monitor_soc
+  name: 無線嬰兒監視器SoC
+  period: '2025'
+  revenue_share_pct: 6.21
+- evidence_ids:
+  - e01
+  id: industrial_soc
+  name: 工控SoC
+  period: '2025'
+  revenue_share_pct: 0.8
+- evidence_ids:
+  - e01
+  id: cloud_and_other
+  name: SaaS／PaaS雲端應用服務及其他
+  period: '2025'
+  revenue_share_pct: 5.67
+main_theme: theme.ai_server
+themes:
+- also: []
+  stage: chips
+  theme: theme.ai_server
+  tier: upstream
 relations:
+  customers:
+  - as_of: '2024-09-13'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 製造執行系統導入
+    details:
+    - 製造執行系統導入
+    edge: eaa1e7cc85aaf
+    evidence_level: primary
+    id: org.ami-industries-tw
+    name: 技航科技股份有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2024-05-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 互動式光明燈系統
+    details:
+    - 互動式光明燈系統
+    edge: ef52f0a85af50
+    evidence_level: primary
+    id: org.songshan-fengtian-temple
+    name: 松山奉天宮
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2019-06
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 訪客預約、智慧門禁與機房管理系統
+    details:
+    - 訪客預約、智慧門禁與機房管理系統
+    edge: e7bb1b23322a2
+    evidence_level: primary
+    id: tw.6561
+    name: 是方
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  partners:
+  - as_of: 2022-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 車載應用合作
+    details:
+    - 車載應用合作
+    edge: e6458ca2d9445
+    evidence_level: primary
+    id: org.clarion
+    name: Clarion
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-11-11'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 工業電腦x86周邊I/O晶片開發合作
+    details:
+    - 工業電腦x86周邊I/O晶片開發合作
+    edge: e6985be926bde
+    evidence_level: primary
+    id: tw.3228
+    name: 金麗科
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
   transactions:
   - amount: 新臺幣15,006,944元
-    as_of: '2024-10-30'
+    as_of: '2024-12-16'
     confidence: ai_cross_checked
     counterparty_shares: []
     detail: 天擎認購金麗科私募普通股
     details:
     - 天擎認購金麗科私募普通股
+    - 認購私募普通股
     edge: edbfacdd4b095
     event_date: '2024-10-30'
     events:
     - amount: 新臺幣15,006,944元
       detail: 天擎認購金麗科私募普通股
+      event_date: '2024-10-30'
+    - amount: 新台幣15,006,944元
+      detail: 認購私募普通股
       event_date: '2024-10-30'
     evidence_level: primary
     id: tw.3228
@@ -50,54 +163,144 @@ relations:
     role: buyer
     share_basis: null
     share_pct: null
-    weight: 1
+    weight: 2
+unresolved_mentions:
+- 年報以代號列示的主要客戶A、B、C、D
+- 年報以代號列示的主要供應商甲、乙、丙、丁、戊
+- 承接晶片實體佈局及委外投片、封測的設計服務公司
+- 提供晶圓製造的國際晶圓代工廠及執行封裝測試的廠商
+- 北美及歐洲車用後裝市場的品牌通路業者
 website: www.mars-semi.com.tw
 tax_id: '12748729'
 incorporated: '2001-02-15'
 listed: '2022-12-29'
-as_of: '2026-10-23'
+as_of: '2026-12-20'
 confidence: ai_cross_checked
 has_research: true
 evidence:
-  tw.6708#e1:
-    locator: 公司介紹，第1段
+  tw.6708#e01:
+    locator: 第69頁，主要產品之營業比重，113及114年度欄
+    published_date: '2026-06-11'
+    publisher: 天擎積體電路股份有限公司
+    quote_check: not_found
+    title: 天擎積體電路股份有限公司一一四年度年報
+    url: https://doc.twse.com.tw/server-java/t57sb01?step=9&kind=F&co_id=6708&filename=2025_6708_20260626F04.pdf
+  tw.6708#e02:
+    locator: 第84頁，主要產品之產製過程
+    published_date: '2026-06-11'
+    publisher: 天擎積體電路股份有限公司
+    quote_check: not_found
+    title: 天擎積體電路股份有限公司一一四年度年報
+    url: https://doc.twse.com.tw/server-java/t57sb01?step=9&kind=F&co_id=6708&filename=2025_6708_20260626F04.pdf
+  tw.6708#e03:
+    locator: 天擎積體電路股份有限公司介紹
+    published_date: null
+    publisher: 證券櫃檯買賣中心
+    quote_check: found
+    title: 櫃買中心電子報210
+    url: https://www.tpex.org.tw/epaper/monthly/nweb/tpex210/newstar_1.html
+  tw.6708#e05:
+    locator: 簡報第2頁，eBMC工程樣品推廣
+    published_date: '2026-11-11'
+    publisher: 天擎積體電路股份有限公司
+    quote_check: found
+    title: 天擎2026線上法說簡報
+    url: https://mopsov.twse.com.tw/nas/STR/670820261111M001.pdf
+  tw.6708#e06:
+    locator: 簡報第2頁，eBMC 2.0
+    published_date: '2026-11-11'
+    publisher: 天擎積體電路股份有限公司
+    quote_check: found
+    title: 天擎2026線上法說簡報
+    url: https://mopsov.twse.com.tw/nas/STR/670820261111M001.pdf
+  tw.6708#e07:
+    locator: 簡報第2頁，x86 CPU peripheral I/O chipset
+    published_date: '2026-11-11'
+    publisher: 天擎積體電路股份有限公司
+    quote_check: found
+    title: 天擎2026線上法說簡報
+    url: https://mopsov.twse.com.tw/nas/STR/670820261111M001.pdf
+  tw.6708#e08:
+    locator: 簡報第2頁，x86 CPU peripheral I/O chipset驗證進度
+    published_date: '2026-11-11'
+    publisher: 天擎積體電路股份有限公司
+    quote_check: found
+    title: 天擎2026線上法說簡報
+    url: https://mopsov.twse.com.tw/nas/STR/670820261111M001.pdf
+  tw.6708#e09:
+    locator: PDF第7頁，公司沿革，民國102年
+    published_date: null
+    publisher: 天擎積體電路股份有限公司
+    quote_check: unreachable
+    title: 天擎積體電路股份有限公司一一二年度年報
+    url: https://www.mars-semi.com.tw/wp-content/uploads/2024/07/%E8%82%A1%E6%9D%B1%E6%9C%83%E5%B9%B4%E5%A0%B1.pdf#page=7
+  tw.6708#e10:
+    locator: 正文終端品牌段落
+    published_date: '2022-12-08'
+    publisher: 自由時報
+    quote_check: found
+    title: IC設計天擎明開始競拍 12月29日掛牌上櫃
+    url: https://ec.ltn.com.tw/amp/article/breakingnews/4148385
+  tw.6708#e12:
+    locator: 案例正文首段
+    published_date: '2024-09-13'
+    publisher: 天擎積體電路股份有限公司
+    quote_check: not_found
+    title: 天擎MES引領技航科技迎向智慧製造新紀元
+    url: https://www.mars-cloud.com/scripts/project/seminar-20240903.html
+  tw.6708#e13:
+    locator: PDF第16頁，公司沿革，民國108年6月
     published_date: null
     publisher: 天擎積體電路股份有限公司
     quote_check: found
-    title: 關於天擎｜天擎積體電路股份有限公司
-    url: https://www.mars-semi.com.tw/main/about/
-  tw.6708#e2:
-    locator: 公司介紹，第2段
-    published_date: null
+    title: 天擎積體電路股份有限公司2025永續報告書
+    url: https://www.mars-semi.com.tw/main/assets/uploads/2026/08/ESG%E5%A0%B1%E5%91%8A%E6%9B%B82025%28%E5%85%AC%E5%91%8A%E7%89%88%29.pdf#page=16
+  tw.6708#e14:
+    locator: 案例正文第二段
+    published_date: '2024-05-30'
     publisher: 天擎積體電路股份有限公司
     quote_check: found
-    title: 關於天擎｜天擎積體電路股份有限公司
-    url: https://www.mars-semi.com.tw/main/about/
-  tw.6708#e3:
-    locator: 公司介紹，第3段
+    title: 松山奉天宮導入14萬盞互動式光明燈，點燈數成長率高達50%
+    url: https://www.mars-cloud.com/scripts/project/taipei-temple-ftg.html
+  tw.6708#e16:
+    locator: 重大訊息第1至3項
+    published_date: '2024-10-30'
+    publisher: 天擎積體電路股份有限公司，MoneyDJ轉載重大訊息
+    quote_check: found
+    title: 天擎董事會決議參與認購金麗科私募股8萬股，計約1501萬元
+    url: https://www.moneydj.com/KMDJ/news/newsviewer.aspx?a=195aeb1e-a8f3-4ec3-81dd-e310dc0f6a0e
+  tw.6708#e17:
+    locator: 第12頁，附件三，第一次私募交付日期與應募人資料
     published_date: null
+    publisher: 金麗科技股份有限公司
+    quote_check: not_found
+    title: 金麗科技114年股東常會議事錄
+    url: https://www.rdc.com.tw/resource/files/ir/issue/114%E5%B9%B4%E8%82%A1%E6%9D%B1%E6%9C%83%E8%AD%B0%E4%BA%8B%E9%8C%84%28%E7%94%A8%E5%8D%B0%E5%90%AB%E9%99%84%E4%BB%B6%29.pdf#page=12
+  tw.6708#e24:
+    locator: 簡報第1頁，營收及營運重點
+    published_date: '2026-11-11'
     publisher: 天擎積體電路股份有限公司
     quote_check: found
-    title: 關於天擎｜天擎積體電路股份有限公司
-    url: https://www.mars-semi.com.tw/main/about/
-  tw.6708#e4:
-    locator: 貼近您的需求
-    published_date: null
+    title: 天擎2026線上法說簡報
+    url: https://mopsov.twse.com.tw/nas/STR/670820261111M001.pdf
+  tw.6708#e26:
+    locator: 簡報第1頁，營運重點第4點
+    published_date: '2026-11-11'
     publisher: 天擎積體電路股份有限公司
     quote_check: found
-    title: 天擎整合式雲端服務平台｜MES智慧製造系統
-    url: https://factory.mars-cloud.com/mes/
-  tw.6708#e5:
-    locator: MES導入流程／訂閱與持續服務
+    title: 天擎2026線上法說簡報
+    url: https://mopsov.twse.com.tw/nas/STR/670820261111M001.pdf
+  tw.6708#e27:
+    locator: 公司基本資料，公司名稱及出進口廠商英文名稱
     published_date: null
-    publisher: 天擎積體電路股份有限公司
+    publisher: 經濟部
     quote_check: found
-    title: 天擎整合式雲端服務平台｜MES智慧製造系統
-    url: https://factory.mars-cloud.com/mes/
-  tw.6708#e6:
-    locator: 產品介紹，第1段
-    published_date: null
+    title: 技航科技股份有限公司商工登記
+    url: https://findbiz.nat.gov.tw/fts/company/28854746
+  tw.6708#e28:
+    locator: 第76頁，SaaS/PaaS雲端應用服務案例
+    published_date: '2026-06-11'
     publisher: 天擎積體電路股份有限公司
-    quote_check: found
-    title: 宮廟雲端影音互動管理平台｜天擎積體電路股份有限公司
-    url: https://www.mars-semi.com.tw/main/temple-cloud/
+    quote_check: not_found
+    title: 天擎積體電路股份有限公司一一四年度年報
+    url: https://doc.twse.com.tw/server-java/t57sb01?step=9&kind=F&co_id=6708&filename=2025_6708_20260626F04.pdf

@@ -28,25 +28,25 @@ chain_stage:
   stage: wafer_materials
   stage_name: 矽晶圓與材料
   tier: upstream
-primary_chain_position: upstream
-summary_short: 以半導體與光電材料、零件代理銷售為主，兼營銀膠與散熱材料。
-summary_long: 利機主要從事半導體與光電材料、零件的代理銷售，並自行研發製造銀膠。2025年營收組成為半導體產品67%、光電產品31%、其他產品2%。產品包括記憶體封裝載板、均熱片、低溫純銀燒結銀膠、自動控壓蝶閥及顯示器驅動IC晶片承載盤，其中均熱片應用於AI伺服器散熱。集團透過Advanced Corporation持有利機貿易（蘇州），並於2026年7月將明鈞源納入合併報表，使散熱業務延伸至製造端。
+primary_chain_position: downstream
+summary_short: 代理半導體與光電材料、零組件及設備，自製銀漿並透過子公司生產均熱片與固態硬碟外殼。
+summary_long: 利機以代理半導體與光電材料、零組件及設備為主，並自行研發製造銀漿。2025年半導體產品約占合併營收67%，光電產品約占31%。半導體產品包括導線架、銲針、均熱片，以及記憶體與邏輯IC封裝載板。光電產品涵蓋驅動IC用晶片承載盤、間隔帶與捲盤，自製銀膠則用於晶粒黏著與封裝散熱。2026年7月取得明鈞源控制權後，集團把均熱片業務由代理延伸至製造，並納入明鈞源供應鎧俠的伺服器用固態硬碟金屬外殼業務。2026年前11個月，均熱片占整體營收37%。
 segments:
 - evidence_ids:
-  - e2
-  id: seg_semiconductor
+  - e01
+  id: semiconductor
   name: 半導體產品
   period: '2025'
   revenue_share_pct: 67
 - evidence_ids:
-  - e2
-  id: seg_optoelectronics
+  - e01
+  id: optoelectronics
   name: 光電產品
   period: '2025'
   revenue_share_pct: 31
 - evidence_ids:
-  - e2
-  id: seg_other
+  - e01
+  id: other
   name: 其他產品
   period: '2025'
   revenue_share_pct: 2
@@ -57,12 +57,43 @@ themes:
   theme: theme.ai_server
   tier: midstream
 relations:
+  competitors:
+  - as_of: 2026-09
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: IC封裝材料通路
+    details:
+    - IC封裝材料通路
+    edge: e8fd89f34bbee
+    evidence_level: media
+    id: tw.8070
+    name: 長華*
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  customers:
+  - as_of: 2024-09
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 車用二極體封裝高導熱銀膠
+    details:
+    - 車用二極體封裝高導熱銀膠
+    edge: e5cd8ebe27ad6
+    evidence_level: primary
+    id: tw.3675
+    name: 德微
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
   partners:
   - as_of: 2025-09
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: RFID製程用導電膠共同研發
+    detail: 共同開發RFID應用導電膠
     details:
+    - 共同開發RFID應用導電膠
     - RFID製程用導電膠共同研發
     edge: e6bb8e7db80e3
     evidence_level: media
@@ -71,132 +102,458 @@ relations:
     ranking_basis: unranked
     share_basis: null
     share_pct: null
-    weight: 1
+    weight: 2
   subsidiaries:
-  - as_of: '2026-06-30'
+  - as_of: 2026-09
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 直接持有100%的控股子公司
+    detail: 全資控股子公司
     details:
-    - 直接持有100%的控股子公司
-    edge: ec0da6881cefa
+    - 全資控股子公司
+    edge: efe47a32f70fb
     evidence_level: primary
-    id: org.advanced-corporation
+    id: org.advanced-corporation-niching
     name: Advanced Corporation
     ranking_basis: unranked
     share_basis: null
     share_pct: null
     weight: 1
-  - as_of: '2026-06-30'
+  - as_of: 2026-09
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 透過Advanced Corporation持有100%的買賣業子公司
+    detail: 均熱片與SSD外殼製造子公司
     details:
-    - 透過Advanced Corporation持有100%的買賣業子公司
-    edge: e9e1e2480b747
+    - 均熱片與SSD外殼製造子公司
+    edge: e8e7142c22221
     evidence_level: primary
-    id: org.利機貿易-蘇州-有限公司
-    name: 利機貿易（蘇州）有限公司
-    ranking_basis: unranked
-    share_basis: null
-    share_pct: null
-    weight: 1
-  - as_of: '2026-10-08'
-    confidence: ai_cross_checked
-    counterparty_shares: []
-    detail: 散熱製造子公司，2026年7月起納入合併報表
-    details:
-    - 散熱製造子公司，2026年7月起納入合併報表
-    edge: e287cf38d167b
-    evidence_level: primary
-    id: org.明鈞源精微科技股份有限公司
+    id: org.ming-chun-yuan-micro-precise-technology
     name: 明鈞源精微科技股份有限公司
     ranking_basis: unranked
     share_basis: null
     share_pct: null
     weight: 1
+  - as_of: 2026-09
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 蘇州貿易子公司
+    details:
+    - 蘇州貿易子公司
+    edge: ef9445a04a3f2
+    evidence_level: primary
+    id: org.niching-trading-suzhou
+    name: 利機貿易（蘇州）有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  suppliers:
+  - as_of: 2025-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 均熱片委外製造
+    details:
+    - 均熱片委外製造
+    edge: e235e7af5f0db
+    evidence_level: primary
+    id: org.ming-chun-yuan-micro-precise-technology
+    name: 明鈞源精微科技股份有限公司
+    ranking_basis: disclosed
+    share_basis: purchases
+    share_pct: 25
+    weight: 1
+  - as_of: 2026-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: QFN導線架代理
+    details:
+    - QFN導線架代理
+    edge: e9f772c588bd9
+    evidence_level: primary
+    id: jp.7912
+    name: DNP
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2026-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 記憶體及邏輯IC載板代理
+    details:
+    - 記憶體及邏輯IC載板代理
+    edge: e9df492207f0e
+    evidence_level: primary
+    id: kr.222800
+    name: SIMMTECH Co., Ltd.
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2026-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 封裝用銲針及精密零組件代理
+    details:
+    - 封裝用銲針及精密零組件代理
+    edge: e0ff5c28a5c20
+    evidence_level: primary
+    id: org.small-precision-tools
+    name: SMALL PRECISION TOOLS
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  transactions:
+  - amount: 新台幣159,780仟元
+    as_of: '2025-04-01'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 出售利騰國際科技股權
+    details:
+    - 出售利騰國際科技股權
+    edge: ea1ee75d658e2
+    event_date: '2024-12-26'
+    events:
+    - amount: 新台幣159,780仟元
+      detail: 出售利騰國際科技股權
+      event_date: '2024-12-26'
+    evidence_level: primary
+    id: jp.6961
+    name: Enplas Corporation
+    ranking_basis: unranked
+    role: seller
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: 新台幣371,580,000元
+    as_of: '2024-03-07'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 購置台中企業營運總部
+    details:
+    - 購置台中企業營運總部
+    edge: ed279745588bf
+    event_date: '2024-03-07'
+    events:
+    - amount: 新台幣371,580,000元
+      detail: 購置台中企業營運總部
+      event_date: '2024-03-07'
+    evidence_level: primary
+    id: org.lian-ju-construction
+    name: 聯聚建設股份有限公司
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: 新台幣10,605仟元
+    as_of: '2026-07-01'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 首次策略入股明鈞源
+    details:
+    - 首次策略入股明鈞源
+    - 加碼取得明鈞源控制權
+    edge: edeea38e82b6b
+    event_date: '2026-05-28'
+    events:
+    - amount: 新台幣507,928仟元
+      detail: 加碼取得明鈞源控制權
+      event_date: '2026-05-28'
+    - amount: 新台幣10,605仟元
+      detail: 首次策略入股明鈞源
+      event_date: null
+    evidence_level: primary
+    id: org.ming-chun-yuan-micro-precise-technology
+    name: 明鈞源精微科技股份有限公司
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: 新台幣35,575仟元
+    as_of: '2024-03-29'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 增持STNC Hong Kong Holdings Limited股權
+    details:
+    - 增持STNC Hong Kong Holdings Limited股權
+    edge: e0aa520748e74
+    event_date: null
+    events:
+    - amount: 新台幣35,575仟元
+      detail: 增持STNC Hong Kong Holdings Limited股權
+      event_date: null
+    evidence_level: primary
+    id: org.simmtech-international
+    name: Simmtech International Pte., Ltd.
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: null
+    as_of: 2025-09
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 以精材實業股份換取勤輝科技股份
+    details:
+    - 以精材實業股份換取勤輝科技股份
+    edge: e04a3d6d2c571
+    event_date: null
+    events:
+    - amount: null
+      detail: 以精材實業股份換取勤輝科技股份
+      event_date: null
+    evidence_level: primary
+    id: org.unitech-technology-yeh
+    name: 勤輝科技股份有限公司
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+unresolved_mentions:
+- 2025年年報以A客戶、B客戶代稱的主要銷貨對象
+- 高導熱銀漿已導入量產的未具名台灣功率元件廠
+- 通過客製化銀漿驗證的未具名美系電子大廠
+- 通過低溫燒結銀膠認證的兩家未具名LED封裝廠
 website: www.niching.com.tw
 tax_id: '84355650'
 incorporated: '1993-05-07'
 listed: '2008-09-26'
-as_of: '2026-10-23'
+as_of: '2026-12-20'
 confidence: ai_cross_checked
 has_research: true
 evidence:
-  tw.3444#e1:
-    locator: 公司簡介／營業項目
+  tw.3444#e01:
+    locator: 第30頁，營業收入依產業類別區分，單位仟元
     published_date: null
     publisher: 利機企業股份有限公司
     quote_check: found
-    title: 公司簡介－利機企業股份有限公司
+    title: 利機企業2025年永續報告書
+    url: https://www.niching.com.tw/download/154/#page=32
+  tw.3444#e02:
+    locator: 營業項目
+    published_date: null
+    publisher: 利機企業股份有限公司
+    quote_check: found
+    title: 公司簡介
     url: https://www.niching.com.tw/about/info__1/
-  tw.3444#e10:
-    locator: 第二段
+  tw.3444#e03:
+    locator: 第30頁，主要商品之應用領域圖
+    published_date: null
+    publisher: 利機企業股份有限公司
+    quote_check: not_found
+    title: 利機企業2025年永續報告書
+    url: https://www.niching.com.tw/download/154/#page=32
+  tw.3444#e04:
+    locator: 產品資訊
+    published_date: null
+    publisher: 利機企業股份有限公司
+    quote_check: found
+    title: 高精密度QFN導線架
+    url: https://www.niching.com.tw/products-detail/lead_frame_info/
+  tw.3444#e05:
+    locator: 產品特色
+    published_date: null
+    publisher: 利機企業股份有限公司
+    quote_check: found
+    title: 銲針
+    url: https://www.niching.com.tw/products-detail/Capillary_info/
+  tw.3444#e06:
+    locator: 產品資訊
+    published_date: null
+    publisher: 利機企業股份有限公司
+    quote_check: found
+    title: 邏輯IC載板
+    url: https://www.niching.com.tw/products-detail/Logic_IC/
+  tw.3444#e07:
+    locator: IC散熱方案介紹
+    published_date: null
+    publisher: 利機企業股份有限公司
+    quote_check: found
+    title: IC散熱方案
+    url: https://www.niching.com.tw/solutions/IC_Heat_dissipation/
+  tw.3444#e08:
+    locator: 內文第二段
     published_date: '2026-05-29'
     publisher: 利機企業股份有限公司
     quote_check: found
     title: 利機企業與明鈞源股權投資案簽約儀式順利完成
     url: https://www.niching.com.tw/news-detail/MCY_1/
+  tw.3444#e09:
+    locator: 內文末段
+    published_date: '2026-11-05'
+    publisher: 利機企業股份有限公司
+    quote_check: found
+    title: 利機Q3營業淨利年增369%、毛利率躍至28%
+    url: https://www.niching.com.tw/news-detail/203/
+  tw.3444#e10:
+    locator: 公開導言
+    published_date: '2026-12-18'
+    publisher: DIGITIMES
+    quote_check: found
+    title: 利機均熱片比重達37%成主力　布局SSD下一波新成長
+    url: https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?CnlId=1&id=0000778541_RE54T7GB5S8POF0DIX3IY
   tw.3444#e11:
-    locator: 散熱相關產品段落
-    published_date: '2026-10-08'
+    locator: 明鈞源股權交易與既有業務
+    published_date: '2026-07-09'
     publisher: 利機企業股份有限公司
     quote_check: found
-    title: 利機9月營收1.3億元 年增26% Q3營收3.98億元 創近14年單季新高、季增18%
-    url: https://www.niching.com.tw/news-detail/199/
-  tw.3444#e2:
-    locator: 印刷頁54，肆、營運概況／一、業務內容／營業比重
-    published_date: '2026-04-30'
-    publisher: 利機企業股份有限公司
+    title: 利機6月營收1.18億元 創近14年次高
+    url: https://www.niching.com.tw/news-detail/193/
+  tw.3444#e12:
+    locator: 總經理說明產品線
+    published_date: '2024-09-10'
+    publisher: 鉅亨網
     quote_check: found
-    title: 利機企業股份有限公司一一四年度年報
-    url: https://www.niching.com.tw/download/151/
-  tw.3444#e3:
-    locator: 記憶體載板／產品名稱
-    published_date: null
-    publisher: 利機企業股份有限公司
-    quote_check: found
-    title: 記憶體載板－利機企業股份有限公司
-    url: https://www.niching.com.tw/products-detail/Memory_IC/
-  tw.3444#e4:
-    locator: 均熱片／產品應用說明
-    published_date: null
-    publisher: 利機企業股份有限公司
-    quote_check: found
-    title: 均熱片－利機企業股份有限公司
-    url: https://www.niching.com.tw/products-detail/Heat_Sink_info/
-  tw.3444#e5:
-    locator: 低溫純銀燒結銀膠／產品編號及產品特色
-    published_date: null
-    publisher: 利機企業股份有限公司
-    quote_check: found
-    title: 低溫純銀燒結銀膠－利機企業股份有限公司
-    url: https://www.niching.com.tw/products-detail/AG_DN_1213/
-  tw.3444#e6:
-    locator: 蝴蝶閥／產品說明
-    published_date: null
-    publisher: 利機企業股份有限公司
-    quote_check: found
-    title: 蝴蝶閥－利機企業股份有限公司
-    url: https://www.niching.com.tw/products-detail/butterfly_valve/
-  tw.3444#e7:
-    locator: 晶片承載盤／產品說明
-    published_date: null
-    publisher: 利機企業股份有限公司
-    quote_check: found
-    title: 晶片承載盤－利機企業股份有限公司
-    url: https://www.niching.com.tw/products-detail/Chip_Tray_info/
-  tw.3444#e8:
-    locator: 產品結構與散熱相關產品段落
+    title: 利機均熱片切入AI伺服器 Q4登全年最高峰 今年營收戰新高
+    url: https://news.cnyes.com/news/id/5713396
+  tw.3444#e13:
+    locator: 散熱產品營運說明
     published_date: '2026-03-12'
     publisher: 利機企業股份有限公司
     quote_check: found
     title: 利機114年EPS 2.15元 擬配息1.8元
     url: https://www.niching.com.tw/news-detail/179/
-  tw.3444#e9:
-    locator: 印刷頁19，附註十、子公司；持股比例欄依序為115年6月30日、114年12月31日及114年6月30日
+  tw.3444#e14:
+    locator: 利機執行長受訪與導電膠共同開發段
+    published_date: '2025-09-18'
+    publisher: 財訊雙週刊，民視新聞網刊載
+    quote_check: found
+    title: 易主重生的隱形冠軍　吸引日本電裝、陶氏化學合作 韋僑深耕RFID變身AI的眼耳
+    url: https://www.ftvnews.com.tw/news/detail/2025918W0516
+  tw.3444#e15:
+    locator: 自製銀漿認證與應用段
+    published_date: '2024-03-27'
+    publisher: MoneyDJ理財網
+    quote_check: found
+    title: 利機今年內外皆美，多重動能發酵
+    url: https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=8db0715d-d6b3-427f-beda-ad2bf200c2b2
+  tw.3444#e16:
+    locator: 高導熱銀膠應用段
+    published_date: '2024-09-19'
+    publisher: 鉅亨網
+    quote_check: found
+    title: 利機散熱解決方案報捷 搶進台系先進封裝大廠
+    url: https://news.cnyes.com/news/id/5720483
+  tw.3444#e17:
+    locator: 第17頁，高導熱銀膠發展藍圖
+    published_date: '2024-09-19'
+    publisher: 利機企業股份有限公司
+    quote_check: found
+    title: 2024年9月19日法人說明會簡報
+    url: https://www.niching.com.tw/investors_document-detail/0919/#page=17
+  tw.3444#e18:
+    locator: 市場銷售與競爭，2026年9月8日更新版
+    published_date: null
+    publisher: MoneyDJ理財網
+    quote_check: found
+    title: 利機企業股份有限公司
+    url: https://www.moneydj.com/kmdj/wiki/wikiviewer.aspx?keyid=910d60af-9c56-4f11-a39a-29bdac584601
+  tw.3444#e19:
+    locator: LED導線架原廠與競爭業者
+    published_date: '2013-09-13'
+    publisher: MoneyDJ理財網
+    quote_check: found
+    title: 利機LED導線架今年營收逐季增，明年看倍增
+    url: https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=ed24db49-77ed-4aab-9b56-b0bb75418a1c
+  tw.3444#e21:
+    locator: 第65頁，主要原料之供應狀況，表列供應商
+    published_date: null
+    publisher: 利機企業股份有限公司
+    quote_check: not_found
+    title: 利機企業112年度年報
+    url: https://www.niching.com.tw/investors_document-detail/117/#page=69
+  tw.3444#e23:
+    locator: 第71頁，最近二年度主要進貨客戶表，明鈞源114年度欄
+    published_date: null
+    publisher: 利機企業股份有限公司
+    quote_check: unreachable
+    title: 利機企業114年度年報
+    url: https://financialfilings.com/filings/company-465/annual-report/2026/47863544/
+  tw.3444#e24:
+    locator: 重大訊息第3至4項
+    published_date: '2024-03-07'
+    publisher: 公開資訊觀測站，鉅亨網刊載
+    quote_check: found
+    title: 利機公告本公司董事會決議購置企業營運總部
+    url: https://news.cnyes.com/news/id/5477635
+  tw.3444#e25:
+    locator: 重大訊息第4項，交易相對人
+    published_date: '2024-03-07'
+    publisher: 公開資訊觀測站，鉅亨網刊載
+    quote_check: found
+    title: 利機公告本公司董事會決議購置企業營運總部
+    url: https://news.cnyes.com/news/id/5477635
+  tw.3444#e26:
+    locator: 第19頁，附註十一
     published_date: null
     publisher: 利機企業股份有限公司
     quote_check: found
-    title: 利機企業股份有限公司及子公司民國115及114年第2季合併財務報告
-    url: https://www.niching.com.tw/download/146/
+    title: 利機企業及子公司114年第三季合併財務報告
+    url: https://www.niching.com.tw/investors_document-detail/143/#page=19
+  tw.3444#e27:
+    locator: PDF第11頁，公司沿革，113年3月
+    published_date: null
+    publisher: 利機企業股份有限公司
+    quote_check: found
+    title: 利機企業112年度年報
+    url: https://www.niching.com.tw/investors_document-detail/117/#page=11
+  tw.3444#e28:
+    locator: 第18頁，附註九
+    published_date: null
+    publisher: 利機企業股份有限公司
+    quote_check: found
+    title: 利機企業及子公司114年第一季合併財務報告
+    url: https://www.niching.com.tw/download/126/#page=18
+  tw.3444#e29:
+    locator: 重大訊息第4項，交易相對人
+    published_date: '2024-12-26'
+    publisher: 公開資訊觀測站，鉅亨網刊載
+    quote_check: found
+    title: 利機董事會決議處分利騰國際科技股份有限公司
+    url: https://news.cnyes.com/news/id/5819677
+  tw.3444#e30:
+    locator: 第19頁，附註十一
+    published_date: null
+    publisher: 利機企業股份有限公司
+    quote_check: found
+    title: 利機企業及子公司114年第三季合併財務報告
+    url: https://www.niching.com.tw/investors_document-detail/143/#page=19
+  tw.3444#e31:
+    locator: 114年8月6日第二屆第1次會議，第3案
+    published_date: null
+    publisher: 利機企業股份有限公司
+    quote_check: found
+    title: 審計委員會
+    url: https://www.niching.com.tw/esg-detail/audit_committee/
+  tw.3444#e32:
+    locator: 附註九，股權交換
+    published_date: null
+    publisher: 利機企業股份有限公司
+    quote_check: unreachable
+    title: 利機企業及子公司115年第三季合併財務報告
+    url: https://financialfilings.com/filings/company-465/interim-quarterly-report/2026/76315597/
+  tw.3444#e33:
+    locator: 重大訊息第5項，交易總金額
+    published_date: '2026-05-28'
+    publisher: 公開資訊觀測站，MoneyDJ理財網刊載
+    quote_check: found
+    title: 利機公告董事會決議通過取得明鈞源精微科技股份有限公司股權
+    url: https://m.moneydj.com/f1a.aspx?a=64EF6178-CCBC-41B4-AB1E-130D84CE34CB
+  tw.3444#e34:
+    locator: 第20頁，附註十，財報編製主體表註
+    published_date: null
+    publisher: 利機企業股份有限公司
+    quote_check: unreachable
+    title: 利機企業及子公司115年第三季合併財務報告
+    url: https://financialfilings.com/filings/company-465/interim-quarterly-report/2026/76315597/
+  tw.3444#e35:
+    locator: 第20頁，附註十，子公司表
+    published_date: null
+    publisher: 利機企業股份有限公司
+    quote_check: unreachable
+    title: 利機企業及子公司115年第三季合併財務報告
+    url: https://financialfilings.com/filings/company-465/interim-quarterly-report/2026/76315597/

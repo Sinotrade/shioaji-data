@@ -14,79 +14,66 @@ industry:
   l2: health.devices
   l2_name: 醫療器材與服務
   l2_name_en: Medical Devices & Services
-  l3: med.services
-  l3_name: 醫療服務與通路
-  l3_name_en: Healthcare Services & Distribution
-chain: chain.biotech
-chain_stage:
-  agreement: both
-  also: []
-  reason: 生技業務由子公司採購隱形眼鏡並以自有品牌銷售，屬通路階段。
-  stage: channel
-  stage_name: 通路與醫療服務
-  tier: downstream
-primary_chain_position: downstream
-summary_short: 透過子公司銷售隱形眼鏡與碳化矽，並經營太陽能產品及售電。
-summary_long: 太極集團營收來自隱形眼鏡、碳化矽、太陽能電池與模組及售電等業務。2025年隱形眼鏡占28.71%，碳化矽占24.17%，售電占17.66%；太陽能電池與模組分別占7.74%及3.23%。隱形眼鏡由子公司永暘光學採購產品並以自有品牌銷售；盛新材料提供碳化矽基板，霆光科技從事電動車充電樁及其模組的設計與製造。太極官網列有PERC與TOPCon太陽能電池及太陽能模組。廣運機械工程為其控制公司。
+  l3: med.devices
+  l3_name: 醫療器材
+  l3_name_en: Medical Devices
+primary_chain_position: not_applicable
+summary_short: 集團營收以隱形眼鏡及碳化矽為主，另有太陽能產品銷售與售電。
+summary_long: 太極能源為廣運機械工程控制的子公司。2026年前三季，隱形眼鏡、碳化矽及太陽能部門分別占合併營收約38.19%、38.08%及23.73%。永暘光學以LENS++品牌經營隱形眼鏡批發與零售，旗下抗藍光日拋產品由望隼科技製造。盛新材料研發製造導電型碳化矽晶錠與基板，以及半絕緣型基板。太極本體銷售太陽能電池與模組，經營自有電站並取得售電收入，也開發工商儲能系統。子公司霆光科技從事電動車充電樁與充電模組的設計製造。
 segments:
 - evidence_ids:
-  - e1
-  id: seg.solar_cell
-  name: 太陽能電池
-  period: '2025'
-  revenue_share_pct: 7.74
+  - e02
+  id: contact_lenses
+  name: 隱形眼鏡部門
+  period: 2026-01至2026-09
+  revenue_share_pct: 38.19
 - evidence_ids:
-  - e1
-  id: seg.solar_module
-  name: 太陽能模組
-  period: '2025'
-  revenue_share_pct: 3.23
+  - e02
+  id: sic
+  name: 碳化矽部門
+  period: 2026-01至2026-09
+  revenue_share_pct: 38.08
 - evidence_ids:
-  - e1
-  id: seg.electricity
-  name: 售電收入
-  period: '2025'
-  revenue_share_pct: 17.66
-- evidence_ids:
-  - e2
-  id: seg.sic
-  name: 碳化矽
-  period: '2025'
-  revenue_share_pct: 24.17
-- evidence_ids:
-  - e2
-  id: seg.contact_lens
-  name: 隱形眼鏡
-  period: '2025'
-  revenue_share_pct: 28.71
-- evidence_ids:
-  - e2
-  id: seg.other
-  name: 其他
-  period: '2025'
-  revenue_share_pct: 18.49
+  - e02
+  id: solar
+  name: 太陽能部門
+  period: 2026-01至2026-09
+  revenue_share_pct: 23.73
 main_theme: theme.ev
 themes:
-- also: []
-  stage: vehicle
+- also:
+  - stage: vehicle
+    tier: downstream
+  stage: materials
   theme: theme.ev
-  tier: downstream
-- also: []
-  stage: components
-  theme: theme.5g
   tier: upstream
 - also: []
   stage: substrate
   theme: theme.sic
   tier: upstream
 relations:
-  parents:
-  - as_of: 2026-09
+  customers:
+  - as_of: 2013-11
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 控制公司
+    detail: 歷史太陽能電池採購
     details:
-    - 控制公司
+    - 歷史太陽能電池採購
+    edge: e48a0f434d4e2
+    evidence_level: media
+    id: tw.3691
+    name: 碩禾
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  parents:
+  - as_of: '2026-09-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 具實質控制力的母公司
+    details:
+    - 具實質控制力的母公司
     - 太陽能電池及模組子公司
     edge: e587772783207
     evidence_level: primary
@@ -96,13 +83,56 @@ relations:
     share_basis: null
     share_pct: null
     weight: 2
-  subsidiaries:
-  - as_of: '2026-03-31'
+  partners:
+  - as_of: '2025-06-30'
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 隱形眼鏡子公司
+    detail: 盛新材料的碳化矽長晶設備與材料驗證合作
     details:
-    - 隱形眼鏡子公司
+    - 盛新材料的碳化矽長晶設備與材料驗證合作
+    edge: ef0a22655111b
+    evidence_level: primary
+    id: tw.6125
+    name: 廣運
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  subsidiaries:
+  - as_of: '2025-12-31'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 經薩摩亞控股公司持有的昆山子公司
+    details:
+    - 經薩摩亞控股公司持有的昆山子公司
+    edge: e7e87a0264ac2
+    evidence_level: primary
+    id: org.tainergy-kunshan
+    name: 太極能源科技（昆山）有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-09-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 全資投資控股子公司
+    details:
+    - 全資投資控股子公司
+    edge: e06b93b59d2db
+    evidence_level: primary
+    id: org.tainergy-samoa
+    name: 太極能源科技控股（薩摩亞）有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-09-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 隱形眼鏡批發與零售
+    details:
+    - 隱形眼鏡批發與零售
     edge: eea9e271c2743
     evidence_level: primary
     id: org.taivision
@@ -111,26 +141,26 @@ relations:
     share_basis: null
     share_pct: null
     weight: 1
-  - as_of: '2026-03-31'
+  - as_of: 2026-11
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 充電設備子公司
+    detail: 電動車充電樁與充電模組
     details:
-    - 充電設備子公司
-    edge: e64a958de5e17
+    - 電動車充電樁與充電模組
+    edge: efc443b6117b3
     evidence_level: primary
-    id: org.ting-guang-technology
+    id: org.tingguang-tech
     name: 霆光科技股份有限公司
     ranking_basis: unranked
     share_basis: null
     share_pct: null
     weight: 1
-  - as_of: '2026-03-31'
+  - as_of: '2026-09-30'
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 越南太陽能業務子公司
+    detail: 越南太陽能電池子公司
     details:
-    - 越南太陽能業務子公司
+    - 越南太陽能電池子公司
     edge: ea95839a50d6d
     evidence_level: primary
     id: org.vietnergy
@@ -139,12 +169,12 @@ relations:
     share_basis: null
     share_pct: null
     weight: 1
-  - as_of: '2026-03-31'
+  - as_of: '2026-09-30'
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 碳化矽材料子公司
+    detail: 碳化矽晶錠及基板子公司
     details:
-    - 碳化矽材料子公司
+    - 碳化矽晶錠及基板子公司
     edge: ec416b7c481b8
     evidence_level: primary
     id: tw.6930
@@ -153,95 +183,490 @@ relations:
     share_basis: null
     share_pct: null
     weight: 1
+  suppliers:
+  - as_of: 2024-08
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: LENS++抗藍光日拋鏡片製造
+    details:
+    - LENS++抗藍光日拋鏡片製造
+    edge: ecdeb1e4d9254
+    evidence_level: primary
+    id: tw.4771
+    name: 望隼
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2026-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 太陽能用矽晶片供料
+    details:
+    - 太陽能用矽晶片供料
+    edge: e14b57d1b47a1
+    evidence_level: primary
+    id: tw.5483
+    name: 中美晶
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  transactions:
+  - amount: 越盾43,622,989,672元
+    as_of: '2024-12-31'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: VIETNERGY河內土地及建物使用權到期處分
+    details:
+    - VIETNERGY河內土地及建物使用權到期處分
+    edge: ef8b7bb9c2b05
+    event_date: '2024-12-31'
+    events:
+    - amount: 越盾43,622,989,672元
+      detail: VIETNERGY河內土地及建物使用權到期處分
+      event_date: '2024-12-31'
+    evidence_level: primary
+    id: org.kenmec-vietnam
+    name: 廣運越南有限責任公司
+    ranking_basis: unranked
+    role: seller
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: 新臺幣32,780仟元
+    as_of: 2026-04
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 參與永暘光學2025年現金增資
+    details:
+    - 參與永暘光學2025年現金增資
+    - 參與永暘光學2026年現金增資
+    edge: e2314720ccea0
+    event_date: '2026-03-03'
+    events:
+    - amount: 新臺幣146,790仟元
+      detail: 參與永暘光學2026年現金增資
+      event_date: '2026-03-03'
+    - amount: 新臺幣32,780仟元
+      detail: 參與永暘光學2025年現金增資
+      event_date: null
+    evidence_level: primary
+    id: org.taivision
+    name: 永暘光學股份有限公司
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: 新臺幣10,000仟元
+    as_of: '2026-11-03'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 董事會通過擬辦理霆光現金增資
+    details:
+    - 董事會通過擬辦理霆光現金增資
+    edge: e58003f98bbbd
+    event_date: '2026-11-03'
+    events:
+    - amount: 新臺幣10,000仟元
+      detail: 董事會通過擬辦理霆光現金增資
+      event_date: '2026-11-03'
+    evidence_level: primary
+    id: org.tingguang-tech
+    name: 霆光科技股份有限公司
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: 新臺幣4,932仟元
+    as_of: '2024-11-05'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 集團內部受讓霆光科技全部股權
+    details:
+    - 集團內部受讓霆光科技全部股權
+    edge: e7c8e1c4c57ee
+    event_date: '2024-11-05'
+    events:
+    - amount: 新臺幣4,932仟元
+      detail: 集團內部受讓霆光科技全部股權
+      event_date: '2024-11-05'
+    evidence_level: primary
+    id: tw.5235
+    name: 金運科技股份有限公司
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: 新臺幣282,450仟元
+    as_of: '2026-12-07'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 集團向廣運取得不動產、廠房及設備
+    details:
+    - 集團向廣運取得不動產、廠房及設備
+    - 永暘光學取得平鎮辦公室及廠房使用權
+    - 太極本體展延南港、中壢不動產租約
+    - 永暘光學再次取得平鎮建物使用權
+    edge: ebd8bc1bce258
+    event_date: '2024-12-26'
+    events:
+    - amount: 新臺幣6,029,928元
+      detail: 永暘光學再次取得平鎮建物使用權
+      event_date: '2026-12-07'
+    - amount: 新臺幣765,792元及6,487,056元
+      detail: 太極本體展延南港、中壢不動產租約
+      event_date: '2025-08-07'
+    - amount: 新臺幣5,311,968元
+      detail: 永暘光學取得平鎮辦公室及廠房使用權
+      event_date: '2024-12-26'
+    - amount: 新臺幣282,450仟元
+      detail: 集團向廣運取得不動產、廠房及設備
+      event_date: null
+    evidence_level: primary
+    id: tw.6125
+    name: 廣運
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: 新臺幣144,287仟元
+    as_of: 2025-03
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 參與盛新材料2025年現金增資
+    details:
+    - 參與盛新材料2025年現金增資
+    edge: e8d4ff3353f97
+    event_date: null
+    events:
+    - amount: 新臺幣144,287仟元
+      detail: 參與盛新材料2025年現金增資
+      event_date: null
+    evidence_level: primary
+    id: tw.6930
+    name: 盛新材料科技股份有限公司
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+unresolved_mentions:
+- 2026年前三季合併財報以DQ公司代號揭露的主要客戶
+- 114年度年報以DA、DK及S-AU代號揭露的矽晶圓材料供應商
+- 114年度年報以DM及DH代號揭露的隱形眼鏡供應商
+- 114年度年報以DQ、DN、DO及DP代號揭露的光儲充供應商
+- 太陽能電池與模組的未具名下游業者
 website: http//www.tainergy.com
 tax_id: '28675574'
 incorporated: '2007-05-14'
 listed: '2011-08-16'
-as_of: '2026-10-23'
+as_of: '2026-12-20'
 confidence: ai_cross_checked
 has_research: true
 evidence:
-  tw.4934#e1:
-    locator: 印刷頁57，營業比重表；欄序為114年度及113年度
-    published_date: '2026-03-31'
+  tw.4934#e02:
+    locator: 附註四二「部門資訊」，115年前三季太陽能、碳化矽、隱形眼鏡與總計欄
+    published_date: '2026-11-13'
     publisher: 太極能源科技股份有限公司
+    quote_check: unreachable
+    title: 太極能源民國115及114年第3季合併財務報告
+    url: https://financialfilings.com/filings/tainergy-4934/interim-quarterly-report/2026/76210012/
+  tw.4934#e03:
+    locator: 附表「被投資公司名稱、所在地區等相關資訊」，永暘光學列
+    published_date: '2026-11-12'
+    publisher: 太極能源科技股份有限公司
+    quote_check: unreachable
+    title: 太極能源2026年第3季合併財務報告
+    url: https://financialfilings.com/filings/tainergy-4934/interim-quarterly-report/2026/76172654/
+  tw.4934#e04:
+    locator: 產品公告下方醫療器材製造商及經銷商標示
+    published_date: null
+    publisher: 永暘光學股份有限公司
     quote_check: found
-    title: 太極能源科技股份有限公司114年度年報
-    url: https://cdn.financialreports.eu/financialreports/media/filings/52441/2026/RNS/52441_rns_2026-05-02_228ff94f-ba92-4581-8cd2-1e8f6bf12e73.pdf
+    title: 永暘光學LENS++　抗藍光日拋 全新上市
+    url: https://www.taivision.com.tw/public/news/13
+  tw.4934#e05:
+    locator: 第51頁，附註三五「關係人交易」
+    published_date: '2026-11-13'
+    publisher: 太極能源科技股份有限公司
+    quote_check: unreachable
+    title: 太極能源民國115及114年第3季合併財務報告
+    url: https://financialfilings.com/filings/tainergy-4934/interim-quarterly-report/2026/76210012/
+  tw.4934#e06:
+    locator: 附註三一「與非控制權益之權益交易」，永暘增資
+    published_date: null
+    publisher: 太極能源科技股份有限公司
+    quote_check: unreachable
+    title: 太極能源民國115及114年第2季合併財務報告
+    url: https://financialfilings.com/filings/tainergy-4934/interim-quarterly-report/2026/76210009/
+  tw.4934#e07:
+    locator: 產品名稱
+    published_date: null
+    publisher: 永暘光學股份有限公司
+    quote_check: found
+    title: LENS++彩色日拋月牙定位系列 星月棕
+    url: https://www.taivision.com.tw/public/product/45
+  tw.4934#e08:
+    locator: 附表「被投資公司名稱、所在地區等相關資訊」，盛新材料列
+    published_date: '2026-11-12'
+    publisher: 太極能源科技股份有限公司
+    quote_check: unreachable
+    title: 太極能源2026年第3季合併財務報告
+    url: https://financialfilings.com/filings/tainergy-4934/interim-quarterly-report/2026/76172654/
+  tw.4934#e09:
+    locator: 附註三一「與非控制權益之權益交易」，盛新聞增資
+    published_date: null
+    publisher: 太極能源科技股份有限公司
+    quote_check: unreachable
+    title: 太極能源民國115及114年第2季合併財務報告
+    url: https://financialfilings.com/filings/tainergy-4934/interim-quarterly-report/2026/76210009/
   tw.4934#e10:
-    locator: 太陽能電池與太陽能模組產品列表
-    published_date: null
-    publisher: 太極能源科技股份有限公司
+    locator: 興櫃前法人說明會產品說明
+    published_date: '2026-10-12'
+    publisher: 中央社
     quote_check: found
-    title: 產品類別－太陽能相關產品
-    url: https://www.tainergy.com/products/categories/7
+    title: 盛新材料科技10/15登興櫃　前9月營收成長138%
+    url: https://www.cna.com.tw/news/afe/202610120195.aspx
   tw.4934#e11:
-    locator: 印刷頁53，轉投資事業持股數及綜合持股比例表
-    published_date: '2026-03-31'
-    publisher: 太極能源科技股份有限公司
-    quote_check: found
-    title: 太極能源科技股份有限公司114年度年報
-    url: https://cdn.financialreports.eu/financialreports/media/filings/52441/2026/RNS/52441_rns_2026-05-02_228ff94f-ba92-4581-8cd2-1e8f6bf12e73.pdf
-  tw.4934#e12:
-    locator: '113.10'
-    published_date: null
-    publisher: 太極能源科技股份有限公司
-    quote_check: found
-    title: 公司沿革
-    url: https://www.tainergy.com/about/5
-  tw.4934#e2:
-    locator: 印刷頁57，營業比重表；欄序為114年度及113年度
-    published_date: '2026-03-31'
-    publisher: 太極能源科技股份有限公司
-    quote_check: found
-    title: 太極能源科技股份有限公司114年度年報
-    url: https://cdn.financialreports.eu/financialreports/media/filings/52441/2026/RNS/52441_rns_2026-05-02_228ff94f-ba92-4581-8cd2-1e8f6bf12e73.pdf
-  tw.4934#e3:
-    locator: '111.10'
-    published_date: null
-    publisher: 太極能源科技股份有限公司
-    quote_check: found
-    title: 公司沿革
-    url: https://www.tainergy.com/about/5
-  tw.4934#e4:
-    locator: 印刷頁77，永暘光學轉投資事業說明
-    published_date: '2026-03-31'
-    publisher: 太極能源科技股份有限公司
-    quote_check: found
-    title: 太極能源科技股份有限公司114年度年報
-    url: https://cdn.financialreports.eu/financialreports/media/filings/52441/2026/RNS/52441_rns_2026-05-02_228ff94f-ba92-4581-8cd2-1e8f6bf12e73.pdf
-  tw.4934#e5:
-    locator: 印刷頁77，霆光科技轉投資事業說明
-    published_date: '2026-03-31'
-    publisher: 太極能源科技股份有限公司
-    quote_check: found
-    title: 太極能源科技股份有限公司114年度年報
-    url: https://cdn.financialreports.eu/financialreports/media/filings/52441/2026/RNS/52441_rns_2026-05-02_228ff94f-ba92-4581-8cd2-1e8f6bf12e73.pdf
-  tw.4934#e6:
-    locator: 印刷頁53，轉投資事業持股數及綜合持股比例表
-    published_date: '2026-03-31'
-    publisher: 太極能源科技股份有限公司
-    quote_check: found
-    title: 太極能源科技股份有限公司114年度年報
-    url: https://cdn.financialreports.eu/financialreports/media/filings/52441/2026/RNS/52441_rns_2026-05-02_228ff94f-ba92-4581-8cd2-1e8f6bf12e73.pdf
-  tw.4934#e7:
-    locator: 印刷頁89，各關係企業營運概況
-    published_date: '2026-03-31'
-    publisher: 太極能源科技股份有限公司
-    quote_check: found
-    title: 太極能源科技股份有限公司114年度年報
-    url: https://cdn.financialreports.eu/financialreports/media/filings/52441/2026/RNS/52441_rns_2026-05-02_228ff94f-ba92-4581-8cd2-1e8f6bf12e73.pdf
-  tw.4934#e8:
-    locator: 8吋及6吋N型導電型基板產品段落
-    published_date: null
-    publisher: 盛新材料科技股份有限公司
-    quote_check: found
-    title: N type導電型基板
-    url: https://www.taisicmaterials.com/products/5
-  tw.4934#e9:
-    locator: 第三類半導體碳化矽(SiC)，半絕緣型基板
+    locator: SI型基板規格及應用
     published_date: null
     publisher: 盛新材料科技股份有限公司
     quote_check: found
     title: 半絕緣型基板
     url: https://www.taisicmaterials.com/products/21
+  tw.4934#e12:
+    locator: 產品應用
+    published_date: null
+    publisher: 盛新材料科技股份有限公司
+    quote_check: found
+    title: 導電型晶錠
+    url: https://www.taisicmaterials.com/products/1
+  tw.4934#e13:
+    locator: 第19頁「盛新-碳化矽(SIC)產品產業鏈」
+    published_date: '2025-12-23'
+    publisher: 太極能源科技股份有限公司
+    quote_check: not_found
+    title: 太極能源法人說明會簡報
+    url: https://www.tainergy.com/storage/files/%E6%B3%95%E8%AA%AA%E6%9C%83/20251223%E5%A4%AA%E6%A5%B5-%E7%B0%A1%E5%A0%B1%E4%B8%AD%E6%96%87_FINAL.pdf#page=19
+  tw.4934#e14:
+    locator: 印刷第69頁「重要契約」，盛新與廣運開發合約
+    published_date: null
+    publisher: 太極能源科技股份有限公司
+    quote_check: found
+    title: 太極能源113年度年報
+    url: https://www.tainergy.com/storage/files/%E8%82%A1%E6%9D%B1%E6%9C%83%E8%B3%87%E8%A8%8A/%E5%B9%B4%E5%A0%B1/%E4%B8%AD%E6%96%87/2025.pdf#page=73
+  tw.4934#e15:
+    locator: 第44頁，附註三十「政府補助」
+    published_date: null
+    publisher: 太極能源科技股份有限公司
+    quote_check: found
+    title: 太極能源民國114及113年第2季合併財務報告
+    url: https://www.tainergy.com/storage/files/%E8%B2%A1%E5%8B%99%E5%A0%B1%E5%91%8A/114Q2%20%E5%A4%AA%E6%A5%B5%E5%8F%B0%E7%81%A3%20%E5%90%88%E4%BD%B5%E8%B2%A1%E5%A0%B1.pdf#page=44
+  tw.4934#e16:
+    locator: 印刷第139頁，關鍵材料供應風險
+    published_date: null
+    publisher: 太極能源科技股份有限公司
+    quote_check: found
+    title: 太極能源2024年永續報告書
+    url: https://www.tainergy.com/storage/files/ESG%E5%A0%B1%E5%91%8A/2024%20ESG%20REPORT.pdf#page=140
+  tw.4934#e17:
+    locator: 營運概況「重要契約」，矽晶片供料合約期間
+    published_date: '2026-08-03'
+    publisher: 太極能源科技股份有限公司
+    quote_check: unreachable
+    title: 太極能源114年度年報
+    url: https://financialfilings.com/filings/tainergy-4934/annual-report/2026/49882722/
+  tw.4934#e18:
+    locator: 張慧雯專題報導，第二段
+    published_date: '2013-11-11'
+    publisher: 自由時報
+    quote_check: found
+    title: 碩禾陳繼仁、太極謝明凱 上下游非冤家
+    url: https://n.yam.com/Article/20131111883805
+  tw.4934#e19:
+    locator: 第13頁，M10太陽能電池產品
+    published_date: '2025-12-23'
+    publisher: 太極能源科技股份有限公司
+    quote_check: found
+    title: 太極能源法人說明會簡報
+    url: https://www.tainergy.com/storage/files/%E6%B3%95%E8%AA%AA%E6%9C%83/20251223%E5%A4%AA%E6%A5%B5-%E7%B0%A1%E5%A0%B1%E4%B8%AD%E6%96%87_FINAL.pdf#page=13
+  tw.4934#e20:
+    locator: Products，太陽能電池
+    published_date: null
+    publisher: 太極能源科技股份有限公司
+    quote_check: found
+    title: 太極能源科技股份有限公司官網
+    url: https://www.tainergy.com/
+  tw.4934#e21:
+    locator: 附註四二「主要產品之收入」，115年前三季
+    published_date: '2026-11-13'
+    publisher: 太極能源科技股份有限公司
+    quote_check: unreachable
+    title: 太極能源民國115及114年第3季合併財務報告
+    url: https://financialfilings.com/filings/tainergy-4934/interim-quarterly-report/2026/76210012/
+  tw.4934#e22:
+    locator: 第18頁「太陽發電系統運營」
+    published_date: '2025-12-23'
+    publisher: 太極能源科技股份有限公司
+    quote_check: found
+    title: 太極能源法人說明會簡報
+    url: https://www.tainergy.com/storage/files/%E6%B3%95%E8%AA%AA%E6%9C%83/20251223%E5%A4%AA%E6%A5%B5-%E7%B0%A1%E5%A0%B1%E4%B8%AD%E6%96%87_FINAL.pdf#page=18
+  tw.4934#e23:
+    locator: 工商業儲能產品介紹
+    published_date: null
+    publisher: 太極能源科技股份有限公司
+    quote_check: found
+    title: 太極能源2024年永續報告書
+    url: https://www.tainergy.com/storage/files/ESG%E5%A0%B1%E5%91%8A/2024%20ESG%20REPORT.pdf#page=74
+  tw.4934#e24:
+    locator: 產品與技術發展，能源整合
+    published_date: null
+    publisher: 太極能源科技股份有限公司
+    quote_check: unreachable
+    title: 太極能源2025年度永續報告書
+    url: https://financialfilings.com/filings/tainergy-4934/environmental-social-information/2026/73439495/
+  tw.4934#e25:
+    locator: 第41頁，子公司霆光科技
+    published_date: null
+    publisher: 太極能源科技股份有限公司
+    quote_check: found
+    title: 太極能源民國113及112年度合併財務報告
+    url: https://www.tainergy.com/storage/files/%E8%B2%A1%E5%8B%99%E5%A0%B1%E5%91%8A/113Q4%20%E5%A4%AA%E6%A5%B5%E5%8F%B0%E7%81%A3%20%E5%90%88%E4%BD%B5%E8%B2%A1%E5%A0%B1.pdf#page=41
+  tw.4934#e26:
+    locator: 附註三九「重大之期後事項」
+    published_date: '2026-11-12'
+    publisher: 太極能源科技股份有限公司
+    quote_check: found
+    title: 太極能源2026年第3季合併財務報告
+    url: https://cdn.financialreports.eu/financialreports/media/filings/52441/2026/RNS/52441_rns_2026-11-12_706874dc-7043-4bb7-a7de-e2226439afda.html
+  tw.4934#e27:
+    locator: Products，DS系列充電樁
+    published_date: null
+    publisher: 太極能源科技股份有限公司
+    quote_check: found
+    title: 太極能源科技股份有限公司官網
+    url: https://www.tainergy.com/
+  tw.4934#e28:
+    locator: 附表「被投資公司名稱、所在地區等相關資訊」，VIETNERGY列
+    published_date: '2026-11-12'
+    publisher: 太極能源科技股份有限公司
+    quote_check: unreachable
+    title: 太極能源2026年第3季合併財務報告
+    url: https://financialfilings.com/filings/tainergy-4934/interim-quarterly-report/2026/76172654/
+  tw.4934#e29:
+    locator: 財務狀況檢討分析「獲利或虧損之主要原因」，VIETNERGY段
+    published_date: '2026-08-03'
+    publisher: 太極能源科技股份有限公司
+    quote_check: unreachable
+    title: 太極能源114年度年報
+    url: https://financialfilings.com/filings/tainergy-4934/annual-report/2026/49882722/
+  tw.4934#e30:
+    locator: 財務狀況檢討分析，薩摩亞控股公司段
+    published_date: '2026-08-03'
+    publisher: 太極能源科技股份有限公司
+    quote_check: unreachable
+    title: 太極能源114年度年報
+    url: https://financialfilings.com/filings/tainergy-4934/annual-report/2026/49882722/
+  tw.4934#e31:
+    locator: 財務狀況檢討分析，昆山太極段
+    published_date: '2026-05-02'
+    publisher: 太極能源科技股份有限公司
+    quote_check: unreachable
+    title: 太極能源114年度年報
+    url: https://financialfilings.com/filings/tainergy-4934/annual-report/2026/40041809/
+  tw.4934#e32:
+    locator: 大陸投資資訊附表，註4
+    published_date: '2026-11-12'
+    publisher: 太極能源科技股份有限公司
+    quote_check: found
+    title: 太極能源2026年第3季合併財務報告
+    url: https://cdn.financialreports.eu/financialreports/media/filings/52441/2026/RNS/52441_rns_2026-11-12_706874dc-7043-4bb7-a7de-e2226439afda.html
+  tw.4934#e33:
+    locator: 第22頁，列入合併財報的子公司，霆光取得及永暘增資說明
+    published_date: null
+    publisher: 太極能源科技股份有限公司
+    quote_check: found
+    title: 太極能源民國114及113年第3季合併財務報告
+    url: https://www.tainergy.com/storage/files/%E8%B2%A1%E5%8B%99%E5%A0%B1%E5%91%8A/114Q3%20%E5%A4%AA%E6%A5%B5%E5%8F%B0%E7%81%A3%20%E5%90%88%E4%BD%B5%E8%B2%A1%E5%A0%B1.pdf#page=22
+  tw.4934#e34:
+    locator: 關係人交易「取得不動產、廠房及設備」，113年度比較數
+    published_date: null
+    publisher: 太極能源科技股份有限公司
+    quote_check: unreachable
+    title: 太極能源114年度合併財務報告
+    url: https://financialfilings.com/filings/tainergy-4934/annual-report/2026/60570541/
+  tw.4934#e35:
+    locator: 第43頁，關係人交易「取得不動產、廠房及設備」
+    published_date: null
+    publisher: 盛新材料科技股份有限公司
+    quote_check: unreachable
+    title: 盛新材料113年度第二季財務報告
+    url: https://www.taisicmaterials.com/storage/files/%E8%B2%A1%E5%8B%99%E8%B3%87%E8%A8%8A/%E7%9B%9B%E6%96%B0-113%E5%B9%B4%E5%BA%A6%E7%AC%AC%E4%BA%8C%E5%AD%A3%E8%B2%A1%E5%8B%99%E5%A0%B1%E5%91%8A.pdf#page=43
+  tw.4934#e36:
+    locator: 公告標題及第1至4、8項
+    published_date: '2024-12-26'
+    publisher: 太極能源科技股份有限公司（公開資訊觀測站公告，MoneyDJ轉載）
+    quote_check: found
+    title: 太極代永暘光學公告向廣運取得使用權資產
+    url: https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=10d2fd57-b606-4549-b9c8-e297f9579ab7
+  tw.4934#e37:
+    locator: 公告標題及第2至5、7、21項
+    published_date: '2024-12-31'
+    publisher: 太極能源科技股份有限公司（公開資訊觀測站公告，MoneyDJ轉載）
+    quote_check: found
+    title: 太極代VIETNERGY公告向關係人處分使用權資產
+    url: https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=c99d2b1c-7261-42d7-a5fe-430e3f2eedfc
+  tw.4934#e38:
+    locator: 第45頁，附註三一「與非控制權益之權益交易」，盛新及永暘給付對價
+    published_date: null
+    publisher: 太極能源科技股份有限公司
+    quote_check: not_found
+    title: 太極能源民國114及113年第3季合併財務報告
+    url: https://www.tainergy.com/storage/files/%E8%B2%A1%E5%8B%99%E5%A0%B1%E5%91%8A/114Q3%20%E5%A4%AA%E6%A5%B5%E5%8F%B0%E7%81%A3%20%E5%90%88%E4%BD%B5%E8%B2%A1%E5%A0%B1.pdf#page=45
+  tw.4934#e39:
+    locator: 公告第3項，第1次降低持股比例
+    published_date: '2026-05-22'
+    publisher: 太極能源科技股份有限公司（公開資訊觀測站公告，MoneyDJ轉載）
+    quote_check: found
+    title: 太極公告降低對盛新材料科技持股比例累計達百分之十以上
+    url: https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=88f1d5c5-54a0-446c-8b8e-6f90857792bb
+  tw.4934#e40:
+    locator: 第5至6項，兩筆使用權資產價款及交易相對人
+    published_date: '2025-08-07'
+    publisher: 太極能源科技股份有限公司（公開資訊觀測站公告，鉅亨網轉載）
+    quote_check: found
+    title: 太極公告董事會通過向關係人取得不動產使用權資產二筆
+    url: https://news.cnyes.com/news/id/6097514
+  tw.4934#e41:
+    locator: 第45頁，2025年8月7日董事會決議第四案
+    published_date: '2026-05-02'
+    publisher: 太極能源科技股份有限公司
+    quote_check: unreachable
+    title: 太極能源114年度年報
+    url: https://financialfilings.com/filings/tainergy-4934/annual-report/2026/40041809/
+  tw.4934#e42:
+    locator: 公司治理，2026年3月3日董事會決議第十案
+    published_date: '2026-08-03'
+    publisher: 太極能源科技股份有限公司
+    quote_check: unreachable
+    title: 太極能源114年度年報
+    url: https://financialfilings.com/filings/tainergy-4934/annual-report/2026/49882722/
+  tw.4934#e43:
+    locator: 母子公司間業務關係及重要交易往來情形，太極對永暘現金增資
+    published_date: '2026-11-12'
+    publisher: 太極能源科技股份有限公司
+    quote_check: found
+    title: 太極能源2026年第3季合併財務報告
+    url: https://cdn.financialreports.eu/financialreports/media/filings/52441/2026/RNS/52441_rns_2026-11-12_706874dc-7043-4bb7-a7de-e2226439afda.html
+  tw.4934#e44:
+    locator: 公告標題及第1至6項
+    published_date: '2026-12-07'
+    publisher: 太極能源科技股份有限公司（臺灣證券交易所即時重大訊息，非凡新聞轉載）
+    quote_check: found
+    title: 太極代永暘光學公告向關係人取得使用權資產
+    url: https://news.ustv.com.tw/companynews/275055

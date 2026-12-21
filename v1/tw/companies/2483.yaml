@@ -26,30 +26,34 @@ chain_stage:
   stage_name: 矽晶圓與材料
   tier: upstream
 primary_chain_position: upstream
-summary_short: 製造銷售半導體導線架、電子零組件、繼電器與步進馬達。
-summary_long: 百容電子以半導體導線架、電子零組件、繼電器與步進馬達為主要業務。2025年營收中，半導體占49%，電子零組件占26%，繼電器占13%，步進馬達占12%。導線架產品涵蓋二極體、積體電路與橋式整流器用途；電子零組件包括程式開關、端子台及連接器。公司另提供IC/BGA用均溫片，依表面處理需求提供不同電鍍層產品。電動車相關開發方面，2024年度已完成充電樁電源模組用導線架開發與送樣。
+summary_short: 百容以半導體導線架與均溫片為主要營收來源，另銷售開關、端子台、連接器、繼電器及步進馬達。
+summary_long: 百容電子製造半導體封裝用導線架與均溫片，並銷售程式開關、端子台、連接器、繼電器及步進馬達。2025年合併營收以半導體產品為最大來源，占49%，電子零組件占26%、繼電器占13%、步進馬達占12%。導線架用於支撐晶片並連接外部電路，產品涵蓋二極體、積體電路及橋式整流器。公司已將車用瞬態電壓抑制元件的專用導線架導入量產，並列有供機械手臂使用的步進馬達。2026年董事會決議向百納科技取得台中工業區土地與廠房，交易金額為新台幣322,967,150元。
 segments:
 - evidence_ids:
   - e1
-  id: seg_semiconductor
-  name: 半導體
+  - e2
+  id: semiconductor
+  name: 半導體產品（導線架與均溫片）
   period: '2025'
   revenue_share_pct: 49
 - evidence_ids:
   - e1
-  id: seg_components
-  name: 電子零組件
+  - e5
+  id: electromechanical
+  name: 電子零組件（程式開關、端子台、連接器）
   period: '2025'
   revenue_share_pct: 26
 - evidence_ids:
   - e1
-  id: seg_relay
+  - e5
+  id: relays
   name: 繼電器
   period: '2025'
   revenue_share_pct: 13
 - evidence_ids:
   - e1
-  id: seg_motor
+  - e5
+  id: stepper_motors
   name: 步進馬達
   period: '2025'
   revenue_share_pct: 12
@@ -59,8 +63,73 @@ themes:
   stage: parts
   theme: theme.ev
   tier: midstream
+- also: []
+  stage: components
+  theme: theme.robotics
+  tier: upstream
+- also: []
+  stage: application
+  theme: theme.sic
+  tier: downstream
 relations:
+  competitors:
+  - as_of: 2026-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 車用及半導體封裝導線架
+    details:
+    - 車用及半導體封裝導線架
+    edge: e87c8a737b6b2
+    evidence_level: primary
+    id: tw.2351
+    name: 順德
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
   customers:
+  - as_of: 2025-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 集團內產品銷售契約
+    details:
+    - 集團內產品銷售契約
+    edge: e02a1e2eca38e
+    evidence_level: primary
+    id: org.guang-rong-technology
+    name: 廣容科技股份有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2017-10
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 繼電器歷史客戶
+    details:
+    - 繼電器歷史客戶
+    edge: e6c5b9514d1d0
+    evidence_level: media
+    id: org.戴爾-dell
+    name: 戴爾(Dell)
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2017-10
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 繼電器歷史客戶
+    details:
+    - 繼電器歷史客戶
+    edge: e104bc117189d
+    evidence_level: media
+    id: org.飛利浦
+    name: 飛利浦
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
   - as_of: '2025-12-31'
     confidence: ai_cross_checked
     counterparty_shares: []
@@ -76,142 +145,391 @@ relations:
     share_pct: null
     weight: 1
   subsidiaries:
-  - as_of: '2026-06-30'
+  - as_of: 2024-07
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 直接持有子公司
+    detail: 子公司吸收合併
     details:
-    - 直接持有子公司
-    edge: e3e3505e939a4
+    - 子公司吸收合併
+    edge: e875d7c48fecd
     evidence_level: primary
-    id: org.excel-cell-electronic-u-s-a-co-ltd
-    name: Excel Cell Electronic (U.S.A.) Co., Ltd.
+    id: org.chu-mao-anhui
+    name: 碧茂科技（安徽）有限公司
     ranking_basis: unranked
     share_basis: null
     share_pct: null
     weight: 1
-  - as_of: '2026-06-30'
+  - as_of: 2026-03
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 直接持有子公司
+    detail: 安徽全資子公司
     details:
-    - 直接持有子公司
-    edge: e2e5c4e5acc42
+    - 安徽全資子公司
+    edge: e1225e5d3b0c2
     evidence_level: primary
-    id: org.fulltron-investments-limited
-    name: Fulltron Investments Limited
-    ranking_basis: unranked
-    share_basis: null
-    share_pct: null
-    weight: 1
-  - as_of: '2026-06-30'
-    confidence: ai_cross_checked
-    counterparty_shares: []
-    detail: 直接持有子公司
-    details:
-    - 直接持有子公司
-    edge: edfd67fa05ca3
-    evidence_level: primary
-    id: org.安徽百容電子有限公司
+    id: org.ece-anhui
     name: 安徽百容電子有限公司
     ranking_basis: unranked
     share_basis: null
     share_pct: null
     weight: 1
-  - as_of: '2026-06-30'
+  - as_of: 2026-03
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 直接持有子公司
+    detail: 蘇州間接全資子公司決議解散
     details:
-    - 直接持有子公司
-    edge: e4fa3c93860be
+    - 蘇州間接全資子公司決議解散
+    edge: e915095057a3c
     evidence_level: primary
-    id: org.廣容科技股份有限公司
-    name: 廣容科技股份有限公司
-    ranking_basis: unranked
-    share_basis: null
-    share_pct: null
-    weight: 1
-  - as_of: '2026-06-30'
-    confidence: ai_cross_checked
-    counterparty_shares: []
-    detail: 透過Fulltron Samoa間接持有子公司
-    details:
-    - 透過Fulltron Samoa間接持有子公司
-    edge: e5c9c132fba04
-    evidence_level: primary
-    id: org.百容電子-蘇州-有限公司
+    id: org.ece-suzhou
     name: 百容電子（蘇州）有限公司
     ranking_basis: unranked
     share_basis: null
     share_pct: null
     weight: 1
+  - as_of: 2026-03
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 美國全資子公司
+    details:
+    - 美國全資子公司
+    edge: e28c4fbda25c9
+    evidence_level: primary
+    id: org.ece-usa
+    name: Excel Cell Electronic (U.S.A.) Co., Ltd.
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2026-03
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 全資投資控股子公司
+    details:
+    - 全資投資控股子公司
+    edge: eb07b47bff379
+    evidence_level: primary
+    id: org.fulltron-investments
+    name: Fulltron Investments Limited
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2026-03
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 直接持有80%的子公司
+    details:
+    - 直接持有80%的子公司
+    edge: e2933ce0b0464
+    evidence_level: primary
+    id: org.guang-rong-technology
+    name: 廣容科技股份有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  suppliers:
+  - as_of: 2025-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 集團內產品供應
+    details:
+    - 集團內產品供應
+    edge: e0a0eca35fe49
+    evidence_level: primary
+    id: org.ece-anhui
+    name: 安徽百容電子有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2025-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 特殊規格產品
+    details:
+    - 特殊規格產品
+    edge: e7d4a901ef7ee
+    evidence_level: primary
+    id: tw.6642
+    name: 富致
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  transactions:
+  - amount: 新台幣322,967,150元
+    as_of: '2026-06-29'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 取得台中工業區協和段土地及廠房
+    details:
+    - 取得台中工業區協和段土地及廠房
+    edge: efc6943f8b406
+    event_date: '2026-06-29'
+    events:
+    - amount: 新台幣322,967,150元
+      detail: 取得台中工業區協和段土地及廠房
+      event_date: '2026-06-29'
+    evidence_level: primary
+    id: org.baina-technology
+    name: 百納科技股份有限公司
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: 人民幣71,005仟元
+    as_of: '2024-05-03'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 百容蘇州處分土地使用權及地上建築物
+    details:
+    - 百容蘇州處分土地使用權及地上建築物
+    edge: ef75afb189cf8
+    event_date: '2024-05-03'
+    events:
+    - amount: 人民幣71,005仟元
+      detail: 百容蘇州處分土地使用權及地上建築物
+      event_date: '2024-05-03'
+    evidence_level: primary
+    id: org.suzhou-chengyang-city-development
+    name: 蘇州澄陽城市發展有限公司
+    ranking_basis: unranked
+    role: seller
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: 新台幣342,857仟元
+    as_of: '2024-08-23'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 台中三廠二期廠辦工程
+    details:
+    - 台中三廠二期廠辦工程
+    edge: ee3ba17d9425b
+    event_date: '2024-08-23'
+    events:
+    - amount: 新台幣342,857仟元
+      detail: 台中三廠二期廠辦工程
+      event_date: '2024-08-23'
+    evidence_level: primary
+    id: org.truedreams-construction
+    name: 晨禎營造股份有限公司
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
 unresolved_mentions:
-- 電動車充電樁電源模組導線架開發案的新客戶未具名。
+- 2025年年報代號TY030的客戶，占當年銷貨淨額12%，見e33。
+- 2025年年報代號DE036的銅材供應商，占當年進貨淨額25%，見e34。
+- 百容官網所稱採用半導體導線架的國際大廠，未列公司名稱。
 website: http://www.ece.com.tw
 tax_id: '52753108'
 incorporated: '1981-12-08'
 listed: '2001-09-17'
-as_of: '2026-10-23'
+as_of: '2026-12-20'
 confidence: ai_cross_checked
 has_research: true
 evidence:
   tw.2483#e1:
-    locator: 第55頁，營業比重；各列依序為2024及2025年度金額與百分比
-    published_date: '2026-03-31'
+    locator: 印刷頁55，營業比重
+    published_date: null
     publisher: 百容電子股份有限公司
     quote_check: found
     title: 百容電子股份有限公司一一四年年報
-    url: https://www.ece.com.tw/uploads/invest/annual_report/2025_2483_2025_Annual_Report_C.pdf
+    url: https://www.ece.com.tw/uploads/invest/annual_report/2025_2483_2025_Annual_Report_C.pdf#page=59
   tw.2483#e10:
-    locator: 第20頁，附註十一子公司；本公司投資Fulltron Samoa列，2026年6月30日持股100%
+    locator: 機器人控制／機械手臂的步進馬達型錄
     published_date: null
     publisher: 百容電子股份有限公司
     quote_check: found
-    title: 百容電子股份有限公司及子公司民國115及114年第2季合併財務報告
-    url: https://www.ece.com.tw/uploads/invest/financial_report/2026/115Q2.pdf
+    title: 機器人控制 / 機械手臂
+    url: https://www.ece.com.tw/zh-tw/industrial-control-instrument-equipments/2017-09-28-05-47-51
   tw.2483#e11:
-    locator: 第20頁，附註十一子公司；本公司投資安徽百容列，2026年6月30日持股100%
+    locator: 印刷頁2，研究發展狀況
     published_date: null
-    publisher: 百容電子股份有限公司
-    quote_check: found
-    title: 百容電子股份有限公司及子公司民國115及114年第2季合併財務報告
-    url: https://www.ece.com.tw/uploads/invest/financial_report/2026/115Q2.pdf
-  tw.2483#e12:
-    locator: 第20頁，附註十一子公司；Fulltron Samoa投資百容電子（蘇州）列，2026年6月30日持股100%
-    published_date: null
-    publisher: 百容電子股份有限公司
-    quote_check: found
-    title: 百容電子股份有限公司及子公司民國115及114年第2季合併財務報告
-    url: https://www.ece.com.tw/uploads/invest/financial_report/2026/115Q2.pdf
-  tw.2483#e2:
-    locator: 第55頁，公司目前之商品及服務項目
-    published_date: '2026-03-31'
     publisher: 百容電子股份有限公司
     quote_check: found
     title: 百容電子股份有限公司一一四年年報
-    url: https://www.ece.com.tw/uploads/invest/annual_report/2025_2483_2025_Annual_Report_C.pdf
+    url: https://www.ece.com.tw/uploads/invest/annual_report/2025_2483_2025_Annual_Report_C.pdf#page=6
+  tw.2483#e12:
+    locator: 再生 攻入歐美家電供應鏈
+    published_date: null
+    publisher: 百容電子股份有限公司轉載《今周刊》
+    quote_check: found
+    title: 百容從慘虧到收服戴爾、飛利浦之路
+    url: https://www.ece.com.tw/zh-tw/blog/600-2017-11-10-08-21-28
+  tw.2483#e13:
+    locator: 報導標題與導言
+    published_date: '2017-10-30'
+    publisher: 今周刊
+    quote_check: found
+    title: 百容從慘虧到收服戴爾、飛利浦之路
+    url: https://www.businesstoday.com.tw/article/category/80394/post/201710250025/
+  tw.2483#e14:
+    locator: 第46頁，關係人交易及商品銷售
+    published_date: null
+    publisher: 富致科技股份有限公司
+    quote_check: found
+    title: 富致科技股份有限公司114年度個體財務報告
+    url: https://www.fuzetec.com/filemanager/files/1/%28%E4%B8%8A%E5%82%B3%29%E5%AF%8C%E8%87%B4%E7%A7%91%E6%8A%80114Q4%E5%80%8B%E9%AB%94%E8%B2%A1%E5%A0%B1%E9%9B%BB%E5%AD%90%E6%9B%B8.pdf#page=46
+  tw.2483#e15:
+    locator: 第50頁，附註二一，關係人名稱及進貨
+    published_date: null
+    publisher: 百容電子股份有限公司
+    quote_check: found
+    title: 百容電子股份有限公司114年度個體財務報告
+    url: https://www.ece.com.tw/uploads/invest/financial_report/2025/114Q4-IFRSBR.pdf#page=50
+  tw.2483#e16:
+    locator: 第50頁，附註二一，關聯企業進貨及特殊規格產品說明
+    published_date: null
+    publisher: 百容電子股份有限公司
+    quote_check: found
+    title: 百容電子股份有限公司114年度個體財務報告
+    url: https://www.ece.com.tw/uploads/invest/financial_report/2025/114Q4-IFRSBR.pdf#page=50
+  tw.2483#e17:
+    locator: 印刷頁75，重要契約，廣容科技銷售契約
+    published_date: null
+    publisher: 百容電子股份有限公司
+    quote_check: found
+    title: 百容電子股份有限公司一一四年年報
+    url: https://www.ece.com.tw/uploads/invest/annual_report/2025_2483_2025_Annual_Report_C.pdf#page=79
+  tw.2483#e18:
+    locator: 第19頁，附註十一，子公司與持股表
+    published_date: '2026-05-08'
+    publisher: 百容電子股份有限公司
+    quote_check: found
+    title: 百容電子股份有限公司及子公司115年第一季合併財務報告
+    url: https://www.ece.com.tw/uploads/invest/financial_report/2026/115Q1.pdf#page=19
+  tw.2483#e19:
+    locator: 單體導線架
+    published_date: null
+    publisher: 順德工業股份有限公司
+    quote_check: found
+    title: 產品與服務：電子導線架
+    url: https://www.sdi.com.tw/products_lf.php
+  tw.2483#e2:
+    locator: 所營事業，第二事業處
+    published_date: null
+    publisher: 百容電子股份有限公司
+    quote_check: found
+    title: 公司治理
+    url: https://www.ece.com.tw/zh-tw/company-administrations
+  tw.2483#e20:
+    locator: 產品與競爭條件，國內外競爭廠商
+    published_date: null
+    publisher: MoneyDJ理財網
+    quote_check: found
+    title: 順德工業股份有限公司
+    url: https://www.moneydj.com/kmdj/wiki/wikiviewer.aspx?keyid=ea20e429-94d7-412e-ba72-97836f8b1288
+  tw.2483#e21:
+    locator: 第45頁，附表五，註一
+    published_date: '2026-05-08'
+    publisher: 百容電子股份有限公司
+    quote_check: found
+    title: 百容電子股份有限公司及子公司115年第一季合併財務報告
+    url: https://www.ece.com.tw/uploads/invest/financial_report/2026/115Q1.pdf#page=45
+  tw.2483#e22:
+    locator: 公告標題及第1至第6項
+    published_date: '2025-09-30'
+    publisher: 百容電子股份有限公司
+    quote_check: found
+    title: 代重要子公司-百容電子(蘇州)有限公司公告其股東會決議解散
+    url: https://www.ece.com.tw/zh-tw/major-news/590-2025-11-13-01-17-13
+  tw.2483#e23:
+    locator: 印刷頁41，2024年5月3日董事會第9案
+    published_date: null
+    publisher: 百容電子股份有限公司
+    quote_check: found
+    title: 百容電子股份有限公司一一三年年報
+    url: https://www.ece.com.tw/uploads/invest/annual_report/2483_2024_Annual_Report-C.pdf#page=45
+  tw.2483#e24:
+    locator: 第35頁，附註十一，子公司
+    published_date: null
+    publisher: 百容電子股份有限公司
+    quote_check: found
+    title: 百容電子股份有限公司及子公司114年度合併財務報告
+    url: https://www.ece.com.tw/uploads/invest/financial_report/2025/114Q4-IFRS.pdf#page=35
+  tw.2483#e25:
+    locator: 第2至第6項，交易日、金額及交易相對人
+    published_date: '2026-06-29'
+    publisher: 百容電子股份有限公司
+    quote_check: not_found
+    title: 本公司董事會決議向關係人取得不動產相關訊息
+    url: https://www.ece.com.tw/zh-tw/zh/p-detail.php?cID=10&id=44&uID=6
+  tw.2483#e26:
+    locator: 影音摘要
+    published_date: '2026-07-09'
+    publisher: 臺灣證券交易所
+    quote_check: not_found
+    title: 115.07.09--百容(2483)重大訊息
+    url: https://webpro.twse.com.tw/WebPortal/vod/102/D5624B49E55E-D768622E-7B6D-11F1-8C45/?categoryId=102
+  tw.2483#e27:
+    locator: 印刷頁41，2024年5月31日臨時董事會第1案
+    published_date: null
+    publisher: 百容電子股份有限公司
+    quote_check: found
+    title: 百容電子股份有限公司一一三年年報
+    url: https://www.ece.com.tw/uploads/invest/annual_report/2483_2024_Annual_Report-C.pdf#page=45
+  tw.2483#e28:
+    locator: 印刷頁72，重要契約，晨禎營造2024年8月23日承攬契約
+    published_date: null
+    publisher: 百容電子股份有限公司
+    quote_check: found
+    title: 百容電子股份有限公司一一三年年報
+    url: https://www.ece.com.tw/uploads/invest/annual_report/2483_2024_Annual_Report-C.pdf#page=76
+  tw.2483#e29:
+    locator: 第61頁，附表二，晨禎營造交易金額欄及註二
+    published_date: null
+    publisher: 百容電子股份有限公司
+    quote_check: found
+    title: 百容電子股份有限公司及子公司113年度合併財務報告
+    url: https://www.ece.com.tw/uploads/invest/financial_report/2024/113Q4-IFRS.pdf#page=61
   tw.2483#e3:
-    locator: 產品頁標題
+    locator: 印刷頁57，產業概況
+    published_date: null
+    publisher: 百容電子股份有限公司
+    quote_check: found
+    title: 百容電子股份有限公司一一四年年報
+    url: https://www.ece.com.tw/uploads/invest/annual_report/2025_2483_2025_Annual_Report_C.pdf#page=61
+  tw.2483#e30:
+    locator: 第62頁，附表三，百容蘇州不動產處分及註二
+    published_date: null
+    publisher: 百容電子股份有限公司
+    quote_check: found
+    title: 百容電子股份有限公司及子公司113年度合併財務報告
+    url: https://www.ece.com.tw/uploads/invest/financial_report/2024/113Q4-IFRS.pdf#page=62
+  tw.2483#e31:
+    locator: 第36頁，附註二五，百容蘇州土地使用權和地上建築物回購補償協議
+    published_date: null
+    publisher: 百容電子股份有限公司
+    quote_check: found
+    title: 百容電子股份有限公司及子公司114年第一季合併財務報告
+    url: https://www.ece.com.tw/uploads/invest/financial_report/2025/114Q1-IFRS.pdf#page=36
+  tw.2483#e32:
+    locator: 第36頁，附註二五，回購補償協議及原重大訊息公告日
+    published_date: null
+    publisher: 百容電子股份有限公司
+    quote_check: found
+    title: 百容電子股份有限公司及子公司114年第一季合併財務報告
+    url: https://www.ece.com.tw/uploads/invest/financial_report/2025/114Q1-IFRS.pdf#page=36
+  tw.2483#e4:
+    locator: 產品名稱及說明
     published_date: null
     publisher: 百容電子股份有限公司
     quote_check: found
     title: 半導體導線架-二極體/積體電路/橋式整流器
     url: https://www.ece.com.tw/zh-tw/lead-frame-of-semiconductors-for-discrete-devices-integrated-circuit
-  tw.2483#e4:
-    locator: 產品頁標題與規格表
-    published_date: null
-    publisher: 百容電子股份有限公司
-    quote_check: not_found
-    title: 光耦繼電器
-    url: https://www.ece.com.tw/zh-tw/relays/mos-relay
   tw.2483#e5:
-    locator: 產品頁標題與規格表
+    locator: 所營事業，第一事業處
     published_date: null
     publisher: 百容電子股份有限公司
     quote_check: found
-    title: 永磁型步進馬達
-    url: https://www.ece.com.tw/zh-tw/stepping-motor/stepping-motor-pm-type
+    title: 公司治理
+    url: https://www.ece.com.tw/zh-tw/company-administrations
   tw.2483#e6:
     locator: 產品說明
     published_date: null
@@ -220,23 +538,23 @@ evidence:
     title: IC/BGA用均溫片
     url: https://www.ece.com.tw/zh-tw/heat-spreader-for-bga
   tw.2483#e7:
-    locator: 第9頁，2024年度營業報告書，研究發展狀況
+    locator: 印刷頁2，研究發展狀況
     published_date: null
     publisher: 百容電子股份有限公司
     quote_check: found
-    title: 百容電子股份有限公司一一四年股東常會議事手冊
-    url: https://www.ece.com.tw/uploads/invest/shareholders_meeting/114/2483_2025Meeting_Handbook-C.pdf
+    title: 百容電子股份有限公司一一四年年報
+    url: https://www.ece.com.tw/uploads/invest/annual_report/2025_2483_2025_Annual_Report_C.pdf#page=6
   tw.2483#e8:
-    locator: 第20頁，附註十一子公司；本公司投資廣容科技列，2026年6月30日持股80%
+    locator: 印刷頁2，研究發展狀況
     published_date: null
     publisher: 百容電子股份有限公司
     quote_check: found
-    title: 百容電子股份有限公司及子公司民國115及114年第2季合併財務報告
-    url: https://www.ece.com.tw/uploads/invest/financial_report/2026/115Q2.pdf
+    title: 百容電子股份有限公司一一二年年報
+    url: https://www.ece.com.tw/uploads/invest/annual_report/2023_2483_2023_Annual_Report_C.pdf#page=6
   tw.2483#e9:
-    locator: 第20頁，附註十一子公司；本公司投資ECE USA列，2026年6月30日持股100%
+    locator: 印刷頁55，計劃開發之新產品
     published_date: null
     publisher: 百容電子股份有限公司
     quote_check: found
-    title: 百容電子股份有限公司及子公司民國115及114年第2季合併財務報告
-    url: https://www.ece.com.tw/uploads/invest/financial_report/2026/115Q2.pdf
+    title: 百容電子股份有限公司一一四年年報
+    url: https://www.ece.com.tw/uploads/invest/annual_report/2025_2483_2025_Annual_Report_C.pdf#page=59

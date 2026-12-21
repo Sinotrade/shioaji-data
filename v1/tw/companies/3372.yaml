@@ -26,33 +26,41 @@ chain_stage:
   stage_name: 封裝測試
   tier: downstream
 primary_chain_position: downstream
-summary_short: 提供半導體IC封裝與測試，以先進基板及導線架型封測服務為主要營收來源。
-summary_long: 典範主要提供半導體IC封裝與測試服務。2025年營收中，先進基板或導線架型積體封裝及測試占65.23%，傳統導線架型封裝及測試占31.30%，其他占3.47%。產品涵蓋TSOP、SOP、TQFP、QFN／DFN、LGA與記憶卡封裝，亦提供MEMS感測晶片封裝及晶片加工服務，後者包括晶圓減薄、切割、光學檢測與晶粒挑選。公司揭露封測產品用於無人機及低軌衛星裝置，並持續發展氮化鎵電源晶片模組封裝與測試。
+summary_short: 提供半導體封裝與測試服務，以先進基板或導線架型封測為主要營收來源。
+summary_long: 典範提供半導體後段封裝與測試服務。2025年營收約新臺幣10.99億元，先進基板或導線架型封測占65.23%，傳統導線架型封測占31.30%，其餘收入占3.47%。產品包括SOP、QFP、QFN、DFN、LGA及記憶卡封裝，也提供影像感測晶片封裝。創見資訊委託典範進行封裝加工與測試，2025年占典範銷貨淨額16.62%。2026年7月創見認購典範現金增資新股約600.3萬股，同年9月底持股11.87%。典範另揭露氮化鎵電源晶片模組封測開發成果，並已開發應用於無人機的多晶片平面網格陣列封裝。
 segments:
 - evidence_ids:
-  - e2
-  id: advanced_packaging_testing
+  - e02
+  id: advanced_osat
   name: 先進基板或導線架型積體封裝及測試
   period: '2025'
   revenue_share_pct: 65.23
 - evidence_ids:
-  - e3
-  id: traditional_packaging_testing
+  - e02
+  id: traditional_osat
   name: 傳統導線架型積體封裝及測試
   period: '2025'
   revenue_share_pct: 31.3
 - evidence_ids:
-  - e4
+  - e02
   id: other
   name: 其他
   period: '2025'
   revenue_share_pct: 3.47
-main_theme: theme.drone
+main_theme: theme.ai_server
 themes:
+- also: []
+  stage: chips
+  theme: theme.ai_server
+  tier: upstream
 - also: []
   stage: components
   theme: theme.drone
   tier: upstream
+- also: []
+  stage: application
+  theme: theme.sic
+  tier: downstream
 - also: []
   stage: components
   theme: theme.leo_satellite
@@ -69,6 +77,7 @@ relations:
     detail: 半導體封裝測試
     details:
     - 半導體封裝測試
+    - 導線架IC封測
     edge: e3193eaa60a00
     evidence_level: primary
     id: tw.2369
@@ -76,110 +85,476 @@ relations:
     ranking_basis: unranked
     share_basis: null
     share_pct: null
+    weight: 2
+  - as_of: '2026-10-05'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 導線架及基板型IC封測
+    details:
+    - 導線架及基板型IC封測
+    edge: eec41ace672cf
+    evidence_level: primary
+    id: org.spil
+    name: 矽品精密工業(股)公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
     weight: 1
+  - as_of: '2025-12-31'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 導線架IC封測
+    details:
+    - 導線架IC封測
+    edge: e21569cbb99c1
+    evidence_level: primary
+    id: tw.2329
+    name: 華泰
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2025-12-31'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 導線架及先進IC封測
+    details:
+    - 導線架及先進IC封測
+    edge: e597b143a50ac
+    evidence_level: primary
+    id: tw.2441
+    name: 超豐
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2025-12-31'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 先進IC封裝及測試
+    details:
+    - 先進IC封裝及測試
+    edge: e8300a6db6ff8
+    evidence_level: primary
+    id: tw.3711
+    name: 日月光投控
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  customers:
+  - as_of: '2025-12-31'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 半導體封裝加工與測試代工
+    details:
+    - 半導體封裝加工與測試代工
+    edge: e2b18bb108932
+    evidence_level: primary
+    id: tw.2451
+    name: 創見
+    ranking_basis: disclosed
+    share_basis: revenue
+    share_pct: 16.62
+    weight: 1
+  suppliers:
+  - as_of: '2025-12-31'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 封裝基板
+    details:
+    - 封裝基板
+    edge: e6f84f55d99a1
+    evidence_level: primary
+    id: org.fastprint
+    name: FASTPRINT
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2025-12-31'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 封裝用金線
+    details:
+    - 封裝用金線
+    edge: e2dec3b0a6a61
+    evidence_level: primary
+    id: org.heraeus
+    name: Heraeus
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2025-12-31'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 封裝用導線架
+    details:
+    - 封裝用導線架
+    edge: e0ca690ebc96f
+    evidence_level: primary
+    id: org.lefram-technology
+    name: LeFrame
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2025-12-31'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 封裝用導線架
+    details:
+    - 封裝用導線架
+    edge: e211c2cfc5b15
+    evidence_level: primary
+    id: org.mitsui
+    name: Mitsui
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2025-12-31'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 封裝用銅線
+    details:
+    - 封裝用銅線
+    edge: e5b381e7584a4
+    evidence_level: primary
+    id: org.nippon
+    name: Nippon
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2025-12-31'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: IC塑膠承載盤
+    details:
+    - IC塑膠承載盤
+    edge: ede002ae82096
+    evidence_level: primary
+    id: org.sunrise-plastics-industry
+    name: 晨州塑膠工業股份有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2025-12-31'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 封裝用金線
+    details:
+    - 封裝用金線
+    edge: ea6377e1a32a6
+    evidence_level: primary
+    id: org.tanaka
+    name: Tanaka
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2025-12-31'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 封裝用樹脂
+    details:
+    - 封裝用樹脂
+    edge: e1e9ce61297cb
+    evidence_level: primary
+    id: org.台灣力森諾科
+    name: 台灣力森諾科
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2025-12-31'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 封裝用導線架
+    details:
+    - 封裝用導線架
+    edge: e8b79cd15945f
+    evidence_level: primary
+    id: org.復盛
+    name: 復盛
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2025-12-31'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 封裝用導線架與樹脂
+    details:
+    - 封裝用導線架與樹脂
+    edge: e72fc28707764
+    evidence_level: primary
+    id: org.長華
+    name: 長華
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-09-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 代工原物料與商品銷售
+    details:
+    - 代工原物料與商品銷售
+    edge: ec5234e75e471
+    evidence_level: primary
+    id: tw.2451
+    name: 創見
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  transactions:
+  - amount: 新臺幣100,858仟元
+    as_of: '2026-09-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 創見認購典範現金增資新股
+    details:
+    - 創見認購典範現金增資新股
+    edge: e69470fe67121
+    event_date: '2026-07-21'
+    events:
+    - amount: 新臺幣100,858仟元
+      detail: 創見認購典範現金增資新股
+      event_date: '2026-07-21'
+    evidence_level: primary
+    id: tw.2451
+    name: 創見
+    ranking_basis: unranked
+    role: seller
+    share_basis: null
+    share_pct: null
+    weight: 1
+unresolved_mentions:
+- 114年度年報以乙、丙代稱的主要銷貨客戶
+- 115年第一季新增列示的代號丁客戶
+- 年報以B、D、E、F代稱的主要進貨廠商
+- 年報所稱長華、復盛、Mitsui、FASTPRINT、Heraeus、TANA…
+- 無人機、低軌衛星裝置及AI伺服器相關封測客戶
 website: http://www.ticp.com.tw
 tax_id: '22101544'
 incorporated: '1998-07-14'
 listed: '2005-12-16'
-as_of: '2026-10-23'
+as_of: '2026-12-20'
 confidence: ai_cross_checked
 has_research: true
 evidence:
-  tw.3372#e1:
-    locator: 公司基本資料表：公司名稱、股票代號、統一編號及主要經營業務
+  tw.3372#e02:
+    locator: PDF第53頁，4.1.1主要產品之營業比重
+    published_date: '2026-05-22'
+    publisher: 台灣典範半導體股份有限公司
+    quote_check: found
+    title: 114年度年報
+    url: https://www.ticp.com.tw/portals/0/Files/%E5%85%AC%E5%8F%B8%E5%B9%B4%E5%A0%B1/114%E5%B9%B4%E5%B9%B4%E5%A0%B1_ch.pdf#page=53
+  tw.3372#e03:
+    locator: 3372典範所屬產業鏈
+    published_date: null
+    publisher: 證券櫃檯買賣中心
+    quote_check: found
+    title: 個體公司所屬產業鏈
+    url: https://ic.tpex.org.tw/company_chain.php?stk_code=3372
+  tw.3372#e04:
+    locator: 產業鏈簡介首段
+    published_date: null
+    publisher: 證券櫃檯買賣中心
+    quote_check: found
+    title: 半導體產業鏈簡介
+    url: https://ic.tpex.org.tw/introduce.php?ic=D000
+  tw.3372#e05:
+    locator: 導線架型封裝說明
     published_date: null
     publisher: 台灣典範半導體股份有限公司
     quote_check: found
-    title: 公司基本資料
-    url: https://www.ticp.com.tw/zh-tw/tw_company
+    title: Products
+    url: https://www.ticp.com.tw/en-us/Products
+  tw.3372#e06:
+    locator: 基板型封裝說明
+    published_date: null
+    publisher: 台灣典範半導體股份有限公司
+    quote_check: found
+    title: Products
+    url: https://www.ticp.com.tw/en-us/Products
+  tw.3372#e07:
+    locator: Image Sensor產品列
+    published_date: null
+    publisher: 證券櫃檯買賣中心
+    quote_check: found
+    title: 典範主要產品
+    url: https://ic.tpex.org.tw/company_list.php?stk=3372&stkName=%E5%85%B8%E7%AF%84&t=company_product
+  tw.3372#e08:
+    locator: 第2頁，報告事項第三案
+    published_date: null
+    publisher: 台灣典範半導體股份有限公司
+    quote_check: found
+    title: 115年股東常會議事手冊
+    url: https://www.ticp.com.tw/portals/0/Files/%E8%82%A1%E6%9D%B1%E6%9C%83/115%E5%B9%B4%E8%82%A1%E6%9D%B1%E6%9C%83%E8%AD%B0%E4%BA%8B%E6%89%8B%E5%86%8A_ch.pdf#page=4
+  tw.3372#e09:
+    locator: PDF第59頁，4.2.4主要銷貨客戶，114年度第2列
+    published_date: '2026-05-22'
+    publisher: 台灣典範半導體股份有限公司
+    quote_check: found
+    title: 114年度年報
+    url: https://www.ticp.com.tw/portals/0/Files/%E5%85%AC%E5%8F%B8%E5%B9%B4%E5%A0%B1/114%E5%B9%B4%E5%B9%B4%E5%A0%B1_ch.pdf#page=59
   tw.3372#e10:
-    locator: 頁42，3.1創新研發，現有產品
-    published_date: null
-    publisher: 台灣典範半導體股份有限公司
+    locator: 第31頁，採用權益法投資的關係性質
+    published_date: '2026-03-04'
+    publisher: 創見資訊股份有限公司
     quote_check: found
-    title: 2025年永續報告書
-    url: https://www.ticp.com.tw/portals/0/Files/ESG/2025%E5%B9%B4ESG%E6%B0%B8%E7%BA%8C%E5%A0%B1%E5%91%8A%E6%9B%B8.pdf
+    title: 創見資訊114年度合併財務報告
+    url: https://tw.transcend-info.com/Abouts/dwFile/%28%E5%90%88%E4%BD%B5%29202512_2451.pdf#page=31
   tw.3372#e11:
-    locator: 印刷頁51，4.1.3技術及研發概況，開發成功之技術或產品第c項
-    published_date: '2026-04-24'
-    publisher: 台灣典範半導體股份有限公司
-    quote_check: found
-    title: 114年度年報
-    url: https://cdn.financialreports.eu/financialreports/media/filings/72870/2026/RNS/72870_rns_2026-05-22_91575be5-a1be-4bdf-bc60-8c5c52f895fb.pdf
+    locator: 第37頁，關係人交易，115年前三季商品銷售
+    published_date: '2026-11-06'
+    publisher: 創見資訊股份有限公司
+    quote_check: unreachable
+    title: 創見資訊115年第三季合併財務報告
+    url: https://financialfilings.com/filings/transcend-2451/interim-quarterly-report/2026/75804919/
   tw.3372#e12:
-    locator: 印刷頁1，封測產品終端應用；印刷頁51另列TLGA產品應用無人機
-    published_date: '2026-04-24'
-    publisher: 台灣典範半導體股份有限公司
-    quote_check: found
-    title: 114年度年報
-    url: https://cdn.financialreports.eu/financialreports/media/filings/72870/2026/RNS/72870_rns_2026-05-22_91575be5-a1be-4bdf-bc60-8c5c52f895fb.pdf
+    locator: 第20頁，採用權益法之投資
+    published_date: '2026-11-06'
+    publisher: 創見資訊股份有限公司
+    quote_check: unreachable
+    title: 創見資訊115年第三季合併財務報告
+    url: https://financialfilings.com/filings/transcend-2451/interim-quarterly-report/2026/75804919/
   tw.3372#e13:
-    locator: 印刷頁53，產業垂直分工說明
-    published_date: '2026-04-24'
-    publisher: 台灣典範半導體股份有限公司
-    quote_check: not_found
-    title: 114年度年報
-    url: https://cdn.financialreports.eu/financialreports/media/filings/72870/2026/RNS/72870_rns_2026-05-22_91575be5-a1be-4bdf-bc60-8c5c52f895fb.pdf
+    locator: 第20頁，採用權益法之投資
+    published_date: '2026-11-06'
+    publisher: 創見資訊股份有限公司
+    quote_check: unreachable
+    title: 創見資訊115年第三季合併財務報告
+    url: https://financialfilings.com/filings/transcend-2451/interim-quarterly-report/2026/75804919/
   tw.3372#e14:
-    locator: 頁42，3.1創新研發，新開發產品
-    published_date: null
+    locator: 公開資訊觀測站公告原文，發生緣由
+    published_date: '2026-07-21'
     publisher: 台灣典範半導體股份有限公司
     quote_check: found
-    title: 2025年永續報告書
-    url: https://www.ticp.com.tw/portals/0/Files/ESG/2025%E5%B9%B4ESG%E6%B0%B8%E7%BA%8C%E5%A0%B1%E5%91%8A%E6%9B%B8.pdf
-  tw.3372#e2:
-    locator: 印刷頁49，主要產品之營業比重，先進基板或導線架型積體封裝及測試列
-    published_date: '2026-04-24'
+    title: 本公司115年現金增資收足股款暨增資基準日公告
+    url: https://www.tenmz.com/stocks/3372/announcements/1150715-1
+  tw.3372#e15:
+    locator: 公開資訊觀測站公告原文，第十四項
+    published_date: '2026-03-03'
+    publisher: 台灣典範半導體股份有限公司
+    quote_check: found
+    title: 公告本公司董事會重要決議事項
+    url: https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=cb45f672-df11-455d-a126-517d4ddb4049&c=MB00
+  tw.3372#e16:
+    locator: 第35頁，重大之期後事項第二項，金額單位為新臺幣仟元
+    published_date: '2026-03-03'
+    publisher: 台灣典範半導體股份有限公司
+    quote_check: found
+    title: 典範114年度財務報告
+    url: https://www.ticp.com.tw/portals/0/Files/%E8%B2%A1%E5%8B%99%E5%A0%B1%E5%91%8A/114Q4%E8%B2%A1%E5%A0%B1.pdf#page=35
+  tw.3372#e17:
+    locator: PDF第58頁，4.2.3主要原料之供應狀況
+    published_date: '2026-05-22'
     publisher: 台灣典範半導體股份有限公司
     quote_check: found
     title: 114年度年報
-    url: https://cdn.financialreports.eu/financialreports/media/filings/72870/2026/RNS/72870_rns_2026-05-22_91575be5-a1be-4bdf-bc60-8c5c52f895fb.pdf
-  tw.3372#e3:
-    locator: 印刷頁49，主要產品之營業比重，傳統導線架型積體封裝及測試列
-    published_date: '2026-04-24'
+    url: https://www.ticp.com.tw/portals/0/Files/%E5%85%AC%E5%8F%B8%E5%B9%B4%E5%A0%B1/114%E5%B9%B4%E5%B9%B4%E5%A0%B1_ch.pdf#page=58
+  tw.3372#e18:
+    locator: PDF第58頁，4.2.3主要原料之供應狀況
+    published_date: '2026-05-22'
     publisher: 台灣典範半導體股份有限公司
     quote_check: found
     title: 114年度年報
-    url: https://cdn.financialreports.eu/financialreports/media/filings/72870/2026/RNS/72870_rns_2026-05-22_91575be5-a1be-4bdf-bc60-8c5c52f895fb.pdf
-  tw.3372#e4:
-    locator: 印刷頁49，主要產品之營業比重，其他列
-    published_date: '2026-04-24'
+    url: https://www.ticp.com.tw/portals/0/Files/%E5%85%AC%E5%8F%B8%E5%B9%B4%E5%A0%B1/114%E5%B9%B4%E5%B9%B4%E5%A0%B1_ch.pdf#page=58
+  tw.3372#e19:
+    locator: 公司簡介
+    published_date: null
+    publisher: 利汎科技股份有限公司
+    quote_check: found
+    title: 利汎科技股份有限公司
+    url: https://www.lefram.com.tw/
+  tw.3372#e20:
+    locator: PDF第58頁，4.2.3主要原料之供應狀況
+    published_date: '2026-05-22'
     publisher: 台灣典範半導體股份有限公司
     quote_check: found
     title: 114年度年報
-    url: https://cdn.financialreports.eu/financialreports/media/filings/72870/2026/RNS/72870_rns_2026-05-22_91575be5-a1be-4bdf-bc60-8c5c52f895fb.pdf
-  tw.3372#e5:
-    locator: 產品規格表
+    url: https://www.ticp.com.tw/portals/0/Files/%E5%85%AC%E5%8F%B8%E5%B9%B4%E5%A0%B1/114%E5%B9%B4%E5%B9%B4%E5%A0%B1_ch.pdf#page=58
+  tw.3372#e21:
+    locator: PDF第58頁，4.2.3主要原料之供應狀況
+    published_date: '2026-05-22'
+    publisher: 台灣典範半導體股份有限公司
+    quote_check: found
+    title: 114年度年報
+    url: https://www.ticp.com.tw/portals/0/Files/%E5%85%AC%E5%8F%B8%E5%B9%B4%E5%A0%B1/114%E5%B9%B4%E5%B9%B4%E5%A0%B1_ch.pdf#page=58
+  tw.3372#e22:
+    locator: PDF第121頁，工廠登記編號99636263
+    published_date: null
+    publisher: 經濟部
+    quote_check: found
+    title: 臺中市塑膠製品製造業工廠名錄
+    url: https://www.moea.gov.tw/MNS/DOS/content/wHandMenuFile.ashx?file_id=40362#page=121
+  tw.3372#e23:
+    locator: PDF第54頁，4.1.2競爭情形
+    published_date: '2026-05-22'
+    publisher: 台灣典範半導體股份有限公司
+    quote_check: found
+    title: 114年度年報
+    url: https://www.ticp.com.tw/portals/0/Files/%E5%85%AC%E5%8F%B8%E5%B9%B4%E5%A0%B1/114%E5%B9%B4%E5%B9%B4%E5%A0%B1_ch.pdf#page=54
+  tw.3372#e24:
+    locator: PDF第10頁，1.1公司簡介
+    published_date: null
+    publisher: 日月光投資控股股份有限公司
+    quote_check: not_found
+    title: 日月光投控2018企業社會責任報告書
+    url: https://www.aseglobal.com/ch/pdf/ASEH_2018_CSR_CH_Final.pdf#page=10
+  tw.3372#e25:
+    locator: 公司業務及產品
+    published_date: null
+    publisher: 矽品精密工業股份有限公司
+    quote_check: found
+    title: 矽品導覽
+    url: https://spil.com.tw/zh-TW/About/Overview
+  tw.3372#e26:
+    locator: 國內外競爭廠商，頁面更新於2026年10月5日
+    published_date: null
+    publisher: MoneyDJ理財網
+    quote_check: found
+    title: 台灣典範半導體股份有限公司
+    url: https://www.moneydj.com/KMDJ/Wiki/WikiViewer.aspx?KeyID=46924d92-cb83-415b-af99-1fe38e17ac38
+  tw.3372#e27:
+    locator: 第42頁，開發成功之技術或產品
+    published_date: '2026-08-25'
+    publisher: 台灣典範半導體股份有限公司
+    quote_check: unreachable
+    title: 2025年度永續報告書
+    url: https://financialfilings.com/filings/taiwan-ic-packaging-corporation/environmental-social-information/2026/73394278/
+  tw.3372#e28:
+    locator: 第68頁，能源消耗與封裝產品研發
+    published_date: '2026-08-25'
+    publisher: 台灣典範半導體股份有限公司
+    quote_check: unreachable
+    title: 2025年度永續報告書
+    url: https://financialfilings.com/filings/taiwan-ic-packaging-corporation/environmental-social-information/2026/73394278/
+  tw.3372#e29:
+    locator: PDF第55頁，4.1.3開發成功之技術或產品
+    published_date: '2026-05-22'
+    publisher: 台灣典範半導體股份有限公司
+    quote_check: found
+    title: 114年度年報
+    url: https://www.ticp.com.tw/portals/0/Files/%E5%85%AC%E5%8F%B8%E5%B9%B4%E5%A0%B1/114%E5%B9%B4%E5%B9%B4%E5%A0%B1_ch.pdf#page=55
+  tw.3372#e30:
+    locator: 第4頁，營業報告書，未來公司發展策略
     published_date: null
     publisher: 台灣典範半導體股份有限公司
     quote_check: found
-    title: TSOP
-    url: https://www.ticp.com.tw/zh-tw/tw_TSOP
-  tw.3372#e6:
-    locator: 產品規格表
+    title: 115年股東常會議事手冊
+    url: https://www.ticp.com.tw/portals/0/Files/%E8%82%A1%E6%9D%B1%E6%9C%83/115%E5%B9%B4%E8%82%A1%E6%9D%B1%E6%9C%83%E8%AD%B0%E4%BA%8B%E6%89%8B%E5%86%8A_ch.pdf#page=6
+  tw.3372#e31:
+    locator: PDF第6頁，營業報告書，未來公司發展策略
     published_date: null
     publisher: 台灣典範半導體股份有限公司
     quote_check: found
-    title: SOP
-    url: https://www.ticp.com.tw/zh-tw/tw_SOP
-  tw.3372#e7:
-    locator: 產品規格表
-    published_date: null
-    publisher: 台灣典範半導體股份有限公司
-    quote_check: found
-    title: TQFP
-    url: https://www.ticp.com.tw/zh-tw/TQFP
-  tw.3372#e8:
-    locator: 產品介紹標題及規格表
-    published_date: null
-    publisher: 台灣典範半導體股份有限公司
-    quote_check: found
-    title: QFN/DFN
-    url: https://www.ticp.com.tw/zh-tw/QFNDFN
-  tw.3372#e9:
-    locator: 產品介紹標題及LGA規格表
-    published_date: null
-    publisher: 台灣典範半導體股份有限公司
-    quote_check: found
-    title: LGA/Memory Card
-    url: https://www.ticp.com.tw/zh-tw/LGAMemoryCard
+    title: 114年股東常會議事手冊
+    url: https://www.ticp.com.tw/portals/0/Files/%E8%82%A1%E6%9D%B1%E6%9C%83/114%E5%B9%B4%E8%82%A1%E6%9D%B1%E6%9C%83%E8%AD%B0%E4%BA%8B%E6%89%8B%E5%86%8A_ch.pdf#page=6

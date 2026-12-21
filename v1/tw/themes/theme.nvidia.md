@@ -4,7 +4,7 @@
 
 - 英文：NVIDIA Supply Chain
 - 別名：NVIDIA、輝達
-- 成員：77 家
+- 成員：78 家
 - 完整成員與證據見同目錄同名 YAML，或 themes.json
 
 ## 晶圓與封測（上游，3 家）
@@ -62,7 +62,7 @@
 | [8210](../companies/8210.md) | 勤誠 | NVIDIA MGX平台機構方案 |
 | [8996](../companies/8996.md) | 高力 | 子公司高力熱能科技之Vera Rubin NVL72參考設計相容Manifold |
 
-## 系統與機櫃（下游，34 家）
+## 系統與機櫃（下游，35 家）
 
 | 代號 | 名稱 | 說明 |
 | --- | --- | --- |
@@ -84,6 +84,7 @@
 | [3231](../companies/3231.md) | 緯創 | NVIDIA最終產品代工 |
 | [3479](../companies/3479.md) | 安勤 | NVIDIA Jetson邊緣AI系統 |
 | [3515](../companies/3515.md) | 華擎 | 子公司永擎整合NVIDIA GPU伺服器 |
+| [3564](../companies/3564.md) | 其陽 | NVIDIA認證邊緣AI系統 |
 | [3594](../companies/3594.md) | 磐儀 | NVIDIA Jetson邊緣AI系統 |
 | [3693](../companies/3693.md) | 營邦 | NVIDIA STX系統生態合作 |
 | [3706](../companies/3706.md) | 神達 | NVIDIA MGX架構AI伺服器 |

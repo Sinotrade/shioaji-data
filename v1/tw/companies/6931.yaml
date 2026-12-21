@@ -26,41 +26,100 @@ chain_stage:
   stage_name: 通路與醫療服務
   tier: downstream
 primary_chain_position: downstream
-summary_short: 以住宿式、社區式及居家式長期照顧服務為主要收入來源。
-summary_long: 青松健康及子公司以長期照顧服務為主要業務，涵蓋住宿式、社區式與居家式照顧，2025年度合計占營收94.51%。住宿式提供24小時自費機構照顧；社區式包括日間照顧中心、小規模多機能與團體家屋；居家式則提供到府服務。集團另提供裝修設計、不動產租賃及照顧耗材等服務，其中裝修設計與不動產租賃分別占營收3.14%及1.45%。青松長照社團法人為旗下子公司，長照服務收入為集團主要營收來源。
+summary_short: 以日間照顧、到宅照顧及住宿式長照服務為主要收入來源。
+summary_long: 青松健康及子公司提供社區式、居家式與住宿式長期照顧服務，2025 年合計占營收 94.51%。社區式服務包括日間照顧、小規模多機能及團體家屋，居家式服務由照服員到宅提供，住宿式機構提供二十四小時照顧。集團另有室內裝修設計、不動產租賃、照顧耗材銷售及管理顧問收入，其中裝修設計與不動產租賃分別占 2025 年營收 3.14% 與 1.45%。青松健康取得家天使照顧媒合平台在中部五縣市的代理權，並於 2026 年取得居家長照業者馨瀅股份有限公司 51% 股權。
 segments:
 - evidence_ids:
-  - e03
-  id: seg.long_term_care
+  - e01
+  id: long_term_care
   name: 長期照顧服務
-  period: 2025年度
+  period: '2025'
   revenue_share_pct: 94.51
 - evidence_ids:
   - e04
-  id: seg.interior_design
+  id: interior_design
   name: 裝修設計服務
-  period: 2025年度
+  period: '2025'
   revenue_share_pct: 3.14
 - evidence_ids:
   - e05
-  id: seg.property_leasing
+  id: property_leasing
   name: 不動產租賃
-  period: 2025年度
+  period: '2025'
   revenue_share_pct: 1.45
 - evidence_ids:
   - e06
-  id: seg.other
+  - e07
+  id: other_services
   name: 其他
-  period: 2025年度
+  period: '2025'
   revenue_share_pct: 0.9
 relations:
-  subsidiaries:
-  - as_of: '2025-12-31'
+  customers:
+  - as_of: 2026-09
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 子公司
+    detail: 集團內不動產租賃
     details:
-    - 子公司
+    - 集團內不動產租賃
+    edge: eacc6e90ab237
+    evidence_level: primary
+    id: org.qingsong-long-term-care
+    name: 青松長照社團法人
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  partners:
+  - as_of: 2025-03
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 住宿機構智慧照顧技術聯盟
+    details:
+    - 住宿機構智慧照顧技術聯盟
+    edge: e832b446aeae9
+    evidence_level: media
+    id: org.hi-health
+    name: 滙嘉健康生活科技股份有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2024-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 家天使照顧媒合平台區域代理
+    details:
+    - 家天使照顧媒合平台區域代理
+    edge: e123381521a72
+    evidence_level: primary
+    id: org.home-angel
+    name: 廣和順科技股份有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2025-11-12'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 住宿式長照策略合作計畫
+    details:
+    - 住宿式長照策略合作計畫
+    edge: e426d1f6159d2
+    evidence_level: primary
+    id: org.sunshine-nursing-home-taichung
+    name: 陽光護理之家
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  subsidiaries:
+  - as_of: '2026-09-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 長照服務子公司
+    details:
+    - 長照服務子公司
     edge: ecc20ad56025d
     evidence_level: primary
     id: org.daling-qingsong
@@ -69,12 +128,12 @@ relations:
     share_basis: null
     share_pct: null
     weight: 1
-  - as_of: '2025-12-31'
+  - as_of: '2026-09-30'
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 子公司
+    detail: 長照服務子公司
     details:
-    - 子公司
+    - 長照服務子公司
     edge: ebf7a23a5591f
     evidence_level: primary
     id: org.qingsong-daguan
@@ -83,12 +142,12 @@ relations:
     share_basis: null
     share_pct: null
     weight: 1
-  - as_of: '2025-12-31'
+  - as_of: '2026-09-30'
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 子公司
+    detail: 長照服務子公司
     details:
-    - 子公司
+    - 長照服務子公司
     edge: e2d8916c11b04
     evidence_level: primary
     id: org.qingsong-dawu
@@ -97,12 +156,12 @@ relations:
     share_basis: null
     share_pct: null
     weight: 1
-  - as_of: '2025-12-31'
+  - as_of: '2026-09-30'
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 子公司
+    detail: 長照服務子公司
     details:
-    - 子公司
+    - 長照服務子公司
     edge: e70a117562f40
     evidence_level: primary
     id: org.qingsong-huashan
@@ -111,12 +170,12 @@ relations:
     share_basis: null
     share_pct: null
     weight: 1
-  - as_of: '2025-12-31'
+  - as_of: '2026-09-30'
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 子公司
+    detail: 長期照顧服務子公司
     details:
-    - 子公司
+    - 長期照顧服務子公司
     edge: eed32b85bd598
     evidence_level: primary
     id: org.qingsong-long-term-care
@@ -125,12 +184,12 @@ relations:
     share_basis: null
     share_pct: null
     weight: 1
-  - as_of: '2025-12-31'
+  - as_of: '2026-09-30'
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 子公司
+    detail: 長照服務子公司
     details:
-    - 子公司
+    - 長照服務子公司
     edge: eb1b111999ee5
     evidence_level: primary
     id: org.qingsong-shalu
@@ -139,12 +198,12 @@ relations:
     share_basis: null
     share_pct: null
     weight: 1
-  - as_of: '2025-12-31'
+  - as_of: '2026-09-30'
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 間接子公司（孫公司）
+    detail: 大齡青松控制的間接子公司
     details:
-    - 間接子公司（孫公司）
+    - 大齡青松控制的間接子公司
     edge: e7b37ea58d313
     evidence_level: primary
     id: org.taiwan-daling-long-term-care
@@ -153,74 +212,575 @@ relations:
     share_basis: null
     share_pct: null
     weight: 1
-  - as_of: '2025-12-31'
+  - as_of: '2026-09-30'
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 子公司
+    detail: 居家長照子公司
     details:
-    - 子公司
-    edge: e131be67be5cb
+    - 居家長照子公司
+    edge: e34d5bca589ad
     evidence_level: primary
-    id: org.yihe-interior-decoration
+    id: org.xinying-home-care
+    name: 馨瀅股份有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-09-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 室內裝修子公司
+    details:
+    - 室內裝修子公司
+    edge: e99e93a45bd4c
+    evidence_level: primary
+    id: org.yihe-interior
     name: 宜和室內裝修股份有限公司
     ranking_basis: unranked
     share_basis: null
     share_pct: null
     weight: 1
+  suppliers:
+  - as_of: 2025-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 室內裝修工程統包
+    details:
+    - 室內裝修工程統包
+    edge: eb67bf3188241
+    evidence_level: primary
+    id: org.信佳工程行
+    name: 信佳工程行
+    ranking_basis: disclosed
+    share_basis: purchases
+    share_pct: 26.05
+    weight: 1
+  - as_of: 2026-03
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 系統廚櫃及裝修板材
+    details:
+    - 系統廚櫃及裝修板材
+    edge: e76c4ab18aeb9
+    evidence_level: primary
+    id: org.yupao-system
+    name: 御寶系統廚櫃股份有限公司
+    ranking_basis: disclosed
+    share_basis: purchases
+    share_pct: 18.1
+    weight: 1
+  - as_of: 2024-09
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 成人紙尿褲及看護墊
+    details:
+    - 成人紙尿褲及看護墊
+    edge: eee6e6c7e33f9
+    evidence_level: primary
+    id: org.ren-hung
+    name: 仁宏醫療器材有限公司
+    ranking_basis: disclosed
+    share_basis: purchases
+    share_pct: 4.97
+    weight: 1
+  - as_of: 2026-01
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 長照設施營造工程
+    details:
+    - 長照設施營造工程
+    edge: e996a9ce5f1ca
+    evidence_level: media
+    id: org.liwen-construction
+    name: 立穩營造
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  transactions:
+  - amount: 新臺幣92,458千元
+    as_of: '2026-11-11'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 轉租臺南永康診所場地
+    details:
+    - 轉租臺南永康診所場地
+    - 提前終止臺中北區健行路原租約
+    edge: e825c6e365bf0
+    event_date: '2024-08-12'
+    events:
+    - amount: 新臺幣12,901,351元
+      detail: 提前終止臺中北區健行路原租約
+      event_date: '2026-11-11'
+    - amount: 新臺幣92,458千元
+      detail: 轉租臺南永康診所場地
+      event_date: '2024-08-12'
+    evidence_level: primary
+    id: org.7doctors
+    name: 七醫健康股份有限公司
+    ranking_basis: unranked
+    role: seller
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: 新臺幣34,873,612元
+    as_of: '2026-11-11'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 承租臺中北區健行路四至六樓
+    details:
+    - 承租臺中北區健行路四至六樓
+    edge: ea74f7ceb8a75
+    event_date: '2026-11-11'
+    events:
+    - amount: 新臺幣34,873,612元
+      detail: 承租臺中北區健行路四至六樓
+      event_date: '2026-11-11'
+    evidence_level: primary
+    id: org.7doctors
+    name: 七醫健康股份有限公司
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: null
+    as_of: 2024-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 加碼青松大武股權
+    details:
+    - 加碼青松大武股權
+    edge: e2593f0a799cb
+    event_date: '2024-12-23'
+    events:
+    - amount: null
+      detail: 加碼青松大武股權
+      event_date: '2024-12-23'
+    evidence_level: primary
+    id: org.haoshiduo-international
+    name: 好事多國際有限公司
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: null
+    as_of: 2024-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 加碼青松達觀股權
+    details:
+    - 加碼青松達觀股權
+    edge: eac7b2443786a
+    event_date: '2024-12-23'
+    events:
+    - amount: null
+      detail: 加碼青松達觀股權
+      event_date: '2024-12-23'
+    evidence_level: primary
+    id: org.jiafukang
+    name: 佳馥康有限公司
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: 新臺幣612千元
+    as_of: '2026-01-01'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 取得馨瀅控制權
+    details:
+    - 取得馨瀅控制權
+    edge: e2e38bfa5e169
+    event_date: '2025-11-12'
+    events:
+    - amount: 新臺幣612千元
+      detail: 取得馨瀅控制權
+      event_date: '2025-11-12'
+    evidence_level: primary
+    id: org.xinying-home-care
+    name: 馨瀅股份有限公司
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: 新臺幣54,805千元
+    as_of: 2025-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 取得租賃使用權資產
+    details:
+    - 取得租賃使用權資產
+    edge: e8d0b14952450
+    event_date: null
+    events:
+    - amount: 新臺幣54,805千元
+      detail: 取得租賃使用權資產
+      event_date: null
+    evidence_level: primary
+    id: org.yousheng
+    name: 有盛股份有限公司
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+unresolved_mentions:
+- 長期照顧服務的一般銀髮客戶，年報以客群統稱。
+- 2025 年住宿式長照合作案的葉姓自然人，年報遮蔽姓名。
+- 長愛股份有限公司部分股權的李姓買方，年報遮蔽姓名。
+- 燕巢青松住宿長照機構資產買方，財報以他人稱之。
 website: https://www.qingsong.com.tw/
 tax_id: '28659672'
 incorporated: '2007-05-07'
 listed: '2025-01-15'
-as_of: '2026-10-23'
+as_of: '2026-12-20'
 confidence: ai_cross_checked
 has_research: true
 evidence:
+  tw.6931#e01:
+    locator: 第 56 頁，2025 年營業比重
+    published_date: '2026-06-02'
+    publisher: 青松健康股份有限公司
+    quote_check: found
+    title: 青松健康 114 年度年報
+    url: https://cdn.financialreports.eu/financialreports/media/filings/52666/2026/RNS/52666_rns_2026-06-02_7e44538c-5d42-4858-bf99-e218d50b0ad3.pdf#page=60
   tw.6931#e02:
-    locator: 公司目前服務項目
+    locator: 公司目前服務項目，社區式
     published_date: null
     publisher: 青松健康股份有限公司
     quote_check: found
     title: 主營事業或產品、服務介紹
     url: https://www.qingsong.com.tw/investor/government/material/service
   tw.6931#e03:
-    locator: 第56頁／營業比重／長期照顧服務列／114年度營業收入淨額及比重
-    published_date: '2026-05-08'
+    locator: 公司目前服務項目，住宿式
+    published_date: null
     publisher: 青松健康股份有限公司
-    quote_check: unreachable
-    title: 青松健康股份有限公司114年度年報
-    url: https://financialfilings.com/filings/qing-song-6931/annual-report/2026/47933643/
+    quote_check: found
+    title: 主營事業或產品、服務介紹
+    url: https://www.qingsong.com.tw/investor/government/material/service
   tw.6931#e04:
-    locator: 第56頁／營業比重／裝修設計服務列／114年度營業收入淨額及比重
-    published_date: '2026-05-08'
+    locator: 第 56 頁，2025 年營業比重
+    published_date: '2026-06-02'
     publisher: 青松健康股份有限公司
-    quote_check: unreachable
-    title: 青松健康股份有限公司114年度年報
-    url: https://financialfilings.com/filings/qing-song-6931/annual-report/2026/47933643/
+    quote_check: found
+    title: 青松健康 114 年度年報
+    url: https://cdn.financialreports.eu/financialreports/media/filings/52666/2026/RNS/52666_rns_2026-06-02_7e44538c-5d42-4858-bf99-e218d50b0ad3.pdf#page=60
   tw.6931#e05:
-    locator: 第56頁／營業比重／不動產租賃列／114年度營業收入淨額及比重
-    published_date: '2026-05-08'
+    locator: 第 56 頁，2025 年營業比重
+    published_date: '2026-06-02'
     publisher: 青松健康股份有限公司
-    quote_check: unreachable
-    title: 青松健康股份有限公司114年度年報
-    url: https://financialfilings.com/filings/qing-song-6931/annual-report/2026/47933643/
+    quote_check: found
+    title: 青松健康 114 年度年報
+    url: https://cdn.financialreports.eu/financialreports/media/filings/52666/2026/RNS/52666_rns_2026-06-02_7e44538c-5d42-4858-bf99-e218d50b0ad3.pdf#page=60
   tw.6931#e06:
-    locator: 第56頁／營業比重／其他列／114年度營業收入淨額及比重
-    published_date: '2026-05-08'
+    locator: 第 56 頁，2025 年營業比重
+    published_date: '2026-06-02'
     publisher: 青松健康股份有限公司
-    quote_check: unreachable
-    title: 青松健康股份有限公司114年度年報
-    url: https://financialfilings.com/filings/qing-song-6931/annual-report/2026/47933643/
+    quote_check: found
+    title: 青松健康 114 年度年報
+    url: https://cdn.financialreports.eu/financialreports/media/filings/52666/2026/RNS/52666_rns_2026-06-02_7e44538c-5d42-4858-bf99-e218d50b0ad3.pdf#page=60
   tw.6931#e07:
-    locator: 第39頁／附註七（一）關係人名稱及關係
-    published_date: '2026-03-16'
+    locator: 第 56 頁，營業比重註 2
+    published_date: '2026-06-02'
     publisher: 青松健康股份有限公司
-    quote_check: unreachable
-    title: 青松健康股份有限公司114年度及113年度個體財務報告
-    url: https://financialfilings.com/filings/qing-song-6931/annual-report/2026/46368021/
+    quote_check: found
+    title: 青松健康 114 年度年報
+    url: https://cdn.financialreports.eu/financialreports/media/filings/52666/2026/RNS/52666_rns_2026-06-02_7e44538c-5d42-4858-bf99-e218d50b0ad3.pdf#page=60
   tw.6931#e08:
-    locator: 第40頁／附註七（一）關係人名稱及關係
+    locator: 青松服務，居家式
+    published_date: null
+    publisher: 青松健康股份有限公司
+    quote_check: found
+    title: 青松健康官網
+    url: https://www.qingsong.com.tw/
+  tw.6931#e09:
+    locator: 第 72 頁，主要進銷貨客戶名單，2025 年及 2026 年第一季欄
+    published_date: '2026-06-02'
+    publisher: 青松健康股份有限公司
+    quote_check: found
+    title: 青松健康 114 年度年報
+    url: https://cdn.financialreports.eu/financialreports/media/filings/52666/2026/RNS/52666_rns_2026-06-02_7e44538c-5d42-4858-bf99-e218d50b0ad3.pdf#page=76
+  tw.6931#e10:
+    locator: 承銷商評估報告，統包廠商信佳
+    published_date: null
+    publisher: 青松健康股份有限公司
+    quote_check: found
+    title: 青松健康股票初次上市公開說明書訂價版
+    url: https://www.tcbs.com.tw/Data/UW/04-%E5%85%AC%E8%AA%AA%E6%9B%B8-%E9%9D%92%E6%9D%BE%E5%81%A5%E5%BA%B7-%E8%A8%82%E5%83%B9%E7%89%88.pdf#page=693
+  tw.6931#e11:
+    locator: 承銷商評估報告，系統櫃及板材供應商御寶
+    published_date: null
+    publisher: 青松健康股份有限公司
+    quote_check: found
+    title: 青松健康股票初次上市公開說明書訂價版
+    url: https://www.tcbs.com.tw/Data/UW/04-%E5%85%AC%E8%AA%AA%E6%9B%B8-%E9%9D%92%E6%9D%BE%E5%81%A5%E5%BA%B7-%E8%A8%82%E5%83%B9%E7%89%88.pdf#page=692
+  tw.6931#e12:
+    locator: 公司沿革
+    published_date: null
+    publisher: 御寶系統廚櫃股份有限公司
+    quote_check: found
+    title: 關於御寶
+    url: https://www.yupao.com.tw/about
+  tw.6931#e13:
+    locator: 承銷商評估報告，照護耗材供應商仁宏
+    published_date: null
+    publisher: 青松健康股份有限公司
+    quote_check: found
+    title: 青松健康股票初次上市公開說明書訂價版
+    url: https://www.tcbs.com.tw/Data/UW/04-%E5%85%AC%E8%AA%AA%E6%9B%B8-%E9%9D%92%E6%9D%BE%E5%81%A5%E5%BA%B7-%E8%A8%82%E5%83%B9%E7%89%88.pdf#page=693
+  tw.6931#e15:
+    locator: 第 41 頁，附註十三，母子公司間業務關係及重大交易往來
+    published_date: '2026-11-12'
+    publisher: 青松健康股份有限公司
+    quote_check: unreachable
+    title: 青松健康 115 年第三季合併財務報告
+    url: https://financialfilings.com/filings/qing-song-6931/interim-quarterly-report/2026/76175884/
+  tw.6931#e16:
+    locator: 第 10 頁，附註四，列入合併財務報告之子公司
+    published_date: '2026-11-12'
+    publisher: 青松健康股份有限公司
+    quote_check: unreachable
+    title: 青松健康 115 年第三季合併財務報告
+    url: https://financialfilings.com/filings/qing-song-6931/interim-quarterly-report/2026/76175884/
+  tw.6931#e17:
+    locator: 新聞稿標題
+    published_date: '2024-08-01'
+    publisher: 中央社訊息服務
+    quote_check: found
+    title: 青松健康取得家天使平台在台灣中部地區五縣市代理權
+    url: https://www.cna.com.tw/postwrite/chi/376950
+  tw.6931#e18:
+    locator: 公司資料
+    published_date: null
+    publisher: 廣和順科技股份有限公司
+    quote_check: found
+    title: 關於家天使
+    url: https://ghsha.com/aboutus
+  tw.6931#e19:
+    locator: 活動說明與適用縣市
+    published_date: '2024-12-12'
+    publisher: 廣和順科技股份有限公司
+    quote_check: found
+    title: 歡慶中部五縣市服務開通，平台限時大回饋!
+    url: https://ghsha.com/articles/715
+  tw.6931#e20:
+    locator: 正文第一段
+    published_date: '2025-03-25'
+    publisher: 台灣智慧醫療創新整合平台轉載工商時報
+    quote_check: found
+    title: 青松長照攜手滙嘉健康推動AI智慧照護
+    url: https://www.hst.org.tw/tw/story/content/5154
+  tw.6931#e21:
+    locator: 新創櫃公司介紹
+    published_date: null
+    publisher: 證券櫃檯買賣中心
+    quote_check: unreachable
+    title: 櫃買中心電子報第 186 期
+    url: https://nweb.tpex.org.tw/TPEX186/newstar_3.html
+  tw.6931#e22:
+    locator: 第 46 頁，2025 年 11 月 12 日董事會第九案
+    published_date: '2026-06-02'
+    publisher: 青松健康股份有限公司
+    quote_check: found
+    title: 青松健康 114 年度年報
+    url: https://cdn.financialreports.eu/financialreports/media/filings/52666/2026/RNS/52666_rns_2026-06-02_7e44538c-5d42-4858-bf99-e218d50b0ad3.pdf#page=50
+  tw.6931#e23:
+    locator: 公開資訊觀測站重大訊息，第 2 至 5 項
+    published_date: '2025-11-12'
+    publisher: 青松健康股份有限公司，MoneyDJ 轉載
+    quote_check: found
+    title: 公告本公司與合作夥伴簽訂合作意向書
+    url: https://m.moneydj.com/f1a.aspx?a=7588a37c-de3e-4744-90be-08d3fa5792d1
+  tw.6931#e24:
+    locator: 正文，長照空間實績
+    published_date: '2026-01-06'
+    publisher: 經濟日報
+    quote_check: found
+    title: 從鴻勁精密到青松長照 立穩營造揭祕精準交付黑科技
+    url: https://money.udn.com/money/story/5612/9247004
+  tw.6931#e25:
+    locator: 第 10 頁，附註四，列入合併財務報告之子公司
+    published_date: '2026-11-12'
+    publisher: 青松健康股份有限公司
+    quote_check: unreachable
+    title: 青松健康 115 年第三季合併財務報告
+    url: https://financialfilings.com/filings/qing-song-6931/interim-quarterly-report/2026/76175884/
+  tw.6931#e26:
+    locator: 第 10 頁，附註四，列入合併財務報告之子公司
+    published_date: '2026-11-12'
+    publisher: 青松健康股份有限公司
+    quote_check: unreachable
+    title: 青松健康 115 年第三季合併財務報告
+    url: https://financialfilings.com/filings/qing-song-6931/interim-quarterly-report/2026/76175884/
+  tw.6931#e27:
+    locator: 第 10 頁，附註四，列入合併財務報告之子公司
+    published_date: '2026-11-12'
+    publisher: 青松健康股份有限公司
+    quote_check: unreachable
+    title: 青松健康 115 年第三季合併財務報告
+    url: https://financialfilings.com/filings/qing-song-6931/interim-quarterly-report/2026/76175884/
+  tw.6931#e28:
+    locator: 第 10 頁，附註四，列入合併財務報告之子公司
+    published_date: '2026-11-12'
+    publisher: 青松健康股份有限公司
+    quote_check: unreachable
+    title: 青松健康 115 年第三季合併財務報告
+    url: https://financialfilings.com/filings/qing-song-6931/interim-quarterly-report/2026/76175884/
+  tw.6931#e29:
+    locator: 第 10 頁，附註四，列入合併財務報告之子公司
+    published_date: '2026-11-12'
+    publisher: 青松健康股份有限公司
+    quote_check: unreachable
+    title: 青松健康 115 年第三季合併財務報告
+    url: https://financialfilings.com/filings/qing-song-6931/interim-quarterly-report/2026/76175884/
+  tw.6931#e30:
+    locator: 第 10 頁，附註四，列入合併財務報告之子公司
+    published_date: '2026-11-12'
+    publisher: 青松健康股份有限公司
+    quote_check: unreachable
+    title: 青松健康 115 年第三季合併財務報告
+    url: https://financialfilings.com/filings/qing-song-6931/interim-quarterly-report/2026/76175884/
+  tw.6931#e31:
+    locator: 第 10 頁，附註四，大齡青松股份有限公司投資列
+    published_date: '2026-11-12'
+    publisher: 青松健康股份有限公司
+    quote_check: unreachable
+    title: 青松健康 115 年第三季合併財務報告
+    url: https://financialfilings.com/filings/qing-song-6931/interim-quarterly-report/2026/76175884/
+  tw.6931#e32:
+    locator: 附註四，列入合併財務報告之子公司，註 2
+    published_date: null
+    publisher: 青松健康股份有限公司
+    quote_check: unreachable
+    title: 青松健康 115 年第二季合併財務報告
+    url: https://financialfilings.com/filings/qing-song-6931/interim-quarterly-report/2026/60580414/
+  tw.6931#e33:
+    locator: 機構全名
+    published_date: '2026-02-26'
+    publisher: 青松健康股份有限公司
+    quote_check: found
+    title: 馨瀅居家服務-收費標準
+    url: https://www.qingsong.com.tw/news/69782f26d0b71
+  tw.6931#e34:
+    locator: 董監事資料，馨瀅公司統編 83597820
+    published_date: null
+    publisher: 經濟部商工登記公示資料查詢服務
+    quote_check: unreachable
+    title: 馨瀅股份有限公司公司登記
+    url: https://findbiz.nat.gov.tw/fts/company/83597820
+  tw.6931#e35:
+    locator: 第 46 頁，2025 年 11 月 12 日董事會第十案
+    published_date: '2026-06-02'
+    publisher: 青松健康股份有限公司
+    quote_check: found
+    title: 青松健康 114 年度年報
+    url: https://cdn.financialreports.eu/financialreports/media/filings/52666/2026/RNS/52666_rns_2026-06-02_7e44538c-5d42-4858-bf99-e218d50b0ad3.pdf#page=50
+  tw.6931#e36:
+    locator: 第 15 頁，附註六，取得子公司移轉對價
+    published_date: '2026-11-12'
+    publisher: 青松健康股份有限公司
+    quote_check: unreachable
+    title: 青松健康 115 年第三季合併財務報告
+    url: https://financialfilings.com/filings/qing-song-6931/interim-quarterly-report/2026/76175884/
+  tw.6931#e37:
+    locator: 2024 年 12 月 23 日審計委員會及董事會決議，第五案
+    published_date: null
+    publisher: 青松健康股份有限公司
+    quote_check: found
+    title: 青松健康股票初次上市公開說明書訂價版
+    url: https://www.tcbs.com.tw/Data/UW/04-%E5%85%AC%E8%AA%AA%E6%9B%B8-%E9%9D%92%E6%9D%BE%E5%81%A5%E5%BA%B7-%E8%A8%82%E5%83%B9%E7%89%88.pdf#page=120
+  tw.6931#e38:
+    locator: 附註四，合併基礎，註 1
+    published_date: '2026-03-12'
+    publisher: 青松健康股份有限公司
+    quote_check: unreachable
+    title: 青松健康 114 年度合併財務報告
+    url: https://financialfilings.com/filings/qing-song-6931/annual-report/2026/60570203/
+  tw.6931#e39:
+    locator: 2024 年 12 月 23 日審計委員會及董事會決議，第四案
+    published_date: null
+    publisher: 青松健康股份有限公司
+    quote_check: found
+    title: 青松健康股票初次上市公開說明書訂價版
+    url: https://www.tcbs.com.tw/Data/UW/04-%E5%85%AC%E8%AA%AA%E6%9B%B8-%E9%9D%92%E6%9D%BE%E5%81%A5%E5%BA%B7-%E8%A8%82%E5%83%B9%E7%89%88.pdf#page=120
+  tw.6931#e40:
+    locator: 附註四，合併基礎，註 2
+    published_date: '2026-03-12'
+    publisher: 青松健康股份有限公司
+    quote_check: unreachable
+    title: 青松健康 114 年度合併財務報告
+    url: https://financialfilings.com/filings/qing-song-6931/annual-report/2026/60570203/
+  tw.6931#e41:
+    locator: 重大訊息第 3 至 5 項
+    published_date: '2024-08-12'
+    publisher: 青松健康股份有限公司，IPO 贏家轉載
+    quote_check: found
+    title: 公告本公司處分(轉租)使用權資產予關係人
+    url: https://www.unlistedstock.com.tw/ancs/detail/32796298
+  tw.6931#e42:
+    locator: 重大訊息第 3 項
+    published_date: '2024-08-12'
+    publisher: 青松健康股份有限公司，IPO 贏家轉載
+    quote_check: found
+    title: 公告本公司處分(轉租)使用權資產予關係人
+    url: https://www.unlistedstock.com.tw/ancs/detail/32796298
+  tw.6931#e43:
+    locator: 第 41 頁，附註七，租賃，取得使用權資產，114 年度欄
     published_date: '2026-03-16'
     publisher: 青松健康股份有限公司
     quote_check: unreachable
-    title: 青松健康股份有限公司114年度及113年度個體財務報告
+    title: 青松健康 114 年度個體財務報告
     url: https://financialfilings.com/filings/qing-song-6931/annual-report/2026/46368021/
+  tw.6931#e44:
+    locator: 第 46 頁，2025 年 8 月 13 日董事會第三案
+    published_date: '2026-06-02'
+    publisher: 青松健康股份有限公司
+    quote_check: found
+    title: 青松健康 114 年度年報
+    url: https://cdn.financialreports.eu/financialreports/media/filings/52666/2026/RNS/52666_rns_2026-06-02_7e44538c-5d42-4858-bf99-e218d50b0ad3.pdf#page=50
+  tw.6931#e45:
+    locator: 期末持有有價證券明細，長愛股份有限公司，本期減少欄
+    published_date: '2026-03-16'
+    publisher: 青松健康股份有限公司
+    quote_check: unreachable
+    title: 青松健康 114 年度個體財務報告
+    url: https://financialfilings.com/filings/qing-song-6931/annual-report/2026/46368021/
+  tw.6931#e46:
+    locator: 第 14 頁，附註六，待出售非流動資產
+    published_date: '2026-11-12'
+    publisher: 青松健康股份有限公司
+    quote_check: unreachable
+    title: 青松健康 115 年第三季合併財務報告
+    url: https://financialfilings.com/filings/qing-song-6931/interim-quarterly-report/2026/76175884/
+  tw.6931#e47:
+    locator: 重大訊息標題及第 5 項
+    published_date: '2026-06-30'
+    publisher: 青松健康股份有限公司，天米智轉載
+    quote_check: found
+    title: 代子公司青松長照社團法人公告向關係人處分使用權資產(提前終止租賃契約)
+    url: https://www.tenmz.com/stocks/6931/announcements/1150630-1
+  tw.6931#e48:
+    locator: 重大訊息標題及第 5 項
+    published_date: '2026-06-30'
+    publisher: 青松健康股份有限公司，PChome 股市轉載
+    quote_check: not_found
+    title: 代子公司青松長照社團法人公告向關係人取得使用權資產
+    url: https://pchome.megatime.com.tw/m/news/cat2/20260630/9700006931202606302.html
+  tw.6931#e49:
+    locator: 重大訊息第 5、6 項
+    published_date: '2026-11-11'
+    publisher: 青松健康股份有限公司，天米智轉載
+    quote_check: found
+    title: 公告本公司向關係人處分使用權資產
+    url: https://www.tenmz.com/stocks/6931/announcements/1151111-2
+  tw.6931#e50:
+    locator: 重大訊息第 5、6 項
+    published_date: '2026-11-11'
+    publisher: 青松健康股份有限公司，MoneyDJ 轉載
+    quote_check: found
+    title: 公告本公司向關係人取得使用權資產
+    url: https://www.moneydj.com/KMDJ/news/newsviewer.aspx?a=d1f10405-c9e9-443b-b72a-577b181c8b3c

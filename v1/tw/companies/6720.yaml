@@ -26,117 +26,480 @@ chain_stage:
   stage_name: IP 與 IC 設計
   tier: upstream
 primary_chain_position: upstream
-summary_short: 以霍爾磁性感測 IC 設計與銷售為主，另有電源管理及 MOSFET IC。
-summary_long: 久昌從事類比 IC 設計，以霍爾磁性感測 IC 為主要營收來源，產品涵蓋開關型、鎖存型與線性感測器，另提供風扇驅動及電源管理 IC。2025 年 HALL IC 占營收 96.68%，MOSFET IC 占 2.13%，POWER IC 占 1.01%，其他占 0.18%。公司持有合肥久昌半導體有限公司全部股權。公司並規劃開發數位輸出可編程低雜訊磁感測 IC，應用方向包括機器人與高階滑鼠；此部分屬新產品開發規劃。
+summary_short: 設計及銷售霍爾感測晶片，應用於風扇、馬達及電競鍵盤，另售電源管理與MOSFET晶片。
+summary_long: 久昌以類比IC設計與銷售為主，2025年霍爾IC約占營收97%，MOSFET IC與電源管理IC分別約占2%及1%。霍爾產品涵蓋開關型、鎖存型及線性型，應用於家電無刷馬達、散熱風扇及電競周邊。Wooting的Lekker磁軸採用久昌的霍爾感測器。久昌另展示用於AI伺服器散熱風扇的驅動IC及機器人用磁性感測IC。合肥久昌半導體有限公司為其子公司。2026年8月，久昌董事會決議以新臺幣1.67億元購置新竹市光復段土地及建物，並決議以新臺幣1億元投資益創四創業投資股份有限公司。
 segments:
 - evidence_ids:
   - e03
-  id: hall
-  name: HALL IC
+  id: hall_ic
+  name: 霍爾IC
   period: '2025'
-  revenue_share_pct: 96.68
+  revenue_share_pct: 97
 - evidence_ids:
-  - e04
-  id: power
-  name: POWER IC
-  period: '2025'
-  revenue_share_pct: 1.01
-- evidence_ids:
-  - e05
-  id: mosfet
+  - e03
+  id: mosfet_ic
   name: MOSFET IC
   period: '2025'
-  revenue_share_pct: 2.13
+  revenue_share_pct: 2
 - evidence_ids:
-  - e06
-  id: other
-  name: 其他
+  - e03
+  id: power_ic
+  name: 電源管理IC
   period: '2025'
-  revenue_share_pct: 0.18
+  revenue_share_pct: 1
+main_theme: theme.ev
+themes:
+- also: []
+  stage: parts
+  theme: theme.ev
+  tier: midstream
+- also: []
+  stage: components
+  theme: theme.robotics
+  tier: upstream
+- also: []
+  stage: components
+  theme: theme.ai_server
+  tier: midstream
+- also: []
+  stage: components
+  theme: theme.drone
+  tier: upstream
+- also: []
+  stage: display
+  theme: theme.mini_led
+  tier: downstream
 relations:
-  subsidiaries:
-  - as_of: '2026-04-20'
+  competitors:
+  - as_of: '2025-08-04'
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 持股 100% 之子公司
+    detail: 霍爾磁性感測IC
     details:
-    - 持股 100% 之子公司
-    edge: e8772aec7af2d
+    - 霍爾磁性感測IC
+    edge: e6e30ea676852
     evidence_level: primary
-    id: org.合肥久昌半導體有限公司
+    id: eu.MELE
+    name: Melexis NV
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2025-08-04'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 霍爾磁性感測IC
+    details:
+    - 霍爾磁性感測IC
+    edge: e76f8f066d6de
+    evidence_level: primary
+    id: us.ALGM
+    name: Allegro MicroSystems, Inc.
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  customers:
+  - as_of: '2024-11-14'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 線性電競鍵盤用霍爾IC供貨
+    details:
+    - 線性電競鍵盤用霍爾IC供貨
+    edge: e1f73ef471ddd
+    evidence_level: primary
+    id: org.wooting
+    name: Wooting
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  partners:
+  - as_of: '2026-04-09'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 手機遊戲控制器扳機的線性霍爾感測
+    details:
+    - 手機遊戲控制器扳機的線性霍爾感測
+    edge: e666fcba3d7e8
+    evidence_level: primary
+    id: org.razer
+    name: 雷蛇
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2025-01-20'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 線性電競鍵盤應用合作
+    details:
+    - 線性電競鍵盤應用合作
+    edge: e7108f758079b
+    evidence_level: media
+    id: org.redragon
+    name: 紅龍
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2025-04-07'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 霍爾IC產品合作
+    details:
+    - 霍爾IC產品合作
+    edge: ef4776b15c600
+    evidence_level: media
+    id: org.小米
+    name: 小米
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2025-08-04'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 空調無刷馬達霍爾IC方案驗證及導入
+    details:
+    - 空調無刷馬達霍爾IC方案驗證及導入
+    edge: eadc34c344637
+    evidence_level: media
+    id: org.格力空調
+    name: 格力空調
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2025-04-07'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 霍爾IC產品合作
+    details:
+    - 霍爾IC產品合作
+    edge: e1ad6344602f7
+    evidence_level: media
+    id: org.海爾
+    name: 海爾
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  subsidiaries:
+  - as_of: '2026-11-12'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 合肥營運子公司
+    details:
+    - 合肥營運子公司
+    edge: e37af7da91a12
+    evidence_level: primary
+    id: org.hefei-jiuchang-semiconductor
     name: 合肥久昌半導體有限公司
     ranking_basis: unranked
     share_basis: null
     share_pct: null
     weight: 1
+  suppliers:
+  - as_of: 2026-09
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 關係人進貨，品項未揭露
+    details:
+    - 關係人進貨，品項未揭露
+    edge: e8fe89aad94a5
+    evidence_level: primary
+    id: org.wedrive-technology
+    name: 鑫陞科技股份有限公司
+    ranking_basis: disclosed
+    share_basis: purchases
+    share_pct: 10.49
+    weight: 1
+  transactions:
+  - amount: null
+    as_of: 2026-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 鑫陞科技股權投資
+    details:
+    - 鑫陞科技股權投資
+    edge: efed6a7e02d07
+    event_date: null
+    events:
+    - amount: null
+      detail: 鑫陞科技股權投資
+      event_date: null
+    evidence_level: media
+    id: org.wedrive-technology
+    name: 鑫陞科技股份有限公司
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: 新台幣1億元
+    as_of: '2026-08-12'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 創投公司股權投資決議
+    details:
+    - 創投公司股權投資決議
+    edge: edfe04964eced
+    event_date: '2026-08-11'
+    events:
+    - amount: 新台幣1億元
+      detail: 創投公司股權投資決議
+      event_date: '2026-08-11'
+    evidence_level: primary
+    id: org.yichuang-four-venture-capital
+    name: 益創四創業投資股份有限公司
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: 新台幣 1.67億元(含稅)
+    as_of: '2026-08-11'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 新竹市光復段土地及建物購置
+    details:
+    - 新竹市光復段土地及建物購置
+    edge: eebc20f0ccdbc
+    event_date: '2026-08-11'
+    events:
+    - amount: 新台幣 1.67億元(含稅)
+      detail: 新竹市光復段土地及建物購置
+      event_date: '2026-08-11'
+    evidence_level: primary
+    id: org.盺琦科技股份有限公司
+    name: 盺琦科技股份有限公司
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+unresolved_mentions:
+- 公司法說所列未具名晶圓代工廠及臺灣、中國封裝測試廠
+- 伺服器散熱風扇驅動IC送樣的機櫃與顯卡客戶
+- 導入電流安全感測IC的歐系車廠
+- 採用線性霍爾IC的遊戲機品牌授權商
+- 導入霍爾IC的中國空調機與熱水器客戶
 website: www.major-power.com.tw
 tax_id: '53502805'
 incorporated: '2011-08-02'
 listed: '2024-12-04'
-as_of: '2026-10-23'
+as_of: '2026-12-20'
 confidence: ai_cross_checked
 has_research: true
 evidence:
   tw.6720#e01:
-    locator: 關於久昌，公司介紹段落
-    published_date: null
-    publisher: 久昌科技股份有限公司
+    locator: 公告事項第一、二項
+    published_date: '2024-07-26'
+    publisher: 證券櫃檯買賣中心
     quote_check: found
-    title: 關於久昌
-    url: https://www.major-power.com.tw/page/1/關於久昌
+    title: 久昌科技股份有限公司申請股票上櫃案意見徵詢公告
+    url: https://www.tpex.org.tw/storage/eb_data/11307/1130101347.html
   tw.6720#e02:
-    locator: Our supply products
+    locator: 公司簡介，產品線
     published_date: null
     publisher: 久昌科技股份有限公司
     quote_check: found
     title: 關於久昌
-    url: https://www.major-power.com.tw/page/1/關於久昌
+    url: https://www.major-power.com.tw/page/1/%E9%97%9C%E6%96%BC%E4%B9%85%E6%98%8C
   tw.6720#e03:
-    locator: 印刷第56頁（PDF第60頁），主要產品營收表，HALL IC 列之114年度營收淨額及營業比重
-    published_date: '2026-04-20'
+    locator: 第39頁，左側產品營收圓餅圖，HALL IC 97%、POWER IC 1%、MOSFET IC 2%
+    published_date: '2026-04-09'
     publisher: 久昌科技股份有限公司
-    quote_check: not_found
-    title: 久昌科技股份有限公司一一四年度年報
-    url: https://drive.google.com/file/d/1o1px6vpCyC_J6ZyE2fZ1-s8O9ZFyAxpB/view
+    quote_check: unreachable
+    title: 2026年4月9日法人說明會簡報
+    url: https://www.nstock.tw/api/v2/stock-financial-report/report?type=0&url=https%3A%2F%2Fmopsov.twse.com.tw%2Fnas%2FSTR%2F672020260409M001.pdf#page=2
   tw.6720#e04:
-    locator: 印刷第56頁（PDF第60頁），主要產品營收表，POWER IC 列之114年度營收淨額及營業比重
-    published_date: '2026-04-20'
-    publisher: 久昌科技股份有限公司
-    quote_check: not_found
-    title: 久昌科技股份有限公司一一四年度年報
-    url: https://drive.google.com/file/d/1o1px6vpCyC_J6ZyE2fZ1-s8O9ZFyAxpB/view
+    locator: 產品與應用段
+    published_date: '2025-01-20'
+    publisher: 工商時報，工研院產業情報網轉載
+    quote_check: found
+    title: 久昌創新霍爾IC 國際大廠搶貨
+    url: https://ieknet.iek.org.tw/ieknews/news_open.aspx?nsl_id=0510c2acbcad4d04a672116883623140
   tw.6720#e05:
-    locator: 印刷第56頁（PDF第60頁），主要產品營收表，MOSFET IC 列之114年度營收淨額及營業比重
-    published_date: '2026-04-20'
-    publisher: 久昌科技股份有限公司
-    quote_check: not_found
-    title: 久昌科技股份有限公司一一四年度年報
-    url: https://drive.google.com/file/d/1o1px6vpCyC_J6ZyE2fZ1-s8O9ZFyAxpB/view
-  tw.6720#e06:
-    locator: 印刷第56頁（PDF第60頁），主要產品營收表，其他列之114年度營收淨額及營業比重
-    published_date: '2026-04-20'
-    publisher: 久昌科技股份有限公司
-    quote_check: not_found
-    title: 久昌科技股份有限公司一一四年度年報
-    url: https://drive.google.com/file/d/1o1px6vpCyC_J6ZyE2fZ1-s8O9ZFyAxpB/view
-  tw.6720#e07:
-    locator: Our supply products
+    locator: 公司簡介，產品線
     published_date: null
     publisher: 久昌科技股份有限公司
     quote_check: found
     title: 關於久昌
-    url: https://www.major-power.com.tw/page/1/關於久昌
-  tw.6720#e08:
-    locator: 風扇驅動產品表，單線圈驅動系列
-    published_date: null
-    publisher: 久昌科技股份有限公司
+    url: https://www.major-power.com.tw/page/1/%E9%97%9C%E6%96%BC%E4%B9%85%E6%98%8C
+  tw.6720#e06:
+    locator: The partner manufacturers，Major-Power
+    published_date: '2019-05-10'
+    publisher: Wooting
     quote_check: found
-    title: Fan Driver 產品介紹
-    url: https://www.major-power.com.tw/page/3/Fan%20Driver
-  tw.6720#e09:
-    locator: 印刷第46頁（PDF第50頁），轉投資事業持股及綜合持股比例表
-    published_date: '2026-04-20'
-    publisher: 久昌科技股份有限公司
+    title: Introducing the Lekker switch
+    url: https://wooting.io/post/introducing-the-lekker-switch
+  tw.6720#e07:
+    locator: 正文首段
+    published_date: '2024-11-14'
+    publisher: 中國信託綜合證券
     quote_check: not_found
-    title: 久昌科技股份有限公司一一四年度年報
-    url: https://drive.google.com/file/d/1o1px6vpCyC_J6ZyE2fZ1-s8O9ZFyAxpB/view
+    title: 久昌 X Wooting
+    url: https://www.ctbcsec.com/Article/Info/e3f5cbc7-3cdd-4077-be9e-2d26dcf303f9
+  tw.6720#e08:
+    locator: 線性電競鍵盤合作段
+    published_date: '2025-01-20'
+    publisher: 工商時報，工研院產業情報網轉載
+    quote_check: found
+    title: 久昌創新霍爾IC 國際大廠搶貨
+    url: https://ieknet.iek.org.tw/ieknews/news_open.aspx?nsl_id=0510c2acbcad4d04a672116883623140
+  tw.6720#e09:
+    locator: 第11頁，線性霍爾IC的遊戲控制器應用
+    published_date: '2026-04-09'
+    publisher: 久昌科技股份有限公司
+    quote_check: unreachable
+    title: 2026年4月9日法人說明會簡報
+    url: https://www.nstock.tw/api/v2/stock-financial-report/report?type=0&url=https%3A%2F%2Fmopsov.twse.com.tw%2Fnas%2FSTR%2F672020260409M001.pdf#page=2
+  tw.6720#e10:
+    locator: IC設計產業穩定成長
+    published_date: '2025-04-07'
+    publisher: 優分析產業數據中心
+    quote_check: found
+    title: 積極切入Switch 2？久昌(6720)靠什麼維持高毛利率？
+    url: https://uanalyze.com.tw/articles/4765913403
+  tw.6720#e11:
+    locator: 市場銷售與競爭，銷售狀況
+    published_date: null
+    publisher: MoneyDJ理財網，嘉實投顧供稿
+    quote_check: found
+    title: 久昌科技股份有限公司
+    url: https://www.moneydj.com/KMDJ/Wiki/WikiViewer.aspx?KeyID=1176ea41-4ab0-4128-b134-6d42e06ef3f3
+  tw.6720#e12:
+    locator: 國內外競爭廠商
+    published_date: null
+    publisher: MoneyDJ理財網，嘉實投顧供稿
+    quote_check: found
+    title: 久昌科技股份有限公司
+    url: https://www.moneydj.com/KMDJ/Wiki/WikiViewer.aspx?KeyID=1176ea41-4ab0-4128-b134-6d42e06ef3f3
+  tw.6720#e13:
+    locator: 首段，產品發布
+    published_date: null
+    publisher: Allegro MicroSystems, Inc.
+    quote_check: found
+    title: Allegro Announces PCB-Less 3D Magnetic Sensor for Vehicle Safety and ADAS Applications
+    url: https://www.allegromicro.com/en/about-allegro/newsroom/press-releases/2022/a31316-pr
+  tw.6720#e14:
+    locator: Current sensor ICs
+    published_date: null
+    publisher: Melexis
+    quote_check: unreachable
+    title: Semiconductor Sensors and Integrated Circuits (ICs)
+    url: https://www.melexis.com/en/products
+  tw.6720#e15:
+    locator: 第8項第3款，9月關係人交易申報
+    published_date: '2026-11-10'
+    publisher: 久昌科技股份有限公司，MoneyDJ理財網轉載重大訊息
+    quote_check: found
+    title: 久昌更正本公司115年7~9月關係人交易-進貨
+    url: https://www.moneydj.com/KMDJ/news/newsviewer.aspx?a=bde3cd63-47bd-457e-bede-36759f841de9
+  tw.6720#e16:
+    locator: 公司基本資料，章程所訂外文公司名稱
+    published_date: null
+    publisher: 經濟部商業發展署
+    quote_check: unreachable
+    title: 鑫陞科技股份有限公司商工登記公示資料
+    url: https://findbiz.nat.gov.tw/fts/company/90152739
+  tw.6720#e17:
+    locator: 對本公司財務業務之影響程度
+    published_date: '2024-06-18'
+    publisher: 久昌科技股份有限公司，MoneyDJ理財網轉載重大訊息
+    quote_check: found
+    title: 久昌股東常會通過解除新任董事競業禁止之限制案
+    url: https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=f02210fa-845f-44bb-a020-8ef7f4e93c13
+  tw.6720#e18:
+    locator: 公告主旨與第1項
+    published_date: '2026-11-12'
+    publisher: 久昌科技股份有限公司，MoneyDJ理財網轉載重大訊息
+    quote_check: found
+    title: 久昌代重要子公司合肥久昌半導體有限公司公告董事及監察人異動
+    url: https://m.moneydj.com/f1a.aspx?a=79FD217C-62F9-4956-8328-1865D1F71340
+  tw.6720#e19:
+    locator: 第5、6項，總金額及交易相對人
+    published_date: '2026-08-11'
+    publisher: 久昌科技股份有限公司，鉅亨網轉載重大訊息
+    quote_check: found
+    title: 久昌公告本公司董事會決議購買不動產事宜
+    url: https://news.cnyes.com/news/id/6571504
+  tw.6720#e20:
+    locator: 第1至3項，標的及決議日期。第23項另列用途。
+    published_date: '2026-08-11'
+    publisher: 久昌科技股份有限公司，鉅亨網轉載重大訊息
+    quote_check: found
+    title: 久昌公告本公司董事會決議購買不動產事宜
+    url: https://news.cnyes.com/news/id/6571504
+  tw.6720#e21:
+    locator: 主旨及第3至6項
+    published_date: '2026-08-11'
+    publisher: 久昌科技股份有限公司，鉅亨網轉載重大訊息
+    quote_check: found
+    title: 久昌公告本公司董事會決議投資益創四創業投資股份有限公司
+    url: https://news.cnyes.com/news/id/6571505
+  tw.6720#e22:
+    locator: 第14及30項，股數、持股比例及初次規劃說明
+    published_date: '2026-08-12'
+    publisher: 久昌科技股份有限公司，PChome股市轉載重大訊息
+    quote_check: not_found
+    title: 久昌補充公告董事會決議投資益創四創業投資股份有限公司第14項
+    url: https://pchome.megatime.com.tw/news/cat7/20260812/9700006720202608121.html
+  tw.6720#e23:
+    locator: 6720久昌轉投資，鑫陞科技列，持股比例欄
+    published_date: null
+    publisher: 科技新報
+    quote_check: not_found
+    title: 久昌科技股份有限公司公司登記查詢
+    url: https://info.technews.tw/company/53502805-%E4%B9%85%E6%98%8C%E7%A7%91%E6%8A%80%E8%82%A1%E4%BB%BD%E6%9C%89%E9%99%90%E5%85%AC%E5%8F%B8
+  tw.6720#e24:
+    locator: 關係企業，法人投資，法人股東
+    published_date: null
+    publisher: 商鏡 CompTW
+    quote_check: found
+    title: 鑫陞科技股份有限公司
+    url: https://www.comptw.com/item/90152739
+  tw.6720#e25:
+    locator: 第13頁，風扇馬達驅動IC應用
+    published_date: '2026-04-09'
+    publisher: 久昌科技股份有限公司
+    quote_check: unreachable
+    title: 2026年4月9日法人說明會簡報
+    url: https://www.nstock.tw/api/v2/stock-financial-report/report?type=0&url=https%3A%2F%2Fmopsov.twse.com.tw%2Fnas%2FSTR%2F672020260409M001.pdf#page=2
+  tw.6720#e26:
+    locator: 正文首段，送樣進度
+    published_date: '2026-03-30'
+    publisher: 財訊快報，東森財經新聞轉載
+    quote_check: found
+    title: 伺服器應用逐步發酵，久昌H2機箱、顯卡、機櫃風扇馬達驅動IC出貨放量
+    url: https://fnc.ebc.net.tw/fncnews/stock/208390
+  tw.6720#e27:
+    locator: 第19頁，線性磁性霍爾角度感測IC及馬達相位感測Hall IC
+    published_date: '2026-04-09'
+    publisher: 久昌科技股份有限公司
+    quote_check: unreachable
+    title: 2026年4月9日法人說明會簡報
+    url: https://www.nstock.tw/api/v2/stock-financial-report/report?type=0&url=https%3A%2F%2Fmopsov.twse.com.tw%2Fnas%2FSTR%2F672020260409M001.pdf#page=2
+  tw.6720#e28:
+    locator: 第20頁，無人機馬達電控相關應用產品
+    published_date: '2026-04-09'
+    publisher: 久昌科技股份有限公司
+    quote_check: unreachable
+    title: 2026年4月9日法人說明會簡報
+    url: https://www.nstock.tw/api/v2/stock-financial-report/report?type=0&url=https%3A%2F%2Fmopsov.twse.com.tw%2Fnas%2FSTR%2F672020260409M001.pdf#page=2
+  tw.6720#e29:
+    locator: 第32至33頁，LED背光面板驅動方案與MA9402
+    published_date: '2026-04-09'
+    publisher: 久昌科技股份有限公司
+    quote_check: unreachable
+    title: 2026年4月9日法人說明會簡報
+    url: https://www.nstock.tw/api/v2/stock-financial-report/report?type=0&url=https%3A%2F%2Fmopsov.twse.com.tw%2Fnas%2FSTR%2F672020260409M001.pdf#page=2
+  tw.6720#e30:
+    locator: 第23頁，電流感測開發中應用示意
+    published_date: '2026-04-09'
+    publisher: 久昌科技股份有限公司
+    quote_check: unreachable
+    title: 2026年4月9日法人說明會簡報
+    url: https://www.nstock.tw/api/v2/stock-financial-report/report?type=0&url=https%3A%2F%2Fmopsov.twse.com.tw%2Fnas%2FSTR%2F672020260409M001.pdf#page=2

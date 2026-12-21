@@ -29,35 +29,125 @@ chain_stage:
   stage_name: 製造與代工
   tier: midstream
 primary_chain_position: midstream
-summary_short: 以醫療耗材與防護用品製造為主，並提供醫院織品租賃、洗滌及物流服務。
-summary_long: 美德醫療集團以醫療耗材及個人防護用品為主要業務，產品包括醫用口罩、隔離衣、連身防護衣與丁腈手套。2026年上半年合併營收為4,231.5萬美元，其中製造部門3,227萬美元、醫院服務883.6萬美元、通路及其他120.9萬美元。醫院服務涵蓋醫療織品租賃、洗滌與物流管理。集團旗下包括台灣與柬埔寨的醫療耗材子公司，以及柬埔寨的織布與不織布製造子公司。依製造部門為最大營收來源，歸入醫療耗材製造。
+summary_short: 主要收入來自醫療耗材與防護裝備製造及代工，另提供醫院布服租洗配送及醫療用品經銷。
+summary_long: 美德醫療集團以醫療耗材與個人防護裝備製造及代工為主要收入來源，產品包括醫用口罩、隔離衣、防護衣、醫療布服及工作服。2025年合併營收中，製造占74.68%，醫院服務占22.59%，經銷及其他占2.73%。集團在臺灣及菲律賓提供醫院布服租賃、洗滌與配送，也透過通路銷售自有品牌醫療耗材。2025年集團透過實物股利重新取得柬埔寨丁腈手套廠的間接控制權。2026年集團終止與鴻銳的合資協議，並於10月完成出售柬埔寨手套子公司的全部股權。
 segments:
 - evidence_ids:
-  - e2
+  - e02
+  - e04
   id: manufacturing
   name: 製造
-  period: 2026年上半年
-  revenue_share_pct: 76.26
+  period: FY2025
+  revenue_share_pct: 74.68
 - evidence_ids:
-  - e2
+  - e02
+  - e06
+  - e07
   id: hospital_services
   name: 醫院服務
-  period: 2026年上半年
-  revenue_share_pct: 20.88
+  period: FY2025
+  revenue_share_pct: 22.59
 - evidence_ids:
-  - e2
-  id: distribution_others
-  name: 通路及其他
-  period: 2026年上半年
-  revenue_share_pct: 2.86
+  - e02
+  - e08
+  id: distribution
+  name: 經銷及其他
+  period: FY2025
+  revenue_share_pct: 2.73
 relations:
+  customers:
+  - as_of: '2025-07-01'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 柬埔寨丁腈手套OEM委託
+    details:
+    - 柬埔寨丁腈手套OEM委託
+    edge: e7fb166f4504e
+    evidence_level: primary
+    id: org.shijiazhuang-hongray-group
+    name: 石家莊鴻銳集團有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-11-12'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 三年期布服租賃開口契約
+    details:
+    - 三年期布服租賃開口契約
+    edge: e30bc29859298
+    evidence_level: primary
+    id: org.taipei-veterans-general-hospital
+    name: 臺北榮民總醫院
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2025-11-27'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 醫院後勤服務與制服管理
+    details:
+    - 醫院後勤服務與制服管理
+    edge: e9b10b0a8da08
+    evidence_level: primary
+    id: org.tri-service-general-hospital
+    name: 三軍總醫院
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  partners:
+  - as_of: '2025-11-27'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: RFID無人化制服管理系統
+    details:
+    - RFID無人化制服管理系統
+    edge: ea38856f0a18d
+    evidence_level: primary
+    id: org.keewing-id-industrial
+    name: 岳林工業科技有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2025-07
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 醫療耗材通路與防疫物資教育
+    details:
+    - 醫療耗材通路與防疫物資教育
+    edge: eddc11b8d3670
+    evidence_level: primary
+    id: org.suncherish
+    name: 善誠股份有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
   subsidiaries:
   - as_of: '2025-12-31'
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 柬埔寨全資子公司；醫療耗材製造
+    detail: 新加坡紡織品銷售
     details:
-    - 柬埔寨全資子公司；醫療耗材製造
+    - 新加坡紡織品銷售
+    edge: e886f9c7cc4a5
+    evidence_level: primary
+    id: org.medtecs-asia-pacific
+    name: Medtecs (Asia Pacific) Pte. Ltd.
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2025-12-31'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 柬埔寨醫療耗材製造及採購
+    details:
+    - 柬埔寨醫療耗材製造及採購
     edge: e092f3029c7f2
     evidence_level: primary
     id: org.medtecs-cambodia
@@ -66,16 +156,16 @@ relations:
     share_basis: null
     share_pct: null
     weight: 1
-  - as_of: '2025-12-31'
+  - as_of: '2026-04-10'
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 柬埔寨全資子公司；織布與不織布製造
+    detail: 新加坡手套合資公司
     details:
-    - 柬埔寨全資子公司；織布與不織布製造
-    edge: ed3125bd5d440
+    - 新加坡手套合資公司
+    edge: e4d4db8054997
     evidence_level: primary
-    id: org.medtecs-msez
-    name: Medtecs MSEZ Corp., Ltd.
+    id: org.medtecs-hongray
+    name: Medtecs Hongray Pte. Ltd.
     ranking_basis: unranked
     share_basis: null
     share_pct: null
@@ -83,93 +173,398 @@ relations:
   - as_of: '2025-12-31'
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 台灣全資子公司；醫療耗材及醫院洗滌服務
+    detail: 菲律賓醫療紡織品與醫院洗滌
     details:
-    - 台灣全資子公司；醫療耗材及醫院洗滌服務
+    - 菲律賓醫療紡織品與醫院洗滌
+    edge: e7dbe0367b022
+    evidence_level: primary
+    id: org.medtecs-materials-technology
+    name: Medtecs Materials Technology Corporation
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2025-12-31'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 臺灣醫療耗材及醫院洗滌
+    details:
+    - 臺灣醫療耗材及醫院洗滌
     edge: e8276c37deedc
     evidence_level: primary
     id: org.medtecs-taiwan
-    name: Medtecs (Taiwan) Corporation
+    name: 美德向邦股份有限公司
     ranking_basis: unranked
     share_basis: null
     share_pct: null
     weight: 1
+  - as_of: '2026-02-03'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 原子公司清算及解散
+    details:
+    - 原子公司清算及解散
+    edge: ea926681fe943
+    evidence_level: primary
+    id: org.resilient-medical
+    name: Resilient Medical Pte. Ltd.
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-10-09'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 原柬埔寨間接全資手套子公司
+    details:
+    - 原柬埔寨間接全資手套子公司
+    edge: ea0beae5e965a
+    evidence_level: primary
+    id: org.rmkh-glove-cambodia
+    name: RMKH Glove (Cambodia) Co., Ltd.
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-04-10'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 新加坡直接全資子公司
+    details:
+    - 新加坡直接全資子公司
+    edge: ebc20b1142945
+    evidence_level: primary
+    id: org.rmkh-glove-singapore
+    name: RMKH Glove Pte. Ltd.
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  suppliers:
+  - as_of: '2025-07-01'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 丁腈手套產線升級服務
+    details:
+    - 丁腈手套產線升級服務
+    edge: e251b07dfd447
+    evidence_level: primary
+    id: org.shijiazhuang-hongray-group
+    name: 石家莊鴻銳集團有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  transactions:
+  - amount: 23,128,000美元
+    as_of: '2025-05-28'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 以清算實物股利取得RMKH新加坡公司
+    details:
+    - 以清算實物股利取得RMKH新加坡公司
+    edge: e178e6e2eb0f2
+    event_date: '2025-05-28'
+    events:
+    - amount: 23,128,000美元
+      detail: 以清算實物股利取得RMKH新加坡公司
+      event_date: '2025-05-28'
+    evidence_level: primary
+    id: org.resilient-medical
+    name: Resilient Medical Pte. Ltd.
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: 5,000萬美元
+    as_of: '2026-10-09'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 柬埔寨丁腈手套合資及設備出資安排
+    details:
+    - 柬埔寨丁腈手套合資及設備出資安排
+    - 出售柬埔寨手套子公司全部股權
+    edge: efb1e73521e95
+    event_date: '2025-07-01'
+    events:
+    - amount: 13,144,512美元
+      detail: 出售柬埔寨手套子公司全部股權
+      event_date: '2026-04-10'
+    - amount: 5,000萬美元
+      detail: 柬埔寨丁腈手套合資及設備出資安排
+      event_date: '2025-07-01'
+    evidence_level: primary
+    id: org.shijiazhuang-hongray-group
+    name: 石家莊鴻銳集團有限公司
+    ranking_basis: unranked
+    role: party
+    share_basis: null
+    share_pct: null
+    weight: 1
+unresolved_mentions:
+- 美國及歐洲的大型跨國醫療產品經銷商、藥商及醫療集團
+- 2025年新增的OEM客戶及丁腈手套客戶
+- 一般布料及防護材料供應商
+- 2025年入股的臺灣保健、食品與個人護理產品貿易零售公司
 website: www.medtecs.com
 tax_id: '00000000'
 incorporated: '1997-11-26'
 listed: '2002-12-13'
 foreign_registration: BM 百慕達群島
-as_of: '2026-10-23'
+as_of: '2026-12-20'
 confidence: ai_cross_checked
 has_research: true
 evidence:
+  tw.9103#e02:
+    locator: 財務報表第108頁，附註30，2025年外部客戶收入，單位為千美元
+    published_date: '2026-04-13'
+    publisher: 美德向邦醫療國際股份有限公司
+    quote_check: found
+    title: 2025美德醫療集團年報
+    url: https://www.medtecs.com/file/2025AR_CH.pdf#page=55
+  tw.9103#e03:
+    locator: 第11頁，附註3，2026年上半年營運部門表，單位為千美元
+    published_date: '2026-08-14'
+    publisher: Medtecs International Corporation Limited
+    quote_check: found
+    title: 2026 Half-Year Results
+    url: https://www.medtecs.com/file/1H26Results.pdf#page=11
+  tw.9103#e04:
+    locator: 財務報表第107頁，附註30，營運部門別資訊
+    published_date: '2026-04-13'
+    publisher: 美德向邦醫療國際股份有限公司
+    quote_check: found
+    title: 2025美德醫療集團年報
+    url: https://www.medtecs.com/file/2025AR_CH.pdf#page=55
+  tw.9103#e05:
+    locator: 客製代工服務及OEM／ODM產品類別
+    published_date: null
+    publisher: 美德醫療集團
+    quote_check: found
+    title: 客製代工服務
+    url: https://business.medtecs.com/zh-hant/oem-and-odm-service/
+  tw.9103#e06:
+    locator: 第13頁，主要業務，醫院後勤服務
+    published_date: null
+    publisher: 美德醫療集團
+    quote_check: not_found
+    title: 美德醫療集團公司簡介
+    url: https://business.medtecs.com/file/Medtecs_Corporate_Profile_TC.pdf#page=14
+  tw.9103#e07:
+    locator: 3L服務讓醫療團隊回歸照護本業
+    published_date: null
+    publisher: 美德醫療集團
+    quote_check: found
+    title: 3L服務
+    url: https://business.medtecs.com/zh-hant/integrated-hospital-services/3l-services/
+  tw.9103#e08:
+    locator: 財務報表第107頁，附註30，營運部門別資訊
+    published_date: '2026-04-13'
+    publisher: 美德向邦醫療國際股份有限公司
+    quote_check: found
+    title: 2025美德醫療集團年報
+    url: https://www.medtecs.com/file/2025AR_CH.pdf#page=55
+  tw.9103#e09:
+    locator: 第2頁，第4.2節，持股架構及手套廠
+    published_date: '2026-04-10'
+    publisher: 美德向邦醫療國際股份有限公司
+    quote_check: found
+    title: 終止與石家莊鴻銳集團有限公司之合資安排及訂立股份處分協議
+    url: https://doc.moneydj.com/sjn/20260410/9103_2026041001_FIM.PDF#page=2
   tw.9103#e10:
-    locator: PDF第115頁，附註16(i)，Medtecs (Cambodia) Corporation Limited列；股權100.0%
-    published_date: '2026-04-13'
-    publisher: Medtecs International Corporation Limited
+    locator: 第4頁，第4節，合資理由
+    published_date: '2025-07-01'
+    publisher: 美德向邦醫療國際股份有限公司
     quote_check: found
-    title: 2025年年報
-    url: https://links.sgx.com/FileOpen/Medtecs%20-%202025%20Annual%20Report.ashx?App=Announcement&FileID=883544
+    title: 與石家莊鴻銳集團有限公司就柬埔寨手套廠簽訂合資協議
+    url: https://doc.moneydj.com/sjn/20250701/9103_2025070101_fim.pdf#page=4
   tw.9103#e11:
-    locator: PDF第115頁，附註16(i)，Medtecs MSEZ Corp., Ltd.列；股權100.0%
-    published_date: '2026-04-13'
-    publisher: Medtecs International Corporation Limited
+    locator: 第4頁，第4節，合資理由
+    published_date: '2025-07-01'
+    publisher: 美德向邦醫療國際股份有限公司
     quote_check: found
-    title: 2025年年報
-    url: https://links.sgx.com/FileOpen/Medtecs%20-%202025%20Annual%20Report.ashx?App=Announcement&FileID=883544
-  tw.9103#e2:
-    locator: 第11頁，附註3(a)，2026年上半年部門資訊；欄序為製造、醫院服務、通路及其他、集團；單位為千美元
+    title: 與石家莊鴻銳集團有限公司就柬埔寨手套廠簽訂合資協議
+    url: https://doc.moneydj.com/sjn/20250701/9103_2025070101_fim.pdf#page=4
+  tw.9103#e12:
+    locator: 第4頁，公司簡介與醫院後勤服務
+    published_date: null
+    publisher: 美德醫療集團
+    quote_check: found
+    title: 2022年氣候相關財務揭露報告
+    url: https://www.medtecs.com/file/2022TCFD_CH.pdf#page=4
+  tw.9103#e13:
+    locator: 正文首段
+    published_date: '2025-12-04'
+    publisher: 美德醫療集團
+    quote_check: found
+    title: 美德醫療打造全台首座RFID無人化制服管理中心 協助三軍總醫院邁向智慧後勤新時代
+    url: https://business.medtecs.com/zh-hant/medtecs-tri-service-general-hospital-rfid-collaboration/
+  tw.9103#e14:
+    locator: 第265期電子報，正文首段
+    published_date: '2026-01-05'
+    publisher: 三軍總醫院
+    quote_check: found
+    title: 智慧醫院再升級～本院導入RFID無人化制服管理系統正式啟用
+    url: https://wwwv.tsgh.ndmutsgh.edu.tw/newsedm/191/10000/24898/3264/265
+  tw.9103#e15:
+    locator: 第80頁，序號1897
+    published_date: null
+    publisher: 經濟部商工行政服務入口網
+    quote_check: found
+    title: 114年08月公司變更登記清冊
+    url: https://serv.gcis.nat.gov.tw/pub/cmpy/reportAction.do?fileName=11408ALC.pdf&method=report&reportClass=cmpy&subPath=11408#page=80
+  tw.9103#e16:
+    locator: 政府採購公告轉載，決標品項
+    published_date: '2026-11-20'
+    publisher: 有間標局
+    quote_check: found
+    title: 臺北榮民總醫院案號115H006P決標公告
+    url: https://tender.twtools.cc/t/3.32.80/115H006P/
+  tw.9103#e17:
+    locator: 第4頁，策略結盟
+    published_date: null
+    publisher: 美德醫療集團
+    quote_check: found
+    title: 2022年氣候相關財務揭露報告
+    url: https://www.medtecs.com/file/2022TCFD_CH.pdf#page=4
+  tw.9103#e18:
+    locator: 財務報表第93頁，附註16，直接持有子公司
+    published_date: '2026-04-13'
+    publisher: 美德向邦醫療國際股份有限公司
+    quote_check: found
+    title: 2025美德醫療集團年報
+    url: https://www.medtecs.com/file/2025AR_CH.pdf#page=48
+  tw.9103#e19:
+    locator: 財務報表第93頁，附註16，直接持有子公司
+    published_date: '2026-04-13'
+    publisher: 美德向邦醫療國際股份有限公司
+    quote_check: found
+    title: 2025美德醫療集團年報
+    url: https://www.medtecs.com/file/2025AR_CH.pdf#page=48
+  tw.9103#e20:
+    locator: 財務報表第93頁，附註16，直接持有子公司
+    published_date: '2026-04-13'
+    publisher: 美德向邦醫療國際股份有限公司
+    quote_check: found
+    title: 2025美德醫療集團年報
+    url: https://www.medtecs.com/file/2025AR_CH.pdf#page=48
+  tw.9103#e21:
+    locator: 財務報表第93頁，附註16，直接持有子公司
+    published_date: '2026-04-13'
+    publisher: 美德向邦醫療國際股份有限公司
+    quote_check: found
+    title: 2025美德醫療集團年報
+    url: https://www.medtecs.com/file/2025AR_CH.pdf#page=48
+  tw.9103#e22:
+    locator: 財務報表第95頁，附註16，喪失對子公司控制權
+    published_date: '2026-04-13'
+    publisher: 美德向邦醫療國際股份有限公司
+    quote_check: found
+    title: 2025美德醫療集團年報
+    url: https://www.medtecs.com/file/2025AR_CH.pdf#page=49
+  tw.9103#e23:
+    locator: 第1頁，引言
+    published_date: '2025-07-01'
+    publisher: 美德向邦醫療國際股份有限公司
+    quote_check: found
+    title: 與石家莊鴻銳集團有限公司就柬埔寨手套廠簽訂合資協議
+    url: https://doc.moneydj.com/sjn/20250701/9103_2025070101_fim.pdf#page=1
+  tw.9103#e24:
+    locator: 財務報表第97頁，附註16，鴻銳合資設備出資
+    published_date: '2026-04-13'
+    publisher: 美德向邦醫療國際股份有限公司
+    quote_check: found
+    title: 2025美德醫療集團年報
+    url: https://www.medtecs.com/file/2025AR_CH.pdf#page=50
+  tw.9103#e25:
+    locator: 第1頁，第2.2至2.3節，終止生效、出資及清算
+    published_date: '2026-04-10'
+    publisher: 美德向邦醫療國際股份有限公司
+    quote_check: found
+    title: 終止與石家莊鴻銳集團有限公司之合資安排及訂立股份處分協議
+    url: https://doc.moneydj.com/sjn/20260410/9103_2026041001_FIM.PDF#page=1
+  tw.9103#e26:
+    locator: 第23頁，Strategic Realignment and Capital Discipline
     published_date: '2026-08-14'
     publisher: Medtecs International Corporation Limited
     quote_check: found
-    title: 2026年上半年未經查核財務報表
-    url: https://www.medtecs.com/file/1H26Results.pdf
-  tw.9103#e3:
-    locator: 產品介紹，Medtecs Medical Face Mask
-    published_date: null
-    publisher: 美德醫療
+    title: 2026 Half-Year Results
+    url: https://www.medtecs.com/file/1H26Results.pdf#page=23
+  tw.9103#e27:
+    locator: 正文第二句及交易要點
+    published_date: '2026-10-09'
+    publisher: Minichart
     quote_check: found
-    title: Medical Face Mask
-    url: https://www.medtecs.com/medical-face-mask/
-  tw.9103#e4:
-    locator: Medtecs Medical isolation Gowns產品清單
+    title: Medtecs Completes RMKH Cambodia Sale, Receives US$13.1 Million but US$20.7 Million Still Owed
+    url: https://www.minichart.com.sg/2026/10/09/medtecs-completes-rmkh-cambodia-sale-receives-us13-1-million-but-us20-7-million-still-owed/
+  tw.9103#e28:
+    locator: 附表三，主辦、指導與協辦單位
     published_date: null
-    publisher: 美德醫療
-    quote_check: found
-    title: Medical /Disposable Isolation Gowns
-    url: https://www.medtecs.com/isolation-gown/
-  tw.9103#e5:
-    locator: Specification，Product Name
-    published_date: null
-    publisher: 美德醫療
-    quote_check: found
-    title: Protective Coverall Category III Type 5&6 with Hood and Tape
-    url: https://www.medtecs.com/disposable-coveralls/protective-coverall-category-iii-with-hood-and-tape/
-  tw.9103#e6:
-    locator: 第21頁，營運表現回顧，製造部門
-    published_date: '2026-08-14'
+    publisher: 善誠股份有限公司
+    quote_check: not_found
+    title: 114年度醫用面罩使用與感控管理品質宣導教育訓練計畫
+    url: https://www.gtma.org.tw/upload/file/17524755890.pdf#page=5
+  tw.9103#e29:
+    locator: 第1頁，第2節，法院裁定
+    published_date: '2026-02-11'
     publisher: Medtecs International Corporation Limited
     quote_check: found
-    title: 2026年上半年未經查核財務報表
-    url: https://www.medtecs.com/file/1H26Results.pdf
-  tw.9103#e7:
-    locator: 3L Services
-    published_date: null
-    publisher: Medtecs Group
+    title: Monthly Update Pursuant to Catalist Rule 704(22)
+    url: https://links.sgx.com/FileOpen/20260211Medtecs%20-%20Monthly%20Announcement.ashx?App=Announcement&FileID=874763#page=1
+  tw.9103#e30:
+    locator: 第1頁，第2節，股份移轉完成
+    published_date: '2025-05-28'
+    publisher: Medtecs International Corporation Limited
     quote_check: found
-    title: Integrated Hospital Services
-    url: https://business.medtecs.com/integrated-hospital-services/
-  tw.9103#e8:
-    locator: PDF第115頁，附註16(i)，直接持有子公司表；2025年股權比例欄
+    title: Monthly Update Pursuant to Catalist Rule 704(22)
+    url: https://links.sgx.com/FileOpen/Medtecs%20-%20Monthly%20Announcement%20pursuant%20to%20Catalist%20Rule%20704-22.ashx?App=Announcement&FileID=847242#page=1
+  tw.9103#e31:
+    locator: 財務報表第95頁，附註16，實物股利
     published_date: '2026-04-13'
-    publisher: Medtecs International Corporation Limited
+    publisher: 美德向邦醫療國際股份有限公司
     quote_check: found
-    title: 2025年年報
-    url: https://links.sgx.com/FileOpen/Medtecs%20-%202025%20Annual%20Report.ashx?App=Announcement&FileID=883544
-  tw.9103#e9:
-    locator: PDF第115頁，附註16(i)，Medtecs (Taiwan) Corporation列；股權100.0%
+    title: 2025美德醫療集團年報
+    url: https://www.medtecs.com/file/2025AR_CH.pdf#page=49
+  tw.9103#e32:
+    locator: 財務報表第96頁，附註16，取得對價，單位為千美元
     published_date: '2026-04-13'
-    publisher: Medtecs International Corporation Limited
+    publisher: 美德向邦醫療國際股份有限公司
     quote_check: found
-    title: 2025年年報
-    url: https://links.sgx.com/FileOpen/Medtecs%20-%202025%20Annual%20Report.ashx?App=Announcement&FileID=883544
+    title: 2025美德醫療集團年報
+    url: https://www.medtecs.com/file/2025AR_CH.pdf#page=49
+  tw.9103#e33:
+    locator: 財務報表第94頁，附註16，子公司明細註(h)
+    published_date: '2026-04-13'
+    publisher: 美德向邦醫療國際股份有限公司
+    quote_check: found
+    title: 2025美德醫療集團年報
+    url: https://www.medtecs.com/file/2025AR_CH.pdf#page=48
+  tw.9103#e34:
+    locator: 財務報表第117頁，附註34，期後事項
+    published_date: '2026-04-13'
+    publisher: 美德向邦醫療國際股份有限公司
+    quote_check: found
+    title: 2025美德醫療集團年報
+    url: https://www.medtecs.com/file/2025AR_CH.pdf#page=60
+  tw.9103#e35:
+    locator: 公告SG261009OTHRW6Y4，公告副標及發布時間
+    published_date: '2026-10-09'
+    publisher: Medtecs International Corporation Limited，ShareInvestor轉載SGXNet
+    quote_check: unreachable
+    title: Completion of the Disposal of RMKH Glove (Cambodia) Co., Ltd.
+    url: https://b.siasset.com/news/news.html?nid=515667098&source=sg_sgxnet
+  tw.9103#e36:
+    locator: 財務報表第97頁，附註18，其他非流動資產
+    published_date: '2026-04-13'
+    publisher: 美德向邦醫療國際股份有限公司
+    quote_check: found
+    title: 2025美德醫療集團年報
+    url: https://doc.moneydj.com/sjn/20260413/9103_2026041305_FIM.PDF#page=100
+  tw.9103#e37:
+    locator: 財務報表第69頁，合併現金流量表，單位為千美元
+    published_date: '2026-04-13'
+    publisher: 美德向邦醫療國際股份有限公司
+    quote_check: found
+    title: 2025美德醫療集團年報
+    url: https://www.medtecs.com/file/2025AR_CH.pdf#page=36

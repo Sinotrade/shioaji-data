@@ -19,34 +19,34 @@ industry:
   l3_name_en: Printed Circuit Boards
 chain: chain.pcb
 chain_stage:
-  agreement: research
+  agreement: both
   also: []
-  reason: 主要營收來自高頻微波通訊印刷電路板製造。
+  reason: 製造高頻微波印刷電路板，2024年占營收91.149%，主要屬電路板製造階段。
   stage: board
   stage_name: 電路板與載板製造
   tier: midstream
 primary_chain_position: midstream
-summary_short: 製造與銷售高頻微波通訊及一般資訊用印刷電路板。
-summary_long: 新復興以高頻微波通訊及一般資訊用印刷電路板的製造與銷售為主。2025年高頻微波通訊基板占營收90.655%，一般資訊產品電路板占9.004%，加工收入占0.341%。產品應用涵蓋5G、衛星發送器、衛星降頻器、基地台天線及車用射頻雷達；官網另列高效能散熱、特殊複合材料與特殊車用基板。公司年報說明低軌衛星相關產品與5G射頻高密度互連技術開發，並列有喬虹投資、DYNALOGIC LIMITED及NEE International LLC(Phoenix)三家全資子公司。
+summary_short: 製造高頻微波印刷電路板，應用於通訊天線、衛星接收與車用雷達。
+summary_long: 新復興依客戶規格製造印刷電路板，2024年高頻微波通訊基板占營收91.149%。產品應用涵蓋5G基地台天線、低軌衛星地面站天線、衛星降頻器、VSAT衛星收發器及車用先進駕駛輔助系統，另提供FR-4基板、高散熱基板及特殊複合材料基板。2026年12月法說會揭露的銷售組合中，通訊天線占78%，車用占5%，其他占17%。2024年公司完成出售New Era Electronics Technology Inc.及其所屬飛登（廣州）電子有限公司的全數股權。
 segments:
 - evidence_ids:
-  - e3
-  id: seg.rf_pcb
-  name: 高頻微波通訊基板
-  period: '2025'
-  revenue_share_pct: 90.655
+  - e04
+  id: communications_antenna
+  name: 通訊天線應用
+  period: 2026-12法說會揭露，統計區間未標示
+  revenue_share_pct: 78
 - evidence_ids:
-  - e3
-  id: seg.general_pcb
-  name: 一般資訊產品之印刷電路板
-  period: '2025'
-  revenue_share_pct: 9.004
+  - e04
+  id: automotive
+  name: 車用
+  period: 2026-12法說會揭露，統計區間未標示
+  revenue_share_pct: 5
 - evidence_ids:
-  - e3
-  id: seg.processing
-  name: 加工收入
-  period: '2025'
-  revenue_share_pct: 0.341
+  - e04
+  id: other
+  name: 其他
+  period: 2026-12法說會揭露，統計區間未標示
+  revenue_share_pct: 17
 main_theme: theme.5g
 themes:
 - also: []
@@ -59,6 +59,20 @@ themes:
   tier: upstream
 relations:
   customers:
+  - as_of: 2023-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 基地台用印刷電路板
+    details:
+    - 基地台用印刷電路板
+    edge: ec8a4a3918a07
+    evidence_level: primary
+    id: org.andrew
+    name: Andrew Corporation
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
   - as_of: 2025-12
     confidence: ai_cross_checked
     counterparty_shares: []
@@ -73,13 +87,41 @@ relations:
     share_basis: null
     share_pct: null
     weight: 1
-  subsidiaries:
-  - as_of: 2026-06
+  - as_of: 2023-12
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 持股100%的貿易子公司
+    detail: VSAT衛星收發器用高頻板
     details:
-    - 持股100%的貿易子公司
+    - VSAT衛星收發器用高頻板
+    edge: e84ee06f2fea7
+    evidence_level: primary
+    id: tw.6285
+    name: 啟碁
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  subsidiaries:
+  - as_of: 2024-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 投資子公司
+    details:
+    - 投資子公司
+    edge: e5faaa376ba95
+    evidence_level: primary
+    id: org.chiao-hung-investment
+    name: 喬虹投資股份有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2024-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 貿易子公司
+    details:
+    - 貿易子公司
     edge: e39fc431a3b7f
     evidence_level: primary
     id: org.dynalogic-limited
@@ -88,116 +130,353 @@ relations:
     share_basis: null
     share_pct: null
     weight: 1
-  - as_of: 2026-06
+  - as_of: 2024-12
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 持股100%的美國貿易子公司
+    detail: 美國銷售及技術服務子公司
     details:
-    - 持股100%的美國貿易子公司
-    edge: e706a124b7efa
+    - 美國銷售及技術服務子公司
+    edge: ed0ec65a7da0d
     evidence_level: primary
-    id: org.nee-international-llc
-    name: NEE International LLC(Phoenix)
+    id: org.nee-international
+    name: NEE International LLC
     ranking_basis: unranked
     share_basis: null
     share_pct: null
     weight: 1
-  - as_of: 2026-06
+  suppliers:
+  - as_of: 2024-12
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 持股100%的投資子公司
+    detail: 高頻基板原料
     details:
-    - 持股100%的投資子公司
-    edge: e8a1f055e7b3b
+    - 高頻基板原料
+    edge: e6d42abc3fc12
     evidence_level: primary
-    id: org.qiao-hong-investment
-    name: 喬虹投資股份有限公司
+    id: us.ROG
+    name: Rogers Corporation
+    ranking_basis: disclosed
+    share_basis: purchases
+    share_pct: 86.52
+    weight: 1
+  - as_of: 2024-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: FR-4銅箔基板
+    details:
+    - FR-4銅箔基板
+    edge: eec1c1fd4ee12
+    evidence_level: primary
+    id: org.accutech-materials
+    name: 宏寅股份有限公司
     ranking_basis: unranked
     share_basis: null
     share_pct: null
     weight: 1
+  - as_of: 2023-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: FR-4銅箔基板
+    details:
+    - FR-4銅箔基板
+    edge: e665e09211375
+    evidence_level: primary
+    id: org.isola-group
+    name: ISOLA
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2024-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: FR-4銅箔基板
+    details:
+    - FR-4銅箔基板
+    edge: e74f9e9f0a9b5
+    evidence_level: primary
+    id: org.wen-shung
+    name: 文翔股份有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2024-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: FR-4銅箔基板
+    details:
+    - FR-4銅箔基板
+    edge: ee61cb09d420d
+    evidence_level: primary
+    id: tw.6274
+    name: 台燿
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  transactions:
+  - amount: 暫訂約美金1,313萬元
+    as_of: '2024-08-13'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 出售境外子公司及其廣州子公司股權
+    details:
+    - 出售境外子公司及其廣州子公司股權
+    edge: e966e89ed9501
+    event_date: '2024-06-26'
+    events:
+    - amount: 暫訂約美金1,313萬元
+      detail: 出售境外子公司及其廣州子公司股權
+      event_date: '2024-06-26'
+    evidence_level: primary
+    id: org.hong-kong-kangdejia-medical-technology
+    name: 香港康得佳醫療科技有限公司
+    ranking_basis: unranked
+    role: seller
+    share_basis: null
+    share_pct: null
+    weight: 1
+unresolved_mentions:
+- 年報以代號揭露的主要銷貨客戶A、B、C
+- 2023年報導所述透過啓碁出貨的北美衛星通訊客戶
+- 2025年法說會所述基礎建設訂單結案的亞洲客戶
 website: www.nee.com.tw
 tax_id: '45163295'
 incorporated: '1984-11-30'
 listed: '2002-11-28'
-as_of: '2026-10-23'
+as_of: '2026-12-20'
 confidence: ai_cross_checked
 has_research: true
 evidence:
-  tw.4909#e1:
-    locator: 公司介紹
+  tw.4909#e01:
+    locator: 公司基本資料，所營事業資料
     published_date: null
-    publisher: 新復興微波通訊股份有限公司
+    publisher: 經濟部商工登記公示資料查詢
     quote_check: found
-    title: 關於我們
-    url: http://www.nee.com.tw/technology/
-  tw.4909#e10:
-    locator: 第85頁／PDF第87頁，各關係企業董事、監察人及總經理資料；貿易業務另見第84頁
-    published_date: '2026-06-23'
+    title: 新復興微波通訊股份有限公司
+    url: https://findbiz.nat.gov.tw/fts/company/45163295
+  tw.4909#e02:
+    locator: Operational Overview，Business proportion of main products，Microwave RF PCBs列，2024年
+    published_date: '2025-04-27'
     publisher: 新復興微波通訊股份有限公司
-    quote_check: found
-    title: 114年度年報
-    url: http://www.nee.com.tw/wp-content/uploads/2026/08/1150520%E6%96%B0%E5%BE%A9%E8%88%88%E5%B9%B4%E5%A0%B1%E4%B8%AD.pdf
-  tw.4909#e11:
-    locator: 第85頁／PDF第87頁，各關係企業董事、監察人及總經理資料
-    published_date: '2026-06-23'
-    publisher: 新復興微波通訊股份有限公司
-    quote_check: found
-    title: 114年度年報
-    url: http://www.nee.com.tw/wp-content/uploads/2026/08/1150520%E6%96%B0%E5%BE%A9%E8%88%88%E5%B9%B4%E5%A0%B1%E4%B8%AD.pdf
-  tw.4909#e2:
+    quote_check: not_found
+    title: 2024 Annual Report
+    url: https://www.nee.com.tw/wp-content/uploads/2025/06/%E6%96%B0%E5%BE%A9%E8%88%88-113%E5%B9%B4%E5%A0%B1%E8%8B%B1%E6%96%87%E7%89%88.pdf
+  tw.4909#e03:
     locator: 主要產品
     published_date: null
     publisher: 新復興微波通訊股份有限公司
     quote_check: found
     title: 關於我們
-    url: http://www.nee.com.tw/technology/
-  tw.4909#e3:
-    locator: 第62頁／PDF第64頁，主要產品之營業比重；欄序為113年度、114年度
-    published_date: '2026-06-23'
+    url: https://www.nee.com.tw/technology/
+  tw.4909#e04:
+    locator: 第6頁，營運概況，銷售佔比
+    published_date: '2026-12-17'
     publisher: 新復興微波通訊股份有限公司
     quote_check: found
-    title: 114年度年報
-    url: http://www.nee.com.tw/wp-content/uploads/2026/08/1150520%E6%96%B0%E5%BE%A9%E8%88%88%E5%B9%B4%E5%A0%B1%E4%B8%AD.pdf
-  tw.4909#e4:
-    locator: 第62頁／PDF第64頁，公司目前主要產品之項目與應用
-    published_date: '2026-06-23'
-    publisher: 新復興微波通訊股份有限公司
-    quote_check: found
-    title: 114年度年報
-    url: http://www.nee.com.tw/wp-content/uploads/2026/08/1150520%E6%96%B0%E5%BE%A9%E8%88%88%E5%B9%B4%E5%A0%B1%E4%B8%AD.pdf
-  tw.4909#e5:
-    locator: 產品應用 Applications
+    title: 新復興2026法人說明會
+    url: https://mopsov.twse.com.tw/nas/STR/490920261217M001.pdf#page=6
+  tw.4909#e05:
+    locator: 營運概況，產業概況，高頻微波通訊基板
     published_date: null
     publisher: 新復興微波通訊股份有限公司
     quote_check: found
-    title: 特殊車用基板
-    url: http://www.nee.com.tw/automobile-radar-sensor-illustration/
-  tw.4909#e6:
-    locator: 第4頁／PDF第6頁，研究發展狀況
-    published_date: '2026-06-23'
+    title: 新復興112年度年報
+    url: https://www.nee.com.tw/wp-content/uploads/2024/07/1130528%E6%96%B0%E5%BE%A9%E8%88%88%E5%B9%B4%E5%A0%B1.pdf
+  tw.4909#e06:
+    locator: 首頁，高頻微波通訊基板應用
+    published_date: null
     publisher: 新復興微波通訊股份有限公司
     quote_check: found
-    title: 114年度年報
-    url: http://www.nee.com.tw/wp-content/uploads/2026/08/1150520%E6%96%B0%E5%BE%A9%E8%88%88%E5%B9%B4%E5%A0%B1%E4%B8%AD.pdf
-  tw.4909#e7:
-    locator: 第3頁／PDF第5頁，致股東報告書
-    published_date: '2026-06-23'
+    title: 新復興微波通訊首頁
+    url: https://www.nee.com.tw/
+  tw.4909#e07:
+    locator: 營運概況，產品類別及用途表，高頻微波通訊基板列
+    published_date: null
     publisher: 新復興微波通訊股份有限公司
     quote_check: found
-    title: 114年度年報
-    url: http://www.nee.com.tw/wp-content/uploads/2026/08/1150520%E6%96%B0%E5%BE%A9%E8%88%88%E5%B9%B4%E5%A0%B1%E4%B8%AD.pdf
-  tw.4909#e8:
-    locator: 第83頁／PDF第85頁，關係企業組織圖；三條持股連線均標示100%
-    published_date: '2026-06-23'
+    title: 新復興111年度年報
+    url: https://www.nee.com.tw/wp-content/uploads/2023/06/%E6%96%B0%E5%BE%A9%E8%88%88%E5%B9%B4%E5%A0%B1%E4%B8%AD%E6%96%87.pdf#page=61
+  tw.4909#e08:
+    locator: 公司產品及散熱方案
+    published_date: null
     publisher: 新復興微波通訊股份有限公司
     quote_check: found
-    title: 114年度年報
-    url: http://www.nee.com.tw/wp-content/uploads/2026/08/1150520%E6%96%B0%E5%BE%A9%E8%88%88%E5%B9%B4%E5%A0%B1%E4%B8%AD.pdf
-  tw.4909#e9:
-    locator: 第84頁／PDF第86頁，關係企業基本資料
-    published_date: '2026-06-23'
+    title: 關於我們
+    url: https://www.nee.com.tw/technology/
+  tw.4909#e09:
+    locator: 第6頁，產品應用
+    published_date: '2026-12-17'
     publisher: 新復興微波通訊股份有限公司
     quote_check: found
-    title: 114年度年報
-    url: http://www.nee.com.tw/wp-content/uploads/2026/08/1150520%E6%96%B0%E5%BE%A9%E8%88%88%E5%B9%B4%E5%A0%B1%E4%B8%AD.pdf
+    title: 新復興2026法人說明會
+    url: https://mopsov.twse.com.tw/nas/STR/490920261217M001.pdf#page=6
+  tw.4909#e10:
+    locator: 第6頁，產品應用
+    published_date: '2026-12-17'
+    publisher: 新復興微波通訊股份有限公司
+    quote_check: found
+    title: 新復興2026法人說明會
+    url: https://mopsov.twse.com.tw/nas/STR/490920261217M001.pdf#page=6
+  tw.4909#e11:
+    locator: Supply Status of Main Raw Materials，鐵氟龍及陶瓷基板列
+    published_date: '2025-04-27'
+    publisher: 新復興微波通訊股份有限公司
+    quote_check: found
+    title: 2024 Annual Report
+    url: https://www.nee.com.tw/wp-content/uploads/2025/06/%E6%96%B0%E5%BE%A9%E8%88%88-113%E5%B9%B4%E5%A0%B1%E8%8B%B1%E6%96%87%E7%89%88.pdf
+  tw.4909#e12:
+    locator: Information of Major Suppliers in the Last Two Years，ROGERS列，2024年進貨淨額占比
+    published_date: '2025-04-27'
+    publisher: 新復興微波通訊股份有限公司
+    quote_check: not_found
+    title: 2024 Annual Report
+    url: https://www.nee.com.tw/wp-content/uploads/2025/06/%E6%96%B0%E5%BE%A9%E8%88%88-113%E5%B9%B4%E5%A0%B1%E8%8B%B1%E6%96%87%E7%89%88.pdf
+  tw.4909#e13:
+    locator: Corporate Overview
+    published_date: null
+    publisher: Rogers Corporation
+    quote_check: found
+    title: Investor Relations
+    url: https://www.rogerscorp.com/investors/
+  tw.4909#e14:
+    locator: 印刷頁74，主要原料之供應狀況，FR-4銅箔基板列
+    published_date: null
+    publisher: 新復興微波通訊股份有限公司
+    quote_check: found
+    title: 新復興112年度年報
+    url: https://www.nee.com.tw/wp-content/uploads/2024/07/1130528%E6%96%B0%E5%BE%A9%E8%88%88%E5%B9%B4%E5%A0%B1.pdf#page=76
+  tw.4909#e15:
+    locator: Supply Status of Main Raw Materials，FR-4銅箔基板列
+    published_date: '2025-04-27'
+    publisher: 新復興微波通訊股份有限公司
+    quote_check: found
+    title: 2024 Annual Report
+    url: https://www.nee.com.tw/wp-content/uploads/2025/06/%E6%96%B0%E5%BE%A9%E8%88%88-113%E5%B9%B4%E5%A0%B1%E8%8B%B1%E6%96%87%E7%89%88.pdf
+  tw.4909#e16:
+    locator: 公司沿革
+    published_date: null
+    publisher: 台燿科技股份有限公司
+    quote_check: found
+    title: 關於台燿
+    url: https://www.tuc.com.tw/zh-tw/about
+  tw.4909#e17:
+    locator: 我們的產品
+    published_date: null
+    publisher: 宏寅股份有限公司
+    quote_check: found
+    title: 宏寅股份有限公司
+    url: https://accutech.com.tw/
+  tw.4909#e18:
+    locator: 集團沿革
+    published_date: null
+    publisher: 文翔集團
+    quote_check: found
+    title: 文翔集團
+    url: https://www.wsg.com.tw/
+  tw.4909#e19:
+    locator: Company Overview
+    published_date: null
+    publisher: Isola Group
+    quote_check: found
+    title: About Isola
+    url: https://www.isola-group.com/about-us/
+  tw.4909#e20:
+    locator: 5G基站用板／衛星通訊用板
+    published_date: '2023-12-01'
+    publisher: 優分析產業數據中心
+    quote_check: found
+    title: 衛星通訊及5G基地台用PCB板復甦，新復興(4909)成長動能再現？
+    url: https://uanalyze.com.tw/articles/946264174
+  tw.4909#e21:
+    locator: 新復興客戶與產品段落
+    published_date: '2003-12-11'
+    publisher: 今周刊
+    quote_check: found
+    title: 「縫隙企業」不斷崛起
+    url: https://www.businesstoday.com.tw/article/category/183012/post/200312110017/
+  tw.4909#e22:
+    locator: 公司名稱與股票代號
+    published_date: null
+    publisher: 啓碁科技股份有限公司
+    quote_check: found
+    title: 公司基本資料
+    url: https://www.wnc.com.tw/investors/financial-information/company-info
+  tw.4909#e23:
+    locator: 5G基站用板／衛星通訊用板
+    published_date: '2023-12-01'
+    publisher: 優分析產業數據中心
+    quote_check: found
+    title: 衛星通訊及5G基地台用PCB板復甦，新復興(4909)成長動能再現？
+    url: https://uanalyze.com.tw/articles/946264174
+  tw.4909#e24:
+    locator: Acquisition of the Andrew Business
+    published_date: null
+    publisher: Amphenol Corporation
+    quote_check: found
+    title: Amphenol 2025年第二季10-Q
+    url: https://s21.q4cdn.com/564806605/files/doc_financials/2025/q2/10Q-AMPHENOL.pdf#page=23
+  tw.4909#e25:
+    locator: 關係企業組織圖，新復興對三家子公司的持股
+    published_date: '2025-04-27'
+    publisher: 新復興微波通訊股份有限公司
+    quote_check: found
+    title: 2024 Annual Report
+    url: https://www.nee.com.tw/wp-content/uploads/2025/06/%E6%96%B0%E5%BE%A9%E8%88%88-113%E5%B9%B4%E5%A0%B1%E8%8B%B1%E6%96%87%E7%89%88.pdf#page=106
+  tw.4909#e26:
+    locator: Basic information on affiliated enterprises，DYNALOGIC LIMITED列
+    published_date: '2025-04-27'
+    publisher: 新復興微波通訊股份有限公司
+    quote_check: found
+    title: 2024 Annual Report
+    url: https://www.nee.com.tw/wp-content/uploads/2025/06/%E6%96%B0%E5%BE%A9%E8%88%88-113%E5%B9%B4%E5%A0%B1%E8%8B%B1%E6%96%87%E7%89%88.pdf#page=107
+  tw.4909#e27:
+    locator: 合併財務報告附註十二，列入合併財務報告之子公司
+    published_date: null
+    publisher: 新復興微波通訊股份有限公司
+    quote_check: found
+    title: 新復興112年度年報
+    url: https://www.nee.com.tw/wp-content/uploads/2024/07/1130528%E6%96%B0%E5%BE%A9%E8%88%88%E5%B9%B4%E5%A0%B1.pdf#page=118
+  tw.4909#e28:
+    locator: 公司簡介
+    published_date: null
+    publisher: NEE International LLC
+    quote_check: found
+    title: NEE International About
+    url: https://www.neeinternational.com/about.html
+  tw.4909#e29:
+    locator: 重大訊息主旨
+    published_date: '2024-06-26'
+    publisher: 鉅亨網轉載新復興重大訊息
+    quote_check: found
+    title: 新復興公告處分子公司New Era Electronics Technology Inc.及所屬飛登（廣州）電子有限公司100%股權
+    url: https://m.cnyes.com/news/id/5616055
+  tw.4909#e30:
+    locator: 第5項，股權受讓對象
+    published_date: '2024-06-26'
+    publisher: 鉅亨網轉載新復興重大訊息
+    quote_check: found
+    title: 新復興公告出售重要子公司達喪失控制力之相關事宜
+    url: https://news.cnyes.com/news/id/5616083
+  tw.4909#e31:
+    locator: 第3項，交易總金額
+    published_date: '2024-06-26'
+    publisher: Win投資轉載新復興重大訊息
+    quote_check: found
+    title: 新復興公告處分子公司股權
+    url: https://winvest.tw/News/Detail/21408
+  tw.4909#e32:
+    locator: 關係企業董事、監察人及經理人資料，註2
+    published_date: '2025-04-27'
+    publisher: 新復興微波通訊股份有限公司
+    quote_check: found
+    title: 2024 Annual Report
+    url: https://www.nee.com.tw/wp-content/uploads/2025/06/%E6%96%B0%E5%BE%A9%E8%88%88-113%E5%B9%B4%E5%A0%B1%E8%8B%B1%E6%96%87%E7%89%88.pdf#page=108
+  tw.4909#e33:
+    locator: 第6頁，產品應用
+    published_date: '2026-12-17'
+    publisher: 新復興微波通訊股份有限公司
+    quote_check: found
+    title: 新復興2026法人說明會
+    url: https://mopsov.twse.com.tw/nas/STR/490920261217M001.pdf#page=6

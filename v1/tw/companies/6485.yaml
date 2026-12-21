@@ -26,139 +26,436 @@ chain_stage:
   stage_name: IP 與 IC 設計
   tier: upstream
 primary_chain_position: upstream
-summary_short: 開發設計 NAND Flash 控制晶片，供記憶卡、隨身碟、eMMC 與 SSD 使用。
-summary_long: 點序從事 NAND Flash 快閃記憶體控制晶片開發設計，2025 年 Flash Controller 占合併營收 96.65%，Packaged Controller 占 0.35%，其他占 3.00%。主要產品包括 SD 記憶卡、USB 隨身碟、內嵌式 eMMC 與 SSD 控制晶片，SSD 方案涵蓋 SATA III 及 PCIe/NVMe 介面。合併子公司包括優存科技、Innostor Technology (Samoa) Limited，以及透過後者持有的銀燦科技（深圳）。
+summary_short: 設計與銷售 NAND 快閃記憶體控制晶片，涵蓋記憶卡、隨身碟、eMMC 與 SSD。
+summary_long: 點序研發與銷售 NAND 快閃記憶體控制晶片，2025 年這類產品占合併營收 96.65%。產品涵蓋 SD／microSD 記憶卡、USB 隨身碟、內嵌式 eMMC 與 SSD 控制晶片。依公司的供應鏈說明，模組廠採購控制晶片及快閃記憶體，用於製作記憶卡、隨身碟等儲存產品，再經通路銷往消費市場。點序的 AS2726 eMMC 控制晶片採用聯電製程。公司亦在 2026 年 5 月法說會表示，已有客戶將 eMMC 導入 AI 伺服器相關控制晶片應用。
 segments:
 - evidence_ids:
-  - e2
-  id: seg_flash_controller
-  name: Flash Controller
+  - e04
+  id: flash_controller
+  name: 快閃記憶體控制晶片
   period: '2025'
   revenue_share_pct: 96.65
 - evidence_ids:
-  - e2
-  id: seg_packaged_controller
-  name: Packaged Controller
+  - e04
+  id: packaged_controller
+  name: 封裝控制晶片
   period: '2025'
   revenue_share_pct: 0.35
 - evidence_ids:
-  - e2
-  id: seg_other
+  - e04
+  id: other
   name: 其他
   period: '2025'
   revenue_share_pct: 3
+main_theme: theme.ai_server
+themes:
+- also: []
+  stage: chips
+  theme: theme.ai_server
+  tier: upstream
 relations:
-  subsidiaries:
-  - as_of: '2026-06-30'
+  competitors:
+  - as_of: '2025-08-01'
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 直接持股100%的投資子公司
+    detail: 快閃記憶體控制晶片
     details:
-    - 直接持股100%的投資子公司
-    edge: e5c7c1e454a6b
+    - 快閃記憶體控制晶片
+    edge: e0953838ceab2
     evidence_level: primary
-    id: org.innostor-technology-samoa-limited
-    name: Innostor Technology (Samoa) Limited
+    id: tw.8299
+    name: 群聯
     ranking_basis: unranked
     share_basis: null
     share_pct: null
     weight: 1
-  - as_of: '2026-06-30'
+  - as_of: '2025-08-01'
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 直接持股37.12%的合併子公司
+    detail: 快閃記憶體控制晶片
     details:
-    - 直接持股37.12%的合併子公司
-    edge: e5eb15bf07788
+    - 快閃記憶體控制晶片
+    edge: e456d38c48d18
     evidence_level: primary
-    id: org.優存科技股份有限公司
+    id: us.SIMO
+    name: 慧榮科技
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  customers:
+  - as_of: '2025-08-01'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: NAND 快閃記憶體及記憶卡控制晶片
+    details:
+    - NAND 快閃記憶體及記憶卡控制晶片
+    edge: e9c141d0d0c9f
+    evidence_level: primary
+    id: org.kingston-technology
+    name: 金士頓
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-01-07'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 儲存控制晶片
+    details:
+    - 儲存控制晶片
+    edge: e6e2550e6c8f1
+    evidence_level: primary
+    id: us.SNDK
+    name: SanDisk
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  partners:
+  - as_of: 2015-10
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 記憶卡控制晶片產品驗證
+    details:
+    - 記憶卡控制晶片產品驗證
+    edge: e4b6ec1b2daaa
+    evidence_level: primary
+    id: tw.2454
+    name: 聯發科
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  subsidiaries:
+  - as_of: '2026-03-31'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 積體電路設計子公司
+    details:
+    - 積體電路設計子公司
+    edge: efd697769a7e9
+    evidence_level: primary
+    id: org.advanced-memory-technology
     name: 優存科技股份有限公司
     ranking_basis: unranked
     share_basis: null
     share_pct: null
     weight: 1
-  - as_of: '2026-06-30'
+  - as_of: '2026-03-31'
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 透過Samoa子公司間接持股100%
+    detail: 薩摩亞投資子公司
     details:
-    - 透過Samoa子公司間接持股100%
-    edge: e5a325a91f761
+    - 薩摩亞投資子公司
+    edge: e52fd09d7ab97
     evidence_level: primary
-    id: org.銀燦科技-深圳-有限公司
+    id: org.innostor-samoa
+    name: Innostor Technology (Samoa) Limited
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-03-31'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 消費電子及服務業務的間接子公司
+    details:
+    - 消費電子及服務業務的間接子公司
+    edge: efc08e7ce9abf
+    evidence_level: primary
+    id: org.innostor-shenzhen
     name: 銀燦科技（深圳）有限公司
     ranking_basis: unranked
     share_basis: null
     share_pct: null
     weight: 1
+  suppliers:
+  - as_of: 2015-10
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: AS2726 eMMC 控制晶片製程
+    details:
+    - AS2726 eMMC 控制晶片製程
+    edge: ed656aa3a8a1d
+    evidence_level: primary
+    id: tw.2303
+    name: 聯電
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2017-03
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: AndesCore N9 處理器核心矽智財
+    details:
+    - AndesCore N9 處理器核心矽智財
+    edge: e1804152b992a
+    evidence_level: primary
+    id: tw.6533
+    name: 晶心科
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  transactions:
+  - amount: null
+    as_of: '2026-05-12'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 認購私募普通股 100 萬股
+    details:
+    - 認購私募普通股 100 萬股
+    edge: efc000a187e80
+    event_date: '2026-03-20'
+    events:
+    - amount: null
+      detail: 認購私募普通股 100 萬股
+      event_date: '2026-03-20'
+    evidence_level: primary
+    id: org.吳昭逸
+    name: 吳昭逸
+    ranking_basis: unranked
+    role: seller
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: null
+    as_of: '2026-05-12'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 認購私募普通股 50 萬股
+    details:
+    - 認購私募普通股 50 萬股
+    edge: e386a57064591
+    event_date: '2026-03-20'
+    events:
+    - amount: null
+      detail: 認購私募普通股 50 萬股
+      event_date: '2026-03-20'
+    evidence_level: primary
+    id: org.洪維澤
+    name: 洪維澤
+    ranking_basis: unranked
+    role: seller
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: null
+    as_of: '2026-05-12'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 認購私募普通股 10 萬股
+    details:
+    - 認購私募普通股 10 萬股
+    edge: e01d48716e348
+    event_date: '2026-03-20'
+    events:
+    - amount: null
+      detail: 認購私募普通股 10 萬股
+      event_date: '2026-03-20'
+    evidence_level: primary
+    id: org.陳宏偉
+    name: 陳宏偉
+    ranking_basis: unranked
+    role: seller
+    share_basis: null
+    share_pct: null
+    weight: 1
+unresolved_mentions:
+- 2025 年合併財報以代號揭露的主要客戶 A、D、B
+- 2024 年年報以 Company r 代稱的晶圓供應商
+- 採購控制晶片與快閃記憶體的模組廠
+- 供應鏈中的委外封裝測試廠
+- 把 eMMC 導入 AI 伺服器相關控制晶片應用的客戶
 website: www.asolid-tek.com
 tax_id: '28927852'
 incorporated: '2008-02-13'
 listed: '2015-11-17'
-as_of: '2026-10-23'
+as_of: '2026-12-20'
 confidence: ai_cross_checked
 has_research: true
 evidence:
-  tw.6485#e1:
-    locator: 印刷頁53，肆、營運概況／一、業務內容
-    published_date: '2026-05-13'
-    publisher: 點序科技股份有限公司
-    quote_check: found
-    title: 點序科技114年度年報
-    url: https://asolid-tek.com/wp-content/uploads/2026/05/114%E5%B9%B4%E5%BA%A6%E5%B9%B4%E5%A0%B120260514_Final.pdf
-  tw.6485#e2:
-    locator: 印刷頁53，主要產品之營業比重；各列後兩欄為114年度合併金額及占比
-    published_date: '2026-05-13'
-    publisher: 點序科技股份有限公司
-    quote_check: found
-    title: 點序科技114年度年報
-    url: https://asolid-tek.com/wp-content/uploads/2026/05/114%E5%B9%B4%E5%BA%A6%E5%B9%B4%E5%A0%B120260514_Final.pdf
-  tw.6485#e3:
-    locator: SD CONTROLLES SPEC，首句
+  tw.6485#e02:
+    locator: 第 31 頁，價值鏈與客戶關係管理
     published_date: null
     publisher: 點序科技股份有限公司
     quote_check: found
-    title: SD Controllers
-    url: https://asolid-tek.com/en/products-info/sd-controllers/
-  tw.6485#e4:
-    locator: UFD CONTROLLES SPEC，首句
+    title: 113 年永續報告書
+    url: https://asolid-tek.com/wp-content/uploads/2025/08/113%E5%B9%B4%E6%B0%B8%E7%BA%8C%E5%A0%B1%E5%91%8A%E6%9B%B8.pdf#page=32
+  tw.6485#e03:
+    locator: 第 5 頁，廣泛的產品線
+    published_date: '2026-05-12'
+    publisher: 點序科技股份有限公司
+    quote_check: found
+    title: 點序科技 2026 年 5 月法人說明會簡報
+    url: https://mopsov.twse.com.tw/nas/STR/648520260512M001.pdf
+  tw.6485#e04:
+    locator: 第 36 頁，主要產品及勞務之收入，114 年度及 113 年度欄
+    published_date: '2026-03-11'
+    publisher: 點序科技股份有限公司
+    quote_check: found
+    title: 2025 年度合併財務報告暨會計師查核報告
+    url: https://asolid-tek.com/wp-content/uploads/2026/03/2025%E5%B9%B4%E5%BA%A6%E5%90%88%E4%BD%B5%E8%B2%A1%E5%8B%99%E5%A0%B1%E5%91%8A.pdf#page=36
+  tw.6485#e05:
+    locator: 公司介紹
     published_date: null
     publisher: 點序科技股份有限公司
     quote_check: found
-    title: UFD Controllers
-    url: https://asolid-tek.com/en/products-info/ufd-controllers/
-  tw.6485#e5:
-    locator: eMMC CONTROLLES SPEC，首段
+    title: 關於點序
+    url: https://asolid-tek.com/%E9%97%9C%E6%96%BC%E9%BB%9E%E5%BA%8F/
+  tw.6485#e06:
+    locator: SD 主控快訊
     published_date: null
     publisher: 點序科技股份有限公司
     quote_check: found
-    title: eMMC Controllers
-    url: https://asolid-tek.com/en/products-info/emmc-controllers/
-  tw.6485#e6:
-    locator: SSD CONTROLLERS SPEC，首句
+    title: SD 主控
+    url: https://asolid-tek.com/%E7%94%A2%E5%93%81%E8%B3%87%E8%A8%8A/sd%E4%B8%BB%E6%8E%A7/
+  tw.6485#e07:
+    locator: UFD 主控產品簡介
     published_date: null
     publisher: 點序科技股份有限公司
     quote_check: found
-    title: SSD Controllers
-    url: https://asolid-tek.com/en/products-info/ssd-controllers/
-  tw.6485#e7:
-    locator: 印刷頁17，附註十二、子公司，說明1
+    title: UFD 主控
+    url: https://asolid-tek.com/%E7%94%A2%E5%93%81%E8%B3%87%E8%A8%8A/ufd%E4%B8%BB%E6%8E%A7/
+  tw.6485#e08:
+    locator: AS2726 產品介紹首句
     published_date: null
     publisher: 點序科技股份有限公司
     quote_check: found
-    title: 點序科技2026年第二季合併財務報告
-    url: https://asolid-tek.com/wp-content/uploads/2026/08/2026%E5%B9%B4Q2%E5%90%88%E4%BD%B5%E8%B2%A1%E5%8B%99%E5%A0%B1%E5%91%8A.pdf
-  tw.6485#e8:
-    locator: 印刷頁17，附註十二、列入合併財務報告之子公司；投資公司為本公司
+    title: AS2726 eMMC 5.1
+    url: https://asolid-tek.com/portfolio-item/emmc-5-1-as2726/
+  tw.6485#e09:
+    locator: SSD 主控產品簡介
     published_date: null
     publisher: 點序科技股份有限公司
     quote_check: found
-    title: 點序科技2026年第二季合併財務報告
-    url: https://asolid-tek.com/wp-content/uploads/2026/08/2026%E5%B9%B4Q2%E5%90%88%E4%BD%B5%E8%B2%A1%E5%8B%99%E5%A0%B1%E5%91%8A.pdf
-  tw.6485#e9:
-    locator: 印刷頁17，附註十二、列入合併財務報告之子公司，銀燦科技列
+    title: SSD 主控
+    url: https://asolid-tek.com/%E7%94%A2%E5%93%81%E8%B3%87%E8%A8%8A/ssd%E4%B8%BB%E6%8E%A7/
+  tw.6485#e10:
+    locator: 第 31 頁，價值鏈與客戶關係管理
     published_date: null
     publisher: 點序科技股份有限公司
     quote_check: found
-    title: 點序科技2026年第二季合併財務報告
-    url: https://asolid-tek.com/wp-content/uploads/2026/08/2026%E5%B9%B4Q2%E5%90%88%E4%BD%B5%E8%B2%A1%E5%8B%99%E5%A0%B1%E5%91%8A.pdf
+    title: 113 年永續報告書
+    url: https://asolid-tek.com/wp-content/uploads/2025/08/113%E5%B9%B4%E6%B0%B8%E7%BA%8C%E5%A0%B1%E5%91%8A%E6%9B%B8.pdf#page=32
+  tw.6485#e11:
+    locator: 第 31 頁，終端應用與通路
+    published_date: null
+    publisher: 點序科技股份有限公司
+    quote_check: found
+    title: 113 年永續報告書
+    url: https://asolid-tek.com/wp-content/uploads/2025/08/113%E5%B9%B4%E6%B0%B8%E7%BA%8C%E5%A0%B1%E5%91%8A%E6%9B%B8.pdf#page=32
+  tw.6485#e12:
+    locator: 周佩宇報導，末段
+    published_date: '2026-05-14'
+    publisher: MoneyDJ 新聞，台視財經刊載
+    quote_check: not_found
+    title: 點序Q1損平惟毛利率成長，看好eMMC為成長主軸
+    url: https://www.ttv.com.tw/finance/view/05202614130176431E81DCB449B19CBADDC17015DB61F244/587
+  tw.6485#e13:
+    locator: AS2689H 產品介紹
+    published_date: '2014-12-10'
+    publisher: 點序科技股份有限公司
+    quote_check: found
+    title: 正式推出SD 2.0 控制晶片 AS2689H
+    url: https://asolid-tek.com/%E6%AD%A3%E5%BC%8F%E6%8E%A8%E5%87%BAsd-2-0-%E6%8E%A7%E5%88%B6%E6%99%B6%E7%89%87-as2689h/
+  tw.6485#e14:
+    locator: 第 8 頁，ASolid 採用 AndesCore N9
+    published_date: null
+    publisher: Andes Technology Corporation
+    quote_check: found
+    title: Andes e-Report, March 2017
+    url: https://www.andestech.com/wp-content/uploads/Andes-e-Report-2017-Vol.1-tw.pdf#page=8
+  tw.6485#e15:
+    locator: 市場銷售與競爭，銷售狀況
+    published_date: '2025-08-01'
+    publisher: 嘉實投顧，MoneyDJ 理財網
+    quote_check: found
+    title: 點序科技股份有限公司
+    url: https://www.moneydj.com/kmdj/wiki/wikiviewer.aspx?keyid=a66f8ba2-008f-4f6c-8c6a-fa4e8afd99b8
+  tw.6485#e16:
+    locator: 2026 年 4 月 18 日前十大股東
+    published_date: null
+    publisher: 點序科技股份有限公司
+    quote_check: found
+    title: 股東專欄
+    url: https://asolid-tek.com/%E6%8A%95%E8%B3%87%E4%BA%BA%E5%B0%88%E5%8D%80/%E8%82%A1%E6%9D%B1%E5%B0%88%E6%AC%84/
+  tw.6485#e17:
+    locator: 葉時安報導，點序與 SanDisk 段落
+    published_date: '2026-01-07'
+    publisher: 時報資訊，元大證券刊載
+    quote_check: not_found
+    title: 《熱門族群》黃仁勳CES一席話！記憶體掀漲停潮 DRAM雙雄同創史高
+    url: https://www.yuanta.com.tw/eYuanta/Securities/News/GetAPItem?Type=StockTodayNews&id=202601070134939
+  tw.6485#e18:
+    locator: 新聞稿首段，法人名稱與股票代號
+    published_date: '2026-08-05'
+    publisher: Sandisk Corporation
+    quote_check: found
+    title: Sandisk Reports Fiscal Fourth Quarter 2026 Financial Results
+    url: https://www.sandisk.com/company/newsroom/press-releases/2026/2026-08-05-sandisk-reports-fiscal-fourth-quarter-2026-financial-results
+  tw.6485#e19:
+    locator: 市場銷售與競爭，國內外競爭廠商
+    published_date: '2025-08-01'
+    publisher: 嘉實投顧，MoneyDJ 理財網
+    quote_check: found
+    title: 點序科技股份有限公司
+    url: https://www.moneydj.com/kmdj/wiki/wikiviewer.aspx?keyid=a66f8ba2-008f-4f6c-8c6a-fa4e8afd99b8
+  tw.6485#e20:
+    locator: PDF 第 55 頁，市場未來供需狀況與成長性，供給情形
+    published_date: null
+    publisher: 群聯電子股份有限公司
+    quote_check: unreachable
+    title: 群聯電子股份有限公司公開說明書
+    url: https://www.entrust.com.tw/upload/entrust/otherInfo/202401_8299_B05_20240116_095759.pdf#page=55
+  tw.6485#e21:
+    locator: 封面，申報公司全名
+    published_date: '2026-04-30'
+    publisher: Silicon Motion Technology Corporation
+    quote_check: unreachable
+    title: Silicon Motion Technology Corporation Form 20-F
+    url: https://www.sec.gov/Archives/edgar/data/1329394/000119312526197184/d17718d20f.htm
+  tw.6485#e22:
+    locator: 第 24 頁，點序控制晶片通過聯發科驗證
+    published_date: null
+    publisher: 點序科技股份有限公司
+    quote_check: found
+    title: 點序上櫃前業績發表會簡報
+    url: https://asolid-tek.com/wp-content/uploads/2022/07/ASolid20151016-1.pdf#page=24
+  tw.6485#e23:
+    locator: 第 17 頁，子公司附註及說明 1
+    published_date: '2026-05-12'
+    publisher: 點序科技股份有限公司
+    quote_check: found
+    title: 2026 年第一季合併財務報告暨會計師核閱報告
+    url: https://asolid-tek.com/wp-content/uploads/2026/05/2026%E5%B9%B4Q1%E5%90%88%E4%BD%B5%E8%B2%A1%E5%8B%99%E5%A0%B1%E5%91%8A.pdf#page=17
+  tw.6485#e24:
+    locator: 第 41 頁，附表二，點序對 Innostor Technology (Samoa) Limited 的投資
+    published_date: '2026-05-12'
+    publisher: 點序科技股份有限公司
+    quote_check: found
+    title: 2026 年第一季合併財務報告暨會計師核閱報告
+    url: https://asolid-tek.com/wp-content/uploads/2026/05/2026%E5%B9%B4Q1%E5%90%88%E4%BD%B5%E8%B2%A1%E5%8B%99%E5%A0%B1%E5%91%8A.pdf#page=41
+  tw.6485#e25:
+    locator: 第 17 頁，列入合併財務報告之子公司表，Innostor Technology (Samoa) Limited 所持子公司
+    published_date: '2026-05-12'
+    publisher: 點序科技股份有限公司
+    quote_check: found
+    title: 2026 年第一季合併財務報告暨會計師核閱報告
+    url: https://asolid-tek.com/wp-content/uploads/2026/05/2026%E5%B9%B4Q1%E5%90%88%E4%BD%B5%E8%B2%A1%E5%8B%99%E5%A0%B1%E5%91%8A.pdf#page=17
+  tw.6485#e26:
+    locator: 公告第 3 項，私募對象及其與公司間關係
+    published_date: '2026-03-20'
+    publisher: 點序科技股份有限公司，鉅亨網轉載重大訊息
+    quote_check: found
+    title: 點序公告本公司董事會決議私募普通股定價相關事宜
+    url: https://news.cnyes.com/news/print/6392188
+  tw.6485#e27:
+    locator: 公告第 4 項第 2 款
+    published_date: '2026-05-12'
+    publisher: 點序科技股份有限公司，鉅亨網轉載重大訊息
+    quote_check: found
+    title: 點序公告本公司董事會決議不繼續辦理114年私募普通股案
+    url: https://news.cnyes.com/news/id/6454758

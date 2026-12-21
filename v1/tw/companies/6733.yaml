@@ -11,12 +11,12 @@ industry:
   l1: health
   l1_name: 醫療保健
   l1_name_en: Healthcare
-  l2: health.devices
-  l2_name: 醫療器材與服務
-  l2_name_en: Medical Devices & Services
-  l3: med.devices
-  l3_name: 醫療器材
-  l3_name_en: Medical Devices
+  l2: health.pharma
+  l2_name: 製藥與生技
+  l2_name_en: Pharmaceuticals & Biotech
+  l3: bio.new_drug
+  l3_name: 新藥研發
+  l3_name_en: New Drug Development
 chain: chain.biotech
 chain_stage:
   agreement: both
@@ -28,24 +28,152 @@ chain_stage:
   stage: manufacturing
   stage_name: 製造與代工
   tier: midstream
-primary_chain_position: midstream
-summary_short: 銷售骨科再生醫材與抗感染藥品，並開發骨生長因子產品。
-summary_long: 博晟生醫以藥品及醫療器材銷售取得營收，2025年該合併類別占營收100%，未分別揭露藥品與醫材占比。主要醫材包括愛膝康RevoCart一次性自體軟骨修補系統，以及舒效切SoufCut軟組織處理技術。研發管線包含OIF骨生長因子相關生物性移植骨材，涵蓋長骨與腰椎應用。藥品產品包括美諾幸Menocik凍晶注射劑及復抑諾Fluzole懸液用粉，分別用於細菌感染及黴菌感染相關治療。
+primary_chain_position: downstream
+summary_short: 銷售重症感染用藥美諾幸、復抑諾及自體軟骨修補醫材愛膝康。
+summary_long: 博晟生醫銷售重症感染用藥與骨科再生醫材，2025年合併營收約新台幣2.22億元。美諾幸是已上市的抗生素凍晶注射劑，由杏林新生製藥受託製造。復抑諾則是已在台灣上市的抗黴菌懸液用粉。愛膝康是一次性自體軟骨修補系統，博晟於2026年與工研院及臺大醫院簽約取得相關專利與技術權利。公司另開發骨生長因子BiG-001，已公布台美第一／二期臨床試驗結果，並於2025年設立全資子公司博晟醫藥，從事抗生素製程開發及銷售。
 segments:
 - evidence_ids:
-  - e7
-  id: seg_drugs_devices
-  name: 藥品及醫療器材
+  - e02
+  - e03
+  - e04
+  - e05
+  - e07
+  id: anti_infectives
+  name: 重症感染用藥
   period: '2025'
-  revenue_share_pct: 100
+  revenue_share_pct: null
+- evidence_ids:
+  - e02
+  - e06
+  - e08
+  - e10
+  id: orthopedic_regeneration
+  name: 骨科再生醫材與技術
+  period: '2025'
+  revenue_share_pct: null
 relations:
-  subsidiaries:
-  - as_of: '2026-03-31'
+  competitors:
+  - as_of: '2025-09-16'
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 日本合併子公司
+    detail: 骨生長因子移植骨材BiG-001與Infuse Bone Graft
     details:
-    - 日本合併子公司
+    - 骨生長因子移植骨材BiG-001與Infuse Bone Graft
+    edge: e786e58d22717
+    evidence_level: primary
+    id: us.MDT
+    name: Medtronic
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  customers:
+  - as_of: 2024-07
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 一次性自體軟骨修補系統採購
+    details:
+    - 一次性自體軟骨修補系統採購
+    edge: eb327880fe8b2
+    evidence_level: other
+    id: org.kaohsiung-veterans-general-hospital
+    name: 高雄榮民總醫院
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2025-02
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 美諾幸凍晶注射劑採購
+    details:
+    - 美諾幸凍晶注射劑採購
+    edge: e888970294429
+    evidence_level: other
+    id: org.national-defense-medical-university-tw
+    name: 國防醫學院
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  partners:
+  - as_of: '2024-12-05'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 愛膝康馬來西亞經銷與取證
+    details:
+    - 愛膝康馬來西亞經銷與取證
+    edge: e77ad45d30978
+    evidence_level: primary
+    id: org.biogend-sdn-bhd
+    name: Biogend Sdn Bhd
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2025-09-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 日本子公司授予骨生長因子日本獨家授權
+    details:
+    - 日本子公司授予骨生長因子日本獨家授權
+    edge: e2d565d4ac8f5
+    evidence_level: primary
+    id: org.fujimoto-pharmaceutical
+    name: Fujimoto Pharmaceutical Corp.
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2024-10-14'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: SuperPore台灣經銷
+    details:
+    - SuperPore台灣經銷
+    edge: e59829c08708b
+    evidence_level: primary
+    id: org.hoya-technosurgical
+    name: HOYA Technosurgical Corporation
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2025-09-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 骨生長因子中國市場獨家授權
+    details:
+    - 骨生長因子中國市場獨家授權
+    edge: eb4bda277528a
+    evidence_level: primary
+    id: org.shanghai-langsheng-boxin-biotech
+    name: 上海朗晟博新生物科技有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  subsidiaries:
+  - as_of: '2025-09-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 全資抗生素子公司
+    details:
+    - 全資抗生素子公司
+    edge: e5eeac5581bf0
+    evidence_level: primary
+    id: org.biogend-pharmaceutical-tw
+    name: 博晟醫藥股份有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2025-09-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 日本骨科藥品研發與銷售子公司
+    details:
+    - 日本骨科藥品研發與銷售子公司
     edge: e481c7478220c
     evidence_level: primary
     id: org.osteopharma
@@ -54,29 +182,15 @@ relations:
     share_basis: null
     share_pct: null
     weight: 1
-  - as_of: '2026-03-31'
+  - as_of: '2025-09-30'
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 列入合併財務報告的子公司
+    detail: 中國骨科醫療器材子公司
     details:
-    - 列入合併財務報告的子公司
-    edge: e08f1229241ae
+    - 中國骨科醫療器材子公司
+    edge: e947e81153c48
     evidence_level: primary
-    id: org.博晟醫藥股份有限公司
-    name: 博晟醫藥股份有限公司
-    ranking_basis: unranked
-    share_basis: null
-    share_pct: null
-    weight: 1
-  - as_of: '2026-03-31'
-    confidence: ai_cross_checked
-    counterparty_shares: []
-    detail: 列入合併財務報告的子公司
-    details:
-    - 列入合併財務報告的子公司
-    edge: e4c24b019a965
-    evidence_level: primary
-    id: org.山東博升生物技術有限公司
+    id: org.shandong-bosheng-biotech
     name: 山東博升生物技術有限公司
     ranking_basis: unranked
     share_basis: null
@@ -89,6 +203,7 @@ relations:
     detail: 關係人營業收入
     details:
     - 關係人營業收入
+    - 骨生長因子製程開發與代工
     edge: e592cc1bfb932
     evidence_level: primary
     id: tw.4726
@@ -96,82 +211,331 @@ relations:
     ranking_basis: unranked
     share_basis: null
     share_pct: null
+    weight: 2
+  - as_of: '2024-07-02'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 復抑諾懸液用粉製造
+    details:
+    - 復抑諾懸液用粉製造
+    edge: ebc92a9c25fc9
+    evidence_level: primary
+    id: org.aupa-biopharm
+    name: 歐帕生技醫藥股份有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
     weight: 1
+  - as_of: 2024-07
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 美諾幸凍晶注射劑委託製造
+    details:
+    - 美諾幸凍晶注射劑委託製造
+    edge: ece07638f13fc
+    evidence_level: primary
+    id: org.sinphar-sinphar-manufacturing
+    name: 杏林新生製藥股份有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  transactions:
+  - amount: 新台幣60,000仟元
+    as_of: '2025-09-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 出資設立抗生素製程開發子公司
+    details:
+    - 出資設立抗生素製程開發子公司
+    edge: eb29492b8e84c
+    event_date: '2025-05-07'
+    events:
+    - amount: 新台幣60,000仟元
+      detail: 出資設立抗生素製程開發子公司
+      event_date: '2025-05-07'
+    evidence_level: primary
+    id: org.biogend-pharmaceutical-tw
+    name: 博晟醫藥股份有限公司
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: null
+    as_of: '2026-07-27'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 取得愛膝康相關專利及技術
+    details:
+    - 取得愛膝康相關專利及技術
+    edge: e5a238885c9bc
+    event_date: '2026-07-27'
+    events:
+    - amount: null
+      detail: 取得愛膝康相關專利及技術
+      event_date: '2026-07-27'
+    evidence_level: primary
+    id: org.itri
+    name: 工業技術研究院
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: null
+    as_of: '2026-07-27'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 取得愛膝康相關專利及技術
+    details:
+    - 取得愛膝康相關專利及技術
+    edge: ef8dbc191c59b
+    event_date: '2026-07-27'
+    events:
+    - amount: null
+      detail: 取得愛膝康相關專利及技術
+      event_date: '2026-07-27'
+    evidence_level: primary
+    id: org.national-taiwan-university-hospital
+    name: 國立臺灣大學醫學院附設醫院
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: 不超過新台幣288,000仟元
+    as_of: '2026-03-03'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 晟德董事會決議認購博晟現增股
+    details:
+    - 晟德董事會決議認購博晟現增股
+    edge: e359e420729d2
+    event_date: '2026-03-03'
+    events:
+    - amount: 不超過新台幣288,000仟元
+      detail: 晟德董事會決議認購博晟現增股
+      event_date: '2026-03-03'
+    evidence_level: primary
+    id: tw.4123
+    name: 晟德
+    ranking_basis: unranked
+    role: seller
+    share_basis: null
+    share_pct: null
+    weight: 1
+unresolved_mentions:
+- 已進用感染重症藥品但未具名的醫療院所
+- 與博晟洽談愛膝康授權或共同開發的美國骨科業者及新創公司
 website: https://www.biogend.com.tw/
 tax_id: '42404010'
 incorporated: '2016-07-07'
 listed: '2021-01-28'
-as_of: '2026-10-23'
+as_of: '2026-12-20'
 confidence: ai_cross_checked
 has_research: true
 evidence:
+  tw.6733#e02:
+    locator: 114年度營收分布表與致股東報告
+    published_date: null
+    publisher: 樹懶生活
+    quote_check: found
+    title: 6733 博晟生醫年報查詢
+    url: https://treelazy.com/stock/6733
+  tw.6733#e03:
+    locator: 正文第113頁，轉投資博晟生醫
+    published_date: null
+    publisher: 晟德大藥廠股份有限公司
+    quote_check: found
+    title: 晟德大藥廠國內第八次及第九次無擔保轉換公司債公開說明書
+    url: https://www.centerlab.com.tw/investor/shareholder_service/annual_report_download/21?name=%28%E4%B8%8A%E5%82%B3%29115%E5%B9%B4%E6%99%9F%E5%BE%B7CB89%E5%85%AC%E8%AA%AA%E6%9B%B8%E5%AE%8C%E6%95%B4%E7%89%881150505final.pdf#page=122
+  tw.6733#e04:
+    locator: 報告案第4案，藥品基本資料
+    published_date: '2022-12-15'
+    publisher: 衛生福利部中央健康保險署
+    quote_check: found
+    title: 藥品部分第59次藥物給付項目及支付標準共同擬訂會議資料
+    url: https://www.nhi.gov.tw/ch/dl-12203-688cfe578265484b96fbedd3216d6da0-1.pdf#page=184
+  tw.6733#e05:
+    locator: 感染重症產品段落
+    published_date: '2026-08-31'
+    publisher: 經濟日報
+    quote_check: found
+    title: 博晟法說會／兩大產品報進度
+    url: https://money.udn.com/money/story/5612/9724974?from=edn_newestlist_cate_side
+  tw.6733#e06:
+    locator: 新聞稿首段
+    published_date: '2026-07-27'
+    publisher: 博晟生醫
+    quote_check: found
+    title: 博晟取得愛膝康完整智財權 強化全球授權與市場布局
+    url: https://www.biogend.com.tw/%E5%8D%9A%E6%99%9F%E5%8F%96%E5%BE%97%E6%84%9B%E8%86%9D%E5%BA%B7%E5%AE%8C%E6%95%B4%E6%99%BA%E8%B2%A1%E6%AC%8A-%E5%BC%B7%E5%8C%96%E5%85%A8%E7%90%83%E6%8E%88%E6%AC%8A%E8%88%87%E5%B8%82%E5%A0%B4%E5%B8%83.html
+  tw.6733#e07:
+    locator: 復抑諾產品條目
+    published_date: '2026-05-15'
+    publisher: 博晟生醫
+    quote_check: found
+    title: 醫藥事業
+    url: https://www.biogend.com.tw/%E9%86%AB%E8%97%A5%E4%BA%8B%E6%A5%AD
+  tw.6733#e08:
+    locator: 愛膝康開發及上市沿革
+    published_date: '2026-07-28'
+    publisher: 聯合新聞網
+    quote_check: found
+    title: 博晟愛膝康取得完整智財權相關報導
+    url: https://udn.com/news/story/7252/9655334?from=udn_ch2_menu_v2_main_index
+  tw.6733#e09:
+    locator: 公告標題
+    published_date: '2024-05-28'
+    publisher: 博晟生醫
+    quote_check: found
+    title: 公告本公司新竹廠完成國產醫療器材品質管理系統查廠作業
+    url: https://www.biogend.com.tw/%E5%85%AC%E5%91%8A%E6%9C%AC%E5%85%AC%E5%8F%B8%E6%96%B0%E7%AB%B9%E5%BB%A0%E5%AE%8C%E6%88%90%E5%9C%8B%E7%94%A2%E9%86%AB%E7%99%82%E5%99%A8%E6%9D%90%E5%93%81%E8%B3%AA%E7%AE%A1%E7%90%86%E7%B3%BB%E7%B5%B1-3.html
   tw.6733#e10:
-    locator: 第11頁合併子公司表及第12頁註3
-    published_date: '2026-05-06'
-    publisher: 博晟生醫股份有限公司
+    locator: 開發中產品表，BiG-006列
+    published_date: null
+    publisher: 博晟生醫
     quote_check: found
-    title: 博晟生醫股份有限公司及子公司115年及114年第一季合併財務報告
-    url: https://www.biogend.com.tw/?attachment_id=60480&download=1
+    title: 開發中產品-OIF
+    url: https://www.biogend.com.tw/%E9%96%8B%E7%99%BC%E4%B8%AD%E7%94%A2%E5%93%81-oif
   tw.6733#e11:
-    locator: 第11頁，列入合併財務報告之子公司表；投資公司為博晟生醫股份有限公司
-    published_date: '2026-05-06'
-    publisher: 博晟生醫股份有限公司
+    locator: 重大訊息第5項
+    published_date: '2024-06-25'
+    publisher: Genet觀點轉載公開資訊觀測站重大訊息
     quote_check: found
-    title: 博晟生醫股份有限公司及子公司115年及114年第一季合併財務報告
-    url: https://www.biogend.com.tw/?attachment_id=60480&download=1
-  tw.6733#e2:
-    locator: 療法介紹標題及技術說明
+    title: 博晟生醫公告復抑諾藥品許可證變更
+    url: https://www.genetinfo.com/investment/company-news/item/80659.html
+  tw.6733#e12:
+    locator: 重大訊息記者會新聞稿首段
+    published_date: '2025-09-16'
+    publisher: 博晟生醫
+    quote_check: found
+    title: 博晟骨生長因子台美臨床試驗結果
+    url: https://www.biogend.com.tw/%E5%8D%9A%E6%99%9F%E9%AA%A8%E7%94%9F%E9%95%B7%E5%9B%A0%E5%AD%90%E5%8F%B0%E7%BE%8E%E8%87%A8%E5%BA%8A%E8%A9%A6%E9%A9%97%E7%B5%90%E6%9E%9C%E9%A0%86%E5%88%A9%E6%88%90%E5%8A%9F%E9%81%94%E6%A8%99-%E5%B0%87.html
+  tw.6733#e13:
+    locator: 舒效切產品段落
+    published_date: '2026-08-31'
+    publisher: 經濟日報
+    quote_check: found
+    title: 博晟法說會／兩大產品報進度
+    url: https://money.udn.com/money/story/5612/9724974?from=edn_newestlist_cate_side
+  tw.6733#e14:
+    locator: 仿單頁尾，製造廠及委託者
     published_date: null
-    publisher: 博晟生醫股份有限公司
-    quote_check: found
-    title: 愛膝康RevoCart一次性自體軟骨修復系統
-    url: https://www.biogend.com.tw/revocart-2
-  tw.6733#e3:
-    locator: 中低風險醫療器材，BiG-022
-    published_date: null
-    publisher: 博晟生醫股份有限公司
-    quote_check: found
-    title: 研發計畫總進度表
-    url: https://www.biogend.com.tw/研發計畫總進度表
-  tw.6733#e4:
-    locator: 生物性移植骨材：OIF
-    published_date: null
-    publisher: 博晟生醫股份有限公司
-    quote_check: found
-    title: 關於我們
-    url: https://www.biogend.com.tw/關於我們
-  tw.6733#e5:
-    locator: Menocik產品及適應症
-    published_date: null
-    publisher: 博晟生醫股份有限公司
-    quote_check: found
-    title: 醫藥事業
-    url: https://www.biogend.com.tw/醫藥事業
-  tw.6733#e6:
-    locator: Fluzole產品及適應症
-    published_date: null
-    publisher: 博晟生醫股份有限公司
-    quote_check: found
-    title: 醫藥事業
-    url: https://www.biogend.com.tw/醫藥事業
-  tw.6733#e7:
-    locator: 印刷頁63，PDF第66頁，主要產品及其營業比重；單位新台幣仟元、%
-    published_date: '2026-03-29'
-    publisher: 博晟生醫股份有限公司
+    publisher: 博晟生醫，童綜合醫院公開
     quote_check: not_found
-    title: 博晟生醫股份有限公司114年度年報
-    url: https://doc.twse.com.tw/server-java/t57sb01?co_id=6733&colorchg=1&filename=2025_6733_20260527F04.pdf&kind=F&step=9
-  tw.6733#e8:
-    locator: 印刷頁3，PDF第6頁，未來公司發展策略
-    published_date: '2026-03-29'
-    publisher: 博晟生醫股份有限公司
-    quote_check: not_found
-    title: 博晟生醫股份有限公司114年度年報
-    url: https://doc.twse.com.tw/server-java/t57sb01?co_id=6733&colorchg=1&filename=2025_6733_20260527F04.pdf&kind=F&step=9
-  tw.6733#e9:
-    locator: 第11頁，列入合併財務報告之子公司表；投資公司為博晟生醫股份有限公司
-    published_date: '2026-05-06'
-    publisher: 博晟生醫股份有限公司
+    title: 美諾幸凍晶注射劑100毫克仿單
+    url: https://admincp.ktgh.com.tw/Upload/Medicine/240726053722602903CSZCK.pdf#page=1
+  tw.6733#e15:
+    locator: 第13頁，版本日期113.07.02，製造廠及藥商
+    published_date: null
+    publisher: 博晟生醫，高雄榮民總醫院公開
+    quote_check: unreachable
+    title: 復抑諾懸液用粉40毫克／毫升仿單
+    url: https://wwwhf.vghks.gov.tw/DIIdentify/KH/drugpdf/03247.pdf#page=13
+  tw.6733#e16:
+    locator: 內文末段
+    published_date: '2023-08-31'
+    publisher: MoneyDJ理財網
     quote_check: found
-    title: 博晟生醫股份有限公司及子公司115年及114年第一季合併財務報告
-    url: https://www.biogend.com.tw/?attachment_id=60480&download=1
+    title: 博晟生醫子公司骨生長因子日本二期臨床數據正向
+    url: https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=7e7db24e-1d4d-4f8a-aafd-4b549312eda8
+  tw.6733#e17:
+    locator: 第29頁，附註七，永昕研究發展費用表與說明
+    published_date: '2025-11-06'
+    publisher: 博晟生醫
+    quote_check: found
+    title: 博晟生醫股份有限公司及子公司114年第三季合併財務報告
+    url: https://fcdn.goodq.top/caches/4d0b305427f4df6b3a7d921ace027547/aHR0cDovL3d3dy5iaW9nZW5kLmNvbS50dy9xZnktY29udGVudC91cGxvYWRzLzIwMjYvMDEvMTkxY2YwMDFhNDJlZTg5Y2M1NzE1YmNkNDY2NDUwYTIucGRmP2V4cGlyZXM9MTc3MzM5OTY4OQ_p_p100_p_3D_p_p100_p_3D.pdf?expires=1773399689#page=29
+  tw.6733#e18:
+    locator: 決標公告清單，國防醫學院HJ14403P159，同行列載博晟為得標廠商
+    published_date: null
+    publisher: 開放政府標案
+    quote_check: found
+    title: 2025-02-03招標標案檢索
+    url: https://pcc.mlwmlw.org/date/tender/2025-02-03
+  tw.6733#e19:
+    locator: 決標公告清單，高雄榮民總醫院SP13107，同行列載博晟為得標廠商
+    published_date: null
+    publisher: 開放政府標案
+    quote_check: found
+    title: 2024-06-24招標標案檢索
+    url: https://pcc.mlwmlw.org/date/tender/2024-06-24
+  tw.6733#e20:
+    locator: 重大訊息第5項與第7項
+    published_date: '2024-10-14'
+    publisher: 環球生技月刊轉載公開資訊觀測站重大訊息
+    quote_check: found
+    title: 博晟生醫與日本HOYA Technosurgical簽訂台灣經銷合約
+    url: https://news.gbimonthly.com/tw/invest/show.php?num=71597
+  tw.6733#e21:
+    locator: 公告標題
+    published_date: '2024-12-05'
+    publisher: 博晟生醫
+    quote_check: found
+    title: 本公司接獲馬來西亞經銷商通知Revocart取得醫療器械許可證
+    url: https://www.biogend.com.tw/%E6%9C%AC%E5%85%AC%E5%8F%B8%E6%8E%A5%E7%8D%B2%E9%A6%AC%E4%BE%86%E8%A5%BF%E4%BA%9E%E7%B6%93%E9%8A%B7%E5%95%86biogend-sdn-bhd%E9%80%9A%E7%9F%A5-revocart%E7%8D%B2%E5%87%86%E5%8F%96%E5%BE%97%E9%A6%AC.html
+  tw.6733#e22:
+    locator: 第24頁，附註六之十七，日本授權
+    published_date: '2025-11-06'
+    publisher: 博晟生醫
+    quote_check: found
+    title: 博晟生醫股份有限公司及子公司114年第三季合併財務報告
+    url: https://fcdn.goodq.top/caches/4d0b305427f4df6b3a7d921ace027547/aHR0cDovL3d3dy5iaW9nZW5kLmNvbS50dy9xZnktY29udGVudC91cGxvYWRzLzIwMjYvMDEvMTkxY2YwMDFhNDJlZTg5Y2M1NzE1YmNkNDY2NDUwYTIucGRmP2V4cGlyZXM9MTc3MzM5OTY4OQ_p_p100_p_3D_p_p100_p_3D.pdf?expires=1773399689#page=24
+  tw.6733#e23:
+    locator: 第16頁，附註六之七，採用權益法之投資
+    published_date: '2025-11-06'
+    publisher: 博晟生醫
+    quote_check: found
+    title: 博晟生醫股份有限公司及子公司114年第三季合併財務報告
+    url: https://fcdn.goodq.top/caches/4d0b305427f4df6b3a7d921ace027547/aHR0cDovL3d3dy5iaW9nZW5kLmNvbS50dy9xZnktY29udGVudC91cGxvYWRzLzIwMjYvMDEvMTkxY2YwMDFhNDJlZTg5Y2M1NzE1YmNkNDY2NDUwYTIucGRmP2V4cGlyZXM9MTc3MzM5OTY4OQ_p_p100_p_3D_p_p100_p_3D.pdf?expires=1773399689#page=16
+  tw.6733#e24:
+    locator: Infuse產品對照段落
+    published_date: '2025-09-16'
+    publisher: 博晟生醫
+    quote_check: found
+    title: 博晟骨生長因子台美臨床試驗結果
+    url: https://www.biogend.com.tw/%E5%8D%9A%E6%99%9F%E9%AA%A8%E7%94%9F%E9%95%B7%E5%9B%A0%E5%AD%90%E5%8F%B0%E7%BE%8E%E8%87%A8%E5%BA%8A%E8%A9%A6%E9%A9%97%E7%B5%90%E6%9E%9C%E9%A0%86%E5%88%A9%E6%88%90%E5%8A%9F%E9%81%94%E6%A8%99-%E5%B0%87.html
+  tw.6733#e25:
+    locator: 第3頁，Infuse Bone Graft使用範圍
+    published_date: null
+    publisher: Medtronic
+    quote_check: not_found
+    title: Bone Grafting Quick Reference
+    url: https://www.medtronic.com/content/dam/medtronic-wide/public/united-states/products/bone-grafting/administrators-resource-bone-grafting-quick-reference.pdf#page=3
+  tw.6733#e26:
+    locator: 第12頁，合併子公司表及註1至註3
+    published_date: '2025-11-06'
+    publisher: 博晟生醫
+    quote_check: found
+    title: 博晟生醫股份有限公司及子公司114年第三季合併財務報告
+    url: https://fcdn.goodq.top/caches/4d0b305427f4df6b3a7d921ace027547/aHR0cDovL3d3dy5iaW9nZW5kLmNvbS50dy9xZnktY29udGVudC91cGxvYWRzLzIwMjYvMDEvMTkxY2YwMDFhNDJlZTg5Y2M1NzE1YmNkNDY2NDUwYTIucGRmP2V4cGlyZXM9MTc3MzM5OTY4OQ_p_p100_p_3D_p_p100_p_3D.pdf?expires=1773399689#page=12
+  tw.6733#e27:
+    locator: 附表二，博晟醫藥原始投資金額、持股比率及註3
+    published_date: '2025-11-06'
+    publisher: 博晟生醫
+    quote_check: found
+    title: 博晟生醫股份有限公司及子公司114年第三季合併財務報告
+    url: https://fcdn.goodq.top/caches/4d0b305427f4df6b3a7d921ace027547/aHR0cDovL3d3dy5iaW9nZW5kLmNvbS50dy9xZnktY29udGVudC91cGxvYWRzLzIwMjYvMDEvMTkxY2YwMDFhNDJlZTg5Y2M1NzE1YmNkNDY2NDUwYTIucGRmP2V4cGlyZXM9MTc3MzM5OTY4OQ_p_p100_p_3D_p_p100_p_3D.pdf?expires=1773399689#page=38
+  tw.6733#e28:
+    locator: 董事會授權公告內文
+    published_date: '2020-04-27'
+    publisher: MoneyDJ理財網轉載公開資訊觀測站重大訊息
+    quote_check: found
+    title: 博晟生醫董事會決議擬讓子公司山東博升生物技術得實施公司Revocart中國地區之權利
+    url: https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=6721d110-868c-4562-81d2-ed1605341771
+  tw.6733#e29:
+    locator: 正文第98頁，認購博晟生醫現金增資
+    published_date: null
+    publisher: 晟德大藥廠股份有限公司
+    quote_check: found
+    title: 晟德大藥廠國內第八次及第九次無擔保轉換公司債公開說明書
+    url: https://www.centerlab.com.tw/investor/shareholder_service/annual_report_download/21?name=%28%E4%B8%8A%E5%82%B3%29115%E5%B9%B4%E6%99%9F%E5%BE%B7CB89%E5%85%AC%E8%AA%AA%E6%9B%B8%E5%AE%8C%E6%95%B4%E7%89%881150505final.pdf#page=107
+  tw.6733#e30:
+    locator: 簽約照片圖說
+    published_date: null
+    publisher: 工業技術研究院
+    quote_check: found
+    title: 兩相軟硬骨修復技術　從臨床需求走向國際市場
+    url: https://www.itri.org.tw/ListStyle.aspx?DisplayStyle=01_content&MGID=1345453570135622004&MmmID=1345424270555503626&SiteID=1

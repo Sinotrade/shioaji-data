@@ -4,7 +4,7 @@
 
 - 英文：Mini / Micro LED
 - 別名：Mini LED、Micro LED
-- 成員：56 家
+- 成員：61 家
 - 完整成員與證據見同目錄同名 YAML，或 themes.json
 
 ## 磊晶與晶粒（上游，4 家）
@@ -16,10 +16,11 @@
 | [6706](../companies/6706.md) | 惠特 | Mini／Micro LED晶粒測試與分選設備 |
 | [6854](../companies/6854.md) | 錼創科技-KY創 | MicroLED晶片與CoC |
 
-## 封裝與背板（中游，22 家）
+## 封裝與背板（中游，23 家）
 
 | 代號 | 名稱 | 說明 |
 | --- | --- | --- |
+| [1595](../companies/1595.md) | 川寶 | Mini LED白油製程用直接成像曝光設備 |
 | [1717](../companies/1717.md) | 長興 | Mini LED封裝矽膠材料 |
 | [2393](../companies/2393.md) | 億光 | Mini LED封裝 |
 | [3321](../companies/3321.md) | 同泰 | Mini LED基板製造 |
@@ -28,11 +29,11 @@
 | [3645](../companies/3645.md) | 達邁 | Micro LED 巨量轉移用暫時性膠帶 |
 | [3714](../companies/3714.md) | 富采 | Mini LED背光封裝與模組 |
 | [3717](../companies/3717.md) | 聯嘉投控 | Mini LED in Package及巨量轉移 |
-| [4720](../companies/4720.md) | 德淵 | Mini／Micro LED面板封裝用UV固化膜 |
+| [4720](../companies/4720.md) | 德淵 | 可重工UV光固化Mini LED封裝膠 |
 | [4768](../companies/4768.md) | 晶呈科技 | Mini／Micro LED用銅磁基板 |
 | [4960](../companies/4960.md) | 誠美材 | Mini LED封裝膠材 |
 | [5244](../companies/5244.md) | 弘凱 | mini LED 0603元件產品 |
-| [6141](../companies/6141.md) | 柏承 | Mini／Micro LED直顯屏用HDI電路板 |
+| [6141](../companies/6141.md) | 柏承 | Mini／Micro LED直顯屏用HDI板 |
 | [6168](../companies/6168.md) | 宏齊 | Mini LED 晶片級封裝 |
 | [6261](../companies/6261.md) | 久元 | PKB70 Mini LED固晶機 |
 | [6278](../companies/6278.md) | 台表科 | Mini LED背光模組加工與打件 |
@@ -43,16 +44,18 @@
 | [8150](../companies/8150.md) | 南茂 | Micro-LED電視顯示用雙層COF技術 |
 | [8213](../companies/8213.md) | 志超 | RGB Mini LED封裝載板 |
 
-## 顯示器與終端（下游，32 家）
+## 顯示器與終端（下游，36 家）
 
 | 代號 | 名稱 | 說明 |
 | --- | --- | --- |
 | [1338](../companies/1338.md) | 廣華-KY | Mini LED車內顯示應用 |
 | [1604](../companies/1604.md) | 聲寶 | Mini LED 終端顯示器 |
+| [2248](../companies/2248.md) | 華勝-KY | 車內Mini LED發光面板 |
 | [2254](../companies/2254.md) | 巨鎧精密-創 | Digital Mini LED尾燈 |
 | [2409](../companies/2409.md) | 友達 | Micro LED顯示產品 |
 | [2489](../companies/2489.md) | 瑞軒 | Mini LED電視終端 |
 | [3168](../companies/3168.md) | 眾福科 | 鈺緯科技的32吋Mini LED手術顯示器 |
+| [3438](../companies/3438.md) | 類比科 | 穿戴式 uLED 面板電源方案 |
 | [3481](../companies/3481.md) | 群創 | MicroLED顯示方案 |
 | [3523](../companies/3523.md) | 迎輝 | Mini LED背光搭配量子點膜 |
 | [3527](../companies/3527.md) | 聚積 | Mini／Micro LED顯示模組及驅動方案 |
@@ -73,8 +76,10 @@
 | [6168](../companies/6168.md) | 宏齊 | Micro LED 微型顯示面板 |
 | [6176](../companies/6176.md) | 瑞儀 | Mini LED背光製程研發 |
 | [6456](../companies/6456.md) | GIS-KY | Mini LED背光與觸控顯示整合 |
+| [6720](../companies/6720.md) | 久昌 | Mini LED面板背光驅動IC |
+| [6722](../companies/6722.md) | 輝創 | Micro-LED機車抬頭顯示模組 |
 | [6854](../companies/6854.md) | 錼創科技-KY創 | MicroLED顯示器與微顯示技術 |
-| [8049](../companies/8049.md) | 晶采 | Mini LED顯示應用 |
+| [8049](../companies/8049.md) | 晶采 | Mini LED 背光液晶顯示模組 |
 | [8104](../companies/8104.md) | 錸寶 | Micro LED顯示器產品布局 |
 | [8105](../companies/8105.md) | 凌巨 | Mini LED背光顯示方案 |
 | [8240](../companies/8240.md) | 華宏 | Mini LED 顯示用光學薄膜 |
