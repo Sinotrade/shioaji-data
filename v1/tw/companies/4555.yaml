@@ -18,19 +18,19 @@ industry:
   l3_name: 工業自動化與機器人
   l3_name_en: Industrial Automation & Robotics
 primary_chain_position: midstream
-summary_short: 以氣動元件及電控自動化零組件的研發、生產與銷售為主要業務。
-summary_long: 氣立以空氣壓及電控自動化零組件為主要產品，供各類自動化設備使用，產品涵蓋氣缸、電磁閥、機械夾爪、真空與吸盤及電動缸。2025年度營收組成為氣動元件60.81%、其他業務39.19%。氣缸負責動作執行，夾爪用於夾持與抓取，真空吸盤用於吸取工件，電動缸則整合控制與驅動功能。公司官網說明氣動元件可控制機械臂運動，對應機器人零組件應用。上海氣立可與氣立可科技（浙江）屬間接持有子公司，氣立可科技（泰國）則為直接持有子公司。
+summary_short: 以 CHELIC 品牌銷售氣動與電控自動化零組件，並從事精密金屬製造。
+summary_long: 氣立以自有品牌 CHELIC 銷售工業自動化零組件，產品包括氣壓缸、電磁閥、氣源處理與真空元件。2025 年氣動元件占營業收入 60.81%，其他產品合計占 39.19%，集團也在浙江平湖從事鋁件壓鑄、加工與組裝。電控產品包括電動缸與電動夾爪，超音波流量感測器可用於半導體設備與伺服器液冷迴路，機器手臂用靈巧手已送客戶測試。公司於 2024 年在泰國設立子公司，並於 2025 年完成廠房租賃與簡易加工組裝產線建置。
 segments:
 - evidence_ids:
-  - e2
-  id: seg_pneumatic
+  - e01
+  id: pneumatics
   name: 氣動元件
   period: '2025'
   revenue_share_pct: 60.81
 - evidence_ids:
-  - e3
-  id: seg_other
-  name: 其他
+  - e02
+  id: other_products
+  name: 其他產品
   period: '2025'
   revenue_share_pct: 39.19
 main_theme: theme.robotics
@@ -39,8 +39,73 @@ themes:
   stage: components
   theme: theme.robotics
   tier: upstream
+- also: []
+  stage: components
+  theme: theme.ai_server
+  tier: midstream
+- also: []
+  stage: parts
+  theme: theme.liquid_cooling
+  tier: upstream
 relations:
+  competitors:
+  - as_of: '2026-04-10'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 中國大陸氣動元件市場
+    details:
+    - 中國大陸氣動元件市場
+    edge: e237cdb3e20de
+    evidence_level: primary
+    id: jp.6273
+    name: SMC
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-04-10'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 中國大陸氣動元件市場
+    details:
+    - 中國大陸氣動元件市場
+    edge: ed05e31000996
+    evidence_level: primary
+    id: org.festo
+    name: FESTO
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-04-10'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 中國大陸氣動元件市場
+    details:
+    - 中國大陸氣動元件市場
+    edge: e5a6e3e5c6310
+    evidence_level: primary
+    id: tw.1590
+    name: 亞德客-KY
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
   customers:
+  - as_of: '2015-03-31'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 氣動元件直接銷售
+    details:
+    - 氣動元件直接銷售
+    edge: ea4e4ffd003a3
+    evidence_level: primary
+    id: tw.4938
+    name: 和碩
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
   - as_of: '2025-12-31'
     confidence: ai_cross_checked
     counterparty_shares: []
@@ -55,145 +120,461 @@ relations:
     share_basis: null
     share_pct: null
     weight: 1
-  subsidiaries:
-  - as_of: '2025-12-31'
+  partners:
+  - as_of: 2026-12
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 直接持有之子公司
+    detail: 泰國授權經銷與技術支援
     details:
-    - 直接持有之子公司
+    - 泰國授權經銷與技術支援
+    edge: e029facafc0f2
+    evidence_level: primary
+    id: org.alpha-tool-asia
+    name: ALPHA TOOL ASIA CO., LTD.
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2025-11-19'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 賽車開發技術支援
+    details:
+    - 賽車開發技術支援
+    edge: ed0d01002ff8f
+    evidence_level: primary
+    id: org.nthu-racing
+    name: NTHU Racing－清大賽車工廠
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  subsidiaries:
+  - as_of: '2026-03-31'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 浙江地區投資控股
+    details:
+    - 浙江地區投資控股
+    edge: eb431a5969242
+    evidence_level: primary
+    id: org.chelic-bvi
+    name: CHELIC (BVI) Corp.
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-03-31'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 泰國氣動元件製造與銷售
+    details:
+    - 泰國氣動元件製造與銷售
     edge: e6b886d00d2b8
     evidence_level: primary
     id: org.chelic-technology-thailand
-    name: 氣立可科技(泰國)有限公司
+    name: 氣立可科技（泰國）有限公司
     ranking_basis: unranked
     share_basis: null
     share_pct: null
     weight: 1
-  - as_of: '2025-12-31'
+  - as_of: '2026-03-31'
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 間接持有之孫公司
+    detail: 浙江氣動設備製造與銷售
     details:
-    - 間接持有之孫公司
+    - 浙江氣動設備製造與銷售
     edge: e8a9fb1fb9dd0
     evidence_level: primary
     id: org.chelic-technology-zhejiang
-    name: 氣立可科技(浙江)有限公司
+    name: 氣立可科技（浙江）有限公司
     ranking_basis: unranked
     share_basis: null
     share_pct: null
     weight: 1
-  - as_of: '2025-12-31'
+  - as_of: '2026-03-31'
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 間接持有之孫公司
+    detail: 投資控股
     details:
-    - 間接持有之孫公司
-    edge: e779bb0c38fbc
+    - 投資控股
+    edge: eadae3470f7cc
     evidence_level: primary
-    id: org.shanghai-chelic-pneumatic-equipment
+    id: org.full-asset-group
+    name: FULL ASSET GROUP L.L.C.
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-08-05'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 直接子公司解散清算決議
+    details:
+    - 直接子公司解散清算決議
+    edge: ea041daa43431
+    evidence_level: primary
+    id: org.fulltek-group
+    name: FULLTEK GROUP L.L.C.
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-03-31'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 上海氣動設備製造與定向減資
+    details:
+    - 上海氣動設備製造與定向減資
+    edge: e36e554c5b6b1
+    evidence_level: primary
+    id: org.shanghai-chelic-pneumatic
     name: 上海氣立可氣動設備有限公司
     ranking_basis: unranked
     share_basis: null
     share_pct: null
     weight: 1
+  - as_of: '2026-03-31'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 不動產租賃
+    details:
+    - 不動產租賃
+    edge: e5a1c5c8e649b
+    evidence_level: primary
+    id: org.shanghai-shengling-electronics
+    name: 上海盛凌電子有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-03-31'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 華南氣動設備銷售
+    details:
+    - 華南氣動設備銷售
+    edge: ec813caceb2bf
+    evidence_level: primary
+    id: org.shenzhen-chelic-pneumatic
+    name: 深圳氣立可氣動設備有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-03-31'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 投資控股
+    details:
+    - 投資控股
+    edge: e4b1b8c4fbc7c
+    evidence_level: primary
+    id: org.smart-technology-investment-chelic
+    name: Smart Technology Investment Co., Ltd.
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-03-31'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 精密金屬製造
+    details:
+    - 精密金屬製造
+    edge: e589091ec1a81
+    evidence_level: primary
+    id: org.zhejiang-bangye-automation
+    name: 浙江邦燁自動化科技有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2025-12-17'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 間接子公司解散清算決議
+    details:
+    - 間接子公司解散清算決議
+    edge: e8585990f4831
+    evidence_level: primary
+    id: org.zhengxiong-automation-shanghai
+    name: 政雄自動化設備(上海)有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  transactions:
+  - amount: 新台幣24,142仟元
+    as_of: '2024-12-31'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 投資設立泰國子公司
+    details:
+    - 投資設立泰國子公司
+    edge: e340fc60cdf65
+    event_date: null
+    events:
+    - amount: 新台幣24,142仟元
+      detail: 投資設立泰國子公司
+      event_date: null
+    evidence_level: primary
+    id: org.chelic-technology-thailand
+    name: 氣立可科技（泰國）有限公司
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: null
+    as_of: '2024-05-08'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 透過第三地公司增資的董事會決議
+    details:
+    - 透過第三地公司增資的董事會決議
+    edge: e2d1fec566dc4
+    event_date: '2024-05-08'
+    events:
+    - amount: null
+      detail: 透過第三地公司增資的董事會決議
+      event_date: '2024-05-08'
+    evidence_level: primary
+    id: org.chelic-technology-zhejiang
+    name: 氣立可科技（浙江）有限公司
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+unresolved_mentions:
+- 2025 年報代號 A 的鋁湯及鋁合金原料供應商（e32）
+- 上市時向氣立採購並服務富士康的代理暨系統整合商（e17）
+- 半導體廠務與設備業者
+- PCB 製造及設備業者
+- 仿生靈巧手送樣測試客戶（e15）
 website: https://www.chelic.com/
 tax_id: '22301178'
 incorporated: '1986-11-19'
 listed: '2015-10-27'
-as_of: '2026-10-23'
+as_of: '2026-12-27'
 confidence: ai_cross_checked
 has_research: true
 evidence:
-  tw.4555#e1:
-    locator: 公司簡介
+  tw.4555#e01:
+    locator: 印刷頁 51，主要產品營業比重表，氣動元件列、114 年度比重欄
+    published_date: '2026-04-10'
+    publisher: 台灣氣立股份有限公司
+    quote_check: not_found
+    title: 台灣氣立一一四年度年報
+    url: https://www.chelic.com/document/TW/MeetA/R1504000546%E5%8F%B0%E7%81%A3%E6%B0%A3%E7%AB%8B%E5%B9%B4%E5%A0%B1%28%E4%B8%8A%29.pdf#page=55
+  tw.4555#e02:
+    locator: 印刷頁 51，主要產品營業比重表，其他列、114 年度比重欄
+    published_date: '2026-04-10'
+    publisher: 台灣氣立股份有限公司
+    quote_check: not_found
+    title: 台灣氣立一一四年度年報
+    url: https://www.chelic.com/document/TW/MeetA/R1504000546%E5%8F%B0%E7%81%A3%E6%B0%A3%E7%AB%8B%E5%B9%B4%E5%A0%B1%28%E4%B8%8A%29.pdf#page=55
+  tw.4555#e03:
+    locator: 公司簡介與品牌介紹
     published_date: null
     publisher: 台灣氣立股份有限公司
     quote_check: found
-    title: 台灣氣立 CHELIC｜公司簡介
+    title: 公司簡介
     url: https://www.chelic.com/About/AboutChelic
+  tw.4555#e04:
+    locator: 印刷頁 31，台灣氣立在整體產業鏈的上中下游位置圖
+    published_date: null
+    publisher: 台灣氣立股份有限公司
+    quote_check: found
+    title: 2024 永續報告書
+    url: https://www.chelic.com/document/TW/ESG/%E6%B0%A3%E7%AB%8B-%E6%B0%B8%E7%BA%8C%E5%A0%B1%E5%91%8A%E6%9B%B8_2024.pdf#page=33
+  tw.4555#e05:
+    locator: 印刷頁 52，公司目前之商品項目，控制元件與精密金屬製造列
+    published_date: '2026-04-10'
+    publisher: 台灣氣立股份有限公司
+    quote_check: found
+    title: 台灣氣立一一四年度年報
+    url: https://www.chelic.com/document/TW/MeetA/R1504000546%E5%8F%B0%E7%81%A3%E6%B0%A3%E7%AB%8B%E5%B9%B4%E5%A0%B1%28%E4%B8%8A%29.pdf#page=56
+  tw.4555#e06:
+    locator: 第 11 頁，氣立營運架構，精密金屬製造下的浙江平湖廠
+    published_date: '2025-12-23'
+    publisher: 台灣氣立股份有限公司
+    quote_check: found
+    title: 台灣氣立 2025 年 12 月 23 日法人說明會簡報
+    url: https://www.chelic.com/document/TW/Meeting/CHELIC%E6%B3%95%E8%AA%AA%E7%B0%A1%E5%A0%B1251223.pdf#page=11
+  tw.4555#e07:
+    locator: 電動缸系列，產品名稱及特色
+    published_date: null
+    publisher: 台灣氣立股份有限公司
+    quote_check: found
+    title: EYC 系列推桿式電動執行器
+    url: https://www.chelic.com/zh-TW/products_Info/ProductList_v2/8/1340/EYC
+  tw.4555#e08:
+    locator: 產品名稱
+    published_date: null
+    publisher: 台灣氣立股份有限公司
+    quote_check: found
+    title: EHQ2 系列三爪式電動夾爪
+    url: https://www.chelic.com/zh-TW/products_Info/ProductList_v3/8/1340/EHQ2
+  tw.4555#e09:
+    locator: FX 系列產品特色
+    published_date: null
+    publisher: 台灣氣立股份有限公司
+    quote_check: found
+    title: FX 系列微型超音波流量感測器
+    url: https://www.chelic.com/zh-TW/products_Info/ProductList_v3/8/1334/FX
   tw.4555#e10:
-    locator: 第2項：機械臂控制
+    locator: 應用說明，液體流量量測場景
     published_date: null
     publisher: 台灣氣立股份有限公司
     quote_check: found
-    title: 台灣氣立 CHELIC｜智能製造
-    url: https://www.chelic.com/products_Info/Industry/10
+    title: FX 系列微型超音波流量感測器
+    url: https://www.chelic.com/zh-TW/products_Info/ProductList_v3/8/1334/FX
   tw.4555#e11:
-    locator: 第78頁，關係企業與公司之關係表，114年12月31日
+    locator: 應用說明，應用於需要高散熱環境
     published_date: null
     publisher: 台灣氣立股份有限公司
     quote_check: found
-    title: 台灣氣立2025年度年報
-    url: https://www.chelic.com/document/TW/MeetA/R1504000546%E5%8F%B0%E7%81%A3%E6%B0%A3%E7%AB%8B%E5%B9%B4%E5%A0%B1%28%E4%B8%8A%29.pdf
+    title: FX 系列微型超音波流量感測器
+    url: https://www.chelic.com/zh-TW/products_Info/ProductList_v3/8/1334/FX
   tw.4555#e12:
-    locator: 第78頁，關係企業與公司之關係表，114年12月31日
+    locator: 產品特色及規格的使用流體列
     published_date: null
     publisher: 台灣氣立股份有限公司
     quote_check: found
-    title: 台灣氣立2025年度年報
-    url: https://www.chelic.com/document/TW/MeetA/R1504000546%E5%8F%B0%E7%81%A3%E6%B0%A3%E7%AB%8B%E5%B9%B4%E5%A0%B1%28%E4%B8%8A%29.pdf
+    title: LAQ 系列藥液閥
+    url: https://www.chelic.com/products_Info/ProductList_v3/32/1321/LAQ
   tw.4555#e13:
-    locator: 第78頁，關係企業與公司之關係表，114年12月31日
+    locator: PCB 加工和製造應用
     published_date: null
     publisher: 台灣氣立股份有限公司
     quote_check: found
-    title: 台灣氣立2025年度年報
-    url: https://www.chelic.com/document/TW/MeetA/R1504000546%E5%8F%B0%E7%81%A3%E6%B0%A3%E7%AB%8B%E5%B9%B4%E5%A0%B1%28%E4%B8%8A%29.pdf
-  tw.4555#e2:
-    locator: 第51頁，主要產品營業比重；末兩欄為114年度
+    title: PCB設備
+    url: https://www.chelic.com/zh-TW/products_Info/Industry/55
+  tw.4555#e14:
+    locator: 應用產品，電控系列
     published_date: null
     publisher: 台灣氣立股份有限公司
     quote_check: found
-    title: 台灣氣立2025年度年報
-    url: https://www.chelic.com/document/TW/MeetA/R1504000546%E5%8F%B0%E7%81%A3%E6%B0%A3%E7%AB%8B%E5%B9%B4%E5%A0%B1%28%E4%B8%8A%29.pdf
-  tw.4555#e3:
-    locator: 第51頁，主要產品營業比重；末兩欄為114年度
-    published_date: null
+    title: PCB設備
+    url: https://www.chelic.com/zh-TW/products_Info/Industry/55
+  tw.4555#e15:
+    locator: 第 20 頁，未來營運展望，機器人產業相關零配件研發方向
+    published_date: '2025-12-23'
     publisher: 台灣氣立股份有限公司
     quote_check: found
-    title: 台灣氣立2025年度年報
-    url: https://www.chelic.com/document/TW/MeetA/R1504000546%E5%8F%B0%E7%81%A3%E6%B0%A3%E7%AB%8B%E5%B9%B4%E5%A0%B1%28%E4%B8%8A%29.pdf
-  tw.4555#e4:
-    locator: 氣缸系列介紹
+    title: 台灣氣立 2025 年 12 月 23 日法人說明會簡報
+    url: https://www.chelic.com/document/TW/Meeting/CHELIC%E6%B3%95%E8%AA%AA%E7%B0%A1%E5%A0%B1251223.pdf#page=20
+  tw.4555#e16:
+    locator: 自動搬運展示與機械手臂末端工具
+    published_date: '2025-08-20'
+    publisher: 經濟日報
+    quote_check: unreachable
+    title: 自動化工業展 氣立強攻半導體、醫療及智慧機器人商機
+    url: https://money.udn.com/money/story/5612/8951812
+  tw.4555#e17:
+    locator: 承銷商評估報告，主要銷售對象變化情形之原因分析，A 客戶
     published_date: null
+    publisher: 台灣氣立及上市承銷商
+    quote_check: found
+    title: 台灣氣立初次上市公開說明書及承銷商評估資料
+    url: https://www.cathaysec.com.tw/RiskManage/D76DE1B2-5906-4CFD-8659-8EFE357472C2.pdf#page=590
+  tw.4555#e18:
+    locator: 客戶端及產線應用段
+    published_date: '2015-10-27'
+    publisher: 中央社
+    quote_check: found
+    title: 氣立掛牌上市 漲幅16%
+    url: https://n.yam.com/Article/20151027353731
+  tw.4555#e19:
+    locator: 承銷商補充評估資料，主要銷售對象、價格及條件之變化，A 客戶，印刷頁 35
+    published_date: null
+    publisher: 台灣氣立及上市承銷商
+    quote_check: found
+    title: 台灣氣立初次上市公開說明書及承銷商評估資料
+    url: https://www.cathaysec.com.tw/RiskManage/D76DE1B2-5906-4CFD-8659-8EFE357472C2.pdf
+  tw.4555#e20:
+    locator: 市場及產銷概況，市場占有率與中國大陸市場競爭
+    published_date: '2026-04-10'
     publisher: 台灣氣立股份有限公司
     quote_check: found
-    title: 台灣氣立 CHELIC｜氣缸系列
-    url: https://www.chelic.com/products_Info/ProductSeries/3
-  tw.4555#e5:
-    locator: 電磁閥系列介紹
+    title: 台灣氣立一一四年度年報
+    url: https://www.chelic.com/document/TW/MeetA/R1504000546%E5%8F%B0%E7%81%A3%E6%B0%A3%E7%AB%8B%E5%B9%B4%E5%A0%B1%28%E4%B8%8A%29.pdf#page=64
+  tw.4555#e21:
+    locator: 公司介紹影音說明與 Company Information
     published_date: null
+    publisher: ALPHA TOOL ASIA CO., LTD.，刊於 Make a Bridge (Thailand)
+    quote_check: found
+    title: CHELIC | ALPHA TOOL ASIA – Your FA & Industrial Automation Solutions Partner for Thailand's Manufacturing Industry
+    url: https://mab.co.th/en/showcase-detail.php?id=470&m=p
+  tw.4555#e22:
+    locator: 印刷頁 19，附註十二，列入合併財務報告之子公司，投資公司、子公司、業務性質及 115 年 3 月 31 日持股欄
+    published_date: '2026-05-06'
     publisher: 台灣氣立股份有限公司
     quote_check: found
-    title: 台灣氣立 CHELIC｜電磁閥系列
-    url: https://www.chelic.com/products_Info/ProductSeries/2
-  tw.4555#e6:
-    locator: 機械夾爪系列介紹
-    published_date: null
+    title: 台灣氣立 115 年第一季合併財務報告
+    url: https://www.chelic.com/document/TW/FinancialReport/%E5%8F%B0%E7%81%A3%E6%B0%A3%E7%AB%8B_115Q1-IFRS%E5%90%88%E4%BD%B5%E8%B2%A1%E5%8B%99%E5%A0%B1%E5%91%8A.pdf#page=19
+  tw.4555#e23:
+    locator: 新聞正文首段
+    published_date: '2025-11-19'
     publisher: 台灣氣立股份有限公司
     quote_check: found
-    title: 台灣氣立 CHELIC｜機械夾爪系列
-    url: https://www.chelic.com/products_Info/ProductSeries/4
-  tw.4555#e7:
-    locator: 真空與吸盤系列介紹
-    published_date: null
+    title: 氣立 X NTHU Racing｜技術落地的最佳示範！
+    url: https://www.chelic.com/zh-TW/NewsEvents/NewsSubpage/126
+  tw.4555#e24:
+    locator: 印刷頁 76 至 77，風險事項，擴充廠房
+    published_date: '2026-04-10'
     publisher: 台灣氣立股份有限公司
     quote_check: found
-    title: 台灣氣立 CHELIC｜真空與吸盤系列
-    url: https://www.chelic.com/products_Info/ProductSeries/5
-  tw.4555#e8:
-    locator: 產品系列介紹
-    published_date: null
+    title: 台灣氣立一一四年度年報
+    url: https://www.chelic.com/document/TW/MeetA/R1504000546%E5%8F%B0%E7%81%A3%E6%B0%A3%E7%AB%8B%E5%B9%B4%E5%A0%B1%28%E4%B8%8A%29.pdf#page=81
+  tw.4555#e25:
+    locator: 印刷頁 78，關係企業圖及相互持股比例表，直接及間接子公司各列
+    published_date: '2026-04-10'
     publisher: 台灣氣立股份有限公司
     quote_check: found
-    title: 台灣氣立 CHELIC｜電動缸系列-一體式電機[內含驅動器]
-    url: https://www.chelic.com/products_Info/ProductSeries_v2/8/1340
-  tw.4555#e9:
-    locator: 第54頁，產業上、中、下游之關聯性
-    published_date: null
+    title: 台灣氣立一一四年度年報
+    url: https://www.chelic.com/document/TW/MeetA/R1504000546%E5%8F%B0%E7%81%A3%E6%B0%A3%E7%AB%8B%E5%B9%B4%E5%A0%B1%28%E4%B8%8A%29.pdf#page=82
+  tw.4555#e26:
+    locator: 印刷頁 74，附表六，泰國被投資公司及註 5
+    published_date: '2025-03-04'
     publisher: 台灣氣立股份有限公司
     quote_check: found
-    title: 台灣氣立2025年度年報
-    url: https://www.chelic.com/document/TW/MeetA/R1504000546%E5%8F%B0%E7%81%A3%E6%B0%A3%E7%AB%8B%E5%B9%B4%E5%A0%B1%28%E4%B8%8A%29.pdf
+    title: 台灣氣立 113 年度合併財務報告
+    url: https://www.chelic.com/document/TW/FinancialReport/113%E5%B9%B4Q4-%E5%8F%B0%E7%81%A3%E6%B0%A3%E7%AB%8B%E8%B2%A1%E5%A0%B1-%E5%90%88%E4%BD%B5%28%E7%94%A8%E5%8D%B0%29.pdf#page=74
+  tw.4555#e27:
+    locator: 重大訊息說明第 2 至 3 項
+    published_date: '2025-12-17'
+    publisher: 台灣氣立股份有限公司，銀行證券資料庫轉載重大訊息
+    quote_check: unreachable
+    title: 氣立代重要子公司上海氣立可氣動設備有限公司公告辦理現金減資
+    url: https://www.1458.com.tw/newsD502006.html
+  tw.4555#e28:
+    locator: 印刷頁 19，附註十二，子公司持股表後上海氣立可定向減資說明
+    published_date: '2026-05-06'
+    publisher: 台灣氣立股份有限公司
+    quote_check: found
+    title: 台灣氣立 115 年第一季合併財務報告
+    url: https://www.chelic.com/document/TW/FinancialReport/%E5%8F%B0%E7%81%A3%E6%B0%A3%E7%AB%8B_115Q1-IFRS%E5%90%88%E4%BD%B5%E8%B2%A1%E5%8B%99%E5%A0%B1%E5%91%8A.pdf#page=19
+  tw.4555#e29:
+    locator: 公告說明第 2 至 5 項，公司、持股與清算決議
+    published_date: '2025-12-17'
+    publisher: 台灣氣立股份有限公司，MoneyDJ 轉載重大訊息
+    quote_check: found
+    title: 氣立代子公司政雄自動化設備(上海)有限公司公告辦理解散清算
+    url: https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=c6d596f6-27c3-4522-ba27-59d7299a7656
+  tw.4555#e30:
+    locator: 公告說明第 2 至 5 項，公司、持股與清算決議
+    published_date: '2026-08-05'
+    publisher: 台灣氣立股份有限公司，鉅亨網轉載重大訊息
+    quote_check: found
+    title: 氣立:代子公司FULLTEK GROUP L.L.C.公告辦理解散清算
+    url: https://news.cnyes.com/news/id/6560543
+  tw.4555#e31:
+    locator: 印刷頁 37，113 年 5 月 8 日董事會決議第 3 項
+    published_date: '2025-04-15'
+    publisher: 台灣氣立股份有限公司
+    quote_check: found
+    title: 台灣氣立一一三年度年報
+    url: https://www.chelic.com/document/TW/MeetA/R1404000409%E5%8F%B0%E7%81%A3%E6%B0%A3%E7%AB%8B%E5%B9%B4%E5%A0%B1%28%E4%B8%8A%29.pdf#page=41

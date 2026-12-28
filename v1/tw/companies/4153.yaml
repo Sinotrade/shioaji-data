@@ -29,33 +29,27 @@ chain_stage:
   stage_name: 製造與代工
   tier: midstream
 primary_chain_position: midstream
-summary_short: 設計製造醫療與工控顯示器，營收以診斷及手術應用為主。
-summary_long: 鈺緯以醫療及工控顯示器的設計製造為主要業務，提供OEM與ODM精密顯示器方案。2026年上半年產品應用別營收中，診斷用占66%、手術用占21%、工業用占10%，其他占3%。醫療產品涵蓋放射影像判讀、內視鏡與外科手術、醫療觸控及超音波顯示器，27吋OLED超音波顯示器已量產出貨，官網另列有32吋Mini LED手術顯示器。眾福科技為其母公司，海外子公司涵蓋美國、德國的顯示器銷售及蘇州醫療器械批發與進出口業務。
+summary_short: 主要靠醫療顯示器設計、製造與銷售取得營收，另供應工控顯示器。
+summary_long: 鈺緯主要設計、製造及銷售醫療顯示器，為國際醫療設備商提供客製化 ODM／OEM 服務。2026 年前三季，醫療用產品占合併營收 87%，其中診斷用與手術用產品分別占整體營收 66% 和 21%。產品包括放射影像判讀顯示器、55 吋與 65 吋光學貼合手術顯示器，以及已量產出貨的 27 吋 OLED 超音波顯示器。鈺緯也推出 32 吋 Mini LED 手術顯示器，並與明基三豐合作展示手術室整合方案。
 segments:
 - evidence_ids:
-  - e02
-  id: seg_diagnostic
-  name: 診斷用
-  period: 2026年上半年
+  - e03
+  id: diagnostics
+  name: 診斷用產品
+  period: 2026-01至2026-09
   revenue_share_pct: 66
 - evidence_ids:
-  - e02
-  id: seg_surgical
-  name: 手術用
-  period: 2026年上半年
+  - e04
+  id: surgical
+  name: 手術用產品
+  period: 2026-01至2026-09
   revenue_share_pct: 21
 - evidence_ids:
-  - e02
-  id: seg_industrial
-  name: 工業用
-  period: 2026年上半年
-  revenue_share_pct: 10
-- evidence_ids:
-  - e02
-  id: seg_other
-  name: 其他
-  period: 2026年上半年
-  revenue_share_pct: 3
+  - e05
+  id: industrial
+  name: 工業用產品
+  period: 2026-01至2026-09
+  revenue_share_pct: 11
 main_theme: theme.mini_led
 themes:
 - also: []
@@ -63,8 +57,94 @@ themes:
   theme: theme.mini_led
   tier: downstream
 relations:
+  competitors:
+  - as_of: '2023-02-24'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 醫療顯示器
+    details:
+    - 醫療顯示器
+    edge: e1abe1643a11e
+    evidence_level: other
+    id: eu.BAR
+    name: Barco NV
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2024-08-01'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 醫療影像判讀顯示器
+    details:
+    - 醫療影像判讀顯示器
+    edge: eb6aac246b5d4
+    evidence_level: primary
+    id: jp.6737
+    name: EIZO Corporation
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2023-02-24'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 醫療顯示器
+    details:
+    - 醫療顯示器
+    edge: e8c575310bbf6
+    evidence_level: other
+    id: org.auo-display-plus
+    name: 達擎股份有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  customers:
+  - as_of: '2025-12-08'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 醫療顯示領域供應關係
+    details:
+    - 醫療顯示領域供應關係
+    edge: e2bce212621c4
+    evidence_level: primary
+    id: eu.PHIA
+    name: PHILIPS
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2019-05-23'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 歷史供應關係
+    details:
+    - 歷史供應關係
+    edge: e0618fe0788c9
+    evidence_level: primary
+    id: org.ge-healthcare
+    name: GE Healthcare
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2024-11-15'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 美國出貨及顯示器通路
+    details:
+    - 美國出貨及顯示器通路
+    edge: ea668a785b192
+    evidence_level: primary
+    id: org.the-linden-group-corp
+    name: The Linden Group Corp.
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
   parents:
-  - as_of: '2025-12-31'
+  - as_of: '2026-09-30'
     confidence: ai_cross_checked
     counterparty_shares: []
     detail: 醫療器材與專業顯示器
@@ -79,13 +159,70 @@ relations:
     share_basis: null
     share_pct: null
     weight: 2
-  subsidiaries:
-  - as_of: '2025-12-31'
+  - as_of: '2026-09-30'
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 直接持有的投資子公司
+    detail: 透過眾福間接控制
     details:
-    - 直接持有的投資子公司
+    - 透過眾福間接控制
+    edge: e459a67b42e90
+    evidence_level: primary
+    id: tw.2352
+    name: 佳世達
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  partners:
+  - as_of: 2025-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 超音波設備聯合展示
+    details:
+    - 超音波設備聯合展示
+    edge: e17234a53e53e
+    evidence_level: primary
+    id: org.eastech-medical
+    name: 華鋒科技股份有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2025-07-02'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 大尺寸手術顯示器結構設計及光學貼合
+    details:
+    - 大尺寸手術顯示器結構設計及光學貼合
+    edge: e0f9d2137af8b
+    evidence_level: primary
+    id: tw.2352
+    name: 佳世達
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2026-04
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 手術室顯示器及手術燈床整合展示
+    details:
+    - 手術室顯示器及手術燈床整合展示
+    edge: e9ca6635188e0
+    evidence_level: primary
+    id: tw.4116
+    name: 明基醫
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  subsidiaries:
+  - as_of: '2026-09-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 薩摩亞投資控股
+    details:
+    - 薩摩亞投資控股
     edge: e71ec2fc91671
     evidence_level: primary
     id: org.diva-capital
@@ -94,12 +231,12 @@ relations:
     share_basis: null
     share_pct: null
     weight: 1
-  - as_of: '2025-12-31'
+  - as_of: '2026-09-30'
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 透過Diva Capital持有的投資子公司
+    detail: 薩摩亞間接投資控股
     details:
-    - 透過Diva Capital持有的投資子公司
+    - 薩摩亞間接投資控股
     edge: ec72c8e19d331
     evidence_level: primary
     id: org.diva-holding
@@ -108,12 +245,12 @@ relations:
     share_basis: null
     share_pct: null
     weight: 1
-  - as_of: '2025-12-31'
+  - as_of: '2026-09-30'
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 德國顯示器銷售子公司
+    detail: 德國顯示器買賣
     details:
-    - 德國顯示器銷售子公司
+    - 德國顯示器買賣
     edge: ed2c7e991af6e
     evidence_level: primary
     id: org.diva-laboratories-gmbh
@@ -122,30 +259,73 @@ relations:
     share_basis: null
     share_pct: null
     weight: 1
-  - as_of: '2025-12-31'
+  - as_of: '2026-09-30'
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 美國顯示器銷售子公司
+    detail: 美國顯示器銷售及服務
     details:
-    - 美國顯示器銷售子公司
+    - 美國顯示器銷售及服務
     edge: ee041c7f09ec9
     evidence_level: primary
     id: org.diva-laboratories-us
-    name: DIVA Laboratories U.S., LLC.
+    name: DIVA Laboratories U.S., LLC
     ranking_basis: unranked
     share_basis: null
     share_pct: null
     weight: 1
-  - as_of: '2025-12-31'
+  - as_of: '2024-08-28'
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 間接持有的醫療器械批發與進出口子公司
+    detail: 原子公司完成清算註銷
     details:
-    - 間接持有的醫療器械批發與進出口子公司
+    - 原子公司完成清算註銷
+    edge: e4a6bf147e859
+    evidence_level: primary
+    id: org.panoramic-imaging-solutions
+    name: 全方位數位影像開發股份有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-09-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 醫療器械批發及進出口
+    details:
+    - 醫療器械批發及進出口
     edge: e6577995b2ea6
     evidence_level: primary
     id: org.suzhou-diva-medical
     name: 蘇州鈺緯醫療器械有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  suppliers:
+  - as_of: 2026-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 高解析度顯示面板
+    details:
+    - 高解析度顯示面板
+    edge: e4e4ea92f05f2
+    evidence_level: primary
+    id: tw.2409
+    name: 友達
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2026-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 高解析度顯示面板
+    details:
+    - 高解析度顯示面板
+    edge: e917956fa60e6
+    evidence_level: primary
+    id: tw.3481
+    name: 群創
     ranking_basis: unranked
     share_basis: null
     share_pct: null
@@ -158,11 +338,15 @@ relations:
     detail: 增持合併子公司股權
     details:
     - 增持合併子公司股權
+    - 眾福增持鈺緯股份
     edge: eaebdcbd17adb
     event_date: '2024-06-14'
     events:
     - amount: 新臺幣1,306萬元
       detail: 增持合併子公司股權
+      event_date: '2024-06-14'
+    - amount: 新台幣13,060仟元
+      detail: 眾福增持鈺緯股份
       event_date: '2024-06-14'
     evidence_level: primary
     id: tw.3168
@@ -171,103 +355,256 @@ relations:
     role: seller
     share_basis: null
     share_pct: null
-    weight: 1
+    weight: 2
+unresolved_mentions:
+- 採用55吋及65吋光學貼合手術顯示器的國際一線品牌客戶
+- 採用27吋 OLED 超音波顯示器的國際一線客戶
+- 共同開發次世代超音波顯示器的客戶
+- 共同開發27吋 4K AI-Ready 邊緣運算醫療顯示器的夥伴
+- 鈺緯官網所稱的 LG 面板供應方，未列明交易法人
 website: http://www.diva.com.tw/
 tax_id: '89376900'
 incorporated: '1995-04-11'
 listed: '2013-05-23'
-as_of: '2026-10-23'
+as_of: '2026-12-27'
 confidence: ai_cross_checked
 has_research: true
 evidence:
+  tw.4153#e01:
+    locator: 供應鏈管理機制，永續價值鏈
+    published_date: null
+    publisher: 鈺緯科技開發股份有限公司
+    quote_check: found
+    title: 2024 永續報告書
+    url: https://www.diva.com.tw/zh-tw/esg_download-detail/2024/#page=42
   tw.4153#e02:
-    locator: 第13頁，產品應用營收占比圖；2026年上半年欄：手術用21%、診斷用66%、工業用10%、其他3%
-    published_date: '2026-08-14'
+    locator: PDF第13頁，2026年1至9月產品組合
+    published_date: '2026-12-09'
     publisher: 鈺緯科技開發股份有限公司
     quote_check: found
-    title: 2026年8月14日鈺緯科技法人說明會簡報
-    url: https://www.diva.com.tw/file/115H1ZF/
+    title: 115年12月9日法人說明會中文簡報
+    url: https://www.diva.com.tw/file/115H2ZF/#page=13
   tw.4153#e03:
-    locator: 第6頁，公司介紹
-    published_date: '2026-08-14'
+    locator: PDF第13頁，產品組合圖，診斷用系列末兩欄為2025年及2026年前三季
+    published_date: '2026-12-09'
     publisher: 鈺緯科技開發股份有限公司
-    quote_check: found
-    title: 2026年8月14日鈺緯科技法人說明會簡報
-    url: https://www.diva.com.tw/file/115H1ZF/
+    quote_check: not_found
+    title: 115年12月9日法人說明會中文簡報
+    url: https://www.diva.com.tw/file/115H2ZF/#page=13
   tw.4153#e04:
-    locator: 產品導覽：放射影像
-    published_date: null
+    locator: PDF第13頁，2026年1至9月手術用占比
+    published_date: '2026-12-09'
     publisher: 鈺緯科技開發股份有限公司
     quote_check: found
-    title: 投資人關係－鈺緯科技
-    url: https://www.diva.com.tw/zh-tw/investor/
+    title: 115年12月9日法人說明會中文簡報
+    url: https://www.diva.com.tw/file/115H2ZF/#page=13
   tw.4153#e05:
-    locator: 相關產品：55吋與65吋Optical Bonding、32吋Mini LED；4K分類
-    published_date: null
+    locator: PDF第13頁，產品組合圖，工業用系列依序為2024年、2025年及2026年前三季
+    published_date: '2026-12-09'
     publisher: 鈺緯科技開發股份有限公司
     quote_check: found
-    title: 內視鏡／外科手術－產品資訊
-    url: https://www.diva.com.tw/zh-tw/product/medical/EndoSurgical/
+    title: 115年12月9日法人說明會中文簡報
+    url: https://www.diva.com.tw/file/115H2ZF/#page=13
   tw.4153#e06:
-    locator: 產品導覽：醫療觸控顯示器
+    locator: ODM / OEM Support
     published_date: null
     publisher: 鈺緯科技開發股份有限公司
     quote_check: found
-    title: 投資人關係－鈺緯科技
-    url: https://www.diva.com.tw/zh-tw/investor/
+    title: 醫療應用 ODM/OEM
+    url: https://www.diva.com.tw/zh-tw/odm-oem/medical/
   tw.4153#e07:
-    locator: 第32頁，附註十二：列入合併財務報告之子公司；眾福直接持有鈺緯36.26%
-    published_date: '2026-03-02'
-    publisher: 眾福科技股份有限公司
-    quote_check: found
-    title: 眾福科技股份有限公司及子公司114及113年度合併財務報告
-    url: https://www.dataimagecorp.com/uploads/images/Investor_Relations/Financials/Consolidated_Financial_Statements/2025_Q4_Consolidated_Financial_Statements_TC.pdf
-  tw.4153#e08:
-    locator: 第32頁，附註十二：投資公司為鈺緯，持股100%；第75頁附表五列所在地為美國
-    published_date: '2026-03-02'
-    publisher: 眾福科技股份有限公司
-    quote_check: found
-    title: 眾福科技股份有限公司及子公司114及113年度合併財務報告
-    url: https://www.dataimagecorp.com/uploads/images/Investor_Relations/Financials/Consolidated_Financial_Statements/2025_Q4_Consolidated_Financial_Statements_TC.pdf
-  tw.4153#e09:
-    locator: 第32頁，附註十二：投資公司為鈺緯，持股100%；第75頁附表五列所在地為德國
-    published_date: '2026-03-02'
-    publisher: 眾福科技股份有限公司
-    quote_check: found
-    title: 眾福科技股份有限公司及子公司114及113年度合併財務報告
-    url: https://www.dataimagecorp.com/uploads/images/Investor_Relations/Financials/Consolidated_Financial_Statements/2025_Q4_Consolidated_Financial_Statements_TC.pdf
-  tw.4153#e10:
-    locator: 第32頁，附註十二：鈺緯直接持有Diva Capital Inc.100%，業務為轉投資
-    published_date: '2026-03-02'
-    publisher: 眾福科技股份有限公司
-    quote_check: found
-    title: 眾福科技股份有限公司及子公司114及113年度合併財務報告
-    url: https://www.dataimagecorp.com/uploads/images/Investor_Relations/Financials/Consolidated_Financial_Statements/2025_Q4_Consolidated_Financial_Statements_TC.pdf
-  tw.4153#e11:
-    locator: 第32頁，附註十二：Diva Capital Inc.持有Diva Holding Inc.100%
-    published_date: '2026-03-02'
-    publisher: 眾福科技股份有限公司
-    quote_check: found
-    title: 眾福科技股份有限公司及子公司114及113年度合併財務報告
-    url: https://www.dataimagecorp.com/uploads/images/Investor_Relations/Financials/Consolidated_Financial_Statements/2025_Q4_Consolidated_Financial_Statements_TC.pdf
-  tw.4153#e12:
-    locator: 第32頁，附註十二：Diva Holding持有蘇州鈺緯100%，業務為醫療器械批發及進出口
-    published_date: '2026-03-02'
-    publisher: 眾福科技股份有限公司
-    quote_check: found
-    title: 眾福科技股份有限公司及子公司114及113年度合併財務報告
-    url: https://www.dataimagecorp.com/uploads/images/Investor_Relations/Financials/Consolidated_Financial_Statements/2025_Q4_Consolidated_Financial_Statements_TC.pdf
-  tw.4153#e13:
-    locator: 產品導覽：工控觸控顯示器
+    locator: 產品資訊，放射影像
     published_date: null
     publisher: 鈺緯科技開發股份有限公司
     quote_check: found
-    title: 投資人關係－鈺緯科技
-    url: https://www.diva.com.tw/zh-tw/investor/
-  tw.4153#e14:
-    locator: 第19頁，新品量產出貨
-    published_date: '2026-08-14'
+    title: 鈺緯科技｜醫療顯示器設計製造
+    url: https://www.diva.com.tw/zh-tw/
+  tw.4153#e08:
+    locator: 最新消息，DIVA鈺緯科技30周年三箭齊發
+    published_date: '2025-07-02'
     publisher: 鈺緯科技開發股份有限公司
     quote_check: found
-    title: 2026年8月14日鈺緯科技法人說明會簡報
-    url: https://www.diva.com.tw/file/115H1ZF/
+    title: 投資人關係
+    url: https://www.diva.com.tw/zh-tw/investor/
+  tw.4153#e09:
+    locator: PDF第17頁，執行成果，新品量產列
+    published_date: '2026-12-09'
+    publisher: 鈺緯科技開發股份有限公司
+    quote_check: found
+    title: 115年12月9日法人說明會中文簡報
+    url: https://www.diva.com.tw/file/115H2ZF/#page=17
+  tw.4153#e10:
+    locator: 三大旗艦產品，32吋 Mini LED 項
+    published_date: '2025-12-11'
+    publisher: 鈺緯科技開發股份有限公司
+    quote_check: found
+    title: 2025台灣醫療科技展-鈺緯科技三十週年新一代旗艦機種成果展示
+    url: https://www.diva.com.tw/zh-tw/news-detail/2025HealthCareEXPO/
+  tw.4153#e11:
+    locator: 展出產品，32吋 Mini LED 項
+    published_date: '2026-04-17'
+    publisher: 鈺緯科技開發股份有限公司
+    quote_check: found
+    title: 2026 CMEF 現場：Diva Labs 精準影像技術與明基三豐手術室方案深度整合
+    url: https://www.diva.com.tw/zh-tw/news-detail/2026CMEF/
+  tw.4153#e12:
+    locator: 產品資訊，工控顯示器
+    published_date: null
+    publisher: 鈺緯科技開發股份有限公司
+    quote_check: found
+    title: 鈺緯科技｜醫療顯示器設計製造
+    url: https://www.diva.com.tw/zh-tw/
+  tw.4153#e13:
+    locator: PDF第18頁，Deepen AI Strategic Alliances
+    published_date: '2026-12-09'
+    publisher: 鈺緯科技開發股份有限公司
+    quote_check: found
+    title: 115年12月9日法人說明會英文簡報
+    url: https://www.diva.com.tw/file/115H2EN/#page=18
+  tw.4153#e14:
+    locator: 新聞稿首段及商標聲明
+    published_date: '2025-12-08'
+    publisher: 鈺緯科技開發股份有限公司
+    quote_check: found
+    title: 從全球4500家脫穎而出！ 鈺緯科技獲飛利浦全球供應商創新大獎
+    url: https://www.diva.com.tw/zh-tw/news-detail/PhilipsAwardWinning/
+  tw.4153#e15:
+    locator: 獲獎新聞首段
+    published_date: '2019-05-23'
+    publisher: 鈺緯科技開發股份有限公司
+    quote_check: found
+    title: 鈺緯獲選為GEHC 2019年度最佳供應商獎得主
+    url: https://www.diva.com.tw/zh-tw/news-detail/120/
+  tw.4153#e16:
+    locator: 2024-11-15公開提單，Shipper Name 與 Consignee Name
+    published_date: null
+    publisher: S&P Global Market Intelligence Panjiva
+    quote_check: found
+    title: The Linden Group Corp. Buyer Report
+    url: https://panjiva.com/The-Linden-Group-Corp/5416927
+  tw.4153#e17:
+    locator: 第19頁，鈺緯科技全球營運據點表，服務中心列
+    published_date: null
+    publisher: 鈺緯科技開發股份有限公司
+    quote_check: found
+    title: 2024 永續報告書
+    url: https://www.diva.com.tw/zh-tw/esg_download-detail/2024/#page=19
+  tw.4153#e18:
+    locator: 公司簡介，面板採購
+    published_date: null
+    publisher: 鈺緯科技開發股份有限公司
+    quote_check: found
+    title: About DIVA Labs.
+    url: https://www.diva.com.tw/en/about/
+  tw.4153#e19:
+    locator: 深度整合，攜手集團夥伴展示跨應用解決方案
+    published_date: '2025-12-11'
+    publisher: 鈺緯科技開發股份有限公司
+    quote_check: found
+    title: 2025台灣醫療科技展-鈺緯科技三十週年新一代旗艦機種成果展示
+    url: https://www.diva.com.tw/zh-tw/news-detail/2025HealthCareEXPO/
+  tw.4153#e20:
+    locator: 新聞稿首段
+    published_date: '2026-04-17'
+    publisher: 鈺緯科技開發股份有限公司
+    quote_check: found
+    title: 2026 CMEF 現場：Diva Labs 精準影像技術與明基三豐手術室方案深度整合
+    url: https://www.diva.com.tw/zh-tw/news-detail/2026CMEF/
+  tw.4153#e21:
+    locator: 光學貼合技術跨越挑戰，大尺寸LCD進軍高階手術房應用
+    published_date: '2025-07-02'
+    publisher: 鈺緯科技開發股份有限公司
+    quote_check: found
+    title: DIVA鈺緯科技30周年三箭齊發，全新官網同步上線
+    url: https://www.diva.com.tw/zh-tw/news-detail/DIVA30thAnniversary/
+  tw.4153#e22:
+    locator: 公開導言及圖表大綱
+    published_date: '2023-02-24'
+    publisher: 工研院產業科技國際策略發展所
+    quote_check: found
+    title: 醫療級顯示器發展概況
+    url: https://ieknet.iek.org.tw/iekrpt/rpt_more.aspx?actiontype=rpt&domain=68&indu_idno=0&rpt_idno=650900228
+  tw.4153#e23:
+    locator: RadiForce RX670 新聞稿首段
+    published_date: '2024-08-01'
+    publisher: EIZO Corporation
+    quote_check: found
+    title: EIZO Releases 30-Inch, 6 Megapixel Medical Monitor
+    url: https://www.eizoglobal.com/press/releases/2024/NR24-010.html
+  tw.4153#e24:
+    locator: 列入合併財務報告之子公司，鈺緯持股註1
+    published_date: '2026-11-12'
+    publisher: 眾福科技股份有限公司
+    quote_check: unreachable
+    title: 眾福科技股份有限公司及子公司115及114年第3季合併財務報告
+    url: https://financialfilings.com/filings/data-image-3168/interim-quarterly-report/2026/76173427/
+  tw.4153#e25:
+    locator: 合併財務報告編製主體，眾福列及以眾福為投資公司的鈺緯列
+    published_date: '2026-11-06'
+    publisher: 佳世達科技股份有限公司
+    quote_check: unreachable
+    title: 佳世達科技股份有限公司及子公司115年第3季合併財務報告
+    url: https://financialfilings.com/filings/qisda-2352/interim-quarterly-report/2026/75906485/
+  tw.4153#e26:
+    locator: 附註二四，部分取得投資子公司
+    published_date: null
+    publisher: 眾福科技股份有限公司
+    quote_check: found
+    title: 眾福科技股份有限公司114年度個體財務報告
+    url: https://www.dataimagecorp.com/uploads/images/Investor_Relations/Financials/Parent_Company_Only_Financial_Statement/2025_Q4_Parent_Company_Only_Financial_Statements_TC.pdf
+  tw.4153#e27:
+    locator: 附註二四，權益交易計算，鈺緯現金對價列，金額單位為新台幣仟元
+    published_date: null
+    publisher: 眾福科技股份有限公司
+    quote_check: found
+    title: 眾福科技股份有限公司114年度個體財務報告
+    url: https://www.dataimagecorp.com/uploads/images/Investor_Relations/Financials/Parent_Company_Only_Financial_Statement/2025_Q4_Parent_Company_Only_Financial_Statements_TC.pdf
+  tw.4153#e28:
+    locator: 附表四，被投資公司資訊，鈺緯投資美國子公司列
+    published_date: '2026-11-12'
+    publisher: 眾福科技股份有限公司
+    quote_check: unreachable
+    title: 眾福科技股份有限公司及子公司115及114年第3季合併財務報告
+    url: https://financialfilings.com/filings/data-image-3168/interim-quarterly-report/2026/76173427/
+  tw.4153#e29:
+    locator: Office & Service Center，US
+    published_date: null
+    publisher: 鈺緯科技開發股份有限公司
+    quote_check: found
+    title: 聯絡我們
+    url: https://www.diva.com.tw/zh-tw/contact/
+  tw.4153#e30:
+    locator: 附表四，被投資公司資訊，鈺緯投資德國子公司列
+    published_date: '2026-11-12'
+    publisher: 眾福科技股份有限公司
+    quote_check: unreachable
+    title: 眾福科技股份有限公司及子公司115及114年第3季合併財務報告
+    url: https://financialfilings.com/filings/data-image-3168/interim-quarterly-report/2026/76173427/
+  tw.4153#e31:
+    locator: 附表四，被投資公司資訊，鈺緯投資 Diva Capital Inc. 列
+    published_date: '2026-11-12'
+    publisher: 眾福科技股份有限公司
+    quote_check: unreachable
+    title: 眾福科技股份有限公司及子公司115及114年第3季合併財務報告
+    url: https://financialfilings.com/filings/data-image-3168/interim-quarterly-report/2026/76173427/
+  tw.4153#e32:
+    locator: 列入合併財務報告之子公司，Diva Capital Inc. 投資 Diva Holding Inc. 列
+    published_date: '2026-11-12'
+    publisher: 眾福科技股份有限公司
+    quote_check: unreachable
+    title: 眾福科技股份有限公司及子公司115及114年第3季合併財務報告
+    url: https://financialfilings.com/filings/data-image-3168/interim-quarterly-report/2026/76173427/
+  tw.4153#e33:
+    locator: 附表五，大陸投資資訊，蘇州鈺緯列的投資方式
+    published_date: '2026-11-12'
+    publisher: 眾福科技股份有限公司
+    quote_check: unreachable
+    title: 眾福科技股份有限公司及子公司115及114年第3季合併財務報告
+    url: https://financialfilings.com/filings/data-image-3168/interim-quarterly-report/2026/76173427/
+  tw.4153#e34:
+    locator: 第32頁，子公司附註3
+    published_date: null
+    publisher: 眾福科技股份有限公司
+    quote_check: found
+    title: 眾福科技股份有限公司及子公司113年度合併財務報告
+    url: https://www.dataimage.com.tw/uploads/images/Investor_Relations/Financials/Consolidated_Financial_Statements/2024_Q4_Consolidated_Financial_Statements_TC.pdf#page=32

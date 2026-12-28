@@ -11,12 +11,12 @@ industry:
   l1: tech
   l1_name: 科技
   l1_name_en: Technology
-  l2: tech.distribution
-  l2_name: 電子通路
-  l2_name_en: Electronics Distribution
-  l3: dist.components
-  l3_name: 電子零組件通路
-  l3_name_en: Electronic Components Distribution
+  l2: tech.semi
+  l2_name: 半導體
+  l2_name_en: Semiconductors
+  l3: semi.distribution
+  l3_name: IC 通路
+  l3_name_en: IC Distribution
 chain: chain.semiconductor
 chain_stage:
   agreement: both
@@ -25,62 +25,133 @@ chain_stage:
   stage: distribution
   stage_name: IC 通路與模組
   tier: downstream
-primary_chain_position: downstream
-summary_short: 集團以電子零組件加值通路、智慧門鎖與建築系統銷售為主。
-summary_long: 華豫寧集團經營電子零組件加值通路及智慧產品，2026年10月改制為維夫拉克控股，台灣零件事業由全資子公司華豫寧科技承接。2025年營收組成為MCU占31.98%、IoT智慧產品28.19%、類比元件17.53%、其他22.30%。零件產品涵蓋微控制器、MPU與FPGA，並提供硬體及韌體設計支援。智慧產品包括WAFERLOCK電子鎖、智慧家庭與建築門禁整合，以及社區、飯店用WAFERGO服務機器人。主要全資子公司另有華砡國際及維夫拉克股份有限公司。
+primary_chain_position: midstream
+summary_short: 集團以微控制器等電子零件代理及韌體技術服務為主，另銷售自有品牌智慧門鎖與門禁系統。
+summary_long: 維夫拉克控股原名華豫寧，2026年10月將臺灣電子零組件事業分割予全資子公司華豫寧科技。2025年電子零件銷售約占合併營收71.81%，業務涵蓋微控制器、類比與周邊元件代理，以及客製化韌體與硬體應用設計，服務工業控制、馬達電機及車用電子。物聯網智慧產品占28.19%，包括維夫拉克子公司的WAFERLOCK電子鎖、智慧家居與門禁系統。該子公司亦開發WAFERGO電梯配送機器人及資料中心機櫃鎖。
 segments:
 - evidence_ids:
-  - e1
-  id: seg_mcu
-  name: MCU微電腦控制器
+  - e03
+  - e04
+  - e05
+  id: components
+  name: 電子零件代理及技術服務
   period: '2025'
-  revenue_share_pct: 31.98
+  revenue_share_pct: 71.81
 - evidence_ids:
-  - e2
-  id: seg_iot
-  name: IoT智慧產品
+  - e04
+  - e08
+  id: smart_products
+  name: 物聯網智慧產品
   period: '2025'
   revenue_share_pct: 28.19
-- evidence_ids:
-  - e3
-  id: seg_analog
-  name: Analog & Interface類比元件
-  period: '2025'
-  revenue_share_pct: 17.53
-- evidence_ids:
-  - e4
-  id: seg_other
-  name: 其他
-  period: '2025'
-  revenue_share_pct: 22.3
-main_theme: theme.robotics
+main_theme: theme.ev
 themes:
+- also: []
+  stage: parts
+  theme: theme.ev
+  tier: midstream
 - also: []
   stage: system
   theme: theme.robotics
   tier: downstream
+- also: []
+  stage: equipment
+  theme: theme.data_center
+  tier: upstream
 relations:
-  subsidiaries:
-  - as_of: '2026-06-30'
+  customers:
+  - as_of: '2025-12-31'
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 全資子公司；電子零件技術服務及銷售
+    detail: 關係人銷貨
     details:
-    - 全資子公司；電子零件技術服務及銷售
-    edge: e5aa0c5023d20
+    - 關係人銷貨
+    edge: e804e8b1fc773
     evidence_level: primary
-    id: org.hua-yu-international
-    name: 華砡國際有限公司
+    id: org.raygear-electronics-52668118
+    name: 瑞格電子股份有限公司
     ranking_basis: unranked
     share_basis: null
     share_pct: null
     weight: 1
-  - as_of: '2026-06-30'
+  - as_of: '2025-10-22'
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 全資子公司；電子產品設計、製造及銷售
+    detail: 住宅建案電子鎖
     details:
-    - 全資子公司；電子產品設計、製造及銷售
+    - 住宅建案電子鎖
+    edge: e64796eb56c86
+    evidence_level: primary
+    id: tw.2442
+    name: 新美齊
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  partners:
+  - as_of: '2025-05-02'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 飯店及服務型機器人策略合作
+    details:
+    - 飯店及服務型機器人策略合作
+    edge: ee37e70ffa2df
+    evidence_level: primary
+    id: org.keenon-robotics
+    name: KEENON Robotics
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  subsidiaries:
+  - as_of: '2026-03-31'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 上海間接控制子公司
+    details:
+    - 上海間接控制子公司
+    edge: e525750e2d7c6
+    evidence_level: primary
+    id: org.a-bit-electronics-shanghai
+    name: 位元電子（上海）有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-03-31'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 薩摩亞投資子公司
+    details:
+    - 薩摩亞投資子公司
+    edge: e9fc21d87655d
+    evidence_level: primary
+    id: org.a-bit-technology-holding
+    name: A-BIT (TECHNOLOGY) HOLDING CORP.
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-03-31'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 維夫拉克股份有限公司的全資子公司
+    details:
+    - 維夫拉克股份有限公司的全資子公司
+    edge: e37e9f68377d4
+    evidence_level: primary
+    id: org.lihui-technology
+    name: 利滙科技股份有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-06-15'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 全資智慧產品子公司
+    details:
+    - 全資智慧產品子公司
     edge: e8b237a8411f5
     evidence_level: primary
     id: org.waferlock
@@ -89,123 +160,451 @@ relations:
     share_basis: null
     share_pct: null
     weight: 1
-  - as_of: '2026-10-01'
+  - as_of: '2026-03-31'
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 全資子公司；承接台灣零件事業
+    detail: 維夫拉克股份有限公司的日本全資子公司
     details:
-    - 全資子公司；承接台灣零件事業
-    edge: e6bd40253527d
+    - 維夫拉克股份有限公司的日本全資子公司
+    edge: e79c037c8f828
     evidence_level: primary
-    id: org.wfe-technology
+    id: org.waferlock-japan
+    name: WAFERLOCK Japan 株式会社
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-12-22'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 全資子公司及臺灣電子零件業務承接方
+    details:
+    - 全資子公司及臺灣電子零件業務承接方
+    edge: ec43c500cb79b
+    evidence_level: primary
+    id: org.wfe-technology-62092237
     name: 華豫寧科技股份有限公司
     ranking_basis: unranked
     share_basis: null
     share_pct: null
     weight: 1
+  - as_of: '2026-06-15'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 香港全資電子零件子公司
+    details:
+    - 香港全資電子零件子公司
+    edge: e05f0a723a097
+    evidence_level: primary
+    id: org.wtn-international
+    name: 華砡國際有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  suppliers:
+  - as_of: '2025-12-31'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: Microchip微控制器及IC代理產品線
+    details:
+    - Microchip微控制器及IC代理產品線
+    edge: e247d54a0ccde
+    evidence_level: primary
+    id: org.microchip-technology-ireland
+    name: Microchip Technology Ireland Limited
+    ranking_basis: disclosed
+    share_basis: purchases
+    share_pct: 55.19
+    weight: 1
+  - as_of: '2025-12-31'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 電阻等被動元件及電路保護元件
+    details:
+    - 電阻等被動元件及電路保護元件
+    edge: e68d668bd56eb
+    evidence_level: primary
+    id: org.bourns
+    name: Bourns
+    ranking_basis: disclosed
+    share_basis: purchases
+    share_pct: 10.3
+    weight: 1
+  - as_of: '2026-05-07'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: Epson即時時鐘模組及晶體振盪器代理
+    details:
+    - Epson即時時鐘模組及晶體振盪器代理
+    edge: e433ddacbb0e4
+    evidence_level: primary
+    id: org.epson-taiwan
+    name: 台灣愛普生科技股份有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-05-07'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 電源IC代理銷售
+    details:
+    - 電源IC代理銷售
+    edge: e6fe978b73524
+    evidence_level: primary
+    id: org.power-integrations-international
+    name: Power Integrations International, Ltd.
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  transactions:
+  - amount: 新台幣4,500仟元
+    as_of: 2025-08
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 現金取得25%股權
+    details:
+    - 現金取得25%股權
+    edge: e730c9f5d8bdb
+    event_date: null
+    events:
+    - amount: 新台幣4,500仟元
+      detail: 現金取得25%股權
+      event_date: null
+    evidence_level: primary
+    id: org.big-person-innovation-60629634
+    name: 大人物大創新股份有限公司
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: 日幣25,000仟元
+    as_of: 2025-09
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 投資日本銷售子公司
+    details:
+    - 投資日本銷售子公司
+    edge: e76a1e6e8e7ca
+    event_date: null
+    events:
+    - amount: 日幣25,000仟元
+      detail: 投資日本銷售子公司
+      event_date: null
+    evidence_level: primary
+    id: org.waferlock-japan
+    name: WAFERLOCK Japan 株式会社
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: 新台幣111,930,000元
+    as_of: '2026-10-01'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 電子零組件事業分割讓與
+    details:
+    - 電子零組件事業分割讓與
+    edge: e178aaa91e1d2
+    event_date: '2026-06-15'
+    events:
+    - amount: 新台幣111,930,000元
+      detail: 電子零組件事業分割讓與
+      event_date: '2026-06-15'
+    evidence_level: primary
+    id: org.wfe-technology-62092237
+    name: 華豫寧科技股份有限公司
+    ranking_basis: unranked
+    role: seller
+    share_basis: null
+    share_pct: null
+    weight: 1
+unresolved_mentions:
+- 工業控制、馬達電機及車用電子領域的微控制器買方，公開資料以應用市場稱呼。
+- 部分採用電子門鎖、門禁或服務機器人的建設公司與飯店集團，公開資料未指明採購法人。
+- 日本代理商及參與美規家用電子鎖開發的美國客戶，法說簡報未具名。
 website: https://www.abartek.com/
 tax_id: '84094369'
 incorporated: '1992-12-23'
 listed: '2025-11-25'
-as_of: '2026-10-23'
+as_of: '2026-12-27'
 confidence: ai_cross_checked
 has_research: true
 evidence:
-  tw.6474#e1:
-    locator: 印刷頁60，營業比重；PDF第63頁
+  tw.6474#e03:
+    locator: 印刷第68頁，市場分析
     published_date: '2026-05-07'
     publisher: 華豫寧股份有限公司
     quote_check: found
     title: 華豫寧股份有限公司114年度年報
-    url: https://www.wfe.com.tw/Upload/20260513095108_79657.pdf
-  tw.6474#e10:
-    locator: PDF第30頁，近二年研發成果，項目5
-    published_date: '2025-10-23'
+    url: https://www.wfe.com.tw/Upload/20260513095108_79657.pdf#page=71
+  tw.6474#e04:
+    locator: 印刷第60頁，營業比重表
+    published_date: '2026-05-07'
     publisher: 華豫寧股份有限公司
     quote_check: found
-    title: 華豫寧114年10月23日業績發表會簡報
-    url: https://www.wfe.com.tw/Upload/20251022162700_36633.pdf
-  tw.6474#e11:
-    locator: 第17頁，附註十一：子公司；持股欄首欄為115年6月30日
+    title: 華豫寧股份有限公司114年度年報
+    url: https://www.wfe.com.tw/Upload/20260513095108_79657.pdf#page=63
+  tw.6474#e05:
+    locator: 第1.4節，公司簡介，電子零件事業
     published_date: null
     publisher: 華豫寧股份有限公司
     quote_check: found
-    title: 華豫寧股份有限公司及子公司115及114年第2季合併財務報告
-    url: https://www.wfe.com.tw/Upload/20260814135217_13066.pdf
-  tw.6474#e12:
-    locator: 第17頁，附註十一：子公司；持股欄首欄為115年6月30日
-    published_date: null
-    publisher: 華豫寧股份有限公司
+    title: 華豫寧永續報告書
+    url: https://www.wfe.com.tw/Upload/20250630173507_87018.pdf#page=10
+  tw.6474#e06:
+    locator: 二、主力產品
+    published_date: '2026-12-22'
+    publisher: 維夫拉克控股股份有限公司
     quote_check: found
-    title: 華豫寧股份有限公司及子公司115及114年第2季合併財務報告
-    url: https://www.wfe.com.tw/Upload/20260814135217_13066.pdf
-  tw.6474#e13:
-    locator: 第18頁，附註十一：子公司
-    published_date: null
-    publisher: 華豫寧股份有限公司
-    quote_check: found
-    title: 華豫寧股份有限公司及子公司115及114年第2季合併財務報告
-    url: https://www.wfe.com.tw/Upload/20260814135217_13066.pdf
-  tw.6474#e14:
-    locator: 公司簡介開頭，集團改制說明
+    title: 維夫拉克控股2026年12月22日法人說明會簡報
+    url: https://www.abartek.com/Upload/20261222172131_15689.pdf#page=9
+  tw.6474#e07:
+    locator: 公司簡介，集團改制
     published_date: null
     publisher: 華豫寧科技股份有限公司
     quote_check: found
-    title: 華豫寧科技股份有限公司：公司簡介
+    title: 華豫寧科技公司簡介
     url: https://www.wfe.com.tw/about.php
-  tw.6474#e2:
-    locator: 印刷頁60，營業比重；PDF第63頁
+  tw.6474#e08:
+    locator: 新上櫃公司介紹，雲端產品事業
+    published_date: null
+    publisher: 證券櫃檯買賣中心
+    quote_check: found
+    title: 櫃買中心電子報第245期，華豫寧
+    url: https://nweb.tpex.org.tw/tpex245/newstar_1.html
+  tw.6474#e09:
+    locator: 品牌沿革
+    published_date: null
+    publisher: 維夫拉克股份有限公司
+    quote_check: found
+    title: WAFERLOCK品牌故事
+    url: https://www.waferlock.com/tw/brand-story
+  tw.6474#e10:
+    locator: 自主導航與乘梯功能
+    published_date: null
+    publisher: 維夫拉克股份有限公司
+    quote_check: found
+    title: WAFERGO G100 電梯配送機器人
+    url: https://www.waferlock.com/tw/product/G100
+  tw.6474#e11:
+    locator: 投影片24，物聯網智慧產品研發成果
+    published_date: '2026-12-22'
+    publisher: 維夫拉克控股股份有限公司
+    quote_check: found
+    title: 維夫拉克控股2026年12月22日法人說明會簡報
+    url: https://mopsov.twse.com.tw/nas/STR/647420261222M001.pdf#page=27
+  tw.6474#e12:
+    locator: 產品介紹
+    published_date: null
+    publisher: 台灣精品
+    quote_check: found
+    title: 台灣精品，WAFERLOCK X100智慧機櫃鎖
+    url: https://www.taiwanexcellence.org/tw/award/product/1150411
+  tw.6474#e13:
+    locator: L324與歷年獲獎產品段落
+    published_date: '2026-12-13'
+    publisher: 維夫拉克股份有限公司
+    quote_check: found
+    title: 維夫拉克2026台北國際建築建材暨產品展新聞
+    url: https://shop.waferlock.com/news/article20261214/
+  tw.6474#e14:
+    locator: 印刷第70頁，主要進貨供應商，114年度欄
     published_date: '2026-05-07'
     publisher: 華豫寧股份有限公司
     quote_check: found
     title: 華豫寧股份有限公司114年度年報
-    url: https://www.wfe.com.tw/Upload/20260513095108_79657.pdf
-  tw.6474#e3:
-    locator: 印刷頁60，營業比重；PDF第63頁
+    url: https://www.wfe.com.tw/Upload/20260513095108_79657.pdf#page=73
+  tw.6474#e15:
+    locator: Microchip臺灣授權代理商聯絡資訊表
+    published_date: null
+    publisher: Microchip Technology
+    quote_check: not_found
+    title: Microchip Taiwan 技術支援與授權代理商
+    url: https://www.microchip.com.tw/tech-faq/
+  tw.6474#e16:
+    locator: 印刷第71頁，主要進貨供應商續表，114年度欄
     published_date: '2026-05-07'
     publisher: 華豫寧股份有限公司
     quote_check: found
     title: 華豫寧股份有限公司114年度年報
-    url: https://www.wfe.com.tw/Upload/20260513095108_79657.pdf
-  tw.6474#e4:
-    locator: 印刷頁60，營業比重；PDF第63頁
+    url: https://www.wfe.com.tw/Upload/20260513095108_79657.pdf#page=74
+  tw.6474#e17:
+    locator: Bourns產品列表
+    published_date: null
+    publisher: 華豫寧
+    quote_check: not_found
+    title: 華豫寧Bourns代理產品
+    url: https://www.wfe.com.tw/product.php?GroupNo=57
+  tw.6474#e18:
+    locator: 印刷第73頁，重要契約，Power Integrations代理契約列
     published_date: '2026-05-07'
     publisher: 華豫寧股份有限公司
     quote_check: found
     title: 華豫寧股份有限公司114年度年報
-    url: https://www.wfe.com.tw/Upload/20260513095108_79657.pdf
-  tw.6474#e5:
-    locator: 印刷頁60，雲端產品事業；PDF第63頁
+    url: https://www.wfe.com.tw/Upload/20260513095108_79657.pdf#page=76
+  tw.6474#e19:
+    locator: 第7頁，International Terms and Conditions of Sale
+    published_date: null
+    publisher: Power Integrations
+    quote_check: unreachable
+    title: Power Integrations國際銷售條款
+    url: https://www.power.com/sites/default/files/documents/Reliability_Services_International.pdf?language=zh-hant#page=7
+  tw.6474#e20:
+    locator: 臺灣經銷商名錄，WFE Technology
+    published_date: null
+    publisher: Power Integrations
+    quote_check: unreachable
+    title: Distributors - Taiwan
+    url: https://www.power.com/company/sales/distributors/taiwan?language=en
+  tw.6474#e21:
+    locator: Power Integrations產品列表
+    published_date: null
+    publisher: 華豫寧
+    quote_check: not_found
+    title: 華豫寧Power Integrations代理產品
+    url: https://www.wfe.com.tw/product.php?GroupNo=60
+  tw.6474#e22:
+    locator: 印刷第73頁，重要契約，台灣愛普生代理契約列
     published_date: '2026-05-07'
     publisher: 華豫寧股份有限公司
     quote_check: found
     title: 華豫寧股份有限公司114年度年報
-    url: https://www.wfe.com.tw/Upload/20260513095108_79657.pdf
-  tw.6474#e6:
-    locator: PDF第12頁，主力產品
-    published_date: '2025-10-23'
+    url: https://www.wfe.com.tw/Upload/20260513095108_79657.pdf#page=76
+  tw.6474#e23:
+    locator: Epson產品列表
+    published_date: null
+    publisher: 華豫寧
+    quote_check: found
+    title: 華豫寧Epson代理產品
+    url: https://www.wfe.com.tw/product.php?GroupNo=55
+  tw.6474#e24:
+    locator: 從歐洲打回台灣，新美齊採購主管訪談
+    published_date: '2025-10-22'
+    publisher: 今周刊，經濟日報轉載
+    quote_check: found
+    title: 豪宅大門都用它，中部電子鎖王制霸台灣建案
+    url: https://money.udn.com/money/story/5612/9090335
+  tw.6474#e25:
+    locator: 第1頁，公司基本資料
+    published_date: null
+    publisher: 臺灣證券交易所
+    quote_check: found
+    title: 臺灣證券交易所個股資訊，新美齊
+    url: https://www.twse.com.tw/pdf/ch/2442_ch.pdf#page=1
+  tw.6474#e26:
+    locator: 第48頁，附註二十四，關係人名稱及其關係、營業收入
+    published_date: null
     publisher: 華豫寧股份有限公司
     quote_check: found
-    title: 華豫寧114年10月23日業績發表會簡報
-    url: https://www.wfe.com.tw/Upload/20251022162700_36633.pdf
-  tw.6474#e7:
-    locator: PDF第16頁，技術加值優勢
-    published_date: '2025-10-23'
+    title: 華豫寧114年度個體財務報告
+    url: https://www.wfe.com.tw/Upload/20260603092302_84102.pdf#page=48
+  tw.6474#e27:
+    locator: 第48頁，附註二十四，關係人營業收入表
+    published_date: null
     publisher: 華豫寧股份有限公司
     quote_check: found
-    title: 華豫寧114年10月23日業績發表會簡報
-    url: https://www.wfe.com.tw/Upload/20251022162700_36633.pdf
-  tw.6474#e8:
-    locator: PDF第12頁，主力產品
-    published_date: '2025-10-23'
+    title: 華豫寧114年度個體財務報告
+    url: https://www.wfe.com.tw/Upload/20260603092302_84102.pdf#page=48
+  tw.6474#e28:
+    locator: 交易相對人及其與公司關係
+    published_date: '2026-06-15'
+    publisher: 華豫寧股份有限公司，鉅亨網轉載重大訊息
+    quote_check: found
+    title: 華豫寧董事會決議通過分割電子零組件事業
+    url: https://news.cnyes.com/news/id/6499960
+  tw.6474#e29:
+    locator: 被背書保證公司及與保證公司的關係
+    published_date: '2026-12-22'
+    publisher: 維夫拉克控股股份有限公司，銀行證券資料庫轉載重大訊息
+    quote_check: unreachable
+    title: 維夫拉克控股背書保證重大訊息
+    url: https://www.1458.com.tw/newsD592097.html
+  tw.6474#e30:
+    locator: 第6項，投資控股公司子公司之事業類別、名稱及持股比例
+    published_date: '2026-06-15'
+    publisher: 華豫寧股份有限公司，MoneyDJ轉載重大訊息
+    quote_check: found
+    title: 華豫寧董事會決議以分割方式轉型為投資控股公司
+    url: https://m.moneydj.com/news/twStock/5f25fc1d-0f3c-43cc-8d24-795295ae89be
+  tw.6474#e31:
+    locator: 第5及6項，華砡國際所在地、事業類別及持股比例
+    published_date: '2026-06-15'
+    publisher: 華豫寧股份有限公司，MoneyDJ轉載重大訊息
+    quote_check: found
+    title: 華豫寧董事會決議以分割方式轉型為投資控股公司
+    url: https://m.moneydj.com/news/twStock/5f25fc1d-0f3c-43cc-8d24-795295ae89be
+  tw.6474#e32:
+    locator: 第19頁，附註十一，A-BIT直接及間接持股
+    published_date: null
     publisher: 華豫寧股份有限公司
     quote_check: found
-    title: 華豫寧114年10月23日業績發表會簡報
-    url: https://www.wfe.com.tw/Upload/20251022162700_36633.pdf
-  tw.6474#e9:
-    locator: PDF第21頁，智慧建築弱電系統
-    published_date: '2025-10-23'
+    title: 華豫寧115年第一季合併財務報告
+    url: https://www.wfe.com.tw/Upload/20260603092238_50218.pdf#page=19
+  tw.6474#e33:
+    locator: 第19頁，附註十一，位元電子列
+    published_date: null
     publisher: 華豫寧股份有限公司
     quote_check: found
-    title: 華豫寧114年10月23日業績發表會簡報
-    url: https://www.wfe.com.tw/Upload/20251022162700_36633.pdf
+    title: 華豫寧115年第一季合併財務報告
+    url: https://www.wfe.com.tw/Upload/20260603092238_50218.pdf#page=19
+  tw.6474#e34:
+    locator: 第19頁，附註十一，利滙科技列
+    published_date: null
+    publisher: 華豫寧股份有限公司
+    quote_check: found
+    title: 華豫寧115年第一季合併財務報告
+    url: https://www.wfe.com.tw/Upload/20260603092238_50218.pdf#page=19
+  tw.6474#e35:
+    locator: 第11項，換股比例及其計算依據
+    published_date: '2026-06-15'
+    publisher: 華豫寧股份有限公司，鉅亨網轉載重大訊息
+    quote_check: found
+    title: 華豫寧董事會決議通過分割電子零組件事業
+    url: https://news.cnyes.com/news/id/6499960
+  tw.6474#e36:
+    locator: 重要決議事項，討論案
+    published_date: '2026-08-03'
+    publisher: 華豫寧股份有限公司，鉅亨網轉載重大訊息
+    quote_check: found
+    title: 華豫寧115年第一次股東臨時會重要決議事項
+    url: https://news.cnyes.com/news/id/6557464
+  tw.6474#e37:
+    locator: 第19頁，附註十一，日本子公司列及附註
+    published_date: null
+    publisher: 華豫寧股份有限公司
+    quote_check: found
+    title: 華豫寧115年第一季合併財務報告
+    url: https://www.wfe.com.tw/Upload/20260603092238_50218.pdf#page=19
+  tw.6474#e38:
+    locator: 第35頁，附註十一，對日投資
+    published_date: null
+    publisher: 華豫寧股份有限公司
+    quote_check: found
+    title: 華豫寧114年度合併財務報告
+    url: https://www.wfe.com.tw/Upload/20260327162242_34444.pdf#page=35
+  tw.6474#e39:
+    locator: 第17頁，附註十二，採用權益法之投資
+    published_date: null
+    publisher: 華豫寧股份有限公司
+    quote_check: found
+    title: 華豫寧114年第三季合併財務報告
+    url: https://www.wfe.com.tw/Upload/20251113163814_63266.pdf#page=17
+  tw.6474#e40:
+    locator: 董監事資料，序號0002，所代表法人及持有股數
+    published_date: null
+    publisher: 經濟部商業發展署
+    quote_check: found
+    title: 大人物大創新股份有限公司商工登記
+    url: https://findbiz.nat.gov.tw/fts/company/60629634
+  tw.6474#e41:
+    locator: 策略合作公告首段
+    published_date: '2025-05-02'
+    publisher: 維夫拉克股份有限公司
+    quote_check: found
+    title: 維夫拉克WAFERLOCK與KEENON Robotics策略聯盟
+    url: https://shop.waferlock.com/news/waferlock_plus_keenonrobotics_alliance/

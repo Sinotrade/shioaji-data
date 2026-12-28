@@ -17,40 +17,40 @@ industry:
   l3: comp.connector
   l3_name: 連接器與線材
   l3_name_en: Connectors & Cables
-primary_chain_position: midstream
-summary_short: 主要從事電子連接線材、線束及天線加工，另提供SMT電子加工服務。
-summary_long: 萬旭以電子連接線材及線束加工為主要業務，產品包括極細同軸線組、外接線、天線與射頻配線，另提供SMT電子加工服務。2025年度營收依產品線分為儲能工控、車用電子、視訊安控、醫療產品及其他，其中儲能工控金額最高。公司亦提供光伏儲能線束、車用動力線組，以及支援AI伺服器的高速連接線材加工，並揭露低軌衛星高速訊號線已開發量產。合併範圍包括香港、蘇州及美國直接子公司，另透過控股公司持有泰國與越南子公司。
+primary_chain_position: not_applicable
+summary_short: 設計與加工客製同軸線組及線束，營收以儲能工控和車用電子為主。
+summary_long: 萬旭設計與製造同軸線組、客製線束，並提供SMT表面貼焊加工。2025年合併營收以儲能工控占43%為最大宗，車用電子占28%，其餘為視訊安控9%、醫療產品7%及其他13%。儲能線組用於逆變器、堆疊電池與充電樁，車用產品涵蓋電動車熱管理及顯示系統配線。公司亦加工AI伺服器高速連接線材，並已開發量產低軌衛星高速訊號線。蘇州萬旭為全資子公司，從事極細同軸線組生產及銷售。2026年8月，萬旭透過子公司將越南萬旭80%股權售予萬泰科技，保留20%持股。
 segments:
 - evidence_ids:
-  - e2
-  id: seg_storage_industrial
+  - e02
+  id: energy_industrial
   name: 儲能工控
-  period: 2025年度
-  revenue_share_pct: null
+  period: '2025'
+  revenue_share_pct: 43
 - evidence_ids:
-  - e2
-  id: seg_automotive
+  - e02
+  id: automotive
   name: 車用電子
-  period: 2025年度
-  revenue_share_pct: null
+  period: '2025'
+  revenue_share_pct: 28
 - evidence_ids:
-  - e2
-  id: seg_surveillance
+  - e02
+  id: surveillance
   name: 視訊安控
-  period: 2025年度
-  revenue_share_pct: null
+  period: '2025'
+  revenue_share_pct: 9
 - evidence_ids:
-  - e2
-  id: seg_medical
+  - e02
+  id: medical
   name: 醫療產品
-  period: 2025年度
-  revenue_share_pct: null
+  period: '2025'
+  revenue_share_pct: 7
 - evidence_ids:
-  - e2
-  id: seg_other
+  - e02
+  id: other
   name: 其他
-  period: 2025年度
-  revenue_share_pct: null
+  period: '2025'
+  revenue_share_pct: 13
 main_theme: theme.ev
 themes:
 - also: []
@@ -66,21 +66,84 @@ themes:
   theme: theme.ai_server
   tier: midstream
 - also: []
-  stage: components
+  stage: modules
   theme: theme.drone
-  tier: upstream
+  tier: midstream
+- also: []
+  stage: it
+  theme: theme.data_center
+  tier: midstream
 - also: []
   stage: components
   theme: theme.leo_satellite
   tier: upstream
 relations:
-  subsidiaries:
-  - as_of: '2025-12-31'
+  competitors:
+  - as_of: 2026-05
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 美國直接子公司
+    detail: 極細同軸線
     details:
-    - 美國直接子公司
+    - 極細同軸線
+    edge: ed5882e259af9
+    evidence_level: primary
+    id: tw.6133
+    name: 金橋
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  customers:
+  - as_of: '2024-10-14'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 衛星端高速傳輸跳線
+    details:
+    - 衛星端高速傳輸跳線
+    edge: e2c71ff4e746f
+    evidence_level: primary
+    id: us.ASTS
+    name: AST SpaceMobile
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  partners:
+  - as_of: '2025-12-23'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: AI伺服器高速線測試與生產合作
+    details:
+    - AI伺服器高速線測試與生產合作
+    edge: e02ee5185b298
+    evidence_level: media
+    id: tw.6190
+    name: 萬泰科
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  subsidiaries:
+  - as_of: '2026-09-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 海外轉投資控股子公司
+    details:
+    - 海外轉投資控股子公司
+    edge: e3e41eb277232
+    evidence_level: primary
+    id: org.bright-master
+    name: Bright Master Co., Ltd.
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-09-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 美國電子產品內外部配線子公司
+    details:
+    - 美國電子產品內外部配線子公司
     edge: e678aae56e0bc
     evidence_level: primary
     id: org.draco-electronics
@@ -89,58 +152,44 @@ relations:
     share_basis: null
     share_pct: null
     weight: 1
-  - as_of: '2025-12-31'
+  - as_of: '2026-09-30'
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 直接子公司
+    detail: 極細同軸線組生產及銷售
     details:
-    - 直接子公司
-    edge: e9dbf525272ac
+    - 極細同軸線組生產及銷售
+    edge: e8db136a42430
     evidence_level: primary
-    id: org.suzhou-wanshih-electronic
+    id: org.suzhou-wanshih
     name: 蘇州萬旭電子元件有限公司
     ranking_basis: unranked
     share_basis: null
     share_pct: null
     weight: 1
-  - as_of: '2025-12-31'
+  - as_of: '2026-09-30'
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 透過Bright Master間接持有的子公司
+    detail: 香港電子零配件銷售子公司
     details:
-    - 透過Bright Master間接持有的子公司
-    edge: e5ce1b5da5b88
+    - 香港電子零配件銷售子公司
+    edge: e3be4d64cf3f9
     evidence_level: primary
-    id: org.thai-wanshih-electronic
-    name: 泰萬旭電子元件有限公司
-    ranking_basis: unranked
-    share_basis: null
-    share_pct: null
-    weight: 1
-  - as_of: '2025-12-31'
-    confidence: ai_cross_checked
-    counterparty_shares: []
-    detail: 透過Bright Master間接持有的子公司
-    details:
-    - 透過Bright Master間接持有的子公司
-    edge: e11d0a59d4b1c
-    evidence_level: primary
-    id: org.vietnam-wanshih-electronic
-    name: 越南萬旭電子元件有限公司
-    ranking_basis: unranked
-    share_basis: null
-    share_pct: null
-    weight: 1
-  - as_of: '2025-12-31'
-    confidence: ai_cross_checked
-    counterparty_shares: []
-    detail: 直接子公司
-    details:
-    - 直接子公司
-    edge: e8e22c79865ed
-    evidence_level: primary
-    id: org.wanshih-hong-kong
+    id: org.wanshih-electronic-hong-kong
     name: 萬旭電業(香港)有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-09-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 泰國電源線及車載線束生產據點
+    details:
+    - 泰國電源線及車載線束生產據點
+    edge: eaacf079e48c7
+    evidence_level: primary
+    id: org.wanshih-thailand
+    name: 泰萬旭電子元件有限公司
     ranking_basis: unranked
     share_basis: null
     share_pct: null
@@ -149,8 +198,23 @@ relations:
   - as_of: '2026-09-30'
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 配線組立用線材
+    detail: 母公司個體向蘇州子公司進貨
     details:
+    - 母公司個體向蘇州子公司進貨
+    edge: e605490efffe9
+    evidence_level: primary
+    id: org.suzhou-wanshih
+    name: 蘇州萬旭電子元件有限公司
+    ranking_basis: disclosed
+    share_basis: purchases
+    share_pct: 84
+    weight: 1
+  - as_of: '2026-09-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 中壢廠線材供應
+    details:
+    - 中壢廠線材供應
     - 配線組立用線材
     edge: e04fe7ec27c69
     evidence_level: primary
@@ -159,18 +223,110 @@ relations:
     ranking_basis: unranked
     share_basis: null
     share_pct: null
-    weight: 1
-  transactions:
-  - amount: 新台幣1,352.7萬元
-    as_of: 2025-03
+    weight: 2
+  - as_of: '2026-05-04'
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 出售蘇州萬旭40.9萬股
+    detail: 線材供應
     details:
+    - 線材供應
+    edge: e39acadd7a246
+    evidence_level: primary
+    id: cn.301310
+    name: 無錫鑫宏業線纜科技股份有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-05-04'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 連接器供應
+    details:
+    - 連接器供應
+    edge: e73e8c9f29504
+    evidence_level: primary
+    id: org.dongguan-dianwei
+    name: 東莞市典威技術股份有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-05-04'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 連接器供應
+    details:
+    - 連接器供應
+    edge: ec7890a414a7b
+    evidence_level: primary
+    id: org.dongguan-hongru-connector
+    name: 東莞市鴻儒連接器有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-05-04'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 連接器供應
+    details:
+    - 連接器供應
+    edge: e33ae67b1bf1b
+    evidence_level: primary
+    id: org.jiangsu-handa-electric-power-technology
+    name: 江蘇瀚達電力科技有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-05-04'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 電子零組件供應
+    details:
+    - 電子零組件供應
+    edge: e96c269474516
+    evidence_level: primary
+    id: org.shanghai-intron-electronics
+    name: 上海英恆電子有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-05-04'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 線材供應
+    details:
+    - 線材供應
+    edge: e5a16ddf13791
+    evidence_level: primary
+    id: org.wonderful-optoelectronics-dongguan
+    name: 萬泰光電(東莞)有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  transactions:
+  - amount: 新臺幣13,527仟元
+    as_of: '2026-09-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 向萬泰科技取得蘇州萬旭股權
+    details:
+    - 向萬泰科技取得蘇州萬旭股權
+    - 蘇州萬旭向萬泰科技集團取得機器設備
     - 出售蘇州萬旭40.9萬股
     edge: e38927677ef1d
     event_date: null
     events:
+    - amount: 新臺幣13,527仟元
+      detail: 向萬泰科技取得蘇州萬旭股權
+      event_date: null
+    - amount: 新臺幣726仟元
+      detail: 蘇州萬旭向萬泰科技集團取得機器設備
+      event_date: null
     - amount: 新台幣1,352.7萬元
       detail: 出售蘇州萬旭40.9萬股
       event_date: null
@@ -181,110 +337,494 @@ relations:
     role: buyer
     share_basis: null
     share_pct: null
+    weight: 2
+  - amount: 新臺幣4,800仟元
+    as_of: '2026-09-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 認購數據科技股份
+    details:
+    - 認購數據科技股份
+    edge: e9798bffe21e6
+    event_date: null
+    events:
+    - amount: 新臺幣4,800仟元
+      detail: 認購數據科技股份
+      event_date: null
+    evidence_level: primary
+    id: org.data-technology-taiwan
+    name: 數據科技股份有限公司
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
     weight: 1
+  - amount: 新臺幣10,000仟元
+    as_of: 2024-03
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 毫米波科技現金增資及控制權變動
+    details:
+    - 毫米波科技現金增資及控制權變動
+    edge: ec0386791b93a
+    event_date: null
+    events:
+    - amount: 新臺幣10,000仟元
+      detail: 毫米波科技現金增資及控制權變動
+      event_date: null
+    evidence_level: primary
+    id: org.mmwave-technology-taiwan
+    name: 毫米波科技股份有限公司
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: 新臺幣12,037仟元
+    as_of: 2025-03
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 設立美國房地產租賃子公司
+    details:
+    - 設立美國房地產租賃子公司
+    edge: e01d4aa9df111
+    event_date: null
+    events:
+    - amount: 新臺幣12,037仟元
+      detail: 設立美國房地產租賃子公司
+      event_date: null
+    evidence_level: primary
+    id: org.top-ben-llc
+    name: TOP BEN LLC
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: 新臺幣32,155仟元
+    as_of: 2026-03
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 泰萬旭現金增資
+    details:
+    - 泰萬旭現金增資
+    edge: e2fd14414eb10
+    event_date: null
+    events:
+    - amount: 新臺幣32,155仟元
+      detail: 泰萬旭現金增資
+      event_date: null
+    evidence_level: primary
+    id: org.wanshih-thailand
+    name: 泰萬旭電子元件有限公司
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: 新臺幣4,432仟元
+    as_of: 2026-06
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 泰國新能源車充電連接裝置事業投資
+    details:
+    - 泰國新能源車充電連接裝置事業投資
+    edge: e1e528c74be8e
+    event_date: null
+    events:
+    - amount: 新臺幣4,432仟元
+      detail: 泰國新能源車充電連接裝置事業投資
+      event_date: null
+    evidence_level: primary
+    id: org.wanyin-thailand
+    name: Wanyin (Thailand) Co., Ltd.
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: 新臺幣40,602仟元
+    as_of: '2026-08-01'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 出售越南萬旭80%股權
+    details:
+    - 出售越南萬旭80%股權
+    edge: e00b24a864751
+    event_date: null
+    events:
+    - amount: 新臺幣40,602仟元
+      detail: 出售越南萬旭80%股權
+      event_date: null
+    evidence_level: primary
+    id: tw.6190
+    name: 萬泰科
+    ranking_basis: unranked
+    role: seller
+    share_basis: null
+    share_pct: null
+    weight: 1
+unresolved_mentions:
+- 2025年度年報主要銷貨客戶表的A公司、C公司，以及2024年度的B公司
+- 具名法說報導所述的國內系統商與白牌客戶，屬已接觸對象
+- 參與NASA供應鏈的矽谷衛星新創客戶，採購方未揭露
+- 年報供應來源簡稱上海健三、上海旭申、上海霆寶，法律實體待核
+- 2026年3月高速連接器專利授權合約的國外廠商
 website: www.wanshih.com.tw
 tax_id: '22522622'
 incorporated: '1987-06-04'
 listed: '2002-01-08'
-as_of: '2026-10-23'
+as_of: '2026-12-27'
 confidence: ai_cross_checked
 has_research: true
 evidence:
-  tw.6134#e1:
-    locator: 公司簡介／主要產品
+  tw.6134#e02:
+    locator: 印刷頁49，營業比重
+    published_date: '2026-05-04'
+    publisher: 萬旭電業股份有限公司
+    quote_check: found
+    title: 萬旭電業2025年度年報
+    url: https://www.wanshih.com.tw/pdf/805553/2026-meeting-annual-report_v3.pdf#page=52
+  tw.6134#e03:
+    locator: 第4頁，公司簡介
+    published_date: '2025-12-23'
+    publisher: 萬旭電業股份有限公司
+    quote_check: unreachable
+    title: 萬旭電業2025法人說明會簡報
+    url: https://www.wanshih.com.tw/uploadfiles/973/investors/2025-cch/20251222-wanshih-6134-corporate-conference-held-ppt-zh.pdf#page=4
+  tw.6134#e04:
+    locator: 印刷頁46，產品項目，儲能配線
     published_date: null
     publisher: 萬旭電業股份有限公司
     quote_check: found
-    title: 公司簡介
-    url: https://www.wanshih.com.tw/list/company-profile.htm
+    title: 萬旭電業2025永續報告書
+    url: https://www.wanshih.com.tw/pdf/739000/wanshih_2025esg.pdf#page=47
+  tw.6134#e05:
+    locator: 印刷頁63，主要產品重要用途，車用電子
+    published_date: '2026-05-04'
+    publisher: 萬旭電業股份有限公司
+    quote_check: found
+    title: 萬旭電業2025年度年報
+    url: https://www.wanshih.com.tw/pdf/805553/2026-meeting-annual-report_v3.pdf#page=66
+  tw.6134#e06:
+    locator: 印刷頁49，公司目前之商品及服務項目，醫療器材
+    published_date: '2026-05-04'
+    publisher: 萬旭電業股份有限公司
+    quote_check: found
+    title: 萬旭電業2025年度年報
+    url: https://www.wanshih.com.tw/pdf/805553/2026-meeting-annual-report_v3.pdf#page=52
+  tw.6134#e07:
+    locator: 印刷頁49，業務範圍
+    published_date: '2026-05-04'
+    publisher: 萬旭電業股份有限公司
+    quote_check: found
+    title: 萬旭電業2025年度年報
+    url: https://www.wanshih.com.tw/pdf/805553/2026-meeting-annual-report_v3.pdf#page=52
+  tw.6134#e08:
+    locator: 智能監控線材加工
+    published_date: null
+    publisher: 萬旭電業股份有限公司
+    quote_check: unreachable
+    title: 線材加工
+    url: https://www.wanshih.com.tw/cables-assemblies
+  tw.6134#e09:
+    locator: 伺服器線材加工
+    published_date: null
+    publisher: 萬旭電業股份有限公司
+    quote_check: unreachable
+    title: 線材加工
+    url: https://www.wanshih.com.tw/cables-assemblies
   tw.6134#e10:
-    locator: 第20頁，列入合併財務報告之子公司；投資公司為萬旭電業
-    published_date: '2026-03-09'
+    locator: 印刷頁9，發展沿革
+    published_date: null
     publisher: 萬旭電業股份有限公司
     quote_check: found
-    title: 民國114年度及113年度合併財務報告
-    url: https://www.wanshih.com.tw/uploadfiles/973/investors/Financial/2025-q4-financial-report.pdf
+    title: 萬旭電業2025永續報告書
+    url: https://www.wanshih.com.tw/pdf/739000/wanshih_2025esg.pdf#page=10
   tw.6134#e11:
-    locator: 第20頁，列入合併財務報告之子公司；投資公司為萬旭電業
-    published_date: '2026-03-09'
+    locator: 產品名稱
+    published_date: null
     publisher: 萬旭電業股份有限公司
-    quote_check: found
-    title: 民國114年度及113年度合併財務報告
-    url: https://www.wanshih.com.tw/uploadfiles/973/investors/Financial/2025-q4-financial-report.pdf
+    quote_check: unreachable
+    title: 機械手臂用線
+    url: https://www.wanshih.com.tw/robotic-arm-cable-1
   tw.6134#e12:
-    locator: 第78頁，附表六，被投資公司及所在地區
-    published_date: '2026-03-09'
+    locator: SMT產品，3C/AI應用
+    published_date: null
     publisher: 萬旭電業股份有限公司
-    quote_check: found
-    title: 民國114年度及113年度合併財務報告
-    url: https://www.wanshih.com.tw/uploadfiles/973/investors/Financial/2025-q4-financial-report.pdf
+    quote_check: unreachable
+    title: 線材加工
+    url: https://www.wanshih.com.tw/cables-assemblies
   tw.6134#e13:
-    locator: 第20頁合併子公司表及第78頁附表六；Bright Master為萬旭全資子公司
-    published_date: '2026-03-09'
+    locator: 主要原料之供應狀況，線材列
+    published_date: null
     publisher: 萬旭電業股份有限公司
-    quote_check: found
-    title: 民國114年度及113年度合併財務報告
-    url: https://www.wanshih.com.tw/uploadfiles/973/investors/Financial/2025-q4-financial-report.pdf
+    quote_check: unreachable
+    title: 萬旭電業2024年度年報
+    url: https://www.wanshih.com.tw/uploadfiles/973/investors/2025-meeting-annual-report.pdf#page=61
   tw.6134#e14:
-    locator: 第21頁合併子公司表及第78頁附表六；Bright Master為萬旭全資子公司
-    published_date: '2026-03-09'
+    locator: 印刷頁63，主要原料之供應狀況，線材列
+    published_date: '2026-05-04'
     publisher: 萬旭電業股份有限公司
     quote_check: found
-    title: 民國114年度及113年度合併財務報告
-    url: https://www.wanshih.com.tw/uploadfiles/973/investors/Financial/2025-q4-financial-report.pdf
-  tw.6134#e2:
-    locator: 第49頁，附註六（二十）營業收入；金額單位為新台幣仟元
-    published_date: '2026-03-09'
+    title: 萬旭電業2025年度年報
+    url: https://www.wanshih.com.tw/pdf/805553/2026-meeting-annual-report_v3.pdf#page=66
+  tw.6134#e15:
+    locator: 萬泰科技股份有限公司工廠
+    published_date: null
+    publisher: 萬泰科技股份有限公司
+    quote_check: found
+    title: 萬泰事業群
+    url: https://www.wontex.com/zh/group/15
+  tw.6134#e16:
+    locator: 合併基礎，列入合併財務報告之子公司
+    published_date: null
+    publisher: 萬泰科技股份有限公司
+    quote_check: found
+    title: 萬泰科技2024年第一季合併財務報告
+    url: https://www.wontex.com/pdfdownload/%28Final%E5%A5%97%E7%AB%A0%29%E8%90%AC%E6%B3%B0%E7%A7%91%E6%8A%80113%E5%B9%B4%E5%BA%A6.2024%E5%90%88%E4%BD%B5%E7%AC%AC%E4%B8%80%E5%AD%A3.20240331.FS.AllReport.CHT.pdf#page=15
+  tw.6134#e17:
+    locator: 第1頁，公司名稱及證券代號
+    published_date: '2026-05-29'
+    publisher: 無錫鑫宏業線纜科技股份有限公司
+    quote_check: found
+    title: 鑫宏業工商變更登記公告
+    url: https://static.cninfo.com.cn/finalpage/2026-05-29/1225337633.PDF#page=1
+  tw.6134#e18:
+    locator: 印刷頁63，主要原料之供應狀況，連接器列
+    published_date: '2026-05-04'
     publisher: 萬旭電業股份有限公司
     quote_check: found
-    title: 民國114年度及113年度合併財務報告
-    url: https://www.wanshih.com.tw/uploadfiles/973/investors/Financial/2025-q4-financial-report.pdf
-  tw.6134#e3:
-    locator: 儲能線材加工產品列表
+    title: 萬旭電業2025年度年報
+    url: https://www.wanshih.com.tw/pdf/805553/2026-meeting-annual-report_v3.pdf#page=66
+  tw.6134#e19:
+    locator: 公司簡介
+    published_date: null
+    publisher: 南方人才網
+    quote_check: unreachable
+    title: 東莞典威公司及職缺資料
+    url: https://guizhou.job168.com/jobfair/jobInfo.jsp?apply_no=15312937&recruit_no=260171502
+  tw.6134#e20:
+    locator: 第39頁，序號1571
+    published_date: null
+    publisher: 東莞市工業和信息化局
+    quote_check: unreachable
+    title: 製造業企業營收增量獎勵項目前置性審核名單
+    url: https://im.dg.gov.cn/attachment/0/101/101515/3823665.pdf#page=39
+  tw.6134#e21:
+    locator: 第20頁，序號10
+    published_date: '2025-08-23'
+    publisher: 巨潮資訊網
+    quote_check: found
+    title: 翊騰電子相關企業交易申報文件
+    url: https://static.cninfo.com.cn/finalpage/2025-08-23/1224562129.PDF#page=20
+  tw.6134#e22:
+    locator: 印刷頁63，主要原料之供應狀況，電子元件列
+    published_date: '2026-05-04'
+    publisher: 萬旭電業股份有限公司
+    quote_check: found
+    title: 萬旭電業2025年度年報
+    url: https://www.wanshih.com.tw/pdf/805553/2026-meeting-annual-report_v3.pdf#page=66
+  tw.6134#e23:
+    locator: 內文首段
+    published_date: '2024-08-08'
+    publisher: 英恆科技控股有限公司
+    quote_check: found
+    title: 英恆科技新聞稿
+    url: https://www.intron-tech.com/sc/news_details.php?id=137892
+  tw.6134#e24:
+    locator: 內文首段，萬旭法說會說明
+    published_date: '2025-12-23'
+    publisher: 自由時報
+    quote_check: found
+    title: 萬旭攜母公司雙劍合璧 合攻AI伺服器高速線領域
+    url: https://ec.ltn.com.tw/article/breakingnews/5287346
+  tw.6134#e25:
+    locator: 內文，董事長說明美國據點及低軌衛星業務
+    published_date: '2024-10-14'
+    publisher: MoneyDJ理財網
+    quote_check: found
+    title: 萬旭逾十年調整到位起飛，中、美啟動擴產
+    url: https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=26c5624b-ba41-486a-b996-5ab7aadbd804
+  tw.6134#e26:
+    locator: 第21頁，美國開發機會，左上圖片
+    published_date: '2024-10-14'
+    publisher: 萬旭電業股份有限公司
+    quote_check: unreachable
+    title: 萬旭電業2024法人說明會簡報
+    url: https://www.wanshih.com.tw/uploadfiles/973/investors/2024-cch/20241014-wanshih-6134-corporate-conference-held-ppt-zh.pdf#page=21
+  tw.6134#e27:
+    locator: 公司名稱與交易代號
+    published_date: null
+    publisher: 美國證券交易委員會
+    quote_check: unreachable
+    title: EDGAR公司資料：AST SpaceMobile
+    url: https://www.sec.gov/edgar/browse/?CIK=0001780312&owner=include
+  tw.6134#e28:
+    locator: 印刷頁70，附表四，與關係人進銷貨
+    published_date: '2026-11-11'
+    publisher: 萬旭電業股份有限公司
+    quote_check: found
+    title: 萬旭電業2026年第三季合併財務報告
+    url: https://www.wanshih.com.tw/pdf/830729/2026-q3-financial-report.pdf#page=70
+  tw.6134#e29:
+    locator: 印刷頁15，合併子公司表，蘇州萬旭列
+    published_date: '2026-11-11'
+    publisher: 萬旭電業股份有限公司
+    quote_check: found
+    title: 萬旭電業2026年第三季合併財務報告
+    url: https://www.wanshih.com.tw/pdf/830729/2026-q3-financial-report.pdf#page=15
+  tw.6134#e30:
+    locator: 印刷頁15，合併子公司表，Draco列
+    published_date: '2026-11-11'
+    publisher: 萬旭電業股份有限公司
+    quote_check: found
+    title: 萬旭電業2026年第三季合併財務報告
+    url: https://www.wanshih.com.tw/pdf/830729/2026-q3-financial-report.pdf#page=15
+  tw.6134#e31:
+    locator: 印刷頁15，合併子公司表，香港萬旭列
+    published_date: '2026-11-11'
+    publisher: 萬旭電業股份有限公司
+    quote_check: found
+    title: 萬旭電業2026年第三季合併財務報告
+    url: https://www.wanshih.com.tw/pdf/830729/2026-q3-financial-report.pdf#page=15
+  tw.6134#e32:
+    locator: 印刷頁15，合併子公司表，Bright Master列
+    published_date: '2026-11-11'
+    publisher: 萬旭電業股份有限公司
+    quote_check: found
+    title: 萬旭電業2026年第三季合併財務報告
+    url: https://www.wanshih.com.tw/pdf/830729/2026-q3-financial-report.pdf#page=15
+  tw.6134#e33:
+    locator: 印刷頁16，合併子公司表及註三
+    published_date: '2026-11-11'
+    publisher: 萬旭電業股份有限公司
+    quote_check: found
+    title: 萬旭電業2026年第三季合併財務報告
+    url: https://www.wanshih.com.tw/pdf/830729/2026-q3-financial-report.pdf#page=16
+  tw.6134#e34:
+    locator: 印刷頁48，區域性策略發展佈局
     published_date: null
     publisher: 萬旭電業股份有限公司
     quote_check: found
-    title: 儲能線材加工
-    url: https://www.wanshih.com.tw/green-energy-cable.htm
-  tw.6134#e4:
-    locator: 車用動力線組產品介紹
+    title: 萬旭電業2025永續報告書
+    url: https://www.wanshih.com.tw/pdf/739000/wanshih_2025esg.pdf#page=49
+  tw.6134#e35:
+    locator: 印刷頁52，關係人交易，股權交易
+    published_date: '2026-11-11'
+    publisher: 萬旭電業股份有限公司
+    quote_check: found
+    title: 萬旭電業2026年第三季合併財務報告
+    url: https://www.wanshih.com.tw/pdf/830729/2026-q3-financial-report.pdf#page=52
+  tw.6134#e36:
+    locator: 印刷頁54，關係人財產交易，股權交易
+    published_date: '2026-11-16'
+    publisher: 萬泰科技股份有限公司
+    quote_check: found
+    title: 萬泰科技2026年第三季合併財務報告
+    url: https://www.wontex.com/pdfdownload/%28%E5%A5%97%E7%AB%A0%29%E8%90%AC%E6%B3%B0%E7%A7%91%E6%8A%80115%E5%B9%B4%E5%BA%A6.2026%E5%90%88%E4%BD%B5%E7%AC%AC%E4%B8%89%E5%AD%A3.20260930.FS.AllReport.CHT.pdf#page=54
+  tw.6134#e37:
+    locator: 印刷頁26，關聯企業基本資訊，越南萬旭列及註四
+    published_date: '2026-11-11'
+    publisher: 萬旭電業股份有限公司
+    quote_check: found
+    title: 萬旭電業2026年第三季合併財務報告
+    url: https://www.wanshih.com.tw/pdf/830729/2026-q3-financial-report.pdf#page=26
+  tw.6134#e38:
+    locator: 第42頁，與非控制權益之交易
+    published_date: '2025-08-12'
+    publisher: 萬旭電業股份有限公司
+    quote_check: unreachable
+    title: 萬旭電業2025年第二季合併財務報告
+    url: https://www.wanshih.com.tw/uploadfiles/973/investors/Financial/2025-q2-financial-report.pdf#page=42
+  tw.6134#e39:
+    locator: 印刷頁54，關係人財產交易，114年前三季股權處分
+    published_date: '2026-11-16'
+    publisher: 萬泰科技股份有限公司
+    quote_check: found
+    title: 萬泰科技2026年第三季合併財務報告
+    url: https://www.wontex.com/pdfdownload/%28%E5%A5%97%E7%AB%A0%29%E8%90%AC%E6%B3%B0%E7%A7%91%E6%8A%80115%E5%B9%B4%E5%BA%A6.2026%E5%90%88%E4%BD%B5%E7%AC%AC%E4%B8%89%E5%AD%A3.20260930.FS.AllReport.CHT.pdf#page=54
+  tw.6134#e40:
+    locator: 印刷頁33，待出售非流動資產
+    published_date: '2026-11-11'
+    publisher: 萬旭電業股份有限公司
+    quote_check: found
+    title: 萬旭電業2026年第三季合併財務報告
+    url: https://www.wanshih.com.tw/pdf/830729/2026-q3-financial-report.pdf#page=33
+  tw.6134#e41:
+    locator: 大陸投資資訊，附表註6
+    published_date: '2026-08-11'
+    publisher: 萬旭電業股份有限公司
+    quote_check: found
+    title: 萬旭電業2026年第二季合併財務報告
+    url: https://cdn.financialreports.eu/financialreports/media/filings/73484/2026/RNS/73484_rns_2026-08-14_0b10501b-2fa8-416e-ac45-2a474817b48c.html
+  tw.6134#e42:
+    locator: 印刷頁54，關係人財產交易，115年前三季固定資產處分
+    published_date: '2026-11-16'
+    publisher: 萬泰科技股份有限公司
+    quote_check: found
+    title: 萬泰科技2026年第三季合併財務報告
+    url: https://www.wontex.com/pdfdownload/%28%E5%A5%97%E7%AB%A0%29%E8%90%AC%E6%B3%B0%E7%A7%91%E6%8A%80115%E5%B9%B4%E5%BA%A6.2026%E5%90%88%E4%BD%B5%E7%AC%AC%E4%B8%89%E5%AD%A3.20260930.FS.AllReport.CHT.pdf#page=54
+  tw.6134#e43:
+    locator: 印刷頁9，2025年發展沿革
     published_date: null
     publisher: 萬旭電業股份有限公司
     quote_check: found
-    title: 車用動力線組
-    url: https://www.wanshih.com.tw/vehicle-high-voltage-power-cable.html
-  tw.6134#e5:
-    locator: 伺服器線材加工服務介紹
-    published_date: null
+    title: 萬旭電業2025永續報告書
+    url: https://www.wanshih.com.tw/pdf/739000/wanshih_2025esg.pdf#page=10
+  tw.6134#e44:
+    locator: 印刷頁52，關係人財產交易，取得金融資產
+    published_date: '2026-11-11'
     publisher: 萬旭電業股份有限公司
     quote_check: found
-    title: 伺服器線材加工
-    url: https://www.wanshih.com.tw/server-cables.htm
-  tw.6134#e6:
-    locator: SMT製程能力介紹
-    published_date: null
+    title: 萬旭電業2026年第三季合併財務報告
+    url: https://www.wanshih.com.tw/pdf/830729/2026-q3-financial-report.pdf#page=52
+  tw.6134#e45:
+    locator: 印刷頁26，關聯企業基本資訊，數據科技列
+    published_date: '2026-11-11'
     publisher: 萬旭電業股份有限公司
     quote_check: found
-    title: SMT 製程能力
-    url: https://www.wanshih.com.tw/list/smt-process-capability-1.htm
-  tw.6134#e7:
-    locator: 發展里程／2023年
-    published_date: null
+    title: 萬旭電業2026年第三季合併財務報告
+    url: https://www.wanshih.com.tw/pdf/830729/2026-q3-financial-report.pdf#page=26
+  tw.6134#e46:
+    locator: 第16頁，合併子公司表註四
+    published_date: '2025-08-12'
+    publisher: 萬旭電業股份有限公司
+    quote_check: unreachable
+    title: 萬旭電業2025年第二季合併財務報告
+    url: https://www.wanshih.com.tw/uploadfiles/973/investors/Financial/2025-q2-financial-report.pdf#page=16
+  tw.6134#e47:
+    locator: 第31頁，採用權益法之投資
+    published_date: '2025-03-12'
+    publisher: 萬旭電業股份有限公司
+    quote_check: unreachable
+    title: 萬旭電業2024年度個體財務報告
+    url: https://www.wanshih.com/uploadfiles/973/investors/Financial/2024-q4-financial-report-_unconsolidated_.pdf#page=31
+  tw.6134#e48:
+    locator: 第67頁，附表六，TOP BEN LLC列
+    published_date: '2025-03-12'
+    publisher: 萬旭電業股份有限公司
+    quote_check: unreachable
+    title: 萬旭電業2024年度個體財務報告
+    url: https://www.wanshih.com.tw/uploadfiles/973/investors/Financial/2024-q4-financial-report-_unconsolidated_.pdf#page=67
+  tw.6134#e49:
+    locator: 第16頁，合併子公司表註五
+    published_date: '2025-08-12'
+    publisher: 萬旭電業股份有限公司
+    quote_check: unreachable
+    title: 萬旭電業2025年第二季合併財務報告
+    url: https://www.wanshih.com/uploadfiles/973/investors/Financial/2025-q2-financial-report.pdf#page=16
+  tw.6134#e50:
+    locator: 第31頁，採用權益法之投資
+    published_date: '2025-03-12'
+    publisher: 萬旭電業股份有限公司
+    quote_check: unreachable
+    title: 萬旭電業2024年度個體財務報告
+    url: https://zh-cn.wanshih.com.tw/uploadfiles/973/investors/Financial/2024-q4-financial-report-_unconsolidated_.pdf#page=31
+  tw.6134#e51:
+    locator: 印刷頁16，合併子公司表註五
+    published_date: '2026-11-11'
     publisher: 萬旭電業股份有限公司
     quote_check: found
-    title: 公司簡介
-    url: https://www.wanshih.com.tw/list/company-profile.htm
-  tw.6134#e8:
-    locator: 產品敘述／高階影像傳輸應用
-    published_date: null
-    publisher: 萬旭電業股份有限公司
-    quote_check: found
-    title: 極細同軸線組
-    url: https://www.wanshih.com.tw/micro-coaxial-cable.html
-  tw.6134#e9:
-    locator: 機器人線材產品列表
-    published_date: null
-    publisher: 萬旭電業股份有限公司
-    quote_check: found
-    title: 機器人線材
-    url: https://www.wanshih.com.tw/list/robot-cable.htm
+    title: 萬旭電業2026年第三季合併財務報告
+    url: https://www.wanshih.com.tw/pdf/830729/2026-q3-financial-report.pdf#page=16

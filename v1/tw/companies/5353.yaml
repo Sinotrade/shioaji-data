@@ -25,31 +25,31 @@ chain_stage:
   stage: equipment
   stage_name: 網通設備與系統
   tier: downstream
-primary_chain_position: downstream
-summary_short: 提供工業網通設備，以及工業電腦、車用與半導體設備電子製造服務。
-summary_long: 台林提供工業網通設備與電子製造服務，主要產品及服務包括TSN乙太網路交換器、5G工業路由器、工業電腦、電動車電子產品及半導體設備電路板設計製造。2025年通信網路產品占營收39.75%，為最大產品類別，電腦及週邊設備占26.54%，其他電子產品占30.91%，其他占2.80%。工業電腦業務提供客製化少量多樣生產，車用業務涵蓋二輪與四輪電動車電子產品；5G路由器提供行動與有線網路切換功能。
+primary_chain_position: midstream
+summary_short: 以工業網通設備設計製造為主，並提供工業電腦、車用電子與半導體設備代工。
+summary_long: 台林以委託設計製造（ODM）與電子製造服務（EMS）為主。2025 年通信網路產品占營收 39.75%，為最大產品類別，電腦及週邊設備產品占 26.54%。網通產品包括工業乙太網路交換器、時間敏感網路交換器與工業級 5G 路由器。公司另提供客製化工業電腦製造、電動車馬達控制器與電池管理系統代工，以及半導體設備電路板、模組與機架的設計製造。2026 年董事會通過對越南子公司增資 450 萬美元，用於廠房興建與設備購置。
 segments:
 - evidence_ids:
-  - e1
-  id: seg_network
+  - e01
+  id: network
   name: 通信網路產品
   period: '2025'
   revenue_share_pct: 39.75
 - evidence_ids:
-  - e1
-  id: seg_computer
+  - e02
+  id: computing
   name: 電腦及週邊設備產品
   period: '2025'
   revenue_share_pct: 26.54
 - evidence_ids:
-  - e1
-  id: seg_electronics
+  - e03
+  id: other_electronics
   name: 其他電子產品
   period: '2025'
   revenue_share_pct: 30.91
 - evidence_ids:
-  - e1
-  id: seg_other
+  - e04
+  id: other
   name: 其他
   period: '2025'
   revenue_share_pct: 2.8
@@ -64,27 +64,43 @@ themes:
   theme: theme.5g
   tier: midstream
 relations:
-  subsidiaries:
-  - as_of: '2025-06-30'
+  customers:
+  - as_of: '2023-01-16'
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 直接持股100%的子公司
+    detail: 電動機車馬達控制器代工
     details:
-    - 直接持股100%的子公司
-    edge: e53b689eb7e3c
-    evidence_level: primary
-    id: org.bamboo-forest-investment
-    name: 竹林投資股份有限公司
+    - 電動機車馬達控制器代工
+    edge: e8c87fb8c709c
+    evidence_level: media
+    id: org.gogoro
+    name: Gogoro
     ranking_basis: unranked
     share_basis: null
     share_pct: null
     weight: 1
-  - as_of: '2025-06-30'
+  partners:
+  - as_of: '2024-06-24'
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 直接持股100%的子公司
+    detail: 5G 專網生態圈與 TIP 標章
     details:
-    - 直接持股100%的子公司
+    - 5G 專網生態圈與 TIP 標章
+    edge: ec32467ca760e
+    evidence_level: primary
+    id: tw.3045
+    name: 台灣大
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  subsidiaries:
+  - as_of: '2026-11-10'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 英屬維京群島子公司註銷決議
+    details:
+    - 英屬維京群島子公司註銷決議
     edge: eaaec5346f0a3
     evidence_level: primary
     id: org.chulin-international-holdings
@@ -93,60 +109,427 @@ relations:
     share_basis: null
     share_pct: null
     weight: 1
+  - as_of: '2026-09-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 一般投資子公司
+    details:
+    - 一般投資子公司
+    edge: e78e8b92b6ead
+    evidence_level: primary
+    id: org.chulin-investment
+    name: 竹林投資股份有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-09-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 通信工業應用子公司
+    details:
+    - 通信工業應用子公司
+    edge: e2bd0857b51aa
+    evidence_level: primary
+    id: org.olanix
+    name: 奧力騰科技股份有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-09-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 越南通信及工業產品製造子公司
+    details:
+    - 越南通信及工業產品製造子公司
+    edge: e4fd7ff88c1e6
+    evidence_level: primary
+    id: org.tailyn-technologies-vietnam
+    name: 台林電通越南有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  suppliers:
+  - as_of: '2025-12-31'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 進貨供應
+    details:
+    - 進貨供應
+    edge: e4a411688a51e
+    evidence_level: primary
+    id: org.wpi
+    name: 世平
+    ranking_basis: disclosed
+    share_basis: purchases
+    share_pct: 15.58
+    weight: 1
+  - as_of: '2026-09-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 關係人銷貨
+    details:
+    - 關係人銷貨
+    - 關係人進貨
+    edge: ed622ace8a5a6
+    evidence_level: primary
+    id: tw.3114
+    name: 好德
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 2
+  - as_of: 2026-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 變電站交換器用 FRS
+    details:
+    - 變電站交換器用 FRS
+    edge: e2c97add1ada4
+    evidence_level: primary
+    id: org.tttech-industrial
+    name: TTTech Industrial Automation AG
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  transactions:
+  - amount: 新臺幣30,000千元
+    as_of: '2026-03-25'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 投資設立奧力騰科技
+    details:
+    - 投資設立奧力騰科技
+    edge: e01e22cce1178
+    event_date: '2026-03-25'
+    events:
+    - amount: 新臺幣30,000千元
+      detail: 投資設立奧力騰科技
+      event_date: '2026-03-25'
+    evidence_level: primary
+    id: org.olanix
+    name: 奧力騰科技股份有限公司
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: 新台幣458,222元及新台幣2,979,200元
+    as_of: '2026-11-25'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 向子公司出租桃園及台北辦公空間
+    details:
+    - 向子公司出租桃園及台北辦公空間
+    edge: eb213dd23a3e4
+    event_date: '2026-07-31'
+    events:
+    - amount: 新台幣458,222元及新台幣2,979,200元
+      detail: 向子公司出租桃園及台北辦公空間
+      event_date: '2026-07-31'
+    evidence_level: primary
+    id: org.olanix
+    name: 奧力騰科技股份有限公司
+    ranking_basis: unranked
+    role: seller
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: 美金750萬
+    as_of: '2026-11-10'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 決議投資設立越南子公司
+    details:
+    - 決議投資設立越南子公司
+    - 越南子公司增資
+    edge: ea8937b9c64dd
+    event_date: '2025-11-11'
+    events:
+    - amount: 美金450萬元
+      detail: 越南子公司增資
+      event_date: '2026-11-10'
+    - amount: 美金750萬
+      detail: 決議投資設立越南子公司
+      event_date: '2025-11-11'
+    evidence_level: primary
+    id: org.tailyn-technologies-vietnam
+    name: 台林電通越南有限公司
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: 新台幣711,485元
+    as_of: '2026-11-11'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 2024年辦公室使用權資產取得
+    details:
+    - 2024年辦公室使用權資產取得
+    - 2026年辦公室使用權資產取得
+    edge: e35fbb499e39c
+    event_date: '2024-11-13'
+    events:
+    - amount: 新台幣710,443元
+      detail: 2026年辦公室使用權資產取得
+      event_date: '2026-11-11'
+    - amount: 新台幣711,485元
+      detail: 2024年辦公室使用權資產取得
+      event_date: '2024-11-13'
+    evidence_level: primary
+    id: tw.3114
+    name: 好德
+    ranking_basis: unranked
+    role: seller
+    share_basis: null
+    share_pct: null
+    weight: 1
+unresolved_mentions:
+- 114 年度年報以代號揭露的 O 客戶與 L 客戶
+- 113 年度年報比較欄以代號揭露的 G 客戶
+- 官網案例及產品頁未具名的世界級半導體設備廠
+- 官網案例未具名的工業網通客戶
+- 2026 年第三季合併財報未具名的土地使用權出租方與設備採購對象
 website: www.tailyn.com.tw
 tax_id: '12278439'
 incorporated: '1980-04-10'
 listed: '1998-05-18'
-as_of: '2026-10-23'
+as_of: '2026-12-27'
 confidence: ai_cross_checked
 has_research: true
 evidence:
-  tw.5353#e1:
-    locator: 印刷頁125，Business Activities／Proportion of operation
+  tw.5353#e01:
+    locator: 第 93 頁，114 年度營業比重，通信網路產品列
+    published_date: '2026-04-30'
+    publisher: 台林電通股份有限公司
+    quote_check: unreachable
+    title: 台林電通 114 年度年報
+    url: https://financialfilings.com/filings/tailyn-technologies-inc/annual-report/2026/47981461/
+  tw.5353#e02:
+    locator: 第 93 頁，114 年度營業比重，電腦及週邊設備產品列
+    published_date: '2026-04-30'
+    publisher: 台林電通股份有限公司
+    quote_check: unreachable
+    title: 台林電通 114 年度年報
+    url: https://financialfilings.com/filings/tailyn-technologies-inc/annual-report/2026/47981461/
+  tw.5353#e03:
+    locator: 第 93 頁，114 年度營業比重，其他電子產品列
+    published_date: '2026-04-30'
+    publisher: 台林電通股份有限公司
+    quote_check: unreachable
+    title: 台林電通 114 年度年報
+    url: https://financialfilings.com/filings/tailyn-technologies-inc/annual-report/2026/47981461/
+  tw.5353#e04:
+    locator: 第 93 頁，114 年度營業比重，其他列
+    published_date: '2026-04-30'
+    publisher: 台林電通股份有限公司
+    quote_check: unreachable
+    title: 台林電通 114 年度年報
+    url: https://financialfilings.com/filings/tailyn-technologies-inc/annual-report/2026/47981461/
+  tw.5353#e05:
+    locator: 第 93 頁，主要產品類別
+    published_date: '2026-04-30'
+    publisher: 台林電通股份有限公司
+    quote_check: unreachable
+    title: 台林電通 114 年度年報
+    url: https://financialfilings.com/filings/tailyn-technologies-inc/annual-report/2026/47981461/
+  tw.5353#e06:
+    locator: 5G 蜂巢式網路，產品連線介面
     published_date: null
     publisher: 台林電通股份有限公司
-    quote_check: found
-    title: 台林電通2025年年報英文版
-    url: https://cdn.financialreports.eu/financialreports/media/filings/72849/2026/RNS/72849_rns_2026-06-05_7492418c-10eb-471f-a09c-2daf632abbf0.pdf
-  tw.5353#e2:
-    locator: 產品頁標題
+    quote_check: not_found
+    title: 工業級5G行動通訊路由器
+    url: https://www.tailyn.com.tw/tw/solutiona/14/
+  tw.5353#e07:
+    locator: 25G 產品小節
     published_date: null
     publisher: 台林電通股份有限公司
     quote_check: found
     title: TSN 時效性乙太網路交換機
     url: https://www.tailyn.com.tw/tw/product/79/
-  tw.5353#e3:
-    locator: 5G Cellular Networks產品說明
-    published_date: null
-    publisher: Tailyn Technologies, Inc.
-    quote_check: found
-    title: Industrial 5G mobile communication router offering a very complete Gateway communication interface
-    url: https://www.tailyn.com.tw/en/solutiona/14/
-  tw.5353#e4:
-    locator: 工業電腦業務說明
+  tw.5353#e08:
+    locator: 工業電腦製造服務介紹
     published_date: null
     publisher: 台林電通股份有限公司
     quote_check: found
-    title: 工業電腦專業生產製造
+    title: 工業電腦全方位專業生產製造
     url: https://www.tailyn.com.tw/tw/solutions/Industrial%20PC/
-  tw.5353#e5:
-    locator: 電動車業務標題
+  tw.5353#e09:
+    locator: 2.1 公司簡介，本公司所處產業鏈圖，中游 ODM
+    published_date: '2026-08-24'
+    publisher: 台林電通股份有限公司
+    quote_check: unreachable
+    title: 台林電通 2025 年永續報告書
+    url: https://financialfilings.com/filings/tailyn-technologies-inc/environmental-social-information/2026/73477599/
+  tw.5353#e10:
+    locator: 第 93 頁，主要營業項目
+    published_date: '2026-04-30'
+    publisher: 台林電通股份有限公司
+    quote_check: unreachable
+    title: 台林電通 114 年度年報
+    url: https://financialfilings.com/filings/tailyn-technologies-inc/annual-report/2026/47981461/
+  tw.5353#e11:
+    locator: 專業生產，第 1 項
     published_date: null
     publisher: 台林電通股份有限公司
     quote_check: found
     title: 電動車用電子
     url: https://www.tailyn.com.tw/tw/solutions/Automotive%20Electronics/
-  tw.5353#e6:
-    locator: 半導體設備業務標題
-    published_date: null
-    publisher: Tailyn Technologies, Inc.
-    quote_check: found
-    title: Semiconductor Equipment
-    url: https://www.tailyn.com.tw/en/solutions/Semiconductor%20Equipment/
-  tw.5353#e7:
-    locator: 第15頁，合併財務報表編製主體
+  tw.5353#e12:
+    locator: 專業生產，第 2 項
     published_date: null
     publisher: 台林電通股份有限公司
     quote_check: found
-    title: 台林電通股份有限公司及子公司114年上半年合併財務報告
-    url: https://www.tailyn.com.tw/media/f/d8df78203a343c59f134e3996f805647.pdf
+    title: 電動車用電子
+    url: https://www.tailyn.com.tw/tw/solutions/Automotive%20Electronics/
+  tw.5353#e13:
+    locator: 零組件設計研發，第 1 項
+    published_date: null
+    publisher: 台林電通股份有限公司
+    quote_check: not_found
+    title: 半導體設備零組件(PCBA)的設計研發與製造生產
+    url: https://www.tailyn.com.tw/tw/solutions/Semiconductor%20Equipment/
+  tw.5353#e14:
+    locator: 網頁標題
+    published_date: null
+    publisher: 台林電通股份有限公司
+    quote_check: not_found
+    title: 半導體設備零組件(PCBA)的設計研發與製造生產
+    url: https://www.tailyn.com.tw/tw/solutions/Semiconductor%20Equipment/
+  tw.5353#e15:
+    locator: 2.4 台林電通赴巴塞隆納 MWC 2025 參展
+    published_date: '2026-08-24'
+    publisher: 台林電通股份有限公司
+    quote_check: unreachable
+    title: 台林電通 2025 年永續報告書
+    url: https://financialfilings.com/filings/tailyn-technologies-inc/environmental-social-information/2026/73477599/
+  tw.5353#e16:
+    locator: 鄭淑芳報導，首段，工研院產科國際所轉載
+    published_date: '2023-01-16'
+    publisher: 工商時報
+    quote_check: found
+    title: 台林電通董事 陳俊廷十年磨一劍 為台林電通成功轉型
+    url: https://ieknet.iek.org.tw/ieknews/news_open.aspx?actiontype=ieknews&indu_idno=2&nsl_id=0b3ea1fcc2134689a2af997ce3a501ef
+  tw.5353#e17:
+    locator: 新聞稿首段，取得標章的生態系夥伴
+    published_date: '2023-11-22'
+    publisher: 台灣大哥大股份有限公司
+    quote_check: found
+    title: 台灣大瞄準5G專網商機 助5家生態系夥伴獲TIP認證
+    url: https://corp.taiwanmobile.com/press-release/news/press_20231122_645457.html
+  tw.5353#e18:
+    locator: 新聞稿首段
+    published_date: '2024-06-24'
+    publisher: 台灣大哥大股份有限公司
+    quote_check: found
+    title: 台灣大哥大賦能5G專網夥伴 認證TIP標章 接軌國際 實踐數位轉型
+    url: https://corp.taiwanmobile.com/press-release/news/press_20240701_824997.html
+  tw.5353#e19:
+    locator: 第 103 頁，占進貨總額百分之十以上廠商，114 年度
+    published_date: '2026-04-30'
+    publisher: 台林電通股份有限公司
+    quote_check: unreachable
+    title: 台林電通 114 年度年報
+    url: https://financialfilings.com/filings/tailyn-technologies-inc/annual-report/2026/47981461/
+  tw.5353#e20:
+    locator: 商標資料
+    published_date: null
+    publisher: 經濟部商業發展署
+    quote_check: unreachable
+    title: 世平興業股份有限公司商工登記公示資料
+    url: https://findbiz.nat.gov.tw/fts/company/05091774?fhl=en
+  tw.5353#e21:
+    locator: 第 56 頁，附註七，關係人進貨表
+    published_date: '2026-11-13'
+    publisher: 台林電通股份有限公司
+    quote_check: unreachable
+    title: 台林電通及子公司 115 年第三季合併財務報告
+    url: https://financialfilings.com/filings/tailyn-technologies-inc/interim-quarterly-report/2026/76227352/
+  tw.5353#e22:
+    locator: 第 2 頁，Solution
+    published_date: null
+    publisher: TTTech Industrial Automation AG
+    quote_check: found
+    title: 'Case Study: Tailyn'
+    url: https://nerve.cloud/sites/default/files/documents/TTTech-Industrial-case-study-Tailyn.pdf#page=2
+  tw.5353#e23:
+    locator: 第 15 頁，合併財務報表編製主體，註 3
+    published_date: '2026-11-13'
+    publisher: 台林電通股份有限公司
+    quote_check: unreachable
+    title: 台林電通及子公司 115 年第三季合併財務報告
+    url: https://financialfilings.com/filings/tailyn-technologies-inc/interim-quarterly-report/2026/76227352/
+  tw.5353#e24:
+    locator: 第 69 頁，附註十四，部門資訊
+    published_date: '2026-11-13'
+    publisher: 台林電通股份有限公司
+    quote_check: unreachable
+    title: 台林電通及子公司 115 年第三季合併財務報告
+    url: https://financialfilings.com/filings/tailyn-technologies-inc/interim-quarterly-report/2026/76227352/
+  tw.5353#e25:
+    locator: 附註四，合併財務報表編製主體
+    published_date: '2026-07-13'
+    publisher: 台林電通股份有限公司
+    quote_check: unreachable
+    title: 台林電通及子公司 115 年第一季合併財務報告
+    url: https://financialfilings.com/filings/tailyn-technologies-inc/interim-quarterly-report/2026/49301114/
+  tw.5353#e26:
+    locator: 第 14 頁，合併財務報表編製主體，竹林投資列
+    published_date: '2026-11-13'
+    publisher: 台林電通股份有限公司
+    quote_check: unreachable
+    title: 台林電通及子公司 115 年第三季合併財務報告
+    url: https://financialfilings.com/filings/tailyn-technologies-inc/interim-quarterly-report/2026/76227352/
+  tw.5353#e27:
+    locator: 第 14 至 15 頁，合併財務報表編製主體，註 1
+    published_date: '2026-11-13'
+    publisher: 台林電通股份有限公司
+    quote_check: unreachable
+    title: 台林電通及子公司 115 年第三季合併財務報告
+    url: https://financialfilings.com/filings/tailyn-technologies-inc/interim-quarterly-report/2026/76227352/
+  tw.5353#e28:
+    locator: 公開資訊觀測站重大訊息，MoneyDJ 刊載，第 6 點
+    published_date: '2025-11-11'
+    publisher: 台林電通股份有限公司
+    quote_check: found
+    title: 台林董事會通過設立越南子公司
+    url: https://www.moneydj.com/KMDJ/News/NewsViewer.aspx?a=1f71d896-419c-4429-b062-531e5f4059b7
+  tw.5353#e29:
+    locator: 公開資訊觀測站重大訊息第 15 款，鉅亨網刊載，第 2 至 3 點
+    published_date: '2026-11-10'
+    publisher: 台林電通股份有限公司
+    quote_check: found
+    title: 台林：公告本公司董事會決議通過增資越南子公司
+    url: https://news.cnyes.com/news/id/6656542
+  tw.5353#e30:
+    locator: 第 25 頁，序號 587
+    published_date: null
+    publisher: 經濟部商業發展署
+    quote_check: not_found
+    title: 115 年 03 月公司設立登記清冊
+    url: https://serv.gcis.nat.gov.tw/pub/cmpy/reportAction.do?fileName=11503DOS.pdf&method=report&reportClass=cmpy&subPath=11503#page=25
+  tw.5353#e31:
+    locator: 公開資訊觀測站重大訊息第 20 款，鉅亨網刊載，第 5 點，台北辦公室
+    published_date: '2026-07-31'
+    publisher: 台林電通股份有限公司
+    quote_check: found
+    title: 台林：代子公司奧力騰科技股份有限公司公告向關係人取得使用權資產
+    url: https://news.cnyes.com/news/id/6555218
+  tw.5353#e32:
+    locator: 公開資訊觀測站重大訊息第 20 款，鉅亨網刊載，第 6 點
+    published_date: '2026-07-31'
+    publisher: 台林電通股份有限公司
+    quote_check: found
+    title: 台林：代子公司奧力騰科技股份有限公司公告向關係人取得使用權資產
+    url: https://news.cnyes.com/news/id/6555218
+  tw.5353#e33:
+    locator: 公開資訊觀測站重大訊息，MoneyDJ 刊載，第 2 至 3 點，桃園租約
+    published_date: '2026-11-25'
+    publisher: 台林電通股份有限公司
+    quote_check: found
+    title: 台林代子公司奧力騰科技公告董事會通過向關係人提前終止使用權資產契約
+    url: https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=3a60b564-52a4-40ac-8b34-996074f97427

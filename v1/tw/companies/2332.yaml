@@ -88,6 +88,20 @@ relations:
     share_pct: null
     weight: 1
   customers:
+  - as_of: '2026-09-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 關係人進貨
+    details:
+    - 關係人進貨
+    edge: e681899bea62b
+    evidence_level: primary
+    id: tw.6142
+    name: 友勁
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
   - as_of: '2026-07-23'
     confidence: ai_cross_checked
     counterparty_shares: []
@@ -103,6 +117,21 @@ relations:
     share_pct: null
     weight: 1
   partners:
+  - as_of: '2026-07-22'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: AI資安治理及機器人管理防護
+    details:
+    - AI資安治理及機器人管理防護
+    - 網通設備與 AI 安全治理
+    edge: e8285add4ef38
+    evidence_level: primary
+    id: tw.7823
+    name: 奧義賽博-KY創
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 2
   - as_of: '2020-12-23'
     confidence: ai_cross_checked
     counterparty_shares: []
@@ -201,20 +230,6 @@ relations:
     share_basis: null
     share_pct: null
     weight: 1
-  - as_of: '2026-07-22'
-    confidence: ai_cross_checked
-    counterparty_shares: []
-    detail: AI資安治理及機器人管理防護
-    details:
-    - AI資安治理及機器人管理防護
-    edge: e8285add4ef38
-    evidence_level: primary
-    id: tw.7823
-    name: 奧義賽博-KY創
-    ranking_basis: unranked
-    share_basis: null
-    share_pct: null
-    weight: 1
   - as_of: '2017-09-01'
     confidence: ai_cross_checked
     counterparty_shares: []
@@ -264,7 +279,7 @@ relations:
     detail: 網通設備製造子公司
     details:
     - 網通設備製造子公司
-    - 母公司
+    - 母公司與最終控制者
     edge: ee022685b5727
     evidence_level: primary
     id: tw.6142
@@ -372,12 +387,17 @@ relations:
     share_pct: null
     weight: 1
   suppliers:
-  - as_of: 2026-09
+  - as_of: '2026-09-30'
     confidence: ai_cross_checked
-    counterparty_shares: []
+    counterparty_shares:
+    - as_of: '2026-09-30'
+      basis: revenue
+      of: tw.6142
+      pct: 62
     detail: 網通設備供應與製造
     details:
     - 網通設備供應與製造
+    - 關係人銷貨
     edge: eadb54d89481a
     evidence_level: primary
     id: tw.6142
@@ -385,7 +405,7 @@ relations:
     ranking_basis: disclosed
     share_basis: purchases
     share_pct: 32
-    weight: 1
+    weight: 2
   - as_of: 2026-09
     confidence: ai_cross_checked
     counterparty_shares: []
@@ -456,7 +476,72 @@ relations:
     share_basis: null
     share_pct: null
     weight: 1
+  - as_of: '2025-07-07'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 通訊應用複合材料
+    details:
+    - 通訊應用複合材料
+    edge: eb8e5f30352b3
+    evidence_level: media
+    id: tw.8058
+    name: 耐特
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
   transactions:
+  - amount: 新台幣49,700千元
+    as_of: '2026-09-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 認購鴻翊國際私募普通股
+    details:
+    - 認購鴻翊國際私募普通股
+    - 認購2024年私募普通股
+    - 台北內湖辦公區域租賃
+    edge: e8cf4ce31033f
+    event_date: '2024-12-10'
+    events:
+    - amount: 新台幣49,700千元
+      detail: 認購鴻翊國際私募普通股
+      event_date: '2024-12-10'
+    - amount: null
+      detail: 台北內湖辦公區域租賃
+      event_date: null
+    evidence_level: primary
+    id: tw.3521
+    name: 台鋼建設
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 2
+  - amount: 新台幣24,800千元（承租方使用權資產）
+    as_of: '2025-02-25'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 出租台北內湖辦公室
+    details:
+    - 出租台北內湖辦公室
+    - 取得內湖辦公室使用權資產
+    edge: eb14e22e2b9d5
+    event_date: '2024-12-18'
+    events:
+    - amount: 新台幣24,800千元（承租方使用權資產）
+      detail: 出租台北內湖辦公室
+      event_date: '2024-12-18'
+    - amount: 約新台幣24,799,744元
+      detail: 取得內湖辦公室使用權資產
+      event_date: '2024-12-18'
+    evidence_level: primary
+    id: tw.6142
+    name: 友勁
+    ranking_basis: unranked
+    role: seller
+    share_basis: null
+    share_pct: null
+    weight: 2
   - amount: null
     as_of: 2026-07
     confidence: ai_cross_checked
@@ -564,27 +649,6 @@ relations:
     share_basis: null
     share_pct: null
     weight: 1
-  - amount: 新台幣49,700千元
-    as_of: '2025-02-10'
-    confidence: ai_cross_checked
-    counterparty_shares: []
-    detail: 認購鴻翊國際私募普通股
-    details:
-    - 認購鴻翊國際私募普通股
-    edge: e8cf4ce31033f
-    event_date: '2024-12-10'
-    events:
-    - amount: 新台幣49,700千元
-      detail: 認購鴻翊國際私募普通股
-      event_date: '2024-12-10'
-    evidence_level: primary
-    id: tw.3521
-    name: 台鋼建設
-    ranking_basis: unranked
-    role: buyer
-    share_basis: null
-    share_pct: null
-    weight: 1
   - amount: 新台幣11,585,570元（調整案承租方未稅使用權資產）
     as_of: 2024-06
     confidence: ai_cross_checked
@@ -624,27 +688,6 @@ relations:
     name: 榮剛
     ranking_basis: unranked
     role: buyer
-    share_basis: null
-    share_pct: null
-    weight: 1
-  - amount: 新台幣24,800千元（承租方使用權資產）
-    as_of: '2025-02-25'
-    confidence: ai_cross_checked
-    counterparty_shares: []
-    detail: 出租台北內湖辦公室
-    details:
-    - 出租台北內湖辦公室
-    edge: eb14e22e2b9d5
-    event_date: '2024-12-18'
-    events:
-    - amount: 新台幣24,800千元（承租方使用權資產）
-      detail: 出租台北內湖辦公室
-      event_date: '2024-12-18'
-    evidence_level: primary
-    id: tw.6142
-    name: 友勁
-    ranking_basis: unranked
-    role: seller
     share_basis: null
     share_pct: null
     weight: 1

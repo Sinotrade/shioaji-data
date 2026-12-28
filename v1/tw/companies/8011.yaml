@@ -11,12 +11,12 @@ industry:
   l1: tech
   l1_name: 科技
   l1_name_en: Technology
-  l2: tech.components
-  l2_name: 電子零組件
-  l2_name_en: Electronic Components
-  l3: comp.connector
-  l3_name: 連接器與線材
-  l3_name_en: Connectors & Cables
+  l2: tech.network
+  l2_name: 通信網路
+  l2_name_en: Communications & Networking
+  l3: net.optical
+  l3_name: 光通訊元件與模組
+  l3_name_en: Optical Communication Components & Modules
 chain: chain.networking
 chain_stage:
   agreement: both
@@ -26,40 +26,165 @@ chain_stage:
   stage_name: 模組與零組件
   tier: midstream
 primary_chain_position: midstream
-summary_short: 銷售光纜、通信線材與光纖配件，並提供工程及電信服務。
-summary_long: 台通光電以通信線纜與光纖配線產品銷售、工程及電信服務取得收入。2026年上半年合併營收中，銷貨占47%、電信服務占40%、工程占12%、其他占1%。產品包括光纜、機架配線箱、光纖連接器與插座，以及通信、高頻同軸及電力用銅纜。子公司台灣智慧光網經營電信事業，SING TUNG從事通信網路工程，瓊蓮銷售通訊設備與線材。公司並承作桃園A-Top新嶺雲端數據園區的專用電信基礎設施與管道規劃建設。
+summary_short: 製造光纜與光纖到家配件、承作網路工程，並由子公司提供固網電信服務。
+summary_long: 台通光電製造光纜、光纖到家配件及局內外傳輸線材，並承作光纖網路建置與佈纜工程。2025年光纜及光纖到家配件占合併營收22.56%，局內外傳輸線材占10.73%，工程占26.62%。通訊服務占34.93%，由子公司台灣智慧光網提供光纖寬頻及企業專線等服務。台灣電力電力通信處曾向台通採購耐燃單模光纜，台通也負責桃園A-Top新嶺雲端數據園區專用電信基礎設施及管道的規劃與建置。
 segments:
 - evidence_ids:
-  - e6
-  id: sales
-  name: 銷貨收入
-  period: 2026年上半年
-  revenue_share_pct: 47
+  - e03
+  id: optical
+  name: 光纜及光纖到家相關配件
+  period: '2025'
+  revenue_share_pct: 22.56
 - evidence_ids:
-  - e7
-  id: telecom
-  name: 電信服務收入
-  period: 2026年上半年
-  revenue_share_pct: 40
-- evidence_ids:
-  - e8
+  - e04
   id: engineering
-  name: 工程收入
-  period: 2026年上半年
-  revenue_share_pct: 12
+  name: 工程
+  period: '2025'
+  revenue_share_pct: 26.62
 - evidence_ids:
-  - e9
+  - e05
+  id: transmission
+  name: 局內外傳輸線材
+  period: '2025'
+  revenue_share_pct: 10.73
+- evidence_ids:
+  - e06
+  - e02
+  id: telecom
+  name: 通訊服務
+  period: '2025'
+  revenue_share_pct: 34.93
+- evidence_ids:
+  - e07
   id: other
-  name: 其他營業收入
-  period: 2026年上半年
-  revenue_share_pct: 1
-main_theme: theme.data_center
+  name: 其他
+  period: '2025'
+  revenue_share_pct: 5.16
+main_theme: theme.power_grid
 themes:
+- also: []
+  stage: materials
+  theme: theme.power_grid
+  tier: upstream
 - also: []
   stage: operation
   theme: theme.data_center
   tier: downstream
 relations:
+  competitors:
+  - as_of: '2026-03-04'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 充膠單模光纜標案
+    details:
+    - 充膠單模光纜標案
+    edge: e9a574705bbd4
+    evidence_level: other
+    id: org.yu-tung-optical
+    name: 宇通光電通信股份有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  customers:
+  - as_of: '2026-11-18'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 通訊產品
+    details:
+    - 通訊產品
+    edge: e293a8fbc431c
+    evidence_level: primary
+    id: org.singtel
+    name: Singtel
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-07-14'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 鎧裝耐燃單模光纜
+    details:
+    - 鎧裝耐燃單模光纜
+    edge: e6f4430ccb9dc
+    evidence_level: other
+    id: org.taipower
+    name: 台灣電力公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2026-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 通訊線材業務客戶
+    details:
+    - 通訊線材業務客戶
+    edge: ed7eb8fc429ef
+    evidence_level: primary
+    id: org.taiwan-fixed-network
+    name: 台灣固網股份有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-01-29'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 捷運汐止東湖線機廠維修設備
+    details:
+    - 捷運汐止東湖線機廠維修設備
+    edge: ed228a49b02f3
+    evidence_level: primary
+    id: org.馬來西亞商金務大工程股份有限公司
+    name: 馬來西亞商金務大工程股份有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-11-18'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 通訊產品
+    details:
+    - 通訊產品
+    edge: e96963e5f66bc
+    evidence_level: primary
+    id: tw.2412
+    name: 中華電
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-11-18'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 通訊產品
+    details:
+    - 通訊產品
+    edge: eca2ae44e3da4
+    evidence_level: primary
+    id: tw.3045
+    name: 台灣大
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-11-18'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 通訊產品
+    details:
+    - 通訊產品
+    edge: ed8f522642875
+    evidence_level: primary
+    id: tw.4904
+    name: 遠傳
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
   partners:
   - as_of: '2025-09-30'
     confidence: ai_cross_checked
@@ -67,6 +192,7 @@ relations:
     detail: 台通智慧科技園區合建分屋
     details:
     - 台通智慧科技園區合建分屋
+    - 新北產業園區廠辦合建分屋
     edge: e1d29663dc63b
     evidence_level: primary
     id: tw.5533
@@ -74,72 +200,147 @@ relations:
     ranking_basis: unranked
     share_basis: null
     share_pct: null
-    weight: 1
-  subsidiaries:
-  - as_of: '2026-06-30'
+    weight: 2
+  - as_of: 2024-07
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 新加坡通信網路工程子公司
+    detail: 新北產業園區廠辦合建分屋
     details:
-    - 新加坡通信網路工程子公司
-    edge: e54d752443477
+    - 新北產業園區廠辦合建分屋
+    edge: e92dcbe7efe1a
     evidence_level: primary
-    id: org.sing-tung-technologies-pte-ltd
+    id: org.qing-tong
+    name: 慶通股份有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2001-12-12'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 非零色散光纜代理
+    details:
+    - 非零色散光纜代理
+    edge: ec5d4e5547633
+    evidence_level: primary
+    id: org.德國-corning-公司
+    name: 德國(CORNING)公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  subsidiaries:
+  - as_of: '2025-12-31'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 新加坡通信網路工程
+    details:
+    - 新加坡通信網路工程
+    edge: e37e722592e06
+    evidence_level: primary
+    id: org.sing-tung-technologies
     name: SING TUNG TECHNOLOGIES PTE. LTD.
     ranking_basis: unranked
     share_basis: null
     share_pct: null
     weight: 1
-  - as_of: '2026-06-30'
+  - as_of: '2025-12-31'
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 經營電信事業之子公司
+    detail: 國際貿易
     details:
-    - 經營電信事業之子公司
-    edge: e8694d1115a99
+    - 國際貿易
+    edge: e4b9b691f1521
     evidence_level: primary
-    id: org.台灣智慧光網股份有限公司
+    id: org.xin-tong-resources
+    name: 鑫通資源股份有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-11-06'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 固定電信網路營運
+    details:
+    - 固定電信網路營運
+    edge: e911b4047a7e5
+    evidence_level: primary
+    id: tw.4539
     name: 台灣智慧光網股份有限公司
     ranking_basis: unranked
     share_basis: null
     share_pct: null
     weight: 1
-  - as_of: '2026-06-30'
+  suppliers:
+  - as_of: '2024-12-31'
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 通訊設備及線材銷售子公司
+    detail: 光纖絲
     details:
-    - 通訊設備及線材銷售子公司
-    edge: e24d08b953d61
+    - 光纖絲
+    edge: e7e9bde9dbc46
     evidence_level: primary
-    id: org.瓊蓮股份有限公司
-    name: 瓊蓮股份有限公司
+    id: jp.5802
+    name: 住友電気工業株式会社
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2024-12-31'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 裸銅線
+    details:
+    - 裸銅線
+    edge: ebdcc86a931f1
+    evidence_level: primary
+    id: tw.1602
+    name: 太平洋電線電纜股份有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2024-12-31'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 裸銅線
+    details:
+    - 裸銅線
+    edge: e8dad104b941b
+    evidence_level: primary
+    id: tw.1605
+    name: 華新
     ranking_basis: unranked
     share_basis: null
     share_pct: null
     weight: 1
   transactions:
   - amount: 新台幣4億4983萬7483元
-    as_of: '2024-11-14'
+    as_of: '2024-11-18'
     confidence: ai_cross_checked
     counterparty_shares: []
     detail: 向台通購買智通聯網股權
     details:
     - 向台通購買智通聯網股權
+    - 出售智通聯網科技全數持股
     edge: ef9c2edef6288
     event_date: '2024-11-14'
     events:
     - amount: 新台幣4億4983萬7483元
       detail: 向台通購買智通聯網股權
       event_date: '2024-11-14'
-    evidence_level: media
+    - amount: 新台幣449,837,483元
+      detail: 出售智通聯網科技全數持股
+      event_date: '2024-11-14'
+    evidence_level: primary
     id: tw.3380
     name: 明泰
     ranking_basis: unranked
     role: seller
     share_basis: null
     share_pct: null
-    weight: 1
+    weight: 2
   - amount: 新臺幣583,831,500元
     as_of: '2026-03-11'
     confidence: ai_cross_checked
@@ -147,12 +348,16 @@ relations:
     detail: 出售新北市新莊區新知段土地
     details:
     - 出售新北市新莊區新知段土地
+    - 取得新莊新知段不動產
     edge: e48238c289135
     event_date: '2026-03-11'
     events:
     - amount: 新臺幣583,831,500元
       detail: 出售新北市新莊區新知段土地
       event_date: '2026-03-11'
+    - amount: 新台幣583,832仟元
+      detail: 取得新莊新知段不動產
+      event_date: '2023-05-10'
     evidence_level: primary
     id: tw.5515
     name: 建國
@@ -160,96 +365,366 @@ relations:
     role: buyer
     share_basis: null
     share_pct: null
+    weight: 2
+  - amount: 新台幣371,296仟元
+    as_of: '2025-12-31'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 子公司預購電信機房不動產
+    details:
+    - 子公司預購電信機房不動產
+    edge: e943143b1f5a5
+    event_date: '2024-10-18'
+    events:
+    - amount: 新台幣371,296仟元
+      detail: 子公司預購電信機房不動產
+      event_date: '2024-10-18'
+    evidence_level: primary
+    id: org.qing-tong
+    name: 慶通股份有限公司
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
     weight: 1
+  - amount: 人民幣11,000仟元
+    as_of: 2024-09
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 間接子公司出售安徽廠房
+    details:
+    - 間接子公司出售安徽廠房
+    edge: e016ccb15ff0c
+    event_date: null
+    events:
+    - amount: 人民幣11,000仟元
+      detail: 間接子公司出售安徽廠房
+      event_date: null
+    evidence_level: primary
+    id: org.來安縣萬益機械有限公司
+    name: 來安縣萬益機械有限公司
+    ranking_basis: unranked
+    role: seller
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: 新台幣16,325,757元
+    as_of: '2026-11-06'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 出租新莊辦公空間及車位使用權
+    details:
+    - 出租新莊辦公空間及車位使用權
+    edge: e476ea955be1a
+    event_date: '2026-11-06'
+    events:
+    - amount: 新台幣16,325,757元
+      detail: 出租新莊辦公空間及車位使用權
+      event_date: '2026-11-06'
+    evidence_level: primary
+    id: tw.4539
+    name: 台灣智慧光網股份有限公司
+    ranking_basis: unranked
+    role: seller
+    share_basis: null
+    share_pct: null
+    weight: 1
+unresolved_mentions:
+- 年報以代號列示的主要銷貨客戶
+- 子公司台灣智慧光網出售東豐科技持股的受讓方
+- A-Top新嶺雲端數據園區電信工程的簽約法人
 website: www.ttcc.com.tw
 tax_id: '12362365'
 incorporated: '1981-12-21'
 listed: '2011-09-19'
-as_of: '2026-10-23'
+as_of: '2026-12-27'
 confidence: ai_cross_checked
 has_research: true
 evidence:
-  tw.8011#e10:
-    locator: 第7頁，營運現況
-    published_date: '2025-05-19'
+  tw.8011#e01:
+    locator: 第8頁，個體綜合損益表，114年度銷貨收入淨額
+    published_date: '2026-03-09'
     publisher: 台通光電股份有限公司
     quote_check: found
-    title: 2025年第一次法人說明會
-    url: https://www.ttcc.com.tw/proimage/images/20250519-CHT-1.pdf
-  tw.8011#e11:
-    locator: 第18頁，附註十三，列入合併財務報表之子公司，台通光電投資台灣智慧光網股份有限公司列
-    published_date: null
+    title: 114年度個體財務報告暨會計師查核報告
+    url: https://www.ttcc.com.tw/proimage/images/114Q4-1.pdf#page=8
+  tw.8011#e02:
+    locator: 第9頁，合併綜合損益表，114年度營業收入
+    published_date: '2026-03-09'
     publisher: 台通光電股份有限公司
     quote_check: found
-    title: 民國115及114年第2季合併財務報告
-    url: https://www.ttcc.com.tw/proimage/images/115Q2.pdf
-  tw.8011#e12:
-    locator: 第18頁，附註十三，列入合併財務報表之子公司，台通光電投資SING TUNG TECHNOLOGIES PTE. LTD.列
-    published_date: null
-    publisher: 台通光電股份有限公司
-    quote_check: found
-    title: 民國115及114年第2季合併財務報告
-    url: https://www.ttcc.com.tw/proimage/images/115Q2.pdf
-  tw.8011#e13:
-    locator: 第18頁，附註十三，列入合併財務報表之子公司，台通光電投資瓊蓮股份有限公司列
-    published_date: null
-    publisher: 台通光電股份有限公司
-    quote_check: found
-    title: 民國115及114年第2季合併財務報告
-    url: https://www.ttcc.com.tw/proimage/images/115Q2.pdf
-  tw.8011#e2:
-    locator: 光纜產品列表
-    published_date: null
-    publisher: 台通光電股份有限公司
-    quote_check: found
-    title: 光纜
-    url: https://www.ttcc.com.tw/product/category1
-  tw.8011#e3:
-    locator: 機架配線箱產品列表
-    published_date: null
-    publisher: 台通光電股份有限公司
-    quote_check: found
-    title: 機架配線箱
-    url: https://www.ttcc.com.tw/product/category3
-  tw.8011#e4:
-    locator: 光纖產品配件列表
-    published_date: null
-    publisher: 台通光電股份有限公司
-    quote_check: found
-    title: 光纖產品配件
-    url: https://www.ttcc.com.tw/product/category4
-  tw.8011#e5:
-    locator: 銅纜產品列表
-    published_date: null
-    publisher: 台通光電股份有限公司
-    quote_check: found
-    title: 銅纜
-    url: https://www.ttcc.com.tw/product/category2
-  tw.8011#e6:
-    locator: 第5頁，合併綜合損益表，115年1月1日至6月30日，銷貨收入列；金額單位為新台幣仟元，後欄為百分比
-    published_date: null
-    publisher: 台通光電股份有限公司
-    quote_check: found
-    title: 民國115及114年第2季合併財務報告
-    url: https://www.ttcc.com.tw/proimage/images/115Q2.pdf
-  tw.8011#e7:
-    locator: 第5頁，合併綜合損益表，115年1月1日至6月30日，電信服務收入列；金額單位為新台幣仟元，後欄為百分比
-    published_date: null
-    publisher: 台通光電股份有限公司
-    quote_check: found
-    title: 民國115及114年第2季合併財務報告
-    url: https://www.ttcc.com.tw/proimage/images/115Q2.pdf
-  tw.8011#e8:
-    locator: 第5頁，合併綜合損益表，115年1月1日至6月30日，工程收入列；金額單位為新台幣仟元，後欄為百分比
-    published_date: null
-    publisher: 台通光電股份有限公司
-    quote_check: found
-    title: 民國115及114年第2季合併財務報告
-    url: https://www.ttcc.com.tw/proimage/images/115Q2.pdf
-  tw.8011#e9:
-    locator: 第5頁，合併綜合損益表，115年1月1日至6月30日，其他營業收入列；金額單位為新台幣仟元，後欄為百分比
+    title: 114年度合併財務報告暨會計師查核報告
+    url: https://www.ttcc.com.tw/proimage/images/114Q4.pdf#page=9
+  tw.8011#e03:
+    locator: 第7頁，表3，光纖及光纖到家相關配件，2025年銷售佔比
     published_date: null
     publisher: 台通光電股份有限公司
     quote_check: not_found
-    title: 民國115及114年第2季合併財務報告
-    url: https://www.ttcc.com.tw/proimage/images/115Q2.pdf
+    title: 2025年度永續報告書
+    url: https://www.ttcc.com.tw/proimage/images/1787044269.pdf#page=9
+  tw.8011#e04:
+    locator: 第7頁，表3，工程，2025年銷售佔比26.62%
+    published_date: null
+    publisher: 台通光電股份有限公司
+    quote_check: found
+    title: 2025年度永續報告書
+    url: https://www.ttcc.com.tw/proimage/images/1787044269.pdf#page=9
+  tw.8011#e05:
+    locator: 第7頁，表3，局內外傳輸線材，2025年銷售佔比10.73%
+    published_date: null
+    publisher: 台通光電股份有限公司
+    quote_check: found
+    title: 2025年度永續報告書
+    url: https://www.ttcc.com.tw/proimage/images/1787044269.pdf#page=9
+  tw.8011#e06:
+    locator: 第7頁，表3，通訊服務，2025年銷售佔比34.93%
+    published_date: null
+    publisher: 台通光電股份有限公司
+    quote_check: found
+    title: 2025年度永續報告書
+    url: https://www.ttcc.com.tw/proimage/images/1787044269.pdf#page=9
+  tw.8011#e07:
+    locator: 第7頁，表3，其他，2025年銷售佔比5.16%
+    published_date: null
+    publisher: 台通光電股份有限公司
+    quote_check: found
+    title: 2025年度永續報告書
+    url: https://www.ttcc.com.tw/proimage/images/1787044269.pdf#page=9
+  tw.8011#e08:
+    locator: 第14頁，附註一，公司沿革及母公司主要業務
+    published_date: '2026-03-09'
+    publisher: 台通光電股份有限公司
+    quote_check: found
+    title: 114年度合併財務報告暨會計師查核報告
+    url: https://www.ttcc.com.tw/proimage/images/114Q4.pdf#page=14
+  tw.8011#e09:
+    locator: 第7頁，表3，光纖到家配件用途與品項
+    published_date: null
+    publisher: 台通光電股份有限公司
+    quote_check: found
+    title: 2025年度永續報告書
+    url: https://www.ttcc.com.tw/proimage/images/1787044269.pdf#page=9
+  tw.8011#e10:
+    locator: 光纖網路設計與服務
+    published_date: null
+    publisher: 台灣智慧光網股份有限公司
+    quote_check: found
+    title: 光纖網路
+    url: https://www.taifo.com.tw/Fiber/Network.aspx
+  tw.8011#e11:
+    locator: 主要服務客戶，電信業者
+    published_date: null
+    publisher: 台通光電股份有限公司
+    quote_check: found
+    title: 業務實績
+    url: https://www.ttcc.com.tw/about/achievement
+  tw.8011#e12:
+    locator: 第22頁，主要客戶，富邦證券存檔
+    published_date: '2011-08-30'
+    publisher: 台通光電股份有限公司
+    quote_check: unreachable
+    title: 台通光電股份有限公司公司簡報
+    url: https://fsmarket.fbs.com.tw/ECADMIN_Market/Bonus/NBbonus/images/GoodsImages/ResearchFile/20110830094529.pdf#page=22
+  tw.8011#e13:
+    locator: 財務協理鄭鈺穎逐字稿00:01:51，主要客戶
+    published_date: '2026-11-18'
+    publisher: AlphaMemo.ai
+    quote_check: found
+    title: 台通2026年11月18日法說會逐字稿與重點摘要
+    url: https://www.alphamemo.ai/free-transcripts/8e66aef4-5317-4758-b21b-13406c429ec0
+  tw.8011#e14:
+    locator: 台灣電力股份有限公司電力通信處採購案5451500012，決標結果
+    published_date: '2026-08-10'
+    publisher: 有間標局
+    quote_check: found
+    title: 全波段束管型波紋鋼帶鎧裝耐燃單模光纜乙批
+    url: https://tender.twtools.cc/t/3.13.32.37/5451500012/
+  tw.8011#e15:
+    locator: 主要服務客戶，海外客戶
+    published_date: null
+    publisher: 台通光電股份有限公司
+    quote_check: found
+    title: 業務實績
+    url: https://www.ttcc.com.tw/about/achievement
+  tw.8011#e16:
+    locator: 產品與競爭條件，重要原物料及供應商表
+    published_date: null
+    publisher: MoneyDJ理財網／嘉實投顧
+    quote_check: found
+    title: 台通光電股份有限公司
+    url: https://www.moneydj.com/KMDJ/Wiki/WikiViewer.aspx?KeyID=546634bc-4fad-4ae4-8de6-4b20997fa3eb
+  tw.8011#e17:
+    locator: 第66頁，主要原料之供應狀況，光纖絲列
+    published_date: null
+    publisher: 台通光電股份有限公司
+    quote_check: found
+    title: 113年度年報
+    url: https://www.ttcc.com.tw/proimage/images/113%E5%B9%B4%E5%A0%B1.pdf#page=70
+  tw.8011#e18:
+    locator: 第51頁，在地採購
+    published_date: null
+    publisher: 台通光電股份有限公司
+    quote_check: found
+    title: 2024年度永續報告書
+    url: https://www.ttcc.com.tw/proimage/images/1756188516.pdf#page=53
+  tw.8011#e19:
+    locator: 第3頁，目的，採購案承商及代理製造商
+    published_date: '2001-12-12'
+    publisher: 中華電信公司長途及行動通信分公司
+    quote_check: found
+    title: 長途新光纜（G655）建設技術實習報告
+    url: https://report.ndc.gov.tw/ReportFront/PageSystem/reportFileDownload/C09004006/001#page=4
+  tw.8011#e20:
+    locator: 案號5451500001，決標結果及投標廠商
+    published_date: '2026-03-04'
+    publisher: 有間標局
+    quote_check: found
+    title: 115年度電力通信處充膠單模光纜開口契約採購案
+    url: https://tender.twtools.cc/t/3.13.32.37/5451500001/
+  tw.8011#e21:
+    locator: 案號5451500001，未得標廠商資訊第2列
+    published_date: '2026-03-04'
+    publisher: 台灣採購公報網
+    quote_check: found
+    title: 115年度電力通信處充膠單模光纜開口契約採購案決標資訊
+    url: https://www.taiwanbuying.com.tw/ShowCCDetailOri.ASP?CompId=12877173&RecNo=5226881
+  tw.8011#e22:
+    locator: 重大訊息第6項，交易相對人及關係
+    published_date: '2026-11-06'
+    publisher: 公開資訊觀測站，MoneyDJ轉載
+    quote_check: found
+    title: 代重要子公司台灣智慧光網公告向關係人取得使用權資產
+    url: https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=70023b27-ac6f-471a-94f1-6d2dd64dac50
+  tw.8011#e23:
+    locator: 臺北市光纖網路建設暨營運，契約說明
+    published_date: null
+    publisher: 台灣智慧光網股份有限公司
+    quote_check: found
+    title: 光纖網路建置
+    url: https://www.taifo.com.tw/fiber/footprint.aspx
+  tw.8011#e24:
+    locator: 深耕國際市場，新加坡子公司
+    published_date: null
+    publisher: 台通光電股份有限公司
+    quote_check: found
+    title: 公司簡介
+    url: https://www.ttcc.com.tw/about/company
+  tw.8011#e25:
+    locator: 第37頁，附註十三，SING TUNG列及所持股權百分比
+    published_date: '2026-03-09'
+    publisher: 台通光電股份有限公司
+    quote_check: found
+    title: 114年度合併財務報告暨會計師查核報告
+    url: https://www.ttcc.com.tw/proimage/images/114Q4.pdf#page=37
+  tw.8011#e26:
+    locator: 第37頁，附註十三，鑫通資源列，期末持股89.71%
+    published_date: '2026-03-09'
+    publisher: 台通光電股份有限公司
+    quote_check: found
+    title: 114年度合併財務報告暨會計師查核報告
+    url: https://www.ttcc.com.tw/proimage/images/114Q4.pdf#page=37
+  tw.8011#e27:
+    locator: 重大訊息第7項，交易對象與交易總額
+    published_date: '2024-11-14'
+    publisher: 公開資訊觀測站，MoneyDJ轉載
+    quote_check: found
+    title: 台通公告召開重大訊息記者會內容
+    url: https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=9bf1eddb-f309-43b4-b76d-2d2c5b3972f5
+  tw.8011#e28:
+    locator: 第20頁，採用權益法之投資，智通聯網股權移轉
+    published_date: null
+    publisher: 台通光電股份有限公司
+    quote_check: found
+    title: 114年第二季合併財務報告暨會計師核閱報告
+    url: https://www.ttcc.com.tw/proimage/images/114Q2.pdf#page=20
+  tw.8011#e29:
+    locator: 第64頁，附表三，台通光電不動產預售買賣契約列
+    published_date: '2024-11-11'
+    publisher: 台通光電股份有限公司
+    quote_check: found
+    title: 113年第三季合併財務報告暨會計師核閱報告
+    url: https://www.ttcc.com.tw/proimage/images/113Q3.pdf#page=64
+  tw.8011#e30:
+    locator: 第23頁，不動產、廠房及設備，母公司不動產預購案
+    published_date: '2026-05-11'
+    publisher: 台通光電股份有限公司
+    quote_check: found
+    title: 115年第一季合併財務報告暨會計師核閱報告
+    url: https://www.ttcc.com.tw/proimage/images/115Q1.pdf#page=23
+  tw.8011#e31:
+    locator: 第23頁，附註十四，不動產、廠房及設備，通華光電轉讓廠房
+    published_date: '2025-11-12'
+    publisher: 台通光電股份有限公司
+    quote_check: found
+    title: 114年第三季合併財務報告暨會計師核閱報告
+    url: https://www.ttcc.com.tw/proimage/images/114Q3.pdf#page=23
+  tw.8011#e32:
+    locator: 第67頁，附註三十，關係人名稱及關係
+    published_date: '2026-03-09'
+    publisher: 台通光電股份有限公司
+    quote_check: found
+    title: 114年度個體財務報告暨會計師查核報告
+    url: https://www.ttcc.com.tw/proimage/images/114Q4-1.pdf#page=67
+  tw.8011#e33:
+    locator: 第41頁，不動產、廠房及設備，台智網不動產預購
+    published_date: '2026-03-09'
+    publisher: 台通光電股份有限公司
+    quote_check: found
+    title: 114年度合併財務報告暨會計師查核報告
+    url: https://www.ttcc.com.tw/proimage/images/114Q4.pdf#page=41
+  tw.8011#e34:
+    locator: 第22頁，採用權益法之投資，台智網處分東豐科技
+    published_date: '2025-11-12'
+    publisher: 台通光電股份有限公司
+    quote_check: found
+    title: 114年第三季合併財務報告暨會計師核閱報告
+    url: https://www.ttcc.com.tw/proimage/images/114Q3.pdf#page=22
+  tw.8011#e35:
+    locator: 第67頁，附註三十，東豐科技關係終止
+    published_date: '2026-03-09'
+    publisher: 台通光電股份有限公司
+    quote_check: found
+    title: 114年度個體財務報告暨會計師查核報告
+    url: https://www.ttcc.com.tw/proimage/images/114Q4-1.pdf#page=67
+  tw.8011#e36:
+    locator: 重大訊息第1、5及10項，租賃標的、使用權資產及租期
+    published_date: '2026-11-06'
+    publisher: 公開資訊觀測站，MoneyDJ轉載
+    quote_check: found
+    title: 代重要子公司台灣智慧光網公告向關係人取得使用權資產
+    url: https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=70023b27-ac6f-471a-94f1-6d2dd64dac50
+  tw.8011#e37:
+    locator: 重大訊息第6項，三方合建分工
+    published_date: '2021-09-27'
+    publisher: 公開資訊觀測站，MoneyDJ轉載
+    quote_check: found
+    title: 台通公告與慶通及皇鼎合建分屋興建廠辦大樓
+    url: https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=77086374-99be-4cce-99bd-fba7055dd19f
+  tw.8011#e38:
+    locator: 第7頁，營運現況，廠辦合建案
+    published_date: '2024-09-27'
+    publisher: 台通光電股份有限公司
+    quote_check: found
+    title: 2024年第一次法人說明會
+    url: https://www.ttcc.com.tw/proimage/images/20240927-CHT-1.pdf#page=7
+  tw.8011#e39:
+    locator: 第73頁，附註三十三，重大之期後事項
+    published_date: '2026-03-09'
+    publisher: 台通光電股份有限公司
+    quote_check: found
+    title: 114年度個體財務報告暨會計師查核報告
+    url: https://www.ttcc.com.tw/proimage/images/114Q4-1.pdf#page=73
+  tw.8011#e40:
+    locator: 第7頁，營運現況，A-Top新嶺雲端數據園區
+    published_date: '2025-05-19'
+    publisher: 台通光電股份有限公司
+    quote_check: unreachable
+    title: 2025年第一次法人說明會
+    url: https://www.ttcc.com.tw/proimage/images/20250519-CHT.pdf#page=7
+  tw.8011#e41:
+    locator: 銅纜產品分類，電力電纜類
+    published_date: null
+    publisher: 台通光電股份有限公司
+    quote_check: found
+    title: 電力電纜類
+    url: https://www.ttcc.com.tw/product/power-cable

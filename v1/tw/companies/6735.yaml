@@ -25,140 +25,424 @@ chain_stage:
   stage: tools
   stage_name: 設備與廠務
   tier: upstream
-primary_chain_position: upstream
-summary_short: 研發、製造及銷售類比混合訊號、影像感測與高功率半導體測試設備。
-summary_long: 美達科技研發、製造及銷售半導體測試設備，產品涵蓋類比暨混合訊號、影像感測、高功率及VCSEL測試系統。AMIDA 5000整合類比、混合訊號與邏輯測試；3001XP及3KS用於電源管理與行動裝置元件；2020XP用於影像感測器、相機模組及鏡頭檢測。2025年合併營收以混合信號產品為最大來源，其次為影像感測產品。公司直接全資持有Amida Technologies, Inc.，並透過該公司間接全資持有美華達科技(蘇州工業園區)有限公司。
+primary_chain_position: midstream
+summary_short: 設計、製造及銷售半導體測試設備，以類比暨混合訊號測試產品為主要收入來源。
+summary_long: 美達科技設計、製造及銷售半導體測試設備，涵蓋封裝前的晶圓測試與封裝後的成品測試。2025 年合併財報列示混合訊號產品收入新臺幣 2 億 3,809 萬 8 千元，為最大產品類別，其次為影像感測產品。AMIDA-5000 可測試電源管理 IC、功率放大器及類比數位轉換器，影像感測機台可量測 CMOS 影像感測器及 VCSEL。公司另提供車用 SiC、IGBT 與 IPM 功率元件及模組測試設備，並透過薩摩亞全資子公司持有蘇州美華達，由後者從事半導體測試儀器買賣及系統技術開發。
 segments:
 - evidence_ids:
-  - e3
-  id: seg_mixed
-  name: 混合信號產品
-  period: '2025'
-  revenue_share_pct: null
+  - e04
+  id: mixed_signal
+  name: 混合訊號產品
+  period: '2024'
+  revenue_share_pct: 77.93
 - evidence_ids:
-  - e3
-  id: seg_image
+  - e04
+  id: image_sensing
   name: 影像感測產品
-  period: '2025'
-  revenue_share_pct: null
+  period: '2024'
+  revenue_share_pct: 11.94
 - evidence_ids:
-  - e3
-  id: seg_other
-  name: 其他
-  period: '2025'
-  revenue_share_pct: null
+  - e04
+  - e09
+  id: other
+  name: 其他產品及服務
+  period: '2024'
+  revenue_share_pct: 10.13
+main_theme: theme.ev
+themes:
+- also: []
+  stage: parts
+  theme: theme.ev
+  tier: midstream
+- also: []
+  stage: components
+  theme: theme.ai_server
+  tier: midstream
+- also: []
+  stage: application
+  theme: theme.sic
+  tier: downstream
+- also: []
+  stage: application
+  theme: theme.gan
+  tier: downstream
+- also: []
+  stage: chip
+  theme: theme.vcsel
+  tier: midstream
 relations:
-  subsidiaries:
-  - as_of: '2025-12-31'
+  competitors:
+  - as_of: 2024-12
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 直接持股100%的專業投資子公司
+    detail: 半導體 IC 測試設備市場
     details:
-    - 直接持股100%的專業投資子公司
-    edge: e6ae40ebd90a3
+    - 半導體 IC 測試設備市場
+    edge: e111c1ef616f5
     evidence_level: primary
-    id: org.amida-technologies
-    name: Amida Technologies, Inc.
+    id: jp.6857
+    name: Advantest
     ranking_basis: unranked
     share_basis: null
     share_pct: null
     weight: 1
+  - as_of: 2024-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 高功率半導體量測設備
+    details:
+    - 高功率半導體量測設備
+    edge: ebb7636378889
+    evidence_level: primary
+    id: org.spea
+    name: SPEA
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2024-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 半導體測試與量測設備市場
+    details:
+    - 半導體測試與量測設備市場
+    edge: e5d22719648c5
+    evidence_level: primary
+    id: us.COHU
+    name: Cohu, Inc.
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2024-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 類比暨混合訊號 IC 測試設備
+    details:
+    - 類比暨混合訊號 IC 測試設備
+    edge: ea9840e5feb9a
+    evidence_level: primary
+    id: us.TER
+    name: Teradyne
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  customers:
   - as_of: '2025-12-31'
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 透過Amida Technologies, Inc.間接持股100%
+    detail: 集團內銷貨
     details:
-    - 透過Amida Technologies, Inc.間接持股100%
-    edge: e6935a243ce26
+    - 集團內銷貨
+    edge: ef1a81017e631
     evidence_level: primary
-    id: org.meihuada-technology-suzhou-industrial-park
+    id: org.amida-suzhou
+    name: 美華達科技(蘇州工業園區)有限公司
+    ranking_basis: disclosed
+    share_basis: revenue
+    share_pct: 50
+    weight: 1
+  - as_of: '2024-12-19'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 電源管理 IC 測試設備
+    details:
+    - 電源管理 IC 測試設備
+    edge: eee7e7009be98
+    evidence_level: media
+    id: org.richtek-technology
+    name: Richtek Technology
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2024-12-19'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 手機功率放大器測試設備
+    details:
+    - 手機功率放大器測試設備
+    edge: e49ba512cbe36
+    evidence_level: media
+    id: tw.3105
+    name: 穩懋
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  subsidiaries:
+  - as_of: '2025-12-31'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 間接持有的蘇州營運子公司
+    details:
+    - 間接持有的蘇州營運子公司
+    edge: ee1499d9cc00d
+    evidence_level: primary
+    id: org.amida-suzhou
     name: 美華達科技(蘇州工業園區)有限公司
     ranking_basis: unranked
     share_basis: null
     share_pct: null
     weight: 1
+  - as_of: '2025-12-31'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 直接持有的薩摩亞投資子公司
+    details:
+    - 直接持有的薩摩亞投資子公司
+    edge: e8c9c33d37692
+    evidence_level: primary
+    id: org.amida-technologies-samoa
+    name: Amida Technologies, Inc.
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  suppliers:
+  - as_of: 2024-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 測試設備用 IC
+    details:
+    - 測試設備用 IC
+    edge: ec3de93d42f67
+    evidence_level: primary
+    id: org.arrow-electronics-taiwan
+    name: 艾睿電子股份有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2024-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 印刷電路板
+    details:
+    - 印刷電路板
+    edge: e5ca4e43b8733
+    evidence_level: primary
+    id: org.yourpcb-technology
+    name: 沅榕科技有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2024-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 繼電器、電阻及電容等採購類別
+    details:
+    - 繼電器、電阻及電容等採購類別
+    edge: ee4805b34a0ba
+    evidence_level: primary
+    id: tw.3624
+    name: 光頡
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2024-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 印刷電路板
+    details:
+    - 印刷電路板
+    edge: eadb964b419a0
+    evidence_level: primary
+    id: tw.5439
+    name: 高技
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+unresolved_mentions:
+- 2025 年合併財報以 P 公司、O 公司、J 公司及 M 公司代稱的客戶
+- 2024 年度年報以英文字母代稱的原料供應商
+- 2024 年度年報以「允豐」簡稱列示的機構件供應商，完整法人名稱待確認
+- 年報提及採用車用 IGBT／IPM 測試設備的國內大型 EMS 廠
+- 2026 年法說會提及的合作測試分類機廠商
 website: http://www.amidatec.com/
 tax_id: '13115906'
 incorporated: '2002-05-10'
 listed: '2022-04-29'
-as_of: '2026-10-23'
+as_of: '2026-12-27'
 confidence: ai_cross_checked
 has_research: true
 evidence:
-  tw.6735#e1:
-    locator: 關於美達／公司簡介首段
+  tw.6735#e01:
+    locator: 新星公司介紹，美達科技
+    published_date: null
+    publisher: 證券櫃檯買賣中心
+    quote_check: unreachable
+    title: 櫃買中心電子報第 202 期
+    url: https://nweb.tpex.org.tw/TPEx202/newstar_1.html
+  tw.6735#e02:
+    locator: 第 33 頁，附註六（十六），商品類型，單位為新臺幣千元
+    published_date: '2026-03-16'
+    publisher: 美達科技股份有限公司
+    quote_check: found
+    title: 美達科技股份有限公司及子公司民國 114 年度及 113 年度合併財務報告
+    url: https://www.amidatec.com/img/investors_01/114Q4.pdf#page=33
+  tw.6735#e03:
+    locator: PDF 第 92 頁，主要產品與測試用途
+    published_date: null
+    publisher: 美達科技股份有限公司
+    quote_check: unreachable
+    title: 美達科技股份有限公司上櫃公開說明書
+    url: https://www.entrust.com.tw/upload/entrust/otherInfo/202204_6735_B04_20220418_090847.pdf#page=92
+  tw.6735#e04:
+    locator: 第 49 頁，營業比重，依序為 2023 年及 2024 年金額與比重
+    published_date: '2025-04-30'
+    publisher: 美達科技股份有限公司
+    quote_check: not_found
+    title: 美達科技股份有限公司一一三年度年報
+    url: https://www.amidatec.com/img/investors_02/25062618013496.pdf#page=53
+  tw.6735#e05:
+    locator: 第 18 頁，AMIDA-5000 應用領域
     published_date: null
     publisher: 美達科技股份有限公司
     quote_check: found
-    title: 公司簡介
-    url: https://www.amidatec.com/about.aspx
+    title: 美達科技 2024 永續報告書
+    url: https://www.amidatec.com/img/corporate_02/2024_AMIDA_ESG_0702_1235s.pdf#page=19
+  tw.6735#e06:
+    locator: AMIDA 2020XP 測試機
+    published_date: null
+    publisher: 美達科技股份有限公司
+    quote_check: found
+    title: 影像感測測試解決方案
+    url: https://www.amidatec.com/product-list.aspx?id=1
+  tw.6735#e07:
+    locator: 產品總覽，VCSEL 晶圓量測
+    published_date: null
+    publisher: 美達科技股份有限公司
+    quote_check: found
+    title: 產品資訊
+    url: https://www.amidatec.com/product.aspx
+  tw.6735#e08:
+    locator: 第 49 頁，業務範圍
+    published_date: '2025-04-30'
+    publisher: 美達科技股份有限公司
+    quote_check: not_found
+    title: 美達科技股份有限公司一一三年度年報
+    url: https://www.amidatec.com/img/investors_02/25062618013496.pdf#page=53
+  tw.6735#e09:
+    locator: 第 49 頁，業務範圍
+    published_date: '2025-04-30'
+    publisher: 美達科技股份有限公司
+    quote_check: not_found
+    title: 美達科技股份有限公司一一三年度年報
+    url: https://www.amidatec.com/img/investors_02/25062618013496.pdf#page=53
   tw.6735#e10:
-    locator: 第51頁／附表六，大陸被投資公司及直接或間接持股比例欄
+    locator: 第 19 頁，ATI-36XP 的應用領域
     published_date: null
     publisher: 美達科技股份有限公司
     quote_check: found
-    title: 114年度及113年度合併財務報告暨會計師查核報告
-    url: https://www.amidatec.com/img/investors_01/114Q4.pdf
+    title: 美達科技 2024 永續報告書
+    url: https://www.amidatec.com/img/corporate_02/2024_AMIDA_ESG_0702_1235s.pdf#page=20
   tw.6735#e11:
-    locator: 第51頁／附表六註1
+    locator: リッチテックから受注、ハイエンドアナログIC検査装置で成果
+    published_date: '2024-12-19'
+    publisher: ワイズ機械業界ジャーナル
+    quote_check: found
+    title: 〖新刊速報〗アナログIC・SiC半導体検査装置の美達科技（AMIDAテクノロジー）
+    url: https://www.ys-consulting.com.tw/research/119228.html
+  tw.6735#e12:
+    locator: 第 67 頁，主要原料之供應狀況，各類 IC 一列
+    published_date: '2025-04-30'
+    publisher: 美達科技股份有限公司
+    quote_check: not_found
+    title: 美達科技股份有限公司一一三年度年報
+    url: https://www.amidatec.com/img/investors_02/25062618013496.pdf#page=71
+  tw.6735#e13:
+    locator: PDF 第 620 頁，主要供應商變化
     published_date: null
     publisher: 美達科技股份有限公司
     quote_check: found
-    title: 114年度及113年度合併財務報告暨會計師查核報告
-    url: https://www.amidatec.com/img/investors_01/114Q4.pdf
-  tw.6735#e2:
-    locator: 第6頁／關鍵查核事項
+    title: 美達科技股份有限公司上櫃公開說明書
+    url: https://www.amidatec.com/img/investors_02/220608171305731.pdf#page=620
+  tw.6735#e14:
+    locator: 第 68 頁，主要原料之供應狀況，PCB 一列
+    published_date: '2025-04-30'
+    publisher: 美達科技股份有限公司
+    quote_check: not_found
+    title: 美達科技股份有限公司一一三年度年報
+    url: https://www.amidatec.com/img/investors_02/25062618013496.pdf#page=72
+  tw.6735#e15:
+    locator: 第 67 頁，主要原料之供應狀況，繼電器、電阻、電容等一列
+    published_date: '2025-04-30'
+    publisher: 美達科技股份有限公司
+    quote_check: not_found
+    title: 美達科技股份有限公司一一三年度年報
+    url: https://www.amidatec.com/img/investors_02/25062618013496.pdf#page=71
+  tw.6735#e16:
+    locator: 第 58 頁，高功率測試設備市場
+    published_date: '2025-04-30'
+    publisher: 美達科技股份有限公司
+    quote_check: not_found
+    title: 美達科技股份有限公司一一三年度年報
+    url: https://www.amidatec.com/img/investors_02/25062618013496.pdf#page=62
+  tw.6735#e17:
+    locator: 第 118 頁，類比暨混合訊號 IC 測試設備同業比較
+    published_date: null
+    publisher: 美達科技股份有限公司
+    quote_check: unreachable
+    title: 美達科技股份有限公司上櫃公開說明書
+    url: https://www.entrust.com.tw/upload/entrust/otherInfo/202204_6735_B04_20220418_090847.pdf#page=131
+  tw.6735#e18:
+    locator: 第 59 頁，市場競爭情形
+    published_date: '2025-04-30'
+    publisher: 美達科技股份有限公司
+    quote_check: not_found
+    title: 美達科技股份有限公司一一三年度年報
+    url: https://www.amidatec.com/img/investors_02/25062618013496.pdf#page=63
+  tw.6735#e19:
+    locator: 第 44 頁，客戶滿意度
     published_date: null
     publisher: 美達科技股份有限公司
     quote_check: found
-    title: 114年度及113年度合併財務報告暨會計師查核報告
-    url: https://www.amidatec.com/img/investors_01/114Q4.pdf
-  tw.6735#e3:
-    locator: 第33頁／附註六(十六)營業收入；金額依序為114及113年度，單位新台幣仟元
+    title: 美達科技 2024 永續報告書
+    url: https://www.amidatec.com/img/corporate_02/2024_AMIDA_ESG_0702_1235s.pdf#page=45
+  tw.6735#e20:
+    locator: 第 120 頁，與國內外競爭廠商之銷售價格、產品差異及競爭優勢
     published_date: null
     publisher: 美達科技股份有限公司
-    quote_check: found
-    title: 114年度及113年度合併財務報告暨會計師查核報告
-    url: https://www.amidatec.com/img/investors_01/114Q4.pdf
-  tw.6735#e4:
-    locator: AMIDA 5000測試機
-    published_date: null
+    quote_check: unreachable
+    title: 美達科技股份有限公司上櫃公開說明書
+    url: https://www.entrust.com.tw/upload/entrust/otherInfo/202204_6735_B04_20220418_090847.pdf#page=133
+  tw.6735#e21:
+    locator: 附表五，被投資公司名稱、所在地區等相關資訊
+    published_date: '2026-03-16'
     publisher: 美達科技股份有限公司
     quote_check: found
-    title: 類比暨混合訊號測試解決方案
-    url: https://www.amidatec.com/product-list.aspx?id=2
-  tw.6735#e5:
-    locator: AMIDA 3001XP測試機
-    published_date: null
+    title: 美達科技股份有限公司及子公司民國 114 年度及 113 年度合併財務報告
+    url: https://www.amidatec.com/img/investors_01/114Q4.pdf#page=50
+  tw.6735#e22:
+    locator: 第 17 頁，列入合併財務報告之子公司
+    published_date: '2026-03-16'
     publisher: 美達科技股份有限公司
     quote_check: found
-    title: 類比暨混合訊號測試解決方案
-    url: https://www.amidatec.com/product-list.aspx?id=2
-  tw.6735#e6:
-    locator: AMIDA 2020XP測試機
-    published_date: null
+    title: 美達科技股份有限公司及子公司民國 114 年度及 113 年度合併財務報告
+    url: https://www.amidatec.com/img/investors_01/114Q4.pdf#page=17
+  tw.6735#e23:
+    locator: 附表二，本公司對美華達科技（蘇州工業園區）有限公司銷貨一列
+    published_date: '2026-03-16'
     publisher: 美達科技股份有限公司
     quote_check: found
-    title: 影像感測測試解決方案
-    url: https://www.amidatec.com/product-list.aspx?id=1
-  tw.6735#e7:
-    locator: 高功率測試產品介紹
-    published_date: null
+    title: 美達科技股份有限公司及子公司民國 114 年度及 113 年度合併財務報告
+    url: https://www.amidatec.com/img/investors_01/114Q4.pdf#page=47
+  tw.6735#e25:
+    locator: 第 58 頁，高功率測試設備應用
+    published_date: '2025-04-30'
     publisher: 美達科技股份有限公司
+    quote_check: not_found
+    title: 美達科技股份有限公司一一三年度年報
+    url: https://www.amidatec.com/img/investors_02/25062618013496.pdf#page=62
+  tw.6735#e26:
+    locator: 2026 年 9 月 1 日法說會報導，產品組合與 AI 伺服器 HVDC
+    published_date: '2026-09-01'
+    publisher: MoneyDJ 理財網
     quote_check: found
-    title: 公司簡介
-    url: https://www.amidatec.com/about.aspx
-  tw.6735#e8:
-    locator: AMIDA VCSEL測試機
-    published_date: null
-    publisher: 美達科技股份有限公司
-    quote_check: found
-    title: 影像感測測試解決方案
-    url: https://www.amidatec.com/product-list.aspx?id=1
-  tw.6735#e9:
-    locator: 第50頁／附表五；期末持有比率欄為100
-    published_date: null
-    publisher: 美達科技股份有限公司
-    quote_check: found
-    title: 114年度及113年度合併財務報告暨會計師查核報告
-    url: https://www.amidatec.com/img/investors_01/114Q4.pdf
+    title: 美達科技部分出貨遞延至Q4，高壓大電流產品放量
+    url: https://www.moneydj.com/KMDJ/news/newsviewer.aspx?a=397d83b7-9bc5-4d16-9615-d8fd1723ecb9

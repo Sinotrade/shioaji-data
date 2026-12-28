@@ -14,9 +14,9 @@ industry:
   l2: health.devices
   l2_name: 醫療器材與服務
   l2_name_en: Medical Devices & Services
-  l3: med.services
-  l3_name: 醫療服務與通路
-  l3_name_en: Healthcare Services & Distribution
+  l3: med.devices
+  l3_name: 醫療器材
+  l3_name_en: Medical Devices
 chain: chain.biotech
 chain_stage:
   agreement: both
@@ -29,173 +29,800 @@ chain_stage:
   stage_name: 通路與醫療服務
   tier: downstream
 primary_chain_position: downstream
-summary_short: 透過子公司經營醫療設備經銷、角膜塑型片及保健食品業務。
-summary_long: 欣大健康透過子公司經營醫療器材、眼科光學與保健食品業務。2024年集團營收以醫療器材及設備為主，占71.65%，保健食品占17.79%，另有維修收入與其他收入。欣大首美達從事動物用醫療設備業務，產品包括MRI與CT；瑞亞生醫經營光學及特販業務；致瑩生技與晁瑩國際經營保健食品業務。集團醫療設備業務多採經銷買賣，同時具有角膜塑型片生產業務。
+summary_short: 透過子公司銷售醫療器材與動物醫療設備，並經營維保及保健食品代工與通路。
+summary_long: 欣大健康透過子公司經營醫療與保健業務。2025年合併營收以醫療器材及設備為主，占67.80%，保健食品占20.46%，勞務收入占7.52%，其他營業收入占4.22%。瑞亞生醫在台灣代理放射治療設備，提供電腦刀維保服務，並生產瑞亞視清夜戴型角膜塑型鏡片。欣大首美達代理動物用電腦斷層、磁振造影、數位X光及超音波設備，也自主研發小動物氣體麻醉機。致瑩生技提供保健食品設計與代工，欣新健康則經由藥局和診所銷售保健食品，並取得德國Tebokan品牌的獨家代理。
 segments:
 - evidence_ids:
-  - e1
+  - e01
   id: medical_equipment
   name: 醫療器材及設備
-  period: '2024'
-  revenue_share_pct: 71.65
+  period: '2025'
+  revenue_share_pct: 67.8
 - evidence_ids:
-  - e2
+  - e02
   id: health_food
   name: 保健食品
-  period: '2024'
-  revenue_share_pct: 17.79
+  period: '2025'
+  revenue_share_pct: 20.46
 - evidence_ids:
-  - e3
-  id: maintenance
-  name: 維修收入
-  period: '2024'
-  revenue_share_pct: 5.71
+  - e03
+  id: services
+  name: 勞務收入
+  period: '2025'
+  revenue_share_pct: 7.52
 - evidence_ids:
-  - e4
-  id: other
-  name: 其他
-  period: '2024'
-  revenue_share_pct: 4.85
+  - e04
+  id: other_revenue
+  name: 其他營業收入
+  period: '2025'
+  revenue_share_pct: 4.22
 relations:
+  customers:
+  - as_of: '2026-09-10'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 動物醫療影像及診療設備採購
+    details:
+    - 動物醫療影像及診療設備採購
+    edge: eeafc4f969193
+    evidence_level: other
+    id: org.keelung-animal-protection-office
+    name: 基隆市動物保護防疫所
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-06-15'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: CyberKnife電腦刀維護保養
+    details:
+    - CyberKnife電腦刀維護保養
+    edge: ebd79ec176b7c
+    evidence_level: other
+    id: org.national-taiwan-university-hospital
+    name: 國立臺灣大學醫學院附設醫院
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-03-31'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 集團商品銷售
+    details:
+    - 集團商品銷售
+    edge: e497627ea39f8
+    evidence_level: primary
+    id: org.star-biotechnology
+    name: 星寶生技股份有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-12-10'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 電腦刀放射治療系統維護
+    details:
+    - 電腦刀放射治療系統維護
+    edge: ecc3fe00a79a8
+    evidence_level: other
+    id: org.taichung-veterans-general-hospital
+    name: 臺中榮民總醫院
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  partners:
+  - as_of: '2026-12-23'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 瑞亞視清鏡片經銷
+    details:
+    - 瑞亞視清鏡片經銷
+    edge: e318b591eb239
+    evidence_level: primary
+    id: org.jiuhe-technology
+    name: 九和科技股份有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-12-23'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 瑞亞視清鏡片經銷
+    details:
+    - 瑞亞視清鏡片經銷
+    edge: eade958c57e24
+    evidence_level: primary
+    id: org.yunis-optical
+    name: 優你視光學有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
   subsidiaries:
-  - as_of: '2025-03-31'
+  - as_of: '2026-06-30'
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 保健食品事業子公司
+    detail: 保健食品代工子公司
     details:
-    - 保健食品事業子公司
-    edge: e7a2c6363ade2
+    - 保健食品代工子公司
+    edge: ee8b6149828f7
     evidence_level: primary
-    id: org.chaoying-international
-    name: 晁瑩國際股份有限公司
-    ranking_basis: unranked
-    share_basis: null
-    share_pct: null
-    weight: 1
-  - as_of: '2025-03-31'
-    confidence: ai_cross_checked
-    counterparty_shares: []
-    detail: 動物用醫療設備事業子公司
-    details:
-    - 動物用醫療設備事業子公司
-    edge: eb685e8124ba0
-    evidence_level: primary
-    id: org.sns-summit
-    name: 欣大首美達股份有限公司
-    ranking_basis: unranked
-    share_basis: null
-    share_pct: null
-    weight: 1
-  - as_of: '2025-03-31'
-    confidence: ai_cross_checked
-    counterparty_shares: []
-    detail: 光學及特販事業子公司
-    details:
-    - 光學及特販事業子公司
-    edge: e5f19ab490b21
-    evidence_level: primary
-    id: org.swissray-asia
-    name: 瑞亞生醫股份有限公司
-    ranking_basis: unranked
-    share_basis: null
-    share_pct: null
-    weight: 1
-  - as_of: '2025-03-31'
-    confidence: ai_cross_checked
-    counterparty_shares: []
-    detail: 保健食品事業子公司
-    details:
-    - 保健食品事業子公司
-    edge: eabd89d4b3728
-    evidence_level: primary
-    id: org.zhiying-biotech
+    id: org.jin-biotechnology
     name: 致瑩生技股份有限公司
     ranking_basis: unranked
     share_basis: null
     share_pct: null
     weight: 1
+  - as_of: '2026-11-10'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 全資醫材子公司
+    details:
+    - 全資醫材子公司
+    edge: e5963db13b6f1
+    evidence_level: primary
+    id: org.rayfirst-healthcare
+    name: 瑞亞生醫股份有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-11-10'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 全資保健食品通路子公司
+    details:
+    - 全資保健食品通路子公司
+    edge: efa4de6508ea0
+    evidence_level: primary
+    id: org.shin-shin-healthcare
+    name: 欣新健康股份有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-06-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 瑞士投資控股子公司
+    details:
+    - 瑞士投資控股子公司
+    edge: ef173eb3e8a3c
+    evidence_level: primary
+    id: org.smth-ag
+    name: SMTH AG
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-06-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 動物醫療設備子公司
+    details:
+    - 動物醫療設備子公司
+    edge: ea38f5be90045
+    evidence_level: primary
+    id: org.soarmed
+    name: 欣大首美達股份有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-06-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 集團全資醫療儀器子公司
+    details:
+    - 集團全資醫療儀器子公司
+    edge: eac39ca6b6c9a
+    evidence_level: primary
+    id: org.swissray-international
+    name: Swissray International, Inc.
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-06-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 間接全資醫療儀器子公司
+    details:
+    - 間接全資醫療儀器子公司
+    edge: e41d20f0527b1
+    evidence_level: primary
+    id: org.swissray-medical
+    name: Swissray Medical AG
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  suppliers:
+  - as_of: 2026-08
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 數位影像系統進貨
+    details:
+    - 數位影像系統進貨
+    edge: e0a6be20660b0
+    evidence_level: primary
+    id: cn.688301
+    name: iRay Technology
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2026-08
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: MISSHA美妝品進貨
+    details:
+    - MISSHA美妝品進貨
+    edge: e0e0f1e4d8333
+    evidence_level: primary
+    id: kr.078520
+    name: ABLEC & C CO.,LTD
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2026-08
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 藥品進貨及Tebokan品牌獨家代理
+    details:
+    - 藥品進貨及Tebokan品牌獨家代理
+    edge: e3dd7e193404a
+    evidence_level: primary
+    id: org.dr-willmar-schwabe
+    name: Dr. Willmar Schwabe GmbH& Co. KG
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2026-08
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 放射治療設備進貨經銷
+    details:
+    - 放射治療設備進貨經銷
+    edge: e8b6aa23d3891
+    evidence_level: primary
+    id: us.ARAY
+    name: Accuray Inc.
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  transactions:
+  - amount: 新台幣1,499,467元
+    as_of: '2025-08-11'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 台北市內湖區不動產使用權資產
+    details:
+    - 台北市內湖區不動產使用權資產
+    edge: e25a0741eab8f
+    event_date: '2025-08-11'
+    events:
+    - amount: 新台幣1,499,467元
+      detail: 台北市內湖區不動產使用權資產
+      event_date: '2025-08-11'
+    evidence_level: primary
+    id: org.chiu-ho-medical-system
+    name: 久和醫療儀器股份有限公司
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: 新台幣15,000仟元
+    as_of: '2026-11-10'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 2025年瑞亞生醫現金增資
+    details:
+    - 2025年瑞亞生醫現金增資
+    - 2026年瑞亞生醫現金增資
+    edge: eace26cfc5ec9
+    event_date: '2025-11-11'
+    events:
+    - amount: 新台幣200,000仟元
+      detail: 2026年瑞亞生醫現金增資
+      event_date: '2026-11-10'
+    - amount: 新台幣15,000仟元
+      detail: 2025年瑞亞生醫現金增資
+      event_date: '2025-11-11'
+    evidence_level: primary
+    id: org.rayfirst-healthcare
+    name: 瑞亞生醫股份有限公司
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: 不超過新台幣22,956仟元
+    as_of: '2024-11-22'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 參與睿邑現金增資
+    details:
+    - 參與睿邑現金增資
+    - 參與睿邑轉列關聯企業後的現金增資
+    edge: ebbc06c8e0d84
+    event_date: '2024-08-08'
+    events:
+    - amount: 不超過新台幣22,956仟元
+      detail: 參與睿邑現金增資
+      event_date: '2024-08-08'
+    - amount: 新台幣7,714仟元
+      detail: 參與睿邑轉列關聯企業後的現金增資
+      event_date: null
+    evidence_level: primary
+    id: org.renax-biomedical-technology
+    name: 睿邑生物科技股份有限公司
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: 新台幣24,000仟元
+    as_of: '2026-11-10'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 2026年欣新健康現金增資
+    details:
+    - 2026年欣新健康現金增資
+    edge: e4610497a6054
+    event_date: '2026-11-10'
+    events:
+    - amount: 新台幣24,000仟元
+      detail: 2026年欣新健康現金增資
+      event_date: '2026-11-10'
+    evidence_level: primary
+    id: org.shin-shin-healthcare
+    name: 欣新健康股份有限公司
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: 新台幣6,402,991元
+    as_of: '2026-01-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 欣大首美達取得辦公空間及車位使用權
+    details:
+    - 欣大首美達取得辦公空間及車位使用權
+    edge: edf26b26fa332
+    event_date: '2026-01-30'
+    events:
+    - amount: 新台幣6,402,991元
+      detail: 欣大首美達取得辦公空間及車位使用權
+      event_date: '2026-01-30'
+    evidence_level: primary
+    id: org.soarmed-industrial
+    name: 首美達實業股份有限公司
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: 新台幣6,380仟元
+    as_of: 2025-08
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 致瑩生技投資星寶生技20%股權
+    details:
+    - 致瑩生技投資星寶生技20%股權
+    edge: ea683c1e10346
+    event_date: null
+    events:
+    - amount: 新台幣6,380仟元
+      detail: 致瑩生技投資星寶生技20%股權
+      event_date: null
+    evidence_level: primary
+    id: org.star-biotechnology
+    name: 星寶生技股份有限公司
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: 新台幣6,705仟元
+    as_of: '2025-06-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 加購致瑩生技20.95%股權
+    details:
+    - 加購致瑩生技20.95%股權
+    edge: e5377023ba2bc
+    event_date: null
+    events:
+    - amount: 新台幣6,705仟元
+      detail: 加購致瑩生技20.95%股權
+      event_date: null
+    evidence_level: primary
+    id: org.wangyang-biotechnology
+    name: 汪洋生技事業有限公司
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: 新台幣35,008,000元
+    as_of: '2024-11-05'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 出售睿邑32%股權
+    details:
+    - 出售睿邑32%股權
+    edge: e40f7d1cbe00a
+    event_date: '2024-11-01'
+    events:
+    - amount: 新台幣35,008,000元
+      detail: 出售睿邑32%股權
+      event_date: '2024-11-01'
+    evidence_level: primary
+    id: org.yidaifu-international
+    name: 億代富國際股份有限公司
+    ranking_basis: unranked
+    role: seller
+    share_basis: null
+    share_pct: null
+    weight: 1
+unresolved_mentions:
+- 2025年年報以B代稱主要銷貨客戶，以丙、丁、戊及乙代稱主要進貨供應商。
+- 2026年第一季年報補充資料以S代稱主要銷貨客戶，以丁、戊代稱主要進貨供應商。
+- 瑞亞生醫角膜塑型鏡片的馬來西亞與中國大陸代理商。
+- 致瑩生技合作的國際直銷通路業者與國內大學。
+- 2025年欣大健康出售剩餘睿邑股權的自然人買方。
 website: www.swissray.com
 tax_id: '54154754'
 incorporated: '2013-01-07'
 listed: '2014-12-23'
-as_of: '2026-10-24'
+as_of: '2026-12-27'
 confidence: ai_cross_checked
 has_research: true
 evidence:
-  tw.4198#e1:
-    locator: 第39頁，營業比重表；引文為113年度醫療器材及設備欄
-    published_date: '2025-05-29'
+  tw.4198#e01:
+    locator: 第39頁，營業比重，醫療器材及設備列，民國114年度
+    published_date: '2026-08-11'
     publisher: 欣大健康投資控股股份有限公司
-    quote_check: found
-    title: 欣大健康民國113年度年報
-    url: https://swissray-s3.s3.ap-southeast-1.amazonaws.com/pdfUpload/1769393615016-99k4174m1av.pdf
-  tw.4198#e10:
-    locator: 第9頁，欣大首美達—動物用醫療設備事業體
-    published_date: '2025-12-26'
+    quote_check: unreachable
+    title: 欣大健康民國114年度年報
+    url: https://financialfilings.com/filings/company-543/annual-report/2026/55895050/
+  tw.4198#e02:
+    locator: 第39頁，營業比重，保健食品列，民國114年度
+    published_date: '2026-08-11'
     publisher: 欣大健康投資控股股份有限公司
-    quote_check: found
-    title: 欣大健康2025年法人說明會簡報
-    url: https://swissray-s3.s3.ap-southeast-1.amazonaws.com/pdfUpload/1769065154365-mvs58sc6c2d.pdf
-  tw.4198#e11:
-    locator: 第2頁光學事業；第52頁主要產品之重要用途
-    published_date: '2025-05-29'
+    quote_check: unreachable
+    title: 欣大健康民國114年度年報
+    url: https://financialfilings.com/filings/company-543/annual-report/2026/55895050/
+  tw.4198#e03:
+    locator: 第39頁，營業比重，勞務收入列，民國114年度
+    published_date: '2026-08-11'
     publisher: 欣大健康投資控股股份有限公司
-    quote_check: found
-    title: 欣大健康民國113年度年報
-    url: https://swissray-s3.s3.ap-southeast-1.amazonaws.com/pdfUpload/1769393615016-99k4174m1av.pdf
-  tw.4198#e2:
-    locator: 第39頁，營業比重表；引文為113年度保健食品欄
-    published_date: '2025-05-29'
+    quote_check: unreachable
+    title: 欣大健康民國114年度年報
+    url: https://financialfilings.com/filings/company-543/annual-report/2026/55895050/
+  tw.4198#e04:
+    locator: 第39頁，營業比重，其它營業收入列，民國114年度
+    published_date: '2026-08-11'
     publisher: 欣大健康投資控股股份有限公司
-    quote_check: found
-    title: 欣大健康民國113年度年報
-    url: https://swissray-s3.s3.ap-southeast-1.amazonaws.com/pdfUpload/1769393615016-99k4174m1av.pdf
-  tw.4198#e3:
-    locator: 第39頁，營業比重表；引文為113年度維修收入欄
-    published_date: '2025-05-29'
-    publisher: 欣大健康投資控股股份有限公司
-    quote_check: found
-    title: 欣大健康民國113年度年報
-    url: https://swissray-s3.s3.ap-southeast-1.amazonaws.com/pdfUpload/1769393615016-99k4174m1av.pdf
-  tw.4198#e4:
-    locator: 第39頁，營業比重表；引文為113年度其他欄
-    published_date: '2025-05-29'
-    publisher: 欣大健康投資控股股份有限公司
-    quote_check: found
-    title: 欣大健康民國113年度年報
-    url: https://swissray-s3.s3.ap-southeast-1.amazonaws.com/pdfUpload/1769393615016-99k4174m1av.pdf
-  tw.4198#e5:
-    locator: 公司簡介
+    quote_check: unreachable
+    title: 欣大健康民國114年度年報
+    url: https://financialfilings.com/filings/company-543/annual-report/2026/55895050/
+  tw.4198#e05:
+    locator: 公司介紹，首段
     published_date: null
     publisher: 欣大健康投資控股股份有限公司
     quote_check: found
-    title: 欣大健康官方網站
-    url: https://www.sns-healthcare.com/
-  tw.4198#e6:
-    locator: 第35頁，本公司投資持股表；業務見第2頁主要子公司表
-    published_date: '2025-05-29'
+    title: 公司介紹
+    url: https://www.sns-healthcare.com/about/company
+  tw.4198#e06:
+    locator: 第52頁，重要契約，瑞亞生醫與Accuray Inc.進貨經銷合約列
+    published_date: '2026-08-11'
+    publisher: 欣大健康投資控股股份有限公司
+    quote_check: unreachable
+    title: 欣大健康民國114年度年報
+    url: https://financialfilings.com/filings/company-543/annual-report/2026/55895050/
+  tw.4198#e07:
+    locator: 營運概況，市場及產銷概況，電腦刀系統
+    published_date: '2026-05-29'
+    publisher: 欣大健康投資控股股份有限公司
+    quote_check: unreachable
+    title: 欣大健康民國114年度年報
+    url: https://financialfilings.com/filings/company-543/annual-report/2026/48412004/
+  tw.4198#e08:
+    locator: PDF第6頁，瑞亞生醫電腦刀事業部，產品及銷售模式
+    published_date: '2026-12-23'
     publisher: 欣大健康投資控股股份有限公司
     quote_check: found
-    title: 欣大健康民國113年度年報
-    url: https://swissray-s3.s3.ap-southeast-1.amazonaws.com/pdfUpload/1769393615016-99k4174m1av.pdf
-  tw.4198#e7:
-    locator: 第35頁，本公司投資持股表；業務見第2頁主要子公司表
-    published_date: '2025-05-29'
+    title: 欣大健康2026年法人說明會中文版
+    url: https://swissray-s3.s3.ap-southeast-1.amazonaws.com/pdfUpload/1798010996556-6o5v1kkuumj.pdf#page=6
+  tw.4198#e09:
+    locator: PDF第7頁，瑞亞生醫眼科光學業務，產品
+    published_date: '2026-12-23'
     publisher: 欣大健康投資控股股份有限公司
     quote_check: found
-    title: 欣大健康民國113年度年報
-    url: https://swissray-s3.s3.ap-southeast-1.amazonaws.com/pdfUpload/1769393615016-99k4174m1av.pdf
-  tw.4198#e8:
-    locator: 第35頁，本公司投資持股表；業務見第2頁主要子公司表
-    published_date: '2025-05-29'
+    title: 欣大健康2026年法人說明會中文版
+    url: https://swissray-s3.s3.ap-southeast-1.amazonaws.com/pdfUpload/1798010996556-6o5v1kkuumj.pdf#page=7
+  tw.4198#e10:
+    locator: PDF第9頁，欣大首美達動物用醫療設備事業體
+    published_date: '2026-12-23'
     publisher: 欣大健康投資控股股份有限公司
     quote_check: found
-    title: 欣大健康民國113年度年報
-    url: https://swissray-s3.s3.ap-southeast-1.amazonaws.com/pdfUpload/1769393615016-99k4174m1av.pdf
-  tw.4198#e9:
-    locator: 第35頁，本公司投資持股表；業務見第2頁主要子公司表
-    published_date: '2025-05-29'
+    title: 欣大健康2026年法人說明會中文版
+    url: https://swissray-s3.s3.ap-southeast-1.amazonaws.com/pdfUpload/1798010996556-6o5v1kkuumj.pdf#page=9
+  tw.4198#e11:
+    locator: PDF第9頁，欣大首美達動物用醫療設備事業體，自主研發產品
+    published_date: '2026-12-23'
     publisher: 欣大健康投資控股股份有限公司
     quote_check: found
-    title: 欣大健康民國113年度年報
-    url: https://swissray-s3.s3.ap-southeast-1.amazonaws.com/pdfUpload/1769393615016-99k4174m1av.pdf
+    title: 欣大健康2026年法人說明會中文版
+    url: https://swissray-s3.s3.ap-southeast-1.amazonaws.com/pdfUpload/1798010996556-6o5v1kkuumj.pdf#page=9
+  tw.4198#e12:
+    locator: PDF第11頁，致瑩生技保健食品製造及代工，產品
+    published_date: '2026-12-23'
+    publisher: 欣大健康投資控股股份有限公司
+    quote_check: found
+    title: 欣大健康2026年法人說明會中文版
+    url: https://swissray-s3.s3.ap-southeast-1.amazonaws.com/pdfUpload/1798010996556-6o5v1kkuumj.pdf#page=11
+  tw.4198#e13:
+    locator: S&S大事記，2023年4月
+    published_date: null
+    publisher: 欣大健康投資控股股份有限公司
+    quote_check: found
+    title: 公司介紹
+    url: https://www.sns-healthcare.com/about/company
+  tw.4198#e14:
+    locator: PDF第13頁，欣新健康保健食品通路銷售
+    published_date: '2026-12-23'
+    publisher: 欣大健康投資控股股份有限公司
+    quote_check: found
+    title: 欣大健康2026年法人說明會中文版
+    url: https://swissray-s3.s3.ap-southeast-1.amazonaws.com/pdfUpload/1798010996556-6o5v1kkuumj.pdf#page=13
+  tw.4198#e15:
+    locator: 第34頁，轉投資事業持股表，列示SMTH AG、瑞亞生醫、Swissray Medical AG、Swissray International、欣新健康、欣大首美達及致瑩生技的全名與持股
+    published_date: '2026-05-29'
+    publisher: 欣大健康投資控股股份有限公司
+    quote_check: unreachable
+    title: 欣大健康民國114年度年報
+    url: https://financialfilings.com/filings/company-543/annual-report/2026/48412004/
+  tw.4198#e16:
+    locator: 附註四（三）2，列入合併財務報告之子公司，持股表及註一、註二
+    published_date: '2026-08-14'
+    publisher: 欣大健康投資控股股份有限公司
+    quote_check: found
+    title: 欣大健康民國115年第二季合併財務報告
+    url: https://cdn.financialreports.eu/financialreports/media/filings/73306/2026/RNS/73306_rns_2026-08-14_175a3a6a-2ad7-4c03-a93b-8c1aa8d336c0.html
+  tw.4198#e17:
+    locator: 企業理念
+    published_date: null
+    publisher: 致瑩生技股份有限公司
+    quote_check: found
+    title: 致瑩生技官方網站
+    url: https://www.jin-biotech.com/
+  tw.4198#e18:
+    locator: 第52頁，重要契約，欣大首美達與iRay Technology進貨合約列
+    published_date: '2026-08-11'
+    publisher: 欣大健康投資控股股份有限公司
+    quote_check: unreachable
+    title: 欣大健康民國114年度年報
+    url: https://financialfilings.com/filings/company-543/annual-report/2026/55895050/
+  tw.4198#e19:
+    locator: 公司簡介及股票代碼
+    published_date: null
+    publisher: 上海證券交易所
+    quote_check: found
+    title: iRay上市資料
+    url: https://www.sse.com.cn/star/en/marketdata/snapshot/c/5543011.shtml
+  tw.4198#e20:
+    locator: 第52頁，重要契約，欣新健康與Dr. Willmar Schwabe GmbH& Co. KG進貨合約列
+    published_date: '2026-08-11'
+    publisher: 欣大健康投資控股股份有限公司
+    quote_check: unreachable
+    title: 欣大健康民國114年度年報
+    url: https://financialfilings.com/filings/company-543/annual-report/2026/55895050/
+  tw.4198#e21:
+    locator: S&S大事記，2024年2月
+    published_date: null
+    publisher: 欣大健康投資控股股份有限公司
+    quote_check: found
+    title: 公司介紹
+    url: https://www.sns-healthcare.com/about/company
+  tw.4198#e22:
+    locator: 第52頁，重要契約，瑞亞生醫與ABLEC & C CO.,LTD進貨合約列
+    published_date: '2026-08-11'
+    publisher: 欣大健康投資控股股份有限公司
+    quote_check: unreachable
+    title: 欣大健康民國114年度年報
+    url: https://financialfilings.com/filings/company-543/annual-report/2026/55895050/
+  tw.4198#e23:
+    locator: PDF第7頁，瑞亞生醫眼科光學業務，通路
+    published_date: '2026-12-23'
+    publisher: 欣大健康投資控股股份有限公司
+    quote_check: found
+    title: 欣大健康2026年法人說明會中文版
+    url: https://swissray-s3.s3.ap-southeast-1.amazonaws.com/pdfUpload/1798010996556-6o5v1kkuumj.pdf#page=7
+  tw.4198#e24:
+    locator: 案號ME115006，國立臺灣大學醫學院附設醫院，決標摘要
+    published_date: '2026-06-15'
+    publisher: 有間標局，政府電子採購網公告鏡像
+    quote_check: found
+    title: 臺大醫院CyberKnife電腦刀設備維護保養合約決標公告
+    url: https://tender.twtools.cc/t/3.9.20.1/ME115006/
+  tw.4198#e25:
+    locator: 案號115E32513，臺中榮民總醫院，決標結果
+    published_date: '2026-12-10'
+    publisher: 台灣採購公報網
+    quote_check: found
+    title: 臺中榮民總醫院電腦刀放射治療系統維護契約決標資訊
+    url: https://www.taiwanbuying.com.tw/ShowCCDetailOri.ASP?RecNo=5399023
+  tw.4198#e26:
+    locator: 第52頁，重要契約，瑞亞生醫與九和科技股份有限公司經銷合約列
+    published_date: '2026-08-11'
+    publisher: 欣大健康投資控股股份有限公司
+    quote_check: unreachable
+    title: 欣大健康民國114年度年報
+    url: https://financialfilings.com/filings/company-543/annual-report/2026/55895050/
+  tw.4198#e27:
+    locator: 產品介紹及頁尾公司資訊
+    published_date: null
+    publisher: 優你視光學有限公司
+    quote_check: found
+    title: 優你視光學關於我們
+    url: https://www.softok.com.tw/about-me/
+  tw.4198#e28:
+    locator: 案號115AP10，基隆市動物保護防疫所，決標公告
+    published_date: '2026-09-10'
+    publisher: 有間標局，政府電子採購網公告鏡像
+    quote_check: found
+    title: 基隆市動物保護防疫所動物醫療影像及診療設備採購案
+    url: https://tender.twtools.cc/t/3.76.57.32/115AP10/
+  tw.4198#e29:
+    locator: 關係人交易，星寶生技的關係人身分及營業收入表的商品銷售列
+    published_date: null
+    publisher: 欣大健康投資控股股份有限公司
+    quote_check: unreachable
+    title: 欣大健康民國115年第一季合併財務報告
+    url: https://financialfilings.com/filings/company-543/interim-quarterly-report/2026/60572245/
+  tw.4198#e31:
+    locator: 關係人交易，關係人名稱及關係，珍氏美實業及汪洋生技列
+    published_date: null
+    publisher: 欣大健康投資控股股份有限公司
+    quote_check: unreachable
+    title: 欣大健康民國115年第一季合併財務報告
+    url: https://financialfilings.com/filings/company-543/interim-quarterly-report/2026/60572245/
+  tw.4198#e33:
+    locator: 重大訊息第20款，第3至4項
+    published_date: '2024-08-08'
+    publisher: 欣大健康投資控股股份有限公司，鉅亨網刊載
+    quote_check: found
+    title: 欣大健康董事會通過對睿邑生物科技現金增資
+    url: https://news.cnyes.com/news/id/5673203
+  tw.4198#e34:
+    locator: 重大訊息第51款，第3及第5項，出售比例、交易金額及受讓人
+    published_date: '2024-11-01'
+    publisher: 欣大健康投資控股股份有限公司，鉅亨網刊載
+    quote_check: found
+    title: 欣大健康公告對睿邑生物科技降低持股比例
+    url: https://news.cnyes.com/news/id/5760729
+  tw.4198#e35:
+    locator: 附註四（三），列入合併財務報告之子公司，註二，2024年11月5日交易及2025年7月全數處分
+    published_date: '2026-03-31'
+    publisher: 欣大健康投資控股股份有限公司
+    quote_check: found
+    title: 欣大健康民國114年度合併財務報告
+    url: https://cdn.financialreports.eu/financialreports/media/filings/73306/2026/RNS/73306_rns_2026-03-31_a796639a-8f97-4ba0-9d6f-541dc045c5e9.html
+  tw.4198#e36:
+    locator: 關係人交易，財產交易－金融資產，第2項
+    published_date: '2026-03-31'
+    publisher: 欣大健康投資控股股份有限公司
+    quote_check: unreachable
+    title: 欣大健康民國114年度合併財務報告
+    url: https://financialfilings.com/filings/company-543/annual-report/2026/60568374/
+  tw.4198#e37:
+    locator: 重大訊息第20款，第2至6項及第14項
+    published_date: '2026-12-07'
+    publisher: 欣大健康投資控股股份有限公司，鉅亨網刊載
+    quote_check: found
+    title: 欣大健康補公告處分睿邑生物科技股權
+    url: https://news.cnyes.com/news/id/6682821
+  tw.4198#e38:
+    locator: 重大訊息第1至6項及第17項
+    published_date: '2026-11-10'
+    publisher: 欣大健康投資控股股份有限公司，中國信託證券刊載
+    quote_check: found
+    title: 欣大健康董事會決議對瑞亞生醫現金增資
+    url: https://tcfhcsec.moneydj.com/z/zf/zfz/zfz_863EADE0-8E74-4AB6-A1D1-2BE84FD30367.djhtm
+  tw.4198#e39:
+    locator: 重大訊息第1至6項
+    published_date: '2026-11-10'
+    publisher: 欣大健康投資控股股份有限公司，中國信託證券刊載
+    quote_check: found
+    title: 欣大健康董事會決議對欣新健康現金增資
+    url: https://tcfhcsec.moneydj.com/z/zf/zfz/zfz_40BFBB65-E0F2-4051-87E4-0F520A40F03E.djhtm
+  tw.4198#e40:
+    locator: 關係人交易，財產交易－金融資產，第1項
+    published_date: '2026-03-31'
+    publisher: 欣大健康投資控股股份有限公司
+    quote_check: unreachable
+    title: 欣大健康民國114年度合併財務報告
+    url: https://financialfilings.com/filings/company-543/annual-report/2026/60568374/
+  tw.4198#e41:
+    locator: 附註六（二十八）1，與非控制權益之交易
+    published_date: '2026-08-14'
+    publisher: 欣大健康投資控股股份有限公司
+    quote_check: unreachable
+    title: 欣大健康民國115年第二季合併財務報告
+    url: https://financialfilings.com/filings/company-543/interim-quarterly-report/2026/56022324/
+  tw.4198#e42:
+    locator: 附註六（二十八）2，與非控制權益之交易
+    published_date: '2026-08-14'
+    publisher: 欣大健康投資控股股份有限公司
+    quote_check: unreachable
+    title: 欣大健康民國115年第二季合併財務報告
+    url: https://financialfilings.com/filings/company-543/interim-quarterly-report/2026/56022324/
+  tw.4198#e43:
+    locator: 附註十三，被投資公司名稱、所在地區等相關資訊，投資公司致瑩、被投資公司星寶列，原始投資金額欄
+    published_date: '2026-08-14'
+    publisher: 欣大健康投資控股股份有限公司
+    quote_check: unreachable
+    title: 欣大健康民國115年第二季合併財務報告
+    url: https://financialfilings.com/filings/company-543/interim-quarterly-report/2026/56022324/
+  tw.4198#e44:
+    locator: 附註六（二十八）3，與非控制權益之交易
+    published_date: '2026-08-14'
+    publisher: 欣大健康投資控股股份有限公司
+    quote_check: unreachable
+    title: 欣大健康民國115年第二季合併財務報告
+    url: https://financialfilings.com/filings/company-543/interim-quarterly-report/2026/56022324/
+  tw.4198#e45:
+    locator: 附註六（二十九）2，現金流量補充資訊，出售晁瑩及現金對價表
+    published_date: '2026-08-14'
+    publisher: 欣大健康投資控股股份有限公司
+    quote_check: unreachable
+    title: 欣大健康民國115年第二季合併財務報告
+    url: https://financialfilings.com/filings/company-543/interim-quarterly-report/2026/56022324/
+  tw.4198#e46:
+    locator: 重大訊息，交易標的、交易對象、使用權資產金額及租期
+    published_date: '2025-08-11'
+    publisher: 欣大健康投資控股股份有限公司，鉅亨網刊載
+    quote_check: found
+    title: 欣大健康向關係人取得不動產使用權資產案
+    url: https://news.cnyes.com/news/id/6103967
+  tw.4198#e47:
+    locator: 公司治理報告，2025年8月11日審計委員會及董事會決議
+    published_date: '2026-08-11'
+    publisher: 欣大健康投資控股股份有限公司
+    quote_check: unreachable
+    title: 欣大健康民國114年度年報
+    url: https://financialfilings.com/filings/company-543/annual-report/2026/55895050/
+  tw.4198#e48:
+    locator: 重大訊息第1至6項及第17項
+    published_date: '2025-11-11'
+    publisher: 欣大健康投資控股股份有限公司，MoneyDJ刊載
+    quote_check: found
+    title: 欣大健康董事會決議對瑞亞生醫現金增資
+    url: https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=520d8315-c24b-45db-92cb-a150136efe20
+  tw.4198#e49:
+    locator: 重大訊息第20款，第1至3項
+    published_date: '2026-01-30'
+    publisher: 欣大健康投資控股股份有限公司，StockGo刊載
+    quote_check: found
+    title: 欣大首美達向關係人取得使用權資產
+    url: https://stockgo.tw/stock/4198/news/949/
+  tw.4198#e50:
+    locator: 重大訊息第20款，第5、6及10項，資產金額、首美達實業及租期
+    published_date: '2026-01-30'
+    publisher: 欣大健康投資控股股份有限公司，StockGo刊載
+    quote_check: found
+    title: 欣大首美達向關係人取得使用權資產
+    url: https://stockgo.tw/stock/4198/news/234064/

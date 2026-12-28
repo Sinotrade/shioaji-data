@@ -17,133 +17,590 @@ industry:
   l3: hw.gaming
   l3_name: 電競與消費性硬體
   l3_name_en: Gaming & Consumer Hardware
-primary_chain_position: not_applicable
-summary_short: 以主機板、顯示卡專業代工及電腦周邊產品銷售為主。
-summary_long: 承啟以主機板、顯示卡等電腦周邊產品的專業代工為主，無自有品牌。2025年持續營業營收中，電腦周邊產品占99.55%，其他占0.45%。截至2026年6月底，集團間接持有思騰合力(天津)科技有限公司51%股權，其AI伺服器相關業務列為停業單位及待出售處分群組。另據2025年12月法說，公司開發的CRPS伺服器電源已取得中國CQC安規認證並進入小量量產階段。
+chain: chain.pcb
+chain_stage:
+  agreement: both
+  also: []
+  reason: 顯示卡占營收92%，主機板占6%，皆為組裝後板卡成品，採委外生產，屬組裝與終端。
+  stage: assembly
+  stage_name: 組裝與終端
+  tier: downstream
+primary_chain_position: downstream
+summary_short: 以顯示卡研發與銷售為主，另銷售主機板及電腦周邊產品。
+summary_long: 承啟以顯示卡及主機板的研發與銷售為主，產品採委外生產。2026 年前三季本業營收中，顯示卡占 92%，主機板占 6%，周邊產品及勞務占 2%。截至 2026 年 12 月法說會，承啟的顯示卡全數採用 NVIDIA 晶片，主機板研發涵蓋 AMD 與 Intel 平台。承啟向 Colorful Technology Co., Ltd. 銷售商品並合作開發產品，另委託香港七彩虹禹貢科技有限公司代理採購顯示卡原物料。承啟透過深圳景弘持有的 AI 伺服器業者思騰合力及其相關事業股權，已於 2026 年 10 月 23 日完成移轉。
 segments:
 - evidence_ids:
-  - e1
-  id: seg_peripherals
-  name: 電腦周邊產品
-  period: 2025年度
-  revenue_share_pct: 99.55
+  - e_mix
+  id: graphics_cards
+  name: 顯示卡
+  period: 2026 年前三季本業營收
+  revenue_share_pct: 92
 - evidence_ids:
-  - e2
-  id: seg_other
-  name: 其他
-  period: 2025年度
-  revenue_share_pct: 0.45
+  - e_mix
+  id: motherboards
+  name: 主機板
+  period: 2026 年前三季本業營收
+  revenue_share_pct: 6
+- evidence_ids:
+  - e_mix
+  id: peripherals_services
+  name: 周邊產品及勞務
+  period: 2026 年前三季本業營收
+  revenue_share_pct: 2
 main_theme: theme.ai_server
 themes:
 - also: []
-  stage: assembly
+  stage: components
   theme: theme.ai_server
-  tier: downstream
+  tier: midstream
+- also: []
+  stage: components
+  theme: theme.nvidia
+  tier: midstream
 relations:
-  subsidiaries:
-  - as_of: '2026-06-30'
+  competitors:
+  - as_of: 2026-08
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 直接持股100%之子公司
+    detail: GeForce RTX 5070 Ti 顯示卡
     details:
-    - 直接持股100%之子公司
-    edge: ed641c254b287
+    - GeForce RTX 5070 Ti 顯示卡
+    edge: e40f40ed8cb3f
     evidence_level: primary
-    id: org.shenzhen-jinghong-digital-research-services
+    id: tw.2357
+    name: 華碩
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2026-08
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: GeForce RTX 5070 Ti 顯示卡
+    details:
+    - GeForce RTX 5070 Ti 顯示卡
+    edge: eac1cb1437bda
+    evidence_level: primary
+    id: tw.2376
+    name: 技嘉
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2026-08
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: GeForce RTX 5070 Ti 顯示卡
+    details:
+    - GeForce RTX 5070 Ti 顯示卡
+    edge: ed4d449414e7a
+    evidence_level: primary
+    id: tw.2377
+    name: 微星
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  customers:
+  - as_of: '2026-09-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 商品銷售及顯示卡代工
+    details:
+    - 商品銷售及顯示卡代工
+    edge: ed69c076c8af7
+    evidence_level: primary
+    id: org.colorful-technology
+    name: Colorful Technology Co., Ltd.
+    ranking_basis: disclosed
+    share_basis: revenue
+    share_pct: 8.22
+    weight: 1
+  - as_of: '2026-09-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 關係人商品銷售
+    details:
+    - 關係人商品銷售
+    edge: e74cd6fbbd711
+    evidence_level: primary
+    id: org.hong-kong-colorful-yugong
+    name: 香港七彩虹禹貢科技有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  parents:
+  - as_of: '2026-09-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 間接持股及控制關係
+    details:
+    - 間接持股及控制關係
+    edge: ea714aae93cb9
+    evidence_level: primary
+    id: org.colorful-group
+    name: 七彩虹集團
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  partners:
+  - as_of: '2026-09-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 板卡共同開發及上市宣傳
+    details:
+    - 板卡共同開發及上市宣傳
+    edge: ed55e62715888
+    evidence_level: primary
+    id: org.colorful-technology
+    name: Colorful Technology Co., Ltd.
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2025-05
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: AM5 系列主機板開發
+    details:
+    - AM5 系列主機板開發
+    edge: e259a59be6f03
+    evidence_level: primary
+    id: us.AMD
+    name: AMD
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  subsidiaries:
+  - as_of: '2026-09-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 全資研發子公司
+    details:
+    - 全資研發子公司
+    edge: e830ef4d3abad
+    evidence_level: primary
+    id: org.shenzhen-jinghong
     name: 深圳市景弘數字研發服務有限公司
     ranking_basis: unranked
     share_basis: null
     share_pct: null
     weight: 1
-  - as_of: '2026-06-30'
+  - as_of: '2026-09-30'
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 透過深圳景弘間接持股51%之待售子公司
+    detail: 已出售的原間接子公司
     details:
-    - 透過深圳景弘間接持股51%之待售子公司
-    edge: e67c8d18f7d1f
+    - 已出售的原間接子公司
+    edge: e897e9c3d1d70
     evidence_level: primary
-    id: org.sitonholy-tianjin-technology
-    name: 思騰合力(天津)科技有限公司
+    id: org.sitonholy-tianjin
+    name: 思騰合力（天津）科技有限公司
     ranking_basis: unranked
     share_basis: null
     share_pct: null
     weight: 1
+  suppliers:
+  - as_of: '2026-09-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 代理採購顯示卡原物料
+    details:
+    - 代理採購顯示卡原物料
+    edge: e60ee07daa38e
+    evidence_level: primary
+    id: org.hong-kong-colorful-yugong
+    name: 香港七彩虹禹貢科技有限公司
+    ranking_basis: disclosed
+    share_basis: purchases
+    share_pct: 12.46
+    weight: 1
+  - as_of: 2026-06
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 電子零組件
+    details:
+    - 電子零組件
+    edge: ea62cc866ea24
+    evidence_level: primary
+    id: org.dragon-york
+    name: DRAGON YORK
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2026-06
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 電子零組件
+    details:
+    - 電子零組件
+    edge: ecf0362654041
+    evidence_level: primary
+    id: org.glory-rich
+    name: Glory Rich
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2026-06
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 電子零組件
+    details:
+    - 電子零組件
+    edge: e5ef6546616a0
+    evidence_level: primary
+    id: org.superway
+    name: Superway
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2025-08
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 晶片供應，113 年年報揭露
+    details:
+    - 晶片供應，113 年年報揭露
+    edge: ec65f1c5ab1fb
+    evidence_level: primary
+    id: us.NVDA
+    name: NVIDIA
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  transactions:
+  - amount: null
+    as_of: '2026-10-23'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 原間接子公司設立全資子公司
+    details:
+    - 原間接子公司設立全資子公司
+    edge: eacef4b8ebd59
+    event_date: null
+    events:
+    - amount: null
+      detail: 原間接子公司設立全資子公司
+      event_date: null
+    evidence_level: primary
+    id: org.tianjin-siteng-zhiyuan
+    name: 天津思騰致遠科技有限公司
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: 人民幣167,000,000元
+    as_of: '2026-10-23'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 出售思騰合力 51% 股權及相關轉投資事業
+    details:
+    - 出售思騰合力 51% 股權及相關轉投資事業
+    edge: e702542aa8482
+    event_date: '2026-10-08'
+    events:
+    - amount: 人民幣167,000,000元
+      detail: 出售思騰合力 51% 股權及相關轉投資事業
+      event_date: '2026-10-08'
+    evidence_level: primary
+    id: org.思騰匯智-天津-企業管理合夥企業-有限合夥-天津群創貳號企業管理諮詢中心-有限合夥-天津群創參號
+    name: 思騰匯智(天津)企業管理合夥企業(有限合夥)、天津群創貳號企業管理諮詢中心(有限合夥)、天津群創參號企業管理諮詢中心(有限合夥)、天津群創肆號企業管理諮詢中心(有限合夥)
+    ranking_basis: unranked
+    role: seller
+    share_basis: null
+    share_pct: null
+    weight: 1
+unresolved_mentions:
+- 114 年年報代碼 KH20260312-14361 的主要銷貨客戶
+- 114 年年報代碼 003740、003207、005507、005505 的…
+- 顯示卡用 GDDR7 顯示記憶體供應商
+- 顯示卡用印刷電路板供應商
+- 印度大型商用電腦品牌 ODM 客戶
 website: www.chaintech.com.tw
 tax_id: '22332192'
 incorporated: '1986-11-17'
 listed: '2000-09-11'
-as_of: '2026-10-23'
+as_of: '2026-12-27'
 confidence: ai_cross_checked
 has_research: true
 evidence:
-  tw.2425#e1:
-    locator: 印刷頁53／PDF第57頁，114年度營業比重表；金額單位為新台幣仟元，比重單位為%
-    published_date: null
-    publisher: 承啟科技股份有限公司
-    quote_check: not_found
-    title: 承啟科技股份有限公司114年度年報
-    url: https://doc.twse.com.tw/server-java/t57sb01?co_id=2425&colorchg=1&filename=2025_2425_20260616F04.pdf&kind=F&step=9
-  tw.2425#e10:
-    locator: PDF第14頁註1及第33頁，思騰合力天津及其子公司之待出售處分群組說明
-    published_date: null
-    publisher: 承啟科技股份有限公司
-    quote_check: not_found
-    title: 承啟科技股份有限公司及子公司115年及114年第二季合併財務報告
-    url: https://doc.twse.com.tw/server-java/t57sb01?co_id=2425&colorchg=1&filename=202602_2425_AI1.pdf&kind=A&step=9
-  tw.2425#e2:
-    locator: 印刷頁53／PDF第57頁，114年度營業比重表，其他項目
-    published_date: null
-    publisher: 承啟科技股份有限公司
-    quote_check: not_found
-    title: 承啟科技股份有限公司114年度年報
-    url: https://doc.twse.com.tw/server-java/t57sb01?co_id=2425&colorchg=1&filename=2025_2425_20260616F04.pdf&kind=F&step=9
-  tw.2425#e3:
-    locator: 印刷頁61／PDF第65頁，主機板及顯示卡業務說明
-    published_date: null
-    publisher: 承啟科技股份有限公司
-    quote_check: not_found
-    title: 承啟科技股份有限公司114年度年報
-    url: https://doc.twse.com.tw/server-java/t57sb01?co_id=2425&colorchg=1&filename=2025_2425_20260616F04.pdf&kind=F&step=9
-  tw.2425#e4:
-    locator: 印刷頁53／PDF第57頁，目前產品及服務項目
-    published_date: null
-    publisher: 承啟科技股份有限公司
-    quote_check: not_found
-    title: 承啟科技股份有限公司114年度年報
-    url: https://doc.twse.com.tw/server-java/t57sb01?co_id=2425&colorchg=1&filename=2025_2425_20260616F04.pdf&kind=F&step=9
-  tw.2425#e5:
-    locator: 記者方韋傑報導，研發布局及電源團隊段落
-    published_date: '2025-12-22'
-    publisher: 自由時報
+  tw.2425#e_amd_cooperation:
+    locator: 報導內文，主機板研發
+    published_date: '2025-05-12'
+    publisher: 自由財經
     quote_check: found
-    title: 承啟AI營收貢獻拉升 力拚Q4損平、明年轉虧為盈
-    url: https://ec.ltn.com.tw/amp/article/breakingnews/5286152
-  tw.2425#e6:
-    locator: PDF第14頁，附註四(三)2列入合併財務報告之子公司，第一列投資公司及子公司名稱
+    title: 焦點股》承啟：4月營收創佳績 猛飆漲停
+    url: https://ec.ltn.com.tw/article/breakingnews/5040053
+  tw.2425#e_apaq_july:
+    locator: 補充公告第 1 至 3 項及第 11 項
+    published_date: '2024-07-31'
+    publisher: 公開資訊觀測站，MoneyDJ 刊載
+    quote_check: found
+    title: 承啟5/7~7/31處分鈺邦978,000股，交易總金額約1.17億元
+    url: https://www.moneydj.com/KMDJ/news/newsviewer.aspx?a=3b4e26a8-741b-421e-9877-d59e265acbd4
+  tw.2425#e_apaq_may:
+    locator: 公告第 1 至 3 項及第 11 項
+    published_date: '2024-05-06'
+    publisher: 公開資訊觀測站，MoneyDJ 刊載
+    quote_check: found
+    title: 承啟4/23~5/6處分鈺邦193.8萬股，交易總額約2.41億元
+    url: https://www.moneydj.com/KMDJ/news/newsviewer.aspx?a=65268c9f-e187-4cba-a376-a2dec177913f
+  tw.2425#e_asus:
+    locator: 產品名稱
     published_date: null
+    publisher: 華碩
+    quote_check: found
+    title: ASUS Prime GeForce RTX™ 5070 Ti 16GB GDDR7 OC 超頻版
+    url: https://www.asus.com/tw/motherboards-components/graphics-cards/prime/prime-rtx5070ti-o16g/
+  tw.2425#e_board_platforms:
+    locator: 印刷頁 54，計畫開發之新產品及服務，主機板
+    published_date: '2026-06-16'
+    publisher: 承啟科技股份有限公司
+    quote_check: found
+    title: 承啟科技股份有限公司 114 年年報
+    url: https://www.chaintech.com.tw/uploads/files/2026/06/20260616164009778841.pdf#page=58
+  tw.2425#e_board_process:
+    locator: 印刷頁 65，主要產品之產製過程，SMT 及 DIP 製程圖
+    published_date: '2026-06-16'
+    publisher: 承啟科技股份有限公司
+    quote_check: found
+    title: 承啟科技股份有限公司 114 年年報
+    url: https://www.chaintech.com.tw/uploads/files/2026/06/20260616164009778841.pdf#page=69
+  tw.2425#e_chip_2025:
+    locator: 印刷頁 66，主要原料供應狀況，晶片列
+    published_date: '2026-06-16'
+    publisher: 承啟科技股份有限公司
+    quote_check: found
+    title: 承啟科技股份有限公司 114 年年報
+    url: https://www.chaintech.com.tw/uploads/files/2026/06/20260616164009778841.pdf#page=70
+  tw.2425#e_colorful_development:
+    locator: 第 50 頁，關係人交易，廣告費
+    published_date: '2026-11-13'
+    publisher: 承啟科技股份有限公司
+    quote_check: found
+    title: 承啟科技股份有限公司及子公司 115 年第三季合併財報
+    url: https://www.chaintech.com.tw/uploads/files/2026/11/20261113154948519540.pdf#page=50
+  tw.2425#e_colorful_exhibit:
+    locator: 報導內文，顯示卡展品
+    published_date: '2025-05-23'
+    publisher: 鉅亨網
+    quote_check: found
+    title: 〈COMPUTEX〉承啟主機板切入商用電腦市場 印度韓國成主要出海據點
+    url: https://news.cnyes.com/news/id/5991173
+  tw.2425#e_colorful_sales:
+    locator: 第 48 頁，關係人交易，繼續營業單位營業收入
+    published_date: '2026-11-13'
+    publisher: 承啟科技股份有限公司
+    quote_check: found
+    title: 承啟科技股份有限公司及子公司 115 年第三季合併財報
+    url: https://www.chaintech.com.tw/uploads/files/2026/11/20261113154948519540.pdf#page=48
+  tw.2425#e_colorful_share:
+    locator: 附表二，承啟對 Colorful Technology Co., Ltd. 銷貨列，佔總銷貨之比率
+    published_date: '2026-11-13'
     publisher: 承啟科技股份有限公司
     quote_check: not_found
-    title: 承啟科技股份有限公司及子公司115年及114年第二季合併財務報告
-    url: https://doc.twse.com.tw/server-java/t57sb01?co_id=2425&colorchg=1&filename=202602_2425_AI1.pdf&kind=A&step=9
-  tw.2425#e7:
-    locator: PDF第14頁，深圳景弘同列持股欄，依次為115年6月30日、114年12月31日及114年6月30日
+    title: 承啟科技股份有限公司及子公司 115 年第三季合併財報
+    url: https://www.chaintech.com.tw/uploads/files/2026/11/20261113154948519540.pdf#page=63
+  tw.2425#e_component_suppliers:
+    locator: 印刷頁 66，主要原料供應狀況，電子類零組件列
+    published_date: '2026-06-16'
+    publisher: 承啟科技股份有限公司
+    quote_check: found
+    title: 承啟科技股份有限公司 114 年年報
+    url: https://www.chaintech.com.tw/uploads/files/2026/06/20260616164009778841.pdf#page=70
+  tw.2425#e_disposal_buyers:
+    locator: 公告第 5 項，股權受讓對象
+    published_date: '2026-10-08'
+    publisher: 公開資訊觀測站，Open Data 開放資料查詢整合刊載
+    quote_check: found
+    title: 承啟出售思騰合力及相關轉投資事業體全部股權並完成簽約公告
+    url: https://www.opendata.vip/zh-CN/stocks/listedCompanyNewsInfo/37285
+  tw.2425#e_disposal_close:
+    locator: 第 5 頁，會計師核閱報告強調事項
+    published_date: '2026-11-13'
+    publisher: 承啟科技股份有限公司
+    quote_check: found
+    title: 承啟科技股份有限公司及子公司 115 年第三季合併財報
+    url: https://www.chaintech.com.tw/uploads/files/2026/11/20261113154948519540.pdf#page=5
+  tw.2425#e_disposal_start:
+    locator: 公司沿革，2024 年
     published_date: null
     publisher: 承啟科技股份有限公司
-    quote_check: not_found
-    title: 承啟科技股份有限公司及子公司115年及114年第二季合併財務報告
-    url: https://doc.twse.com.tw/server-java/t57sb01?co_id=2425&colorchg=1&filename=202602_2425_AI1.pdf&kind=A&step=9
-  tw.2425#e8:
-    locator: PDF第14頁，附註四(三)2子公司表第二列，深圳景弘為投資公司
+    quote_check: found
+    title: 走進承啟
+    url: https://www.chaintech.com.tw/Chaintech.aspx?cid=3179
+  tw.2425#e_disposal_terms:
+    locator: 公告第 1 至 6 項，標的、董事會日期、對價及交易相對人
+    published_date: '2026-08-18'
+    publisher: 公開資訊觀測站，鉅亨網刊載
+    quote_check: found
+    title: 承啟代子公司景弘公告擬出售思騰合力及其相關轉投資事業體全部股權
+    url: https://news.cnyes.com/news/id/6580580
+  tw.2425#e_gddr:
+    locator: 印刷頁 54，RTX 50 系列說明
+    published_date: '2026-06-16'
+    publisher: 承啟科技股份有限公司
+    quote_check: found
+    title: 承啟科技股份有限公司 114 年年報
+    url: https://www.chaintech.com.tw/uploads/files/2026/06/20260616164009778841.pdf#page=58
+  tw.2425#e_gigabyte:
+    locator: 產品特色
+    published_date: null
+    publisher: 技嘉科技
+    quote_check: unreachable
+    title: GeForce RTX™ 5070 Ti GAMING OC 16G 顯示卡
+    url: https://www.gigabyte.com/tw/Graphics-Card/GV-N507TGAMING-OC-16GD
+  tw.2425#e_gpu_use:
+    locator: 法說會報導，顯卡晶片來源
+    published_date: '2026-12-14'
+    publisher: 經濟日報
+    quote_check: found
+    title: 承啟聚焦中高階產品
+    url: https://money.udn.com/money/amp/story/5710/9939796
+  tw.2425#e_group_control:
+    locator: 第 32 頁，關係人交易
     published_date: null
     publisher: 承啟科技股份有限公司
-    quote_check: not_found
-    title: 承啟科技股份有限公司及子公司115年及114年第二季合併財務報告
-    url: https://doc.twse.com.tw/server-java/t57sb01?co_id=2425&colorchg=1&filename=202602_2425_AI1.pdf&kind=A&step=9
-  tw.2425#e9:
-    locator: PDF第14頁，思騰合力天津同列持股欄，依次為115年6月30日、114年12月31日及114年6月30日
+    quote_check: found
+    title: 承啟科技股份有限公司及子公司 106 年第一季合併財報
+    url: https://www.chaintech.com.tw/administration/files/20170516060248.pdf#page=32
+  tw.2425#e_group_holding:
+    locator: 第 11 頁，公司沿革
+    published_date: '2026-11-13'
+    publisher: 承啟科技股份有限公司
+    quote_check: found
+    title: 承啟科技股份有限公司及子公司 115 年第三季合併財報
+    url: https://www.chaintech.com.tw/uploads/files/2026/11/20261113154948519540.pdf#page=11
+  tw.2425#e_mix:
+    locator: 法說會報導，產品營收結構
+    published_date: '2026-12-14'
+    publisher: MoneyDJ新聞，台視財經刊載
+    quote_check: found
+    title: 承啟明年顯卡看量縮價揚，新設AI部門拓商機
+    url: https://www.ttv.com.tw/finance/view/122026141605CEC01CD0BE7F41FBAFEF0BD03FA415500A4C/587
+  tw.2425#e_msi:
+    locator: Graphics Cards，產品名稱
+    published_date: null
+    publisher: MSI
+    quote_check: unreachable
+    title: MSI GeForce RTX™ 5070 Ti 16G GAMING TRIO OC
+    url: https://www.msi.com/Graphics-Card/GeForce-RTX-5070-Ti-16G-GAMING-TRIO-OC/
+  tw.2425#e_no_ai_server_revenue:
+    locator: 法說會報導，AI 業務
+    published_date: '2026-12-14'
+    publisher: MoneyDJ新聞，台視財經刊載
+    quote_check: found
+    title: 承啟明年顯卡看量縮價揚，新設AI部門拓商機
+    url: https://www.ttv.com.tw/finance/view/122026141605CEC01CD0BE7F41FBAFEF0BD03FA415500A4C/587
+  tw.2425#e_nvidia_2024:
+    locator: 印刷頁 59，主要原料供應狀況，晶片列的供應商欄
+    published_date: '2025-08-08'
+    publisher: 承啟科技股份有限公司
+    quote_check: found
+    title: 承啟科技股份有限公司 113 年年報
+    url: https://www.chaintech.com.tw/uploads/files/2025/08/20250808151513941518.pdf#page=66
+  tw.2425#e_outsource:
+    locator: 印刷頁 64，因應對策
+    published_date: '2026-06-16'
+    publisher: 承啟科技股份有限公司
+    quote_check: found
+    title: 承啟科技股份有限公司 114 年年報
+    url: https://www.chaintech.com.tw/uploads/files/2026/06/20260616164009778841.pdf#page=68
+  tw.2425#e_pcb:
+    locator: 景弘研發中心，顯示卡技術
     published_date: null
     publisher: 承啟科技股份有限公司
+    quote_check: found
+    title: 承啟科技支援體系
+    url: https://www.chaintech.com.tw/support.aspx?cid=3185&type=0
+  tw.2425#e_peers:
+    locator: 報導開頭，顯卡市場及板卡業者
+    published_date: '2026-08-10'
+    publisher: 經濟日報
+    quote_check: found
+    title: 顯卡又漲價了！承啟成隱藏版贏家 老板卡廠如何站上浪尖？
+    url: https://money.udn.com/money/story/11162/9683211?from=edn_VIP_index_side
+  tw.2425#e_power_spec:
+    locator: 第 11 頁，CRPS 電源研發成果
+    published_date: '2025-12-19'
+    publisher: 承啟科技股份有限公司
     quote_check: not_found
-    title: 承啟科技股份有限公司及子公司115年及114年第二季合併財務報告
-    url: https://doc.twse.com.tw/server-java/t57sb01?co_id=2425&colorchg=1&filename=202602_2425_AI1.pdf&kind=A&step=9
+    title: 承啟法人說明會簡報英文版
+    url: https://www.chaintech.com.tw/uploads/files/2025/12/20251219164940452523.pdf#page=11
+  tw.2425#e_power_use:
+    locator: 報導內文，電源應用範圍
+    published_date: '2025-06-20'
+    publisher: MoneyDJ新聞
+    quote_check: found
+    title: 承啟切入AI伺服器/工作站電源，拚Q3出貨
+    url: https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=978d0b7b-1d6e-4e2e-9b4b-4726befe1982
+  tw.2425#e_rtx_product:
+    locator: 第 15 頁，顯示卡產品
+    published_date: '2025-12-19'
+    publisher: 承啟科技股份有限公司
+    quote_check: found
+    title: 承啟法人說明會簡報英文版
+    url: https://www.chaintech.com.tw/uploads/files/2025/12/20251219164940452523.pdf#page=15
+  tw.2425#e_server_catalog:
+    locator: 我們的產品
+    published_date: null
+    publisher: 承啟科技股份有限公司
+    quote_check: found
+    title: 承啟科技股份有限公司首頁
+    url: https://www.chaintech.com.tw/
+  tw.2425#e_server_specs:
+    locator: 通用伺服器產品介紹
+    published_date: null
+    publisher: 承啟科技股份有限公司
+    quote_check: found
+    title: 承啟科技通用伺服器
+    url: https://www.chaintech.com.tw/AiServer.aspx?cid=3363
+  tw.2425#e_sitonholy_ai:
+    locator: 印刷頁 54，AI 伺服器及系統整合
+    published_date: '2026-06-16'
+    publisher: 承啟科技股份有限公司
+    quote_check: found
+    title: 承啟科技股份有限公司 114 年年報
+    url: https://www.chaintech.com.tw/uploads/files/2026/06/20260616164009778841.pdf#page=58
+  tw.2425#e_subsidiaries:
+    locator: 第 14 頁，列入合併財務報告之子公司，深圳景弘及思騰合力列
+    published_date: '2026-11-13'
+    publisher: 承啟科技股份有限公司
+    quote_check: found
+    title: 承啟科技股份有限公司及子公司 115 年第三季合併財報
+    url: https://www.chaintech.com.tw/uploads/files/2026/11/20261113154948519540.pdf#page=14
+  tw.2425#e_yugong_procurement:
+    locator: 附表二，香港七彩虹禹貢科技有限公司進貨列及註 3
+    published_date: '2026-08-26'
+    publisher: 承啟科技股份有限公司
+    quote_check: found
+    title: 承啟科技股份有限公司及子公司 115 年第二季合併財報
+    url: https://www.chaintech.com.tw/uploads/files/2026/08/20260826100146301506.pdf#page=62
+  tw.2425#e_yugong_sales:
+    locator: 第 48 頁，關係人交易，繼續營業單位營業收入
+    published_date: '2026-11-13'
+    publisher: 承啟科技股份有限公司
+    quote_check: not_found
+    title: 承啟科技股份有限公司及子公司 115 年第三季合併財報
+    url: https://www.chaintech.com.tw/uploads/files/2026/11/20261113154948519540.pdf#page=48
+  tw.2425#e_yugong_share:
+    locator: 附表二，香港七彩虹禹貢科技有限公司進貨列，佔總進貨之比率
+    published_date: '2026-11-13'
+    publisher: 承啟科技股份有限公司
+    quote_check: not_found
+    title: 承啟科技股份有限公司及子公司 115 年第三季合併財報
+    url: https://www.chaintech.com.tw/uploads/files/2026/11/20261113154948519540.pdf#page=63
+  tw.2425#e_zhiyuan:
+    locator: 第 14 頁，子公司列表及註 2
+    published_date: '2026-08-26'
+    publisher: 承啟科技股份有限公司
+    quote_check: found
+    title: 承啟科技股份有限公司及子公司 115 年第二季合併財報
+    url: https://www.chaintech.com.tw/uploads/files/2026/08/20260826100146301506.pdf#page=14

@@ -17,50 +17,102 @@ industry:
   l3: dist.components
   l3_name: 電子零組件通路
   l3_name_en: Electronic Components Distribution
-primary_chain_position: not_applicable
-summary_short: 代理銷售連接器、線材、聲學元件及PCB與IC載板製程設備。
-summary_long: 好德科技以電子零組件與製程設備代理銷售為主要業務。2025年度連接器、軟排線與電聲商品等占營收97.68%，PCB板及IC載板設備與相關材料占2.32%。主要代理產品包括連接器、高速傳輸線材、MEMS微型麥克風、邊緣AI決策晶片，以及錫球壓平機與覆晶載板切割機。年報將AI載板設備及ABF載板應用列為開發方向。集團直接持有致德電子、好德國際及昆山好竹三家子公司各100%股權。
+primary_chain_position: midstream
+summary_short: 以連接器、軟排線及聲學元件代理銷售為主，另代理PCB與IC載板設備及材料。
+summary_long: 好德科技主要代理銷售電子零組件。2025 年連接器、軟排線及電聲商品等占營收 97.68%，PCB 與 IC 載板設備及相關材料占 2.32%。零組件代理線包括日本航空電子的連接器、住友電工的高速線材，以及 Syntiant 的 MEMS 微型麥克風與邊緣 AI 處理器。設備業務代理 Canon Machinery 的錫球壓平機和覆晶載板切割機，應用於載板製程。集團透過香港致德持有深圳好竹，並透過薩摩亞好德國際持有上海好竹與好德越南。
 segments:
 - evidence_ids:
-  - e1
-  id: seg_components
-  name: 連接器、軟排線、電聲商品等
+  - e03
+  - e04
+  - e05
+  id: components
+  name: 電子零組件代理
   period: '2025'
   revenue_share_pct: 97.68
 - evidence_ids:
-  - e1
-  id: seg_equipment
-  name: 國內外PCB板及IC載板設備及相關材料
+  - e03
+  - e04
+  - e06
+  id: equipment_materials
+  name: PCB及IC載板設備與相關材料
   period: '2025'
   revenue_share_pct: 2.32
-main_theme: theme.abf
+main_theme: theme.ev
 themes:
+- also: []
+  stage: parts
+  theme: theme.ev
+  tier: midstream
 - also: []
   stage: materials
   theme: theme.abf
   tier: upstream
 relations:
-  subsidiaries:
-  - as_of: '2025-12-31'
+  customers:
+  - as_of: '2026-09-30'
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 直接持股100%的子公司
+    detail: 關係人銷貨
     details:
-    - 直接持股100%的子公司
-    edge: e08386cb6afc8
+    - 關係人銷貨
+    - 關係人進貨
+    edge: ed622ace8a5a6
     evidence_level: primary
-    id: org.giteh-electronic-industries
+    id: tw.5353
+    name: 台林
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 2
+  - as_of: '2004-03-25'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: IC載板濕製程設備的歷史採用
+    details:
+    - IC載板濕製程設備的歷史採用
+    edge: e34fce4ec732e
+    evidence_level: media
+    id: tw.3037
+    name: 欣興
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2004-03-01'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: PCB及IC載板製程設備的歷史客戶
+    details:
+    - PCB及IC載板製程設備的歷史客戶
+    edge: e52dd0cafd376
+    evidence_level: media
+    id: tw.8046
+    name: 南電
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  subsidiaries:
+  - as_of: '2025-09-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 香港直接子公司
+    details:
+    - 香港直接子公司
+    edge: e79cfcc31237e
+    evidence_level: primary
+    id: org.giteh-electronics
     name: 致德電子實業有限公司
     ranking_basis: unranked
     share_basis: null
     share_pct: null
     weight: 1
-  - as_of: '2025-12-31'
+  - as_of: '2025-09-30'
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 直接持股100%的子公司
+    detail: 薩摩亞直接子公司
     details:
-    - 直接持股100%的子公司
+    - 薩摩亞直接子公司
     edge: e364eb377d761
     evidence_level: primary
     id: org.howteh-international
@@ -69,26 +121,69 @@ relations:
     share_basis: null
     share_pct: null
     weight: 1
-  - as_of: '2025-12-31'
+  - as_of: '2025-09-30'
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 直接持股100%的子公司
+    detail: 好德國際旗下越南子公司
     details:
-    - 直接持股100%的子公司
-    edge: e1bcd557804de
+    - 好德國際旗下越南子公司
+    edge: e1ab5fe3faf55
     evidence_level: primary
-    id: org.kunshan-howteh-international-trading
+    id: org.howteh-vietnam
+    name: 好德越南有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2025-09-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 昆山直接子公司
+    details:
+    - 昆山直接子公司
+    edge: ed8e9d8a531ab
+    evidence_level: primary
+    id: org.kunshan-howteh
     name: 昆山好竹國際貿易有限公司
     ranking_basis: unranked
     share_basis: null
     share_pct: null
     weight: 1
-  suppliers:
-  - as_of: '2025-12-02'
+  - as_of: '2025-09-30'
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 採購及代理MOSFET
+    detail: 好德國際旗下上海子公司
     details:
+    - 好德國際旗下上海子公司
+    edge: e1cc457d709e2
+    evidence_level: primary
+    id: org.shanghai-howteh
+    name: 上海好竹國際貿易有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2025-09-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 香港致德旗下深圳子公司
+    details:
+    - 香港致德旗下深圳子公司
+    edge: e0121addde47b
+    evidence_level: primary
+    id: org.shenzhen-howteh
+    name: 深圳好竹科技有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  suppliers:
+  - as_of: 2026-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: MOSFET等功率半導體代理
+    details:
+    - MOSFET等功率半導體代理
     - 採購及代理MOSFET
     edge: efdfef9203184
     evidence_level: primary
@@ -97,68 +192,442 @@ relations:
     ranking_basis: unranked
     share_basis: null
     share_pct: null
+    weight: 2
+  - as_of: 2026-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 乙太網路實體層與交換器晶片代理
+    details:
+    - 乙太網路實體層與交換器晶片代理
+    edge: e06c65381d7c0
+    evidence_level: primary
+    id: cn.688515
+    name: 裕太微電子股份有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
     weight: 1
+  - as_of: 2026-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 音訊、電源管理及訊號鏈IC代理
+    details:
+    - 音訊、電源管理及訊號鏈IC代理
+    edge: ef7525f5c2aba
+    evidence_level: primary
+    id: cn.688798
+    name: 上海艾為電子技術股份有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2026-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 高速傳輸線材、FFC與軟板代理
+    details:
+    - 高速傳輸線材、FFC與軟板代理
+    edge: e2fc0ac2b6231
+    evidence_level: primary
+    id: jp.5802
+    name: 住友電気工業株式会社
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2026-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: JAE連接器代理
+    details:
+    - JAE連接器代理
+    edge: ece73857c7c37
+    evidence_level: primary
+    id: jp.6807
+    name: 日本航空電子工業株式会社
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2026-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 錫球壓平與覆晶載板切割設備代理
+    details:
+    - 錫球壓平與覆晶載板切割設備代理
+    edge: e2612f70eca9d
+    evidence_level: primary
+    id: org.canon-machinery
+    name: Canon Machinery Inc.
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2026-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 平衡電樞聲學元件代理
+    details:
+    - 平衡電樞聲學元件代理
+    edge: eb06dd36a284f
+    evidence_level: primary
+    id: org.knowles-electronics-taiwan
+    name: 台灣樓氏電子工業股份有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2026-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: MEMS麥克風與NDP處理器代理
+    details:
+    - MEMS麥克風與NDP處理器代理
+    edge: ed7bc0072ca9f
+    evidence_level: primary
+    id: org.syntiant
+    name: Syntiant Corp.
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2025-12-02'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 快閃記憶體控制器及相關產品代理
+    details:
+    - 快閃記憶體控制器及相關產品代理
+    edge: e15969fc203c7
+    evidence_level: primary
+    id: us.SIMO
+    name: 慧榮科技
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  transactions:
+  - amount: 新台幣711,485元
+    as_of: '2026-11-11'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 2024年辦公室使用權資產取得
+    details:
+    - 2024年辦公室使用權資產取得
+    - 2026年辦公室使用權資產取得
+    edge: e35fbb499e39c
+    event_date: '2024-11-13'
+    events:
+    - amount: 新台幣710,443元
+      detail: 2026年辦公室使用權資產取得
+      event_date: '2026-11-11'
+    - amount: 新台幣711,485元
+      detail: 2024年辦公室使用權資產取得
+      event_date: '2024-11-13'
+    evidence_level: primary
+    id: tw.5353
+    name: 台林
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: null
+    as_of: 2024-10
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 南港玉成段合建分屋與產權移轉
+    details:
+    - 南港玉成段合建分屋與產權移轉
+    edge: e1afab8ee2707
+    event_date: null
+    events:
+    - amount: null
+      detail: 南港玉成段合建分屋與產權移轉
+      event_date: null
+    evidence_level: primary
+    id: tw.5534
+    name: 長虹
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+unresolved_mentions:
+- IC 載板設備的現行採購客戶，包含未具名的 ABF 載板廠。
+- 2024 年度年報以 D 公司代稱的主要銷貨客戶，以及以 A、B、C 公司代稱…
+- 2025 年法說會所稱導入住友高速軟排線的下一世代筆電客戶，採購法人未具名。
+- 2025 年合建換入房屋的自然人買方。
 website: https://www.howteh.com.tw
 tax_id: '20799897'
 incorporated: '1978-09-23'
 listed: '2004-03-25'
-as_of: '2026-10-23'
+as_of: '2026-12-27'
 confidence: ai_cross_checked
 has_research: true
 evidence:
-  tw.3114#e1:
-    locator: 印刷頁56，營運概況／業務範圍／營業比重
+  tw.3114#e03:
+    locator: 營收比重欄
+    published_date: null
+    publisher: 元富證券
+    quote_check: found
+    title: 好德個股基本資料
+    url: https://newjust.masterlink.com.tw/z/zc/zca/zca_3114.djhtm
+  tw.3114#e04:
+    locator: 114年度營收分布表，電子零組件列為97.68%，設備及相關材料列為2.32%
+    published_date: null
+    publisher: 樹懶生活
+    quote_check: found
+    title: 3114 好德年報查詢
+    url: https://stock.treelazy.com/stock/3114
+  tw.3114#e05:
+    locator: 附件一，113年度營業報告書，未來市場分析
     published_date: null
     publisher: 好德科技股份有限公司
     quote_check: found
-    title: 好德科技股份有限公司2025年報
-    url: https://www.howteh.com.tw/assets/pdf/2026/2025%E5%B9%B4%E5%A0%B1.pdf
-  tw.3114#e2:
-    locator: 產品介紹
+    title: 114年股東常會議事錄
+    url: https://www.howteh.com.tw/assets/pdf/2025/2025%E8%82%A1%E6%9D%B1%E6%9C%83%E8%AD%B0%E4%BA%8B%E9%8C%84.pdf#page=4
+  tw.3114#e06:
+    locator: 第101頁，依產品類別之主要產品產量
+    published_date: null
+    publisher: 好德科技股份有限公司
+    quote_check: not_found
+    title: 2024年永續報告書
+    url: https://www.howteh.com.tw/assets/pdf/2024/2024_ESGreport.pdf#page=101
+  tw.3114#e07:
+    locator: 代理說明及商品名稱
     published_date: null
     publisher: 好德科技股份有限公司
     quote_check: found
-    title: JAE | 合作夥伴 | 好德科技股份有限公司
-    url: https://www.howteh.com.tw/product-partner-jae.html
-  tw.3114#e3:
-    locator: 產品介紹
-    published_date: null
-    publisher: 好德科技股份有限公司
-    quote_check: found
-    title: 住友電工 | 合作夥伴 | 好德科技股份有限公司
-    url: https://www.howteh.com.tw/product-partner-sumitomo.html
-  tw.3114#e4:
-    locator: 商品名稱，第2項
-    published_date: null
-    publisher: 好德科技股份有限公司
-    quote_check: found
-    title: Knowles | 合作夥伴 | 好德科技股份有限公司
-    url: https://www.howteh.com.tw/product-partner-knowles.html
-  tw.3114#e5:
-    locator: 商品名稱，第1項
-    published_date: null
-    publisher: 好德科技股份有限公司
-    quote_check: found
-    title: SYNTIANT | 合作夥伴 | 好德科技股份有限公司
+    title: 合作夥伴｜SYNTIANT
     url: https://www.howteh.com.tw/product-partner-syntiant.html
-  tw.3114#e6:
-    locator: 商品名稱及應用領域
+  tw.3114#e08:
+    locator: 商品名稱，NDP Chips 與 Sensors
     published_date: null
     publisher: 好德科技股份有限公司
     quote_check: found
-    title: Canon | 合作夥伴 | 好德科技股份有限公司
+    title: 合作夥伴｜SYNTIANT
+    url: https://www.howteh.com.tw/product-partner-syntiant.html
+  tw.3114#e09:
+    locator: 商品名稱
+    published_date: null
+    publisher: 好德科技股份有限公司
+    quote_check: found
+    title: 合作夥伴｜Canon
     url: https://www.howteh.com.tw/product-partner-canon.html
-  tw.3114#e7:
-    locator: 印刷頁4，未來公司發展策略／PCB相關設備開發
+  tw.3114#e10:
+    locator: 代理說明
     published_date: null
     publisher: 好德科技股份有限公司
     quote_check: found
-    title: 好德科技股份有限公司2025年報
-    url: https://www.howteh.com.tw/assets/pdf/2026/2025%E5%B9%B4%E5%A0%B1.pdf
-  tw.3114#e8:
-    locator: 第18頁，合併財務報表編製主體
+    title: 合作夥伴｜Canon
+    url: https://www.howteh.com.tw/product-partner-canon.html
+  tw.3114#e11:
+    locator: 營運成果，設備事業群
+    published_date: '2026-12-23'
+    publisher: 富果直送
+    quote_check: found
+    title: 好德法說會重點內容備忘錄
+    url: https://blog.fugle.tw/post/earnings-call-3114-2026-12-23
+  tw.3114#e12:
+    locator: 服務領域，電子零組件，消費性電子產業
+    published_date: '2025-12-02'
+    publisher: 好德科技股份有限公司
+    quote_check: found
+    title: 2025年12月2日法人說明會簡報
+    url: https://www.howteh.com.tw/assets/pdf/2025/2025%E7%B7%9A%E4%B8%8A%E6%B3%95%E4%BA%BA%E7%B0%A1%E5%A0%B1%E6%AA%94.pdf#page=9
+  tw.3114#e13:
+    locator: 代理說明
     published_date: null
     publisher: 好德科技股份有限公司
     quote_check: found
-    title: 好德科技股份有限公司及子公司民國114年度及113年度合併財務報告
-    url: https://www.howteh.com.tw/assets/pdf/2025/2025%E5%90%88%E4%BD%B5.pdf
+    title: 合作夥伴｜JAE
+    url: https://www.howteh.com.tw/product-partner-jae.html
+  tw.3114#e14:
+    locator: 商号及上場証券取引所
+    published_date: null
+    publisher: 日本航空電子工業株式会社
+    quote_check: unreachable
+    title: 會社概要
+    url: https://www.jae.com/corporate/profile/data/
+  tw.3114#e15:
+    locator: 代理說明及商品名稱
+    published_date: null
+    publisher: 好德科技股份有限公司
+    quote_check: found
+    title: 合作夥伴｜住友電工
+    url: https://www.howteh.com.tw/product-partner-sumitomo.html
+  tw.3114#e16:
+    locator: Worldwide Distribution Network，Global List
+    published_date: null
+    publisher: Syntiant Corp.
+    quote_check: found
+    title: Distributors
+    url: https://www.syntiant.com/sales-support/distributors/
+  tw.3114#e17:
+    locator: 代理說明及商品名稱，平衡電樞技術
+    published_date: null
+    publisher: 好德科技股份有限公司
+    quote_check: found
+    title: 合作夥伴｜Knowles
+    url: https://www.howteh.com.tw/product-partner-knowles.html
+  tw.3114#e18:
+    locator: 代理說明及商品名稱
+    published_date: null
+    publisher: 好德科技股份有限公司
+    quote_check: found
+    title: 合作夥伴｜Awinic
+    url: https://www.howteh.com.tw/product-partner-awinic.html
+  tw.3114#e19:
+    locator: 代理說明及產品
+    published_date: null
+    publisher: 好德科技股份有限公司
+    quote_check: found
+    title: 合作夥伴｜慧榮科技
+    url: https://www.howteh.com.tw/product-partner-siliconmotion.html
+  tw.3114#e20:
+    locator: 各事業群營運摘要，電子零組件
+    published_date: '2025-12-02'
+    publisher: 好德科技股份有限公司
+    quote_check: found
+    title: 2025年12月2日法人說明會簡報
+    url: https://www.howteh.com.tw/assets/pdf/2025/2025%E7%B7%9A%E4%B8%8A%E6%B3%95%E4%BA%BA%E7%B0%A1%E5%A0%B1%E6%AA%94.pdf#page=9
+  tw.3114#e21:
+    locator: 代理說明及產品
+    published_date: null
+    publisher: 好德科技股份有限公司
+    quote_check: found
+    title: 合作夥伴｜博盛
+    url: https://www.howteh.com.tw/product-partner-potens.html
+  tw.3114#e22:
+    locator: 第46頁，2024年度績效成果
+    published_date: null
+    publisher: 好德科技股份有限公司
+    quote_check: found
+    title: 2024年永續報告書
+    url: https://www.howteh.com.tw/assets/pdf/2024/2024_ESGreport.pdf#page=46
+  tw.3114#e23:
+    locator: 代理說明及產品清單
+    published_date: null
+    publisher: 好德科技股份有限公司
+    quote_check: found
+    title: 合作夥伴｜裕太微電子
+    url: https://www.howteh.com.tw/product-partner-motorcomm.html
+  tw.3114#e24:
+    locator: 第36頁，附註七，銷貨收入，台林電通列，金額單位為新台幣千元
+    published_date: '2025-11-12'
+    publisher: 好德科技股份有限公司
+    quote_check: found
+    title: 2025年第三季合併財務報告
+    url: https://www.howteh.com.tw/assets/pdf/2025/2025Q3.pdf#page=36
+  tw.3114#e25:
+    locator: 正文，積體電路載板設備代理段落
+    published_date: '2004-03-25'
+    publisher: IPO贏家
+    quote_check: found
+    title: 生產IC載板營運有潛力／前2月每股獲利1.22元 好德今38元掛牌
+    url: https://www.unlistedstock.com.tw/news/detail/19750030
+  tw.3114#e26:
+    locator: 正文，主辦承銷商說明中的積體電路載板事業處及客戶
+    published_date: '2004-03-01'
+    publisher: IPO贏家
+    quote_check: found
+    title: 好德25日上櫃 今起受理申購
+    url: https://www.unlistedstock.com.tw/ancs/detail/123784
+  tw.3114#e27:
+    locator: 第14頁，合併財務報表編製主體，致德電子列，第54頁附表五列所在地
+    published_date: '2025-11-12'
+    publisher: 好德科技股份有限公司
+    quote_check: found
+    title: 2025年第三季合併財務報告
+    url: https://www.howteh.com.tw/assets/pdf/2025/2025Q3.pdf#page=14
+  tw.3114#e28:
+    locator: 第14頁，合併財務報表編製主體，好德國際列
+    published_date: '2025-11-12'
+    publisher: 好德科技股份有限公司
+    quote_check: found
+    title: 2025年第三季合併財務報告
+    url: https://www.howteh.com.tw/assets/pdf/2025/2025Q3.pdf#page=14
+  tw.3114#e29:
+    locator: 第54頁，附表五，好德國際所在地欄
+    published_date: '2025-11-12'
+    publisher: 好德科技股份有限公司
+    quote_check: not_found
+    title: 2025年第三季合併財務報告
+    url: https://www.howteh.com.tw/assets/pdf/2025/2025Q3.pdf#page=54
+  tw.3114#e30:
+    locator: 第14頁，合併財務報表編製主體，昆山好竹列
+    published_date: '2025-11-12'
+    publisher: 好德科技股份有限公司
+    quote_check: found
+    title: 2025年第三季合併財務報告
+    url: https://www.howteh.com.tw/assets/pdf/2025/2025Q3.pdf#page=14
+  tw.3114#e31:
+    locator: 公司沿革，致德電子設立深圳公司
+    published_date: null
+    publisher: 證券櫃檯買賣中心產業價值鏈資訊平台
+    quote_check: found
+    title: 好德科技公司沿革
+    url: https://ic.tpex.org.tw/company_data.php?column=vision_story&table=company_vision&userId=3114
+  tw.3114#e32:
+    locator: 第14頁，合併財務報表編製主體，致德電子持有深圳好竹列
+    published_date: '2025-11-12'
+    publisher: 好德科技股份有限公司
+    quote_check: found
+    title: 2025年第三季合併財務報告
+    url: https://www.howteh.com.tw/assets/pdf/2025/2025Q3.pdf#page=14
+  tw.3114#e33:
+    locator: 第14頁，合併財務報表編製主體，好德國際持有上海好竹列
+    published_date: '2025-11-12'
+    publisher: 好德科技股份有限公司
+    quote_check: found
+    title: 2025年第三季合併財務報告
+    url: https://www.howteh.com.tw/assets/pdf/2025/2025Q3.pdf#page=14
+  tw.3114#e34:
+    locator: 第14頁，合併財務報表編製主體，好德國際持有好德越南列
+    published_date: '2025-11-12'
+    publisher: 好德科技股份有限公司
+    quote_check: found
+    title: 2025年第三季合併財務報告
+    url: https://www.howteh.com.tw/assets/pdf/2025/2025Q3.pdf#page=14
+  tw.3114#e35:
+    locator: 第38頁，附註六，投資性不動產，南港玉成段合建分屋案
+    published_date: '2025-03-12'
+    publisher: 好德科技股份有限公司
+    quote_check: found
+    title: 2024年度個體財務報告
+    url: https://www.howteh.com.tw/enus/assets/pdf/2024/2024%E5%80%8B%E9%AB%94.pdf#page=38
+  tw.3114#e36:
+    locator: 第20頁，附註六，投資性不動產處分
+    published_date: '2025-11-12'
+    publisher: 好德科技股份有限公司
+    quote_check: found
+    title: 2025年第三季合併財務報告
+    url: https://www.howteh.com.tw/assets/pdf/2025/2025Q3.pdf#page=20
+  tw.3114#e37:
+    locator: 第9頁，附件四，113年度關係人交易，標的、對象及總額
+    published_date: null
+    publisher: 好德科技股份有限公司
+    quote_check: found
+    title: 114年股東常會議事錄
+    url: https://www.howteh.com.tw/assets/pdf/2025/2025%E8%82%A1%E6%9D%B1%E6%9C%83%E8%AD%B0%E4%BA%8B%E9%8C%84.pdf#page=9
+  tw.3114#e38:
+    locator: 第1至4項，標的、事實發生日、金額與相對人
+    published_date: '2024-11-13'
+    publisher: 公開資訊觀測站重大訊息，銀行證券資料庫刊載
+    quote_check: unreachable
+    title: 好德 公告本公司向關係人取得使用權資產
+    url: https://www.1458.com.tw/newsD417708.html
+  tw.3114#e39:
+    locator: 第1至5項，標的、董事會通過日期及交易金額
+    published_date: '2026-11-11'
+    publisher: 公開資訊觀測站重大訊息，MoneyDJ刊載
+    quote_check: found
+    title: 好德 公告本公司向關係人取得使用權資產
+    url: https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=897b5dad-316c-40d8-ad70-b5c8229c2257
+  tw.3114#e40:
+    locator: 第6項，交易相對人及其與公司之關係
+    published_date: '2026-11-11'
+    publisher: 公開資訊觀測站重大訊息，玉山證券刊載
+    quote_check: found
+    title: 好德 公告本公司向關係人取得使用權資產
+    url: https://m.esunsec.com.tw/news/instant-detail.aspx?id=%7B897B5DAD-316C-40D8-AD70-B5C8229C2257%7D

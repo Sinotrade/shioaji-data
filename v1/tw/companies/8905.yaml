@@ -17,63 +17,159 @@ industry:
   l3: food.processing
   l3_name: 食品加工
   l3_name_en: Food Processing
-primary_chain_position: upstream
-summary_short: 以冷凍肉品、蔬品銷售為主，兼營食品加工、低溫倉儲及住宅開發。
-summary_long: 裕國以冷凍肉品與蔬品銷售為主要營收來源，進口牛肉、羊肉、薯條及青豆仁於國內販售，並在南投從事肉品加工，生產冷凍牛肉、火鍋肉片及罐頭。2024年商品銷售占營收75%，冷凍冷藏租賃占17%，物流占8%；營建亦有收入，年報四捨五入列示占比為0%。公司提供冷凍冷藏庫房租賃，子公司裕鵬物流經營汽車貨運及貨櫃貨運。另經營住宅開發銷售，以及裕國紅敞生鮮超市與線上購物通路。
+primary_chain_position: midstream
+summary_short: 主要靠進口冷凍肉品與蔬品銷售，另有食品加工、低溫倉儲、配送及營建收入。
+summary_long: 裕國主要進口並銷售牛肉、羊肉及冷凍薯製品，供應國內盤商、餐飲業者及終端消費者。南投廠經營肉品與罐頭加工，並提供食品代工。公司出租冷凍冷藏庫房，台中總公司亦提供冷凍倉儲服務，旗下裕鵬物流經營汽車及貨櫃貨運。2025年商品銷售占營收77%，冷凍冷藏租賃占16%，物流占6%，營建占1%。營建業務涵蓋住宅與商業大樓開發銷售，公司於2025年出售烏日段道路用地。
 segments:
 - evidence_ids:
-  - e02
-  id: seg_goods
-  name: 商品銷售
-  period: '2024'
-  revenue_share_pct: 75
+  - e03
+  - e05
+  - e06
+  id: food
+  name: 冷凍肉品、蔬品銷售及食品加工
+  period: '2025'
+  revenue_share_pct: 77
 - evidence_ids:
-  - e02
-  id: seg_storage
-  name: 冷凍冷藏租賃
-  period: '2024'
-  revenue_share_pct: 17
+  - e03
+  - e07
+  id: warehouse
+  name: 冷凍冷藏庫房租賃
+  period: '2025'
+  revenue_share_pct: 16
 - evidence_ids:
-  - e02
-  id: seg_logistics
-  name: 物流
-  period: '2024'
-  revenue_share_pct: 8
+  - e03
+  - e08
+  - e09
+  id: logistics
+  name: 低溫物流配送
+  period: '2025'
+  revenue_share_pct: 6
 - evidence_ids:
-  - e02
-  id: seg_construction
-  name: 營建
-  period: '2024'
-  revenue_share_pct: 0
+  - e03
+  - e10
+  id: property
+  name: 營建開發及銷售
+  period: '2025'
+  revenue_share_pct: 1
 relations:
-  subsidiaries:
-  - as_of: 2024-12
+  customers:
+  - as_of: '2021-03-04'
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 經營汽車貨運及貨櫃貨運的子公司
+    detail: 經配送商供應牛肉片至全聯通路
     details:
-    - 經營汽車貨運及貨櫃貨運的子公司
-    edge: ef4d13e3b7e73
+    - 經配送商供應牛肉片至全聯通路
+    edge: e8dc08f7aee8e
     evidence_level: primary
-    id: org.yupeng-logistics
+    id: org.px-mart
+    name: 全聯實業股份有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2023-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 西堤餐廳牛肉供應
+    details:
+    - 西堤餐廳牛肉供應
+    edge: efb312dc4d905
+    evidence_level: primary
+    id: tw.2727
+    name: 王品
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  subsidiaries:
+  - as_of: '2026-12-15'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 汽車及貨櫃貨運子公司
+    details:
+    - 汽車及貨櫃貨運子公司
+    edge: e98a5392aa46b
+    evidence_level: primary
+    id: org.yu-peng-logistics
     name: 裕鵬物流股份有限公司
     ranking_basis: unranked
     share_basis: null
     share_pct: null
     weight: 1
+  suppliers:
+  - as_of: 2024-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 食品事業主要進貨
+    details:
+    - 食品事業主要進貨
+    edge: e7ce683a8e906
+    evidence_level: primary
+    id: org.cargill
+    name: Cargill, Incorporated
+    ranking_basis: disclosed
+    share_basis: purchases
+    share_pct: 29
+    weight: 1
+  - as_of: 2024-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 食品事業主要進貨
+    details:
+    - 食品事業主要進貨
+    edge: e64a1d4ea5139
+    evidence_level: primary
+    id: org.swift-usa
+    name: SWIFT-USA
+    ranking_basis: disclosed
+    share_basis: purchases
+    share_pct: 21
+    weight: 1
+  - as_of: 2024-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 食品事業主要進貨
+    details:
+    - 食品事業主要進貨
+    edge: ef042c0dbce7e
+    evidence_level: primary
+    id: org.tyson
+    name: TYSON
+    ranking_basis: disclosed
+    share_basis: purchases
+    share_pct: 16
+    weight: 1
+  - as_of: 2024-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 食品事業主要進貨
+    details:
+    - 食品事業主要進貨
+    edge: e53187f2d449c
+    evidence_level: primary
+    id: org.teys
+    name: TEYS
+    ranking_basis: disclosed
+    share_basis: purchases
+    share_pct: 13
+    weight: 1
   transactions:
   - amount: 每股新台幣40元
-    as_of: '2026-03-03'
+    as_of: '2026-03-06'
     confidence: ai_cross_checked
     counterparty_shares: []
     detail: 公開收購裕國普通股
     details:
     - 公開收購裕國普通股
+    - 程泰公開收購裕國普通股
     edge: e431b85fe5767
     event_date: '2026-03-03'
     events:
     - amount: 每股新台幣40元
       detail: 公開收購裕國普通股
+      event_date: '2026-03-03'
+    - amount: 新台幣335,521,200元
+      detail: 程泰公開收購裕國普通股
       event_date: '2026-03-03'
     evidence_level: primary
     id: tw.1583
@@ -82,61 +178,291 @@ relations:
     role: seller
     share_basis: null
     share_pct: null
+    weight: 2
+  - amount: 收購對價上限新台幣220,964,000元
+    as_of: '2026-03-03'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 久裕對裕國普通股提出公開收購案
+    details:
+    - 久裕對裕國普通股提出公開收購案
+    edge: ecfb21200109c
+    event_date: '2026-01-30'
+    events:
+    - amount: 收購對價上限新台幣220,964,000元
+      detail: 久裕對裕國普通股提出公開收購案
+      event_date: '2026-01-30'
+    evidence_level: primary
+    id: org.jiuyu-international-investment
+    name: 久裕國際投資股份有限公司
+    ranking_basis: unranked
+    role: seller
+    share_basis: null
+    share_pct: null
     weight: 1
+  - amount: 約新台幣45,777,861元
+    as_of: '2025-11-10'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 向子公司取得龜山建物使用權
+    details:
+    - 向子公司取得龜山建物使用權
+    edge: e8bd555c957b4
+    event_date: '2025-11-10'
+    events:
+    - amount: 約新台幣45,777,861元
+      detail: 向子公司取得龜山建物使用權
+      event_date: '2025-11-10'
+    evidence_level: primary
+    id: org.yu-peng-logistics
+    name: 裕鵬物流股份有限公司
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: 三筆使用權資產分別約新台幣659,085元、882,109元、1,348,121元
+    as_of: '2026-12-15'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 出租台中及高雄辦公空間與停車位予子公司
+    details:
+    - 出租台中及高雄辦公空間與停車位予子公司
+    edge: ea93293ad274d
+    event_date: '2026-12-15'
+    events:
+    - amount: 三筆使用權資產分別約新台幣659,085元、882,109元、1,348,121元
+      detail: 出租台中及高雄辦公空間與停車位予子公司
+      event_date: '2026-12-15'
+    evidence_level: primary
+    id: org.yu-peng-logistics
+    name: 裕鵬物流股份有限公司
+    ranking_basis: unranked
+    role: seller
+    share_basis: null
+    share_pct: null
+    weight: 1
+unresolved_mentions:
+- 購買冷凍肉品及蔬品的國內盤商及其他餐飲業者
+- 委託南投廠代工肉品加工的國內食品業者
+- 使用裕鵬物流冷鏈配送的大型食品製造廠、貿易業者及連鎖餐飲通路
+- 高雄岡山倉儲凍庫用地出租方及工程承攬方
+- 烏日段道路用地買方
 website: www.eaglegroup.com.tw
 tax_id: '23641978'
 incorporated: '1990-05-30'
 listed: '1996-01-31'
-as_of: '2026-10-23'
+as_of: '2026-12-27'
 confidence: ai_cross_checked
 has_research: true
 evidence:
-  tw.8905#e02:
-    locator: 印刷頁37，肆、營運概況／營業比重；金額單位為新台幣仟元
-    published_date: null
-    publisher: 裕國冷凍冷藏股份有限公司
-    quote_check: found
-    title: 裕國冷凍冷藏股份有限公司113年度年報
-    url: https://www.eaglegroup.com.tw/upload/download/2506021645440000001.pdf
   tw.8905#e03:
-    locator: 印刷頁37，公司目前之商品（服務）項目
+    locator: 114年度營收分布，產品組合表
     published_date: null
-    publisher: 裕國冷凍冷藏股份有限公司
+    publisher: Treelazy
     quote_check: found
-    title: 裕國冷凍冷藏股份有限公司113年度年報
-    url: https://www.eaglegroup.com.tw/upload/download/2506021645440000001.pdf
+    title: 8905 裕國年報查詢
+    url: https://stock.treelazy.com/stock/8905
   tw.8905#e04:
-    locator: 五大事業／食品業務
-    published_date: null
+    locator: 營運概況，營業比重，印刷頁38
+    published_date: '2025-05-20'
     publisher: 裕國冷凍冷藏股份有限公司
     quote_check: found
-    title: 集團介紹
-    url: https://www.eaglegroup.com.tw/about_1.php?Key=1
+    title: 裕國113年度年報
+    url: https://www.eaglegroup.com.tw/upload/download/2506021645440000001.pdf#page=41
   tw.8905#e05:
-    locator: 五大事業／營建業務
+    locator: 食品業務
     published_date: null
     publisher: 裕國冷凍冷藏股份有限公司
     quote_check: found
-    title: 集團介紹
+    title: 關於裕國
     url: https://www.eaglegroup.com.tw/about_1.php?Key=1
   tw.8905#e06:
-    locator: 五大事業／電商業務
+    locator: 南投廠，經營簡介
     published_date: null
     publisher: 裕國冷凍冷藏股份有限公司
     quote_check: found
-    title: 集團介紹
-    url: https://www.eaglegroup.com.tw/about_1.php?Key=1
+    title: 食品事業
+    url: https://www.eaglegroup.com.tw/food1.php
   tw.8905#e07:
-    locator: 印刷頁40，長、短期業務發展計劃
-    published_date: null
+    locator: 公司目前之商品（服務）項目，印刷頁38
+    published_date: '2025-05-20'
     publisher: 裕國冷凍冷藏股份有限公司
     quote_check: found
-    title: 裕國冷凍冷藏股份有限公司113年度年報
-    url: https://www.eaglegroup.com.tw/upload/download/2506021645440000001.pdf
+    title: 裕國113年度年報
+    url: https://www.eaglegroup.com.tw/upload/download/2506021645440000001.pdf#page=41
   tw.8905#e08:
-    locator: 印刷頁50，轉投資事業
+    locator: 關於裕國，裕鵬物流
     published_date: null
     publisher: 裕國冷凍冷藏股份有限公司
     quote_check: found
-    title: 裕國冷凍冷藏股份有限公司113年度年報
-    url: https://www.eaglegroup.com.tw/upload/download/2506021645440000001.pdf
+    title: 裕國2024年永續報告書
+    url: https://www.eaglegroup.com.tw/upload/download/2508150915080000001.pdf#page=18
+  tw.8905#e09:
+    locator: 附註四，合併基礎，列入合併財務報告之子公司
+    published_date: '2025-05-12'
+    publisher: 裕國冷凍冷藏股份有限公司
+    quote_check: found
+    title: 裕國114年及113年第一季合併財務報告
+    url: https://www.eaglegroup.com.tw/upload/download/2506021637180000001.pdf#page=11
+  tw.8905#e10:
+    locator: 附註一，公司沿革
+    published_date: '2025-05-12'
+    publisher: 裕國冷凍冷藏股份有限公司
+    quote_check: found
+    title: 裕國114年及113年第一季合併財務報告
+    url: https://www.eaglegroup.com.tw/upload/download/2506021637180000001.pdf#page=9
+  tw.8905#e11:
+    locator: 主要產品用途，冷凍肉品及蔬品，印刷頁44
+    published_date: '2025-05-20'
+    publisher: 裕國冷凍冷藏股份有限公司
+    quote_check: found
+    title: 裕國113年度年報
+    url: https://www.eaglegroup.com.tw/upload/download/2506021645440000001.pdf#page=47
+  tw.8905#e12:
+    locator: 食品業務，南投肉品加工工廠
+    published_date: null
+    publisher: 裕國冷凍冷藏股份有限公司
+    quote_check: found
+    title: 關於裕國
+    url: https://www.eaglegroup.com.tw/about_1.php?Key=1
+  tw.8905#e13:
+    locator: 服務據點表，台中市西屯區總公司
+    published_date: null
+    publisher: 裕國冷凍冷藏股份有限公司
+    quote_check: found
+    title: 關於裕國，服務據點
+    url: https://www.eaglegroup.com.tw/about_5.php
+  tw.8905#e14:
+    locator: 最近二年度主要進銷貨名單，113年進貨表第1列，印刷頁45
+    published_date: '2025-05-20'
+    publisher: 裕國冷凍冷藏股份有限公司
+    quote_check: found
+    title: 裕國113年度年報
+    url: https://www.eaglegroup.com.tw/upload/download/2506021645440000001.pdf#page=48
+  tw.8905#e15:
+    locator: 最近二年度主要進銷貨名單，113年進貨表第2列，印刷頁45
+    published_date: '2025-05-20'
+    publisher: 裕國冷凍冷藏股份有限公司
+    quote_check: found
+    title: 裕國113年度年報
+    url: https://www.eaglegroup.com.tw/upload/download/2506021645440000001.pdf#page=48
+  tw.8905#e16:
+    locator: 最近二年度主要進銷貨名單，113年進貨表第3列，印刷頁45
+    published_date: '2025-05-20'
+    publisher: 裕國冷凍冷藏股份有限公司
+    quote_check: found
+    title: 裕國113年度年報
+    url: https://www.eaglegroup.com.tw/upload/download/2506021645440000001.pdf#page=48
+  tw.8905#e17:
+    locator: 最近二年度主要進銷貨名單，113年進貨表第4列，印刷頁45
+    published_date: '2025-05-20'
+    publisher: 裕國冷凍冷藏股份有限公司
+    quote_check: found
+    title: 裕國113年度年報
+    url: https://www.eaglegroup.com.tw/upload/download/2506021645440000001.pdf#page=48
+  tw.8905#e18:
+    locator: 第62筆，2023年11月16日牛肉，快篩廠商及來源商欄
+    published_date: null
+    publisher: 基隆市政府
+    quote_check: found
+    title: 112年10~12月基隆市市售禽畜產品乙型受體素檢驗結果
+    url: https://www.klcg.gov.tw/wSite/public/Attachment/01207/f1704181836673.pdf#page=1
+  tw.8905#e19:
+    locator: 應收票據及帳款明細表，非關係人應收帳款
+    published_date: null
+    publisher: 裕國冷凍冷藏股份有限公司
+    quote_check: found
+    title: 裕國112年度個體財務報告
+    url: https://www.eaglegroup.com.tw/upload/download/2406120841010000001.pdf#page=54
+  tw.8905#e20:
+    locator: 稽查結果，該批產品流向
+    published_date: null
+    publisher: 南投縣政府衛生局，SGS安心資訊平台轉載
+    quote_check: found
+    title: 南投縣政府衛生局進口牛肉含瘦肉精事件稽查
+    url: https://msn.sgs.com/News/FOOD/468
+  tw.8905#e21:
+    locator: 第44筆，2021年3月4日抽驗，品名及兩個公司欄位
+    published_date: null
+    publisher: 新竹縣政府衛生局
+    quote_check: not_found
+    title: 新竹縣生鮮禽畜肉原料及其製品抽驗監測結果
+    url: https://ws.hcshb.gov.tw/Download.ashx?n=MTEw5bm0M%2BaciOeVnOiCieWOn%2BaWmeWPiuWFtuijveWTgeaKvempl%2BWgseWRii5wZGY%3D&u=LzAwMS9VcGxvYWQvNDAyL3JlbGZpbGUvOTg4Mi84NDc4OS9jODQ5ZTM5Mi05NDdiLTQ1YjctYTA5MS03OThlMjQ2YWNmN2MucGRm#page=5
+  tw.8905#e22:
+    locator: 主旨及公告第1、5、10項
+    published_date: '2026-12-15'
+    publisher: 裕國冷凍冷藏股份有限公司，鉅亨網轉載
+    quote_check: found
+    title: 裕國代子公司裕鵬物流股份有限公司公告取得不動產使用權資產
+    url: https://news.cnyes.com/news/id/6694522
+  tw.8905#e23:
+    locator: 公告第1、3、5項，龜山建物、董事會決議日及金額
+    published_date: '2025-11-10'
+    publisher: 裕國冷凍冷藏股份有限公司，鉅亨網轉載
+    quote_check: found
+    title: 裕國向關係人取得使用權資產
+    url: https://news.cnyes.com/news/id/6229864
+  tw.8905#e24:
+    locator: 公告第6項，交易對象
+    published_date: '2025-11-10'
+    publisher: 裕國冷凍冷藏股份有限公司，鉅亨網轉載
+    quote_check: found
+    title: 裕國向關係人取得使用權資產
+    url: https://news.cnyes.com/news/id/6229864
+  tw.8905#e25:
+    locator: 公告第6項，交易對象與關係
+    published_date: '2026-12-15'
+    publisher: 裕國冷凍冷藏股份有限公司，鉅亨網轉載
+    quote_check: found
+    title: 裕國代子公司裕鵬物流股份有限公司公告取得不動產使用權資產
+    url: https://news.cnyes.com/news/id/6694522
+  tw.8905#e26:
+    locator: 公告，公開收購期間及應賣股數
+    published_date: '2026-03-04'
+    publisher: 程泰機械股份有限公司，MoneyDJ轉載
+    quote_check: found
+    title: 程泰公開收購裕國普通股之公開收購期間屆滿
+    url: https://www.moneydj.com/KMDJ/news/newsviewer.aspx?a=c2030958-fa70-4bb7-8913-c7f2bdb5126b
+  tw.8905#e27:
+    locator: 重大訊息，發生緣由
+    published_date: '2026-03-06'
+    publisher: 程泰機械股份有限公司，MoneyDJ轉載
+    quote_check: found
+    title: 程泰公告裕國普通股收購對價已匯入公開收購專戶
+    url: https://www.moneydj.com/KMDJ/news/newsviewer.aspx?a=63b4f819-c237-45d6-8e74-d623116a4f69
+  tw.8905#e28:
+    locator: 公告主旨及第1項
+    published_date: '2026-01-30'
+    publisher: 裕國冷凍冷藏股份有限公司，MoneyDJ轉載
+    quote_check: found
+    title: 裕國公告接獲久裕國際投資公開收購通知
+    url: https://www.moneydj.com/KMDJ/news/newsviewer.aspx?a=74e32e0b-054e-4602-b5db-36c2239fb53a
+  tw.8905#e29:
+    locator: 收購資金來源合理性
+    published_date: '2026-03-03'
+    publisher: 裕國冷凍冷藏股份有限公司，MoneyDJ轉載
+    quote_check: found
+    title: 裕國對久裕國際投資公開收購普通股案的說明
+    url: https://www.moneydj.com/KMDJ/news/newsviewer.aspx?a=f1d64daa-9163-4de4-988a-19101eae18d0
+  tw.8905#e30:
+    locator: 114年度致股東報告，營運成果，營建業務
+    published_date: null
+    publisher: Treelazy
+    quote_check: found
+    title: 裕國114年度致股東報告轉載
+    url: https://stock.treelazy.com/stock/8905
+  tw.8905#e31:
+    locator: 長、短期業務發展計劃，短期第1項，印刷頁41
+    published_date: '2025-05-20'
+    publisher: 裕國冷凍冷藏股份有限公司
+    quote_check: found
+    title: 裕國113年度年報
+    url: https://www.eaglegroup.com.tw/upload/download/2506021645440000001.pdf#page=44
+  tw.8905#e32:
+    locator: 岡山廠建置進度
+    published_date: '2024-12-06'
+    publisher: MoneyDJ理財網
+    quote_check: found
+    title: 裕國續擴冷凍倉儲營運規模
+    url: https://www.moneydj.com/KMDJ/news/newsviewer.aspx?a=6964a79c-3256-4b84-abc7-568fbac11c86

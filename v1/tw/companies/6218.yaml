@@ -26,57 +26,135 @@ chain_stage:
   stage_name: 網通設備與系統
   tier: downstream
 primary_chain_position: downstream
-summary_short: 以資訊網路設備、系統整合與維修服務為主，另提供半導體及光電測試設備。
-summary_long: 豪勉以資訊網路設備與系統整合服務取得主要營收，涵蓋網路、資安、伺服器、儲存及軟體系統的規畫、技術諮詢與維運。2026年上半年，資訊網路週邊、半導體代理及自製、維修收入分別占營收約69%、10%及16%，另有勞務與其他收入。半導體與光電業務提供LED倒裝晶片點測、IC及特殊封裝模組外觀檢測、VCSEL測試與記憶體耐讀寫測試設備；HFP1000支援Mini／Micro LED晶圓測試。公司亦提供資料中心IP Fabric網路建構應用。
+summary_short: 以網通設備銷售、資通訊系統整合及維運為主，另銷售自製與代理的半導體及光電檢測設備。
+summary_long: 豪勉以資訊網路系統整合與維運為主，提供網路與資安設備、伺服器、儲存及軟體系統的規劃、諮詢與維護。2026年上半年，資訊網路週邊占合併營收69%，半導體代理及自製產品占10%。半導體與光電業務銷售LED晶片點測機、Micro LED非接觸光學檢測系統和AOI外觀檢測設備，也代理封裝製程用的條帶研磨設備。中華電信是資訊網路服務客戶，台積電則為豪勉長期服務的半導體客戶之一。
 segments:
 - evidence_ids:
-  - e3
-  id: seg_network
-  name: 資訊網路週邊
-  period: 2026年上半年
-  revenue_share_pct: 69
+  - e03
+  id: network
+  name: 資訊網路事業處
+  period: '2025'
+  revenue_share_pct: 92.32
 - evidence_ids:
-  - e3
-  id: seg_semiconductor
-  name: 半導體代理及自製
-  period: 2026年上半年
-  revenue_share_pct: 10
+  - e03
+  id: semiconductor
+  name: 半導體事業處
+  period: '2025'
+  revenue_share_pct: 6.78
 - evidence_ids:
-  - e3
-  id: seg_maintenance
-  name: 維修收入
-  period: 2026年上半年
-  revenue_share_pct: 16
-- evidence_ids:
-  - e3
-  id: seg_labor
-  name: 勞務收入
-  period: 2026年上半年
-  revenue_share_pct: null
-- evidence_ids:
-  - e3
-  id: seg_other
-  name: 其他
-  period: 2026年上半年
-  revenue_share_pct: null
-main_theme: theme.mini_led
+  - e03
+  id: china
+  name: 中國事業處
+  period: '2025'
+  revenue_share_pct: 0.9
+main_theme: theme.5g
 themes:
 - also: []
-  stage: null
-  theme: theme.mini_led
-  tier: null
+  stage: equipment
+  theme: theme.5g
+  tier: midstream
 - also: []
-  stage: it
-  theme: theme.data_center
+  stage: chips
+  theme: theme.mini_led
+  tier: upstream
+- also: []
+  stage: chip
+  theme: theme.vcsel
   tier: midstream
 relations:
+  customers:
+  - as_of: '2026-08-25'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 半導體業務客戶
+    details:
+    - 半導體業務客戶
+    edge: e618af9437ce7
+    evidence_level: media
+    id: tw.2303
+    name: 聯電
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-08-25'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 半導體業務客戶
+    details:
+    - 半導體業務客戶
+    edge: ebb61a5a8abd3
+    evidence_level: media
+    id: tw.2330
+    name: 台積電
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-08-25'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 半導體業務客戶
+    details:
+    - 半導體業務客戶
+    edge: e41781ee271bf
+    evidence_level: media
+    id: tw.2337
+    name: 旺宏
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2026-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 電信業資訊網路服務
+    details:
+    - 電信業資訊網路服務
+    edge: ea0a6ebfc2b85
+    evidence_level: primary
+    id: tw.2412
+    name: 中華電
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-08-25'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 半導體業務客戶
+    details:
+    - 半導體業務客戶
+    edge: e2021875962d9
+    evidence_level: media
+    id: tw.5347
+    name: 世界
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  partners:
+  - as_of: 2026-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 網路設備通路授權
+    details:
+    - 網路設備通路授權
+    edge: ed9c8cadeeaea
+    evidence_level: primary
+    id: us.CIEN
+    name: Ciena
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
   subsidiaries:
   - as_of: '2025-12-31'
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 直接持有100%的投資子公司
+    detail: 英屬維京群島投資子公司
     details:
-    - 直接持有100%的投資子公司
+    - 英屬維京群島投資子公司
     edge: efd904dc4ae8e
     evidence_level: primary
     id: org.amicord-investment-bvi
@@ -88,9 +166,9 @@ relations:
   - as_of: '2025-12-31'
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 透過HM-BVI持有100%的間接子公司
+    detail: 美國間接子公司與解散清算決議
     details:
-    - 透過HM-BVI持有100%的間接子公司
+    - 美國間接子公司與解散清算決議
     edge: e863633daf6d6
     evidence_level: primary
     id: org.hauman-inc
@@ -102,12 +180,12 @@ relations:
   - as_of: '2025-12-31'
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 透過AMI-BVI持有100%的間接子公司
+    detail: 上海半導體設備代理及維修子公司
     details:
-    - 透過AMI-BVI持有100%的間接子公司
-    edge: ec8664a304d77
+    - 上海半導體設備代理及維修子公司
+    edge: e646cc3d861a9
     evidence_level: primary
-    id: org.hauman-international-trading-shanghai
+    id: org.hauman-international-trade-shanghai
     name: 豪勉國際貿易（上海）有限公司
     ranking_basis: unranked
     share_basis: null
@@ -116,99 +194,285 @@ relations:
   - as_of: '2025-12-31'
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 直接持有100%的投資子公司
+    detail: 英屬維京群島投資子公司
     details:
-    - 直接持有100%的投資子公司
-    edge: eb8ad8aafb8cc
+    - 英屬維京群島投資子公司
+    edge: e117d0c32ce95
     evidence_level: primary
-    id: org.hauman-investment-bvi-group
+    id: org.hauman-investment-bvi
     name: HAUMAN INVESTMENT (BVI) GROUP CORP.
     ranking_basis: unranked
     share_basis: null
     share_pct: null
     weight: 1
+  suppliers:
+  - as_of: '2025-09-16'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: IP路由與網通設備代理
+    details:
+    - IP路由與網通設備代理
+    edge: eede0087333d6
+    evidence_level: primary
+    id: org.juniper-networks
+    name: Juniper Networks
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2026-05
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 無線射頻設備代理
+    details:
+    - 無線射頻設備代理
+    edge: eeca60824821a
+    evidence_level: primary
+    id: org.radio-frequency-systems
+    name: Radio Frequency Systems
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2025-09-16'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 封裝條帶研磨設備代理
+    details:
+    - 封裝條帶研磨設備代理
+    edge: e81fa7d819db3
+    evidence_level: primary
+    id: org.suhwoo-technology
+    name: SUHWOO
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+unresolved_mentions:
+- 2025年合併財報以A公司及B公司揭露的主要客戶，分別占當年合併營收12%及1…
+- 中美萬泰科技普通股處分案的買方未具名（e32、e33）。
 website: www.hauman.com.tw
 tax_id: '12223097'
 incorporated: '1979-04-26'
 listed: '2003-01-14'
-as_of: '2026-10-23'
+as_of: '2026-12-27'
 confidence: ai_cross_checked
 has_research: true
 evidence:
-  tw.6218#e1:
-    locator: 主要營運／資訊網路應用服務
+  tw.6218#e03:
+    locator: 第53頁，附註三一，部門收入
+    published_date: '2026-03-10'
+    publisher: 豪勉科技股份有限公司
+    quote_check: found
+    title: 114年度合併財務報告暨會計師查核報告
+    url: https://www.hauman.com.tw/_i/assets/file/financemerge/ce1f97dbfdf77fa8eb27c6118cee6d6b.pdf#page=53
+  tw.6218#e04:
+    locator: 資訊網路應用服務
+    published_date: null
+    publisher: 豪勉科技股份有限公司
+    quote_check: found
+    title: 公司概觀
+    url: https://www.hauman.com.tw/about_tw_1.php
+  tw.6218#e05:
+    locator: 附件一，第5頁，114年度營業成果
+    published_date: '2026-05-11'
+    publisher: 豪勉科技股份有限公司
+    quote_check: found
+    title: 115年股東常會議事手冊
+    url: https://www.hauman.com.tw/_i/assets/file/shareholders/3e448027d5aba24abc8a100c38bb88ec.pdf#page=7
+  tw.6218#e06:
+    locator: 第13頁，營業收入分析，1H 25及1H 26
+    published_date: '2026-08-21'
+    publisher: 豪勉科技股份有限公司
+    quote_check: found
+    title: 115年第二季法人說明會簡報
+    url: https://www.hauman.com.tw/_i/assets/upload/files/2026Q2%E6%B3%95%E8%AA%AA%E6%9C%83_%E4%B8%AD%E6%96%87.pdf#page=13
+  tw.6218#e07:
+    locator: 主要業務段落
+    published_date: '2026-08-25'
+    publisher: MoneyDJ新聞
+    quote_check: found
+    title: 豪勉H1本業轉盈 ；拓MicroLED/記憶體商機
+    url: https://5850web.moneydj.com/z/zf/zufzVIP_0C12DC26-C06C-4D23-B497-8AC6D4C8A224_E_.djhtm
+  tw.6218#e08:
+    locator: 自有產品開發段落
+    published_date: null
+    publisher: 豪勉科技股份有限公司
+    quote_check: found
+    title: 研發成果
+    url: https://www.hauman.com.tw/about_tw_3.php
+  tw.6218#e09:
+    locator: 歷史沿革，2021年
     published_date: null
     publisher: 豪勉科技股份有限公司
     quote_check: found
     title: 公司概觀
     url: https://www.hauman.com.tw/about_tw_1.php
   tw.6218#e10:
-    locator: 第30頁／十一、子公司／114年12月31日持股表
-    published_date: '2026-03-10'
+    locator: 產品頁標題
+    published_date: null
     publisher: 豪勉科技股份有限公司
     quote_check: found
-    title: 豪勉科技股份有限公司及子公司民國114及113年度合併財務報告
-    url: https://www.hauman.com.tw/_i/assets/file/financemerge/ce1f97dbfdf77fa8eb27c6118cee6d6b.pdf
+    title: Micro LED非接觸光學檢測系統HPL1000
+    url: https://www.hauman.com.tw/semiconductor_tw.php?id=68
   tw.6218#e11:
-    locator: 第30頁／十一、子公司／說明（3）
-    published_date: '2026-03-10'
+    locator: 應用範圍
+    published_date: null
     publisher: 豪勉科技股份有限公司
     quote_check: found
-    title: 豪勉科技股份有限公司及子公司民國114及113年度合併財務報告
-    url: https://www.hauman.com.tw/_i/assets/file/financemerge/ce1f97dbfdf77fa8eb27c6118cee6d6b.pdf
-  tw.6218#e2:
-    locator: 第3頁／公司概況
+    title: Micro LED非接觸光學檢測系統HPL1000
+    url: https://www.hauman.com.tw/semiconductor_tw.php?id=68
+  tw.6218#e12:
+    locator: 第9頁，外觀檢測機
     published_date: '2026-08-21'
     publisher: 豪勉科技股份有限公司
     quote_check: found
-    title: 115年第二季法人說明會
-    url: https://www.hauman.com.tw/_i/assets/upload/files/2026Q2%E6%B3%95%E8%AA%AA%E6%9C%83_%E4%B8%AD%E6%96%87.pdf
-  tw.6218#e3:
-    locator: 第13頁／營業收入分析；1H26金額及圓餅圖
-    published_date: '2026-08-21'
-    publisher: 豪勉科技股份有限公司
-    quote_check: found
-    title: 115年第二季法人說明會
-    url: https://www.hauman.com.tw/_i/assets/upload/files/2026Q2%E6%B3%95%E8%AA%AA%E6%9C%83_%E4%B8%AD%E6%96%87.pdf
-  tw.6218#e4:
-    locator: HFP1000／工具功能
+    title: 115年第二季法人說明會簡報
+    url: https://www.hauman.com.tw/_i/assets/upload/files/2026Q2%E6%B3%95%E8%AA%AA%E6%9C%83_%E4%B8%AD%E6%96%87.pdf#page=9
+  tw.6218#e13:
+    locator: HVP1000F/HVP1000N/PIV，主要功能
     published_date: null
     publisher: 豪勉科技股份有限公司
     quote_check: found
-    title: LED Flip Chip 晶片點測機 HFP1000
-    url: https://www.hauman.com.tw/semiconductor_tw.php?id=23
-  tw.6218#e5:
-    locator: HVS3300／主要功能、應用範圍
-    published_date: null
-    publisher: 豪勉科技股份有限公司
-    quote_check: found
-    title: AOI 視覺模組自動檢驗分選機 HVS3300
-    url: https://www.hauman.com.tw/semiconductor_tw.php?id=70
-  tw.6218#e6:
-    locator: 主要功能、產品特色
-    published_date: null
-    publisher: 豪勉科技股份有限公司
-    quote_check: found
-    title: VCSEL遠場/近場/PIV測試系統 HVP1000N/F PIV
+    title: VCSEL遠場/近場/PIV測試系統
     url: https://www.hauman.com.tw/semiconductor_tw.php?id=22
-  tw.6218#e7:
-    locator: 第10頁
+  tw.6218#e14:
+    locator: 第10頁，記憶體測試機及適用產品
     published_date: '2026-08-21'
     publisher: 豪勉科技股份有限公司
     quote_check: found
-    title: 115年第二季法人說明會
-    url: https://www.hauman.com.tw/_i/assets/upload/files/2026Q2%E6%B3%95%E8%AA%AA%E6%9C%83_%E4%B8%AD%E6%96%87.pdf
-  tw.6218#e8:
-    locator: 解決方案介紹
-    published_date: '2024-11-02'
+    title: 115年第二季法人說明會簡報
+    url: https://www.hauman.com.tw/_i/assets/upload/files/2026Q2%E6%B3%95%E8%AA%AA%E6%9C%83_%E4%B8%AD%E6%96%87.pdf#page=10
+  tw.6218#e15:
+    locator: 末段，半導體客戶
+    published_date: '2026-08-25'
+    publisher: MoneyDJ新聞
+    quote_check: found
+    title: 豪勉H1本業轉盈 ；拓MicroLED/記憶體商機
+    url: https://5850web.moneydj.com/z/zf/zufzVIP_0C12DC26-C06C-4D23-B497-8AC6D4C8A224_E_.djhtm
+  tw.6218#e16:
+    locator: 代表客戶實績案例，電信欄首列
+    published_date: null
     publisher: 豪勉科技股份有限公司
     quote_check: found
-    title: 資料中心 Datacenter Extreme Networks IP Fabric 建構應用
-    url: https://www.hauman.com.tw/news2detail_tw.php?id=7
-  tw.6218#e9:
-    locator: 第30頁／十一、子公司／114年12月31日持股表
+    title: 資訊網路介紹
+    url: https://www.hauman.com.tw/tech_tw_1.php
+  tw.6218#e17:
+    locator: 歷史沿革，2025年
+    published_date: null
+    publisher: 豪勉科技股份有限公司
+    quote_check: found
+    title: 公司概觀
+    url: https://www.hauman.com.tw/about_tw_1.php
+  tw.6218#e18:
+    locator: 歷史沿革，1999年
+    published_date: null
+    publisher: 豪勉科技股份有限公司
+    quote_check: found
+    title: 公司概觀
+    url: https://www.hauman.com.tw/about_tw_1.php
+  tw.6218#e19:
+    locator: 第5頁，Network品牌欄
+    published_date: '2025-09-16'
+    publisher: 豪勉科技股份有限公司
+    quote_check: not_found
+    title: 114年第二季法人說明會英文簡報
+    url: https://www.hauman.com.tw/_i/assets/upload/files/2025Q2%E6%B3%95%E8%AA%AA%E6%9C%83_%E8%8B%B1%E6%96%87.pdf#page=5
+  tw.6218#e20:
+    locator: 附件一，第7頁，資訊網路應用服務
+    published_date: '2026-05-11'
+    publisher: 豪勉科技股份有限公司
+    quote_check: found
+    title: 115年股東常會議事手冊
+    url: https://www.hauman.com.tw/_i/assets/file/shareholders/3e448027d5aba24abc8a100c38bb88ec.pdf#page=9
+  tw.6218#e21:
+    locator: 第11頁，半導體產業
+    published_date: '2025-09-16'
+    publisher: 豪勉科技股份有限公司
+    quote_check: found
+    title: 114年第二季法人說明會簡報
+    url: https://www.hauman.com.tw/_i/assets/upload/files/2025Q2%E6%B3%95%E8%AA%AA%E6%9C%83_%E4%B8%AD%E6%96%87.pdf#page=11
+  tw.6218#e22:
+    locator: 先進封裝設備段落
+    published_date: '2025-09-08'
+    publisher: 經濟日報
+    quote_check: unreachable
+    title: 豪勉科技 瞄準先進製程成長趨勢 強化設備布局
+    url: https://money.udn.com/money/story/5735/8991000
+  tw.6218#e23:
+    locator: 歷史沿革，2026年
+    published_date: null
+    publisher: 豪勉科技股份有限公司
+    quote_check: found
+    title: 公司概觀
+    url: https://www.hauman.com.tw/about_tw_1.php
+  tw.6218#e24:
+    locator: Ciena產品組合
+    published_date: null
+    publisher: 豪勉科技股份有限公司
+    quote_check: found
+    title: 資訊網路產品資訊：Ciena
+    url: https://www.hauman.com.tw/internetdetail_tw.php?id=59
+  tw.6218#e25:
+    locator: 第30頁，附註十一，子公司持股表前兩列
     published_date: '2026-03-10'
     publisher: 豪勉科技股份有限公司
     quote_check: found
-    title: 豪勉科技股份有限公司及子公司民國114及113年度合併財務報告
-    url: https://www.hauman.com.tw/_i/assets/file/financemerge/ce1f97dbfdf77fa8eb27c6118cee6d6b.pdf
+    title: 114年度合併財務報告暨會計師查核報告
+    url: https://www.hauman.com.tw/_i/assets/file/financemerge/ce1f97dbfdf77fa8eb27c6118cee6d6b.pdf#page=30
+  tw.6218#e26:
+    locator: 第30頁，附註十一，子公司持股表
+    published_date: '2026-03-10'
+    publisher: 豪勉科技股份有限公司
+    quote_check: found
+    title: 114年度合併財務報告暨會計師查核報告
+    url: https://www.hauman.com.tw/_i/assets/file/financemerge/ce1f97dbfdf77fa8eb27c6118cee6d6b.pdf#page=30
+  tw.6218#e27:
+    locator: 第30頁，附註十一，說明（3）
+    published_date: '2026-03-10'
+    publisher: 豪勉科技股份有限公司
+    quote_check: found
+    title: 114年度合併財務報告暨會計師查核報告
+    url: https://www.hauman.com.tw/_i/assets/file/financemerge/ce1f97dbfdf77fa8eb27c6118cee6d6b.pdf#page=30
+  tw.6218#e28:
+    locator: 第30頁，附註十一，子公司持股表及說明（4）
+    published_date: '2026-03-10'
+    publisher: 豪勉科技股份有限公司
+    quote_check: found
+    title: 114年度合併財務報告暨會計師查核報告
+    url: https://www.hauman.com.tw/_i/assets/file/financemerge/ce1f97dbfdf77fa8eb27c6118cee6d6b.pdf#page=30
+  tw.6218#e29:
+    locator: 第31頁，附註十二，不動產、廠房及設備
+    published_date: '2026-03-10'
+    publisher: 豪勉科技股份有限公司
+    quote_check: found
+    title: 114年度合併財務報告暨會計師查核報告
+    url: https://www.hauman.com.tw/_i/assets/file/financemerge/ce1f97dbfdf77fa8eb27c6118cee6d6b.pdf#page=31
+  tw.6218#e30:
+    locator: 第50頁，附註二六，關係人名稱及其關係
+    published_date: '2026-03-10'
+    publisher: 豪勉科技股份有限公司
+    quote_check: found
+    title: 114年度合併財務報告暨會計師查核報告
+    url: https://www.hauman.com.tw/_i/assets/file/financemerge/ce1f97dbfdf77fa8eb27c6118cee6d6b.pdf#page=50
+  tw.6218#e31:
+    locator: 第50頁，附註二六，處分不動產、廠房及設備
+    published_date: '2026-03-10'
+    publisher: 豪勉科技股份有限公司
+    quote_check: found
+    title: 114年度合併財務報告暨會計師查核報告
+    url: https://www.hauman.com.tw/_i/assets/file/financemerge/ce1f97dbfdf77fa8eb27c6118cee6d6b.pdf#page=50
+  tw.6218#e32:
+    locator: 第26頁，附註八，金融資產
+    published_date: '2026-03-10'
+    publisher: 豪勉科技股份有限公司
+    quote_check: found
+    title: 114年度個體財務報告暨會計師查核報告
+    url: https://www.hauman.com.tw/_i/assets/file/financemerge/027d1a7c3c0942f49135d8f92989728a.pdf#page=26
+  tw.6218#e33:
+    locator: 第63頁，明細表六，註1
+    published_date: '2026-03-10'
+    publisher: 豪勉科技股份有限公司
+    quote_check: found
+    title: 114年度個體財務報告暨會計師查核報告
+    url: https://www.hauman.com.tw/_i/assets/file/financemerge/027d1a7c3c0942f49135d8f92989728a.pdf#page=63

@@ -4,10 +4,10 @@
 
 - 英文：Apple Supply Chain
 - 別名：Apple、蘋果
-- 成員：42 家
+- 成員：45 家
 - 完整成員與證據見同目錄同名 YAML，或 themes.json
 
-## 零組件（上游，34 家）
+## 零組件（上游，37 家）
 
 | 代號 | 名稱 | 說明 |
 | --- | --- | --- |
@@ -35,6 +35,8 @@
 | [4939](../companies/4939.md) | 亞電 | 經嘉聯益間接供應黑色覆蓋膜 |
 | [4942](../companies/4942.md) | 嘉彰 | Apple平板電腦金屬沖壓件 |
 | [4958](../companies/4958.md) | 臻鼎-KY | Apple供應鏈零組件 |
+| [5215](../companies/5215.md) | 科嘉-KY | Apple筆電鍵盤薄膜觸控開關 |
+| [5244](../companies/5244.md) | 弘凱 | 擴增實境相關紅外線元件 |
 | [5457](../companies/5457.md) | 宣德 | Apple手機及無線耳機供應鏈 |
 | [6104](../companies/6104.md) | 創惟 | 2021年MacBook Pro的SD讀卡機控制晶片 |
 | [6153](../companies/6153.md) | 嘉聯益 | Apple供應鏈軟板零組件 |
@@ -43,6 +45,7 @@
 | [6290](../companies/6290.md) | 良維 | Apple TV及Mac mini電源線 |
 | [7610](../companies/7610.md) | 聯友金屬-創 | Apple鎢材料供應鏈冶煉端 |
 | [8213](../companies/8213.md) | 志超 | Apple相關HDI及觸控產品 |
+| [8431](../companies/8431.md) | 匯鑽科 | Apple用Type-C接頭珍珠鍍鎳 |
 | [8499](../companies/8499.md) | 鼎炫-KY | 消費電子材料供應鏈 |
 | [9136](../companies/9136.md) | 巨騰-DR | Apple機殼零組件供應紀錄 |
 

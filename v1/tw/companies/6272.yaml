@@ -17,30 +17,46 @@ industry:
   l3: comp.connector
   l3_name: 連接器與線材
   l3_name_en: Connectors & Cables
+chain: chain.server
+chain_stage:
+  agreement: both
+  also: []
+  reason: 連接零組件占營收55.62%為最大業務，供應AI伺服器與資料中心高速連接器、線材及光模組。
+  stage: components
+  stage_name: 板卡、電源、散熱、機構件
+  tier: midstream
 primary_chain_position: midstream
-summary_short: 以連接器、連接線及無線天線為主，並經營車用電子零組件。
-summary_long: 驊陞主要從事連接器、連接線與無線天線的設計製造，並開發汽車線束及車載充電產品。2025年營收以連接零組件為主，占55.62%，汽車零組件占43.82%，其他占0.56%。其連接產品涵蓋AI伺服器與資料中心應用，無線產品包括5G及4G與5G整合天線，另研發電動車連接器與線材。公司也開發氣冷及AIO液冷模組。主要營運子公司包括東莞驊國、江蘇驊盛及越南驊陞，其中江蘇驊盛屬間接持有的車用電子子公司。
+summary_short: 主要研發、製造及銷售連接器與線材，另供應車用線束、天線及充電座。
+summary_long: 驊陞以連接零組件為最大營收來源，2025年占合併營收55.62%，汽車零組件占43.82%。連接產品涵蓋DisplayPort、HDMI及PCIe高速互連，應用於顯示卡、AI伺服器與資料中心，另有Wi-Fi及5G路由器天線。公司曾具名揭露NVIDIA與AMD為顯示卡業務客戶，並與光為科技共同開發高速光模組，1.6T產品已進入量產交付。車用業務由江蘇驊盛等子公司經營，產品包括車載天線、充電座及電動車高低壓線束。越南子公司在興安省設廠，東莞驊國透過關係人交易取得洪梅新廠，並於2026年6月搬遷投營。
 segments:
 - evidence_ids:
-  - e2
-  id: seg_interconnect
+  - e02
+  id: interconnect
   name: 連接零組件
   period: '2025'
   revenue_share_pct: 55.62
 - evidence_ids:
-  - e2
-  id: seg_auto
+  - e02
+  id: automotive
   name: 汽車零組件
   period: '2025'
   revenue_share_pct: 43.82
 - evidence_ids:
-  - e2
-  id: seg_other
+  - e02
+  id: other
   name: 其他
   period: '2025'
   revenue_share_pct: 0.56
-main_theme: theme.ai_server
+main_theme: theme.ev
 themes:
+- also: []
+  stage: parts
+  theme: theme.ev
+  tier: midstream
+- also: []
+  stage: components
+  theme: theme.robotics
+  tier: upstream
 - also: []
   stage: components
   theme: theme.ai_server
@@ -50,114 +66,975 @@ themes:
   theme: theme.5g
   tier: upstream
 - also: []
-  stage: modules
+  stage: it
+  theme: theme.data_center
+  tier: midstream
+- also: []
+  stage: parts
   theme: theme.liquid_cooling
+  tier: upstream
+- also: []
+  stage: components
+  theme: theme.leo_satellite
+  tier: upstream
+- also: []
+  stage: components
+  theme: theme.nvidia
   tier: midstream
 relations:
-  subsidiaries:
-  - as_of: '2025-12-31'
+  competitors:
+  - as_of: 2025-12
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 間接持有的連接零組件製造子公司
+    detail: 連接器、線材及光通訊零組件
     details:
-    - 間接持有的連接零組件製造子公司
-    edge: ea5f36ca43bef
+    - 連接器、線材及光通訊零組件
+    edge: e38c1db1e5a5e
     evidence_level: primary
-    id: org.dongguan-wieson-electronics
-    name: 東莞驊國電子有限公司
+    id: org.連展
+    name: 連展
     ranking_basis: unranked
     share_basis: null
     share_pct: null
     weight: 1
-  - as_of: '2025-12-31'
+  - as_of: 2025-12
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 間接持有的車用電子子公司
+    detail: 線纜及通訊連接器
     details:
-    - 間接持有的車用電子子公司
-    edge: e25d2279e5cea
+    - 線纜及通訊連接器
+    edge: e278ca3285f58
     evidence_level: primary
-    id: org.jiangsu-wieson-automotive
+    id: tw.2392
+    name: 正崴
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2025-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 醫療、車用及工控連接零組件
+    details:
+    - 醫療、車用及工控連接零組件
+    edge: eb84cc4e7fde7
+    evidence_level: primary
+    id: tw.3023
+    name: 信邦
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2025-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 連接器、線材及天線
+    details:
+    - 連接器、線材及天線
+    edge: e37bf5ab340b9
+    evidence_level: primary
+    id: tw.3322
+    name: 建舜電
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2025-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 伺服器連接器
+    details:
+    - 伺服器連接器
+    edge: e20edb4e64f87
+    evidence_level: primary
+    id: tw.3533
+    name: 嘉澤
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2025-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 連接器、射頻連接器及天線
+    details:
+    - 連接器、射頻連接器及天線
+    edge: e2961c30f80af
+    evidence_level: primary
+    id: tw.5457
+    name: 宣德
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2025-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 連接器、線材及光模組
+    details:
+    - 連接器、線材及光模組
+    edge: e16feb7bb4eca
+    evidence_level: primary
+    id: tw.6197
+    name: 佳必琪
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2025-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 高速線材及光纖傳輸線材
+    details:
+    - 高速線材及光纖傳輸線材
+    edge: e4b9ac79f0308
+    evidence_level: primary
+    id: tw.6715
+    name: 嘉基
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2025-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 連接器及電纜
+    details:
+    - 連接器及電纜
+    edge: ee35cff7d5863
+    evidence_level: primary
+    id: tw.7861
+    name: 貝爾威勒
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  customers:
+  - as_of: 2024-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 江蘇驊盛供應車用零組件
+    details:
+    - 江蘇驊盛供應車用零組件
+    edge: e1b41951869ec
+    evidence_level: primary
+    id: cn.002594
+    name: BYD
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2025-08-27'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 車用連接零組件
+    details:
+    - 車用連接零組件
+    edge: ef6df953337ab
+    evidence_level: primary
+    id: org.changan-ford
+    name: 長安福特
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2025-08-27'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 江蘇驊盛供應車用零組件
+    details:
+    - 江蘇驊盛供應車用零組件
+    edge: e8f1502341a5a
+    evidence_level: primary
+    id: org.東風集團
+    name: 東風集團
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2025-08-27'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 江蘇驊盛供應車用零組件
+    details:
+    - 江蘇驊盛供應車用零組件
+    edge: e890f5a7f3ae0
+    evidence_level: primary
+    id: org.長安集團
+    name: 長安集團
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2024-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 江蘇驊盛供應車用零組件
+    details:
+    - 江蘇驊盛供應車用零組件
+    edge: e4f8908227049
+    evidence_level: primary
+    id: tw.2308
+    name: 台達電
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2024-10-08'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: NVIDIA板卡合作夥伴的顯示卡零組件
+    details:
+    - NVIDIA板卡合作夥伴的顯示卡零組件
+    edge: eff2c137b1846
+    evidence_level: primary
+    id: tw.2357
+    name: 華碩
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2024-10-08'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: NVIDIA板卡合作夥伴的顯示卡零組件
+    details:
+    - NVIDIA板卡合作夥伴的顯示卡零組件
+    edge: e1eaad0434125
+    evidence_level: primary
+    id: tw.2376
+    name: 技嘉
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2024-10-08'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: NVIDIA板卡合作夥伴的顯示卡零組件
+    details:
+    - NVIDIA板卡合作夥伴的顯示卡零組件
+    edge: eb3e451e65e42
+    evidence_level: primary
+    id: tw.2377
+    name: 微星
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2024-10-08'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: Radeon顯示卡DP 2.1連接器
+    details:
+    - Radeon顯示卡DP 2.1連接器
+    edge: ef4ed48824767
+    evidence_level: primary
+    id: us.AMD
+    name: AMD
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2024-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 江蘇驊盛供應車用零組件
+    details:
+    - 江蘇驊盛供應車用零組件
+    edge: ed50a4fbeb828
+    evidence_level: primary
+    id: us.BWA
+    name: BorgWarner
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2024-10-08'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: GPU顯示卡連接零組件
+    details:
+    - GPU顯示卡連接零組件
+    edge: e9de21bf98bc1
+    evidence_level: primary
+    id: us.NVDA
+    name: NVIDIA
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  partners:
+  - as_of: '2026-12-21'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 協作機器人連接器及柔性線纜
+    details:
+    - 協作機器人連接器及柔性線纜
+    edge: ed7f354ec20da
+    evidence_level: primary
+    id: org.hans-robot
+    name: 廣東華沿機器人股份有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-11-27'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 高速光電互連電磁模擬聯合實驗室
+    details:
+    - 高速光電互連電磁模擬聯合實驗室
+    edge: e41e013208769
+    evidence_level: primary
+    id: org.liturex
+    name: 光為科技(廣州)有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-07-28'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: AI視覺高速影像傳輸策略合作
+    details:
+    - AI視覺高速影像傳輸策略合作
+    edge: e67002d4093c3
+    evidence_level: primary
+    id: org.sugars
+    name: Sugars Co.,Ltd.
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2022-10
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: Enhanced DisplayPort 2.1規格
+    details:
+    - Enhanced DisplayPort 2.1規格
+    edge: e5fec60cf787f
+    evidence_level: primary
+    id: org.vesa
+    name: Video Electronics Standards Association (VESA®)
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2025-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: GPU顯示卡及資料中心設備I/O連接器共同開發
+    details:
+    - GPU顯示卡及資料中心設備I/O連接器共同開發
+    edge: e77b5bea3eb02
+    evidence_level: primary
+    id: us.INTC
+    name: Intel
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  subsidiaries:
+  - as_of: '2026-09-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 間接持股87.26%的車用電子子公司
+    details:
+    - 間接持股87.26%的車用電子子公司
+    edge: eae4c17b94cfa
+    evidence_level: primary
+    id: cn.838437
     name: 江蘇驊盛車用電子股份有限公司
     ranking_basis: unranked
     share_basis: null
     share_pct: null
     weight: 1
-  - as_of: '2025-12-31'
+  - as_of: '2026-09-30'
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 直接持有的越南製造子公司
+    detail: 全資海外投資子公司
     details:
-    - 直接持有的越南製造子公司
-    edge: e625115648f7b
+    - 全資海外投資子公司
+    edge: e9146ad466546
     evidence_level: primary
-    id: org.wieson-technologies-vietnam
+    id: org.jbd-electronics
+    name: 開曼群島杰寶電子有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-09-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 間接全資連接零組件製造子公司
+    details:
+    - 間接全資連接零組件製造子公司
+    edge: e1baf52a6dc8c
+    evidence_level: primary
+    id: org.wieson-dongguan
+    name: 東莞驊國電子有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-09-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 全資海外投資子公司
+    details:
+    - 全資海外投資子公司
+    edge: ed6c1bc232635
+    evidence_level: primary
+    id: org.wieson-international-investment
+    name: 開曼驊陞國際投資有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-09-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 全資海外投資子公司
+    details:
+    - 全資海外投資子公司
+    edge: e72a6fc3133f1
+    evidence_level: primary
+    id: org.wieson-oversea-holding
+    name: WIESON OVERSEA HOLDING CO., LTD.
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-09-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 越南興安省全資製造子公司
+    details:
+    - 越南興安省全資製造子公司
+    edge: eb083d691bcf5
+    evidence_level: primary
+    id: org.wieson-vietnam
     name: WIESON TECHNOLOGIES (VIETNAM) CO., LTD.
     ranking_basis: unranked
     share_basis: null
     share_pct: null
     weight: 1
+  suppliers:
+  - as_of: '2026-09-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 集團內部電子零組件採購
+    details:
+    - 集團內部電子零組件採購
+    edge: e41f0b28c6ee7
+    evidence_level: primary
+    id: org.wieson-dongguan
+    name: 東莞驊國電子有限公司
+    ranking_basis: disclosed
+    share_basis: purchases
+    share_pct: 89.72
+    weight: 1
+  transactions:
+  - amount: 人民幣65,198仟元
+    as_of: '2026-09-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 東莞驊國取得洪梅新廠及增建
+    details:
+    - 東莞驊國取得洪梅新廠及增建
+    - 東莞驊國取得48年土地使用權
+    edge: ec9cb0e038cfb
+    event_date: '2024-07-08'
+    events:
+    - amount: 人民幣65,198仟元
+      detail: 東莞驊國取得洪梅新廠及增建
+      event_date: '2024-07-08'
+    - amount: 人民幣2,777仟元
+      detail: 東莞驊國取得48年土地使用權
+      event_date: null
+    evidence_level: primary
+    id: org.guantai-shuixiang-yihao-industrial-park
+    name: 東莞莞台水鄉壹號園區投資發展有限公司
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: 越南盾130,588,000千元
+    as_of: 2025-06
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 越南驊陞租地委建興安廠
+    details:
+    - 越南驊陞租地委建興安廠
+    edge: e55b02e2679d3
+    event_date: '2024-07-13'
+    events:
+    - amount: 越南盾130,588,000千元
+      detail: 越南驊陞租地委建興安廠
+      event_date: '2024-07-13'
+    evidence_level: primary
+    id: org.vilai-viet-construction
+    name: Vilai Viet 建設股份公司
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: 美金1,000仟元
+    as_of: '2026-08-11'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 2025年度參與越南子公司現金增資
+    details:
+    - 2025年度參與越南子公司現金增資
+    - 2025年12月公告認購越南子公司增資
+    - 2026年8月公告認購越南子公司增資
+    edge: e9ed3e6f4a1d7
+    event_date: '2025-12-26'
+    events:
+    - amount: 美金1,000,000元
+      detail: 2026年8月公告認購越南子公司增資
+      event_date: '2026-08-11'
+    - amount: 200萬美元
+      detail: 2025年12月公告認購越南子公司增資
+      event_date: '2025-12-26'
+    - amount: 美金1,000仟元
+      detail: 2025年度參與越南子公司現金增資
+      event_date: null
+    evidence_level: primary
+    id: org.wieson-vietnam
+    name: WIESON TECHNOLOGIES (VIETNAM) CO., LTD.
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: 人民幣4,400,000元
+    as_of: '2026-05-12'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 東莞驊國原擬合資案已取消
+    details:
+    - 東莞驊國原擬合資案已取消
+    edge: e224b2836cbe3
+    event_date: '2024-03-29'
+    events:
+    - amount: 人民幣4,400,000元
+      detail: 東莞驊國原擬合資案已取消
+      event_date: '2024-03-29'
+    evidence_level: primary
+    id: org.驊訊科技有限公司
+    name: 驊訊科技有限公司
+    ranking_basis: unranked
+    role: party
+    share_basis: null
+    share_pct: null
+    weight: 1
+unresolved_mentions:
+- 與驊陞合作推出Wi-Fi及5G路由器天線的國際網通品牌
+- 採用高速互連產品的終端設備客戶與EMS廠
+- NVIDIA及AMD的其他未具名AIC或AIB板卡夥伴
+- 採購連接器及線材的轉接器晶片開發商與顯示器廠商
+- 車用線束業務的其他國際及台資第一階供應商
 website: www.wieson.com
 tax_id: '23610975'
 incorporated: '1990-01-13'
 listed: '2025-12-22'
-as_of: '2026-10-23'
+as_of: '2026-12-27'
 confidence: ai_cross_checked
 has_research: true
 evidence:
+  tw.6272#e02:
+    locator: 第62頁，營業比重表
+    published_date: '2026-05-08'
+    publisher: 驊陞科技
+    quote_check: found
+    title: 驊陞科技114年度年報
+    url: https://www.wieson.com/userfiles/files/Investor/Shareholder%20Services/2025AnnualReport.pdf#page=66
+  tw.6272#e03:
+    locator: 公司概況，主要產品
+    published_date: null
+    publisher: 臺灣證券交易所
+    quote_check: found
+    title: 新上市公司：驊陞(6272)
+    url: https://www.twse.com.tw/market_insights/zh/detail/8a8216d69a3d6cf9019b2b37aa5104d4
+  tw.6272#e04:
+    locator: PDF第999頁，承銷商評估
+    published_date: null
+    publisher: 驊陞科技、宏遠證券
+    quote_check: found
+    title: 驊陞科技初次上市公開說明書
+    url: https://www.honsec.com.tw/uploads/underWriting/2201_4.pdf#page=999
+  tw.6272#e05:
+    locator: CCDC高速互連段落
+    published_date: '2026-06-02'
+    publisher: 驊陞科技
+    quote_check: found
+    title: COMPUTEX展 驊陞三大事業華麗登場
+    url: https://www.wieson.com/news-view.php?lang=tw&sn=108
+  tw.6272#e06:
+    locator: 上市新聞稿，產品認證
+    published_date: '2025-12-23'
+    publisher: 驊陞科技
+    quote_check: found
+    title: 歡慶驊陞科技（6272）正式掛牌上市
+    url: https://www.wieson.com/news-view.php?lang=tw&sn=94
+  tw.6272#e07:
+    locator: PDF第16頁，CCDC高速傳輸產品
+    published_date: '2026-12-21'
+    publisher: 驊陞科技
+    quote_check: found
+    title: 驊陞科技2026年12月21日法人說明會簡報
+    url: https://mopsov.twse.com.tw/server-java/FileDownLoad?fileName=627220261221M001.pdf&filePath=%2Fhome%2Fhtml%2Fnas%2FSTR%2F&functionName=t100sb02_1&step=9
+  tw.6272#e08:
+    locator: 第3頁，無線通訊業務
+    published_date: '2026-05-08'
+    publisher: 驊陞科技
+    quote_check: found
+    title: 驊陞科技114年度年報
+    url: https://www.wieson.com/userfiles/files/Investor/Shareholder%20Services/2025AnnualReport.pdf#page=7
+  tw.6272#e09:
+    locator: 第2頁，致股東報告書
+    published_date: '2026-05-08'
+    publisher: 驊陞科技
+    quote_check: found
+    title: 驊陞科技114年度年報
+    url: https://www.wieson.com/userfiles/files/Investor/Shareholder%20Services/2025AnnualReport.pdf#page=6
   tw.6272#e10:
-    locator: 印刷頁35，PDF第35頁，附註十二「列入合併財務報告之子公司」；開曼杰寶公司投資列
+    locator: 公司概況，車用電子零組件
     published_date: null
-    publisher: 驊陞科技股份有限公司
+    publisher: 臺灣證券交易所
     quote_check: found
-    title: 驊陞科技股份有限公司及子公司114年度合併財務報告
-    url: https://www.wieson.com/userfiles/files/Investor/Financials/2025_Q4(CN).pdf
+    title: 新上市公司：驊陞(6272)
+    url: https://www.twse.com.tw/market_insights/zh/detail/8a8216d69a3d6cf9019b2b37aa5104d4
   tw.6272#e11:
-    locator: 印刷頁35，PDF第35頁，附註十二「列入合併財務報告之子公司」；驊陞科技股份有限公司投資列
+    locator: 第3頁，汽車零組件業務
+    published_date: '2026-05-08'
+    publisher: 驊陞科技
+    quote_check: found
+    title: 驊陞科技114年度年報
+    url: https://www.wieson.com/userfiles/files/Investor/Shareholder%20Services/2025AnnualReport.pdf#page=7
+  tw.6272#e12:
+    locator: PDF第31頁，公司主要經營活動
+    published_date: '2026-08-11'
+    publisher: 江蘇驊盛車用電子
+    quote_check: found
+    title: 江蘇驊盛車用電子2026年半年度報告
+    url: https://www.neeq.com.cn/disclosure/2026/2026-08-11/8c59b174797e4fcdb606e4199740fd91.pdf#page=31
+  tw.6272#e13:
+    locator: PDF第17頁，Optical Solutions
+    published_date: '2026-12-21'
+    publisher: 驊陞科技
+    quote_check: found
+    title: 驊陞科技2026年12月21日法人說明會簡報
+    url: https://mopsov.twse.com.tw/server-java/FileDownLoad?fileName=627220261221M001.pdf&filePath=%2Fhome%2Fhtml%2Fnas%2FSTR%2F&functionName=t100sb02_1&step=9
+  tw.6272#e14:
+    locator: 產品進度段落
+    published_date: '2026-11-27'
+    publisher: 驊陞科技，經美通社發布
+    quote_check: found
+    title: 驊陞科技與光為科技簽訂成立電磁仿真聯合實驗室共建合作協定
+    url: https://www.prnewswire.com/apac/zh/news-releases/6272-302951639.html
+  tw.6272#e15:
+    locator: 天線研發成果
+    published_date: '2025-10-22'
+    publisher: 驊陞科技
+    quote_check: found
+    title: 驊陞科技推出應用於衛星地面接收站之雙頻窄波束寬陣列天線
+    url: https://www.wieson.com/news-view.php?lang=tw&sn=90
+  tw.6272#e16:
+    locator: GPU顯示卡客戶段落
+    published_date: '2024-10-08'
+    publisher: 驊陞科技
+    quote_check: found
+    title: NVIDIA新GPU點火 驊陞成長再加溫
+    url: https://www.wieson.com/news-view.php?lang=tw&sn=81
+  tw.6272#e17:
+    locator: NVIDIA板卡夥伴及預估訂單
+    published_date: '2024-10-08'
+    publisher: 驊陞科技
+    quote_check: found
+    title: NVIDIA新GPU點火 驊陞成長再加溫
+    url: https://www.wieson.com/news-view.php?lang=tw&sn=81
+  tw.6272#e18:
+    locator: 第95頁，顯示卡及連接器應用
+    published_date: '2026-05-08'
+    publisher: 驊陞科技
+    quote_check: found
+    title: Wieson Technologies 2025 Annual Report
+    url: https://www.wieson.com/userfiles/files/Investor/Shareholder%20Services/2025AnnualReport-en.pdf#page=101
+  tw.6272#e19:
+    locator: 江蘇驊盛2024年客戶出貨段落
+    published_date: '2025-04-24'
+    publisher: 驊陞科技
+    quote_check: found
+    title: 新能源車市占持續攀升 帶動驊陞車電營收創新高
+    url: https://www.wieson.com/news-view.php?lang=tw&sn=86
+  tw.6272#e20:
+    locator: 合作範圍
+    published_date: '2026-09-07'
+    publisher: 驊陞科技
+    quote_check: found
+    title: 驊陞科技與華沿機器人達成戰略合作
+    url: https://www.wieson.com/news-view.php?lang=tw&sn=114
+  tw.6272#e21:
+    locator: PDF第32頁，ICPS工業控制
+    published_date: '2026-12-21'
+    publisher: 驊陞科技
+    quote_check: found
+    title: 驊陞科技2026年12月21日法人說明會簡報
+    url: https://mopsov.twse.com.tw/server-java/FileDownLoad?fileName=627220261221M001.pdf&filePath=%2Fhome%2Fhtml%2Fnas%2FSTR%2F&functionName=t100sb02_1&step=9
+  tw.6272#e22:
+    locator: PDF第21至22頁，ATTD先進熱傳
+    published_date: '2026-12-21'
+    publisher: 驊陞科技
+    quote_check: found
+    title: 驊陞科技2026年12月21日法人說明會簡報
+    url: https://mopsov.twse.com.tw/server-java/FileDownLoad?fileName=627220261221M001.pdf&filePath=%2Fhome%2Fhtml%2Fnas%2FSTR%2F&functionName=t100sb02_1&step=9
+  tw.6272#e23:
+    locator: 驊盛車用出貨量段落
+    published_date: '2025-04-24'
+    publisher: 驊陞科技
+    quote_check: found
+    title: 新能源車市占持續攀升 帶動驊陞車電營收創新高
+    url: https://www.wieson.com/news-view.php?lang=tw&sn=86
+  tw.6272#e24:
+    locator: 首段，車用供應鏈
+    published_date: '2025-08-27'
+    publisher: 驊陞科技
+    quote_check: found
+    title: 驊陞IPO上市案 證交所董事會通過
+    url: https://www.wieson.com/news-view.php?lang=tw&sn=88
+  tw.6272#e25:
+    locator: 第55頁，附表三，驊陞科技向東莞驊國進貨列
+    published_date: '2026-11-07'
+    publisher: 驊陞科技
+    quote_check: found
+    title: 驊陞科技115年第三季合併財務報告
+    url: https://www.wieson.com/userfiles/files/Investor/Financials/2026Q3%28CN%29.pdf#page=55
+  tw.6272#e26:
+    locator: 第95頁，Enhanced DisplayPort規格
+    published_date: '2026-05-08'
+    publisher: 驊陞科技
+    quote_check: found
+    title: Wieson Technologies 2025 Annual Report
+    url: https://www.wieson.com/userfiles/files/Investor/Shareholder%20Services/2025AnnualReport-en.pdf#page=101
+  tw.6272#e27:
+    locator: 重大訊息第2項，契約相對人
+    published_date: '2026-11-27'
+    publisher: 公開資訊觀測站，非凡新聞轉載
+    quote_check: found
+    title: 公告本公司與光為科技簽訂成立電磁仿真聯合實驗室共建合作協定
+    url: https://news.ustv.com.tw/companynews/273631
+  tw.6272#e28:
+    locator: 重大訊息標題及第5項
+    published_date: '2026-07-28'
+    publisher: 公開資訊觀測站，鉅亨網轉載
+    quote_check: found
+    title: 驊陞公告本公司與Sugars Co.,Ltd.簽署策略合作備忘錄
+    url: https://news.cnyes.com/news/id/6548506
+  tw.6272#e29:
+    locator: 重大訊息第2項，契約相對人
+    published_date: '2026-09-01'
+    publisher: MoneyDJ理財網
+    quote_check: found
+    title: 驊陞與廣東華沿機器人簽署戰MOU，深化三大合作面向
+    url: https://m.moneydj.com/f1a.aspx?a=a7ea40c0-2162-439c-82d1-a921a4d0f242&c=MB10
+  tw.6272#e30:
+    locator: PDF第30頁，ICPS工業控制
+    published_date: '2026-12-21'
+    publisher: 驊陞科技
+    quote_check: found
+    title: 驊陞科技2026年12月21日法人說明會簡報
+    url: https://mopsov.twse.com.tw/server-java/FileDownLoad?fileName=627220261221M001.pdf&filePath=%2Fhome%2Fhtml%2Fnas%2FSTR%2F&functionName=t100sb02_1&step=9
+  tw.6272#e31:
+    locator: 第86頁，市場分析及同業表
+    published_date: '2026-05-08'
+    publisher: 驊陞科技
+    quote_check: found
+    title: 驊陞科技114年度年報
+    url: https://www.wieson.com/userfiles/files/Investor/Shareholder%20Services/2025AnnualReport.pdf#page=90
+  tw.6272#e32:
+    locator: 第86頁，競爭對手表，建舜列
+    published_date: '2026-05-08'
+    publisher: 驊陞科技
+    quote_check: found
+    title: 驊陞科技114年度年報
+    url: https://www.wieson.com/userfiles/files/Investor/Shareholder%20Services/2025AnnualReport.pdf#page=90
+  tw.6272#e33:
+    locator: 第86頁，競爭對手表，宣德列
+    published_date: '2026-05-08'
+    publisher: 驊陞科技
+    quote_check: found
+    title: 驊陞科技114年度年報
+    url: https://www.wieson.com/userfiles/files/Investor/Shareholder%20Services/2025AnnualReport.pdf#page=90
+  tw.6272#e34:
+    locator: 第86頁，競爭對手表，連展列
+    published_date: '2026-05-08'
+    publisher: 驊陞科技
+    quote_check: found
+    title: 驊陞科技114年度年報
+    url: https://www.wieson.com/userfiles/files/Investor/Shareholder%20Services/2025AnnualReport.pdf#page=90
+  tw.6272#e35:
+    locator: 第86頁，競爭對手表，正崴列
+    published_date: '2026-05-08'
+    publisher: 驊陞科技
+    quote_check: found
+    title: 驊陞科技114年度年報
+    url: https://www.wieson.com/userfiles/files/Investor/Shareholder%20Services/2025AnnualReport.pdf#page=90
+  tw.6272#e36:
+    locator: 第86頁，競爭對手表，貝爾威勒列
+    published_date: '2026-05-08'
+    publisher: 驊陞科技
+    quote_check: found
+    title: 驊陞科技114年度年報
+    url: https://www.wieson.com/userfiles/files/Investor/Shareholder%20Services/2025AnnualReport.pdf#page=90
+  tw.6272#e37:
+    locator: 第86頁，競爭對手表，信邦列
+    published_date: '2026-05-08'
+    publisher: 驊陞科技
+    quote_check: found
+    title: 驊陞科技114年度年報
+    url: https://www.wieson.com/userfiles/files/Investor/Shareholder%20Services/2025AnnualReport.pdf#page=90
+  tw.6272#e38:
+    locator: 第86頁，競爭對手表，嘉澤列
+    published_date: '2026-05-08'
+    publisher: 驊陞科技
+    quote_check: found
+    title: 驊陞科技114年度年報
+    url: https://www.wieson.com/userfiles/files/Investor/Shareholder%20Services/2025AnnualReport.pdf#page=90
+  tw.6272#e39:
+    locator: 第86頁，競爭對手表，嘉基列
+    published_date: '2026-05-08'
+    publisher: 驊陞科技
+    quote_check: found
+    title: 驊陞科技114年度年報
+    url: https://www.wieson.com/userfiles/files/Investor/Shareholder%20Services/2025AnnualReport.pdf#page=90
+  tw.6272#e40:
+    locator: 第86頁，競爭對手表，佳必琪列
+    published_date: '2026-05-08'
+    publisher: 驊陞科技
+    quote_check: found
+    title: 驊陞科技114年度年報
+    url: https://www.wieson.com/userfiles/files/Investor/Shareholder%20Services/2025AnnualReport.pdf#page=90
+  tw.6272#e41:
+    locator: 第20頁，附註十二，投資公司、合併子公司及所持股權表
+    published_date: '2026-11-07'
+    publisher: 驊陞科技
+    quote_check: found
+    title: 驊陞科技115年第三季合併財務報告
+    url: https://www.wieson.com/userfiles/files/Investor/Financials/2026Q3%28CN%29.pdf#page=20
+  tw.6272#e42:
+    locator: 掛牌公告首段
     published_date: null
-    publisher: 驊陞科技股份有限公司
+    publisher: 驊盛車用電子
     quote_check: found
-    title: 驊陞科技股份有限公司及子公司114年度合併財務報告
-    url: https://www.wieson.com/userfiles/files/Investor/Financials/2025_Q4(CN).pdf
-  tw.6272#e2:
-    locator: 印刷頁62，PDF第66頁，營業比重表；114年度
-    published_date: '2026-04-17'
-    publisher: 驊陞科技股份有限公司
+    title: 江蘇驊盛車用電子股份有限公司正式掛牌
+    url: https://www.wieson-auto.com/news-view.php?lang=tw&sn=3
+  tw.6272#e43:
+    locator: 第106頁，關係企業組織圖
+    published_date: '2026-05-08'
+    publisher: 驊陞科技
     quote_check: found
-    title: 驊陞科技股份有限公司114年度年報
-    url: https://www.wieson.com/userfiles/files/Investor/Shareholder%20Services/2025AnnualReport.pdf
-  tw.6272#e3:
-    locator: 產品系列介紹首段
+    title: 驊陞科技114年度年報
+    url: https://www.wieson.com/userfiles/files/Investor/Shareholder%20Services/2025AnnualReport.pdf#page=110
+  tw.6272#e44:
+    locator: 越南新廠段落
+    published_date: '2025-08-27'
+    publisher: 驊陞科技
+    quote_check: found
+    title: 驊陞IPO上市案 證交所董事會通過
+    url: https://www.wieson.com/news-view.php?lang=tw&sn=88
+  tw.6272#e45:
+    locator: 第46頁，關係人名稱與更名資訊
+    published_date: '2026-11-07'
+    publisher: 驊陞科技
+    quote_check: found
+    title: 驊陞科技115年第三季合併財務報告
+    url: https://www.wieson.com/userfiles/files/Investor/Financials/2026Q3%28CN%29.pdf#page=46
+  tw.6272#e46:
+    locator: 第66頁，關係人交易，東莞廠房原合約與補充協議
     published_date: null
-    publisher: 驊陞科技股份有限公司
+    publisher: 驊陞科技
     quote_check: found
-    title: 連接零組件
-    url: https://www.wieson.com/page-view.php?lang=tw&sn=8
-  tw.6272#e4:
-    locator: 產品應用／AI伺服器與數據中心
+    title: 驊陞科技114年度合併財務報告
+    url: https://www.wieson.com/userfiles/files/Investor/Financials/2025_Q4%28CN%29.pdf#page=66
+  tw.6272#e47:
+    locator: 第47頁，關係人交易，東莞新廠
+    published_date: '2026-11-07'
+    publisher: 驊陞科技
+    quote_check: found
+    title: 驊陞科技115年第三季合併財務報告
+    url: https://www.wieson.com/userfiles/files/Investor/Financials/2026Q3%28CN%29.pdf#page=47
+  tw.6272#e48:
+    locator: 新廠位置
+    published_date: '2026-11-13'
+    publisher: 驊陞科技
+    quote_check: found
+    title: 驊陞集團旗下東莞驊國電子洪梅新廠盛大落成啟用
+    url: https://www.wieson.com/news-view.php?lang=tw&sn=117
+  tw.6272#e49:
+    locator: 第47頁，關係人交易，土地使用權
+    published_date: '2026-11-07'
+    publisher: 驊陞科技
+    quote_check: found
+    title: 驊陞科技115年第三季合併財務報告
+    url: https://www.wieson.com/userfiles/files/Investor/Financials/2026Q3%28CN%29.pdf#page=47
+  tw.6272#e50:
+    locator: PDF第763頁，越南驊陞取得廠房不動產，合約表及金額說明
     published_date: null
-    publisher: 驊陞科技股份有限公司
+    publisher: 驊陞科技、宏遠證券
     quote_check: found
-    title: 連接零組件
-    url: https://www.wieson.com/page-view.php?lang=tw&sn=8
-  tw.6272#e5:
-    locator: 無線通訊事業處介紹及5G天線產品說明
+    title: 驊陞科技初次上市公開說明書
+    url: https://www.honsec.com.tw/uploads/underWriting/2201_4.pdf#page=763
+  tw.6272#e51:
+    locator: 第35頁，合併子公司註2，並參照轉投資附表六
     published_date: null
-    publisher: 驊陞科技股份有限公司
+    publisher: 驊陞科技
     quote_check: found
-    title: 無線零組件
-    url: https://www.wieson.com/page-view.php?lang=tw&sn=28
-  tw.6272#e8:
-    locator: 先進熱傳導事業部：開發多元AI散熱解決方案
-    published_date: '2026-08-13'
-    publisher: 驊陞科技股份有限公司
+    title: 驊陞科技114年度合併財務報告
+    url: https://www.wieson.com/userfiles/files/Investor/Financials/2025_Q4%28CN%29.pdf#page=35
+  tw.6272#e52:
+    locator: 內文首段，董事會決議金額
+    published_date: '2025-12-26'
+    publisher: 中央社
     quote_check: found
-    title: 驊陞科技2026上半年營運結果公布
-    url: https://www.wieson.com/news-view.php?lang=tw&sn=113
-  tw.6272#e9:
-    locator: 印刷頁35，PDF第35頁，附註十二「列入合併財務報告之子公司」；開曼驊陞公司投資列
-    published_date: null
-    publisher: 驊陞科技股份有限公司
+    title: 驊陞越南子公司充實營運周轉資金 擬辦理現金增資
+    url: https://www.cna.com.tw/news/afe/202512263007.aspx
+  tw.6272#e53:
+    locator: 認購安排
+    published_date: '2025-12-26'
+    publisher: 中央社
     quote_check: found
-    title: 驊陞科技股份有限公司及子公司114年度合併財務報告
-    url: https://www.wieson.com/userfiles/files/Investor/Financials/2025_Q4(CN).pdf
+    title: 驊陞越南子公司充實營運周轉資金 擬辦理現金增資
+    url: https://www.cna.com.tw/news/afe/202512263007.aspx
+  tw.6272#e54:
+    locator: 重大訊息第4項，增資金額
+    published_date: '2026-08-11'
+    publisher: 公開資訊觀測站，鉅亨網轉載
+    quote_check: found
+    title: 驊陞代越南重要子公司公告董事會決議通過辦理現金增資
+    url: https://news.cnyes.com/news/id/6571872
+  tw.6272#e55:
+    locator: 重大訊息第16項，原股東認購
+    published_date: '2026-08-11'
+    publisher: 公開資訊觀測站，MoneyDJ理財網轉載
+    quote_check: found
+    title: 驊陞代越南重要子公司公告董事會決議通過辦理現金增資
+    url: https://www.moneydj.com/KMDJ/news/newsviewer.aspx?a=f3896378-120f-4562-8eca-6f2ab93be70b
+  tw.6272#e56:
+    locator: 重大訊息第2至4項，原擬投資方式與金額
+    published_date: '2024-03-29'
+    publisher: 公開資訊觀測站，MoneyDJ理財網轉載
+    quote_check: found
+    title: 驊陞：東莞驊國電子董事會通過投資驊訊科技，計440萬人民幣
+    url: https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=d2300831-431c-4ff0-b93f-5b9158af902b
+  tw.6272#e57:
+    locator: 重大訊息第5項，合資取消
+    published_date: '2026-05-12'
+    publisher: 公開資訊觀測站，鉅亨網轉載
+    quote_check: found
+    title: 驊陞代重要子公司東莞驊國電子有限公司公告董事會決議取消投資驊訊科技有限公司
+    url: https://news.cnyes.com/news/print/6455489

@@ -26,45 +26,125 @@ chain_stage:
   stage_name: 金屬製品與螺絲
   tier: downstream
 primary_chain_position: downstream
-summary_short: 製造與銷售建築工程及戶外修繕用螺絲。
-summary_long: 世豐主要從事建築工程及戶外修繕用螺絲的製造與銷售，製程包含打頭、成型、搓牙、熱處理、電鍍或磷酸鹽處理及包裝。2025年螺絲占營收99.33%，其他業務占0.67%，後者主要包含代工、貿易商品及出售線材與針具。產品種類涵蓋鑽尾螺絲、木結構螺絲、乾牆螺絲及塑板螺絲。公司另直接持有越南子公司SHEH FUNG SCREWS VIET NAM CO.,LTD全部股權。
+summary_short: 製造與銷售建築工程及戶外修繕用螺絲，另供應車用扣件。
+summary_long: 世豐主要製造與銷售建築工程及戶外修繕用螺絲，2025年螺絲占合併營收99.33%。產品包括鑽尾、木結構、乾牆及水泥板螺絲。公司整合成形、熱處理、電鍍、烤漆與包裝，並開發Kaitex表面處理技術。2025年年報列中鋼為盤元主要供應商。2026年前11個月，美國與歐洲分別占公司揭露銷售市場的57%與22%。越南全資子公司製造及銷售螺絲與螺帽，世豐於2026年決議增資500萬美元。同年3月，世豐開始小量出貨電動巴士電池盒扣件。
 segments:
 - evidence_ids:
-  - e1
-  id: seg_screws
+  - e02
+  id: screws
   name: 螺絲
-  period: '2025'
+  period: 2025年度
   revenue_share_pct: 99.33
 - evidence_ids:
-  - e1
-  id: seg_other
-  name: 其他：代工、貿易商品及出售線材與針具等
-  period: '2025'
+  - e02
+  id: other
+  name: 其他（代工、貿易商品、出售線材與針具等）
+  period: 2025年度
   revenue_share_pct: 0.67
+main_theme: theme.ev
+themes:
+- also: []
+  stage: parts
+  theme: theme.ev
+  tier: midstream
 relations:
-  subsidiaries:
-  - as_of: '2026-04-30'
+  customers:
+  - as_of: 2011-10
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 直接持股100%的越南子公司
+    detail: 建築用自鑽螺絲代工
     details:
-    - 直接持股100%的越南子公司
+    - 建築用自鑽螺絲代工
+    edge: e860d6934be32
+    evidence_level: primary
+    id: org.hilti
+    name: HILTI
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2023-05
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 汽車滑軌用扣件
+    details:
+    - 汽車滑軌用扣件
+    edge: e0f9534d76352
+    evidence_level: media
+    id: org.克萊斯勒
+    name: 克萊斯勒
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2025-12-31'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 客製程式專案服務
+    details:
+    - 客製程式專案服務
+    edge: ef1126c5a8af3
+    evidence_level: primary
+    id: tw.2063
+    name: 世鎧精密
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  partners:
+  - as_of: '2025-12-04'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 碳鋼螺絲錨栓經銷協議
+    details:
+    - 碳鋼螺絲錨栓經銷協議
+    edge: e8a6ad7cfc898
+    evidence_level: primary
+    id: org.simpson-strong-tie
+    name: Simpson Strong-Tie Company, Inc.
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  subsidiaries:
+  - as_of: '2026-09-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 越南全資製造子公司
+    details:
+    - 越南全資製造子公司
     edge: e95848ebabeed
     evidence_level: primary
     id: org.sheh-fung-screws-viet-nam
-    name: SHEH FUNG SCREWS VIET NAM CO.,LTD
+    name: Sheh Fung Screws Viet Nam Co., Ltd.
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  suppliers:
+  - as_of: '2025-12-31'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 碳鋼盤元
+    details:
+    - 碳鋼盤元
+    edge: e529898b47698
+    evidence_level: primary
+    id: tw.2002
+    name: 中鋼
     ranking_basis: unranked
     share_basis: null
     share_pct: null
     weight: 1
   transactions:
   - amount: 新台幣503,562,984元
-    as_of: '2025-03-07'
+    as_of: '2025-09-30'
     confidence: ai_cross_checked
     counterparty_shares: []
     detail: 凱撒普通股公開收購
     details:
     - 凱撒普通股公開收購
+    - 公開收購凱撒衛浴普通股
     edge: e3c23729a7686
     event_date: '2025-02-07'
     events:
@@ -76,6 +156,94 @@ relations:
     name: 凱撒衛
     ranking_basis: unranked
     role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 2
+  - amount: 新台幣221,686千元（由越南盾換算）
+    as_of: 2024-03
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 越南子公司廠房工程完工
+    details:
+    - 越南子公司廠房工程完工
+    edge: e1e33c3809762
+    event_date: '2022-11-23'
+    events:
+    - amount: 新台幣221,686千元（由越南盾換算）
+      detail: 越南子公司廠房工程完工
+      event_date: '2022-11-23'
+    evidence_level: primary
+    id: org.meiji-heavy-industry-construction
+    name: 明治重工營造股份有限公司
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: 美金5,000千元
+    as_of: '2026-09-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 2025年增加越南子公司投資
+    details:
+    - 2025年增加越南子公司投資
+    - 2026年現金增資越南子公司
+    edge: e972e04302d71
+    event_date: '2026-03-06'
+    events:
+    - amount: 美金5,000千元
+      detail: 2026年現金增資越南子公司
+      event_date: '2026-03-06'
+    - amount: null
+      detail: 2025年增加越南子公司投資
+      event_date: null
+    evidence_level: primary
+    id: org.sheh-fung-screws-viet-nam
+    name: Sheh Fung Screws Viet Nam Co., Ltd.
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: null
+    as_of: '2026-09-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 投資量化私募股權基金
+    details:
+    - 投資量化私募股權基金
+    edge: e8514540004f7
+    event_date: '2025-11-07'
+    events:
+    - amount: null
+      detail: 投資量化私募股權基金
+      event_date: '2025-11-07'
+    evidence_level: primary
+    id: org.turing-quantitative-private-equity-fund
+    name: 圖靈量化私募股權基金有限合夥
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: 不超過新台幣227,175千元
+    as_of: '2025-12-31'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 世鎧決議取得世豐普通股
+    details:
+    - 世鎧決議取得世豐普通股
+    edge: e127be7396c0c
+    event_date: '2024-12-19'
+    events:
+    - amount: 不超過新台幣227,175千元
+      detail: 世鎧決議取得世豐普通股
+      event_date: '2024-12-19'
+    evidence_level: primary
+    id: tw.2063
+    name: 世鎧精密
+    ranking_basis: unranked
+    role: seller
     share_basis: null
     share_pct: null
     weight: 1
@@ -100,74 +268,255 @@ relations:
     share_basis: null
     share_pct: null
     weight: 1
+  - amount: 新台幣7,293千元
+    as_of: '2024-12-31'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 參與綠河現金增資
+    details:
+    - 參與綠河現金增資
+    edge: e1c11cfe7a601
+    event_date: null
+    events:
+    - amount: 新台幣7,293千元
+      detail: 參與綠河現金增資
+      event_date: null
+    evidence_level: primary
+    id: tw.8444
+    name: 綠河-KY
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+unresolved_mentions:
+- 2025年年報以甲、丙代稱的銷貨客戶
+- 2025年年報以A、B代稱的進貨廠商
+- 2026年3月開始小量出貨的台灣電動巴士電池盒扣件客戶
+- 經客戶品牌供貨至家得寶等美國零售通路的品牌商
+- 財報彙總揭露的設備採購及工程合約相對人
 website: https://www.shehfung.com/index.php?lang=cht
 tax_id: '31213886'
 incorporated: '1973-08-09'
 listed: '2017-04-21'
-as_of: '2026-10-23'
+as_of: '2026-12-27'
 confidence: ai_cross_checked
 has_research: true
 evidence:
-  tw.2065#e1:
-    locator: 第72頁，主要產品營業比重；欄位依序為113年度與114年度
+  tw.2065#e02:
+    locator: 印刷頁72，主要產品之營業比重及附註
     published_date: '2026-04-30'
     publisher: 世豐螺絲股份有限公司
     quote_check: found
     title: 世豐螺絲股份有限公司114年度年報
-    url: https://www.shehfung.com/userfiles/%E4%B8%96%E8%B1%90-114%E5%B9%B4%E5%B9%B4%E5%A0%B1_Fianl_%E5%85%AC%E5%91%8A.pdf
-  tw.2065#e2:
-    locator: 世豐簡介第一段
-    published_date: null
+    url: https://www.shehfung.com/userfiles/%E4%B8%96%E8%B1%90-114%E5%B9%B4%E5%B9%B4%E5%A0%B1_Fianl_%E5%85%AC%E5%91%8A.pdf#page=76
+  tw.2065#e03:
+    locator: 印刷頁73，產業概況
+    published_date: '2026-04-30'
     publisher: 世豐螺絲股份有限公司
     quote_check: found
-    title: 世豐簡介
-    url: https://www.shehfung.com/index.php?id=103&index=1&lang=cht&option=module&task=pageinfo
-  tw.2065#e3:
-    locator: 第4頁，公司簡介
-    published_date: '2025-04-09'
-    publisher: 世豐螺絲股份有限公司
-    quote_check: found
-    title: 世豐螺絲2025年4月9日法人說明會
-    url: https://www.shehfung.com/userfiles/2065%E4%B8%96%E8%B1%90-%E6%B3%95%E8%AA%AA%E6%9C%8320250409.pdf
-  tw.2065#e4:
-    locator: 產品分類
-    published_date: null
-    publisher: 世豐螺絲股份有限公司
-    quote_check: not_found
-    title: 鑽尾螺絲
-    url: https://www.shehfung.com/index.php?id=126&index=3&lang=cht&option=product&task=showlist
-  tw.2065#e5:
-    locator: 產品分類
-    published_date: null
-    publisher: 世豐螺絲股份有限公司
-    quote_check: not_found
-    title: 木結構螺絲
-    url: https://www.shehfung.com/index.php?id=306&index=4&lang=cht&option=product&task=showlist
-  tw.2065#e6:
+    title: 世豐螺絲股份有限公司114年度年報
+    url: https://www.shehfung.com/userfiles/%E4%B8%96%E8%B1%90-114%E5%B9%B4%E5%B9%B4%E5%A0%B1_Fianl_%E5%85%AC%E5%91%8A.pdf#page=77
+  tw.2065#e04:
     locator: 產品資訊選單
     published_date: null
     publisher: 世豐螺絲股份有限公司
     quote_check: not_found
     title: 世豐螺絲股份有限公司官網
     url: https://www.shehfung.com/index.php?lang=cht
-  tw.2065#e7:
-    locator: 產品分類
+  tw.2065#e05:
+    locator: 該公司其他產品及官網產品選單
+    published_date: '2025-03-06'
+    publisher: 台灣國際扣件展
+    quote_check: found
+    title: 台灣國際扣件展參展商資料：世豐螺絲股份有限公司
+    url: https://www.fastenertaiwan.com.tw/zh-tw/exhibitor/67B73175D47BB9CE9A5233B3297E14F6/info.html
+  tw.2065#e06:
+    locator: 投影片6，全製程垂直整合
+    published_date: '2026-12-14'
+    publisher: 世豐螺絲股份有限公司
+    quote_check: found
+    title: 世豐螺絲2026年12月14日法人說明會
+    url: https://www.shehfung.com/userfiles/2065%E4%B8%96%E8%B1%90-%E6%B3%95%E8%AA%AA%E6%9C%8320251214v1.pdf#page=6
+  tw.2065#e07:
+    locator: 投影片6，自主研發與核心技術
+    published_date: '2026-12-14'
+    publisher: 世豐螺絲股份有限公司
+    quote_check: found
+    title: 世豐螺絲2026年12月14日法人說明會
+    url: https://www.shehfung.com/userfiles/2065%E4%B8%96%E8%B1%90-%E6%B3%95%E8%AA%AA%E6%9C%8320251214v1.pdf#page=6
+  tw.2065#e08:
+    locator: 投影片9，銷售市場分佈
+    published_date: '2026-12-14'
+    publisher: 世豐螺絲股份有限公司
+    quote_check: found
+    title: 世豐螺絲2026年12月14日法人說明會
+    url: https://www.shehfung.com/userfiles/2065%E4%B8%96%E8%B1%90-%E6%B3%95%E8%AA%AA%E6%9C%8320251214v1.pdf#page=9
+  tw.2065#e09:
+    locator: 印刷頁85，主要原料之供應狀況
+    published_date: '2026-04-30'
+    publisher: 世豐螺絲股份有限公司
+    quote_check: found
+    title: 世豐螺絲股份有限公司114年度年報
+    url: https://www.shehfung.com/userfiles/%E4%B8%96%E8%B1%90-114%E5%B9%B4%E5%B9%B4%E5%A0%B1_Fianl_%E5%85%AC%E5%91%8A.pdf#page=89
+  tw.2065#e10:
+    locator: 印刷頁73，產業概況
+    published_date: '2026-04-30'
+    publisher: 世豐螺絲股份有限公司
+    quote_check: found
+    title: 世豐螺絲股份有限公司114年度年報
+    url: https://www.shehfung.com/userfiles/%E4%B8%96%E8%B1%90-114%E5%B9%B4%E5%B9%B4%E5%A0%B1_Fianl_%E5%85%AC%E5%91%8A.pdf#page=77
+  tw.2065#e11:
+    locator: 1991年條目
+    published_date: null
+    publisher: 世豐螺絲股份有限公司
+    quote_check: found
+    title: 企業沿革
+    url: https://www.shehfung.com/index.php?id=276&index=3&lang=cht&option=module&task=pageinfo
+  tw.2065#e12:
+    locator: 第2頁，材料與製造商欄
+    published_date: null
+    publisher: Hilti (Hong Kong) Ltd.
+    quote_check: unreachable
+    title: Hilti Self-drilling screw submission folder
+    url: https://www.hilti.com.hk/medias/sys_master/documents/h9e/h7e/9660035596318/Submittal-ASSET-DOC-LOC-2921325.pdf#page=2
+  tw.2065#e13:
+    locator: E-1頁，F. Statements，第2項
+    published_date: '2025-12-04'
+    publisher: Miami-Dade County Department of Regulatory and Economic Resources
+    quote_check: unreachable
+    title: Notice of Acceptance No. 25-1002.03
+    url: https://www.miamidade.gov/building/library/productcontrol/noa/25100203.pdf#page=2
+  tw.2065#e14:
+    locator: 車用扣件段落
+    published_date: '2023-06-28'
+    publisher: 中央社
+    quote_check: found
+    title: 世豐越南廠年底投產 估明年首期貢獻逾6億營收
+    url: https://www.cna.com.tw/news/afe/202306280364.aspx
+  tw.2065#e15:
+    locator: 世豐參展產品分類
+    published_date: '2025-03-06'
+    publisher: 台灣國際扣件展
+    quote_check: found
+    title: 台灣國際扣件展參展商資料：世豐螺絲股份有限公司
+    url: https://www.fastenertaiwan.com.tw/zh-tw/exhibitor/67B73175D47BB9CE9A5233B3297E14F6/info.html
+  tw.2065#e16:
+    locator: 2026年4月8日時報資訊報導整理
+    published_date: null
+    publisher: 台灣扣件產業服務雲
+    quote_check: found
+    title: 2026-04月扣件產業新聞
+    url: https://www.tw-fastener.com/tfsc/knowledge/BLP_811d4a7b-2a52-4abe-8fe1-d2d9773cd840
+  tw.2065#e17:
+    locator: 第40頁，轉投資事業相關資訊，越南子公司列
+    published_date: '2026-11-06'
+    publisher: 世豐螺絲股份有限公司（FinancialFilings轉載）
+    quote_check: unreachable
+    title: 世豐螺絲股份有限公司及子公司115年第三季合併財務報告
+    url: https://financialfilings.com/filings/company-371/interim-quarterly-report/2026/76041646/
+  tw.2065#e18:
+    locator: 首段
+    published_date: '2025-01-20'
+    publisher: Fastener World
+    quote_check: found
+    title: 拼全球市佔 世豐越南廠風光啟用
+    url: https://www.fastener-world.com/zh/article/9035.html
+  tw.2065#e19:
+    locator: 附註十三，取得不動產之金額達揭露門檻表
+    published_date: '2025-02-26'
+    publisher: 世豐螺絲股份有限公司
+    quote_check: found
+    title: 世豐螺絲股份有限公司及子公司113年度合併財務報告
+    url: https://www.shehfung.com/userfiles/113Q4_%E5%90%88%E4%BD%B5_%E5%AE%8C%E7%A8%BF%E8%B2%A1%E5%A0%B1-%E9%9B%BB%E5%AD%90%E6%9B%B8.pdf
+  tw.2065#e20:
+    locator: 附註十三，取得不動產表下方附註
+    published_date: '2025-02-26'
+    publisher: 世豐螺絲股份有限公司
+    quote_check: found
+    title: 世豐螺絲股份有限公司及子公司113年度合併財務報告
+    url: https://www.shehfung.com/userfiles/113Q4_%E5%90%88%E4%BD%B5_%E5%AE%8C%E7%A8%BF%E8%B2%A1%E5%A0%B1-%E9%9B%BB%E5%AD%90%E6%9B%B8.pdf
+  tw.2065#e21:
+    locator: 第40頁，轉投資事業資訊原始投資金額欄
+    published_date: null
+    publisher: 世豐螺絲股份有限公司
+    quote_check: found
+    title: 世豐螺絲股份有限公司及子公司114年第二季合併財務報告
+    url: https://www.shehfung.com/userfiles/%E4%B8%96%E8%B1%90114Q2%E5%90%88%E4%BD%B5%E8%B2%A1%E5%A0%B1_Final%28%E5%AE%98%E7%B6%B2%29.pdf#page=41
+  tw.2065#e22:
+    locator: 附註十一，重大之期後事項
+    published_date: '2026-03-06'
+    publisher: 世豐螺絲股份有限公司
+    quote_check: found
+    title: 世豐螺絲股份有限公司及子公司114年度合併財務報告
+    url: https://www.shehfung.com/userfiles/114Q4_%E4%B8%96%E8%B1%90%E5%90%88%E4%BD%B5%E8%B2%A1%E5%A0%B1_%E7%94%A8%E5%8D%B0%E7%89%88.pdf
+  tw.2065#e23:
+    locator: 公告標題及事實發生日
+    published_date: '2025-02-07'
+    publisher: 公開資訊觀測站（鉅亨網轉載）
+    quote_check: found
+    title: 世豐：本公司董事會決議通過公開收購凱撒衛浴股份有限公司普通股股份
+    url: https://news.cnyes.com/news/id/5855194
+  tw.2065#e24:
+    locator: 公開收購屆滿及成交股數段落
+    published_date: null
+    publisher: MoneyDJ理財網（第一銀行轉載）
+    quote_check: found
+    title: 凱撒衛股利與世豐公開收購結果報導
+    url: https://wealth.firstbank.com.tw/investment-tips/trend-insight/news/news-detail?id=%7BE3C7AE00-D3AF-422B-82B3-7F1CFD92CACA%7D
+  tw.2065#e25:
+    locator: 公告第2項，發生緣由
+    published_date: '2025-03-07'
+    publisher: 公開資訊觀測站（MoneyDJ理財網轉載）
+    quote_check: found
+    title: 世豐：公開收購凱撒衛普通股案，本次收購對價已匯入受委任機構名下之公開收購專戶
+    url: https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=a64773ef-4824-4667-ba1a-c257abc31973
+  tw.2065#e26:
+    locator: 採用權益法之投資表，114年9月30日欄
     published_date: null
     publisher: 世豐螺絲股份有限公司
     quote_check: not_found
-    title: 塑板螺絲
-    url: https://www.shehfung.com/index.php?id=141&index=6&lang=cht&option=product&task=showlist
-  tw.2065#e8:
-    locator: 第62頁，轉投資事業綜合持股比例表
+    title: 世豐螺絲股份有限公司及子公司114年第三季合併財務報告
+    url: https://www.shehfung.com/userfiles/114Q3%E4%B8%96%E8%B1%90%E8%B2%A1%E5%A0%B1_FINAL%28%E5%85%AC%E5%91%8A%E7%89%88%29.pdf#page=17
+  tw.2065#e27:
+    locator: 公告第1至3項，證券名稱、日期及交易金額
+    published_date: '2024-12-19'
+    publisher: 公開資訊觀測站（鉅亨網轉載）
+    quote_check: found
+    title: 世鎧：公告本公司董事會決議取得世豐（2065）普通股股票
+    url: https://news.cnyes.com/news/id/5814050
+  tw.2065#e28:
+    locator: 第64頁，附表一，持有世豐股票列
+    published_date: null
+    publisher: 世鎧精密股份有限公司
+    quote_check: found
+    title: 世鎧精密股份有限公司及子公司114年度合併財務報告
+    url: https://www.shehkai.com.tw/uploadfiles/272/06%E6%8A%95%E8%B3%87%E4%BA%BA%E5%B0%88%E5%8D%80/03%E8%B2%A1%E5%8B%99%E8%B3%87%E8%A8%8A/02%E6%AF%8F%E5%AD%A3%E8%B2%A1%E5%8B%99%E5%A0%B1%E8%A1%A8/2025/114Q4%E5%90%88%E4%BD%B5%E8%B2%A1%E5%A0%B1.pdf#page=64
+  tw.2065#e31:
+    locator: 附註七，關係人交易，其他第4項
+    published_date: '2026-03-06'
+    publisher: 世豐螺絲股份有限公司
+    quote_check: found
+    title: 世豐螺絲股份有限公司及子公司114年度合併財務報告
+    url: https://www.shehfung.com/userfiles/114Q4_%E4%B8%96%E8%B1%90%E5%90%88%E4%BD%B5%E8%B2%A1%E5%A0%B1_%E7%94%A8%E5%8D%B0%E7%89%88.pdf#page=58
+  tw.2065#e32:
+    locator: 附註七，關係人交易，其他第1項
+    published_date: '2026-03-06'
+    publisher: 世豐螺絲股份有限公司
+    quote_check: found
+    title: 世豐螺絲股份有限公司及子公司114年度合併財務報告
+    url: https://www.shehfung.com/userfiles/114Q4_%E4%B8%96%E8%B1%90%E5%90%88%E4%BD%B5%E8%B2%A1%E5%A0%B1_%E7%94%A8%E5%8D%B0%E7%89%88.pdf#page=58
+  tw.2065#e33:
+    locator: 印刷頁21，審計委員會與董事會決議，重大資產交易
     published_date: '2026-04-30'
     publisher: 世豐螺絲股份有限公司
     quote_check: found
     title: 世豐螺絲股份有限公司114年度年報
-    url: https://www.shehfung.com/userfiles/%E4%B8%96%E8%B1%90-114%E5%B9%B4%E5%B9%B4%E5%A0%B1_Fianl_%E5%85%AC%E5%91%8A.pdf
-  tw.2065#e9:
-    locator: 第62頁，轉投資事業綜合持股比例表註1
-    published_date: '2026-04-30'
-    publisher: 世豐螺絲股份有限公司
-    quote_check: found
-    title: 世豐螺絲股份有限公司114年度年報
-    url: https://www.shehfung.com/userfiles/%E4%B8%96%E8%B1%90-114%E5%B9%B4%E5%B9%B4%E5%A0%B1_Fianl_%E5%85%AC%E5%91%8A.pdf
+    url: https://www.shehfung.com/userfiles/%E4%B8%96%E8%B1%90-114%E5%B9%B4%E5%B9%B4%E5%A0%B1_Fianl_%E5%85%AC%E5%91%8A.pdf#page=25
+  tw.2065#e34:
+    locator: 第39頁，期末持有之重大有價證券
+    published_date: '2026-11-06'
+    publisher: 世豐螺絲股份有限公司（FinancialFilings轉載）
+    quote_check: unreachable
+    title: 世豐螺絲股份有限公司及子公司115年第三季合併財務報告
+    url: https://financialfilings.com/filings/company-371/interim-quarterly-report/2026/76041646/

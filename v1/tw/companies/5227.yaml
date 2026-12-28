@@ -8,15 +8,15 @@ industry:
   l0_code: '28'
   l0_name: 電子零組件業
   l0_name_en: Electronic Parts and Components
-  l1: tech
-  l1_name: 科技
-  l1_name_en: Technology
-  l2: tech.components
-  l2_name: 電子零組件
-  l2_name_en: Electronic Components
-  l3: comp.battery
-  l3_name: 電池與電池模組
-  l3_name_en: Batteries & Battery Modules
+  l1: materials
+  l1_name: 原物料
+  l1_name_en: Materials
+  l2: mat.chemicals
+  l2_name: 化工
+  l2_name_en: Chemicals
+  l3: chem.specialty
+  l3_name: 特用化學品
+  l3_name_en: Specialty Chemicals
 chain: chain.auto
 chain_stage:
   agreement: both
@@ -26,21 +26,22 @@ chain_stage:
   stage_name: 材料與電子元件
   tier: upstream
 primary_chain_position: upstream
-summary_short: 以磷酸系電池正極材料研發、製造與銷售為主，另提供技術授權及服務。
-summary_long: 立凱-KY以磷酸系電池正極材料的研發、製造與銷售為主要業務，產品包括磷酸鐵鋰（LFP），並開發磷酸鐵錳鋰（LMFP）材料。2025年合併財報列示，電池粉體製造收入為新台幣399,883仟元，技術授權及服務收入為767仟元，營收以製造業務為主。集團另提供專利技術授權與正極材料生產諮詢及支援服務，應用市場涵蓋儲能與電動車電池。主要子公司包括台灣立凱電能科技股份有限公司。
+summary_short: 主要銷售磷酸鐵鋰電池正極材料，也提供製程專利授權及技術服務。
+summary_long: 立凱-KY透過全資子公司台灣立凱電能科技研發、製造及銷售磷酸鐵鋰正極材料。依年報產品分類，該材料占2025年合併營收99.43%，其餘0.57%包含技術服務、諮詢及原料銷售。集團亦開發磷酸鐵錳鋰正極材料並自製磷酸鐵前驅體，產品應用涵蓋電動車電池與儲能。台灣立凱曾向FREYR、ICL旗下公司及Avenira提供製造技術授權，其中Avenira及ICL旗下公司的合約已分別於2025年及2026年終止。台灣立凱於2025年出售桃園舊廠，並於2026年取得台南柳營廠房使用權，用於建置磷酸鐵前驅體產線。
 segments:
 - evidence_ids:
-  - e3
-  id: battery_powder
-  name: 電池粉體－製造
+  - e02
+  id: lfp_cathode
+  name: 磷酸鐵鋰電池正極材料
   period: '2025'
-  revenue_share_pct: null
+  revenue_share_pct: 99.43
 - evidence_ids:
-  - e3
-  id: licensing_services
-  name: 技術授權及服務
+  - e02
+  - e03
+  id: other
+  name: 其他收入（技術服務、諮詢服務及原料銷售等）
   period: '2025'
-  revenue_share_pct: null
+  revenue_share_pct: 0.57
 main_theme: theme.ev
 themes:
 - also: []
@@ -48,69 +49,612 @@ themes:
   theme: theme.ev
   tier: upstream
 relations:
-  subsidiaries:
-  - as_of: '2025-12-31'
+  competitors:
+  - as_of: 2025-12
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 主要營運子公司
+    detail: 鋰鐵電池正極材料
     details:
-    - 主要營運子公司
-    edge: eed29de1a9f9f
+    - 鋰鐵電池正極材料
+    edge: ea75499725232
     evidence_level: primary
-    id: org.advanced-lithium-electrochemistry-taiwan
+    id: tw.8038
+    name: 長園科
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  customers:
+  - as_of: '2025-02-11'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 澳洲達爾文LFP正極材料專利授權與技術移轉（已終止）
+    details:
+    - 澳洲達爾文LFP正極材料專利授權與技術移轉（已終止）
+    edge: eaa036d6d0828
+    evidence_level: primary
+    id: org.avenira-limited
+    name: Avenira Limited
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-01-31'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: LFP正極材料生產授權及技術服務（已終止）
+    details:
+    - LFP正極材料生產授權及技術服務（已終止）
+    edge: e514986e97b06
+    evidence_level: primary
+    id: org.icl-specialty-products
+    name: ICL SPECIALTY PRODUCTS INC.
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2026-06
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: LFP正極材料製造及銷售技術授權
+    details:
+    - LFP正極材料製造及銷售技術授權
+    edge: e542dad666489
+    evidence_level: primary
+    id: us.TE
+    name: FREYR BATTERY, INC.
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  partners:
+  - as_of: 2024-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: LFP正極材料與半固態電池技術合作
+    details:
+    - LFP正極材料與半固態電池技術合作
+    edge: e632aab066fa8
+    evidence_level: primary
+    id: org.24m-technologies
+    name: 24M Technologies, Inc.
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2023-11-03'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 印度LFP正極材料建廠合作備忘錄
+    details:
+    - 印度LFP正極材料建廠合作備忘錄
+    edge: eb4409b33eefa
+    evidence_level: primary
+    id: org.delta-finochem
+    name: Delta Finochem Pvt. Ltd.
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2023-09-15'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 歐洲正極材料設廠及技術授權備忘錄
+    details:
+    - 歐洲正極材料設廠及技術授權備忘錄
+    edge: efff97b7ad7ad
+    evidence_level: primary
+    id: org.fib-spa
+    name: FIB S.p.A
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2023-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 印度及約旦LFP正極材料技術合作備忘錄
+    details:
+    - 印度及約旦LFP正極材料技術合作備忘錄
+    edge: ef5d1535e66fa
+    evidence_level: primary
+    id: org.iffco
+    name: Indian Farmers Fertiliser Cooperative Ltd.
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2023-10-21'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 印度LFP正極材料技術合作備忘錄
+    details:
+    - 印度LFP正極材料技術合作備忘錄
+    edge: e5dba5bd0c429
+    evidence_level: primary
+    id: org.neogen-chemicals-ltd
+    name: Neogen Chemicals Ltd.
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2024-01-18'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: LFP正極材料在地化生產合作備忘錄
+    details:
+    - LFP正極材料在地化生產合作備忘錄
+    edge: e16bdf2844c18
+    evidence_level: primary
+    id: org.waaree-technologies-limited
+    name: Waaree Technologies Limited
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  subsidiaries:
+  - as_of: '2026-07-08'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 澳洲孫公司解散及註銷
+    details:
+    - 澳洲孫公司解散及註銷
+    edge: e670fd6bbcf8d
+    evidence_level: primary
+    id: org.aleees-au
+    name: ALEEES AU Pty. Ltd.
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-06-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 香港投資控股子公司清算決議
+    details:
+    - 香港投資控股子公司清算決議
+    edge: e4964bf3da144
+    evidence_level: primary
+    id: org.aleees-hong-kong
+    name: 香港立凱電能有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-06-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 印度子公司清算決議
+    details:
+    - 印度子公司清算決議
+    edge: ecfb1797699a8
+    evidence_level: primary
+    id: org.aleees-india
+    name: Aleees India Technology Private Limited
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-06-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 上海孫公司解散清算
+    details:
+    - 上海孫公司解散清算
+    edge: eff3b30ad92b8
+    evidence_level: primary
+    id: org.aleees-shanghai
+    name: 立凱亞以士能源科技(上海)有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-08-11'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 台灣正極材料營運子公司
+    details:
+    - 台灣正極材料營運子公司
+    edge: e7e2971cda3fd
+    evidence_level: primary
+    id: org.aleees-taiwan
     name: 台灣立凱電能科技股份有限公司
     ranking_basis: unranked
     share_basis: null
     share_pct: null
     weight: 1
+  - as_of: '2026-06-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 德州正極材料市場開發孫公司
+    details:
+    - 德州正極材料市場開發孫公司
+    edge: e6cbb0e51f42d
+    evidence_level: primary
+    id: org.aleees-texas
+    name: Aleees Texas, LLC
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  suppliers:
+  - as_of: 2026-06
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 製程用氣體
+    details:
+    - 製程用氣體
+    edge: e5b882155bc2f
+    evidence_level: primary
+    id: org.air-products-san-fu
+    name: 三福氣體股份有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  transactions:
+  - amount: 新台幣600,040,000元
+    as_of: '2026-08-11'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 認購全資子公司現金增資普通股
+    details:
+    - 認購全資子公司現金增資普通股
+    edge: eca0994b463aa
+    event_date: '2026-08-11'
+    events:
+    - amount: 新台幣600,040,000元
+      detail: 認購全資子公司現金增資普通股
+      event_date: '2026-08-11'
+    evidence_level: primary
+    id: org.aleees-taiwan
+    name: 台灣立凱電能科技股份有限公司
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: 新台幣8.2518億元
+    as_of: 2025-10
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 桃園舊廠土地及廠房出售
+    details:
+    - 桃園舊廠土地及廠房出售
+    edge: ef385e76b8a2d
+    event_date: '2025-07-17'
+    events:
+    - amount: 新台幣8.2518億元
+      detail: 桃園舊廠土地及廠房出售
+      event_date: '2025-07-17'
+    evidence_level: primary
+    id: org.anteng-assets
+    name: 安騰資產有限公司
+    ranking_basis: unranked
+    role: seller
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: null
+    as_of: '2025-02-11'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 股份認購協議終止及附條件權利失效
+    details:
+    - 股份認購協議終止及附條件權利失效
+    edge: e7a90955c5005
+    event_date: '2025-02-12'
+    events:
+    - amount: null
+      detail: 股份認購協議終止及附條件權利失效
+      event_date: '2025-02-12'
+    evidence_level: primary
+    id: org.avenira-limited
+    name: Avenira Limited
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: 新台幣387,850,722元
+    as_of: '2026-09-14'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 取得台南柳營土地及廠房使用權
+    details:
+    - 取得台南柳營土地及廠房使用權
+    edge: e5bb2b7fa5798
+    event_date: '2026-09-14'
+    events:
+    - amount: 新台幣387,850,722元
+      detail: 取得台南柳營土地及廠房使用權
+      event_date: '2026-09-14'
+    evidence_level: primary
+    id: org.jinli-development
+    name: 晉利開發有限公司
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: null
+    as_of: '2025-05-15'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 桃園觀音新生產基地租賃
+    details:
+    - 桃園觀音新生產基地租賃
+    edge: ec1963fefb55b
+    event_date: null
+    events:
+    - amount: null
+      detail: 桃園觀音新生產基地租賃
+      event_date: null
+    evidence_level: primary
+    id: tw.1513
+    name: 中興電
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+unresolved_mentions:
+- 台灣立凱電能科技磷酸鐵鋰正極材料前驅體生產訂價協議的北美客戶
+- Aleees Texas, LLC磷酸鐵鋰正極材料生產訂價協議的北美客戶
+- 2026年12月17日董事會通過擬簽合資協議案所稱北美地區某公司
+- 年報以K、F、I、H、T為代號揭露的客戶
+- 年報以W、E、M、X為代號揭露的供應商
 website: www.aleees.com
 tax_id: '31604336'
 incorporated: '2007-11-16'
 listed: '2013-12-09'
 foreign_registration: KY 開曼群島
-as_of: '2026-10-23'
+as_of: '2026-12-27'
 confidence: ai_cross_checked
 has_research: true
 evidence:
-  tw.5227#e1:
-    locator: 公司基本資料／主要業務
-    published_date: null
-    publisher: Aleees 立凱電
-    quote_check: found
-    title: 公司基本資料
-    url: https://www.aleees.com/zh/investor-relation/company-profile/
-  tw.5227#e2:
-    locator: 首頁／關於立凱電
-    published_date: null
-    publisher: Aleees 立凱電
-    quote_check: found
-    title: Aleees 立凱電－關於立凱電
-    url: https://www.aleees.com/zh/
-  tw.5227#e3:
-    locator: 第57頁／十四、營運部門資訊／產品別及勞務別之資訊；欄序為114年度、113年度
-    published_date: '2026-03-25'
+  tw.5227#e01:
+    locator: 附註四之三，子公司資訊
+    published_date: '2026-08-11'
     publisher: 立凱-KY
     quote_check: found
-    title: 民國114年度及113年度合併財務報告暨會計師查核報告
-    url: https://www.aleees.com/wp-content/uploads/%E8%93%8B%E6%9B%BC%E7%AB%8B%E5%87%B1.2025%E5%90%88%E4%BD%B5%E5%B9%B4%E5%BA%A6.20251231.FS_.AllReport.CHT_.pdf
-  tw.5227#e4:
-    locator: 第57頁／十四、營運部門資訊／產品別及勞務別之資訊
-    published_date: '2026-03-25'
+    title: 2026年第二季合併財務報告
+    url: https://www.aleees.com/wp-content/uploads/%E8%93%8B%E6%9B%BC%E7%AB%8B%E5%87%B1.2026%E5%90%88%E4%BD%B5%E7%AC%AC%E4%BA%8C%E5%AD%A3.20260630.FS_.AllReport.CHT_.pdf#page=16
+  tw.5227#e02:
+    locator: 營運概況，主要產品及營業比重
+    published_date: null
     publisher: 立凱-KY
     quote_check: found
-    title: 民國114年度及113年度合併財務報告暨會計師查核報告
-    url: https://www.aleees.com/wp-content/uploads/%E8%93%8B%E6%9B%BC%E7%AB%8B%E5%87%B1.2025%E5%90%88%E4%BD%B5%E5%B9%B4%E5%BA%A6.20251231.FS_.AllReport.CHT_.pdf
-  tw.5227#e5:
-    locator: 第2頁／公司介紹
+    title: 2026年度年報
+    url: https://www.aleees.com/wp-content/uploads/2026%E5%B9%B4%E5%A0%B1-%E4%B8%AD%E6%96%87.pdf#page=65
+  tw.5227#e03:
+    locator: 主要產品及營業比重，表下注釋
+    published_date: null
+    publisher: 立凱-KY
+    quote_check: found
+    title: 2026年度年報
+    url: https://www.aleees.com/wp-content/uploads/2026%E5%B9%B4%E5%A0%B1-%E4%B8%AD%E6%96%87.pdf#page=65
+  tw.5227#e04:
+    locator: 目前之商品（服務）項目，技術服務收入
+    published_date: null
+    publisher: 立凱-KY
+    quote_check: found
+    title: 2026年度年報
+    url: https://www.aleees.com/wp-content/uploads/2026%E5%B9%B4%E5%A0%B1-%E4%B8%AD%E6%96%87.pdf#page=65
+  tw.5227#e05:
+    locator: 關於立凱電
+    published_date: null
+    publisher: 立凱電
+    quote_check: found
+    title: 關於立凱電
+    url: https://www.aleees.com/
+  tw.5227#e06:
+    locator: 產品研發與創新，PDF第27頁
+    published_date: null
+    publisher: 立凱-KY
+    quote_check: found
+    title: 2024年永續報告書
+    url: https://www.aleees.com/wp-content/uploads/2024Aleees_ESG%E5%A0%B1%E5%91%8A%E6%9B%B8-%E4%B8%AD%E6%96%87.pdf#page=27
+  tw.5227#e07:
+    locator: 第2頁，公司簡介
     published_date: '2025-10-22'
-    publisher: Aleees 立凱電
+    publisher: 立凱-KY
     quote_check: found
     title: 立凱-KY法人說明會
-    url: https://www.aleees.com/wp-content/uploads/Aleees%E6%B3%95%E8%AA%AA%E6%9C%83251022.pdf
-  tw.5227#e6:
-    locator: 第59頁／附表一註3
-    published_date: '2026-03-25'
+    url: https://www.aleees.com/wp-content/uploads/Aleees%E6%B3%95%E8%AA%AA%E6%9C%83251022.pdf#page=2
+  tw.5227#e08:
+    locator: 重大訊息第2至4項及第10項
+    published_date: '2026-02-01'
+    publisher: 公開資訊觀測站（MoneyDJ轉載）
+    quote_check: found
+    title: 代重要子公司公告與以色列化學集團子公司終止LFP正極材料授權服務合約
+    url: https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=f9e9de10-981a-481e-90d0-9c255da24c13
+  tw.5227#e09:
+    locator: 重要契約第3項
+    published_date: null
     publisher: 立凱-KY
     quote_check: found
-    title: 民國114年度及113年度合併財務報告暨會計師查核報告
-    url: https://www.aleees.com/wp-content/uploads/%E8%93%8B%E6%9B%BC%E7%AB%8B%E5%87%B1.2025%E5%90%88%E4%BD%B5%E5%B9%B4%E5%BA%A6.20251231.FS_.AllReport.CHT_.pdf
+    title: 2026年度年報
+    url: https://www.aleees.com/wp-content/uploads/2026%E5%B9%B4%E5%A0%B1-%E4%B8%AD%E6%96%87.pdf#page=83
+  tw.5227#e10:
+    locator: Item 1，Aleees License and Technology
+    published_date: '2023-02-27'
+    publisher: FREYR Battery／SEC
+    quote_check: unreachable
+    title: FREYR Battery 2022 Form 10-K
+    url: https://www.sec.gov/Archives/edgar/data/1844224/000184422423000010/frey-20221231.htm
+  tw.5227#e11:
+    locator: Item 5.03，公司名稱變更
+    published_date: '2025-02-19'
+    publisher: T1 Energy Inc.／SEC
+    quote_check: unreachable
+    title: T1 Energy Inc. Form 8-K
+    url: https://www.sec.gov/Archives/edgar/data/1992243/000121390025015030/ea0231365-8k_freyrbat.htm
+  tw.5227#e12:
+    locator: 董事報告，Binding Agreements with Technology Partner Aleees
+    published_date: null
+    publisher: Avenira Limited
+    quote_check: found
+    title: Avenira Limited Annual Report 2024
+    url: https://avenira.com/wp-content/uploads/2025/10/AEV_2024_Annual_Report_FINAL_ASX.pdf#page=11
+  tw.5227#e13:
+    locator: 第1頁，授權與認購協議終止
+    published_date: '2025-02-12'
+    publisher: Avenira Limited／ASX
+    quote_check: found
+    title: Termination of Aleees License and Technology Transfer Agreement and Subscription Agreement and Future Wonarah Development
+    url: https://company-announcements.afr.com/asx/aev/0b90f4a2-e8ca-11ef-bad1-e21e95c6ff03.pdf#page=1
+  tw.5227#e14:
+    locator: 重要契約第3項，三福氣體供應合約
+    published_date: null
+    publisher: 立凱-KY
+    quote_check: found
+    title: 2025年度年報
+    url: https://www.aleees.com/wp-content/uploads/2025%E5%B9%B4%E5%A0%B1-%E4%B8%AD%E6%96%87.pdf#page=72
+  tw.5227#e15:
+    locator: 德國代表團參訪段落，PDF第5頁
+    published_date: null
+    publisher: 立凱-KY
+    quote_check: found
+    title: 2024年永續報告書
+    url: https://www.aleees.com/wp-content/uploads/2024Aleees_ESG%E5%A0%B1%E5%91%8A%E6%9B%B8-%E4%B8%AD%E6%96%87.pdf#page=5
+  tw.5227#e16:
+    locator: 新聞稿內文，24M供應商資格
+    published_date: '2022-10-11'
+    publisher: FREYR Battery
+    quote_check: found
+    title: FREYR Battery Signs License and Services Agreement with Aleees to Produce Active Cathode Material (LFP)
+    url: https://news.cision.com/t1-energy-inc/r/freyr-battery-signs-license-and-services-agreement-with-aleees-to-produce-active-cathode-material--l,c3645476
+  tw.5227#e17:
+    locator: 第1頁，合作備忘錄及建廠範圍
+    published_date: '2024-01-18'
+    publisher: 立凱-KY
+    quote_check: found
+    title: 立凱電與印度鋰電池製造商Waaree協議探索進軍美印LFP鋰電材料市場機會
+    url: https://www.aleees.com/wp-content/uploads/20240118_%E7%AB%8B%E5%87%B1%E9%9B%BB5227%E8%88%87%E5%8D%B0%E5%BA%A6Waaree%E7%B0%BD%E7%BD%B2MoU.pdf#page=1
+  tw.5227#e18:
+    locator: 重要契約第7項及第9項
+    published_date: null
+    publisher: 立凱-KY
+    quote_check: found
+    title: 2024年度年報
+    url: https://www.aleees.com/wp-content/uploads/1130807%E7%AB%8B%E5%87%B1%E5%B9%B4%E5%A0%B1-%E4%B8%AD%E6%96%87.pdf#page=90
+  tw.5227#e19:
+    locator: 重要契約第6項，Neogen備忘錄
+    published_date: null
+    publisher: 立凱-KY
+    quote_check: found
+    title: 2026年度年報
+    url: https://www.aleees.com/wp-content/uploads/2026%E5%B9%B4%E5%A0%B1-%E4%B8%AD%E6%96%87.pdf#page=83
+  tw.5227#e20:
+    locator: 第1頁，合作範圍
+    published_date: '2023-11-03'
+    publisher: 立凱-KY
+    quote_check: found
+    title: 立凱電與印度Delta Finochem Pvt. Ltd.正式簽署合作備忘錄
+    url: https://www.aleees.com/wp-content/uploads/20231103_%E7%AB%8B%E5%87%B1%E9%9B%BB5227%E8%88%87%E5%8D%B0%E5%BA%A6Delta-Finochem-Pvt.-Ltd.%E6%AD%A3%E5%BC%8F%E7%B0%BD%E7%BD%B2%E5%90%88%E4%BD%9C%E5%82%99%E5%BF%98%E9%8C%84%E6%96%B0%E8%81%9E%E7%A8%BF.pdf#page=1
+  tw.5227#e21:
+    locator: 新聞稿首兩段
+    published_date: '2023-12-07'
+    publisher: 立凱電（PR Newswire發布）
+    quote_check: found
+    title: Aleees signed a Memorandum of Understanding with Indian Farmers Fertiliser Cooperative Limited
+    url: https://www.prnewswire.com/news-releases/aleees-signed-a-memorandum-of-understanding-with-indias-largest-chemical-fertilizer-manufacturer-indian-farmers-fertiliser-cooperative-limited-iffco-302008610.html
+  tw.5227#e22:
+    locator: 公司產品，鋰鐵電池正極材料
+    published_date: null
+    publisher: 證券櫃檯買賣中心
+    quote_check: found
+    title: 產業價值鏈資訊平台：長園科產品資料
+    url: https://ic.tpex.org.tw/company_list.php?stk=8038&stkName=%E9%95%B7%E5%9C%92%E7%A7%91&t=company_product
+  tw.5227#e23:
+    locator: 公司主要業務段落
+    published_date: '2025-12-09'
+    publisher: 理財周刊
+    quote_check: found
+    title: 長園科獲利爆發 今年挑戰去年3倍成長
+    url: https://www.moneyweekly.com.tw/ArticleData/Info/Article/204648/
+  tw.5227#e24:
+    locator: 重大訊息第3、5及6項
+    published_date: '2026-08-12'
+    publisher: 公開資訊觀測站（MoneyDJ轉載）
+    quote_check: found
+    title: 本公司董事會決議參與子公司台灣立凱電能科技股份有限公司現金增資案
+    url: https://www.moneydj.com/KMDJ/news/newsviewer.aspx?a=a4b00c30-f4ab-4380-ad01-93bd7e74c194
+  tw.5227#e25:
+    locator: 附註四之三，投資公司、子公司及持股比率表
+    published_date: '2026-08-11'
+    publisher: 立凱-KY
+    quote_check: not_found
+    title: 2026年第二季合併財務報告
+    url: https://www.aleees.com/wp-content/uploads/%E8%93%8B%E6%9B%BC%E7%AB%8B%E5%87%B1.2026%E5%90%88%E4%BD%B5%E7%AC%AC%E4%BA%8C%E5%AD%A3.20260630.FS_.AllReport.CHT_.pdf#page=17
+  tw.5227#e26:
+    locator: 附註九之二，生產訂價協議第1項
+    published_date: '2026-08-11'
+    publisher: 立凱-KY
+    quote_check: found
+    title: 2026年第二季合併財務報告
+    url: https://www.aleees.com/wp-content/uploads/%E8%93%8B%E6%9B%BC%E7%AB%8B%E5%87%B1.2026%E5%90%88%E4%BD%B5%E7%AC%AC%E4%BA%8C%E5%AD%A3.20260630.FS_.AllReport.CHT_.pdf#page=48
+  tw.5227#e27:
+    locator: 重大訊息主旨及第1至5項
+    published_date: '2025-11-12'
+    publisher: 公開資訊觀測站（鉅亨網轉載）
+    quote_check: found
+    title: 本公司董事會決議通過子公司「香港立凱電能有限公司」辦理解散清算事宜
+    url: https://news.cnyes.com/news/id/6234096
+  tw.5227#e28:
+    locator: 附註四之三，子公司表註2
+    published_date: '2026-08-11'
+    publisher: 立凱-KY
+    quote_check: found
+    title: 2026年第二季合併財務報告
+    url: https://www.aleees.com/wp-content/uploads/%E8%93%8B%E6%9B%BC%E7%AB%8B%E5%87%B1.2026%E5%90%88%E4%BD%B5%E7%AC%AC%E4%BA%8C%E5%AD%A3.20260630.FS_.AllReport.CHT_.pdf#page=17
+  tw.5227#e29:
+    locator: 附註四之三，子公司表註3
+    published_date: '2026-08-11'
+    publisher: 立凱-KY
+    quote_check: found
+    title: 2026年第二季合併財務報告
+    url: https://www.aleees.com/wp-content/uploads/%E8%93%8B%E6%9B%BC%E7%AB%8B%E5%87%B1.2026%E5%90%88%E4%BD%B5%E7%AC%AC%E4%BA%8C%E5%AD%A3.20260630.FS_.AllReport.CHT_.pdf#page=17
+  tw.5227#e30:
+    locator: 重大訊息記者會新聞稿，成交金額及對象
+    published_date: '2025-07-18'
+    publisher: 公開資訊觀測站（MoneyDJ轉載）
+    quote_check: found
+    title: 更正114年7月17日本公司重大訊息記者會新聞稿內容
+    url: https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=96fdb885-8b1c-4d5a-a292-592bbdb74d61
+  tw.5227#e31:
+    locator: 第56頁，營業租賃及各生產工廠現況
+    published_date: null
+    publisher: 立凱-KY（臺銀證券提供）
+    quote_check: found
+    title: 立凱-KY公開說明書
+    url: https://www.twfhcsec.com.tw/Content/fileredirect?Path=MTIzNDAwMDA1Njc4oNbsoqizfB-GwkMMRHZ3sdGVqShCBL-cVJ5ZEQjxM7OGrotMHKIhGc6lE66JFM55lrDI3wQrQp7hV8LWnf9VMIAQedxl5tJc07Cp#page=62
+  tw.5227#e32:
+    locator: 重大訊息第1至5項
+    published_date: '2026-08-17'
+    publisher: 公開資訊觀測站（Tenmz轉載）
+    quote_check: found
+    title: 代重要子公司台灣立凱電能科技股份有限公司公告董事會決議辦理現金增資（更正事實發生日）
+    url: https://www.tenmz.com/stocks/5227/announcements/1150817-2
+  tw.5227#e33:
+    locator: 重大訊息第1、2、5、6、10及23項
+    published_date: '2026-09-15'
+    publisher: 公開資訊觀測站（MoneyDJ轉載）
+    quote_check: found
+    title: 代子公司台灣立凱電能科技股份有限公司公告取得使用權資產
+    url: https://www.moneydj.com/KMDJ/news/newsviewer.aspx?a=c97ca994-2835-47ef-a8a9-937d61e5eae0
+  tw.5227#e34:
+    locator: 重大訊息第1至3項及第7項
+    published_date: '2026-12-17'
+    publisher: 公開資訊觀測站（MoneyDJ轉載）
+    quote_check: found
+    title: 董事會通過本公司暨子公司擬與北美地區某公司簽署合資協議案
+    url: https://6480.moneydj.com/z/zf/zfz/zfz_D7AE5D54-2FE3-4C5D-81D4-DC766DA7B7DB.djhtm
+  tw.5227#e35:
+    locator: 合併財報附註，績效權利變動表及註1
+    published_date: null
+    publisher: Avenira Limited
+    quote_check: found
+    title: Avenira Limited Annual Report 2025
+    url: https://avenira.com/wp-content/uploads/2025/10/AEV_2025_Annual_Report_FINAL_ASX.pdf#page=53

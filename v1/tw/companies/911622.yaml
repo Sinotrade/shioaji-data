@@ -29,71 +29,125 @@ chain_stage:
   stage_name: 軋延與鋼材
   tier: midstream
 primary_chain_position: midstream
-summary_short: 製造及銷售盤元、鋼筋、退火線與螺絲螺栓等緊固件。
-summary_long: 泰聚亨主要製造與銷售盤元、鋼筋、球化退火線，以及螺絲、螺栓與牙條等緊固件。2025年產品別營收以盤元45.11%為最大來源，緊固件占28.93%，退火線占6.90%；其餘包含預力鋼絞線4.90%、預力鋼線0.50%與其他13.65%。公司業務涵蓋鋼鐵中游鋼材與下游緊固件，依最大營收產品歸入鋼鐵業。合併財報另列兩家直接子公司與三家間接子公司，母公司為Tycoons Group Enterprise Co., Ltd.。
+summary_short: 在泰國製造及銷售盤元、鋼筋、球化線材與螺絲等緊固件。
+summary_long: 泰聚亨在泰國製造及銷售鋼材，以小鋼胚軋延成盤元，也將盤元加工為球化線材，並生產螺絲、螺栓及牙條。2025年產品別營收以盤元及鋼筋為主，占45.11%，緊固件占28.93%，球化線材占6.90%。母公司台灣聚亨供應生產用原料及機械零組件。集團透過Green Engineering Holding持有製造預力混凝土用鋼絲與鋼絞線的Siam PC Products，並於2025年透過這兩家子公司取得高強度鋼絲與工業線材製造商Saiyai Kaew Steelwire的控制權。
 segments:
 - evidence_ids:
-  - e_wire_rod
-  id: seg_wire_rod
-  name: 盤元
+  - e02
+  id: wire_rod_rebar
+  name: 盤元及鋼筋
   period: '2025'
   revenue_share_pct: 45.11
 - evidence_ids:
-  - e_fastener
-  id: seg_fastener
+  - e03
+  id: fasteners
   name: 緊固件
   period: '2025'
   revenue_share_pct: 28.93
 - evidence_ids:
-  - e_annealed_wire
-  id: seg_annealed_wire
-  name: 退火線
+  - e04
+  id: annealed_wire
+  name: 球化線材
   period: '2025'
   revenue_share_pct: 6.9
 - evidence_ids:
-  - e_pc_strand
-  id: seg_pc_strand
-  name: 預力鋼絞線
-  period: '2025'
-  revenue_share_pct: 4.9
-- evidence_ids:
-  - e_pc_wire
-  id: seg_pc_wire
-  name: 預力鋼線
-  period: '2025'
-  revenue_share_pct: 0.5
-- evidence_ids:
-  - e_other
-  id: seg_other
-  name: 其他
+  - e06
+  id: trading
+  name: 買賣
   period: '2025'
   revenue_share_pct: 13.65
+- evidence_ids:
+  - e07a
+  - e07b
+  id: prestressing_steel
+  name: 預力混凝土用鋼絲及鋼絞線
+  period: '2025'
+  revenue_share_pct: 5.4
 relations:
-  parents:
+  customers:
+  - as_of: '2023-12-31'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 集團內盤元供應
+    details:
+    - 集團內盤元供應
+    - 盤元及球化線材採購與臺灣通路
+    edge: eec49a64152f7
+    evidence_level: primary
+    id: tw.2022
+    name: 聚亨
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 2
   - as_of: '2025-12-31'
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 財報揭露之母公司
+    detail: 對關聯企業銷售商品
     details:
-    - 財報揭露之母公司
-    edge: eb702d9ea3b8b
+    - 對關聯企業銷售商品
+    edge: e1825cbfb08fb
     evidence_level: primary
-    id: org.tycoons-group-enterprise-co-ltd
-    name: Tycoons Group Enterprise Co., Ltd.
+    id: org.fastbolt-international
+    name: Fastbolt International Pte. Ltd.
     ranking_basis: unranked
     share_basis: null
     share_pct: null
     weight: 1
+  - as_of: '2025-12-31'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 關係人商品銷售
+    details:
+    - 關係人商品銷售
+    edge: eeb6cd60feedf
+    evidence_level: primary
+    id: org.jinhai-hardware
+    name: Jinhai Hardware Co., Ltd.
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2025-12-31'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 關係人商品銷售
+    details:
+    - 關係人商品銷售
+    edge: e6a304f3fec17
+    evidence_level: primary
+    id: org.ty-steel
+    name: TY Steel Co., Ltd.
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  parents:
+  - as_of: '2025-12-31'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 泰國鋼材及扣件製造子公司
+    details:
+    - 泰國鋼材及扣件製造子公司
+    - 母公司
+    edge: eec679b36148d
+    evidence_level: primary
+    id: tw.2022
+    name: 聚亨
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 2
   subsidiaries:
   - as_of: '2025-12-31'
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 直接子公司
+    detail: 土地及股權投資
     details:
-    - 直接子公司
-    edge: e50a778782325
+    - 土地及股權投資
+    edge: e9275fb5b114f
     evidence_level: primary
-    id: org.green-engineering-holding-co-ltd
+    id: org.green-engineering-holding
     name: Green Engineering Holding Co., Ltd.
     ranking_basis: unranked
     share_basis: null
@@ -102,12 +156,12 @@ relations:
   - as_of: '2025-12-31'
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 直接子公司
+    detail: 不動產投資
     details:
-    - 直接子公司
-    edge: e0de08724e7d9
+    - 不動產投資
+    edge: e499c1e8dbf5f
     evidence_level: primary
-    id: org.k-d-b-company-limited
+    id: org.k-d-b
     name: K D B Company Limited
     ranking_basis: unranked
     share_basis: null
@@ -116,12 +170,12 @@ relations:
   - as_of: '2025-12-31'
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 間接子公司
+    detail: 鋼材進出口
     details:
-    - 間接子公司
-    edge: e1a550b8693da
+    - 鋼材進出口
+    edge: e656fed7031d9
     evidence_level: primary
-    id: org.mega-import-export-company-limited
+    id: org.mega-import-export
     name: Mega Import-Export Company Limited
     ranking_basis: unranked
     share_basis: null
@@ -130,12 +184,12 @@ relations:
   - as_of: '2025-12-31'
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 間接子公司
+    detail: 高強度鋼絲與工業線材
     details:
-    - 間接子公司
-    edge: e5722a2f64ac8
+    - 高強度鋼絲與工業線材
+    edge: e4cbc5d5bad3a
     evidence_level: primary
-    id: org.saiyai-kaew-steelwire-co-ltd
+    id: org.saiyai-kaew-steelwire
     name: Saiyai Kaew Steelwire Co., Ltd.
     ranking_basis: unranked
     share_basis: null
@@ -144,114 +198,452 @@ relations:
   - as_of: '2025-12-31'
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 間接子公司
+    detail: 預力混凝土用鋼絲及鋼絞線
     details:
-    - 間接子公司
-    edge: e5116d42b1cf2
+    - 預力混凝土用鋼絲及鋼絞線
+    edge: ed3da4ffa9884
     evidence_level: primary
-    id: org.siam-pc-products-co-ltd
+    id: org.siam-pc-products
     name: Siam PC Products Co., Ltd.
     ranking_basis: unranked
     share_basis: null
     share_pct: null
     weight: 1
+  suppliers:
+  - as_of: '2025-12-31'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 集團內銷貨
+    details:
+    - 集團內銷貨
+    - 生產用原料、消耗品及機械零組件
+    edge: e8e1f92a16d2e
+    evidence_level: primary
+    id: tw.2022
+    name: 聚亨
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 2
+  - as_of: '2025-12-31'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 煉鋼原料及消耗品
+    details:
+    - 煉鋼原料及消耗品
+    edge: eb2d8ca4f13cb
+    evidence_level: primary
+    id: org.ty-steel
+    name: TY Steel Co., Ltd.
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  transactions:
+  - amount: 泰銖49,499,700元
+    as_of: '2025-12-31'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 2024年第一季繳納股款
+    details:
+    - 2024年第一季繳納股款
+    - 2025年度繳納股款
+    edge: e6f1abae3dc23
+    event_date: null
+    events:
+    - amount: 泰銖49,499,700元
+      detail: 2024年第一季繳納股款
+      event_date: null
+    - amount: 泰銖41,249,750元
+      detail: 2025年度繳納股款
+      event_date: null
+    evidence_level: primary
+    id: org.green-engineering-holding
+    name: Green Engineering Holding Co., Ltd.
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: 泰銖204萬元
+    as_of: '2024-11-21'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 透過子公司取得51%股權
+    details:
+    - 透過子公司取得51%股權
+    edge: ea4976bfc6884
+    event_date: '2024-11-21'
+    events:
+    - amount: 泰銖204萬元
+      detail: 透過子公司取得51%股權
+      event_date: '2024-11-21'
+    evidence_level: primary
+    id: org.mega-import-export
+    name: Mega Import-Export Company Limited
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: 泰銖5,500萬元
+    as_of: '2025-11-26'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 透過子公司收購控制權
+    details:
+    - 透過子公司收購控制權
+    - 加購少數股權
+    edge: e3067144a64e8
+    event_date: '2025-10-14'
+    events:
+    - amount: 泰銖300萬元
+      detail: 加購少數股權
+      event_date: '2025-11-26'
+    - amount: 泰銖5,500萬元
+      detail: 透過子公司收購控制權
+      event_date: '2025-10-14'
+    evidence_level: primary
+    id: org.saiyai-kaew-steelwire
+    name: Saiyai Kaew Steelwire Co., Ltd.
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: 泰銖1億5,000萬元
+    as_of: '2026-01-06'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 透過子公司認購普通股
+    details:
+    - 透過子公司認購普通股
+    - 2025年10月認購增資股份
+    - 2026年1月增資認股
+    edge: eb026721d72f2
+    event_date: '2024-02-28'
+    events:
+    - amount: 泰銖1,200萬元
+      detail: 2026年1月增資認股
+      event_date: '2026-01-06'
+    - amount: 泰銖2,400萬元
+      detail: 2025年10月認購增資股份
+      event_date: '2025-10-07'
+    - amount: 泰銖1億5,000萬元
+      detail: 透過子公司認購普通股
+      event_date: '2024-02-28'
+    evidence_level: primary
+    id: org.siam-pc-products
+    name: Siam PC Products Co., Ltd.
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+unresolved_mentions:
+- 2024年合併財報附註揭露的一家未具名主要客戶，當年銷售金額為5.97億泰銖。
+- 2024年合併財報所列不動產、廠房及設備的未具名關係企業賣方。
+- 2024年合併現金流量表所列土地作價增資的未具名子公司及其非控制股東。
 website: www.tycons.com
 tax_id: '26064801'
 incorporated: '1996-09-09'
 listed: '2011-09-29'
 foreign_registration: TH 泰國
-as_of: '2026-10-23'
+as_of: '2026-12-27'
 confidence: ai_cross_checked
 has_research: true
 evidence:
-  tw.911622#e_annealed_wire:
-    locator: 印刷頁5，1.2.1 Revenue structure，Annealed wire (%)列、2025欄
+  tw.911622#e02:
+    locator: 第1.2.1節收入結構，盤元（含鋼筋）列
+    published_date: '2026-04-17'
+    publisher: 聚亨企業集團(泰國)大眾有限公司
+    quote_check: unreachable
+    title: 聚亨企業集團(泰國)大眾有限公司114年度年報
+    url: https://financialfilings.com/filings/tycn-911622/annual-report/2026/34652044/
+  tw.911622#e03:
+    locator: 第1.2.1節收入結構，緊固件列，2025欄
+    published_date: '2026-04-17'
+    publisher: 聚亨企業集團(泰國)大眾有限公司
+    quote_check: unreachable
+    title: 聚亨企業集團(泰國)大眾有限公司114年度年報
+    url: https://financialfilings.com/filings/tycn-911622/annual-report/2026/34652044/
+  tw.911622#e04:
+    locator: 第1.2.1節收入結構，球化線材列，2025欄
+    published_date: '2026-04-17'
+    publisher: 聚亨企業集團(泰國)大眾有限公司
+    quote_check: unreachable
+    title: 聚亨企業集團(泰國)大眾有限公司114年度年報
+    url: https://financialfilings.com/filings/tycn-911622/annual-report/2026/34652044/
+  tw.911622#e05:
+    locator: 盤元生產製程
     published_date: null
-    publisher: Tycoons Worldwide Group (Thailand) Public Company Limited
-    quote_check: not_found
-    title: 2025年報：產品別營收結構
-    url: https://www.tycons.com/ENGLISH/FN/ANNUAL_REP/2025_annual_report_3_E.pdf
-  tw.911622#e_fastener:
-    locator: 印刷頁5，1.2.1 Revenue structure，Fastener (%)列、2025欄
-    published_date: null
-    publisher: Tycoons Worldwide Group (Thailand) Public Company Limited
-    quote_check: not_found
-    title: 2025年報：產品別營收結構
-    url: https://www.tycons.com/ENGLISH/FN/ANNUAL_REP/2025_annual_report_3_E.pdf
-  tw.911622#e_green_engineering:
-    locator: 印刷頁172，附註2.2 Basis of consolidation，Held by the Company項下Green Engineering Holding Co., Ltd.列
-    published_date: null
-    publisher: Tycoons Worldwide Group (Thailand) Public Company Limited
+    publisher: 泰聚亨
     quote_check: found
-    title: 2025年報：納入合併之子公司清單
-    url: https://www.tycons.com/ENGLISH/FN/ANNUAL_REP/2025_annual_report_3_E.pdf
-  tw.911622#e_kdb:
-    locator: 印刷頁172，附註2.2 Basis of consolidation，Held by the Company項下K D B Company Limited列
-    published_date: null
-    publisher: Tycoons Worldwide Group (Thailand) Public Company Limited
-    quote_check: not_found
-    title: 2025年報：納入合併之子公司清單
-    url: https://www.tycons.com/ENGLISH/FN/ANNUAL_REP/2025_annual_report_3_E.pdf
-  tw.911622#e_mega:
-    locator: 印刷頁173，附註2.2 Basis of consolidation，Held by the Company’s subsidiaries項下Mega Import-Export Company Limited列
-    published_date: null
-    publisher: Tycoons Worldwide Group (Thailand) Public Company Limited
-    quote_check: not_found
-    title: 2025年報：納入合併之子公司清單
-    url: https://www.tycons.com/ENGLISH/FN/ANNUAL_REP/2025_annual_report_3_E.pdf
-  tw.911622#e_other:
-    locator: 印刷頁5，1.2.1 Revenue structure，Other (%)列、2025欄
-    published_date: null
-    publisher: Tycoons Worldwide Group (Thailand) Public Company Limited
-    quote_check: not_found
-    title: 2025年報：產品別營收結構
-    url: https://www.tycons.com/ENGLISH/FN/ANNUAL_REP/2025_annual_report_3_E.pdf
-  tw.911622#e_parent:
-    locator: 印刷頁172，財報附註1 General information
-    published_date: null
-    publisher: Tycoons Worldwide Group (Thailand) Public Company Limited
+    title: 產品介紹－生產流程
+    url: https://www.tycons.com/product_01_BG.htm
+  tw.911622#e06:
+    locator: 第1.2.1節收入結構，買賣列，2025欄
+    published_date: '2026-04-17'
+    publisher: 聚亨企業集團(泰國)大眾有限公司
+    quote_check: unreachable
+    title: 聚亨企業集團(泰國)大眾有限公司114年度年報
+    url: https://financialfilings.com/filings/tycn-911622/annual-report/2026/34652044/
+  tw.911622#e07a:
+    locator: PDF第9頁，按產品列示的營收結構表
+    published_date: '2026-03-30'
+    publisher: 泰聚亨
     quote_check: found
-    title: 2025年報：合併財報附註
-    url: https://www.tycons.com/ENGLISH/FN/ANNUAL_REP/2025_annual_report_3_E.pdf
-  tw.911622#e_pc_strand:
-    locator: 印刷頁5，1.2.1 Revenue structure，PC strand (%)列、2025欄
-    published_date: null
-    publisher: Tycoons Worldwide Group (Thailand) Public Company Limited
-    quote_check: not_found
-    title: 2025年報：產品別營收結構
-    url: https://www.tycons.com/ENGLISH/FN/ANNUAL_REP/2025_annual_report_3_E.pdf
-  tw.911622#e_pc_wire:
-    locator: 印刷頁5，1.2.1 Revenue structure，PC Wire (%)列、2025欄
-    published_date: null
-    publisher: Tycoons Worldwide Group (Thailand) Public Company Limited
-    quote_check: not_found
-    title: 2025年報：產品別營收結構
-    url: https://www.tycons.com/ENGLISH/FN/ANNUAL_REP/2025_annual_report_3_E.pdf
-  tw.911622#e_products:
-    locator: Main Products
-    published_date: null
-    publisher: Tycoons Worldwide Group (Thailand) Public Company Limited
+    title: 2025 Form 56-1 One Report
+    url: https://www.tycons.com/ENGLISH/FN/ANNUAL_REP/2025_annual_report_3_E.pdf#page=9
+  tw.911622#e07b:
+    locator: PDF第9頁，按產品列示的營收結構表
+    published_date: '2026-03-30'
+    publisher: 泰聚亨
     quote_check: found
-    title: Company Profile
-    url: https://www.tycons.com/about_en_0.htm
-  tw.911622#e_saiyai:
-    locator: 印刷頁173，附註2.2 Basis of consolidation，Held by the Company’s subsidiaries項下Saiyai Kaew Steelwire Co., Ltd.列
+    title: 2025 Form 56-1 One Report
+    url: https://www.tycons.com/ENGLISH/FN/ANNUAL_REP/2025_annual_report_3_E.pdf#page=9
+  tw.911622#e08:
+    locator: 第1.1.3節公司一般資訊及第3.2.1節企業價值鏈
+    published_date: '2026-04-17'
+    publisher: 聚亨企業集團(泰國)大眾有限公司
+    quote_check: unreachable
+    title: 聚亨企業集團(泰國)大眾有限公司114年度年報
+    url: https://financialfilings.com/filings/tycn-911622/annual-report/2026/34652044/
+  tw.911622#e09:
+    locator: 球化線材生產製程
     published_date: null
-    publisher: Tycoons Worldwide Group (Thailand) Public Company Limited
+    publisher: 泰聚亨
     quote_check: found
-    title: 2025年報：納入合併之子公司清單
-    url: https://www.tycons.com/ENGLISH/FN/ANNUAL_REP/2025_annual_report_3_E.pdf
-  tw.911622#e_siam_pc:
-    locator: 印刷頁173，附註2.2 Basis of consolidation，Held by the Company’s subsidiaries項下Siam PC Products Co., Ltd.列
+    title: 產品介紹－生產流程
+    url: https://www.tycons.com/product_01_BG.htm
+  tw.911622#e10:
+    locator: 2024年2月Siam PC Products投資紀事
     published_date: null
-    publisher: Tycoons Worldwide Group (Thailand) Public Company Limited
+    publisher: 泰聚亨
     quote_check: found
-    title: 2025年報：納入合併之子公司清單
-    url: https://www.tycons.com/ENGLISH/FN/ANNUAL_REP/2025_annual_report_3_E.pdf
-  tw.911622#e_wire_rod:
-    locator: 印刷頁5，1.2.1 Revenue structure，Wire rod (%)列、2025欄
+    title: 關於泰聚亨－重要紀事
+    url: https://www.tycons.com/about_2_P2.htm
+  tw.911622#e11:
+    locator: 2025年查核財務報表附註第1節
+    published_date: '2026-04-17'
+    publisher: 聚亨企業集團(泰國)大眾有限公司
+    quote_check: unreachable
+    title: 聚亨企業集團(泰國)大眾有限公司114年度年報
+    url: https://financialfilings.com/filings/tycn-911622/annual-report/2026/34652044/
+  tw.911622#e12:
+    locator: 第9.2節，台灣聚亨交易項目2
+    published_date: '2026-04-17'
+    publisher: 聚亨企業集團(泰國)大眾有限公司
+    quote_check: unreachable
+    title: 聚亨企業集團(泰國)大眾有限公司114年度年報
+    url: https://financialfilings.com/filings/tycn-911622/annual-report/2026/34652044/
+  tw.911622#e13:
+    locator: 第9.2節，台灣聚亨交易項目1，盤元及線材銷售
+    published_date: '2026-04-17'
+    publisher: 聚亨企業集團(泰國)大眾有限公司
+    quote_check: unreachable
+    title: 聚亨企業集團(泰國)大眾有限公司114年度年報
+    url: https://financialfilings.com/filings/tycn-911622/annual-report/2026/34652044/
+  tw.911622#e14:
+    locator: 第9.2節，台灣聚亨交易項目1，2023至2025年交易金額
+    published_date: '2026-04-17'
+    publisher: 聚亨企業集團(泰國)大眾有限公司
+    quote_check: unreachable
+    title: 聚亨企業集團(泰國)大眾有限公司114年度年報
+    url: https://financialfilings.com/filings/tycn-911622/annual-report/2026/34652044/
+  tw.911622#e15:
+    locator: 2025年查核財務報表附註第2.2節
+    published_date: '2026-04-17'
+    publisher: 聚亨企業集團(泰國)大眾有限公司
+    quote_check: unreachable
+    title: 聚亨企業集團(泰國)大眾有限公司114年度年報
+    url: https://financialfilings.com/filings/tycn-911622/annual-report/2026/34652044/
+  tw.911622#e16:
+    locator: 2025年查核財務報表附註第2.2節，Mega列的持股及業務
+    published_date: '2026-04-17'
+    publisher: 聚亨企業集團(泰國)大眾有限公司
+    quote_check: unreachable
+    title: 聚亨企業集團(泰國)大眾有限公司114年度年報
+    url: https://financialfilings.com/filings/tycn-911622/annual-report/2026/34652044/
+  tw.911622#e17:
+    locator: 第9.2節，TY Steel交易項目1及2025年金額
+    published_date: '2026-04-17'
+    publisher: 聚亨企業集團(泰國)大眾有限公司
+    quote_check: unreachable
+    title: 聚亨企業集團(泰國)大眾有限公司114年度年報
+    url: https://financialfilings.com/filings/tycn-911622/annual-report/2026/34652044/
+  tw.911622#e18:
+    locator: 公司介紹
     published_date: null
-    publisher: Tycoons Worldwide Group (Thailand) Public Company Limited
-    quote_check: not_found
-    title: 2025年報：產品別營收結構
-    url: https://www.tycons.com/ENGLISH/FN/ANNUAL_REP/2025_annual_report_3_E.pdf
+    publisher: 太宇股份有限公司
+    quote_check: found
+    title: 關於我們
+    url: https://www.ty-steel.com/about_ch.html
+  tw.911622#e19:
+    locator: PDF第153頁，第9.2節，TY Steel交易項目2，類型為Income from sales
+    published_date: '2026-03-30'
+    publisher: 泰聚亨
+    quote_check: found
+    title: 2025 Form 56-1 One Report
+    url: https://www.tycons.com/ENGLISH/FN/ANNUAL_REP/2025_annual_report_3_E.pdf#page=153
+  tw.911622#e20:
+    locator: 第9.2節，Fastbolt International交易項目1及2025年金額
+    published_date: '2026-04-17'
+    publisher: 聚亨企業集團(泰國)大眾有限公司
+    quote_check: unreachable
+    title: 聚亨企業集團(泰國)大眾有限公司114年度年報
+    url: https://financialfilings.com/filings/tycn-911622/annual-report/2026/34652044/
+  tw.911622#e21:
+    locator: PDF第188頁，財報附註第6節，與關聯企業交易
+    published_date: '2026-03-30'
+    publisher: 泰聚亨
+    quote_check: found
+    title: 2025 Form 56-1 One Report
+    url: https://www.tycons.com/ENGLISH/FN/ANNUAL_REP/2025_annual_report_3_E.pdf#page=188
+  tw.911622#e22:
+    locator: PDF第154頁，第9.2節，Jinhai Hardware交易項目1，類型為Income from sales
+    published_date: '2026-03-30'
+    publisher: 泰聚亨
+    quote_check: found
+    title: 2025 Form 56-1 One Report
+    url: https://www.tycons.com/ENGLISH/FN/ANNUAL_REP/2025_annual_report_3_E.pdf#page=154
+  tw.911622#e23:
+    locator: 合作夥伴
+    published_date: null
+    publisher: Jinhai Hardware Co., Ltd.
+    quote_check: found
+    title: Partner
+    url: https://jinhaihardware.com/partner/
+  tw.911622#e24:
+    locator: 2025年查核財務報表附註第2.2節，直接持有的子公司
+    published_date: '2026-04-17'
+    publisher: 聚亨企業集團(泰國)大眾有限公司
+    quote_check: unreachable
+    title: 聚亨企業集團(泰國)大眾有限公司114年度年報
+    url: https://financialfilings.com/filings/tycn-911622/annual-report/2026/34652044/
+  tw.911622#e25:
+    locator: 2025年查核財務報表附註第2.2節，K D B列的持股及業務
+    published_date: '2026-04-17'
+    publisher: 聚亨企業集團(泰國)大眾有限公司
+    quote_check: unreachable
+    title: 聚亨企業集團(泰國)大眾有限公司114年度年報
+    url: https://financialfilings.com/filings/tycn-911622/annual-report/2026/34652044/
+  tw.911622#e26:
+    locator: PDF第187頁，財報附註第5節，持股低於半數的子公司
+    published_date: '2026-03-30'
+    publisher: 泰聚亨
+    quote_check: found
+    title: 2025 Form 56-1 One Report
+    url: https://www.tycons.com/ENGLISH/FN/ANNUAL_REP/2025_annual_report_3_E.pdf#page=187
+  tw.911622#e27:
+    locator: 2025年查核財務報表附註第2.2節，Saiyai Kaew Steelwire列
+    published_date: '2026-04-17'
+    publisher: 聚亨企業集團(泰國)大眾有限公司
+    quote_check: unreachable
+    title: 聚亨企業集團(泰國)大眾有限公司114年度年報
+    url: https://financialfilings.com/filings/tycn-911622/annual-report/2026/34652044/
+  tw.911622#e28:
+    locator: 第1.1.2節重大變化和發展事項，Saiyai Kaew Steelwire持股變動
+    published_date: '2026-04-17'
+    publisher: 聚亨企業集團(泰國)大眾有限公司
+    quote_check: unreachable
+    title: 聚亨企業集團(泰國)大眾有限公司114年度年報
+    url: https://financialfilings.com/filings/tycn-911622/annual-report/2026/34652044/
+  tw.911622#e29:
+    locator: PDF第124頁，財務報表附註第13.2節，Green Engineering Holding股款
+    published_date: '2025-03-27'
+    publisher: 泰聚亨
+    quote_check: found
+    title: 2024 Form 56-1 One Report
+    url: https://tycons.com/ENGLISH/FN/ANNUAL_REP/2024_annual_report_3_E.pdf#page=124
+  tw.911622#e30:
+    locator: 電子書第5頁，第1.1.2節Siam PC Products投資決議
+    published_date: '2025-03-27'
+    publisher: 泰聚亨
+    quote_check: unreachable
+    title: 2024 Annual Report
+    url: https://www.tycons.com/e_book/ebook-2024-eng/files/basic-html/page5.html
+  tw.911622#e31:
+    locator: 第1.1.2節重大變化和發展事項，2024年Siam PC Products認股
+    published_date: '2026-04-17'
+    publisher: 聚亨企業集團(泰國)大眾有限公司
+    quote_check: unreachable
+    title: 聚亨企業集團(泰國)大眾有限公司114年度年報
+    url: https://financialfilings.com/filings/tycn-911622/annual-report/2026/34652044/
+  tw.911622#e32:
+    locator: 第1頁，Mega Import-Export交易後持股表
+    published_date: '2024-11-21'
+    publisher: 泰聚亨，泰國證券交易所申報
+    quote_check: unreachable
+    title: TYCN 022/67 Notification of Investment in a Subsidiary Company
+    url: https://market.sec.or.th/public/idisc/Download?FILEID=dat%2Fnews%2F202411%2F0754NWS211120241709320596E.pdf
+  tw.911622#e33:
+    locator: PDF第124頁，財務報表附註第13.2節，Mega Import-Export收購案
+    published_date: '2025-03-27'
+    publisher: 泰聚亨
+    quote_check: found
+    title: 2024 Form 56-1 One Report
+    url: https://tycons.com/ENGLISH/FN/ANNUAL_REP/2024_annual_report_3_E.pdf#page=124
+  tw.911622#e34:
+    locator: PDF第118頁，關係人交易附註，2024年合併欄，單位百萬泰銖
+    published_date: '2025-03-27'
+    publisher: 泰聚亨
+    quote_check: found
+    title: 2024 Form 56-1 One Report
+    url: https://tycons.com/ENGLISH/FN/ANNUAL_REP/2024_annual_report_3_E.pdf#page=118
+  tw.911622#e35:
+    locator: PDF第11頁，合併現金流量表補充揭露，2024年泰銖欄
+    published_date: '2026-02-26'
+    publisher: 泰聚亨，臺灣存託憑證公告
+    quote_check: found
+    title: 泰聚亨2025年度財務報告附件四中譯本
+    url: https://doc.moneydj.com/sjn/20260226/911622_2026022601_fim.pdf#page=11
+  tw.911622#e36:
+    locator: 第1.1.2節重大變化和發展事項，Green Engineering Holding
+    published_date: '2026-04-17'
+    publisher: 聚亨企業集團(泰國)大眾有限公司
+    quote_check: unreachable
+    title: 聚亨企業集團(泰國)大眾有限公司114年度年報
+    url: https://financialfilings.com/filings/tycn-911622/annual-report/2026/34652044/
+  tw.911622#e37:
+    locator: 2025年查核財務報表現金流量表，投資子公司現金支出，單獨財報欄
+    published_date: '2026-04-17'
+    publisher: 聚亨企業集團(泰國)大眾有限公司
+    quote_check: unreachable
+    title: 聚亨企業集團(泰國)大眾有限公司114年度年報
+    url: https://financialfilings.com/filings/tycn-911622/annual-report/2026/34652044/
+  tw.911622#e38:
+    locator: 第1.1.2節重大變化和發展事項，2025年10月7日Siam PC Products增資
+    published_date: '2026-04-17'
+    publisher: 聚亨企業集團(泰國)大眾有限公司
+    quote_check: unreachable
+    title: 聚亨企業集團(泰國)大眾有限公司114年度年報
+    url: https://financialfilings.com/filings/tycn-911622/annual-report/2026/34652044/
+  tw.911622#e39:
+    locator: 第1頁，交易發生日期、投資比例與投資金額
+    published_date: '2025-10-14'
+    publisher: 泰聚亨，臺灣存託憑證公告
+    quote_check: found
+    title: TYCN 020/68 有關於投資子公司通知
+    url: https://doc.moneydj.com/sjn/20251014/911622_2025101401_FIM.PDF#page=1
+  tw.911622#e40:
+    locator: 第1.1.2節重大變化和發展事項，2025年10月10日
+    published_date: '2026-04-17'
+    publisher: 聚亨企業集團(泰國)大眾有限公司
+    quote_check: unreachable
+    title: 聚亨企業集團(泰國)大眾有限公司114年度年報
+    url: https://financialfilings.com/filings/tycn-911622/annual-report/2026/34652044/
+  tw.911622#e41:
+    locator: 第1.1.2節重大變化和發展事項，2025年11月26日
+    published_date: '2026-04-17'
+    publisher: 聚亨企業集團(泰國)大眾有限公司
+    quote_check: unreachable
+    title: 聚亨企業集團(泰國)大眾有限公司114年度年報
+    url: https://financialfilings.com/filings/tycn-911622/annual-report/2026/34652044/
+  tw.911622#e42:
+    locator: 第三季核閱財務報告附註第5節，2026年1月Siam PC Products增資
+    published_date: '2026-11-06'
+    publisher: 聚亨企業集團(泰國)大眾有限公司
+    quote_check: unreachable
+    title: 泰聚亨115年第3季財務報告書
+    url: https://financialfilings.com/filings/tycn-911622/interim-quarterly-report/2026/75749688/

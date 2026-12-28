@@ -11,48 +11,60 @@ industry:
   l1: tech
   l1_name: 科技
   l1_name_en: Technology
-  l2: tech.components
-  l2_name: 電子零組件
-  l2_name_en: Electronic Components
-  l3: comp.thermal
-  l3_name: 散熱模組與零組件
-  l3_name_en: Thermal Solutions
-primary_chain_position: midstream
-summary_short: 以精密蝕刻為核心，經營液冷零組件、微波半導體零件、OLED遮罩及清洗服務。
-summary_long: 旭暉應材以精密蝕刻為核心，提供OLED金屬遮罩、均熱片與精密清洗再生服務。2025年合併收入中，AI液冷零組件為最大單項；年報將其與真空微波管、半導體設備零組件合併列示，營收比重為73.55%，金屬遮罩占13.77%、清洗再生占6.69%、散熱模組占4.79%。集團透過子公司宏碩系統經營微波與半導體零件，並持有越南千鋐及旭翔動力等子公司；旭翔投入無人機次動力系統研發。
+  l2: tech.semi
+  l2_name: 半導體
+  l2_name_en: Semiconductors
+  l3: semi.equipment
+  l3_name: 半導體設備
+  l3_name_en: Semiconductor Equipment
+chain: chain.semiconductor
+chain_stage:
+  agreement: both
+  also: []
+  reason: 最大營收項目為微波及半導體零件，主要貢獻子公司以半導體設備零組件為最大產品線。
+  stage: tools
+  stage_name: 設備與廠務
+  tier: upstream
+primary_chain_position: upstream
+summary_short: 合併營收主要來自宏碩的微波及半導體零件，本業另有金屬遮罩、精密洗淨與散熱零件。
+summary_long: 旭暉應材以精密濕式蝕刻製造OLED蒸鍍用金屬遮罩，也提供張網、精密洗淨及再生處理，並開發面板級封裝用金屬遮罩與液冷散熱零件。2026年前11月合併營收為新台幣6.95億元，其中微波及半導體零件為4.71億元，是最大營收項目，主要由子公司宏碩系統貢獻。半導體設備零組件是宏碩2026年前三季最大的單一產品線。旭暉另與Frore Systems簽署先進散熱合作備忘錄，合作範圍涵蓋產品製造、生產規劃及品質管理。
 segments:
 - evidence_ids:
-  - e4
-  id: seg_liquid_microwave
+  - E05
+  id: microwave_semiconductor
   name: AI液冷零組件暨真空微波管與半導體設備零組件
   period: '2025'
   revenue_share_pct: 73.55
 - evidence_ids:
-  - e5
-  id: seg_mask
+  - E07
+  id: metal_mask
   name: 金屬遮罩
   period: '2025'
   revenue_share_pct: 13.77
 - evidence_ids:
-  - e6
-  id: seg_cleaning
+  - E08
+  id: cleaning
   name: 精密洗淨及再生處理
   period: '2025'
   revenue_share_pct: 6.69
 - evidence_ids:
-  - e7
-  id: seg_thermal
+  - E09
+  id: thermal
   name: 散熱模組
   period: '2025'
   revenue_share_pct: 4.79
 - evidence_ids:
-  - e9
-  id: seg_other
+  - E09
+  id: other
   name: 其他
   period: '2025'
   revenue_share_pct: 1.2
-main_theme: theme.drone
+main_theme: theme.ai_server
 themes:
+- also: []
+  stage: components
+  theme: theme.ai_server
+  tier: midstream
 - also: []
   stage: components
   theme: theme.drone
@@ -62,13 +74,85 @@ themes:
   theme: theme.liquid_cooling
   tier: upstream
 relations:
-  subsidiaries:
-  - as_of: '2026-06-30'
+  customers:
+  - as_of: 2019-06
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 微波及半導體零件子公司
+    detail: OLED蒸鍍用共通性金屬遮罩
     details:
-    - 微波及半導體零件子公司
+    - OLED蒸鍍用共通性金屬遮罩
+    edge: ef9c12ff7d8b6
+    evidence_level: primary
+    id: org.天馬
+    name: 天馬
+    ranking_basis: disclosed
+    share_basis: revenue
+    share_pct: 53.62
+    weight: 1
+  - as_of: 2019-10
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: OLED蒸鍍用共通性金屬遮罩
+    details:
+    - OLED蒸鍍用共通性金屬遮罩
+    edge: ea5657be258f7
+    evidence_level: primary
+    id: cn.688538
+    name: 和輝
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2019-10
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: OLED蒸鍍用共通性金屬遮罩
+    details:
+    - OLED蒸鍍用共通性金屬遮罩
+    edge: e295a81fdd79b
+    evidence_level: primary
+    id: org.維信諾集團
+    name: 維信諾集團
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2019-10
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: OLED蒸鍍用共通性金屬遮罩
+    details:
+    - OLED蒸鍍用共通性金屬遮罩
+    edge: e87158cbe92d9
+    evidence_level: primary
+    id: org.華星
+    name: 華星
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  partners:
+  - as_of: '2026-11-04'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 先進散熱產品及製造合作備忘錄
+    details:
+    - 先進散熱產品及製造合作備忘錄
+    edge: ec5af4bfeed6d
+    evidence_level: primary
+    id: org.frore-systems
+    name: Frore Systems
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  subsidiaries:
+  - as_of: '2026-09-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 微波及半導體零件營運子公司
+    details:
+    - 微波及半導體零件營運子公司
     - 具控制力的母公司
     edge: ee815c07d6e77
     evidence_level: primary
@@ -78,158 +162,711 @@ relations:
     share_basis: null
     share_pct: null
     weight: 2
-  - as_of: '2025-12-31'
+  - as_of: '2026-09-30'
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 投資控股子公司
+    detail: 越南電子零組件製造子公司
     details:
-    - 投資控股子公司
-    edge: e7d952c9684e7
+    - 越南電子零組件製造子公司
+    edge: e783690500e93
     evidence_level: primary
-    id: org.htc-solartech-service-samoa-corporation
-    name: Htc & Solartech Service (Samoa) Corporation
-    ranking_basis: unranked
-    share_basis: null
-    share_pct: null
-    weight: 1
-  - as_of: '2025-12-31'
-    confidence: ai_cross_checked
-    counterparty_shares: []
-    detail: 航空器及零件子公司
-    details:
-    - 航空器及零件子公司
-    edge: e9ee358a9120e
-    evidence_level: primary
-    id: org.旭翔動力科技股份有限公司
-    name: 旭翔動力科技股份有限公司
-    ranking_basis: unranked
-    share_basis: null
-    share_pct: null
-    weight: 1
-  - as_of: '2025-12-31'
-    confidence: ai_cross_checked
-    counterparty_shares: []
-    detail: 電子零組件製造子公司
-    details:
-    - 電子零組件製造子公司
-    edge: e0ea41e1518f2
-    evidence_level: primary
-    id: org.越南千鋐科技有限公司
+    id: org.chien-hung-vietnam
     name: 越南千鋐科技有限公司
     ranking_basis: unranked
     share_basis: null
     share_pct: null
     weight: 1
+  - as_of: '2026-09-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 無人機次動力系統研發子公司
+    details:
+    - 無人機次動力系統研發子公司
+    edge: e7374b5fc00c5
+    evidence_level: primary
+    id: org.edronepower-technology
+    name: 旭翔動力科技股份有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-09-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 薩摩亞投資控股子公司
+    details:
+    - 薩摩亞投資控股子公司
+    edge: e15f84b777c2f
+    evidence_level: primary
+    id: org.htc-solartech-service-samoa
+    name: Htc & Solartech Service (Samoa) Corporation
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-09-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 精密洗淨及再生處理營運孫公司
+    details:
+    - 精密洗淨及再生處理營運孫公司
+    edge: e936358bbc184
+    evidence_level: primary
+    id: org.quanyang-huangshi
+    name: 全洋(黃石)材料科技有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-09-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 精密洗淨及再生處理營運孫公司
+    details:
+    - 精密洗淨及再生處理營運孫公司
+    edge: e7673c6dab8fe
+    evidence_level: primary
+    id: org.quanyang-shanghai
+    name: 全洋(上海)材料科技有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-09-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 薩摩亞投資子公司
+    details:
+    - 薩摩亞投資子公司
+    edge: e40d04abefdc7
+    evidence_level: primary
+    id: org.sense-pad-tech
+    name: Sense Pad Tech. Co., Ltd.
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  suppliers:
+  - as_of: 2019-06
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: OLED金屬遮罩用金屬框架
+    details:
+    - OLED金屬遮罩用金屬框架
+    edge: efc6e0b39517d
+    evidence_level: primary
+    id: org.nanjing-gaoguang
+    name: 南京高光半導體材料有限公司
+    ranking_basis: disclosed
+    share_basis: purchases
+    share_pct: 51.98
+    weight: 1
+  - as_of: 2019-06
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: OLED金屬遮罩用金屬框架
+    details:
+    - OLED金屬遮罩用金屬框架
+    edge: e7fa3f6e513ac
+    evidence_level: primary
+    id: org.ace-essential-trading
+    name: Ace Essential Trading Limited
+    ranking_basis: disclosed
+    share_basis: purchases
+    share_pct: 11.9
+    weight: 1
+  - as_of: 2025-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 集團內商品供應
+    details:
+    - 集團內商品供應
+    edge: e04957d8e2fa3
+    evidence_level: primary
+    id: org.chien-hung-vietnam
+    name: 越南千鋐科技有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  transactions:
+  - amount: 新台幣864萬元
+    as_of: '2024-12-31'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 取得千鋐剩餘9.19%股權
+    details:
+    - 取得千鋐剩餘9.19%股權
+    - 參與千鋐科技現金增資
+    - 吸收合併全資子公司千鋐科技
+    edge: e80fd0e2c2ad3
+    event_date: '2024-11-07'
+    events:
+    - amount: null
+      detail: 吸收合併全資子公司千鋐科技
+      event_date: '2024-11-07'
+    - amount: 新台幣864萬元
+      detail: 取得千鋐剩餘9.19%股權
+      event_date: null
+    - amount: 新台幣3,300萬元
+      detail: 參與千鋐科技現金增資
+      event_date: null
+    evidence_level: primary
+    id: org.chien-hung-technology
+    name: 千鋐科技股份有限公司
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: 新台幣111,241仟元
+    as_of: 2025-09
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 越南千鋐債權轉增資
+    details:
+    - 越南千鋐債權轉增資
+    edge: e84961c8683dd
+    event_date: null
+    events:
+    - amount: 新台幣111,241仟元
+      detail: 越南千鋐債權轉增資
+      event_date: null
+    evidence_level: primary
+    id: org.chien-hung-vietnam
+    name: 越南千鋐科技有限公司
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: 新台幣6,000仟元
+    as_of: 2026-08
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 投資設立旭翔動力科技
+    details:
+    - 投資設立旭翔動力科技
+    - 參與旭翔動力科技現金增資
+    edge: ea9099d8b1073
+    event_date: null
+    events:
+    - amount: 新台幣6,000仟元
+      detail: 投資設立旭翔動力科技
+      event_date: null
+    - amount: null
+      detail: 參與旭翔動力科技現金增資
+      event_date: null
+    evidence_level: primary
+    id: org.edronepower-technology
+    name: 旭翔動力科技股份有限公司
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: 每檔新台幣肆百萬元
+    as_of: 2025-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 投資兩檔台灣電力綠色債券
+    details:
+    - 投資兩檔台灣電力綠色債券
+    edge: ef2e90cff2334
+    event_date: null
+    events:
+    - amount: 每檔新台幣肆百萬元
+      detail: 投資兩檔台灣電力綠色債券
+      event_date: null
+    evidence_level: primary
+    id: org.taiwan-power-company
+    name: 台灣電力股份有限公司
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: 新台幣3,000仟元
+    as_of: 2025-09
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 投資設立旭鵬及後續持股變動
+    details:
+    - 投資設立旭鵬及後續持股變動
+    edge: e28f23f486406
+    event_date: null
+    events:
+    - amount: 新台幣3,000仟元
+      detail: 投資設立旭鵬及後續持股變動
+      event_date: null
+    evidence_level: primary
+    id: org.xupeng
+    name: 旭鵬股份有限公司
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: 新台幣62,370仟元（期末匯率折算）
+    as_of: 2024-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 宏碩系統投資日本陶瓷企業
+    details:
+    - 宏碩系統投資日本陶瓷企業
+    edge: e849a3829b50f
+    event_date: null
+    events:
+    - amount: 新台幣62,370仟元（期末匯率折算）
+      detail: 宏碩系統投資日本陶瓷企業
+      event_date: null
+    evidence_level: primary
+    id: org.yugyokuen-ceramics
+    name: Yugyokuen Ceramics Co., Ltd.
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: 新台幣伍仟貳百貳拾萬元
+    as_of: 2026-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 投資聯華電子綠色債券
+    details:
+    - 投資聯華電子綠色債券
+    - 加碼投資聯華電子綠色債券
+    edge: e5fba84927221
+    event_date: null
+    events:
+    - amount: 新台幣伍仟貳百貳拾萬元
+      detail: 投資聯華電子綠色債券
+      event_date: null
+    - amount: 新台幣玖百柒拾萬元
+      detail: 加碼投資聯華電子綠色債券
+      event_date: null
+    evidence_level: primary
+    id: tw.2303
+    name: 聯電
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: 新台幣柒百萬元
+    as_of: 2026-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 投資台積電綠色債券
+    details:
+    - 投資台積電綠色債券
+    edge: e3601e4701822
+    event_date: null
+    events:
+    - amount: 新台幣柒百萬元
+      detail: 投資台積電綠色債券
+      event_date: null
+    evidence_level: primary
+    id: tw.2330
+    name: 台積電
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: 約新台幣6.05億元（未稅）
+    as_of: '2026-12-08'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 台南三廠土地、廠房及附屬設備出售案
+    details:
+    - 台南三廠土地、廠房及附屬設備出售案
+    - 2025年處分不動產、廠房及設備項下資產
+    edge: e19532d71eb57
+    event_date: '2026-12-08'
+    events:
+    - amount: 約新台幣6.05億元（未稅）
+      detail: 台南三廠土地、廠房及附屬設備出售案
+      event_date: '2026-12-08'
+    - amount: 新台幣380萬元
+      detail: 2025年處分不動產、廠房及設備項下資產
+      event_date: null
+    evidence_level: primary
+    id: tw.7846
+    name: 德揚科技股份有限公司
+    ranking_basis: unranked
+    role: seller
+    share_basis: null
+    share_pct: null
+    weight: 1
+unresolved_mentions:
+- 2025年報以代號揭露的金屬遮罩張網客戶A及AI液冷零組件客戶C
+- 2025年報以代號揭露的金屬遮罩張網原物料供應商A及AI液冷零組件原物料供應商B
+- 濕式金屬蝕刻所用化學溶劑與蝕刻液的供應商
+- FOPLP金屬遮罩的送驗及採購客戶
+- AI液冷散熱片送樣的終端客戶
 website: www.fine-mat.com
 tax_id: '28722767'
 incorporated: '2007-05-25'
 listed: '2019-11-25'
-as_of: '2026-10-23'
+as_of: '2026-12-27'
 confidence: ai_cross_checked
 has_research: true
 evidence:
-  tw.6698#e10:
-    locator: 台南主要商品／服務項目
+  tw.6698#E03:
+    locator: 第6頁，2026年01~11月產品分佈
+    published_date: '2026-12-23'
+    publisher: 旭暉應用材料股份有限公司
+    quote_check: found
+    title: 旭暉應材2026年法說會簡報
+    url: https://www.fine-mat.com/wp-content/uploads/2026/12/20261223%E6%97%AD%E6%9A%89-%E6%B3%95%E8%AA%AA%E6%9C%83%E7%B0%A1%E5%A0%B1%E6%B3%95%E4%B8%8A%E5%82%B3%E7%89%88.pdf#page=6
+  tw.6698#E04:
+    locator: 第51頁，附註十四部門資訊，115年前三季旭暉、宏碩、全洋黃石及其他
+    published_date: '2026-11-06'
+    publisher: 旭暉應用材料股份有限公司
+    quote_check: found
+    title: 2026年第三季合併財務報告
+    url: https://www.fine-mat.com/wp-content/uploads/2026/12/%E9%99%84%E4%BB%B612026Q3%E8%B2%A1%E5%A0%B1.pdf#page=51
+  tw.6698#E05:
+    locator: 印刷第72頁，營業比重，AI液冷零組件暨真空微波管與半導體設備零組件列
     published_date: null
     publisher: 旭暉應用材料股份有限公司
     quote_check: found
-    title: 關於我們
+    title: 2025年度年報
+    url: https://www.fine-mat.com/wp-content/uploads/2026/07/114%E8%82%A1%E6%9D%B1%E6%9C%83%E5%B9%B4%E5%A0%B1-%E4%B8%AD%E6%96%87.pdf#page=76
+  tw.6698#E06:
+    locator: PDF第18頁，Operating Revenue（By products），半導體設備零件列
+    published_date: '2026-11-04'
+    publisher: 宏碩系統股份有限公司
+    quote_check: found
+    title: 宏碩系統2026年11月法說會英文簡報
+    url: https://www.wavepower.com.tw/wp-content/uploads/2026/11/2026-1104-%E5%85%AC%E9%96%8B%E6%B3%95%E8%AA%AA%E8%8B%B1%E6%96%87%E7%89%88%E7%A2%BA%E8%AA%8D%E7%89%88.pdf#page=18
+  tw.6698#E07:
+    locator: 印刷第72頁，營業比重
+    published_date: null
+    publisher: 旭暉應用材料股份有限公司
+    quote_check: found
+    title: 2025年度年報
+    url: https://www.fine-mat.com/wp-content/uploads/2026/07/114%E8%82%A1%E6%9D%B1%E6%9C%83%E5%B9%B4%E5%A0%B1-%E4%B8%AD%E6%96%87.pdf#page=76
+  tw.6698#E08:
+    locator: 印刷第72頁，營業比重
+    published_date: null
+    publisher: 旭暉應用材料股份有限公司
+    quote_check: found
+    title: 2025年度年報
+    url: https://www.fine-mat.com/wp-content/uploads/2026/07/114%E8%82%A1%E6%9D%B1%E6%9C%83%E5%B9%B4%E5%A0%B1-%E4%B8%AD%E6%96%87.pdf#page=76
+  tw.6698#E09:
+    locator: 印刷第72頁，營業比重
+    published_date: null
+    publisher: 旭暉應用材料股份有限公司
+    quote_check: found
+    title: 2025年度年報
+    url: https://www.fine-mat.com/wp-content/uploads/2026/07/114%E8%82%A1%E6%9D%B1%E6%9C%83%E5%B9%B4%E5%A0%B1-%E4%B8%AD%E6%96%87.pdf#page=76
+  tw.6698#E10:
+    locator: 台南，主要商品／服務項目
+    published_date: null
+    publisher: 旭暉應用材料股份有限公司
+    quote_check: found
+    title: 關於旭暉
     url: https://www.fine-mat.com/about/company/
-  tw.6698#e11:
-    locator: 其他服務
+  tw.6698#E11:
+    locator: 新聞解讀末段
+    published_date: '2025-06-19'
+    publisher: 富聯網，工商時報報導摘要
+    quote_check: unreachable
+    title: 旭暉應材拓半導體、散熱布局
+    url: https://tweb.money-link.com.tw/RealtimeNews/NewsContent.aspx?pu=News_0013&sn=66661900
+  tw.6698#E12:
+    locator: 半導體應用，導線架
     published_date: null
     publisher: 旭暉應用材料股份有限公司
     quote_check: found
-    title: 其他服務
-    url: https://www.fine-mat.com/solutions/other/
-  tw.6698#e12:
-    locator: 第18頁，附註四（三）列入合併財務報告之子公司；宏碩系統列
+    title: 半導體應用
+    url: https://www.fine-mat.com/application/semiconductor/
+  tw.6698#E13:
+    locator: 內文首段
+    published_date: '2024-12-30'
+    publisher: 工商時報，工研院產科國際所轉載
+    quote_check: found
+    title: 積極轉型半導體 旭暉應材 樂看2025回暖
+    url: https://ieknet.iek.org.tw/ieknews/news_open.aspx?nsl_id=27ddeaffc0f04086870b57e59c18fdb4
+  tw.6698#E14:
+    locator: 金屬遮罩與產線調整段落
+    published_date: '2026-11-05'
+    publisher: 工商時報，工研院產科國際所轉載
+    quote_check: found
+    title: 旭暉應材攜夥 跨足先進散熱
+    url: https://ieknet.iek.org.tw/ieknews/news_open.aspx?nsl_id=6ace3118189144be8d58b6c02c4bad02
+  tw.6698#E15:
+    locator: 蝕刻原理及技術應用
     published_date: null
     publisher: 旭暉應用材料股份有限公司
     quote_check: found
-    title: 114年度合併財務報告
-    url: https://www.fine-mat.com/wp-content/uploads/2026/04/114Q4%E5%90%88%E4%BD%B5%E8%B2%A1%E5%A0%B1.pdf
-  tw.6698#e13:
-    locator: 第18頁，旭暉直接持有之合併子公司表；114年底及113年底持股欄
+    title: 蝕刻
+    url: https://www.fine-mat.com/solutions/etching/
+  tw.6698#E16:
+    locator: 台南，主要商品／服務項目
     published_date: null
     publisher: 旭暉應用材料股份有限公司
     quote_check: found
-    title: 114年度合併財務報告
-    url: https://www.fine-mat.com/wp-content/uploads/2026/04/114Q4%E5%90%88%E4%BD%B5%E8%B2%A1%E5%A0%B1.pdf
-  tw.6698#e14:
-    locator: 第19頁，旭暉直接持有之合併子公司表；越南千鋐列
+    title: 關於旭暉
+    url: https://www.fine-mat.com/about/company/
+  tw.6698#E17:
+    locator: 公司業務簡介
     published_date: null
     publisher: 旭暉應用材料股份有限公司
     quote_check: found
-    title: 114年度合併財務報告
-    url: https://www.fine-mat.com/wp-content/uploads/2026/04/114Q4%E5%90%88%E4%BD%B5%E8%B2%A1%E5%A0%B1.pdf
-  tw.6698#e15:
-    locator: 第19頁，旭暉直接持有之合併子公司表；旭翔動力列
+    title: 旭暉應用材料首頁
+    url: https://www.fine-mat.com/zh/
+  tw.6698#E18:
+    locator: 印刷第73頁，產業概況，AI水冷及微流道應用
     published_date: null
     publisher: 旭暉應用材料股份有限公司
     quote_check: found
-    title: 114年度合併財務報告
-    url: https://www.fine-mat.com/wp-content/uploads/2026/04/114Q4%E5%90%88%E4%BD%B5%E8%B2%A1%E5%A0%B1.pdf
-  tw.6698#e16:
-    locator: 三、新創投資與創新發展
+    title: 2025年度年報
+    url: https://www.fine-mat.com/wp-content/uploads/2026/07/114%E8%82%A1%E6%9D%B1%E6%9C%83%E5%B9%B4%E5%A0%B1-%E4%B8%AD%E6%96%87.pdf#page=77
+  tw.6698#E19:
+    locator: 半導體應用段落
+    published_date: '2024-12-30'
+    publisher: 工商時報，工研院產科國際所轉載
+    quote_check: found
+    title: 積極轉型半導體 旭暉應材 樂看2025回暖
+    url: https://ieknet.iek.org.tw/ieknews/news_open.aspx?nsl_id=27ddeaffc0f04086870b57e59c18fdb4
+  tw.6698#E20:
+    locator: 公開導言
+    published_date: '2026-06-18'
+    publisher: DIGITIMES
+    quote_check: found
+    title: 散熱2027營收佔比有望過半 旭暉應材追AI熱也跨半導體與無人機
+    url: https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000759070_BEQLE23389XFQQLJPQHII
+  tw.6698#E21:
+    locator: 合作備忘錄與水冷板開發段落
+    published_date: '2026-11-05'
+    publisher: 工商時報，工研院產科國際所轉載
+    quote_check: found
+    title: 旭暉應材攜夥 跨足先進散熱
+    url: https://ieknet.iek.org.tw/ieknews/news_open.aspx?nsl_id=6ace3118189144be8d58b6c02c4bad02
+  tw.6698#E22:
+    locator: 新創投資與創新發展
     published_date: null
     publisher: 旭暉應用材料股份有限公司
     quote_check: found
     title: 公司治理
     url: https://www.fine-mat.com/esg/csr/
-  tw.6698#e2:
-    locator: 第42頁，附註六（二十）營業收入；114年度及113年度欄
+  tw.6698#E23:
+    locator: 進銷貨對象集中之原因、風險及因應措施
+    published_date: null
+    publisher: 旭暉應用材料股份有限公司
+    quote_check: unreachable
+    title: 上市公開說明書主管機關應揭露事項
+    url: https://www.fine-mat.com/wp-content/uploads/2019/10/%E4%B8%BB%E7%AE%A1%E6%A9%9F%E9%97%9C%E6%87%89%E6%8E%A2%E9%9C%B2%E4%BA%8B%E9%A0%85.pdf#page=10
+  tw.6698#E24:
+    locator: 封面，股票簡稱及股票代碼
+    published_date: '2021-05-27'
+    publisher: 上海和輝光電股份有限公司
+    quote_check: found
+    title: 上海和輝光電首次公開發行股票科創板上市公告書
+    url: https://static.cninfo.com.cn/finalpage/2021-05-27/1210105407.PDF#page=1
+  tw.6698#E25:
+    locator: 印刷第92頁，銷貨對象集中說明
+    published_date: '2019-11-11'
+    publisher: 旭暉應用材料股份有限公司
+    quote_check: not_found
+    title: 2019年初次上市公開說明書
+    url: https://www.fine-mat.com/files/%E6%97%AD%E6%9A%89%E4%B8%8A%E5%B8%82-1081111.pdf#page=100
+  tw.6698#E26:
+    locator: 進貨對象集中之原因、風險及因應措施
+    published_date: '2019-11-11'
+    publisher: 旭暉應用材料股份有限公司
+    quote_check: found
+    title: 2019年初次上市公開說明書
+    url: https://www.fine-mat.com/files/%E6%97%AD%E6%9A%89%E4%B8%8A%E5%B8%82-1081111.pdf#page=105
+  tw.6698#E27:
+    locator: 進貨集中風險因應，尋找其他金屬框架供應商
+    published_date: '2019-11-11'
+    publisher: 旭暉應用材料股份有限公司
+    quote_check: found
+    title: 2019年初次上市公開說明書
+    url: https://www.fine-mat.com/files/%E6%97%AD%E6%9A%89%E4%B8%8A%E5%B8%82-1081111.pdf#page=105
+  tw.6698#E28:
+    locator: 第40頁，附註七，關係人商品購買
+    published_date: '2026-03-10'
+    publisher: 旭暉應用材料股份有限公司
+    quote_check: found
+    title: 2025年度個體財務報告
+    url: https://www.fine-mat.com/wp-content/uploads/2026/04/114Q4%E5%80%8B%E9%AB%94%E8%B2%A1%E5%A0%B1.pdf#page=40
+  tw.6698#E29:
+    locator: 第15頁，附註四，Htc & Solartech Service持有全洋上海及全洋黃石
+    published_date: '2026-11-06'
+    publisher: 旭暉應用材料股份有限公司
+    quote_check: found
+    title: 2026年第三季合併財務報告
+    url: https://www.fine-mat.com/wp-content/uploads/2026/12/%E9%99%84%E4%BB%B612026Q3%E8%B2%A1%E5%A0%B1.pdf#page=15
+  tw.6698#E30:
+    locator: 第15頁，附註四，旭翔現金增資
+    published_date: '2026-11-06'
+    publisher: 旭暉應用材料股份有限公司
+    quote_check: found
+    title: 2026年第三季合併財務報告
+    url: https://www.fine-mat.com/wp-content/uploads/2026/12/%E9%99%84%E4%BB%B612026Q3%E8%B2%A1%E5%A0%B1.pdf#page=15
+  tw.6698#E31:
+    locator: 附表四，宏碩系統期末持股與備註，合併控制力說明見第15頁附註四
+    published_date: '2026-11-06'
+    publisher: 旭暉應用材料股份有限公司
+    quote_check: found
+    title: 2026年第三季合併財務報告
+    url: https://www.fine-mat.com/wp-content/uploads/2026/12/%E9%99%84%E4%BB%B612026Q3%E8%B2%A1%E5%A0%B1.pdf#page=55
+  tw.6698#E32:
+    locator: 附表四，薩摩亞投資公司與越南千鋐；同見第14頁合併基礎
+    published_date: '2026-11-06'
+    publisher: 旭暉應用材料股份有限公司
+    quote_check: found
+    title: 2026年第三季合併財務報告
+    url: https://www.fine-mat.com/wp-content/uploads/2026/12/%E9%99%84%E4%BB%B612026Q3%E8%B2%A1%E5%A0%B1.pdf#page=55
+  tw.6698#E33:
+    locator: 附表四註1，合併千鋐及取得越南千鋐股權
     published_date: null
     publisher: 旭暉應用材料股份有限公司
     quote_check: found
-    title: 114年度合併財務報告
-    url: https://www.fine-mat.com/wp-content/uploads/2026/04/114Q4%E5%90%88%E4%BD%B5%E8%B2%A1%E5%A0%B1.pdf
-  tw.6698#e3:
-    locator: 第42頁，附註六（二十）營業收入；114年度及113年度欄
+    title: 2024年度合併財務報告
+    url: https://www.fine-mat.com/wp-content/uploads/2025/04/113%E5%B9%B4Q4%E5%90%88%E4%BD%B5%E8%B2%A1%E5%A0%B1.pdf#page=68
+  tw.6698#E34:
+    locator: 附表四，旭翔動力科技的原始投資金額與期末持股
+    published_date: '2026-11-06'
+    publisher: 旭暉應用材料股份有限公司
+    quote_check: found
+    title: 2026年第三季合併財務報告
+    url: https://www.fine-mat.com/wp-content/uploads/2026/12/%E9%99%84%E4%BB%B612026Q3%E8%B2%A1%E5%A0%B1.pdf#page=55
+  tw.6698#E35:
+    locator: 公告第2、5及10項
+    published_date: '2026-11-04'
+    publisher: 公開資訊觀測站，MoneyDJ轉載
+    quote_check: found
+    title: 旭暉應材公告與Frore Systems Inc.簽訂合作備忘錄
+    url: https://www.moneydj.com/KMDJ/news/newsviewer.aspx?a=6fdbae7a-9f82-4391-82a5-b6fb7960e6c9
+  tw.6698#E36:
+    locator: 重大訊息序號2，第5、6、10及31項
+    published_date: '2026-12-08'
+    publisher: 公開資訊觀測站，Tenmz轉載
+    quote_check: found
+    title: 旭暉應材公告董事會決議通過出售不動產予關係人
+    url: https://www.tenmz.com/stocks/6698/announcements/1151208-2
+  tw.6698#E37:
+    locator: 發生緣由，第1及第3點
+    published_date: '2026-12-08'
+    publisher: 公開資訊觀測站，MoneyDJ轉載
+    quote_check: found
+    title: 旭暉應材公告重大訊息說明記者會內容
+    url: https://chbfund.moneydj.com/z/zf/zfz/zfzNStkCHB1_8A49A6B9-F041-48C8-ACD2-42BDDAD07CAA.djhtm
+  tw.6698#E38:
+    locator: 第41頁，附註七關係人交易，財產交易
+    published_date: '2026-03-10'
+    publisher: 旭暉應用材料股份有限公司
+    quote_check: found
+    title: 2025年度個體財務報告
+    url: https://www.fine-mat.com/wp-content/uploads/2026/04/114Q4%E5%80%8B%E9%AB%94%E8%B2%A1%E5%A0%B1.pdf#page=41
+  tw.6698#E39:
+    locator: 公司沿革，2024年
     published_date: null
     publisher: 旭暉應用材料股份有限公司
     quote_check: found
-    title: 114年度合併財務報告
-    url: https://www.fine-mat.com/wp-content/uploads/2026/04/114Q4%E5%90%88%E4%BD%B5%E8%B2%A1%E5%A0%B1.pdf
-  tw.6698#e4:
-    locator: 印刷第72頁、PDF第76頁；營業比重表，114年度銷售金額及比重欄
+    title: 關於旭暉
+    url: https://www.fine-mat.com/about/company/
+  tw.6698#E40:
+    locator: 第41頁，附註七股權之交易，千鋐剩餘股權取得
+    published_date: '2026-03-10'
+    publisher: 旭暉應用材料股份有限公司
+    quote_check: found
+    title: 2025年度個體財務報告
+    url: https://www.fine-mat.com/wp-content/uploads/2026/04/114Q4%E5%80%8B%E9%AB%94%E8%B2%A1%E5%A0%B1.pdf#page=41
+  tw.6698#E41:
+    locator: 第41頁，附註七股權之交易，千鋐現金增資
+    published_date: '2026-03-10'
+    publisher: 旭暉應用材料股份有限公司
+    quote_check: found
+    title: 2025年度個體財務報告
+    url: https://www.fine-mat.com/wp-content/uploads/2026/04/114Q4%E5%80%8B%E9%AB%94%E8%B2%A1%E5%A0%B1.pdf#page=41
+  tw.6698#E42:
+    locator: 發生緣由，合併基準日及存續公司
+    published_date: '2024-11-07'
+    publisher: 公開資訊觀測站，MoneyDJ轉載
+    quote_check: found
+    title: 千鋐科技與母公司旭暉應材簡易合併，致債權人通知
+    url: https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=422257d5-8dc2-464b-8f5f-a3d6da86e66e
+  tw.6698#E43:
+    locator: 第41頁，附註七股權之交易，越南千鋐
+    published_date: '2026-03-10'
+    publisher: 旭暉應用材料股份有限公司
+    quote_check: found
+    title: 2025年度個體財務報告
+    url: https://www.fine-mat.com/wp-content/uploads/2026/04/114Q4%E5%80%8B%E9%AB%94%E8%B2%A1%E5%A0%B1.pdf#page=41
+  tw.6698#E44:
+    locator: 第41頁，附註七股權之交易，宏碩系統
+    published_date: '2026-03-10'
+    publisher: 旭暉應用材料股份有限公司
+    quote_check: found
+    title: 2025年度個體財務報告
+    url: https://www.fine-mat.com/wp-content/uploads/2026/04/114Q4%E5%80%8B%E9%AB%94%E8%B2%A1%E5%A0%B1.pdf#page=41
+  tw.6698#E45:
+    locator: 第40頁，附註六，與非控制權益交易
+    published_date: '2026-11-06'
+    publisher: 旭暉應用材料股份有限公司
+    quote_check: found
+    title: 2026年第三季合併財務報告
+    url: https://www.fine-mat.com/wp-content/uploads/2026/12/%E9%99%84%E4%BB%B612026Q3%E8%B2%A1%E5%A0%B1.pdf#page=40
+  tw.6698#E46:
+    locator: 附表四，旭鵬投資原始金額及註1
+    published_date: '2026-03-10'
+    publisher: 旭暉應用材料股份有限公司
+    quote_check: found
+    title: 2025年度合併財務報告
+    url: https://www.fine-mat.com/wp-content/uploads/2026/04/114Q4%E5%90%88%E4%BD%B5%E8%B2%A1%E5%A0%B1.pdf#page=63
+  tw.6698#E47:
+    locator: 第42頁，序號193旭鵬股份有限公司
+    published_date: '2025-05-05'
+    publisher: 經濟部商業發展署
+    quote_check: found
+    title: 114年04月公司設立登記公司所營事業項目清冊
+    url: https://serv.gcis.nat.gov.tw/pub/cmpy/reportAction.do?fileName=376610000Asetup11404.pdf&method=report&reportClass=cmpyCityItem&subPath=11404#page=42
+  tw.6698#E48:
+    locator: 公司基本資料，核准設立日期
+    published_date: null
+    publisher: 經濟部商業發展署
+    quote_check: found
+    title: 旭翔動力科技股份有限公司商工登記公示資料
+    url: https://findbiz.nat.gov.tw/fts/company/60463438
+  tw.6698#E49:
+    locator: 附表四，宏碩投資Yugyokuen Ceramics Co., Ltd.，原始投資金額及期末持有
     published_date: null
     publisher: 旭暉應用材料股份有限公司
     quote_check: found
-    title: 114年度年報
-    url: https://www.fine-mat.com/wp-content/uploads/2026/07/114%E8%82%A1%E6%9D%B1%E6%9C%83%E5%B9%B4%E5%A0%B1-%E4%B8%AD%E6%96%87.pdf
-  tw.6698#e5:
-    locator: 印刷第72頁、PDF第76頁；金屬遮罩列，114年度銷售金額及營業比重欄
+    title: 2024年度合併財務報告
+    url: https://www.fine-mat.com/wp-content/uploads/2025/04/113%E5%B9%B4Q4%E5%90%88%E4%BD%B5%E8%B2%A1%E5%A0%B1.pdf#page=68
+  tw.6698#E50:
+    locator: 永續發展債券，台積電
     published_date: null
     publisher: 旭暉應用材料股份有限公司
     quote_check: found
-    title: 114年度年報
-    url: https://www.fine-mat.com/wp-content/uploads/2026/07/114%E8%82%A1%E6%9D%B1%E6%9C%83%E5%B9%B4%E5%A0%B1-%E4%B8%AD%E6%96%87.pdf
-  tw.6698#e6:
-    locator: 印刷第72頁、PDF第76頁；精密洗淨及再生處理列，114年度銷售金額及營業比重欄
+    title: 環境永續
+    url: https://www.fine-mat.com/esg/environment/
+  tw.6698#E51:
+    locator: 公開導言
+    published_date: '2023-07-19'
+    publisher: DIGITIMES
+    quote_check: found
+    title: 打入台積、ASML供應鏈 宏碩年營收雙位數成長
+    url: https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000669427_A3K5KDTO1KK1PI8XH52P4
+  tw.6698#E52:
+    locator: 永續發展債券，2025及2026年聯電綠色債券
     published_date: null
     publisher: 旭暉應用材料股份有限公司
     quote_check: found
-    title: 114年度年報
-    url: https://www.fine-mat.com/wp-content/uploads/2026/07/114%E8%82%A1%E6%9D%B1%E6%9C%83%E5%B9%B4%E5%A0%B1-%E4%B8%AD%E6%96%87.pdf
-  tw.6698#e7:
-    locator: 印刷第72頁、PDF第76頁；散熱模組列，114年度銷售金額及營業比重欄
+    title: 環境永續
+    url: https://www.fine-mat.com/esg/environment/
+  tw.6698#E53:
+    locator: 永續發展債券，P12台電5B及P10台電3B
     published_date: null
     publisher: 旭暉應用材料股份有限公司
     quote_check: found
-    title: 114年度年報
-    url: https://www.fine-mat.com/wp-content/uploads/2026/07/114%E8%82%A1%E6%9D%B1%E6%9C%83%E5%B9%B4%E5%A0%B1-%E4%B8%AD%E6%96%87.pdf
-  tw.6698#e8:
-    locator: 散熱應用
-    published_date: null
-    publisher: 旭暉應用材料股份有限公司
-    quote_check: found
-    title: 散熱／流道板
-    url: https://www.fine-mat.com/application/thermal_flow/
-  tw.6698#e9:
-    locator: 印刷第72頁、PDF第76頁；其他列，114年度銷售金額及營業比重欄
-    published_date: null
-    publisher: 旭暉應用材料股份有限公司
-    quote_check: found
-    title: 114年度年報
-    url: https://www.fine-mat.com/wp-content/uploads/2026/07/114%E8%82%A1%E6%9D%B1%E6%9C%83%E5%B9%B4%E5%A0%B1-%E4%B8%AD%E6%96%87.pdf
+    title: 環境永續
+    url: https://www.fine-mat.com/esg/environment/

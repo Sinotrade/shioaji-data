@@ -8,44 +8,69 @@ industry:
   l0_code: '27'
   l0_name: 通信網路業
   l0_name_en: Communications and Internet
-  l1: telecom
-  l1_name: 電信與媒體
-  l1_name_en: Telecom & Media
-  l2: telecom.services
-  l2_name: 電信服務
-  l2_name_en: Telecom Services
-  l3: tel.operator
-  l3_name: 電信業者
-  l3_name_en: Telecom Operators
+  l1: tech
+  l1_name: 科技
+  l1_name_en: Technology
+  l2: tech.distribution
+  l2_name: 電子通路
+  l2_name_en: Electronics Distribution
+  l3: dist.it
+  l3_name: 資訊產品通路
+  l3_name_en: IT Products Distribution
 primary_chain_position: not_applicable
-summary_short: 以數位網卡eSIM銷售為主要營收，另經營機上盒、再生能源及通訊產品。
-summary_long: 德晉科技的2025年營收以數位網卡eSIM為最大來源，占53.17%；再生能源占16.82%，數位機上盒及零組件占13.49%，另有其他電子產品收入。公司提供跨境數據連線方案，既有機上盒業務採OEM／ODM模式，涵蓋衛星及地面數位電視接收器。新業務包括MANET行動自組網通訊產品，可部署於無人機與車輛；AI事業提供伺服器、機櫃空間、電力及維運服務，智慧能源業務則發展儲能系統與能源管理。2025年底的子公司包括eSIMPro Limited及福建致易電子科技有限公司。
+summary_short: 2026年前三季以電子產品買賣為最大營收來源，另有食材、機上盒、數位網卡及再生能源收入。
+summary_long: 德晉2026年前三季合併營收以電子產品買賣為主，占62.70%，食材銷售占20.43%，其餘來自機上盒及零組件、再生能源與數位網卡。第三季單季則以食材銷售為最大收入來源。機上盒涵蓋衛星、地面及有線電視接收，數位網卡業務由子公司易信普在台分公司經營。公司投資建置太陽光電案場，也經營儲能設備及相關服務。中和AI資料中心已投入營運，提供機櫃與空間租賃、設備代管。自有品牌TaiMesh的韌性通訊模組已交付無人機應用專案並完成驗證。
 segments:
 - evidence_ids:
-  - e2
-  - e6
-  id: seg_esim
-  name: 數位網卡
-  period: '2025'
-  revenue_share_pct: 53.17
+  - e01
+  - e02
+  - e03
+  id: electronics
+  name: 電子產品買賣
+  period: 2026-01至2026-09
+  revenue_share_pct: 62.7
 - evidence_ids:
-  - e3
-  id: seg_renewable
+  - e01
+  - e02
+  id: food
+  name: 食材銷售
+  period: 2026-01至2026-09
+  revenue_share_pct: 20.43
+- evidence_ids:
+  - e01
+  - e06
+  id: stb
+  name: 機上盒及其零組件
+  period: 2026-01至2026-09
+  revenue_share_pct: 7.23
+- evidence_ids:
+  - e01
+  - e09
+  id: renewables
   name: 再生能源
-  period: '2025'
-  revenue_share_pct: 16.82
+  period: 2026-01至2026-09
+  revenue_share_pct: 5.03
 - evidence_ids:
-  - e4
-  id: seg_electronics
-  name: 其他電子產品
-  period: '2025'
-  revenue_share_pct: 16.61
+  - e01
+  - e05
+  id: esim
+  name: 數位網卡
+  period: 2026-01至2026-09
+  revenue_share_pct: 4.62
 - evidence_ids:
-  - e5
-  id: seg_stb
-  name: 數位機上盒產品及零組件
-  period: '2025'
-  revenue_share_pct: 13.49
+  - e11
+  - e12
+  id: aidc
+  name: 資料中心租賃及維運
+  period: null
+  revenue_share_pct: null
+- evidence_ids:
+  - e13
+  - e14
+  id: resilient
+  name: 韌性通訊
+  period: null
+  revenue_share_pct: null
 main_theme: theme.drone
 themes:
 - also: []
@@ -57,173 +82,308 @@ themes:
   theme: theme.data_center
   tier: downstream
 relations:
+  customers:
+  - as_of: 2025-06
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 阿根廷衛星電視機上盒歷史客戶
+    details:
+    - 阿根廷衛星電視機上盒歷史客戶
+    edge: e8719fa80108e
+    evidence_level: primary
+    id: org.directv-argentina
+    name: DIRECTV ARGENTINA S.A.
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-03-18'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 貓空纜車無線電系統汰換
+    details:
+    - 貓空纜車無線電系統汰換
+    edge: e392fb33ab2c3
+    evidence_level: primary
+    id: org.taipei-metro
+    name: 臺北大眾捷運股份有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  partners:
+  - as_of: '2023-12-12'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: CI Plus 2.0 USB條件接取模組合作
+    details:
+    - CI Plus 2.0 USB條件接取模組合作
+    edge: e71a39d40fa6c
+    evidence_level: primary
+    id: org.irdeto
+    name: Irdeto
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2018-07-06'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 付費電視機上盒晶片整合
+    details:
+    - 付費電視機上盒晶片整合
+    edge: e023e7c74b18a
+    evidence_level: primary
+    id: tw.3041
+    name: 揚智
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
   subsidiaries:
-  - as_of: '2025-12-31'
+  - as_of: '2026-09-30'
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 全資子公司
+    detail: 再生能源發電及食材相關子公司
     details:
-    - 全資子公司
-    edge: ef49bb0e854f1
+    - 再生能源發電及食材相關子公司
+    edge: e35ef1033ccae
     evidence_level: primary
-    id: org.esimpro
-    name: eSIMPro Limited
+    id: org.guangshuo-industrial
+    name: 光碩興業股份有限公司
     ranking_basis: unranked
     share_basis: null
     share_pct: null
     weight: 1
-  - as_of: '2025-12-31'
+  - as_of: '2024-04-30'
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 集團全資子公司
+    detail: 2024年成立的印度全資子公司
     details:
-    - 集團全資子公司
-    edge: e4a30a17f7249
+    - 2024年成立的印度全資子公司
+    edge: e4d4b2002a5a7
     evidence_level: primary
-    id: org.fujian-zhiyi-electronics
-    name: 福建致易電子科技有限公司
+    id: org.topsky-digital-bharat
+    name: TOPSKY DIGITAL BHARAT PRIVATE LIMITED
     ranking_basis: unranked
     share_basis: null
     share_pct: null
     weight: 1
-  - as_of: '2025-12-31'
+  transactions:
+  - amount: 新台幣125,000,000元（含稅）
+    as_of: '2026-01-30'
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 集團全資子公司
+    detail: 中和AI資料中心機房、機電與設備採購
     details:
-    - 集團全資子公司
-    edge: e02c9bdcbaa74
+    - 中和AI資料中心機房、機電與設備採購
+    edge: efb3f59597e66
+    event_date: '2026-01-30'
+    events:
+    - amount: 新台幣125,000,000元（含稅）
+      detail: 中和AI資料中心機房、機電與設備採購
+      event_date: '2026-01-30'
     evidence_level: primary
-    id: org.guangshuo-energy
-    name: 光碩能源有限公司
+    id: org.konst-technology
+    name: 康斯特科技股份有限公司
     ranking_basis: unranked
+    role: buyer
     share_basis: null
     share_pct: null
     weight: 1
-  - as_of: '2025-12-31'
-    confidence: ai_cross_checked
-    counterparty_shares: []
-    detail: 全資子公司
-    details:
-    - 全資子公司
-    edge: e0dfab8bb01b0
-    evidence_level: primary
-    id: org.jucheng-system-engineering
-    name: 聚成系統工程股份有限公司
-    ranking_basis: unranked
-    share_basis: null
-    share_pct: null
-    weight: 1
+unresolved_mentions:
+- 2025年報以H、I代稱的主要客戶，以及其他未具名的機上盒系統業者與自有品牌商
+- 2025年報以戊代稱的主要供應商，以及未具名的IC原廠與通路商
+- 跨境數據服務對接的全球行動網路營運商
+- 無人機通訊模組交付及應用驗證專案的未具名客戶
+- 太陽光電案場的未具名購電方
 website: https://www.skardin.com/zh/%e9%a6%96%e9%a0%81/
 tax_id: '12375925'
 incorporated: '1982-03-23'
 listed: '2006-05-17'
-as_of: '2026-10-23'
+as_of: '2026-12-27'
 confidence: ai_cross_checked
 has_research: true
 evidence:
+  tw.3466#e01:
+    locator: PDF第23頁，附註六（十三），115年1月至9月主要產品及服務線，單位為新台幣千元
+    published_date: '2026-11-13'
+    publisher: 德晉科技股份有限公司
+    quote_check: not_found
+    title: 德晉科技115年第三季合併財務報告
+    url: https://doc.twse.com.tw/server-java/t57sb01?co_id=3466&colorchg=1&filename=202603_3466_AI1.pdf&kind=A&step=9
+  tw.3466#e02:
+    locator: PDF第10頁，附註一，公司沿革
+    published_date: '2026-11-13'
+    publisher: 德晉科技股份有限公司
+    quote_check: not_found
+    title: 德晉科技115年第三季合併財務報告
+    url: https://doc.twse.com.tw/server-java/t57sb01?co_id=3466&colorchg=1&filename=202603_3466_AI1.pdf&kind=A&step=9
+  tw.3466#e03:
+    locator: PDF第64頁，AI事業部進展，硬體買賣業務
+    published_date: '2026-05-26'
+    publisher: 德晉科技股份有限公司
+    quote_check: not_found
+    title: 德晉科技114年度年報
+    url: https://doc.twse.com.tw/server-java/t57sb01?co_id=3466&colorchg=1&filename=2025_3466_20260616F04.pdf&kind=F&step=9
+  tw.3466#e05:
+    locator: PDF第10頁，附註一，公司沿革
+    published_date: '2026-11-13'
+    publisher: 德晉科技股份有限公司
+    quote_check: not_found
+    title: 德晉科技115年第三季合併財務報告
+    url: https://doc.twse.com.tw/server-java/t57sb01?co_id=3466&colorchg=1&filename=202603_3466_AI1.pdf&kind=A&step=9
+  tw.3466#e06:
+    locator: PDF第53頁，業務範圍，公司目前之商品項目
+    published_date: '2026-05-26'
+    publisher: 德晉科技股份有限公司
+    quote_check: not_found
+    title: 德晉科技114年度年報
+    url: https://doc.twse.com.tw/server-java/t57sb01?co_id=3466&colorchg=1&filename=2025_3466_20260616F04.pdf&kind=F&step=9
+  tw.3466#e07:
+    locator: B2B全球流量分銷解決方案
+    published_date: null
+    publisher: 德晉科技股份有限公司
+    quote_check: found
+    title: 跨境數據
+    url: https://www.skardin.com/%E8%B7%A8%E5%A2%83%E6%95%B8%E6%93%9A/
+  tw.3466#e08:
+    locator: PDF第14頁，SEHS-1620／SEHS-2001機種規格，CPU列
+    published_date: null
+    publisher: 德晉科技股份有限公司
+    quote_check: found
+    title: 德晉科技2024年永續報告書
+    url: https://www.skardin.com/wp-content/uploads/2025/08/2024_%E5%BE%B7%E6%99%89ESG.pdf#page=14
+  tw.3466#e09:
+    locator: 新能源事業部
+    published_date: null
+    publisher: 德晉科技股份有限公司
+    quote_check: found
+    title: 組織架構
+    url: https://www.skardin.com/%E7%B5%84%E7%B9%94%E6%9E%B6%E6%A7%8B/
   tw.3466#e10:
-    locator: IDC及Server
-    published_date: null
+    locator: 第12頁，太陽光電實蹟
+    published_date: '2025-12-26'
     publisher: 德晉科技股份有限公司
-    quote_check: found
-    title: AI事業部
-    url: https://www.skardin.com/ai事業部/
+    quote_check: not_found
+    title: 德晉科技114年12月法人說明會
+    url: https://www.skardin.com/wp-content/uploads/2025/12/%E6%B3%95%E8%AA%AA%E6%9C%831141226%E4%B8%AD%E6%96%87-1.pdf
   tw.3466#e11:
-    locator: 四大核心事業領域／智慧能源
-    published_date: null
+    locator: 第5頁，公司簡介
+    published_date: '2026-11-20'
     publisher: 德晉科技股份有限公司
     quote_check: found
-    title: 公司簡介
-    url: https://www.skardin.com/公司簡介/
+    title: 德晉科技115年法人說明會
+    url: https://www.skardin.com/wp-content/uploads/2026/11/2026_InvestorConference_CHT.pdf
   tw.3466#e12:
-    locator: 第43頁，114年12月31日綜合持股比例表
-    published_date: '2026-05-25'
+    locator: 第10頁，AIDC現階段營運基礎
+    published_date: '2026-11-20'
     publisher: 德晉科技股份有限公司
     quote_check: found
-    title: 德晉科技股份有限公司114年度年報
-    url: https://www.skardin.com/wp-content/uploads/2026/06/德晉114年報.pdf
+    title: 德晉科技115年法人說明會
+    url: https://www.skardin.com/wp-content/uploads/2026/11/2026_InvestorConference_CHT.pdf
   tw.3466#e13:
-    locator: 第43頁，114年12月31日綜合持股比例表
-    published_date: '2026-05-25'
+    locator: 第5及14頁，韌性通訊現階段營運基礎
+    published_date: '2026-11-20'
     publisher: 德晉科技股份有限公司
     quote_check: found
-    title: 德晉科技股份有限公司114年度年報
-    url: https://www.skardin.com/wp-content/uploads/2026/06/德晉114年報.pdf
+    title: 德晉科技115年法人說明會
+    url: https://www.skardin.com/wp-content/uploads/2026/11/2026_InvestorConference_CHT.pdf
   tw.3466#e14:
-    locator: 第43頁，114年12月31日綜合持股比例表
-    published_date: '2026-05-25'
+    locator: 第15頁，韌性通訊代表性專案進展
+    published_date: '2026-11-20'
     publisher: 德晉科技股份有限公司
     quote_check: found
-    title: 德晉科技股份有限公司114年度年報
-    url: https://www.skardin.com/wp-content/uploads/2026/06/德晉114年報.pdf
-  tw.3466#e15:
-    locator: 第43頁，114年12月31日綜合持股比例表
-    published_date: '2026-05-25'
+    title: 德晉科技115年法人說明會
+    url: https://www.skardin.com/wp-content/uploads/2026/11/2026_InvestorConference_CHT.pdf
+  tw.3466#e18:
+    locator: PDF第15頁，附註六（四），應收帳款
+    published_date: '2025-08-13'
     publisher: 德晉科技股份有限公司
     quote_check: found
-    title: 德晉科技股份有限公司114年度年報
-    url: https://www.skardin.com/wp-content/uploads/2026/06/德晉114年報.pdf
-  tw.3466#e16:
-    locator: 四大核心事業領域／跨境數據服務
+    title: 德晉科技114年第二季合併財務報告
+    url: https://www.skardin.com/wp-content/uploads/2025/08/202502_3466_AI1.pdf#page=15
+  tw.3466#e19:
+    locator: 最新消息，貓空纜車標案
     published_date: null
     publisher: 德晉科技股份有限公司
     quote_check: found
-    title: 公司簡介
-    url: https://www.skardin.com/公司簡介/
-  tw.3466#e2:
-    locator: 第49頁，營業比重表，數位網卡114年度金額及占比
-    published_date: '2026-05-25'
+    title: 本公司取得「貓空纜車無線電系統汰換採購」標案
+    url: https://www.skardin.com/%E6%9C%80%E6%96%B0%E6%B6%88%E6%81%AF/
+  tw.3466#e20:
+    locator: 最新消息，北台灣IDC建置案
+    published_date: '2026-03-04'
     publisher: 德晉科技股份有限公司
     quote_check: found
-    title: 德晉科技股份有限公司114年度年報
-    url: https://www.skardin.com/wp-content/uploads/2026/06/德晉114年報.pdf
-  tw.3466#e3:
-    locator: 第49頁，營業比重表，再生能源114年度金額及占比
-    published_date: '2026-05-25'
+    title: 德晉科技攜手KONST康斯特建置中和AI算力中心
+    url: https://www.skardin.com/%E6%9C%80%E6%96%B0%E6%B6%88%E6%81%AF/
+  tw.3466#e21:
+    locator: 公開資訊觀測站重大訊息轉載，第5至6項
+    published_date: '2026-01-30'
     publisher: 德晉科技股份有限公司
     quote_check: found
-    title: 德晉科技股份有限公司114年度年報
-    url: https://www.skardin.com/wp-content/uploads/2026/06/德晉114年報.pdf
-  tw.3466#e4:
-    locator: 第49頁，營業比重表，其他電子產品114年度金額及占比
-    published_date: '2026-05-25'
+    title: 公告本公司以租地委建方式於中和AIDC建置案簽訂合約
+    url: https://wealth.firstbank.com.tw/investment-tips/trend-insight/news/news-detail?id=%7B293262D0-7B20-4D9C-9DFC-81A70D299FF1%7D
+  tw.3466#e24:
+    locator: PDF第12頁，附註四（二），合併基礎註1
+    published_date: '2026-11-13'
+    publisher: 德晉科技股份有限公司
+    quote_check: not_found
+    title: 德晉科技115年第三季合併財務報告
+    url: https://doc.twse.com.tw/server-java/t57sb01?co_id=3466&colorchg=1&filename=202603_3466_AI1.pdf&kind=A&step=9
+  tw.3466#e25:
+    locator: 公司基本資料及董監事
+    published_date: null
+    publisher: 台灣公司登記網
+    quote_check: found
+    title: 光碩興業股份有限公司公司登記資料
+    url: https://inc.com.tw/c/42976333
+  tw.3466#e29:
+    locator: PDF第18頁，喪失對子公司之控制
+    published_date: '2025-08-13'
     publisher: 德晉科技股份有限公司
     quote_check: found
-    title: 德晉科技股份有限公司114年度年報
-    url: https://www.skardin.com/wp-content/uploads/2026/06/德晉114年報.pdf
-  tw.3466#e5:
-    locator: 第49頁，營業比重表，數位機上盒產品及零組件114年度金額及占比
-    published_date: '2026-05-25'
+    title: 德晉科技114年第二季合併財務報告
+    url: https://www.skardin.com/wp-content/uploads/2025/08/202502_3466_AI1.pdf#page=18
+  tw.3466#e30:
+    locator: 營運概況，業務範圍，主要產品營業比重表，儲能設備列
+    published_date: '2025-04-24'
     publisher: 德晉科技股份有限公司
     quote_check: found
-    title: 德晉科技股份有限公司114年度年報
-    url: https://www.skardin.com/wp-content/uploads/2026/06/德晉114年報.pdf
-  tw.3466#e6:
-    locator: 第49頁，公司目前之商品項目
-    published_date: '2026-05-25'
+    title: 德晉科技113年度年報
+    url: https://www.skardin.com/wp-content/uploads/2025/04/2024_annualReport.pdf
+  tw.3466#e31:
+    locator: PDF第32頁，附註六（七），喪失對子公司之控制
+    published_date: '2025-03-26'
     publisher: 德晉科技股份有限公司
     quote_check: found
-    title: 德晉科技股份有限公司114年度年報
-    url: https://www.skardin.com/wp-content/uploads/2026/06/德晉114年報.pdf
-  tw.3466#e7:
-    locator: Main Business
+    title: 德晉科技113年度合併財務報告
+    url: https://www.skardin.com/wp-content/uploads/2025/04/113Q4_Consolidated.pdf.pdf#page=32
+  tw.3466#e32:
+    locator: 公告第二段
     published_date: null
     publisher: 德晉科技股份有限公司
     quote_check: found
-    title: COMPANY PROFILE
-    url: https://www.skardin.com/en/company-profile/
-  tw.3466#e8:
-    locator: WHAT IS TAIMESH?
+    title: 德晉科技股份有限公司在印度班加羅爾成立子公司
+    url: https://www.skardin.com/%E6%9C%80%E6%96%B0%E6%B6%88%E6%81%AF/%E5%BE%B7%E6%99%89%E7%A7%91%E6%8A%80%E8%82%A1%E4%BB%BD%E6%9C%89%E9%99%90%E5%85%AC%E5%8F%B8%E5%9C%A8%E5%8D%B0%E5%BA%A6%E7%8F%AD%E5%8A%A0%E7%BE%85%E7%88%BE%E6%88%90%E7%AB%8B%E5%AD%90%E5%85%AC%E5%8F%B8/
+  tw.3466#e33:
+    locator: Incorporation Date
     published_date: null
-    publisher: 德晉科技股份有限公司
+    publisher: The Company Check
+    quote_check: unreachable
+    title: TOPSKY DIGITAL BHARAT PRIVATE LIMITED公司登記資料
+    url: https://www.thecompanycheck.com/company/topsky-digital-bharat-private-limited/U46529KA2024FTC188066
+  tw.3466#e34:
+    locator: 新聞稿首段
+    published_date: '2023-12-12'
+    publisher: Irdeto
     quote_check: found
-    title: 韌性通訊事業處
-    url: https://www.skardin.com/韌性通訊事業處/
-  tw.3466#e9:
-    locator: 產品特色／支援高速移動勤務
-    published_date: null
-    publisher: 德晉科技股份有限公司
+    title: Irdeto partners with Skardin to introduce CI Plus 2.0 USB CAM
+    url: https://irdeto.com/news/irdeto-partners-with-skardin
+  tw.3466#e35:
+    locator: 聯合新聞稿第1頁，Skardin發言
+    published_date: '2018-07-06'
+    publisher: ALi Corporation
     quote_check: found
-    title: 韌性通訊事業處
-    url: https://www.skardin.com/韌性通訊事業處/
+    title: Skardin and ALi grow NAGRA NOCS3-certified STB shipments in South America
+    url: https://www.alitech.com/index.php/en/presscenter/goto/item/download/257_bb4fc0a20568196c6ce9d0ea41bb5950#page=1

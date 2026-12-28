@@ -26,94 +26,527 @@ chain_stage:
   stage_name: IP 與 IC 設計
   tier: upstream
 primary_chain_position: upstream
-summary_short: 以微控制器IC研發與銷售為主，產品涵蓋I/O、A/D及無刷馬達控制。
-summary_long: 應廣科技以微控制器IC為研發核心，產品涵蓋I/O型、A/D型與BLDC型微處理器。依2026年8月法說簡報，2026年第二季A/D型微處理器營收占50%，I/O型占33%，BLDC型占17%，以A/D型為最大來源。公司另設鋰電池充電與觸控微控制器產品線，並自行研發IP、IDE／ICE開發系統與燒錄器。法說簡報列示的產品應用領域亦包括無人機。
+summary_short: 設計及銷售微控制器，以 A/D 型、I/O 型與無刷馬達控制晶片為主要收入來源。
+summary_long: 應廣科技設計及銷售微控制器（MCU），以自主研發的八位元多核心 FPPA 架構為核心，並自行開發晶片開發環境、模擬器及燒錄器。2026 年第三季，具類比數位轉換功能的 A/D 型產品占營收 53%，I/O 型占 28%，無刷直流馬達控制用的 BLDC 型占 19%。產品應用包括玩具、遙控器、智慧家電與散熱風扇，另有鋰電池充電管理晶片、USB PD 快充微控制器及觸控晶片。集團透過普茂及廣郁電子（深圳）間接持有池州子公司，由該子公司從事積體電路銷售與技術服務。
 segments:
 - evidence_ids:
-  - e3
-  id: seg_ad
-  name: A/D型微處理器
-  period: 2026Q2
-  revenue_share_pct: 50
+  - e03
+  id: ad_mcu
+  name: A/D 型微控制器
+  period: 2026Q3
+  revenue_share_pct: 53
 - evidence_ids:
-  - e2
-  id: seg_io
-  name: I/O型微處理器
-  period: 2026Q2
-  revenue_share_pct: 33
+  - e04
+  id: io_mcu
+  name: I/O 型微控制器
+  period: 2026Q3
+  revenue_share_pct: 28
 - evidence_ids:
-  - e4
-  id: seg_bldc
-  name: BLDC型微處理器
-  period: 2026Q2
-  revenue_share_pct: 17
-main_theme: theme.drone
+  - e05
+  id: bldc_mcu
+  name: BLDC 型微控制器
+  period: 2026Q3
+  revenue_share_pct: 19
+main_theme: theme.ev
 themes:
+- also: []
+  stage: parts
+  theme: theme.ev
+  tier: midstream
+- also: []
+  stage: components
+  theme: theme.ai_server
+  tier: midstream
 - also: []
   stage: components
   theme: theme.drone
   tier: upstream
+relations:
+  competitors:
+  - as_of: 2025-04
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 八位元消費性微控制器
+    details:
+    - 八位元消費性微控制器
+    edge: ee224eb66b09e
+    evidence_level: primary
+    id: tw.4919
+    name: 新唐
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2025-04
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 消費性及家電微控制器
+    details:
+    - 消費性及家電微控制器
+    edge: e34fc38472b82
+    evidence_level: primary
+    id: tw.6202
+    name: 盛群
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2026-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 家電及馬達控制用八位元微控制器
+    details:
+    - 家電及馬達控制用八位元微控制器
+    edge: ecaa13cf53e12
+    evidence_level: primary
+    id: us.MCHP
+    name: Microchip Technology
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  partners:
+  - as_of: 2026-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 日本授權經銷
+    details:
+    - 日本授權經銷
+    edge: e46bbb58f2e4d
+    evidence_level: primary
+    id: jp.8154
+    name: KAGA Electronics Co., LTD
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2026-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 臺灣多核心微控制器代理
+    details:
+    - 臺灣多核心微控制器代理
+    edge: eba0e21291e13
+    evidence_level: primary
+    id: org.allguy-international
+    name: 啟心實業股份有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2025-04-01'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: IP 技術授權契約
+    details:
+    - IP 技術授權契約
+    edge: e567c7a704e45
+    evidence_level: primary
+    id: org.iotmemory
+    name: 物聯記憶體科技股份有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2025-04-01'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: IP 授權契約
+    details:
+    - IP 授權契約
+    edge: ec7aad6ace9e1
+    evidence_level: primary
+    id: tw.6533
+    name: 晶心科
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  subsidiaries:
+  - as_of: 2024-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 薩摩亞投資子公司
+    details:
+    - 薩摩亞投資子公司
+    edge: eec67bbb5a3c9
+    evidence_level: primary
+    id: org.plusem
+    name: 普盛有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2024-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 深圳積體電路銷售與技術服務子公司
+    details:
+    - 深圳積體電路銷售與技術服務子公司
+    edge: e55b4f1a7daf0
+    evidence_level: primary
+    id: org.廣郁電子-深圳-有限公司
+    name: 廣郁電子（深圳）有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2024-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 薩摩亞投資子公司
+    details:
+    - 薩摩亞投資子公司
+    edge: edf642a859fbb
+    evidence_level: primary
+    id: org.普茂有限公司
+    name: 普茂有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2026-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 池州積體電路銷售與技術服務子公司
+    details:
+    - 池州積體電路銷售與技術服務子公司
+    edge: e98728f2d5495
+    evidence_level: primary
+    id: org.池州市廣郁電子科技有限公司
+    name: 池州市廣郁電子科技有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  suppliers:
+  - as_of: '2025-04-01'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 晶圓代工及相關技術授權
+    details:
+    - 晶圓代工及相關技術授權
+    edge: e166cef2b553e
+    evidence_level: primary
+    id: tw.6770
+    name: 力積電
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  transactions:
+  - amount: null
+    as_of: '2026-07-15'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 參與 Pre-A 輪募資
+    details:
+    - 參與 Pre-A 輪募資
+    edge: e1c3f928f7f30
+    event_date: '2026-07-15'
+    events:
+    - amount: null
+      detail: 參與 Pre-A 輪募資
+      event_date: '2026-07-15'
+    evidence_level: primary
+    id: org.zhichuangxin
+    name: 深圳市智創芯微電子有限公司
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+unresolved_mentions:
+- 2024 年度年報進貨表代號 A 的供應商
+- 2024 年度年報銷貨表代號 A 的客戶
+- 2026 年 12 月法說提及的晶圓產能協議對象
+- 日本及印度進行 32 位元 RISC-V 馬達控制方案工程導入的客戶
+- 一般伺服器散熱風扇晶片出貨對象中的未具名散熱模組廠
 website: http://www.padauk.com.tw
 tax_id: '27619977'
 incorporated: '2005-02-17'
 listed: '2020-03-27'
-as_of: '2026-10-23'
+as_of: '2026-12-27'
 confidence: ai_cross_checked
 has_research: true
 evidence:
-  tw.6716#e1:
-    locator: 公司介紹第一段
+  tw.6716#e02:
+    locator: 第 3 頁，公司簡介
+    published_date: '2025-11-07'
+    publisher: 應廣科技股份有限公司
+    quote_check: found
+    title: 應廣科技 2025 年 11 月 7 日法人說明會
+    url: https://mopsov.twse.com.tw/nas/STR/671620251107M001.pdf#page=3
+  tw.6716#e03:
+    locator: PDF 第 9 頁，主要產品營收比重，2026 年第三季
+    published_date: '2026-12-18'
+    publisher: 應廣科技股份有限公司
+    quote_check: found
+    title: 應廣科技 2026 年 12 月 18 日法人說明會
+    url: https://mopsov.twse.com.tw/nas/STR/671620261218M001.pdf#page=9
+  tw.6716#e04:
+    locator: PDF 第 9 頁，主要產品營收比重，2026 年第三季
+    published_date: '2026-12-18'
+    publisher: 應廣科技股份有限公司
+    quote_check: found
+    title: 應廣科技 2026 年 12 月 18 日法人說明會
+    url: https://mopsov.twse.com.tw/nas/STR/671620261218M001.pdf#page=9
+  tw.6716#e05:
+    locator: PDF 第 9 頁，主要產品營收比重，2026 年第三季
+    published_date: '2026-12-18'
+    publisher: 應廣科技股份有限公司
+    quote_check: found
+    title: 應廣科技 2026 年 12 月 18 日法人說明會
+    url: https://mopsov.twse.com.tw/nas/STR/671620261218M001.pdf#page=9
+  tw.6716#e06:
+    locator: PDF 第 6 頁，公司核心競爭力
+    published_date: '2026-08-07'
+    publisher: 應廣科技股份有限公司
+    quote_check: found
+    title: 應廣科技 2026 年 8 月 7 日法人說明會
+    url: https://mopsov.twse.com.tw/nas/STR/671620260807M001.pdf#page=6
+  tw.6716#e07:
+    locator: 公司介紹，自行研發與產品應用段落
     published_date: null
     publisher: 應廣科技股份有限公司
     quote_check: found
-    title: 應廣科技－公司介紹
+    title: 公司介紹
     url: https://www.padauk.com.tw/tw/about/index.aspx?kind=1
-  tw.6716#e2:
-    locator: PDF第9頁，主要產品營收比重，2026年第二季欄
+  tw.6716#e08:
+    locator: PDF 第 14 頁，產品應用領域，智慧家電微控制器晶片
     published_date: '2026-08-07'
     publisher: 應廣科技股份有限公司
     quote_check: found
-    title: 應廣科技2026年8月7日法人說明會簡報
-    url: https://www.padauk.com.cn//upload/Financial1/20260807_%E6%B3%95%E8%AA%AA%E6%9C%83%E7%B0%A1%E5%A0%B1_6716%E6%87%89%E5%BB%A3_R2.pdf
-  tw.6716#e3:
-    locator: PDF第9頁，主要產品營收比重，2026年第二季欄
+    title: 應廣科技 2026 年 8 月 7 日法人說明會
+    url: https://mopsov.twse.com.tw/nas/STR/671620260807M001.pdf#page=14
+  tw.6716#e09:
+    locator: 封面，產品名稱與功能
+    published_date: '2023-12-27'
+    publisher: 應廣科技股份有限公司
+    quote_check: found
+    title: PFS123 Datasheet Version 0.03
+    url: https://www.padauk.com.tw/upload/doc/PFS123%20datasheet_EN_V003_20231227.pdf#page=1
+  tw.6716#e10:
+    locator: PDF 第 14 頁，產品應用領域，消費性電子微控制器晶片
+    published_date: '2026-12-18'
+    publisher: 應廣科技股份有限公司
+    quote_check: found
+    title: 應廣科技 2026 年 12 月 18 日法人說明會
+    url: https://mopsov.twse.com.tw/nas/STR/671620261218M001.pdf#page=14
+  tw.6716#e11:
+    locator: 第 10 頁，產品應用領域，BLDC 型智慧散熱風扇微控制器
+    published_date: '2025-11-07'
+    publisher: 應廣科技股份有限公司
+    quote_check: found
+    title: 應廣科技 2025 年 11 月 7 日法人說明會
+    url: https://mopsov.twse.com.tw/nas/STR/671620251107M001.pdf#page=10
+  tw.6716#e12:
+    locator: PDF 第 5 頁，發展里程，2023 年
     published_date: '2026-08-07'
     publisher: 應廣科技股份有限公司
     quote_check: found
-    title: 應廣科技2026年8月7日法人說明會簡報
-    url: https://www.padauk.com.cn//upload/Financial1/20260807_%E6%B3%95%E8%AA%AA%E6%9C%83%E7%B0%A1%E5%A0%B1_6716%E6%87%89%E5%BB%A3_R2.pdf
-  tw.6716#e4:
-    locator: PDF第9頁，主要產品營收比重，2026年第二季欄
+    title: 應廣科技 2026 年 8 月 7 日法人說明會
+    url: https://mopsov.twse.com.tw/nas/STR/671620260807M001.pdf#page=5
+  tw.6716#e13:
+    locator: PDF 第 13 頁，產品線概況，鋰電充產品線
     published_date: '2026-08-07'
     publisher: 應廣科技股份有限公司
     quote_check: found
-    title: 應廣科技2026年8月7日法人說明會簡報
-    url: https://www.padauk.com.cn//upload/Financial1/20260807_%E6%B3%95%E8%AA%AA%E6%9C%83%E7%B0%A1%E5%A0%B1_6716%E6%87%89%E5%BB%A3_R2.pdf
-  tw.6716#e5:
-    locator: 公司介紹第一段
+    title: 應廣科技 2026 年 8 月 7 日法人說明會
+    url: https://mopsov.twse.com.tw/nas/STR/671620260807M001.pdf#page=13
+  tw.6716#e14:
+    locator: PDF 第 15 頁，公司發展動力第 2 項
+    published_date: '2026-12-18'
+    publisher: 應廣科技股份有限公司
+    quote_check: found
+    title: 應廣科技 2026 年 12 月 18 日法人說明會
+    url: https://mopsov.twse.com.tw/nas/STR/671620261218M001.pdf#page=15
+  tw.6716#e15:
+    locator: PDF 第 5 頁，發展里程，2025 年
+    published_date: '2026-08-07'
+    publisher: 應廣科技股份有限公司
+    quote_check: found
+    title: 應廣科技 2026 年 8 月 7 日法人說明會
+    url: https://mopsov.twse.com.tw/nas/STR/671620260807M001.pdf#page=5
+  tw.6716#e16:
+    locator: PDF 第 5 頁，發展里程，2025 年
+    published_date: '2026-08-07'
+    publisher: 應廣科技股份有限公司
+    quote_check: found
+    title: 應廣科技 2026 年 8 月 7 日法人說明會
+    url: https://mopsov.twse.com.tw/nas/STR/671620260807M001.pdf#page=5
+  tw.6716#e17:
+    locator: 家用電器馬達控制方案
+    published_date: null
+    publisher: Microchip Technology Incorporated
+    quote_check: unreachable
+    title: Motor Control and Drive for Home Appliances
+    url: https://www.microchip.com/en-us/solutions/consumer/home-appliances/motor-control
+  tw.6716#e18:
+    locator: 正文首段，應廣談 MCU 同業報價
+    published_date: '2025-05-27'
+    publisher: MoneyDJ 理財網
+    quote_check: found
+    title: 應廣價格穩定略高陸廠，明年多項新品貢獻關鍵年
+    url: https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=e9fa31d9-e017-47a8-aa73-ffae3ea16ed1
+  tw.6716#e19:
+    locator: PDF 第 59 頁，微控制器市場競爭
+    published_date: '2025-03-31'
+    publisher: 九齊科技股份有限公司
+    quote_check: found
+    title: 九齊科技股份有限公司一一三年度年報
+    url: https://www.nyquest.com.tw/upload/2025_04_294/%E4%B9%9D%E9%BD%8A113%E5%B9%B4%E5%BA%A6%E5%B9%B4%E5%A0%B1final.pdf#page=59
+  tw.6716#e20:
+    locator: 產品範圍與發展策略
+    published_date: null
+    publisher: 盛群半導體股份有限公司
+    quote_check: not_found
+    title: 盛群半導體公司簡介
+    url: https://www.holtek.com.tw/page/about_holtek/CompanyProfile/company_profile
+  tw.6716#e21:
+    locator: PDF 第 72 頁，NuMicro 8051 微控制器家族
+    published_date: null
+    publisher: 新唐科技股份有限公司
+    quote_check: not_found
+    title: 新唐 NuMicro MCU 產品選型指南
+    url: https://www.nuvoton.com/export/sites/nuvoton/files/product-related-information/Nuvoton-MCU-PSG-SC.pdf#page=72
+  tw.6716#e22:
+    locator: 12 月法說報導，無人機與散熱應用段
+    published_date: '2026-12-19'
+    publisher: 工商時報，富聯網轉載
+    quote_check: found
+    title: 應廣六大動能 助攻2027年營運
+    url: https://moneylink.com.tw/RealtimeNews/NewsContent.aspx?PU=1002&SN=6396426001
+  tw.6716#e23:
+    locator: 第 11 頁，主要應用與成長動能
+    published_date: '2025-11-07'
+    publisher: 應廣科技股份有限公司
+    quote_check: found
+    title: 應廣科技 2025 年 11 月 7 日法人說明會
+    url: https://mopsov.twse.com.tw/nas/STR/671620251107M001.pdf#page=11
+  tw.6716#e24:
+    locator: 12 月法說報導，晶圓供應段
+    published_date: '2026-12-19'
+    publisher: 工商時報，富聯網轉載
+    quote_check: found
+    title: 應廣六大動能 助攻2027年營運
+    url: https://moneylink.com.tw/RealtimeNews/NewsContent.aspx?PU=1002&SN=6396426001
+  tw.6716#e25:
+    locator: 公司介紹，自行研發段落
     published_date: null
     publisher: 應廣科技股份有限公司
     quote_check: found
-    title: 應廣科技－公司介紹
+    title: 公司介紹
     url: https://www.padauk.com.tw/tw/about/index.aspx?kind=1
-  tw.6716#e6:
-    locator: PDF第13頁，產品線概況，鋰電充產品線
-    published_date: '2026-08-07'
+  tw.6716#e26:
+    locator: 12 月法說報導，32 位元產品段
+    published_date: '2026-12-19'
+    publisher: 工商時報，富聯網轉載
+    quote_check: found
+    title: 應廣六大動能 助攻2027年營運
+    url: https://moneylink.com.tw/RealtimeNews/NewsContent.aspx?PU=1002&SN=6396426001
+  tw.6716#e27:
+    locator: 第 78 頁，重要契約，力晶積成電子製造技術授權列
+    published_date: '2025-04-01'
+    publisher: 應廣科技股份有限公司
+    quote_check: unreachable
+    title: 應廣科技股份有限公司一一三年度年報
+    url: https://www.padauk.com.cn/upload/Financial1/%E6%87%89%E5%BB%A3%E7%A7%91%E6%8A%80%E8%82%A1%E4%BB%BD%E6%9C%89%E9%99%90%E5%85%AC%E5%8F%B8_%E5%B9%B4%E5%A0%B1_R6_%28%E7%94%A8%E5%8D%B0_%E5%90%AB%E9%99%84%E4%BB%B6%29.pdf
+  tw.6716#e28:
+    locator: 第 78 頁，重要契約，物聯記憶體科技 IP 授權列
+    published_date: '2025-04-01'
+    publisher: 應廣科技股份有限公司
+    quote_check: unreachable
+    title: 應廣科技股份有限公司一一三年度年報
+    url: https://www.padauk.com.cn/upload/Financial1/%E6%87%89%E5%BB%A3%E7%A7%91%E6%8A%80%E8%82%A1%E4%BB%BD%E6%9C%89%E9%99%90%E5%85%AC%E5%8F%B8_%E5%B9%B4%E5%A0%B1_R6_%28%E7%94%A8%E5%8D%B0_%E5%90%AB%E9%99%84%E4%BB%B6%29.pdf
+  tw.6716#e29:
+    locator: 第 78 頁，重要契約，晶心科技 IP 授權列
+    published_date: '2025-04-01'
+    publisher: 應廣科技股份有限公司
+    quote_check: unreachable
+    title: 應廣科技股份有限公司一一三年度年報
+    url: https://www.padauk.com.cn/upload/Financial1/%E6%87%89%E5%BB%A3%E7%A7%91%E6%8A%80%E8%82%A1%E4%BB%BD%E6%9C%89%E9%99%90%E5%85%AC%E5%8F%B8_%E5%B9%B4%E5%A0%B1_R6_%28%E7%94%A8%E5%8D%B0_%E5%90%AB%E9%99%84%E4%BB%B6%29.pdf
+  tw.6716#e30:
+    locator: MCU 代理／設計，應廣科技微控制器
+    published_date: null
+    publisher: 啟心實業股份有限公司
+    quote_check: found
+    title: 應廣科技微控制器
+    url: https://www.newtouch.com.tw/product_cg367835.html
+  tw.6716#e31:
+    locator: 'Authorized Worldwide Distributor，Region: Japan'
+    published_date: null
     publisher: 應廣科技股份有限公司
     quote_check: found
-    title: 應廣科技2026年8月7日法人說明會簡報
-    url: https://www.padauk.com.cn//upload/Financial1/20260807_%E6%B3%95%E8%AA%AA%E6%9C%83%E7%B0%A1%E5%A0%B1_6716%E6%87%89%E5%BB%A3_R2.pdf
-  tw.6716#e7:
-    locator: PDF第13頁，產品線概況，觸控產品線
-    published_date: '2026-08-07'
+    title: Authorized Worldwide Distributor
+    url: https://www.padauk.com.tw/en/contact/method.aspx?num=1
+  tw.6716#e32:
+    locator: 第 86 頁，關係企業組織圖，應廣至普盛及普茂兩條持股線
+    published_date: '2025-04-01'
+    publisher: 應廣科技股份有限公司
+    quote_check: unreachable
+    title: 應廣科技股份有限公司一一三年度年報
+    url: https://www.padauk.com.cn/upload/Financial1/%E6%87%89%E5%BB%A3%E7%91%91%E6%8A%80%E8%82%A1%E4%BB%BD%E6%9C%89%E9%99%90%E5%85%AC%E5%8F%B8_%E5%B9%B4%E5%A0%B1_R6_%28%E7%94%A8%E5%8D%B0_%E5%90%AB%E9%99%84%E4%BB%B6%29.pdf
+  tw.6716#e33:
+    locator: 第 86 頁，各關係企業基本資料，普盛有限公司列
+    published_date: '2025-04-01'
+    publisher: 應廣科技股份有限公司
+    quote_check: unreachable
+    title: 應廣科技股份有限公司一一三年度年報
+    url: https://www.padauk.com.cn/upload/Financial1/%E6%87%89%E5%BB%A3%E7%A7%91%E6%8A%80%E8%82%A1%E4%BB%BD%E6%9C%89%E9%99%90%E5%85%AC%E5%8F%B8_%E5%B9%B4%E5%A0%B1_R6_%28%E7%94%A8%E5%8D%B0_%E5%90%AB%E9%99%84%E4%BB%B6%29.pdf
+  tw.6716#e34:
+    locator: 第 86 頁，各關係企業基本資料，普茂有限公司列
+    published_date: '2025-04-01'
     publisher: 應廣科技股份有限公司
     quote_check: found
-    title: 應廣科技2026年8月7日法人說明會簡報
-    url: https://www.padauk.com.cn//upload/Financial1/20260807_%E6%B3%95%E8%AA%AA%E6%9C%83%E7%B0%A1%E5%A0%B1_6716%E6%87%89%E5%BB%A3_R2.pdf
-  tw.6716#e8:
-    locator: PDF第14頁，產品應用領域
-    published_date: '2026-08-07'
+    title: 應廣科技股份有限公司一一三年度年報
+    url: https://www.padauk.com.cn/upload/Financial1/%E6%87%89%E5%BB%A3%E7%A7%91%E6%8A%80%E8%82%A1%E4%BB%BD%E6%9C%89%E9%99%90%E5%85%AC%E5%8F%B8_%E5%B9%B4%E5%A0%B1_R6_%28%E7%94%A8%E5%8D%B0_%E5%90%AB%E9%99%84%E4%BB%B6%29.pdf
+  tw.6716#e35:
+    locator: 第 86 頁，各關係企業基本資料，投資架構附註
+    published_date: '2025-04-01'
     publisher: 應廣科技股份有限公司
     quote_check: found
-    title: 應廣科技2026年8月7日法人說明會簡報
-    url: https://www.padauk.com.cn//upload/Financial1/20260807_%E6%B3%95%E8%AA%AA%E6%9C%83%E7%B0%A1%E5%A0%B1_6716%E6%87%89%E5%BB%A3_R2.pdf
+    title: 應廣科技股份有限公司一一三年度年報
+    url: https://www.padauk.com.cn/upload/Financial1/%E6%87%89%E5%BB%A3%E7%A7%91%E6%8A%80%E8%82%A1%E4%BB%BD%E6%9C%89%E9%99%90%E5%85%AC%E5%8F%B8_%E5%B9%B4%E5%A0%B1_R6_%28%E7%94%A8%E5%8D%B0_%E5%90%AB%E9%99%84%E4%BB%B6%29.pdf
+  tw.6716#e36:
+    locator: 第 87 頁，關係企業分工，廣郁電子（深圳）有限公司及池州市廣郁電子科技有限公司兩列
+    published_date: '2025-04-01'
+    publisher: 應廣科技股份有限公司
+    quote_check: found
+    title: 應廣科技股份有限公司一一三年度年報
+    url: https://www.padauk.com.cn/upload/Financial1/%E6%87%89%E5%BB%A3%E7%A7%91%E6%8A%80%E8%82%A1%E4%BB%BD%E6%9C%89%E9%99%90%E5%85%AC%E5%8F%B8_%E5%B9%B4%E5%A0%B1_R6_%28%E7%94%A8%E5%8D%B0_%E5%90%AB%E9%99%84%E4%BB%B6%29.pdf
+  tw.6716#e37:
+    locator: PDF 第 4 頁，營業據點，無錫營業處
+    published_date: '2026-12-18'
+    publisher: 應廣科技股份有限公司
+    quote_check: found
+    title: 應廣科技 2026 年 12 月 18 日法人說明會
+    url: https://mopsov.twse.com.tw/nas/STR/671620261218M001.pdf#page=4
+  tw.6716#e38:
+    locator: 第 87 頁，關係企業分工，池州市廣郁電子科技有限公司列
+    published_date: '2025-04-01'
+    publisher: 應廣科技股份有限公司
+    quote_check: found
+    title: 應廣科技股份有限公司一一三年度年報
+    url: https://www.padauk.com.cn/upload/Financial1/%E6%87%89%E5%BB%A3%E7%A7%91%E6%8A%80%E8%82%A1%E4%BB%BD%E6%9C%89%E9%99%90%E5%85%AC%E5%8F%B8_%E5%B9%B4%E5%A0%B1_R6_%28%E7%94%A8%E5%8D%B0_%E5%90%AB%E9%99%84%E4%BB%B6%29.pdf
+  tw.6716#e39:
+    locator: 第 21 頁，2024 年 11 月 12 日董事會，第 11 案
+    published_date: '2025-04-01'
+    publisher: 應廣科技股份有限公司
+    quote_check: found
+    title: 應廣科技股份有限公司一一三年度年報
+    url: https://www.padauk.com.cn/upload/Financial1/%E6%87%89%E5%BB%A3%E7%A7%91%E6%8A%80%E8%82%A1%E4%BB%BD%E6%9C%89%E9%99%90%E5%85%AC%E5%8F%B8_%E5%B9%B4%E5%A0%B1_R6_%28%E7%94%A8%E5%8D%B0_%E5%90%AB%E9%99%84%E4%BB%B6%29.pdf
+  tw.6716#e40:
+    locator: 第 20 頁，2024 年 8 月 6 日董事會，第 11 案
+    published_date: '2025-04-01'
+    publisher: 應廣科技股份有限公司
+    quote_check: found
+    title: 應廣科技股份有限公司一一三年度年報
+    url: https://www.padauk.com.cn/upload/Financial1/%E6%87%89%E5%BB%A3%E7%A7%91%E6%8A%80%E8%82%A1%E4%BB%BD%E6%9C%89%E9%99%90%E5%85%AC%E5%8F%B8_%E5%B9%B4%E5%A0%B1_R6_%28%E7%94%A8%E5%8D%B0_%E5%90%AB%E9%99%84%E4%BB%B6%29.pdf
+  tw.6716#e41:
+    locator: 正文首段，Pre-A 輪融資與參與者
+    published_date: '2026-07-15'
+    publisher: 36氪／硬氪
+    quote_check: not_found
+    title: 36氪首發 | 前阿里平頭哥半導體高管創業，RISC-V芯片廠商獲新一輪融資
+    url: https://www.36kr.com/p/3896295689569922

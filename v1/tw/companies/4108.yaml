@@ -29,26 +29,29 @@ chain_stage:
   stage_name: 研發與原料
   tier: upstream
 primary_chain_position: upstream
-summary_short: 以新藥及保健食品銷售為主，產品包含癌因性疲憊症用藥與止痛藥。
-summary_long: 懷特以新藥與保健食品為主要業務，2026年上半年合併營收以藥品及保健食品部門為最大來源，另有醫療診斷及精密醫療器材儀器部門。上市藥品包括改善癌症末期中重度疲勞症狀的懷特血寶凍晶注射劑，以及解除急性中度至嚴重疼痛的懷特痛寶軟膠囊。保健食品包括黃耆成分的懷特耆力、含麩醯胺酸的懷特胺速，以及以皇耆、刺五加與紅棗製成的懷特皇耆飲。合併範圍包含具實質控制力的安克生醫，以及透過安克生醫控制的聲博科技。
+summary_short: 研發並銷售懷特血寶、懷特痛寶等處方新藥及保健食品。
+summary_long: 懷特以新藥研發、製造與銷售為核心。2026年前三季合併營收為新臺幣1億684.9萬元，其中藥品及保健食品部門貢獻8,575.2萬元，為最大營收來源。上市藥品包括用於改善癌症末期中重度疲勞的懷特血寶凍晶注射劑，以及用於緩解急性中度至重度疼痛的懷特痛寶軟膠囊，另銷售懷特耆力等保健食品。美吾華向懷特採購醫藥與保健產品，雙方的產品代理銷售合約於2026年12月31日屆期後不續約。集團另透過安克生醫經營醫療診斷業務，並由安克生醫旗下聲博科技經營精密醫療器材業務。
 segments:
 - evidence_ids:
-  - e3
-  id: seg.drugs_health_food
+  - e01
+  - e02
+  id: pharma_health_food
   name: 藥品及保健食品
-  period: 2026年上半年
+  period: 2026-01至2026-09
   revenue_share_pct: null
 - evidence_ids:
-  - e3
-  id: seg.medical_diagnosis
+  - e01
+  - e03
+  id: medical_diagnostics
   name: 醫療診斷
-  period: 2026年上半年
+  period: 2026-01至2026-09
   revenue_share_pct: null
 - evidence_ids:
-  - e3
-  id: seg.precision_medical_instruments
+  - e01
+  - e04
+  id: precision_medical_devices
   name: 精密醫療器材儀器
-  period: 2026年上半年
+  period: 2026-01至2026-09
   revenue_share_pct: null
 relations:
   customers:
@@ -62,7 +65,65 @@ relations:
     detail: 懷特血寶等藥品供應與代理銷售
     details:
     - 懷特血寶等藥品供應與代理銷售
+    - 醫藥及保健產品進貨
     edge: e222298a0343b
+    evidence_level: primary
+    id: tw.1731
+    name: 美吾華
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 2
+  partners:
+  - as_of: '2026-10-21'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 懷特痛寶德國銷售合作意向書
+    details:
+    - 懷特痛寶德國銷售合作意向書
+    edge: e7fadc0049fca
+    evidence_level: primary
+    id: org.aristo-pharma
+    name: Aristo Pharma
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2024-09-13'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 植物精萃原料共同開發
+    details:
+    - 植物精萃原料共同開發
+    edge: e10db43a36166
+    evidence_level: primary
+    id: org.indena
+    name: Indena S.p.A
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2025-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 納布啡口服新劑型技術移轉及授權
+    details:
+    - 納布啡口服新劑型技術移轉及授權
+    edge: efeb58e0b69a8
+    evidence_level: primary
+    id: org.national-defense-education-research-foundation
+    name: 國防教育研究基金會
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-11-11'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 臺灣醫藥及保健產品代理銷售
+    details:
+    - 臺灣醫藥及保健產品代理銷售
+    edge: e9abc2d594dd9
     evidence_level: primary
     id: tw.1731
     name: 美吾華
@@ -71,12 +132,12 @@ relations:
     share_pct: null
     weight: 1
   subsidiaries:
-  - as_of: '2026-06-30'
+  - as_of: '2026-09-30'
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 具實質控制力並納入合併報表的子公司
+    detail: 直接控制的醫療診斷子公司
     details:
-    - 具實質控制力並納入合併報表的子公司
+    - 直接控制的醫療診斷子公司
     - 財報列示之母公司
     edge: e8617f49f4ca8
     evidence_level: primary
@@ -86,16 +147,31 @@ relations:
     share_basis: null
     share_pct: null
     weight: 2
-  - as_of: '2026-06-30'
+  - as_of: '2026-09-30'
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 透過安克生醫控制的間接子公司
+    detail: 經安克生醫控制的精密醫療器材子公司
     details:
-    - 透過安克生醫控制的間接子公司
-    edge: e4cbd00f797ee
+    - 經安克生醫控制的精密醫療器材子公司
+    edge: e25f61333422e
     evidence_level: primary
-    id: org.聲博科技股份有限公司
+    id: org.soundwave-technology
     name: 聲博科技股份有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  suppliers:
+  - as_of: '2024-12-19'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 懷特血寶凍晶注射劑委託製造
+    details:
+    - 懷特血寶凍晶注射劑委託製造
+    edge: ea66039bd5ada
+    evidence_level: primary
+    id: org.china-chemical-pharmaceutical
+    name: 中國化學製藥股份有限公司
     ranking_basis: unranked
     share_basis: null
     share_pct: null
@@ -126,74 +202,247 @@ relations:
     share_basis: null
     share_pct: null
     weight: 1
+  - amount: 新臺幣131千元
+    as_of: 2024-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 購入機器設備
+    details:
+    - 購入機器設備
+    edge: ecbf9ef1ff5ac
+    event_date: null
+    events:
+    - amount: 新臺幣131千元
+      detail: 購入機器設備
+      event_date: null
+    evidence_level: primary
+    id: tw.1731
+    name: 美吾華
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: 新臺幣73,993千元
+    as_of: '2024-07-24'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 認購安克生醫現金增資
+    details:
+    - 認購安克生醫現金增資
+    edge: e7cba2b30a119
+    event_date: '2024-07-24'
+    events:
+    - amount: 新臺幣73,993千元
+      detail: 認購安克生醫現金增資
+      event_date: '2024-07-24'
+    evidence_level: primary
+    id: tw.4188
+    name: 安克
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+unresolved_mentions:
+- 2025年年報以「甲客戶」揭露占當年度銷貨淨額75%的客戶。
+- 2025年年報以「A 廠商」及「B 廠商」揭露分別占當年度進貨淨額18%及16…
+- 2025年年報提及從中國大陸黃耆產地購入黃耆飲片，以及向主要原料供應商進口懷特…
+- 2025年年報提及簽署合作備忘錄的歐洲百年植物保健廠，未揭露名稱。
 website: www.phytohealth.com.tw
 tax_id: '16766281'
 incorporated: '1998-11-24'
 listed: '2008-07-16'
-as_of: '2026-10-23'
+as_of: '2026-12-27'
 confidence: ai_cross_checked
 has_research: true
 evidence:
+  tw.4108#e01:
+    locator: 第71頁，部門資訊，2026年前三季外部收入列，欄序為藥品及保健食品、醫療診斷、精密醫療器材儀器及合計，單位為新臺幣千元
+    published_date: '2026-11-11'
+    publisher: 懷特生技新藥股份有限公司
+    quote_check: found
+    title: 懷特生技新藥2026年第三季合併財務報告
+    url: https://www.phytohealth.com.tw/uploads/images/pdf/ir-financial/26Q3_%E6%87%B7%E7%89%B9%E5%90%88%E4%BD%B5%E8%B2%A1%E5%A0%B1%28%E7%94%A8%E5%8D%B0%29.pdf#page=71
+  tw.4108#e02:
+    locator: 第71頁，部門資訊
+    published_date: '2026-11-11'
+    publisher: 懷特生技新藥股份有限公司
+    quote_check: found
+    title: 懷特生技新藥2026年第三季合併財務報告
+    url: https://www.phytohealth.com.tw/uploads/images/pdf/ir-financial/26Q3_%E6%87%B7%E7%89%B9%E5%90%88%E4%BD%B5%E8%B2%A1%E5%A0%B1%28%E7%94%A8%E5%8D%B0%29.pdf#page=71
+  tw.4108#e03:
+    locator: 第14頁，合併基礎，安克生醫持股表及控制力判定
+    published_date: '2026-11-11'
+    publisher: 懷特生技新藥股份有限公司
+    quote_check: found
+    title: 懷特生技新藥2026年第三季合併財務報告
+    url: https://www.phytohealth.com.tw/uploads/images/pdf/ir-financial/26Q3_%E6%87%B7%E7%89%B9%E5%90%88%E4%BD%B5%E8%B2%A1%E5%A0%B1%28%E7%94%A8%E5%8D%B0%29.pdf#page=14
+  tw.4108#e04:
+    locator: 第74頁，附表二，聲博科技投資列
+    published_date: '2026-11-11'
+    publisher: 懷特生技新藥股份有限公司
+    quote_check: found
+    title: 懷特生技新藥2026年第三季合併財務報告
+    url: https://www.phytohealth.com.tw/uploads/images/pdf/ir-financial/26Q3_%E6%87%B7%E7%89%B9%E5%90%88%E4%BD%B5%E8%B2%A1%E5%A0%B1%28%E7%94%A8%E5%8D%B0%29.pdf#page=74
+  tw.4108#e05:
+    locator: 第14頁，合併基礎，安克生醫及聲博科技控制力判定
+    published_date: '2026-11-11'
+    publisher: 懷特生技新藥股份有限公司
+    quote_check: found
+    title: 懷特生技新藥2026年第三季合併財務報告
+    url: https://www.phytohealth.com.tw/uploads/images/pdf/ir-financial/26Q3_%E6%87%B7%E7%89%B9%E5%90%88%E4%BD%B5%E8%B2%A1%E5%A0%B1%28%E7%94%A8%E5%8D%B0%29.pdf#page=14
+  tw.4108#e06:
+    locator: 遵循PIC/S GMP及GDP國際規範
+    published_date: null
+    publisher: 懷特生技新藥股份有限公司
+    quote_check: found
+    title: 產品安全
+    url: https://www.phytohealth.com.tw/tw/esg/detail/%E7%94%A2%E5%93%81%E5%AE%89%E5%85%A8
+  tw.4108#e07:
+    locator: 第1頁，事由第1至2點
+    published_date: null
+    publisher: 財團法人醫藥品查驗中心
+    quote_check: unreachable
+    title: PG2 Lyo. Injection 500mg協議屆期評估補充資料
+    url: https://www.nhi.gov.tw/ch/dl-104654-2a1728dba92040d78935a010782976cf-1.pdf#page=1
+  tw.4108#e08:
+    locator: 適應症及主要成分
+    published_date: null
+    publisher: 懷特生技新藥股份有限公司
+    quote_check: found
+    title: 懷特血寶凍晶注射劑
+    url: https://www.phytohealth.com.tw/tw/medicine/detail/%E6%87%B7%E7%89%B9%E8%A1%80%E5%AF%B6___%E5%87%8D%E6%99%B6%E6%B3%A8%E5%B0%84%E5%8A%91___%E7%99%8C%E5%9B%A0%E6%80%A7%E7%96%B2%E6%86%8A%E7%97%87_
+  tw.4108#e09:
+    locator: 適應症、藥證字號及主要成分
+    published_date: null
+    publisher: 懷特生技新藥股份有限公司
+    quote_check: found
+    title: 懷特痛寶軟膠囊
+    url: https://www.phytohealth.com.tw/tw/medicine/detail/%E6%87%B7%E7%89%B9%E7%97%9B%E5%AF%B6_%E8%BB%9F%E8%86%A0%E5%9B%8A___%E8%A7%A3%E9%99%A4%E6%80%A5%E6%80%A7%E4%B8%AD%E5%BA%A6%E5%88%B0%E5%9A%B4%E9%87%8D%E7%96%BC%E7%97%9B_
   tw.4108#e10:
-    locator: 印刷頁14，合併財務報表編製主體及控制力說明
-    published_date: '2026-07-31'
+    locator: 原料安全管控
+    published_date: null
     publisher: 懷特生技新藥股份有限公司
-    quote_check: found
-    title: 2026年第二季懷特合併財務報告
-    url: https://www.phytohealth.com.tw/uploads/images/pdf/ir-financial/26Q2_%E6%87%B7%E7%89%B9%E8%B2%A1%E5%A0%B1(Final).pdf
-  tw.4108#e2:
-    locator: 印刷頁75，肆、營運概況／業務之主要內容
+    quote_check: not_found
+    title: 產品安全
+    url: https://www.phytohealth.com.tw/tw/esg/detail/%E7%94%A2%E5%93%81%E5%AE%89%E5%85%A8
+  tw.4108#e11:
+    locator: 研發中新藥
     published_date: null
     publisher: 懷特生技新藥股份有限公司
     quote_check: found
-    title: 懷特生技新藥股份有限公司114年度年報
-    url: https://www.phytohealth.com.tw/uploads/images/_files/06_ir/08_SHM_Info/2026/%E6%87%B7%E7%89%B9114%E5%B9%B4%E5%A0%B10519_%E4%B8%8A%E5%82%B3%E7%89%88.pdf
-  tw.4108#e3:
-    locator: 印刷頁74，十四、部門資訊；2026年上半年，金額單位為新臺幣千元
-    published_date: '2026-07-31'
-    publisher: 懷特生技新藥股份有限公司
-    quote_check: found
-    title: 2026年第二季懷特合併財務報告
-    url: https://www.phytohealth.com.tw/uploads/images/pdf/ir-financial/26Q2_%E6%87%B7%E7%89%B9%E8%B2%A1%E5%A0%B1(Final).pdf
-  tw.4108#e4:
-    locator: 產品介紹／適應症
+    title: 新藥開發進度
+    url: https://www.phytohealth.com.tw/tw/pipeline
+  tw.4108#e12:
+    locator: 研發中新藥
     published_date: null
     publisher: 懷特生技新藥股份有限公司
     quote_check: found
-    title: 上市產品－懷特血寶®凍晶注射劑
-    url: https://www.phytohealth.com.tw/tw/medicine/detail/懷特血寶___凍晶注射劑___癌因性疲憊症_
-  tw.4108#e5:
-    locator: 產品介紹／適應症
+    title: 新藥開發進度
+    url: https://www.phytohealth.com.tw/tw/pipeline
+  tw.4108#e13:
+    locator: 第56頁，關係人交易，營業收入，2026年前三季欄為81,853千元
+    published_date: '2026-11-11'
+    publisher: 懷特生技新藥股份有限公司
+    quote_check: found
+    title: 懷特生技新藥2026年第三季合併財務報告
+    url: https://www.phytohealth.com.tw/uploads/images/pdf/ir-financial/26Q3_%E6%87%B7%E7%89%B9%E5%90%88%E4%BD%B5%E8%B2%A1%E5%A0%B1%28%E7%94%A8%E5%8D%B0%29.pdf#page=56
+  tw.4108#e14:
+    locator: 第42頁，關係人交易，營業成本及進貨列
+    published_date: '2026-11-11'
+    publisher: 美吾華股份有限公司
+    quote_check: found
+    title: 美吾華2026年第三季合併財務報告
+    url: https://www.maywufa.com.tw/uploads/images/M115Q3CON.pdf#page=42
+  tw.4108#e15:
+    locator: 印刷頁91，重要契約，美吾華產品銷售合約
     published_date: null
     publisher: 懷特生技新藥股份有限公司
     quote_check: found
-    title: 上市產品－懷特痛寶®軟膠囊
-    url: https://www.phytohealth.com.tw/tw/medicine/detail/懷特痛寶_軟膠囊___解除急性中度到嚴重疼痛_
-  tw.4108#e6:
-    locator: 產品介紹／病後補養及成分
+    title: 懷特生技新藥2025年年報
+    url: https://www.phytohealth.com.tw/uploads/images/_files/06_ir/08_SHM_Info/2026/%E6%87%B7%E7%89%B9114%E5%B9%B4%E5%A0%B10519_%E4%B8%8A%E5%82%B3%E7%89%88.pdf#page=95
+  tw.4108#e16:
+    locator: 第5頁，重大訊息，2026年11月11日16時57分37秒公告
+    published_date: '2026-11-23'
+    publisher: 臺灣證券交易所
+    quote_check: found
+    title: 臺灣證券交易所個股資訊：懷特
+    url: https://wwwc.twse.com.tw/pdf/ch/4108_ch.pdf#page=5
+  tw.4108#e17:
+    locator: 第42頁，關係人交易，懷特產品銷售合約屆期日
+    published_date: '2026-11-11'
+    publisher: 美吾華股份有限公司
+    quote_check: found
+    title: 美吾華2026年第三季合併財務報告
+    url: https://www.maywufa.com.tw/uploads/images/M115Q3CON.pdf#page=42
+  tw.4108#e18:
+    locator: 第2頁，委託者欄及製造廠欄，三軍總醫院藥劑部公開檔案
+    published_date: null
+    publisher: 懷特生技新藥股份有限公司
+    quote_check: not_found
+    title: 懷特血寶凍晶注射劑仿單
+    url: https://www1.ndmctsgh.edu.tw/pharm/pic/medinsert/005PG202.pdf#page=2
+  tw.4108#e19:
+    locator: 討論案第24案，藥品基本資料，2024年12月19日會議
+    published_date: null
+    publisher: 衛生福利部中央健康保險署
+    quote_check: found
+    title: 第73次全民健康保險藥物給付項目及支付標準共同擬訂會議議程
+    url: https://www.nhi.gov.tw/ch/dl-81210-9bd91a0960264376859d882c6e860dd2-1.pdf#page=264
+  tw.4108#e20:
+    locator: 第16頁，懷特痛寶德國市場上市註冊
+    published_date: '2026-10-21'
+    publisher: 懷特生技新藥股份有限公司
+    quote_check: found
+    title: 懷特生技新藥2026年10月21日法人說明會簡報
+    url: https://www.phytohealth.com.tw/uploads/images/IR/2026/1151021%E6%87%B7%E7%89%B9%E6%B3%95%E4%BA%BA%E8%AA%AA%E6%98%8E%E6%9C%83%E7%B0%A1%E5%A0%B1%28%E4%B8%AD%E6%96%87%E7%89%88%29.pdf#page=16
+  tw.4108#e21:
+    locator: 正文，懷特痛寶海外市場進度
+    published_date: '2026-10-21'
+    publisher: 中央社
+    quote_check: found
+    title: 懷特新藥拚2至3年轉盈　安克醫材獲美國保險支付
+    url: https://www.cna.com.tw/news/afe/202610210304.aspx
+  tw.4108#e22:
+    locator: 第23頁，Indena S.p.A合作進展
+    published_date: '2024-09-13'
+    publisher: 懷特生技新藥股份有限公司
+    quote_check: found
+    title: 懷特生技新藥2024年9月13日法人說明會簡報
+    url: https://www.phytohealth.com.tw/uploads/images/_files/06_ir/09_Corp_Briefing/2023/1130913%E6%87%B7%E7%89%B9%E6%B3%95%E4%BA%BA%E8%AA%AA%E6%98%8E%E6%9C%83%E7%B0%A1%E5%A0%B1%28%E4%B8%AD%E6%96%87%E7%89%88%29.pdf#page=23
+  tw.4108#e23:
+    locator: 正文首段
+    published_date: '2024-02-26'
+    publisher: 自由時報
+    quote_check: found
+    title: 懷特與義大利植萃原料大廠Indena簽MOU 共同開發植物原料
+    url: https://ec.ltn.com.tw/article/breakingnews/4589881
+  tw.4108#e24:
+    locator: 印刷頁91，重要契約，國防教育研究基金會技術移轉及授權合約
     published_date: null
     publisher: 懷特生技新藥股份有限公司
     quote_check: found
-    title: 上市產品－保健食品－懷特耆力®
-    url: https://www.phytohealth.com.tw/tw/healthy/detail/懷特耆力_
-  tw.4108#e7:
-    locator: 產品介紹／病後營養及配方
-    published_date: null
+    title: 懷特生技新藥2025年年報
+    url: https://www.phytohealth.com.tw/uploads/images/_files/06_ir/08_SHM_Info/2026/%E6%87%B7%E7%89%B9114%E5%B9%B4%E5%A0%B10519_%E4%B8%8A%E5%82%B3%E7%89%88.pdf#page=95
+  tw.4108#e25:
+    locator: 第53頁，對子公司所有權權益之變動
+    published_date: '2024-11-01'
     publisher: 懷特生技新藥股份有限公司
     quote_check: found
-    title: 上市產品－保健食品－懷特胺速®
-    url: https://www.phytohealth.com.tw/tw/healthy/detail/懷特胺速_
-  tw.4108#e8:
-    locator: 產品介紹／3效合一成分
-    published_date: null
+    title: 懷特生技新藥2024年第三季合併財務報告
+    url: https://www.phytohealth.com.tw/uploads/images/pdf/ir-financial/%E6%87%B7%E7%89%B9_%E5%90%88%E4%BD%B5113Q3%E8%B2%A1%E5%A0%B1Final%28%E5%8F%AF%E6%90%9C%E5%B0%8B%29.pdf#page=53
+  tw.4108#e26:
+    locator: 第71頁，採用權益法之投資變動明細表，安克生醫本期增加股數與金額
+    published_date: '2025-02-26'
     publisher: 懷特生技新藥股份有限公司
     quote_check: found
-    title: 上市產品－保健食品－懷特皇耆飲®
-    url: https://www.phytohealth.com.tw/tw/healthy/detail/懷特皇耆飲_
-  tw.4108#e9:
-    locator: 印刷頁14，四、重大會計政策之彙總說明／合併概況
-    published_date: '2026-07-31'
+    title: 懷特生技新藥2024年度個體財務報告
+    url: https://www.phytohealth.com.tw/uploads/images/pdf/ir-financial/24_%E6%87%B7%E7%89%B9_%E5%80%8B%E9%AB%94%E8%B2%A1%E5%A0%B1%28%E7%94%A8%E5%8D%B0%29%E5%8F%AF%E6%90%9C%E5%B0%8B.pdf
+  tw.4108#e27:
+    locator: 第50頁，財產交易，購入不動產、廠房及設備，2024年度欄，單位為新臺幣千元
+    published_date: '2025-02-26'
     publisher: 懷特生技新藥股份有限公司
     quote_check: found
-    title: 2026年第二季懷特合併財務報告
-    url: https://www.phytohealth.com.tw/uploads/images/pdf/ir-financial/26Q2_%E6%87%B7%E7%89%B9%E8%B2%A1%E5%A0%B1(Final).pdf
+    title: 懷特生技新藥2024年度個體財務報告
+    url: https://www.phytohealth.com.tw/uploads/images/pdf/ir-financial/24_%E6%87%B7%E7%89%B9_%E5%80%8B%E9%AB%94%E8%B2%A1%E5%A0%B1%28%E7%94%A8%E5%8D%B0%29%E5%8F%AF%E6%90%9C%E5%B0%8B.pdf#page=50

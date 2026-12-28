@@ -26,29 +26,70 @@ chain_stage:
   stage_name: 織布與染整
   tier: midstream
 primary_chain_position: midstream
-summary_short: 以聚丙烯紡結、熔噴及複合不織布為主，另製造過濾材與口罩。
-summary_long: 恆大主要生產聚丙烯紡結、熔噴與SMMS／SMS複合不織布，並製造過濾材及口罩。2025年合併營收中，不織布占88.34%，加工品口罩占9.51%，其他占2.15%。複合不織布可用於紙尿褲及手術衣，熔噴不織布與HEPA過濾材可用於空氣清淨機、空調及無塵室。口罩產品包括醫用、外科手術及TN95款式。公司持有香港恆大國際投資有限公司79.01%股權，並透過該公司間接持有廈門恆大工業有限公司。
+summary_short: 以聚丙烯紡結、複合及熔噴不織布為主要收入，另銷售醫用口罩與濾材。
+summary_long: 恆大以聚丙烯為主要原料，製造紡結、熔噴及SMS、SMMS複合不織布。2025年不織布占合併營收88.34%，其中紡結與複合不織布占87.82%，口罩加工品占9.51%。複合不織布可用於紙尿褲與手術衣，熔噴不織布可用於口罩及空氣過濾，公司也供應空調與無塵室用的HEPA高效濾材。台塑供應紡結及熔噴用聚丙烯粒，2025年占進貨淨額24%。恆大透過香港恆大國際投資有限公司間接持有廈門恆大工業有限公司，後者從事不織布及其加工製品產銷。
 segments:
 - evidence_ids:
-  - e1
-  id: seg_nonwoven
-  name: 不織布
+  - e02
+  id: spunbond_composite
+  name: 紡結與複合不織布
   period: '2025'
-  revenue_share_pct: 88.34
+  revenue_share_pct: 87.82
 - evidence_ids:
-  - e1
-  id: seg_mask
-  name: 加工品口罩
+  - e02
+  id: meltblown
+  name: 熔噴不織布
+  period: '2025'
+  revenue_share_pct: 0.5
+- evidence_ids:
+  - e02
+  id: material_processing
+  name: 材料加工
+  period: '2025'
+  revenue_share_pct: 0.02
+- evidence_ids:
+  - e01
+  - e02
+  id: masks
+  name: 口罩加工品
   period: '2025'
   revenue_share_pct: 9.51
 - evidence_ids:
-  - e1
-  id: seg_other
+  - e02
+  id: other
   name: 其他
   period: '2025'
   revenue_share_pct: 2.15
 relations:
   competitors:
+  - as_of: 2026-04
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 熔噴不織布
+    details:
+    - 熔噴不織布
+    edge: ee05892808ab9
+    evidence_level: primary
+    id: org.mytrex
+    name: 敏成股份有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2026-04
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 紡結及SMS、SMMS複合不織布
+    details:
+    - 紡結及SMS、SMMS複合不織布
+    edge: e9dac2bc48f9d
+    evidence_level: primary
+    id: org.win-win-nonwoven
+    name: 松勝創新股份有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
   - as_of: 2026-03
     confidence: ai_cross_checked
     counterparty_shares: []
@@ -63,117 +104,343 @@ relations:
     share_basis: null
     share_pct: null
     weight: 1
-  subsidiaries:
-  - as_of: 2025-12
+  - as_of: 2026-04
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 直接持股79.01%的投資子公司
+    detail: 熔噴不織布
     details:
-    - 直接持股79.01%的投資子公司
-    edge: e06e78dc8777e
+    - 熔噴不織布
+    edge: e3275e11fa17d
     evidence_level: primary
-    id: org.uk-international-investment-hk
+    id: tw.9919
+    name: 康那香
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  customers:
+  - as_of: '2015-01-24'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 衛材不織布歷史客戶
+    details:
+    - 衛材不織布歷史客戶
+    edge: e1a2b4eae4caa
+    evidence_level: primary
+    id: tw.8906
+    name: 花王
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  parents:
+  - as_of: '2026-09-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 控股公司
+    details:
+    - 控股公司
+    edge: e9df99972652f
+    evidence_level: primary
+    id: org.universal-investment-tw
+    name: 恆大投資股份有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  subsidiaries:
+  - as_of: '2026-09-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 直接持有的投資子公司
+    details:
+    - 直接持有的投資子公司
+    edge: e636e4d14b96a
+    evidence_level: primary
+    id: org.hk-everbig-international-investment
     name: 香港恆大國際投資有限公司
     ranking_basis: unranked
     share_basis: null
     share_pct: null
     weight: 1
-  - as_of: 2025-12
+  - as_of: '2026-09-30'
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 透過香港子公司間接持有的子公司
+    detail: 間接持有的不織布子公司
     details:
-    - 透過香港子公司間接持有的子公司
-    edge: e0cb383db3f17
+    - 間接持有的不織布子公司
+    edge: e9d16c1f198ee
     evidence_level: primary
-    id: org.xiamen-universal-industry
+    id: org.xiamen-universal-incorporation
     name: 廈門恆大工業有限公司
     ranking_basis: unranked
     share_basis: null
     share_pct: null
     weight: 1
+  suppliers:
+  - as_of: '2025-12-31'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 年報列名之供應商
+    details:
+    - 年報列名之供應商
+    edge: eefeade365094
+    evidence_level: primary
+    id: org.艾克森
+    name: 艾克森
+    ranking_basis: disclosed
+    share_basis: purchases
+    share_pct: 59
+    weight: 1
+  - as_of: '2025-12-31'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 紡結及熔噴用聚丙烯塑膠粒
+    details:
+    - 紡結及熔噴用聚丙烯塑膠粒
+    edge: eeb5fd44ba25a
+    evidence_level: primary
+    id: tw.1301
+    name: 台塑
+    ranking_basis: disclosed
+    share_basis: purchases
+    share_pct: 24
+    weight: 1
+  - as_of: '2024-12-31'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 紡結用聚丙烯塑膠粒
+    details:
+    - 紡結用聚丙烯塑膠粒
+    edge: ed690df75b8eb
+    evidence_level: primary
+    id: org.lcy-chemical
+    name: 李長榮
+    ranking_basis: disclosed
+    share_basis: purchases
+    share_pct: 11
+    weight: 1
+  - as_of: 2026-04
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 熔噴用聚丙烯塑膠粒
+    details:
+    - 熔噴用聚丙烯塑膠粒
+    edge: e9f47b549b7a2
+    evidence_level: primary
+    id: org.basell
+    name: Basell
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+unresolved_mentions:
+- 2025年度主要銷貨客戶代號210594，占全年銷貨淨額28%
+- 2025年度主要銷貨客戶代號210669，占全年銷貨淨額13%
+- 年報進貨表所列艾克森的交易法人全名
+- 2025年雙組份吸音棉及保溫棉設備的供應商
+- 2023至2024年活性碳複合及打摺設備的供應商
 website: www.uk.com.tw
 tax_id: '11455800'
 incorporated: '1962-10-14'
 listed: '2000-09-11'
-as_of: '2026-10-23'
+as_of: '2026-12-27'
 confidence: ai_cross_checked
 has_research: true
 evidence:
-  tw.1325#e1:
-    locator: 壹、致股東報告書／一、營業計劃實施成果；原年報第1頁
+  tw.1325#e01:
+    locator: 第1頁，致股東報告書
     published_date: '2026-06-05'
-    publisher: FinancialFilings（收錄恆大股份有限公司年報）
-    quote_check: unreachable
-    title: 恆大股份有限公司114年度年報（第三方收錄全文）
-    url: https://financialfilings.com/filings/uk-1325/annual-report/2026/47978194/
+    publisher: 恆大股份有限公司
+    quote_check: found
+    title: 114年度年報
+    url: https://www.uk.com.tw/v_comm/inc/download_file.asp?fid=42530&re_id=2174#page=5
+  tw.1325#e02:
+    locator: 第44頁，營業比重
+    published_date: '2026-06-05'
+    publisher: 恆大股份有限公司
+    quote_check: found
+    title: 114年度年報
+    url: https://www.uk.com.tw/v_comm/inc/download_file.asp?fid=42530&re_id=2174#page=48
+  tw.1325#e03:
+    locator: 第17頁，產品別營收佔比
+    published_date: '2026-12-11'
+    publisher: 恆大股份有限公司
+    quote_check: found
+    title: 115年度法人說明會簡報
+    url: https://www.uk.com.tw/v_comm/inc/download_file.asp?fid=42698&re_id=2174#page=18
+  tw.1325#e04:
+    locator: 第55頁，主要原料之供應狀況
+    published_date: '2026-06-05'
+    publisher: 恆大股份有限公司
+    quote_check: found
+    title: 114年度年報
+    url: https://www.uk.com.tw/v_comm/inc/download_file.asp?fid=42530&re_id=2174#page=59
+  tw.1325#e05:
+    locator: 第44頁，公司目前之商品項目
+    published_date: '2026-06-05'
+    publisher: 恆大股份有限公司
+    quote_check: found
+    title: 114年度年報
+    url: https://www.uk.com.tw/v_comm/inc/download_file.asp?fid=42530&re_id=2174#page=48
+  tw.1325#e06:
+    locator: 應用，衛材市場及醫療市場
+    published_date: null
+    publisher: 恆大股份有限公司
+    quote_check: found
+    title: SMMS & SMS 複合不織布
+    url: https://www.uk.com.tw/zh-tw/product-272302/SMMS-SMS-%E8%A4%87%E5%90%88%E4%B8%8D%E7%B9%94%E5%B8%83.html
+  tw.1325#e07:
+    locator: 應用，過濾材
+    published_date: null
+    publisher: 恆大股份有限公司
+    quote_check: found
+    title: 熔噴不織布
+    url: https://www.uk.com.tw/zh-tw/product-272305/%E7%86%94%E5%99%B4%E4%B8%8D%E7%B9%94%E5%B8%83.html
+  tw.1325#e08:
+    locator: 應用
+    published_date: null
+    publisher: 恆大股份有限公司
+    quote_check: found
+    title: 過濾材
+    url: https://www.uk.com.tw/zh-tw/product-712288/%E9%81%8E%E6%BF%BE%E6%9D%90.html
+  tw.1325#e09:
+    locator: 第12頁，口罩種類
+    published_date: '2026-12-11'
+    publisher: 恆大股份有限公司
+    quote_check: found
+    title: 115年度法人說明會簡報
+    url: https://www.uk.com.tw/v_comm/inc/download_file.asp?fid=42698&re_id=2174#page=13
   tw.1325#e10:
-    locator: 第3頁／四、整體關係企業經營業務所涵蓋之行業
-    published_date: null
+    locator: 第14頁，吸音棉、保溫棉應用
+    published_date: '2026-12-11'
     publisher: 恆大股份有限公司
     quote_check: found
-    title: 恆大股份有限公司114年度關係企業合併營業報告書
-    url: https://www.uk.com.tw/v_comm/inc/download_file.asp?fid=42401&re_id=2174
+    title: 115年度法人說明會簡報
+    url: https://www.uk.com.tw/v_comm/inc/download_file.asp?fid=42698&re_id=2174#page=15
   tw.1325#e11:
-    locator: 第4頁／五、各關係企業董事、監察人及總經理資料／註2
+    locator: 第14頁，吸音棉、保溫棉應用
+    published_date: '2026-12-11'
+    publisher: 恆大股份有限公司
+    quote_check: found
+    title: 115年度法人說明會簡報
+    url: https://www.uk.com.tw/v_comm/inc/download_file.asp?fid=42698&re_id=2174#page=15
+  tw.1325#e12:
+    locator: 應用
     published_date: null
     publisher: 恆大股份有限公司
     quote_check: found
-    title: 恆大股份有限公司114年度關係企業合併營業報告書
-    url: https://www.uk.com.tw/v_comm/inc/download_file.asp?fid=42401&re_id=2174
-  tw.1325#e2:
-    locator: 第3頁／四、整體關係企業經營業務所涵蓋之行業
+    title: 回收再製粒
+    url: https://www.uk.com.tw/zh-tw/product-712289/%E5%9B%9E%E6%94%B6%E5%86%8D%E8%A3%BD%E7%B2%92.html
+  tw.1325#e13:
+    locator: 第55頁，紡結不織布用聚丙烯粒
+    published_date: '2026-06-05'
+    publisher: 恆大股份有限公司
+    quote_check: found
+    title: 114年度年報
+    url: https://www.uk.com.tw/v_comm/inc/download_file.asp?fid=42530&re_id=2174#page=59
+  tw.1325#e14:
+    locator: 第55頁，熔噴不織布用聚丙烯粒
+    published_date: '2026-06-05'
+    publisher: 恆大股份有限公司
+    quote_check: found
+    title: 114年度年報
+    url: https://www.uk.com.tw/v_comm/inc/download_file.asp?fid=42530&re_id=2174#page=59
+  tw.1325#e15:
+    locator: 第56頁，最近二年度主要供應商資料
+    published_date: '2026-06-05'
+    publisher: 恆大股份有限公司
+    quote_check: found
+    title: 114年度年報
+    url: https://www.uk.com.tw/v_comm/inc/download_file.asp?fid=42530&re_id=2174#page=60
+  tw.1325#e16:
+    locator: 單一公司
+    published_date: null
+    publisher: 臺灣證券交易所
+    quote_check: not_found
+    title: 1301 台灣塑膠工業股份有限公司資訊揭露
+    url: https://www.twse.com.tw/IIH2/zh/company/information.html?code=1301
+  tw.1325#e17:
+    locator: 正文第2段
+    published_date: '2015-01-24'
+    publisher: 經濟日報，紡織產業綜合研究所Tnet刊載
+    quote_check: found
+    title: 紙尿褲大廠拚轉型 恆大 擬攻工業不織布
+    url: https://www.tnet.org.tw/Article/Detail/17204
+  tw.1325#e18:
+    locator: 第56頁，最近二年度主要銷貨客戶資料
+    published_date: '2026-06-05'
+    publisher: 恆大股份有限公司
+    quote_check: found
+    title: 114年度年報
+    url: https://www.uk.com.tw/v_comm/inc/download_file.asp?fid=42530&re_id=2174#page=60
+  tw.1325#e19:
+    locator: 第47頁，主要競爭對手表
+    published_date: '2026-06-05'
+    publisher: 恆大股份有限公司
+    quote_check: found
+    title: 114年度年報
+    url: https://www.uk.com.tw/v_comm/inc/download_file.asp?fid=42530&re_id=2174#page=51
+  tw.1325#e20:
+    locator: 會員廠名稱及公司產品
+    published_date: null
+    publisher: 臺灣區不織布工業同業公會
+    quote_check: found
+    title: 松勝創新股份有限公司會員資料
+    url: https://www.nonwoven.org.tw/index.php?Act=0&EK=4&MK=1229&PK=10635&SK=0&TK=1229
+  tw.1325#e21:
+    locator: 科技材料暨布服業務分割
+    published_date: null
+    publisher: 敏成健康科技股份有限公司
+    quote_check: found
+    title: 公司沿革
+    url: https://mytrex-health.com/%E9%97%9C%E6%96%BC%E6%88%91%E5%80%91/%E5%85%AC%E5%8F%B8%E6%B2%BF%E9%9D%A9
+  tw.1325#e22:
+    locator: 公司名稱
+    published_date: null
+    publisher: 康那香企業股份有限公司
+    quote_check: found
+    title: 關於康那香
+    url: https://www.knh.com.tw/about01.html
+  tw.1325#e23:
+    locator: 第39頁，附表一，期末持有之重大有價證券明細表
     published_date: null
     publisher: 恆大股份有限公司
     quote_check: found
-    title: 恆大股份有限公司114年度關係企業合併營業報告書
-    url: https://www.uk.com.tw/v_comm/inc/download_file.asp?fid=42401&re_id=2174
-  tw.1325#e3:
-    locator: 第43頁／3.公司目前之商品項目
-    published_date: '2025-04-30'
-    publisher: 恆大股份有限公司
-    quote_check: found
-    title: 恆大股份有限公司113年度年報
-    url: https://www.uk.com.tw/v_comm/inc/download_file.asp?fid=42114&re_id=2174
-  tw.1325#e4:
-    locator: Applications／Hygiene
+    title: 115年度第三季母子公司合併財報
+    url: https://www.uk.com.tw/v_comm/inc/download_file.asp?fid=42674&re_id=2174#page=39
+  tw.1325#e24:
+    locator: 第123頁，從屬公司與控制公司間之關係概況
     published_date: null
     publisher: 恆大股份有限公司
     quote_check: found
-    title: SMMS & SMS
-    url: https://www.uk.com.tw/en/product-272128/SMMS-SMS.html
-  tw.1325#e5:
-    locator: Applications／Medical
+    title: 114年度關係報告書
+    url: https://www.uk.com.tw/v_comm/inc/download_file.asp?fid=42402&re_id=2174#page=4
+  tw.1325#e25:
+    locator: 第18頁，附註十三，列入合併財務報告之子公司
     published_date: null
     publisher: 恆大股份有限公司
     quote_check: found
-    title: SMMS & SMS
-    url: https://www.uk.com.tw/en/product-272128/SMMS-SMS.html
-  tw.1325#e6:
-    locator: Applications
+    title: 115年度第三季母子公司合併財報
+    url: https://www.uk.com.tw/v_comm/inc/download_file.asp?fid=42674&re_id=2174#page=18
+  tw.1325#e26:
+    locator: 第18頁，附註十三，香港子公司所持股權
     published_date: null
     publisher: 恆大股份有限公司
     quote_check: found
-    title: MELTBLOWN
-    url: https://www.uk.com.tw/en/product-272203/MELTBLOWN.html
-  tw.1325#e7:
-    locator: Applications
+    title: 115年度第三季母子公司合併財報
+    url: https://www.uk.com.tw/v_comm/inc/download_file.asp?fid=42674&re_id=2174#page=18
+  tw.1325#e27:
+    locator: 第8頁，公司沿革
+    published_date: '2025-12-19'
+    publisher: 恆大股份有限公司
+    quote_check: found
+    title: 114年度法人說明會簡報
+    url: https://www.uk.com.tw/v_comm/inc/download_file.asp?fid=42331&re_id=2174#page=9
+  tw.1325#e28:
+    locator: 第44頁，高濾效空氣過濾材研發
     published_date: null
     publisher: 恆大股份有限公司
     quote_check: found
-    title: Filter Media
-    url: https://www.uk.com.tw/en/product-712290/Filter-Media.html
-  tw.1325#e8:
-    locator: 口罩產品列表
-    published_date: null
-    publisher: 恆大股份有限公司
-    quote_check: found
-    title: FACE MASK
-    url: https://www.uk.com.tw/en/product-c47198/FACE-MASK.html
-  tw.1325#e9:
-    locator: 第4頁／五、各關係企業董事、監察人及總經理資料／註1
-    published_date: null
-    publisher: 恆大股份有限公司
-    quote_check: found
-    title: 恆大股份有限公司114年度關係企業合併營業報告書
-    url: https://www.uk.com.tw/v_comm/inc/download_file.asp?fid=42401&re_id=2174
+    title: 113年度年報
+    url: https://www.uk.com.tw/v_comm/inc/download_file.asp?fid=42114&re_id=2174#page=48

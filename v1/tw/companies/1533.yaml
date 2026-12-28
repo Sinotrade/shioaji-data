@@ -29,58 +29,201 @@ chain_stage:
   stage_name: 整車與售後
   tier: downstream
 primary_chain_position: downstream
-summary_short: 集團主要銷售電動巴士、汽車電子零組件及工業級數位工具。
-summary_long: 車王電子集團以電動巴士、汽車電子及數位工具為主要業務，2025年合併營收占比分別為52.19%、38.85%及8.96%，電動巴士為最大來源。華德動能科技為其子公司，年報將電動巴士新產品研發列為該子公司負責。母公司汽車電子產品包含發電機整流器、點火模組及胎壓監測系統，也提供電動車電池與電控產品，涵蓋鋰電池箱、BMS、BTMS、VCU及PDU。充電產品包括直流充電樁、充電管理平台與智慧充電管理系統；數位工具則包含產業及工業級組裝定扭工具。
+summary_short: 車王電透過華德動能銷售電動巴士，另銷售車用電子、充電設備及精密組裝工具。
+summary_long: 車王電2025年合併營收以電動巴士為最大來源，占52.19%，汽車電子占38.85%，數位工具占8.96%。2026年前三季，電動巴士仍為抵銷部門間交易後營收最高的部門。整車由子公司華德動能設計、製造及銷售，車王電子供應華德動能電池管理與車身控制等零組件，並提供直流快充及智慧充電管理系統。母公司也生產點火模組、整流器及胎壓監測系統，精密組裝工具已用於AI伺服器組裝。華德動能供應欣欣客運電動大客車，並參與住友商事與西鐵集團的日本巴士電動化合作。車王電子與華德動能亦和美國Optimal集團簽署電動校車及商用車開發合作協議。
 segments:
 - evidence_ids:
-  - e2
-  id: seg_bus
+  - e03
+  id: electric_bus
   name: 電動巴士
   period: '2025'
   revenue_share_pct: 52.19
 - evidence_ids:
-  - e2
-  id: seg_auto_electronics
+  - e03
+  id: automotive_electronics
   name: 汽車電子
   period: '2025'
   revenue_share_pct: 38.85
 - evidence_ids:
-  - e2
-  id: seg_tools
+  - e03
+  id: digital_tools
   name: 數位工具
   period: '2025'
   revenue_share_pct: 8.96
 main_theme: theme.ev
 themes:
 - also:
-  - stage: vehicle
-    tier: downstream
-  stage: parts
+  - stage: parts
+    tier: midstream
+  stage: vehicle
   theme: theme.ev
-  tier: midstream
+  tier: downstream
 relations:
-  customers:
-  - as_of: '2026-04-28'
+  competitors:
+  - as_of: '2026-08-04'
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 主動式平衡電池管理系統
+    detail: 台灣電動大客車市場
     details:
+    - 台灣電動大客車市場
+    edge: ee4698c95e74a
+    evidence_level: media
+    id: org.master-bus
+    name: 成運汽車製造股份有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-08-04'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 台灣電動大客車市場
+    details:
+    - 台灣電動大客車市場
+    edge: edc32a597fcaa
+    evidence_level: media
+    id: org.tron-energy-technology
+    name: 創奕能源科技股份有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-08-04'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 台灣電動大客車市場
+    details:
+    - 台灣電動大客車市場
+    edge: e81d16a609722
+    evidence_level: media
+    id: tw.2258
+    name: 鴻華先進-創
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  customers:
+  - as_of: '2026-09-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 電池管理及車身控制零組件
+    details:
+    - 電池管理及車身控制零組件
     - 主動式平衡電池管理系統
     edge: e164a7f582b16
-    evidence_level: media
+    evidence_level: primary
     id: tw.2237
     name: 華德動能-創
+    ranking_basis: disclosed
+    share_basis: revenue
+    share_pct: 32
+    weight: 2
+  - as_of: 2025-07
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 向子公司華德動能採購電動低地板大客車
+    details:
+    - 向子公司華德動能採購電動低地板大客車
+    edge: e334b24182393
+    evidence_level: media
+    id: org.capital-bus
+    name: 首都客運
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-01-29'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 向子公司華德動能採購電動低地板大客車
+    details:
+    - 向子公司華德動能採購電動低地板大客車
+    edge: e1ce874edb9a9
+    evidence_level: media
+    id: org.metropolitan-transport
+    name: 大都會汽車客運股份有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2025-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 向子公司華德動能採購電動大客車
+    details:
+    - 向子公司華德動能採購電動大客車
+    edge: e7abb690124f8
+    evidence_level: primary
+    id: org.shin-shin-bus
+    name: 欣欣客運股份有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2025-07-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 向子公司華德動能採購電動低地板大客車
+    details:
+    - 向子公司華德動能採購電動低地板大客車
+    edge: e5a6f37ff530e
+    evidence_level: media
+    id: org.taichung-bus
+    name: 台中汽車客運股份有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  partners:
+  - as_of: 2025-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 電動商用車及汰役電池應用合作
+    details:
+    - 電動商用車及汰役電池應用合作
+    edge: e503bda373c98
+    evidence_level: primary
+    id: jp.8053
+    name: 住友商事株式会社
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2025-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 子公司華德動能提供改裝電動巴士系統與技術
+    details:
+    - 子公司華德動能提供改裝電動巴士系統與技術
+    edge: e6e39529ce695
+    evidence_level: primary
+    id: jp.9031
+    name: 西日本鉄道株式会社
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2024-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 北美電動校車及商用車共同開發
+    details:
+    - 北美電動校車及商用車共同開發
+    edge: ec4bbaee57bfa
+    evidence_level: primary
+    id: org.optimal-electric-vehicles
+    name: Optimal Electric Vehicles, LLC
     ranking_basis: unranked
     share_basis: null
     share_pct: null
     weight: 1
   subsidiaries:
-  - as_of: '2026-05-07'
+  - as_of: '2026-09-30'
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 電動巴士相關子公司
+    detail: 電動巴士製造及銷售
     details:
-    - 電動巴士相關子公司
+    - 電動巴士製造及銷售
     - 母公司
     edge: ec4fff7f189fc
     evidence_level: primary
@@ -90,7 +233,105 @@ relations:
     share_basis: null
     share_pct: null
     weight: 2
+  - as_of: '2026-09-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 美國汽車零配件及數位工具銷售據點
+    details:
+    - 美國汽車零配件及數位工具銷售據點
+    edge: e4119513ad349
+    evidence_level: primary
+    id: org.durofix-inc
+    name: DUROFIX, INC.
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-09-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 寧波製造子公司
+    details:
+    - 寧波製造子公司
+    edge: e4f2c84388190
+    evidence_level: primary
+    id: org.mobiletron-ningbo
+    name: 車王電子(寧波)有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-09-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 英國汽車零配件及數位工具銷售據點
+    details:
+    - 英國汽車零配件及數位工具銷售據點
+    edge: e3af23d78f0e5
+    evidence_level: primary
+    id: org.mobiletron-uk
+    name: MOBILETRON U.K. LTD.
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-09-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 電動車維修技術與人才培育
+    details:
+    - 電動車維修技術與人才培育
+    edge: e9ee3f89f860d
+    evidence_level: primary
+    id: org.moving-ev-service
+    name: 南華電動車技術服務股份有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-09-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 美國汽車零配件及工具銷售據點
+    details:
+    - 美國汽車零配件及工具銷售據點
+    edge: e30fa4f154167
+    evidence_level: primary
+    id: org.regitar-usa
+    name: REGITAR U.S.A. INC.
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
   suppliers:
+  - as_of: '2026-09-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 集團內委託加工
+    details:
+    - 集團內委託加工
+    edge: e46a16b30797b
+    evidence_level: primary
+    id: org.mobiletron-ningbo
+    name: 車王電子(寧波)有限公司
+    ranking_basis: disclosed
+    share_basis: purchases
+    share_pct: 33
+    weight: 1
+  - as_of: '2026-09-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 集團內進貨
+    details:
+    - 集團內進貨
+    edge: e56bb69ab9989
+    evidence_level: primary
+    id: org.mobiletron-yuyao-trading
+    name: 余姚市車王電子商貿有限公司
+    ranking_basis: disclosed
+    share_basis: purchases
+    share_pct: 24
+    weight: 1
   - as_of: '2017-08-08'
     confidence: ai_cross_checked
     counterparty_shares: []
@@ -106,22 +347,139 @@ relations:
     share_pct: null
     weight: 1
   transactions:
-  - amount: null
-    as_of: 2024-06
+  - amount: 新台幣14,750仟元
+    as_of: '2025-09-02'
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 母公司增持華德普通股
+    detail: 共同設立南華電動車技術服務
     details:
+    - 共同設立南華電動車技術服務
     - 母公司增持華德普通股
     edge: e47966440b804
-    event_date: '2024-02-01'
+    event_date: '2025-09-02'
     events:
+    - amount: 新台幣14,750仟元
+      detail: 共同設立南華電動車技術服務
+      event_date: '2025-09-02'
     - amount: null
       detail: 母公司增持華德普通股
       event_date: '2024-02-01'
     evidence_level: primary
     id: tw.2237
     name: 華德動能-創
+    ranking_basis: unranked
+    role: party
+    share_basis: null
+    share_pct: null
+    weight: 2
+  - amount: 約新台幣29,976仟元
+    as_of: '2026-09-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 2024年認購氫豐綠能股份
+    details:
+    - 2024年認購氫豐綠能股份
+    - 2026年集團參與氫豐綠能增資
+    edge: ebea6b9d69186
+    event_date: null
+    events:
+    - amount: 約新台幣29,976仟元
+      detail: 2024年認購氫豐綠能股份
+      event_date: null
+    - amount: 新台幣49,500仟元
+      detail: 2026年集團參與氫豐綠能增資
+      event_date: null
+    evidence_level: primary
+    id: org.h2u-power
+    name: 氫豐綠能科技股份有限公司
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: 新台幣6,000仟元
+    as_of: 2024-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 2024年認購佳氫能源股份
+    details:
+    - 2024年認購佳氫能源股份
+    edge: e70d68a3495d1
+    event_date: null
+    events:
+    - amount: 新台幣6,000仟元
+      detail: 2024年認購佳氫能源股份
+      event_date: null
+    evidence_level: primary
+    id: org.jia-hydrogen-energy
+    name: 佳氫能源股份有限公司
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: null
+    as_of: 2024-09
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 子公司華德動能吸收合併銓鼎科技
+    details:
+    - 子公司華德動能吸收合併銓鼎科技
+    edge: edc877c414f46
+    event_date: '2024-04-25'
+    events:
+    - amount: null
+      detail: 子公司華德動能吸收合併銓鼎科技
+      event_date: '2024-04-25'
+    evidence_level: primary
+    id: org.maxwin-technology
+    name: 銓鼎科技股份有限公司
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: 20,000,000美元
+    as_of: '2026-09-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 母公司董事會決議取得Optimal可轉換公司債
+    details:
+    - 母公司董事會決議取得Optimal可轉換公司債
+    - 美國子公司REGITAR取得Optimal可轉換公司債
+    edge: e9f24a5d84f54
+    event_date: '2024-12-03'
+    events:
+    - amount: 20,000,000美元
+      detail: 母公司董事會決議取得Optimal可轉換公司債
+      event_date: '2024-12-03'
+    - amount: 5,000,000美元
+      detail: 美國子公司REGITAR取得Optimal可轉換公司債
+      event_date: '2024-12-03'
+    evidence_level: primary
+    id: org.optimal-electric-vehicles
+    name: Optimal Electric Vehicles, LLC
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: 新台幣4,475,613元
+    as_of: '2024-03-12'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 取得台中大雅建物使用權資產
+    details:
+    - 取得台中大雅建物使用權資產
+    edge: e1f4631bdac87
+    event_date: '2024-03-12'
+    events:
+    - amount: 新台幣4,475,613元
+      detail: 取得台中大雅建物使用權資產
+      event_date: '2024-03-12'
+    evidence_level: primary
+    id: org.蔡珠蘭女士
+    name: 蔡珠蘭女士
     ranking_basis: unranked
     role: buyer
     share_basis: null
@@ -148,60 +506,353 @@ relations:
     share_basis: null
     share_pct: null
     weight: 1
+unresolved_mentions:
+- 2025年年報以代號A揭露的主要銷貨客戶
+- 2024年年報比較表以代號B揭露的主要銷貨客戶
+- 北美專業充電式組裝工具代工客戶
+- 採用車王電子電池、電控或充電系統的未具名國內外電動車廠
+- 華德動能簽訂合作協議的未具名墨西哥車廠
 website: http://www.more.com.tw
 tax_id: 04827138
 incorporated: '1982-07-19'
 listed: '2001-04-06'
-as_of: '2026-10-23'
+as_of: '2026-12-27'
 confidence: ai_cross_checked
 has_research: true
 evidence:
-  tw.1533#e2:
-    locator: 印刷頁81，主要產品及其營業比重；合併財務資料，114年度
+  tw.1533#e03:
+    locator: 印刷第81頁，主要產品及其營業比重
     published_date: null
-    publisher: 車王電子股份有限公司
+    publisher: 車王電子
     quote_check: not_found
-    title: 車王電子2025年度年報
-    url: https://www.more.com.tw/Investor/Download?filename=zh2026_meeting_report3.pdf
-  tw.1533#e3:
-    locator: 電子事業部產品介紹
+    title: 車王電子114年度年報
+    url: https://www.more.com.tw/Investor/Download?filename=zh2026_meeting_report3.pdf#page=85
+  tw.1533#e04:
+    locator: 第75頁，部門資訊，部門收入依序為汽車電子、數位工具、電動巴士及合計
+    published_date: '2026-11-10'
+    publisher: 車王電子
+    quote_check: not_found
+    title: 車王電子115年第三季合併財務報告
+    url: https://www.more.com.tw/Investor/Download?filename=zh2026_qrtz_Q3.pdf#page=75
+  tw.1533#e05:
+    locator: 附表七第83頁，華德動能及南華電動車投資列
+    published_date: '2026-11-10'
+    publisher: 車王電子
+    quote_check: not_found
+    title: 車王電子115年第三季合併財務報告
+    url: https://www.more.com.tw/Investor/Download?filename=zh2026_qrtz_Q3.pdf#page=83
+  tw.1533#e06:
+    locator: 電子事業部產品
     published_date: null
-    publisher: 車王電子股份有限公司
+    publisher: 車王電子
     quote_check: found
     title: 公司簡介
     url: https://www.more.com.tw/About/Page/b8614227-1ab6-498d-8950-232be33c11a9
-  tw.1533#e4:
-    locator: 印刷頁81，所營事業
+  tw.1533#e07:
+    locator: 快速直流充電樁及電動車關鍵零部件
     published_date: null
-    publisher: 車王電子股份有限公司
-    quote_check: not_found
-    title: 車王電子2025年度年報
-    url: https://www.more.com.tw/Investor/Download?filename=zh2026_meeting_report3.pdf
-  tw.1533#e5:
-    locator: 快速直流充電樁
-    published_date: null
-    publisher: 車王電子股份有限公司
+    publisher: 車王電子
     quote_check: found
-    title: 車王充電樁及電動車零部件
+    title: 車王儲能 MoreEnerge
     url: https://www.more.com.tw/Product/ViewMoreEnerge
-  tw.1533#e6:
-    locator: 印刷頁81，所營事業第3項
+  tw.1533#e08:
+    locator: PDF第72頁，欣欣客運充電智慧排程管理系統
     published_date: null
-    publisher: 車王電子股份有限公司
+    publisher: 交通部運輸研究所
     quote_check: not_found
-    title: 車王電子2025年度年報
-    url: https://www.more.com.tw/Investor/Download?filename=zh2026_meeting_report3.pdf
-  tw.1533#e7:
-    locator: 印刷頁82，計劃開發之新產品／電動巴士
+    title: 電動大客車智慧充電示範計畫（1/2）－示範系統規劃
+    url: https://www.iot.gov.tw/uploads/column_entry_file/file/69787a7a085777125216f92f/invalid
+  tw.1533#e09:
+    locator: PDF第10頁，關鍵組件自主設計製造服務
+    published_date: '2026-10-22'
+    publisher: 車王電子
+    quote_check: found
+    title: 車王電子2026年10月22日線上法人說明會
+    url: https://mopsov.twse.com.tw/nas/STR/153320261022M001.pdf#page=10
+  tw.1533#e12:
+    locator: 第55頁，與非控制權益之交易
+    published_date: '2026-11-10'
+    publisher: 車王電子
+    quote_check: not_found
+    title: 車王電子115年第三季合併財務報告
+    url: https://www.more.com.tw/Investor/Download?filename=zh2026_qrtz_Q3.pdf#page=55
+  tw.1533#e13:
+    locator: 附表四第80頁，母公司對華德動能銷貨列
+    published_date: '2026-11-10'
+    publisher: 車王電子
+    quote_check: not_found
+    title: 車王電子115年第三季合併財務報告
+    url: https://www.more.com.tw/Investor/Download?filename=zh2026_qrtz_Q3.pdf#page=80
+  tw.1533#e14:
+    locator: 印刷第131頁，營運與獲利分析
     published_date: null
-    publisher: 車王電子股份有限公司
+    publisher: 車王電子
     quote_check: not_found
-    title: 車王電子2025年度年報
-    url: https://www.more.com.tw/Investor/Download?filename=zh2026_meeting_report3.pdf
-  tw.1533#e8:
-    locator: 印刷頁54，合併財務報告子公司盤查範疇，2025年度欄
+    title: 車王電子114年度年報
+    url: https://www.more.com.tw/Investor/Download?filename=zh2026_meeting_report3.pdf#page=135
+  tw.1533#e15:
+    locator: 重大訊息主旨及第5項
+    published_date: '2025-03-07'
+    publisher: 華德動能，MoneyDJ轉載公開資訊觀測站公告
+    quote_check: found
+    title: 華德動能與欣欣客運簽訂16輛國產化甲類電動低地板大客車買賣合約
+    url: https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=2e284238-1a55-43ab-9024-209c20e5a9c3
+  tw.1533#e16:
+    locator: 合作備忘錄
     published_date: null
-    publisher: 車王電子股份有限公司
+    publisher: 工商時報，華德動能轉載
+    quote_check: found
+    title: 車王電子、華德動能與日本住友商事簽署備忘錄
+    url: https://www.racev.com/zh-TW/news/XW/detail
+  tw.1533#e17:
+    locator: 印刷第1頁，致股東報告書
+    published_date: null
+    publisher: 車王電子
     quote_check: not_found
-    title: 車王電子2025年度年報
-    url: https://www.more.com.tw/Investor/Download?filename=zh2026_meeting_report3.pdf
+    title: 車王電子114年度年報
+    url: https://www.more.com.tw/Investor/Download?filename=zh2026_meeting_report3.pdf#page=5
+  tw.1533#e18:
+    locator: 改裝計畫及RAC的分工
+    published_date: '2025-01-15'
+    publisher: 住友商事株式会社
+    quote_check: unreachable
+    title: Sumitomo Corporation × Nishitetsu's Challenge to Retrofit EV Buses
+    url: https://www.sumitomocorp.com/en/jp/enrich/contents/0069
+  tw.1533#e19:
+    locator: 第1頁，華德動能對西鐵車體技術的技術指導
+    published_date: '2022-10-13'
+    publisher: 西日本鉄道株式会社
+    quote_check: found
+    title: 西鉄グループで“レトロフィット電気バス”の製作を開始します！
+    url: https://www.nishitetsu.co.jp/ja/news/news20221013103013/main/0/link/22_062.pdf#page=1
+  tw.1533#e20:
+    locator: 第1頁，西鐵巴士北九州示範營運
+    published_date: '2022-06-23'
+    publisher: 住友商事九州株式会社
+    quote_check: unreachable
+    title: レトロフィット電気バスの営業路線への導入及び実証をスタート
+    url: https://www.sumitomocorp.com/-/media/Files/hq/sc-kyushu/news/20220623/20220623.pdf#page=1
+  tw.1533#e21:
+    locator: PDF第6頁，致股東報告書
+    published_date: null
+    publisher: 華德動能
+    quote_check: not_found
+    title: 華德動能112年度年報
+    url: https://www.racev.com/zh-TW/investors/shareholder/y7/4/download#page=6
+  tw.1533#e22:
+    locator: 合作框架協議範圍
+    published_date: '2023-05-19'
+    publisher: 中央社
+    quote_check: found
+    title: 車王電進軍美國電動商用車 規劃北美投資設廠
+    url: https://www.cna.com.tw/news/afe/202305190036.aspx
+  tw.1533#e25:
+    locator: 國內電動巴士市場業者
+    published_date: '2026-08-04'
+    publisher: 中央社
+    quote_check: found
+    title: 華德動能董事長蔡裕慶：台灣可成電動載具全球非紅示範
+    url: https://www.cna.com.tw/news/afe/202608040039.aspx
+  tw.1533#e26:
+    locator: 合格車輛業者及車型名單
+    published_date: '2025-12-15'
+    publisher: 車輛安全審驗中心
+    quote_check: found
+    title: 交通部電動大客車推動計畫合格車輛業者及其車輛車型
+    url: https://www.vscc.org.tw/File/Download/c8742608-20a1-4963-a77a-77d34d223073?FileName=1141215%E5%85%AC%E5%91%8A%E6%8F%AD%E9%9C%B2%E6%B8%85%E5%96%AE.pdf&cid=4075
+  tw.1533#e27:
+    locator: 首都客運與大都會客運簽約
+    published_date: '2025-07-31'
+    publisher: 經濟日報，華德動能轉載
+    quote_check: found
+    title: 華德奪電動大客車新單
+    url: https://www.racev.com/zh-TW/news/N8K/detail
+  tw.1533#e28:
+    locator: 標題及採購合約
+    published_date: '2026-01-29'
+    publisher: Yes新聞，華德動能轉載
+    quote_check: found
+    title: 華德動能再獲大都會客運採購39輛新世代電動巴士
+    url: https://www.racev.com/zh-TW/news/5WZ/detail
+  tw.1533#e29:
+    locator: 台中汽車客運合約
+    published_date: '2025-07-31'
+    publisher: 經濟日報，華德動能轉載
+    quote_check: found
+    title: 華德奪電動大客車新單
+    url: https://www.racev.com/zh-TW/news/N8K/detail
+  tw.1533#e30:
+    locator: 附表四第80頁，寧波公司及余姚商貿公司進貨列
+    published_date: '2026-11-10'
+    publisher: 車王電子
+    quote_check: not_found
+    title: 車王電子115年第三季合併財務報告
+    url: https://www.more.com.tw/Investor/Download?filename=zh2026_qrtz_Q3.pdf#page=80
+  tw.1533#e31:
+    locator: 公告主旨及第1至3項
+    published_date: '2024-12-03'
+    publisher: 車王電子，鉅亨網轉載公開資訊觀測站公告
+    quote_check: found
+    title: 車王電公告董事會決議通過取得Optimal Electric Vehicles LLC可轉換公司債
+    url: https://news.cnyes.com/news/id/5796932
+  tw.1533#e32:
+    locator: 附表七第83頁，REGITAR投資列
+    published_date: '2026-11-10'
+    publisher: 車王電子
+    quote_check: not_found
+    title: 車王電子115年第三季合併財務報告
+    url: https://www.more.com.tw/Investor/Download?filename=zh2026_qrtz_Q3.pdf#page=83
+  tw.1533#e33:
+    locator: PDF第12頁，海外行銷服務據點
+    published_date: null
+    publisher: 車王電子
+    quote_check: not_found
+    title: 車王電子2024年永續報告書
+    url: https://www.more.com.tw/Uploads/CSR/Final-2024%E5%B9%B4%E6%B0%B8%E7%BA%8C%E5%A0%B1%E5%91%8A%E6%9B%B8_all_20260311%E5%A3%93%E7%B8%AE%E7%89%88.pdf#page=12
+  tw.1533#e34:
+    locator: 附表七第83頁，英國子公司投資列
+    published_date: '2026-11-10'
+    publisher: 車王電子
+    quote_check: not_found
+    title: 車王電子115年第三季合併財務報告
+    url: https://www.more.com.tw/Investor/Download?filename=zh2026_qrtz_Q3.pdf#page=83
+  tw.1533#e35:
+    locator: 附表七第83頁，DUROFIX投資列
+    published_date: '2026-11-10'
+    publisher: 車王電子
+    quote_check: not_found
+    title: 車王電子115年第三季合併財務報告
+    url: https://www.more.com.tw/Investor/Download?filename=zh2026_qrtz_Q3.pdf#page=83
+  tw.1533#e36:
+    locator: 第15頁，列入合併財務報告之子公司
+    published_date: '2026-11-10'
+    publisher: 車王電子
+    quote_check: not_found
+    title: 車王電子115年第三季合併財務報告
+    url: https://www.more.com.tw/Investor/Download?filename=zh2026_qrtz_Q3.pdf#page=15
+  tw.1533#e37:
+    locator: 第16頁，合併基礎註四
+    published_date: '2026-11-10'
+    publisher: 車王電子
+    quote_check: not_found
+    title: 車王電子115年第三季合併財務報告
+    url: https://www.more.com.tw/Investor/Download?filename=zh2026_qrtz_Q3.pdf#page=16
+  tw.1533#e38:
+    locator: PDF第17頁，南華電動車成立目的
+    published_date: '2026-10-22'
+    publisher: 車王電子
+    quote_check: found
+    title: 車王電子2026年10月22日線上法人說明會
+    url: https://mopsov.twse.com.tw/nas/STR/153320261022M001.pdf#page=17
+  tw.1533#e39:
+    locator: 附表七第83頁，車王電子及華德動能的南華電動車投資列
+    published_date: '2026-11-10'
+    publisher: 車王電子
+    quote_check: not_found
+    title: 車王電子115年第三季合併財務報告
+    url: https://www.more.com.tw/Investor/Download?filename=zh2026_qrtz_Q3.pdf#page=83
+  tw.1533#e40:
+    locator: 公告第1至4及21項
+    published_date: '2024-03-13'
+    publisher: 車王電子，MoneyDJ轉載公開資訊觀測站公告
+    quote_check: found
+    title: 車王電取得台中市大雅區使用權資產
+    url: https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=625caa46-8981-49b4-9514-7b0b7e35eb27
+  tw.1533#e41:
+    locator: 第58頁，關係人租賃交易
+    published_date: '2026-11-10'
+    publisher: 車王電子
+    quote_check: not_found
+    title: 車王電子115年第三季合併財務報告
+    url: https://www.more.com.tw/Investor/Download?filename=zh2026_qrtz_Q3.pdf#page=58
+  tw.1533#e42:
+    locator: 印刷第70頁，2025年11月11日董事會重要決議
+    published_date: null
+    publisher: 車王電子
+    quote_check: not_found
+    title: 車王電子114年度年報
+    url: https://www.more.com.tw/Investor/Download?filename=zh2026_meeting_report3.pdf#page=74
+  tw.1533#e43:
+    locator: 114.11.11議案
+    published_date: null
+    publisher: 車王電子
+    quote_check: not_found
+    title: 審計委員會
+    url: https://www.more.com.tw/Investor/Page/875c6556-7717-4fa2-96d1-72fca5cbfff0
+  tw.1533#e44:
+    locator: 附表三第79頁，車王電子的可轉換公司債持有列
+    published_date: '2026-11-10'
+    publisher: 車王電子
+    quote_check: not_found
+    title: 車王電子115年第三季合併財務報告
+    url: https://www.more.com.tw/Investor/Download?filename=zh2026_qrtz_Q3.pdf#page=79
+  tw.1533#e45:
+    locator: 重大訊息主旨及第3項
+    published_date: '2024-12-03'
+    publisher: 車王電子，MoneyDJ轉載公開資訊觀測站公告
+    quote_check: found
+    title: 車王電子公司取得Optimal Electric Vehicles可轉債
+    url: https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=8ff6c4af-e9ec-4a02-b27e-99aacc413600
+  tw.1533#e46:
+    locator: 公告第3項，交易總金額
+    published_date: '2024-12-03'
+    publisher: 車王電子，MoneyDJ轉載公開資訊觀測站公告
+    quote_check: found
+    title: 車王電子公司取得Optimal Electric Vehicles可轉債
+    url: https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=8ff6c4af-e9ec-4a02-b27e-99aacc413600
+  tw.1533#e47:
+    locator: 第43頁，重大期後事項
+    published_date: null
+    publisher: 華德動能
+    quote_check: found
+    title: 華德動能113年第二季合併財務報告
+    url: https://www.racev.com/zh-TW/investors/financial/vm/6/download#page=43
+  tw.1533#e48:
+    locator: 第21頁，合併基礎註三
+    published_date: null
+    publisher: 車王電子
+    quote_check: not_found
+    title: 車王電子114年度合併財務報告
+    url: https://www.more.com.tw/Investor/Download?filename=zh2025_qrtz_Q4.pdf#page=21
+  tw.1533#e49:
+    locator: 第56頁，現金流量補充資訊
+    published_date: '2026-11-10'
+    publisher: 車王電子
+    quote_check: not_found
+    title: 車王電子115年第三季合併財務報告
+    url: https://www.more.com.tw/Investor/Download?filename=zh2026_qrtz_Q3.pdf#page=56
+  tw.1533#e50:
+    locator: 第57頁，MaxWin股權處分對價，單位為新台幣仟元
+    published_date: '2026-11-10'
+    publisher: 車王電子
+    quote_check: not_found
+    title: 車王電子115年第三季合併財務報告
+    url: https://www.more.com.tw/Investor/Download?filename=zh2026_qrtz_Q3.pdf#page=57
+  tw.1533#e51:
+    locator: 投資綠能產業，氫豐綠能
+    published_date: null
+    publisher: 車王電子
+    quote_check: found
+    title: 公司治理運作情形
+    url: https://www.more.com.tw/Investor/Situations
+  tw.1533#e52:
+    locator: 第24頁，採用權益法之投資
+    published_date: '2026-11-10'
+    publisher: 車王電子
+    quote_check: not_found
+    title: 車王電子115年第三季合併財務報告
+    url: https://www.more.com.tw/Investor/Download?filename=zh2026_qrtz_Q3.pdf#page=24
+  tw.1533#e53:
+    locator: 第24頁，氫豐綠能增資後持股
+    published_date: '2026-11-10'
+    publisher: 車王電子
+    quote_check: not_found
+    title: 車王電子115年第三季合併財務報告
+    url: https://www.more.com.tw/Investor/Download?filename=zh2026_qrtz_Q3.pdf#page=24
+  tw.1533#e54:
+    locator: 投資綠能產業，佳氫能源
+    published_date: null
+    publisher: 車王電子
+    quote_check: found
+    title: 公司治理運作情形
+    url: https://www.more.com.tw/Investor/Situations

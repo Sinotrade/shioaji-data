@@ -18,15 +18,38 @@ industry:
   l3_name: 其他電子零組件
   l3_name_en: Other Electronic Components
 primary_chain_position: midstream
-summary_short: 以金屬與塑膠零組件表面處理及電鍍加工服務取得收入。
-summary_long: 匯鑽科技以金屬與塑膠零組件的表面處理研發及加工服務為主要業務，2025年加工收入占營收100%。服務涵蓋磁碟機、連接器、汽車、通訊、醫療及3C零組件，製程包括化學鍍鎳、珍珠鎳與連續鍍金、銀。官網亦列示半導體導線架、端子、料帶及LED支架電鍍代工。液冷相關項目包括水冷接頭、分岐管，以及AI伺服器冷板電鍍技術開發。集團透過中國深圳、泰國及越南等子公司經營表面處理業務。
+summary_short: 以精密金屬電鍍代工收取加工費，服務消費電子、硬碟、光通訊及液冷零組件。
+summary_long: 匯鑽科技以精密金屬表面處理代工為主，2025年合併加工服務收入為新臺幣10.56億元，占合併營收100%。董事長於2026年6月表示，消費性電子產品約占營收75%。集團為充電接頭及連接器端子提供表面處理，也承作半導體導線架與LED支架電鍍。泰國子公司提供硬碟搖臂及高速光收發模組的表面處理，集團另提供AI晶片水冷板的局部鍍鎳與鍍金加工。越南子公司結合精密機加工與表面處理，已出貨AI伺服器水冷快接頭。
 segments:
 - evidence_ids:
-  - e1
-  id: seg_processing
-  name: 加工收入
-  period: '2025'
-  revenue_share_pct: 100
+  - e03
+  - e04
+  - e05
+  id: consumer_electronics
+  name: 消費性電子零組件表面處理
+  period: 2026-06（管理層說明時點）
+  revenue_share_pct: 75
+- evidence_ids:
+  - e07
+  id: hdd
+  name: 硬碟零組件表面處理
+  period: null
+  revenue_share_pct: null
+- evidence_ids:
+  - e08
+  - e09
+  id: optical
+  name: 光收發模組零件表面處理
+  period: null
+  revenue_share_pct: null
+- evidence_ids:
+  - e10
+  - e11
+  - e12
+  id: liquid_cooling
+  name: 液冷零組件加工與表面處理
+  period: null
+  revenue_share_pct: null
 main_theme: theme.ai_server
 themes:
 - also: []
@@ -34,21 +57,100 @@ themes:
   theme: theme.ai_server
   tier: midstream
 - also: []
+  stage: components
+  theme: theme.apple
+  tier: upstream
+- also: []
   stage: parts
   theme: theme.liquid_cooling
   tier: upstream
+- also: []
+  stage: components
+  theme: theme.cpo
+  tier: upstream
 relations:
+  customers:
+  - as_of: 2022-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 硬碟零組件表面處理
+    details:
+    - 硬碟零組件表面處理
+    edge: e07dc1d08a85f
+    evidence_level: primary
+    id: org.toshiba
+    name: Toshiba
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-07-21'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 榮耀V3摺疊手機電池艙蓋板
+    details:
+    - 榮耀V3摺疊手機電池艙蓋板
+    edge: e503bb59bd40a
+    evidence_level: primary
+    id: org.榮耀
+    name: 榮耀
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-07-21'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 硬碟零組件表面處理
+    details:
+    - 硬碟零組件表面處理
+    edge: ea5e6a42ccf6d
+    evidence_level: primary
+    id: us.STX
+    name: Seagate
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-07-21'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 硬碟零組件表面處理
+    details:
+    - 硬碟零組件表面處理
+    edge: e2bf9f8a47d2d
+    evidence_level: primary
+    id: us.WDC
+    name: Western Digital
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
   subsidiaries:
   - as_of: '2026-06-30'
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 間接持有的深圳營運子公司
+    detail: 深圳電子內構件電鍍子公司
     details:
-    - 間接持有的深圳營運子公司
+    - 深圳電子內構件電鍍子公司
     edge: e40b5ac2ba341
     evidence_level: primary
     id: org.dingqun-technology-shenzhen
     name: 頂群科技（深圳）有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-06-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 深圳表面處理子公司
+    details:
+    - 深圳表面處理子公司
+    edge: ee86d34c8114f
+    evidence_level: primary
+    id: org.superior-industrial-shenzhen
+    name: 匯鑽實業（深圳）有限公司
     ranking_basis: unranked
     share_basis: null
     share_pct: null
@@ -70,13 +172,13 @@ relations:
   - as_of: '2026-06-30'
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 間接持有的深圳表面處理子公司
+    detail: 泰國營運子公司的中間控股公司
     details:
-    - 間接持有的深圳表面處理子公司
-    edge: e41914b722fde
+    - 泰國營運子公司的中間控股公司
+    edge: e0f59c7e149d9
     evidence_level: primary
-    id: org.superior-plating-shenzhen
-    name: 匯鑽實業（深圳）有限公司
+    id: org.superior-plating-technology-holding-thailand
+    name: Superior Plating Technology Holding (Thailand) Co., Ltd.
     ranking_basis: unranked
     share_basis: null
     share_pct: null
@@ -84,9 +186,9 @@ relations:
   - as_of: '2026-06-30'
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 間接持有的泰國表面處理子公司
+    detail: 泰國表面處理營運子公司
     details:
-    - 間接持有的泰國表面處理子公司
+    - 泰國表面處理營運子公司
     edge: e487aeed41ca6
     evidence_level: primary
     id: org.superior-plating-technology-thailand
@@ -98,9 +200,9 @@ relations:
   - as_of: '2026-06-30'
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 直接持有的越南表面處理子公司
+    detail: 越南表面處理營運子公司
     details:
-    - 直接持有的越南表面處理子公司
+    - 越南表面處理營運子公司
     edge: e4a6b0579a201
     evidence_level: primary
     id: org.superior-technology-vietnam
@@ -109,95 +211,439 @@ relations:
     share_basis: null
     share_pct: null
     weight: 1
+  transactions:
+  - amount: 人民幣5,086,054元（約新臺幣21,216,805元）
+    as_of: '2025-06-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 取得東莞沙田廠房使用權資產
+    details:
+    - 取得東莞沙田廠房使用權資產
+    edge: e52818b911572
+    event_date: '2025-06-30'
+    events:
+    - amount: 人民幣5,086,054元（約新臺幣21,216,805元）
+      detail: 取得東莞沙田廠房使用權資產
+      event_date: '2025-06-30'
+    evidence_level: primary
+    id: org.dongguan-guanjie-metal-surface-treatment
+    name: 東莞冠杰金屬表面處理有限公司
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: 新臺幣6,300萬元
+    as_of: '2025-09-26'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 合資公司設立及後續持股變動
+    details:
+    - 合資公司設立及後續持股變動
+    edge: ec38c0316802f
+    event_date: '2021-03-22'
+    events:
+    - amount: 新臺幣6,300萬元
+      detail: 合資公司設立及後續持股變動
+      event_date: '2021-03-22'
+    evidence_level: primary
+    id: org.ever-superior-technologies
+    name: 長鑽科技股份有限公司
+    ranking_basis: unranked
+    role: party
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: 新臺幣34,655仟元（美金1,075仟元）
+    as_of: 2024-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 參與全資子公司現金增資
+    details:
+    - 參與全資子公司現金增資
+    edge: e7c4f70683944
+    event_date: null
+    events:
+    - amount: 新臺幣34,655仟元（美金1,075仟元）
+      detail: 參與全資子公司現金增資
+      event_date: null
+    evidence_level: primary
+    id: org.superior-plating-corp
+    name: Superior Plating Corp.
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: 新臺幣23,762仟元（美金745仟元）
+    as_of: '2024-11-13'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 購入泰國事業控股公司11%股權
+    details:
+    - 購入泰國事業控股公司11%股權
+    edge: e21a425c8c15d
+    event_date: '2024-11-13'
+    events:
+    - amount: 新臺幣23,762仟元（美金745仟元）
+      detail: 購入泰國事業控股公司11%股權
+      event_date: '2024-11-13'
+    evidence_level: primary
+    id: org.superior-plating-technology-holding-thailand
+    name: Superior Plating Technology Holding (Thailand) Co., Ltd.
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: 泰銖325,000仟元（約新臺幣300,000仟元）
+    as_of: '2026-06-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 泰國營運子公司間接增資案
+    details:
+    - 泰國營運子公司間接增資案
+    - 泰國營運子公司現金增資已投入部分
+    edge: e73e6c75817ff
+    event_date: '2025-11-14'
+    events:
+    - amount: 泰銖325,000仟元（約新臺幣300,000仟元）
+      detail: 泰國營運子公司間接增資案
+      event_date: '2025-11-14'
+    - amount: 美金3,680仟元
+      detail: 泰國營運子公司現金增資已投入部分
+      event_date: null
+    evidence_level: primary
+    id: org.superior-plating-technology-thailand
+    name: Superior Plating Technology (Thailand) Co., Ltd.
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: US$ 20,000,000
+    as_of: '2025-05-09'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 越南全資子公司設立案
+    details:
+    - 越南全資子公司設立案
+    edge: ef93a75211939
+    event_date: '2025-05-09'
+    events:
+    - amount: US$ 20,000,000
+      detail: 越南全資子公司設立案
+      event_date: '2025-05-09'
+    evidence_level: primary
+    id: org.superior-plating-technology-vietnam-co-ltd
+    name: Superior Plating Technology (Vietnam) Co., Ltd.
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: 新臺幣200,000仟元
+    as_of: '2026-04-13'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 董事會通過越南子公司設立案
+    details:
+    - 董事會通過越南子公司設立案
+    - 越南子公司現金增資
+    edge: e82ba3a71992c
+    event_date: '2025-11-14'
+    events:
+    - amount: 美金1,000仟元
+      detail: 越南子公司現金增資
+      event_date: '2026-04-13'
+    - amount: 新臺幣200,000仟元
+      detail: 董事會通過越南子公司設立案
+      event_date: '2025-11-14'
+    evidence_level: primary
+    id: org.superior-technology-vietnam
+    name: Superior Technology Vietnam Co., Ltd
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+unresolved_mentions:
+- 2025年度合併財報主要客戶附註的客戶E、C及F（連續鍍珍珠鎳）及客戶B（電鍍…
+- 美系手機品牌的消費性電子表面處理客戶及其實際下單法人
+- 高速光收發模組電鍍的具體下單法人
+- 越南子公司首批AI水冷快接頭客戶
+- 無電解鎳原料的國內外合格供應商
 website: https://superiortec.com/
 tax_id: '29061764'
 incorporated: '2008-09-24'
 listed: '2015-03-30'
-as_of: '2026-10-23'
+as_of: '2026-12-27'
 confidence: ai_cross_checked
 has_research: true
 evidence:
-  tw.8431#e1:
-    locator: 印刷頁69，營業比重；單位為新台幣仟元、%
+  tw.8431#e01:
+    locator: 第54頁，附註二五收入，114年度加工服務及合計欄均為1,055,636仟元
+    published_date: '2026-03-31'
+    publisher: 匯鑽科技股份有限公司
+    quote_check: found
+    title: 114及113年度合併財務報告暨會計師查核報告
+    url: https://superiortec.com/articles/dl/191
+  tw.8431#e02:
+    locator: 第54頁，附註二五，客戶合約之說明
+    published_date: '2026-03-31'
+    publisher: 匯鑽科技股份有限公司
+    quote_check: not_found
+    title: 114及113年度合併財務報告暨會計師查核報告
+    url: https://superiortec.com/articles/dl/191
+  tw.8431#e03:
+    locator: 董事長媒體交流會及消費性產品營收比重
+    published_date: '2026-06-15'
+    publisher: 聯合報
+    quote_check: found
+    title: 匯鑽科轉型 擴大AI液冷散熱、CPO光通訊與AI資料中心硬碟布局
+    url: https://udn.com/news/story/7240/9567780
+  tw.8431#e04:
+    locator: 董事長說明消費性電子產品表面處理業務
+    published_date: '2026-06-15'
+    publisher: 中央社
+    quote_check: found
+    title: 匯鑽科泰國新廠年底投產　擴大AI、CPO產品布局
+    url: https://www.cna.com.tw/news/afe/202606150279.aspx
+  tw.8431#e05:
+    locator: 營運概況，市場之未來供需狀況與成長性
     published_date: null
     publisher: 匯鑽科技股份有限公司
     quote_check: found
-    title: 匯鑽科技股份有限公司114年度年報
-    url: https://superiortec.com/articles/dl/180
-  tw.8431#e10:
-    locator: 印刷頁10，附註四、3（2）列入合併財務報告之子公司
-    published_date: null
-    publisher: 匯鑽科技股份有限公司
-    quote_check: found
-    title: 匯鑽科技股份有限公司及子公司115年第二季合併財務報告
-    url: https://superiortec.com/articles/dl/189
-  tw.8431#e11:
-    locator: 印刷頁11，附註四、3（2）列入合併財務報告之子公司，SPTH Seychelles持有列
-    published_date: null
-    publisher: 匯鑽科技股份有限公司
-    quote_check: found
-    title: 匯鑽科技股份有限公司及子公司115年第二季合併財務報告
-    url: https://superiortec.com/articles/dl/189
-  tw.8431#e12:
-    locator: 印刷頁10，附註四、3（2）列入合併財務報告之子公司
-    published_date: null
-    publisher: 匯鑽科技股份有限公司
-    quote_check: found
-    title: 匯鑽科技股份有限公司及子公司115年第二季合併財務報告
-    url: https://superiortec.com/articles/dl/189
-  tw.8431#e2:
-    locator: 公司介紹／主要業務
-    published_date: null
-    publisher: 匯鑽科技股份有限公司
-    quote_check: found
-    title: 公司介紹
-    url: https://superiortec.com/about-superior-company-intro
-  tw.8431#e3:
-    locator: 印刷頁69，公司目前之商品（服務）項目
-    published_date: null
-    publisher: 匯鑽科技股份有限公司
-    quote_check: found
-    title: 匯鑽科技股份有限公司114年度年報
-    url: https://superiortec.com/articles/dl/180
-  tw.8431#e4:
-    locator: 頁尾／匯鑽集團
+    title: 111年度年報
+    url: https://www.thesuperiorplating.com/articles/dl/116
+  tw.8431#e06:
+    locator: 首頁，匯鑽集團
     published_date: null
     publisher: 匯鑽科技股份有限公司
     quote_check: found
     title: 匯鑽科技股份有限公司
     url: https://superiortec.com/
-  tw.8431#e5:
-    locator: 水冷散熱分岐管／描述
+  tw.8431#e07:
+    locator: 泰國廠硬碟業務
+    published_date: '2026-04-20'
+    publisher: 鉅亨網
+    quote_check: found
+    title: 匯鑽科AI矽光子接單加速且水冷散熱組件自主生產 泰國新增產能將動工
+    url: https://m.cnyes.com/news/print/6425837
+  tw.8431#e08:
+    locator: 泰國大城新廠動土及既有廠區新增產線
+    published_date: '2026-04-28'
+    publisher: 自由時報
+    quote_check: found
+    title: 攻高階CPO光通訊商機 匯鑽科泰國新廠一期今年完成
+    url: https://ec.ltn.com.tw/article/breakingnews/5418560
+  tw.8431#e09:
+    locator: 匯鑽的核心壁壘，AI光模塊技術方向
+    published_date: '2026-07-21'
+    publisher: 匯鑽科技股份有限公司
+    quote_check: not_found
+    title: 2026年7月21日法人說明會簡報
+    url: https://superiortec.com/articles/dl/178
+  tw.8431#e10:
+    locator: AI晶片水冷板局部鍍鎳鍍金，鍍層邏輯
+    published_date: '2026-07-21'
+    publisher: 匯鑽科技股份有限公司
+    quote_check: not_found
+    title: 2026年7月21日法人說明會簡報
+    url: https://superiortec.com/articles/dl/178
+  tw.8431#e11:
+    locator: 董事長說明水冷板加工及AI伺服器客戶需求
+    published_date: '2026-06-15'
+    publisher: 中央社
+    quote_check: found
+    title: 匯鑽科泰國新廠年底投產　擴大AI、CPO產品布局
+    url: https://www.cna.com.tw/news/afe/202606150279.aspx
+  tw.8431#e12:
+    locator: 越南寧平廠出貨及精密機加工
+    published_date: '2026-06-17'
+    publisher: MoneyDJ理財網
+    quote_check: found
+    title: 匯鑽科攻AI液冷/光通訊，下半年續擴產迎商機
+    url: https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=22ab94dc-c4a6-4467-ba8f-6e6909f6540b
+  tw.8431#e13:
+    locator: 第3段，Apple Type-C連接線表面處理
+    published_date: '2024-10-29'
+    publisher: 時報資訊（元大證券刊載）
+    quote_check: not_found
+    title: 《其他電》獲陸手機品牌廠訂單 匯鑽科Q4看俏
+    url: https://www.yuanta.com.tw/eYuanta/Securities/News/GetAPItem?Type=StockTodayNews&id=202410290091833
+  tw.8431#e14:
+    locator: 使命和願景，技術驅動
+    published_date: '2026-07-21'
+    publisher: 匯鑽科技股份有限公司
+    quote_check: not_found
+    title: 2026年7月21日法人說明會簡報
+    url: https://superiortec.com/articles/dl/178
+  tw.8431#e15:
+    locator: 技術布局段落
+    published_date: '2026-04-29'
+    publisher: MoneyDJ理財網
+    quote_check: found
+    title: 匯鑽科聚焦光通訊與高階硬碟，年底產能拚翻倍
+    url: https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=99ff358b-e3a3-4258-9eb8-e19fad778bc5
+  tw.8431#e16:
+    locator: 營運概況，競爭情形，硬碟機零組件表面處理
     published_date: null
     publisher: 匯鑽科技股份有限公司
     quote_check: found
-    title: 表面處理製程－水冷散熱分岐管
-    url: https://superiortec.com/surface-process-product-detail/22
-  tw.8431#e6:
-    locator: 水冷接頭／描述
-    published_date: null
+    title: 111年度年報
+    url: https://www.thesuperiorplating.com/articles/dl/116#page=77
+  tw.8431#e17:
+    locator: 專訪前言，硬碟客戶
+    published_date: '2015-03-19'
+    publisher: 理財周刊（ENews刊載）
+    quote_check: unreachable
+    title: 匯鑽科獨家技術取得美大廠認可
+    url: https://enews.tw/Article/269709
+  tw.8431#e18:
+    locator: 終端客戶投影片，第一排Seagate及Western Digital標誌，第四排HONOR標誌
+    published_date: '2026-07-21'
+    publisher: 匯鑽科技股份有限公司
+    quote_check: not_found
+    title: 2026年7月21日法人說明會簡報
+    url: https://superiortec.com/articles/dl/178
+  tw.8431#e19:
+    locator: 榮耀V3電池艙蓋板訂單及量產
+    published_date: '2024-10-29'
+    publisher: 時報資訊（元大證券刊載）
+    quote_check: not_found
+    title: 《其他電》獲陸手機品牌廠訂單 匯鑽科Q4看俏
+    url: https://www.yuanta.com.tw/eYuanta/Securities/News/GetAPItem?Type=StockTodayNews&id=202410290091833
+  tw.8431#e20:
+    locator: 第11頁，附註四，SPTH Seychelles持有泰國子公司75%的表面處理營運公司列
+    published_date: '2026-08-13'
     publisher: 匯鑽科技股份有限公司
     quote_check: found
-    title: 表面處理製程－水冷接頭
-    url: https://superiortec.com/surface-process-product-detail/21
-  tw.8431#e7:
-    locator: 印刷頁4，研究發展狀況
-    published_date: null
+    title: 115年第二季合併財務報告暨會計師核閱報告
+    url: https://superiortec.com/articles/dl/189#page=13
+  tw.8431#e21:
+    locator: 第10頁，列入合併財務報告之子公司，越南表面處理營運公司列
+    published_date: '2026-08-13'
     publisher: 匯鑽科技股份有限公司
     quote_check: found
-    title: 匯鑽科技股份有限公司114年度年報
-    url: https://superiortec.com/articles/dl/180
-  tw.8431#e8:
-    locator: 印刷頁10，附註四、3（2）列入合併財務報告之子公司
-    published_date: null
+    title: 115年第二季合併財務報告暨會計師核閱報告
+    url: https://superiortec.com/articles/dl/189#page=12
+  tw.8431#e22:
+    locator: 第10頁，列入合併財務報告之子公司，SP BVI及EMCI Samoa列
+    published_date: '2026-08-13'
     publisher: 匯鑽科技股份有限公司
     quote_check: found
-    title: 匯鑽科技股份有限公司及子公司115年第二季合併財務報告
-    url: https://superiortec.com/articles/dl/189
-  tw.8431#e9:
-    locator: 印刷頁10，附註四、3（2）列入合併財務報告之子公司
-    published_date: null
+    title: 115年第二季合併財務報告暨會計師核閱報告
+    url: https://superiortec.com/articles/dl/189#page=12
+  tw.8431#e23:
+    locator: 第10頁，列入合併財務報告之子公司，匯鑽香港及匯鑽深圳列
+    published_date: '2026-08-13'
     publisher: 匯鑽科技股份有限公司
     quote_check: found
-    title: 匯鑽科技股份有限公司及子公司115年第二季合併財務報告
-    url: https://superiortec.com/articles/dl/189
+    title: 115年第二季合併財務報告暨會計師核閱報告
+    url: https://superiortec.com/articles/dl/189#page=12
+  tw.8431#e24:
+    locator: 第10頁，列入合併財務報告之子公司，頂群深圳列
+    published_date: '2026-08-13'
+    publisher: 匯鑽科技股份有限公司
+    quote_check: found
+    title: 115年第二季合併財務報告暨會計師核閱報告
+    url: https://superiortec.com/articles/dl/189#page=12
+  tw.8431#e25:
+    locator: 第10至11頁，列入合併財務報告之子公司，SPTH Seychelles及其泰國子公司
+    published_date: '2026-08-13'
+    publisher: 匯鑽科技股份有限公司
+    quote_check: found
+    title: 115年第二季合併財務報告暨會計師核閱報告
+    url: https://superiortec.com/articles/dl/189#page=12
+  tw.8431#e26:
+    locator: 第35頁，附註十二，子公司備註7
+    published_date: '2026-03-31'
+    publisher: 匯鑽科技股份有限公司
+    quote_check: found
+    title: 114及113年度合併財務報告暨會計師查核報告
+    url: https://superiortec.com/articles/dl/191#page=35
+  tw.8431#e27:
+    locator: 第35頁，附註十二，子公司備註5
+    published_date: '2026-03-31'
+    publisher: 匯鑽科技股份有限公司
+    quote_check: found
+    title: 114及113年度合併財務報告暨會計師查核報告
+    url: https://superiortec.com/articles/dl/191#page=35
+  tw.8431#e28:
+    locator: 公告第1、5、6、10項
+    published_date: '2025-06-30'
+    publisher: 公開資訊觀測站（鉅亨網轉載）
+    quote_check: found
+    title: 匯鑽科代子公司頂群科技（深圳）有限公司公告向關係人取得廠房之使用權資產
+    url: https://news.cnyes.com/news/id/6044139
+  tw.8431#e29:
+    locator: 公告標題及第5項交易總金額
+    published_date: '2025-06-30'
+    publisher: 公開資訊觀測站（鉅亨網轉載）
+    quote_check: found
+    title: 匯鑽科代子公司頂群科技（深圳）有限公司公告向關係人取得廠房之使用權資產
+    url: https://news.cnyes.com/news/id/6044139
+  tw.8431#e30:
+    locator: 公告第1至4項及第9項，暫定名稱、交易總金額及依需求分次投資
+    published_date: '2025-05-09'
+    publisher: 公開資訊觀測站（鉅亨網轉載）
+    quote_check: found
+    title: 匯鑽科公告本公司董事會決議通過新設越南子公司
+    url: https://news.cnyes.com/news/id/5972101
+  tw.8431#e31:
+    locator: 公告第1至5項
+    published_date: '2025-11-14'
+    publisher: 公開資訊觀測站（鉅亨網轉載）
+    quote_check: found
+    title: 匯鑽科公告董事會通過新設越南子公司案
+    url: https://m.cnyes.com/news/id/6238684
+  tw.8431#e32:
+    locator: 第11頁，附註四，子公司註7
+    published_date: '2026-08-13'
+    publisher: 匯鑽科技股份有限公司
+    quote_check: found
+    title: 115年第二季合併財務報告暨會計師核閱報告
+    url: https://superiortec.com/articles/dl/189#page=13
+  tw.8431#e33:
+    locator: 公告第5項，泰國營運子公司及增資金額
+    published_date: '2025-11-14'
+    publisher: 公開資訊觀測站（MoneyDJ理財網轉載）
+    quote_check: found
+    title: 匯鑽科公告董事會通過增資泰國子公司案
+    url: https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=35e2e0bb-06e0-4dfd-affb-f07147ac5c9a
+  tw.8431#e34:
+    locator: 公告第5項交易總金額、第30項間接增資架構
+    published_date: '2025-12-04'
+    publisher: 公開資訊觀測站（MoneyDJ理財網轉載）
+    quote_check: found
+    title: 匯鑽科公告董事會通過增資泰國子公司案（補充說明）
+    url: https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=7a79f73d-b573-4a41-888e-907e9f9b13b1
+  tw.8431#e35:
+    locator: 第11頁，附註四，子公司註6
+    published_date: '2026-08-13'
+    publisher: 匯鑽科技股份有限公司
+    quote_check: found
+    title: 115年第二季合併財務報告暨會計師核閱報告
+    url: https://superiortec.com/articles/dl/189#page=13
+  tw.8431#e36:
+    locator: 公告第5項，合資設立及原始投資金額
+    published_date: '2021-03-23'
+    publisher: 公開資訊觀測站（MoneyDJ理財網轉載）
+    quote_check: found
+    title: 匯鑽科董事會通過與艾姆勒合資設立長鑽科技，並與長榮航太科技簽訂合資意向書
+    url: https://www.moneydj.com/KMDJ/news/newsviewer.aspx?a=ae619016-afc8-44c6-b9ba-28c6232f1599
+  tw.8431#e37:
+    locator: 第41頁，附註十三，長鑽科技現金增資及轉列關聯企業
+    published_date: '2026-03-31'
+    publisher: 匯鑽科技股份有限公司
+    quote_check: found
+    title: 114及113年度合併財務報告暨會計師查核報告
+    url: https://superiortec.com/articles/dl/191
+  tw.8431#e38:
+    locator: 首段，新廠動土與第一期建廠及設備預算
+    published_date: '2026-04-29'
+    publisher: MoneyDJ理財網
+    quote_check: found
+    title: 匯鑽科聚焦光通訊與高階硬碟，年底產能拚翻倍
+    url: https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=99ff358b-e3a3-4258-9eb8-e19fad778bc5

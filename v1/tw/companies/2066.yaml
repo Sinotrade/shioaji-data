@@ -8,31 +8,48 @@ industry:
   l0_code: '05'
   l0_name: 電機機械
   l0_name_en: Electric Machinery
-  l1: materials
-  l1_name: 原物料
-  l1_name_en: Materials
-  l2: mat.metals
-  l2_name: 金屬
-  l2_name_en: Metals
-  l3: metal.fasteners
-  l3_name: 螺絲螺帽與金屬製品
-  l3_name_en: Fasteners & Metal Products
-chain: chain.steel
+  l1: auto
+  l1_name: 汽車與運具
+  l1_name_en: Automotive & Mobility
+  l2: auto.vehicles
+  l2_name: 汽機車
+  l2_name_en: Autos & Motorcycles
+  l3: auto.parts
+  l3_name: 汽車零組件
+  l3_name_en: Auto Parts
+chain: chain.auto
 chain_stage:
   agreement: both
   also: []
-  reason: 主要製造螺絲、螺栓、螺帽及沖壓與機械加工零件，屬下游金屬製品。
-  stage: downstream
-  stage_name: 金屬製品與螺絲
-  tier: downstream
-primary_chain_position: downstream
-summary_short: 製造銷售螺絲、螺帽等扣件與沖壓、機械加工零件。
-summary_long: 世德以金屬扣件與加工零件的製造及銷售為主要業務，產品包括螺絲、螺栓、螺帽、塞子、鋁製滑塊，以及沖壓與機械加工件。官網產品目錄列有六角螺栓、油封螺帽等品項。公司2025年法說資料列有電動車業務，並展示特殊客製化零件的生產能力。集團旗下德國子公司 Max Mothes GmbH 從事機械零件及螺絲的生產與銷售，法說簡報另展示該子公司的車削、銑削及整合加工能力。
+  reason: 金屬零件占營收95.46%，主要製造供應汽車原廠的扣件與精密零組件。
+  stage: parts
+  stage_name: 汽車零組件與模組
+  tier: midstream
+primary_chain_position: midstream
+summary_short: 按單生產金屬扣件與精密零件，主要供應汽車原廠市場。
+summary_long: 世德按訂單生產扣件與零組件，主要應用於汽車工業，終端市場包括美國、歐洲與日本車廠。2025年金屬零件占營業比重95.46%。主要原料為盤元，同年向中鋼進貨占全年進貨淨額14.83%。公司法說資料曾列通用、克萊斯勒與特斯拉為一階供應對象，並在年報列出與客戶共同開發電動車專用扣件的計畫。世德全資持有德國Max Mothes GmbH，透過其美國轉投資事業布局製造與銷售，集團於2024年以650萬美元取得密西根州的既有廠房與土地。
+segments:
+- evidence_ids:
+  - e03
+  id: metal_parts
+  name: 金屬零件
+  period: '2025'
+  revenue_share_pct: 95.46
+- evidence_ids:
+  - e05
+  id: other
+  name: 其他
+  period: '2025'
+  revenue_share_pct: 4.54
 main_theme: theme.ev
 themes:
 - also: []
   stage: parts
   theme: theme.ev
+  tier: midstream
+- also: []
+  stage: parts
+  theme: theme.tesla
   tier: midstream
 relations:
   competitors:
@@ -50,13 +67,141 @@ relations:
     share_basis: null
     share_pct: null
     weight: 1
-  subsidiaries:
-  - as_of: '2025-12-10'
+  customers:
+  - as_of: 2025-12
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 德國子公司；機械零件及螺絲生產與銷售
+    detail: 建設資材委託製造
     details:
-    - 德國子公司；機械零件及螺絲生產與銷售
+    - 建設資材委託製造
+    edge: eaf97c2e892d1
+    evidence_level: primary
+    id: jp.5959
+    name: 岡部株式会社
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2022-05
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 一階車用扣件供應
+    details:
+    - 一階車用扣件供應
+    edge: e432912577dec
+    evidence_level: primary
+    id: org.chrysler
+    name: Chrysler
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2024-09
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 一階車用扣件供應
+    details:
+    - 一階車用扣件供應
+    edge: e889397d89f4b
+    evidence_level: primary
+    id: us.GM
+    name: GM
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2022-05
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 電動車特殊扣件與零件
+    details:
+    - 電動車特殊扣件與零件
+    edge: ecd070a585ebe
+    evidence_level: primary
+    id: us.TSLA
+    name: Tesla
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  partners:
+  - as_of: 2022-05
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 電動車零組件專案
+    details:
+    - 電動車零組件專案
+    edge: e78511042b6f0
+    evidence_level: primary
+    id: eu.BMW
+    name: ＢＭＷ
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2022-05
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 電動車零組件專案
+    details:
+    - 電動車零組件專案
+    edge: eba9fa3637f5d
+    evidence_level: primary
+    id: eu.MBG
+    name: Daimler
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  subsidiaries:
+  - as_of: '2026-09-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 德國機械零件及螺絲銷售公司
+    details:
+    - 德國機械零件及螺絲銷售公司
+    edge: e775b69b9dc84
+    evidence_level: primary
+    id: org.beco-gmbh
+    name: Beco GmbH
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-09-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 土耳其銷售公司
+    details:
+    - 土耳其銷售公司
+    edge: ea8be7e8d97d2
+    evidence_level: primary
+    id: org.max-mothes-baglanti-elemanlari
+    name: Max Mothes Baglanti Elemanlari Tic. Ltd. Sti.
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-09-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 美國銷售公司
+    details:
+    - 美國銷售公司
+    edge: e1cec71f5ca2c
+    evidence_level: primary
+    id: org.max-mothes-fasteners-llc
+    name: Max Mothes Fasteners LLC
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-09-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 德國製造及銷售子公司
+    details:
+    - 德國製造及銷售子公司
     edge: e5ce7552ef260
     evidence_level: primary
     id: org.max-mothes-gmbh
@@ -65,83 +210,434 @@ relations:
     share_basis: null
     share_pct: null
     weight: 1
+  - as_of: '2026-09-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 美國控股公司
+    details:
+    - 美國控股公司
+    edge: e61b3a59f5257
+    evidence_level: primary
+    id: org.max-mothes-llc
+    name: Max Mothes LLC
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-09-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 美國製造及銷售公司
+    details:
+    - 美國製造及銷售公司
+    edge: e34cbc5a70217
+    evidence_level: primary
+    id: org.max-mothes-manufacturing-llc
+    name: Max Mothes Manufacturing LLC
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  suppliers:
+  - as_of: 2025-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 盤元
+    details:
+    - 盤元
+    edge: e2025d18754b4
+    evidence_level: primary
+    id: tw.2002
+    name: 中鋼
+    ranking_basis: disclosed
+    share_basis: purchases
+    share_pct: 14.83
+    weight: 1
+  transactions:
+  - amount: 180萬歐元
+    as_of: '2025-12-17'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 德國子公司轉投資案
+    details:
+    - 德國子公司轉投資案
+    edge: e7a22f315f71b
+    event_date: '2025-12-17'
+    events:
+    - amount: 180萬歐元
+      detail: 德國子公司轉投資案
+      event_date: '2025-12-17'
+    evidence_level: primary
+    id: org.beco-gmbh
+    name: Beco GmbH
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: null
+    as_of: '2025-11-17'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 收購德國扣件業務
+    details:
+    - 收購德國扣件業務
+    edge: ecb7518a8eceb
+    event_date: '2025-11-17'
+    events:
+    - amount: null
+      detail: 收購德國扣件業務
+      event_date: '2025-11-17'
+    evidence_level: primary
+    id: org.beco-metallteile-handels-gmbh
+    name: Beco Metallteile-Handels GmbH
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: 貳佰萬歐元
+    as_of: '2025-12-17'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 德國子公司現金增資
+    details:
+    - 德國子公司現金增資
+    edge: eb9774552abb8
+    event_date: '2025-12-17'
+    events:
+    - amount: 貳佰萬歐元
+      detail: 德國子公司現金增資
+      event_date: '2025-12-17'
+    evidence_level: primary
+    id: org.max-mothes-gmbh
+    name: Max Mothes GmbH
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: 1,500萬美元（預計）
+    as_of: '2025-05-13'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 美國控股公司設立投資案
+    details:
+    - 美國控股公司設立投資案
+    - 美國子公司債權轉增資及現金增資
+    edge: e5c22ddf8745b
+    event_date: '2024-01-11'
+    events:
+    - amount: 美金15,000仟元以內
+      detail: 美國子公司債權轉增資及現金增資
+      event_date: '2025-05-13'
+    - amount: 1,500萬美元（預計）
+      detail: 美國控股公司設立投資案
+      event_date: '2024-01-11'
+    evidence_level: primary
+    id: org.max-mothes-llc
+    name: Max Mothes LLC
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: 650萬美元
+    as_of: '2024-02-23'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 取得密西根州Fraser既有廠房與土地
+    details:
+    - 取得密西根州Fraser既有廠房與土地
+    edge: e8db9be528a31
+    event_date: '2024-02-23'
+    events:
+    - amount: 650萬美元
+      detail: 取得密西根州Fraser既有廠房與土地
+      event_date: '2024-02-23'
+    evidence_level: primary
+    id: org.ub-ii-m-p-pumps-llc
+    name: UB II (M P PUMPS), LLC
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
 unresolved_mentions:
-- 2025年法說列示美國子公司「MMM/ IAA」，未能由可讀取的近期第一手資料…
+- 2025年度年報主要銷貨客戶表所列A公司，占全年銷貨淨額12.35%。
+- 年報所稱共同開發電動車專用扣件的客戶。
+- 福特與豐田二階供應所經由的一階採購商。
 website: www.sumeeko.com
 tax_id: '22546808'
 incorporated: '1988-01-29'
 listed: '2013-09-24'
-as_of: '2026-10-23'
+as_of: '2026-12-27'
 confidence: ai_cross_checked
 has_research: true
 evidence:
-  tw.2066#e1:
-    locator: 首頁產品介紹
-    published_date: null
+  tw.2066#e02:
+    locator: 第44頁，目前主要產品及服務項目
+    published_date: '2026-06-05'
+    publisher: 世德工業股份有限公司
+    quote_check: unreachable
+    title: 世德工業股份有限公司一一四年度年報
+    url: https://financialfilings.com/filings/company-372/annual-report/2026/49298736/
+  tw.2066#e03:
+    locator: 第44頁，營業比重表，金屬零件列114年度欄
+    published_date: '2026-06-05'
+    publisher: 世德工業股份有限公司
+    quote_check: unreachable
+    title: 世德工業股份有限公司一一四年度年報
+    url: https://financialfilings.com/filings/company-372/annual-report/2026/49298736/
+  tw.2066#e04:
+    locator: 第49頁，主要產品之重要用途
+    published_date: '2026-06-05'
+    publisher: 世德工業股份有限公司
+    quote_check: unreachable
+    title: 世德工業股份有限公司一一四年度年報
+    url: https://financialfilings.com/filings/company-372/annual-report/2026/49298736/
+  tw.2066#e05:
+    locator: 第44頁，營業比重表，其他列114年度欄
+    published_date: '2026-06-05'
+    publisher: 世德工業股份有限公司
+    quote_check: unreachable
+    title: 世德工業股份有限公司一一四年度年報
+    url: https://financialfilings.com/filings/company-372/annual-report/2026/49298736/
+  tw.2066#e06:
+    locator: 第44頁，所營業務之主要內容
+    published_date: '2026-06-05'
+    publisher: 世德工業股份有限公司
+    quote_check: unreachable
+    title: 世德工業股份有限公司一一四年度年報
+    url: https://financialfilings.com/filings/company-372/annual-report/2026/49298736/
+  tw.2066#e07:
+    locator: 第50頁，主要供應商資料表後說明
+    published_date: '2026-06-05'
+    publisher: 世德工業股份有限公司
+    quote_check: unreachable
+    title: 世德工業股份有限公司一一四年度年報
+    url: https://financialfilings.com/filings/company-372/annual-report/2026/49298736/
+  tw.2066#e08:
+    locator: 第49至50頁，主要原料供應狀況及主要供應商表，中鋼列114年進貨占比欄
+    published_date: '2026-08-18'
+    publisher: 世德工業股份有限公司
+    quote_check: unreachable
+    title: 世德工業股份有限公司一一四年度年報修訂本
+    url: https://financialfilings.com/filings/company-372/annual-report/2026/56507247/
+  tw.2066#e09:
+    locator: 公司簡介，Group Profile
+    published_date: '2022-05-23'
     publisher: 世德工業股份有限公司
     quote_check: found
-    title: 世德工業－SUMEEKO
-    url: https://www.sumeeko.com/
+    title: 世德工業2022年5月法人說明會簡報
+    url: https://www.sumeeko.com/wp-content/uploads/2025/11/11105%E6%B3%95%E8%AA%AA.pdf#page=4
   tw.2066#e10:
-    locator: PDF第12頁，MaxMothes production capability
-    published_date: '2025-12-10'
+    locator: 公司簡介，Group Profile
+    published_date: '2022-05-23'
     publisher: 世德工業股份有限公司
     quote_check: found
-    title: 世德工業股份有限公司法人說明會2025.12.10
-    url: https://www.sumeeko.com/wp-content/uploads/2025/11/11412%E6%B3%95%E8%AA%AA.pdf
-  tw.2066#e2:
-    locator: 螺絲與螺栓產品目錄
+    title: 世德工業2022年5月法人說明會簡報
+    url: https://www.sumeeko.com/wp-content/uploads/2025/11/11105%E6%B3%95%E8%AA%AA.pdf#page=4
+  tw.2066#e11:
+    locator: 公司簡介，Group Profile
+    published_date: '2022-05-23'
+    publisher: 世德工業股份有限公司
+    quote_check: found
+    title: 世德工業2022年5月法人說明會簡報
+    url: https://www.sumeeko.com/wp-content/uploads/2025/11/11105%E6%B3%95%E8%AA%AA.pdf#page=4
+  tw.2066#e12:
+    locator: 內文，世德業務及客戶段落
+    published_date: '2024-09-12'
+    publisher: MoneyDJ理財網
+    quote_check: found
+    title: 世德攜手調查局簽MOU 提升資安/營業秘密保護
+    url: https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=978d6b48-cb6d-44fc-8444-df7b1d9d5c94
+  tw.2066#e13:
+    locator: 第2題，跨入汽車扣件的契機
+    published_date: '2015-12-01'
+    publisher: Fastener World 惠達
+    quote_check: found
+    title: 專訪 世德工業股份有限公司 陳光裕董事長
+    url: https://www.fastener-world.com/zh/article/4378.html
+  tw.2066#e14:
+    locator: 第3頁，公司簡介－重要里程碑，2011年條目
+    published_date: null
+    publisher: 世德工業股份有限公司
+    quote_check: not_found
+    title: 世德工業2016年5月法人說明會簡報
+    url: https://ic.tpex.org.tw/uploads/2066/b03102057ef0393e8553789817c87aa7ec2e284d.pdf#page=4
+  tw.2066#e15:
+    locator: 只做特殊品，產出電動車數百種螺絲
+    published_date: '2020-08-10'
+    publisher: 天下雜誌
+    quote_check: found
+    title: 再盧的客戶都難不倒它！世德把螺絲做到精品等級，特斯拉也下單
+    url: https://www.cw.com.tw/article/5101463
+  tw.2066#e16:
+    locator: 公司簡介，Group Profile
+    published_date: '2022-05-23'
+    publisher: 世德工業股份有限公司
+    quote_check: found
+    title: 世德工業2022年5月法人說明會簡報
+    url: https://www.sumeeko.com/wp-content/uploads/2025/11/11105%E6%B3%95%E8%AA%AA.pdf#page=4
+  tw.2066#e17:
+    locator: MMG/Germany，Strong relationship to Industry
+    published_date: '2022-05-23'
+    publisher: 世德工業股份有限公司
+    quote_check: found
+    title: 世德工業2022年5月法人說明會簡報
+    url: https://www.sumeeko.com/wp-content/uploads/2025/11/11105%E6%B3%95%E8%AA%AA.pdf
+  tw.2066#e18:
+    locator: 收購德廠，版圖擴至歐系車
+    published_date: '2020-08-10'
+    publisher: 天下雜誌
+    quote_check: found
+    title: 再盧的客戶都難不倒它！世德把螺絲做到精品等級，特斯拉也下單
+    url: https://www.cw.com.tw/article/5101463
+  tw.2066#e19:
+    locator: 特定投資株式表，世徳工業股份有限公司列，保有目的欄
+    published_date: '2026-03-26'
+    publisher: 岡部株式会社
+    quote_check: found
+    title: 岡部株式会社2025年12月期有価証券報告書
+    url: https://regfis.com/reports/20260326_S100XUL3_E01412_null_010_030000_120
+  tw.2066#e20:
+    locator: 第47頁，中長期發展計劃
+    published_date: '2026-06-05'
+    publisher: 世德工業股份有限公司
+    quote_check: unreachable
+    title: 世德工業股份有限公司一一四年度年報
+    url: https://financialfilings.com/filings/company-372/annual-report/2026/49298736/
+  tw.2066#e21:
+    locator: 第10頁，列入合併財務報告之子公司表，投資公司為本公司，子公司為Max Mothes GmbH，115.9.30持股欄為100%
+    published_date: '2026-11-13'
+    publisher: 世德工業股份有限公司
+    quote_check: unreachable
+    title: 世德工業及子公司一一五年第三季合併財務報告
+    url: https://financialfilings.com/filings/company-372/interim-quarterly-report/2026/76217570/
+  tw.2066#e22:
+    locator: 第10頁，子公司表，投資公司為Max Mothes GmbH，子公司為Max Mothes LLC，業務性質為控股公司、持股100%
+    published_date: '2026-11-13'
+    publisher: 世德工業股份有限公司
+    quote_check: unreachable
+    title: 世德工業及子公司一一五年第三季合併財務報告
+    url: https://financialfilings.com/filings/company-372/interim-quarterly-report/2026/76217570/
+  tw.2066#e23:
+    locator: 第10頁，子公司表，投資公司為Max Mothes LLC，子公司為Max Mothes Manufacturing LLC，持股100%
+    published_date: '2026-11-13'
+    publisher: 世德工業股份有限公司
+    quote_check: unreachable
+    title: 世德工業及子公司一一五年第三季合併財務報告
+    url: https://financialfilings.com/filings/company-372/interim-quarterly-report/2026/76217570/
+  tw.2066#e24:
+    locator: 第10頁，子公司表，投資公司為Max Mothes LLC，子公司為Max Mothes Fasteners LLC，持股100%
+    published_date: '2026-11-13'
+    publisher: 世德工業股份有限公司
+    quote_check: unreachable
+    title: 世德工業及子公司一一五年第三季合併財務報告
+    url: https://financialfilings.com/filings/company-372/interim-quarterly-report/2026/76217570/
+  tw.2066#e25:
+    locator: 第10頁子公司表及第36頁轉投資事業表，土耳其銷售公司列
+    published_date: '2026-11-13'
+    publisher: 世德工業股份有限公司
+    quote_check: unreachable
+    title: 世德工業及子公司一一五年第三季合併財務報告
+    url: https://financialfilings.com/filings/company-372/interim-quarterly-report/2026/76217570/
+  tw.2066#e26:
+    locator: 第10頁，子公司表，投資公司為Max Mothes GmbH，子公司為Beco GmbH，持股100%
+    published_date: '2026-11-13'
+    publisher: 世德工業股份有限公司
+    quote_check: unreachable
+    title: 世德工業及子公司一一五年第三季合併財務報告
+    url: https://financialfilings.com/filings/company-372/interim-quarterly-report/2026/76217570/
+  tw.2066#e27:
+    locator: 第10頁，Beco GmbH列，註1
+    published_date: '2026-11-13'
+    publisher: 世德工業股份有限公司
+    quote_check: unreachable
+    title: 世德工業及子公司一一五年第三季合併財務報告
+    url: https://financialfilings.com/filings/company-372/interim-quarterly-report/2026/76217570/
+  tw.2066#e28:
+    locator: 重大訊息第1至4項，標的、交易金額及關係
+    published_date: '2024-01-11'
+    publisher: 世德工業股份有限公司（鉅亨網轉載重大訊息）
+    quote_check: found
+    title: 世德代重要子公司MAX MOTHES GmbH公告轉投資設立美國子公司案
+    url: https://m.cnyes.com/news/print/5429867
+  tw.2066#e29:
+    locator: 首段
+    published_date: '2024-01-11'
+    publisher: 中央社
+    quote_check: found
+    title: 世德擴大美國業務 德國子公司在美投資4.6億元
+    url: https://www.cna.com.tw/news/afe/202401110272.aspx
+  tw.2066#e30:
+    locator: 合併基礎，Max Mothes LLC列，註2
     published_date: null
     publisher: 世德工業股份有限公司
     quote_check: found
-    title: Production－世德工業
-    url: https://www.sumeeko.com/production/
-  tw.2066#e3:
-    locator: 螺帽產品目錄
+    title: 世德工業及子公司一一三年第二季合併財務報告
+    url: https://www.sumeeko.com/wp-content/uploads/2025/02/113-Second-Quarter-Consolidation-Financial-Statement.pdf#page=10
+  tw.2066#e31:
+    locator: 第12頁，34800 Bennett成交資料，Grantor與Grantee欄
     published_date: null
-    publisher: 世德工業股份有限公司
-    quote_check: found
-    title: Production－世德工業
-    url: https://www.sumeeko.com/production/
-  tw.2066#e4:
-    locator: 特殊零件產品目錄
+    publisher: City of Fraser
+    quote_check: unreachable
+    title: Fraser 2025 Detailed Sale Report
+    url: https://www.micityoffraser.com/DocumentCenter/View/3381/Sales-for-2025-Assessments--4-1-22-to-3-31-24#page=12
+  tw.2066#e32:
+    locator: 第1頁，FRASER，34800 BENNETT成交日及成交價欄
     published_date: null
-    publisher: 世德工業股份有限公司
+    publisher: City of Richmond
     quote_check: found
-    title: Production－世德工業
-    url: https://www.sumeeko.com/production/
-  tw.2066#e5:
-    locator: 特殊零件產品目錄
+    title: 2026 Industrial ECF Analysis
+    url: https://www.cityofrichmond.net/DocumentCenter/View/3831/2026-INDUSTRIAL-ECF-ANALYSIS#page=1
+  tw.2066#e33:
+    locator: 第2頁，Top Sales，MAX MOTHES買方列，地址欄
     published_date: null
-    publisher: 世德工業股份有限公司
+    publisher: Savills Research
     quote_check: found
-    title: Production－世德工業
-    url: https://www.sumeeko.com/production/
-  tw.2066#e6:
-    locator: PDF第18頁，In house production
-    published_date: '2025-12-10'
+    title: Detroit Q1 2024 Industrial Market Report
+    url: https://pdf.euro.savills.co.uk/usa/market-reports/mim-industrial-det-q1-2024.pdf#page=2
+  tw.2066#e34:
+    locator: 第56頁，未來一年投資計畫
+    published_date: '2026-06-05'
     publisher: 世德工業股份有限公司
+    quote_check: unreachable
+    title: 世德工業股份有限公司一一四年度年報
+    url: https://financialfilings.com/filings/company-372/annual-report/2026/49298736/
+  tw.2066#e35:
+    locator: 重大訊息，交付或付款條件及重要約定
+    published_date: '2025-05-13'
+    publisher: 世德工業股份有限公司（鉅亨網轉載重大訊息）
     quote_check: found
-    title: 世德工業股份有限公司法人說明會2025.12.10
-    url: https://www.sumeeko.com/wp-content/uploads/2025/11/11412%E6%B3%95%E8%AA%AA.pdf
-  tw.2066#e7:
-    locator: PDF第19頁，業務介紹
-    published_date: '2025-12-10'
-    publisher: 世德工業股份有限公司
+    title: 世德代子公司Max Mothes GmbH公告增資轉投資之Max Mothes LLC
+    url: https://news.cnyes.com/news/id/5977606
+  tw.2066#e36:
+    locator: 重大訊息第5及第6項
+    published_date: '2025-12-17'
+    publisher: 世德工業股份有限公司（MoneyDJ轉載重大訊息）
     quote_check: found
-    title: 世德工業股份有限公司法人說明會2025.12.10
-    url: https://www.sumeeko.com/wp-content/uploads/2025/11/11412%E6%B3%95%E8%AA%AA.pdf
-  tw.2066#e8:
-    locator: PDF第14頁，合併基礎之子公司表
+    title: 世德董事會決議現增德國子公司MMG，計200萬歐元
+    url: https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=a9c27f7d-e923-425f-a8f8-b550affa5ed3
+  tw.2066#e37:
+    locator: 重大訊息第5項，發生緣由
+    published_date: '2025-12-17'
+    publisher: 世德工業股份有限公司（鉅亨網轉載重大訊息）
+    quote_check: found
+    title: 世德代重要子公司MAX MOTHES GmbH公告轉投資設立德國子公司
+    url: https://news.cnyes.com/news/id/6278860
+  tw.2066#e38:
+    locator: 2025年11月17日新聞稿首段，買方與經濟生效日
+    published_date: '2025-11-21'
+    publisher: Brinkmann & Partner（INDat.info刊載）
+    quote_check: found
+    title: Erfolgreiche übertragende Sanierung und Verkauf der Beco Metallteile-Handels GmbH
+    url: https://www.indat.info/Meldungen/Pressemitteilungen-Insolvenz-Sanierung/Erfolgreiche-uebertragende-Sanierung-und-Verkauf-der-Beco-Metallteile-Handels-GmbH-b6adbd4d6918f9d5f202f5c200cfa389
+  tw.2066#e39:
+    locator: 新聞稿首段
     published_date: null
-    publisher: 世德工業股份有限公司
+    publisher: Max Mothes GmbH
     quote_check: found
-    title: 世德工業股份有限公司及子公司112年度合併財務報告
-    url: https://www.sumeeko.com/wp-content/uploads/2025/02/112-Fourth-Quarter-Consolidation-Financial-Statement.pdf
-  tw.2066#e9:
-    locator: PDF第8頁
-    published_date: '2025-12-10'
-    publisher: 世德工業股份有限公司
-    quote_check: found
-    title: 世德工業股份有限公司法人說明會2025.12.10
-    url: https://www.sumeeko.com/wp-content/uploads/2025/11/11412%E6%B3%95%E8%AA%AA.pdf
+    title: Acquisition by Max Mothes Gmbh completed
+    url: https://www.maxmothes.com/en/service/news/acquisition-by-max-mothes-gmbh-completed-143/

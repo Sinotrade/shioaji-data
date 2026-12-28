@@ -26,127 +26,696 @@ chain_stage:
   stage_name: 電路板與載板製造
   tier: midstream
 primary_chain_position: midstream
-summary_short: 松上集團以印刷電路板、磁性元件及運動護具的生產與銷售為主要收入來源。
-summary_long: 松上集團主要經營印刷電路板、磁性元件及運動護具。2025年合併營收中，印刷電路板占41.70%，為最大業務；磁性元件占35.34%，運動護具占22.86%，其他占0.10%。磁性元件涵蓋變壓器、線圈及電感器。年報列示印刷電路板應用包括AI伺服器電源模組與高頻高速低軌衛星天線板。子公司包括連盟興業與翔旭國際，其中翔旭國際從事運動護具業務。依全年營收結構，主要產業鏈位置為電路板製造。
+summary_short: 以印刷電路板製造及銷售為主，另有變壓器等磁性元件及運動護具業務。
+summary_long: 松上電子以印刷電路板為最大營收來源。2026 年前三季，印刷電路板占合併營收約 52.89%，變壓器事業占 29.61%，運動護具占 17.44%。電路板包括單面板、雙面板及多層板，應用於工業控制、車用電子、AI 伺服器電源模組與低軌衛星天線。磁性元件包括變壓器及線圈，運動護具由子公司翔旭國際產銷。松上於 2024 年收購閎民科技，取得半導體晶圓測試板及快樣板業務，並於 2025 年透過子公司松和投資收購荔浦大順科技股權，擴大印刷電路板產能。
 segments:
 - evidence_ids:
-  - e3
+  - e01
+  - e02
   id: pcb
   name: 印刷電路板
-  period: 2025年度
-  revenue_share_pct: 41.7
+  period: 2026 年前三季
+  revenue_share_pct: 52.89
 - evidence_ids:
-  - e3
-  id: magnetic
-  name: 磁性元件
-  period: 2025年度
-  revenue_share_pct: 35.34
+  - e01
+  - e04
+  id: magnetics
+  name: 變壓器事業（磁性元件）
+  period: 2026 年前三季
+  revenue_share_pct: 29.61
 - evidence_ids:
-  - e3
-  id: sports_protection
+  - e01
+  - e05
+  id: sports
   name: 運動護具
-  period: 2025年度
-  revenue_share_pct: 22.86
+  period: 2026 年前三季
+  revenue_share_pct: 17.44
 - evidence_ids:
-  - e3
+  - e01
   id: other
   name: 其他
-  period: 2025年度
-  revenue_share_pct: 0.1
-main_theme: theme.ai_server
+  period: 2026 年前三季
+  revenue_share_pct: 0.06
+main_theme: theme.ev
 themes:
 - also: []
-  stage: board_materials
+  stage: parts
+  theme: theme.ev
+  tier: midstream
+- also: []
+  stage: components
   theme: theme.ai_server
-  tier: upstream
+  tier: midstream
 - also: []
   stage: components
   theme: theme.leo_satellite
   tier: upstream
 relations:
-  subsidiaries:
-  - as_of: '2026-06-30'
+  customers:
+  - as_of: '2026-09-30'
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 運動護具產銷子公司
+    detail: 東莞聯橋電子的關係人銷貨
     details:
-    - 運動護具產銷子公司
-    edge: ee32c27f0b233
+    - 東莞聯橋電子的關係人銷貨
+    edge: ec8fbea46c689
     evidence_level: primary
-    id: org.翔旭國際股份有限公司
-    name: 翔旭國際股份有限公司
+    id: org.liang-dar-technology
+    name: 良達科技股份有限公司
+    ranking_basis: disclosed
+    share_basis: revenue
+    share_pct: 11.1
+    weight: 1
+  - as_of: '2026-09-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 集團關係人銷貨
+    details:
+    - 集團關係人銷貨
+    edge: ec3635c82ea1b
+    evidence_level: primary
+    id: org.huangjiang-dashun-electronics
+    name: 黃江大順電子有限公司
     ranking_basis: unranked
     share_basis: null
     share_pct: null
     weight: 1
-  - as_of: '2026-06-30'
+  subsidiaries:
+  - as_of: '2026-09-30'
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 印刷電路板產銷子公司
+    detail: 東莞印刷電路板產銷子公司
     details:
-    - 印刷電路板產銷子公司
-    edge: eead3ed22e391
+    - 東莞印刷電路板產銷子公司
+    edge: e38bb21f52d56
     evidence_level: primary
-    id: org.連盟興業股份有限公司
+    id: org.dongguan-lianqiao-electronics
+    name: 東莞聯橋電子有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-09-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 半導體晶圓測試板及快樣板
+    details:
+    - 半導體晶圓測試板及快樣板
+    edge: e96171938f338
+    evidence_level: primary
+    id: org.hong-min-technology
+    name: 閎民科技股份有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-09-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 台灣印刷電路板產銷子公司
+    details:
+    - 台灣印刷電路板產銷子公司
+    edge: e244a38ffde27
+    evidence_level: primary
+    id: org.lian-meng-industrial
     name: 連盟興業股份有限公司
     ranking_basis: unranked
     share_basis: null
     share_pct: null
     weight: 1
+  - as_of: '2026-09-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 廣西印刷電路板產銷子公司
+    details:
+    - 廣西印刷電路板產銷子公司
+    edge: e113e44ee50ee
+    evidence_level: primary
+    id: org.lipu-dashun-technology
+    name: 荔浦大順科技有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-09-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 控股子公司
+    details:
+    - 控股子公司
+    edge: e6118d64e0e0b
+    evidence_level: primary
+    id: org.moment-holding-international
+    name: Moment Holding International Ltd.
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-09-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 運動護具產銷子公司
+    details:
+    - 運動護具產銷子公司
+    edge: eef053fe5b9b4
+    evidence_level: primary
+    id: org.praegear
+    name: 翔旭國際股份有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-09-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 越南變壓器產銷子公司
+    details:
+    - 越南變壓器產銷子公司
+    edge: e6c74af5ac8b2
+    evidence_level: primary
+    id: org.song-hao-electronics
+    name: 松昊電子有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-09-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 台灣投資子公司
+    details:
+    - 台灣投資子公司
+    edge: e9db06af67dbd
+    evidence_level: primary
+    id: org.song-he-investment
+    name: 松和投資股份有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2025-08-07'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 原視聽電子子公司，已清算
+    details:
+    - 原視聽電子子公司，已清算
+    edge: efec096adb535
+    evidence_level: primary
+    id: org.song-zhi-zhu
+    name: 松之助股份有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  suppliers:
+  - as_of: 2024-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 合併進貨，品項未揭露
+    details:
+    - 合併進貨，品項未揭露
+    edge: e418745232fd2
+    evidence_level: primary
+    id: org.南亞-惠州
+    name: 南亞(惠州)
+    ranking_basis: disclosed
+    share_basis: purchases
+    share_pct: 6.66
+    weight: 1
+  - as_of: '2026-09-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 集團關係人進貨
+    details:
+    - 集團關係人進貨
+    edge: e79af2022bea8
+    evidence_level: primary
+    id: org.huangjiang-dashun-electronics
+    name: 黃江大順電子有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  transactions:
+  - amount: 新台幣98仟元
+    as_of: 2024-06
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 收購閎民科技全部股權
+    details:
+    - 收購閎民科技全部股權
+    edge: e6f8b5e9455b7
+    event_date: '2024-06-11'
+    events:
+    - amount: 新台幣98仟元
+      detail: 收購閎民科技全部股權
+      event_date: '2024-06-11'
+    evidence_level: primary
+    id: org.hong-min-technology
+    name: 閎民科技股份有限公司
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: null
+    as_of: 2025-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 認購連盟興業現金增資
+    details:
+    - 認購連盟興業現金增資
+    edge: e8f9a59f04813
+    event_date: null
+    events:
+    - amount: null
+      detail: 認購連盟興業現金增資
+      event_date: null
+    evidence_level: primary
+    id: org.lian-meng-industrial
+    name: 連盟興業股份有限公司
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: 新台幣24,207仟元
+    as_of: 2025-11
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 松和投資收購荔浦大順 57.40% 股權
+    details:
+    - 松和投資收購荔浦大順 57.40% 股權
+    edge: e380a185ad654
+    event_date: null
+    events:
+    - amount: 新台幣24,207仟元
+      detail: 松和投資收購荔浦大順 57.40% 股權
+      event_date: null
+    evidence_level: primary
+    id: org.lipu-dashun-technology
+    name: 荔浦大順科技有限公司
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: 新台幣14,782仟元
+    as_of: '2026-02-02'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 松和投資增購 Moment 股權
+    details:
+    - 松和投資增購 Moment 股權
+    edge: ed643ff085c43
+    event_date: null
+    events:
+    - amount: 新台幣14,782仟元
+      detail: 松和投資增購 Moment 股權
+      event_date: null
+    evidence_level: primary
+    id: org.moment-holding-international
+    name: Moment Holding International Ltd.
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: 新台幣224,998,017元
+    as_of: '2025-03-03'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 首次取得翔旭有表決權股份
+    details:
+    - 首次取得翔旭有表決權股份
+    - 增持翔旭股權並取得控制
+    - 松和投資增購翔旭股權
+    edge: ea352c93761d5
+    event_date: '2024-02-01'
+    events:
+    - amount: 新台幣103,603仟元
+      detail: 增持翔旭股權並取得控制
+      event_date: '2024-06-13'
+    - amount: 新台幣224,998,017元
+      detail: 首次取得翔旭有表決權股份
+      event_date: '2024-02-01'
+    - amount: 新台幣2,693仟元
+      detail: 松和投資增購翔旭股權
+      event_date: null
+    evidence_level: primary
+    id: org.praegear
+    name: 翔旭國際股份有限公司
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: 新台幣246,273,000元
+    as_of: '2026-11-04'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 取得土城廠辦、土地持分及車位
+    details:
+    - 取得土城廠辦、土地持分及車位
+    edge: e8c77feb8ce81
+    event_date: '2026-11-04'
+    events:
+    - amount: 新台幣246,273,000元
+      detail: 取得土城廠辦、土地持分及車位
+      event_date: '2026-11-04'
+    evidence_level: primary
+    id: org.xufeng-construction
+    name: 旭峯建設有限公司
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+unresolved_mentions:
+- 2025 年年報以 S 公司及 H 公司揭露主要銷售客戶，分別占當年合併銷貨淨…
+- AI 伺服器電源相關客戶，工商時報報導未具名。見 e09。
+- 印刷電路板用銅箔供應商，年報未逐一揭露供應商與採購品項的配對。見 e06、e1…
+- 2024 年五股工業區土地及廠房擬購案的交易相對人未揭露。見 e27。
 website: www.song-shang.com.tw
 tax_id: '22944019'
 incorporated: '1988-06-13'
 listed: '2002-02-19'
-as_of: '2026-10-23'
+as_of: '2026-12-27'
 confidence: ai_cross_checked
 has_research: true
 evidence:
-  tw.6156#e1:
-    locator: 關於我們
+  tw.6156#e01:
+    locator: 第 76 頁，部門資訊，115 年 1 月 1 日至 9 月 30 日來自外部客戶收入列
+    published_date: '2026-11-08'
+    publisher: 松上電子股份有限公司
+    quote_check: unreachable
+    title: 松上電子 2026 年第三季合併財務報告
+    url: https://financialfilings.com/filings/company-719/interim-quarterly-report/2026/76042549/
+  tw.6156#e02:
+    locator: 第 71 頁，營運概況，營業比重及公司目前之商品項目
+    published_date: '2026-05-07'
+    publisher: 松上電子股份有限公司
+    quote_check: unreachable
+    title: 松上電子 2025 年度年報
+    url: https://financialfilings.com/filings/company-719/annual-report/2026/48058454/
+  tw.6156#e03:
+    locator: 第 22 頁，印刷電路板產業上、中、下游關聯圖及內文
     published_date: null
     publisher: 松上電子股份有限公司
     quote_check: found
-    title: 松上電子股份有限公司－公司簡介
-    url: https://www.song-shang.com.tw/about_tw_1.php
-  tw.6156#e2:
-    locator: 關於我們－磁性元件產品說明
+    title: 松上電子 2024 年永續報告書
+    url: https://www.song-shang.com.tw/images_songshang/operate/2024%E5%B9%B4%E6%B0%B8%E7%BA%8C%E5%A0%B1%E5%91%8A%E6%9B%B8%28%E4%B8%AD%29%E6%9D%BE%E4%B8%8A6156.pdf#page=23
+  tw.6156#e04:
+    locator: 第 71 頁，公司目前之商品項目
+    published_date: '2026-05-07'
+    publisher: 松上電子股份有限公司
+    quote_check: unreachable
+    title: 松上電子 2025 年度年報
+    url: https://financialfilings.com/filings/company-719/annual-report/2026/48058454/
+  tw.6156#e05:
+    locator: 第 71 頁，公司目前之商品項目
+    published_date: '2026-05-07'
+    publisher: 松上電子股份有限公司
+    quote_check: unreachable
+    title: 松上電子 2025 年度年報
+    url: https://financialfilings.com/filings/company-719/annual-report/2026/48058454/
+  tw.6156#e06:
+    locator: 第 81 頁，主要原料之供應狀況。2025 年度年報主要原料表亦列相同品項
     published_date: null
     publisher: 松上電子股份有限公司
     quote_check: found
-    title: 松上電子股份有限公司－公司簡介
-    url: https://www.song-shang.com.tw/about_tw_1.php
-  tw.6156#e3:
-    locator: PDF第75頁／書頁71，肆、一、(一)、2、營業比重，114年度營業比重(%)
-    published_date: '2026-03-31'
+    title: 松上電子 2024 年度年報
+    url: https://www.song-shang.com.tw/_i/assets/file/shareholder/d231463a494f9ce5dadf170d1c1bb638.pdf#page=85
+  tw.6156#e07:
+    locator: 市場及產銷概況，競爭利基
+    published_date: '2026-05-07'
+    publisher: 松上電子股份有限公司
+    quote_check: unreachable
+    title: 松上電子 2025 年度年報
+    url: https://financialfilings.com/filings/company-719/annual-report/2026/48058454/
+  tw.6156#e08:
+    locator: 第 80 頁，主要產品重要用途，印刷電路板
+    published_date: '2026-05-07'
+    publisher: 松上電子股份有限公司
+    quote_check: unreachable
+    title: 松上電子 2025 年度年報
+    url: https://financialfilings.com/filings/company-719/annual-report/2026/48058454/
+  tw.6156#e09:
+    locator: 報導末段，伺服器電源相關業務
+    published_date: '2024-12-14'
+    publisher: 工商時報，nStock 刊載
+    quote_check: found
+    title: 收購公司發酵 松上明年營運來勁
+    url: https://www.nstock.tw/news/article_c?id=20241214-029802980000
+  tw.6156#e10:
+    locator: 第 80 頁，主要產品重要用途，印刷電路板
+    published_date: '2026-05-07'
+    publisher: 松上電子股份有限公司
+    quote_check: unreachable
+    title: 松上電子 2025 年度年報
+    url: https://financialfilings.com/filings/company-719/annual-report/2026/48058454/
+  tw.6156#e11:
+    locator: 第 80 頁，主要產品重要用途，印刷電路板
+    published_date: '2026-05-07'
+    publisher: 松上電子股份有限公司
+    quote_check: unreachable
+    title: 松上電子 2025 年度年報
+    url: https://financialfilings.com/filings/company-719/annual-report/2026/48058454/
+  tw.6156#e12:
+    locator: 第 75 頁，開發成功之技術或產品，印刷電路板
+    published_date: null
     publisher: 松上電子股份有限公司
     quote_check: found
-    title: 松上電子股份有限公司一一四年度年報
-    url: https://www.song-shang.com.tw/_i/assets/file/shareholder/8a0ad3ff246d7941afdc1488bc966c86.pdf
-  tw.6156#e4:
-    locator: PDF第84頁／書頁80，(二)、1、(1)印刷電路板重要用途、B.工業控制品
-    published_date: '2026-03-31'
+    title: 松上電子 2024 年度年報
+    url: https://www.song-shang.com.tw/_i/assets/file/shareholder/d231463a494f9ce5dadf170d1c1bb638.pdf#page=79
+  tw.6156#e13:
+    locator: 第 82 頁，主要進貨供應商資料（合併），113 年欄
+    published_date: null
     publisher: 松上電子股份有限公司
     quote_check: found
-    title: 松上電子股份有限公司一一四年度年報
-    url: https://www.song-shang.com.tw/_i/assets/file/shareholder/8a0ad3ff246d7941afdc1488bc966c86.pdf
-  tw.6156#e5:
-    locator: PDF第84頁／書頁80，(二)、1、(1)印刷電路板重要用途、D.通訊產品
-    published_date: '2026-03-31'
+    title: 松上電子 2024 年度年報
+    url: https://www.song-shang.com.tw/_i/assets/file/shareholder/d231463a494f9ce5dadf170d1c1bb638.pdf#page=86
+  tw.6156#e14:
+    locator: 附表九，與關係人進、銷貨之金額，東莞聯橋電子對良達科技列
+    published_date: '2026-11-08'
+    publisher: 松上電子股份有限公司
+    quote_check: unreachable
+    title: 松上電子 2026 年第三季合併財務報告
+    url: https://financialfilings.com/filings/company-719/interim-quarterly-report/2026/76042549/
+  tw.6156#e15:
+    locator: 第 52 頁，關係人名稱及關係
+    published_date: '2026-11-08'
+    publisher: 松上電子股份有限公司
+    quote_check: unreachable
+    title: 松上電子 2026 年第三季合併財務報告
+    url: https://financialfilings.com/filings/company-719/interim-quarterly-report/2026/76042549/
+  tw.6156#e16:
+    locator: 第 53 頁，與關係人間之重大交易事項，進貨
+    published_date: '2026-11-08'
+    publisher: 松上電子股份有限公司
+    quote_check: unreachable
+    title: 松上電子 2026 年第三季合併財務報告
+    url: https://financialfilings.com/filings/company-719/interim-quarterly-report/2026/76042549/
+  tw.6156#e17:
+    locator: 第 52 頁，與關係人間之重大交易事項，銷貨
+    published_date: '2026-11-08'
+    publisher: 松上電子股份有限公司
+    quote_check: unreachable
+    title: 松上電子 2026 年第三季合併財務報告
+    url: https://financialfilings.com/filings/company-719/interim-quarterly-report/2026/76042549/
+  tw.6156#e18:
+    locator: 取得不動產公告，第 1 至 5 項
+    published_date: '2026-11-04'
     publisher: 松上電子股份有限公司
     quote_check: found
-    title: 松上電子股份有限公司一一四年度年報
-    url: https://www.song-shang.com.tw/_i/assets/file/shareholder/8a0ad3ff246d7941afdc1488bc966c86.pdf
-  tw.6156#e6:
-    locator: PDF第14頁，四、3.合併概況，合併財務報表編製主體表－連盟興業
-    published_date: '2026-08-05'
+    title: 公告本公司取得不動產
+    url: https://www.song-shang.com.tw/newsdetail_tw.php?id=6972
+  tw.6156#e19:
+    locator: 取得不動產公告，第 2 至 6 項
+    published_date: '2026-11-04'
+    publisher: 公開資訊觀測站，MoneyDJ 刊載
+    quote_check: not_found
+    title: 松上公告本公司取得不動產
+    url: https://tcfhcsec.moneydj.com/z/zf/zfz/zfz_B4952D9E-9656-4891-A3EF-DC6A5C7BDC3E.djhtm
+  tw.6156#e20:
+    locator: 附表五，對被投資公司資訊，松上電子對翔旭國際列
+    published_date: '2026-11-08'
+    publisher: 松上電子股份有限公司
+    quote_check: unreachable
+    title: 松上電子 2026 年第三季合併財務報告
+    url: https://financialfilings.com/filings/company-719/interim-quarterly-report/2026/76042549/
+  tw.6156#e21:
+    locator: 重大訊息說明記者會新聞稿，投資金額及標的
+    published_date: '2024-02-01'
+    publisher: 公開資訊觀測站，MoneyDJ 刊載
+    quote_check: found
+    title: 松上：冀升級成智能型企業，擬以約 2.25 億元投資翔旭國際
+    url: https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=5e44fbc8-6067-43a7-9e2a-3d743c66ee43
+  tw.6156#e22:
+    locator: 第 17 頁，合併概況，註 2
+    published_date: null
     publisher: 松上電子股份有限公司
     quote_check: found
-    title: 松上電子股份有限公司及子公司115年第二季合併財務報告
-    url: https://www.song-shang.com.tw/_i/assets/file/financial/a7e92bc39c62aaf98dbb130967512e62.pdf
-  tw.6156#e7:
-    locator: PDF第14頁，四、3.合併概況，合併財務報表編製主體表－翔旭國際
-    published_date: '2026-08-05'
+    title: 松上電子 2025 年第二季合併財務報告
+    url: https://www.song-shang.com.tw/_i/assets/file/financial/4a5461aa6f306345b3a53ef4817d0512.pdf#page=17
+  tw.6156#e23:
+    locator: 第 50 頁，企業合併，翔旭國際之收購
+    published_date: null
     publisher: 松上電子股份有限公司
     quote_check: found
-    title: 松上電子股份有限公司及子公司115年第二季合併財務報告
-    url: https://www.song-shang.com.tw/_i/assets/file/financial/a7e92bc39c62aaf98dbb130967512e62.pdf
+    title: 松上電子 2024 年第三季合併財務報告
+    url: https://www.song-shang.com.tw/_i/assets/file/financial/3f5ffc5566d3baa9d098d64e0999af3f.pdf#page=50
+  tw.6156#e24:
+    locator: 第 17 頁，合併概況，註 1
+    published_date: null
+    publisher: 松上電子股份有限公司
+    quote_check: found
+    title: 松上電子 2025 年第三季合併財務報告
+    url: https://www.song-shang.com.tw/_i/assets/file/financial/65ed633a12077c48e044a68210bcf723.pdf#page=17
+  tw.6156#e25:
+    locator: 第 47 頁，對子公司所有權權益之變動，翔旭國際
+    published_date: '2026-11-08'
+    publisher: 松上電子股份有限公司
+    quote_check: unreachable
+    title: 松上電子 2026 年第三季合併財務報告
+    url: https://financialfilings.com/filings/company-719/interim-quarterly-report/2026/76042549/
+  tw.6156#e26:
+    locator: 第 15 頁，合併概況，松和投資對翔旭國際列
+    published_date: '2026-11-08'
+    publisher: 松上電子股份有限公司
+    quote_check: unreachable
+    title: 松上電子 2026 年第三季合併財務報告
+    url: https://financialfilings.com/filings/company-719/interim-quarterly-report/2026/76042549/
+  tw.6156#e27:
+    locator: 董事會決議購置土地及廠房公告，發生緣由
+    published_date: '2024-02-27'
+    publisher: 公開資訊觀測站，MoneyDJ 刊載
+    quote_check: found
+    title: 松上董事會決議購置土地及廠房，預計購入總價 1.89 億元
+    url: https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=533cfce7-a69a-42db-8043-3dc71d7912e5
+  tw.6156#e28:
+    locator: 取得股權公告，發生緣由
+    published_date: '2024-06-11'
+    publisher: 公開資訊觀測站，玉山證券刊載
+    quote_check: found
+    title: 松上取得閎民科技 100% 股權，邁入半導體晶圓測試板 ATE 等技術領域
+    url: https://m.esunsec.com.tw/news/instant-detail.aspx?id=%7B94499DF6-CA18-4AD2-98A8-379AE815B479%7D
+  tw.6156#e29:
+    locator: 第 46 頁，企業合併，閎民科技股份有限公司之收購
+    published_date: null
+    publisher: 松上電子股份有限公司
+    quote_check: found
+    title: 松上電子 2025 年第一季合併財務報告
+    url: https://www.song-shang.com.tw/_i/assets/file/financial/791058db06c8d49e1a45fde1fcf84983.pdf#page=46
+  tw.6156#e30:
+    locator: 附表五，松上電子對閎民科技列
+    published_date: '2026-11-08'
+    publisher: 松上電子股份有限公司
+    quote_check: unreachable
+    title: 松上電子 2026 年第三季合併財務報告
+    url: https://financialfilings.com/filings/company-719/interim-quarterly-report/2026/76042549/
+  tw.6156#e31:
+    locator: 第 16 頁，合併概況，註 4
+    published_date: '2026-11-08'
+    publisher: 松上電子股份有限公司
+    quote_check: unreachable
+    title: 松上電子 2026 年第三季合併財務報告
+    url: https://financialfilings.com/filings/company-719/interim-quarterly-report/2026/76042549/
+  tw.6156#e32:
+    locator: 第 46 頁，企業合併，荔浦大順科技有限公司之收購
+    published_date: '2026-11-08'
+    publisher: 松上電子股份有限公司
+    quote_check: unreachable
+    title: 松上電子 2026 年第三季合併財務報告
+    url: https://financialfilings.com/filings/company-719/interim-quarterly-report/2026/76042549/
+  tw.6156#e33:
+    locator: 第 15 頁，合併概況，松和投資對荔浦大順列
+    published_date: '2026-11-08'
+    publisher: 松上電子股份有限公司
+    quote_check: unreachable
+    title: 松上電子 2026 年第三季合併財務報告
+    url: https://financialfilings.com/filings/company-719/interim-quarterly-report/2026/76042549/
+  tw.6156#e34:
+    locator: 第 15 頁，合併概況，東莞聯橋電子對荔浦大順列
+    published_date: '2026-11-08'
+    publisher: 松上電子股份有限公司
+    quote_check: unreachable
+    title: 松上電子 2026 年第三季合併財務報告
+    url: https://financialfilings.com/filings/company-719/interim-quarterly-report/2026/76042549/
+  tw.6156#e35:
+    locator: 荔浦大順科技有限公司，地址
+    published_date: null
+    publisher: 松上電子股份有限公司
+    quote_check: found
+    title: 松上電子相關企業
+    url: https://www.song-shang.com.tw/contact_tw_1.php
+  tw.6156#e36:
+    locator: 第 16 頁，合併概況註 2。兩次增資後持股分見第 48 頁連盟興業
+    published_date: '2026-11-08'
+    publisher: 松上電子股份有限公司
+    quote_check: unreachable
+    title: 松上電子 2026 年第三季合併財務報告
+    url: https://financialfilings.com/filings/company-719/interim-quarterly-report/2026/76042549/
+  tw.6156#e37:
+    locator: 第 14 頁，合併概況，連盟興業列
+    published_date: '2026-11-08'
+    publisher: 松上電子股份有限公司
+    quote_check: unreachable
+    title: 松上電子 2026 年第三季合併財務報告
+    url: https://financialfilings.com/filings/company-719/interim-quarterly-report/2026/76042549/
+  tw.6156#e38:
+    locator: 附表五，松上電子對松昊電子列
+    published_date: '2026-11-08'
+    publisher: 松上電子股份有限公司
+    quote_check: unreachable
+    title: 松上電子 2026 年第三季合併財務報告
+    url: https://financialfilings.com/filings/company-719/interim-quarterly-report/2026/76042549/
+  tw.6156#e39:
+    locator: 第 14 頁，合併概況，松和投資列
+    published_date: '2026-11-08'
+    publisher: 松上電子股份有限公司
+    quote_check: unreachable
+    title: 松上電子 2026 年第三季合併財務報告
+    url: https://financialfilings.com/filings/company-719/interim-quarterly-report/2026/76042549/
+  tw.6156#e40:
+    locator: 第 15 頁，合併概況，Moment 對東莞聯橋電子列
+    published_date: '2026-11-08'
+    publisher: 松上電子股份有限公司
+    quote_check: unreachable
+    title: 松上電子 2026 年第三季合併財務報告
+    url: https://financialfilings.com/filings/company-719/interim-quarterly-report/2026/76042549/
+  tw.6156#e41:
+    locator: 第 14 頁，合併概況，松上電子對 Moment 列
+    published_date: '2026-11-08'
+    publisher: 松上電子股份有限公司
+    quote_check: unreachable
+    title: 松上電子 2026 年第三季合併財務報告
+    url: https://financialfilings.com/filings/company-719/interim-quarterly-report/2026/76042549/
+  tw.6156#e42:
+    locator: 第 14 頁，合併概況，松和投資對 Moment 列
+    published_date: '2026-11-08'
+    publisher: 松上電子股份有限公司
+    quote_check: unreachable
+    title: 松上電子 2026 年第三季合併財務報告
+    url: https://financialfilings.com/filings/company-719/interim-quarterly-report/2026/76042549/
+  tw.6156#e43:
+    locator: 第 17 頁，合併概況，註 6
+    published_date: '2026-11-08'
+    publisher: 松上電子股份有限公司
+    quote_check: unreachable
+    title: 松上電子 2026 年第三季合併財務報告
+    url: https://financialfilings.com/filings/company-719/interim-quarterly-report/2026/76042549/
+  tw.6156#e44:
+    locator: 第 48 頁，對子公司所有權權益之變動，Moment
+    published_date: '2026-11-08'
+    publisher: 松上電子股份有限公司
+    quote_check: unreachable
+    title: 松上電子 2026 年第三季合併財務報告
+    url: https://financialfilings.com/filings/company-719/interim-quarterly-report/2026/76042549/
+  tw.6156#e45:
+    locator: 第 14 頁子公司表及第 16 頁合併概況註 3
+    published_date: '2026-11-08'
+    publisher: 松上電子股份有限公司
+    quote_check: unreachable
+    title: 松上電子 2026 年第三季合併財務報告
+    url: https://financialfilings.com/filings/company-719/interim-quarterly-report/2026/76042549/

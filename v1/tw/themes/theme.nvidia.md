@@ -4,7 +4,7 @@
 
 - 英文：NVIDIA Supply Chain
 - 別名：NVIDIA、輝達
-- 成員：78 家
+- 成員：81 家
 - 完整成員與證據見同目錄同名 YAML，或 themes.json
 
 ## 晶圓與封測（上游，3 家）
@@ -15,7 +15,7 @@
 | [2449](../companies/2449.md) | 京元電子 | NVIDIA晶片測試供應鏈 |
 | [3711](../companies/3711.md) | 日月光投控 | 子公司矽品為NVIDIA提供封測支援 |
 
-## 零組件與板材（中游，42 家）
+## 零組件與板材（中游，44 家）
 
 | 代號 | 名稱 | 說明 |
 | --- | --- | --- |
@@ -25,6 +25,7 @@
 | [2308](../companies/2308.md) | 台達電 | NVIDIA平台電源與散熱共同設計 |
 | [2383](../companies/2383.md) | 台光電 | NVIDIA伺服器用銅箔基板 |
 | [2421](../companies/2421.md) | 建準 | GB200／GB300 NVL72推薦散熱風扇 |
+| [2425](../companies/2425.md) | 承啟 | NVIDIA GeForce 顯示卡板卡 |
 | [2460](../companies/2460.md) | 建通 | Vera Rubin架構用微通道散熱銅材 |
 | [2465](../companies/2465.md) | 麗臺 | NVIDIA GPU板卡代理與銷售 |
 | [2474](../companies/2474.md) | 可成 | MGX生態系精密機構製程 |
@@ -51,6 +52,7 @@
 | [6197](../companies/6197.md) | 佳必琪 | NVIDIA平台電源互連產品 |
 | [6199](../companies/6199.md) | 天品 | Rubin散熱系統供應鏈清洗 |
 | [6230](../companies/6230.md) | 尼得科超眾 | NVIDIA處理器平台散熱方案 |
+| [6272](../companies/6272.md) | 驊陞 | NVIDIA顯示卡平台連接零組件 |
 | [6290](../companies/6290.md) | 良維 | Vera Rubin電力線及機櫃套件 |
 | [6584](../companies/6584.md) | 南俊國際 | 輝達GB300伺服器推薦供應商資格 |
 | [6805](../companies/6805.md) | 富世達 | GB300平台NV QD快接頭 |
@@ -62,7 +64,7 @@
 | [8210](../companies/8210.md) | 勤誠 | NVIDIA MGX平台機構方案 |
 | [8996](../companies/8996.md) | 高力 | 子公司高力熱能科技之Vera Rubin NVL72參考設計相容Manifold |
 
-## 系統與機櫃（下游，35 家）
+## 系統與機櫃（下游，36 家）
 
 | 代號 | 名稱 | 說明 |
 | --- | --- | --- |
@@ -93,6 +95,7 @@
 | [5474](../companies/5474.md) | 聰泰 | NVIDIA Jetson Thor邊緣運算系統 |
 | [6117](../companies/6117.md) | 迎廣 | NVIDIA平台機架與系統組裝 |
 | [6245](../companies/6245.md) | 立端 | 採用NVIDIA GPU的認證系統平台 |
+| [6465](../companies/6465.md) | 威潤 | 採用 NVIDIA 平台的邊緣運算系統 |
 | [6569](../companies/6569.md) | 醫揚 | 整合 NVIDIA 平台的醫療 AI 系統 |
 | [6669](../companies/6669.md) | 緯穎 | NVIDIA Vera Rubin NVL72系統與機櫃平台 |
 | [6825](../companies/6825.md) | 和暢科技 | Jetson 邊緣運算系統 |

@@ -8,15 +8,15 @@ industry:
   l0_code: '22'
   l0_name: 生技醫療業
   l0_name_en: Biotechnology and Medical Care
-  l1: consumer
-  l1_name: 消費
-  l1_name_en: Consumer
-  l2: cons.staples
-  l2_name: 民生消費
-  l2_name_en: Consumer Staples
-  l3: food.processing
-  l3_name: 食品加工
-  l3_name_en: Food Processing
+  l1: health
+  l1_name: 醫療保健
+  l1_name_en: Healthcare
+  l2: health.pharma
+  l2_name: 製藥與生技
+  l2_name_en: Pharmaceuticals & Biotech
+  l3: bio.cdmo
+  l3_name: 生技代工（CDMO）
+  l3_name_en: Biologics CDMO
 chain: chain.biotech
 chain_stage:
   agreement: both
@@ -29,40 +29,69 @@ chain_stage:
   stage_name: 製造與代工
   tier: midstream
 primary_chain_position: midstream
-summary_short: 以微生物醱酵技術研製保健食品、機能原料及原料藥，提供客製代工。
-summary_long: 生展以菌種與微生物醱酵技術從事保健食品及原料藥研發製造，提供配方設計、打樣、試製及生產的OEM／ODM服務，劑型涵蓋粉劑、顆粒劑、錠劑、膠囊與飲品。2024年合併營收以保健食品81.22%為主，另有寵物保健8.07%、原料藥5.69%、預防醫學2.39%及其他2.63%。產品包含GUARDSPO BC198芽孢乳酸菌、莫匹羅星及Bacosphere藥品級芽孢乳酸菌。依2025年第三季財報，生達化學製藥為最終母公司。
+summary_short: 主營保健食品原料與成品的委託開發及製造，另銷售原料藥、寵物保健及預防醫學產品。
+summary_long: 生展以保健食品為主要營收來源，2025年占合併營收83.56%，其次為寵物保健7.64%、原料藥3.55%及預防醫學2.48%。公司為品牌客戶提供從機能原料、配方與劑型設計到量產的委託開發製造服務，產品包括機能性益生菌、莫匹羅星原料藥及雲科廠製造的硬空膠囊。生達化學製藥是最終母公司，也與生展雙向買賣商品。生展在2024年投資雷文虎克特別股，並與其及臺大醫院研究團隊共同開發次世代益生菌，2026年則與馬偕紀念醫院公開展示共同開發的保健飲品。
 segments:
 - evidence_ids:
-  - e_seg_health
-  id: seg_health
+  - e01
+  id: nutraceuticals
   name: 保健食品
-  period: '2024'
-  revenue_share_pct: 81.22
+  period: '2025'
+  revenue_share_pct: 83.56
 - evidence_ids:
-  - e_seg_pet
-  id: seg_pet
+  - e02
+  id: pet_health
   name: 寵物保健
-  period: '2024'
-  revenue_share_pct: 8.07
+  period: '2025'
+  revenue_share_pct: 7.64
 - evidence_ids:
-  - e_seg_api
-  id: seg_api
+  - e03
+  id: api
   name: 原料藥
-  period: '2024'
-  revenue_share_pct: 5.69
+  period: '2025'
+  revenue_share_pct: 3.55
 - evidence_ids:
-  - e_seg_prevention
-  id: seg_prevention
+  - e04
+  id: preventive_medicine
   name: 預防醫學
-  period: '2024'
-  revenue_share_pct: 2.39
+  period: '2025'
+  revenue_share_pct: 2.48
 - evidence_ids:
-  - e_seg_other
-  id: seg_other
+  - e05
+  id: other
   name: 其他
-  period: '2024'
-  revenue_share_pct: 2.63
+  period: '2025'
+  revenue_share_pct: 2.77
 relations:
+  competitors:
+  - as_of: '2025-12-31'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 保健食品客製化代工
+    details:
+    - 保健食品客製化代工
+    edge: eaf29424260dc
+    evidence_level: primary
+    id: tw.1707
+    name: 葡萄王
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2025-12-31'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 保健食品委託開發製造
+    details:
+    - 保健食品委託開發製造
+    edge: e7292fc38fc86
+    evidence_level: primary
+    id: tw.8436
+    name: 大江
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
   customers:
   - as_of: '2025-12-31'
     confidence: ai_cross_checked
@@ -70,10 +99,39 @@ relations:
     detail: 集團內商品供應
     details:
     - 集團內商品供應
+    - 關係人商品銷售
     edge: ed3fa29a95704
     evidence_level: primary
     id: tw.1720
     name: 生達
+    ranking_basis: disclosed
+    share_basis: revenue
+    share_pct: 3
+    weight: 2
+  - as_of: '2025-12-26'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 動脈硬化測量儀採購
+    details:
+    - 動脈硬化測量儀採購
+    edge: ec53b8dd4750a
+    evidence_level: other
+    id: org.taichung-veterans-general-hospital
+    name: 臺中榮民總醫院
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2024-03-23'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 威德品牌保健食品代工
+    details:
+    - 威德品牌保健食品代工
+    edge: ebe05014605d1
+    evidence_level: primary
+    id: org.wonders-international
+    name: 望德斯國際股份有限公司
     ranking_basis: unranked
     share_basis: null
     share_pct: null
@@ -94,31 +152,131 @@ relations:
     share_basis: null
     share_pct: null
     weight: 2
-  subsidiaries:
-  - as_of: '2025-09-30'
+  partners:
+  - as_of: '2025-12-31'
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 列入合併財報的子公司
+    detail: AKK益生菌技術合作
     details:
-    - 列入合併財報的子公司
-    edge: e81bb61997496
+    - AKK益生菌技術合作
+    edge: ea25deb766232
     evidence_level: primary
-    id: org.syngen-biotech-international-sdn-bhd
-    name: SYNGEN BIOTECH INTERNATIONAL SDN. BHD.
+    id: org.leeuwenhoek-biotechnology
+    name: 雷文虎克生物技術股份有限公司
     ranking_basis: unranked
     share_basis: null
     share_pct: null
     weight: 1
+  - as_of: '2026-12-03'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 療肺草潤喉飲共同開發
+    details:
+    - 療肺草潤喉飲共同開發
+    edge: e3e7446bc6ea9
+    evidence_level: media
+    id: org.mackay-memorial-hospital
+    name: 臺灣基督長老教會馬偕醫療財團法人馬偕紀念醫院
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2024-11
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 臺灣醒腦一號技術移轉
+    details:
+    - 臺灣醒腦一號技術移轉
+    edge: efe6c0b1eb4f4
+    evidence_level: primary
+    id: org.nricm
+    name: 衛生福利部國家中醫藥研究所
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2025-12-31'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 次世代益生菌產學合作
+    details:
+    - 次世代益生菌產學合作
+    edge: efa2ca1e26dd3
+    evidence_level: primary
+    id: org.ntuh
+    name: 國立臺灣大學醫學院附設醫院
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2024-07
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 威德產品通路合作
+    details:
+    - 威德產品通路合作
+    edge: e8fc01e584570
+    evidence_level: other
+    id: tw.5903
+    name: 全家
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  subsidiaries:
+  - as_of: '2025-12-31'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 馬來西亞全資子公司
+    details:
+    - 馬來西亞全資子公司
+    edge: ea3b98b0f1d2a
+    evidence_level: primary
+    id: org.syngen-biotech-international
+    name: Syngen Biotech INTERNATIONAL SDN. BHD.
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2025-12-31'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 臺灣全資子公司
+    details:
+    - 臺灣全資子公司
+    edge: e3cac25dcb9c7
+    evidence_level: primary
+    id: org.zhanshuo-biotech
+    name: 展碩生技醫藥股份有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  suppliers:
   - as_of: '2025-09-30'
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 列入合併財報的子公司
+    detail: 關係人商品採購
     details:
-    - 列入合併財報的子公司
-    edge: e02b0da7e341a
+    - 關係人商品採購
+    edge: e149c6331900f
     evidence_level: primary
-    id: org.zhanshuo-biotech-pharmaceutical
-    name: 展碩生技醫藥股份有限公司
+    id: tw.1720
+    name: 生達
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2025-12-31'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 關係人商品供應
+    details:
+    - 關係人商品供應
+    edge: e302b5bb17c31
+    evidence_level: primary
+    id: tw.1796
+    name: 金穎生技
     ranking_basis: unranked
     share_basis: null
     share_pct: null
@@ -131,6 +289,7 @@ relations:
     detail: 出租臺南新營土地使用權
     details:
     - 出租臺南新營土地使用權
+    - 取得新營生產用土地租賃使用權
     edge: eb65408f2a722
     event_date: '2024-02-26'
     events:
@@ -144,110 +303,361 @@ relations:
     role: buyer
     share_basis: null
     share_pct: null
+    weight: 2
+  - amount: 新臺幣2,000萬元
+    as_of: '2024-06-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 取得雷文虎克特別股
+    details:
+    - 取得雷文虎克特別股
+    edge: ec06c96f96d0f
+    event_date: null
+    events:
+    - amount: 新臺幣2,000萬元
+      detail: 取得雷文虎克特別股
+      event_date: null
+    evidence_level: primary
+    id: org.leeuwenhoek-biotechnology
+    name: 雷文虎克生物技術股份有限公司
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
     weight: 1
+  - amount: 新臺幣273,840,000元
+    as_of: '2025-12-31'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 認購金穎私募普通股
+    details:
+    - 認購金穎私募普通股
+    edge: e38a856f21214
+    event_date: '2021-01-12'
+    events:
+    - amount: 新臺幣273,840,000元
+      detail: 認購金穎私募普通股
+      event_date: '2021-01-12'
+    evidence_level: primary
+    id: tw.1796
+    name: 金穎生技
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+unresolved_mentions:
+- 年報以代號揭露的H公司
+- 公司新聞稿所述未具名的國內外保健食品品牌客戶
+- 年報所述多國藥廠及國外客戶
+- 年報所述未具名的國內外原料供應商
+- 小林製藥紅麴原料在臺供應生展的直接交易對象
 website: http://www.syngen.com.tw
 tax_id: '16130471'
 incorporated: '1999-04-28'
 listed: '2016-09-26'
-as_of: '2026-10-23'
+as_of: '2026-12-27'
 confidence: ai_cross_checked
 has_research: true
 evidence:
-  tw.8279#e_bacosphere:
-    locator: 原料藥／芽孢乳酸菌Bacosphere® Bacillus coagulans
+  tw.8279#e01:
+    locator: 第71頁，產品別營業比重表，保健食品列
+    published_date: '2026-04-24'
+    publisher: 生展生物科技股份有限公司
+    quote_check: found
+    title: 生展114年度年報
+    url: https://www.syngen.com.tw/index.php?i=1&id=185&lang=cht&option=module&task=dfile#page=76
+  tw.8279#e02:
+    locator: 第71頁，產品別營業比重表，寵物保健列
+    published_date: '2026-04-24'
+    publisher: 生展生物科技股份有限公司
+    quote_check: found
+    title: 生展114年度年報
+    url: https://www.syngen.com.tw/index.php?i=1&id=185&lang=cht&option=module&task=dfile#page=76
+  tw.8279#e03:
+    locator: 第71頁，產品別營業比重表，原料藥列
+    published_date: '2026-04-24'
+    publisher: 生展生物科技股份有限公司
+    quote_check: found
+    title: 生展114年度年報
+    url: https://www.syngen.com.tw/index.php?i=1&id=185&lang=cht&option=module&task=dfile#page=76
+  tw.8279#e04:
+    locator: 第71頁，產品別營業比重表，預防醫學列
+    published_date: '2026-04-24'
+    publisher: 生展生物科技股份有限公司
+    quote_check: found
+    title: 生展114年度年報
+    url: https://www.syngen.com.tw/index.php?i=1&id=185&lang=cht&option=module&task=dfile#page=76
+  tw.8279#e05:
+    locator: 第71頁，產品別營業比重表，其他列
+    published_date: '2026-04-24'
+    publisher: 生展生物科技股份有限公司
+    quote_check: found
+    title: 生展114年度年報
+    url: https://www.syngen.com.tw/index.php?i=1&id=185&lang=cht&option=module&task=dfile#page=76
+  tw.8279#e06:
+    locator: 展出重點，整合服務
+    published_date: '2026-08-31'
+    publisher: 生展生物科技股份有限公司
+    quote_check: found
+    title: 生展生技邀您蒞臨2026 Vitafoods Asia 亞洲營養保健展
+    url: https://www.syngen.com.tw/index.php?id=721&index=2&lang=cht&option=module&task=pageinfo
+  tw.8279#e07:
+    locator: 第71頁，公司目前之產品及服務項目
+    published_date: '2026-04-24'
+    publisher: 生展生物科技股份有限公司
+    quote_check: found
+    title: 生展114年度年報
+    url: https://www.syngen.com.tw/index.php?i=1&id=185&lang=cht&option=module&task=dfile#page=76
+  tw.8279#e08:
+    locator: 功能性原料－益生菌，GUARDSPO BC198®產品段落
     published_date: null
     publisher: 生展生物科技股份有限公司
     quote_check: found
     title: 原料
     url: https://www.syngen.com.tw/index.php?lang=cht&temp=service1
-  tw.8279#e_bc198:
-    locator: 功能性原料－益生菌／GUARDSPO BC198® Bacillus coagulans
+  tw.8279#e09:
+    locator: 展出重點，功能性益生菌與專利發酵原料
+    published_date: '2026-08-31'
+    publisher: 生展生物科技股份有限公司
+    quote_check: found
+    title: 生展生技邀您蒞臨2026 Vitafoods Asia 亞洲營養保健展
+    url: https://www.syngen.com.tw/index.php?id=721&index=2&lang=cht&option=module&task=pageinfo
+  tw.8279#e10:
+    locator: 原料藥，莫匹羅星產品標題
     published_date: null
     publisher: 生展生物科技股份有限公司
     quote_check: found
     title: 原料
     url: https://www.syngen.com.tw/index.php?lang=cht&temp=service1
-  tw.8279#e_dosage:
-    locator: 生展全方位優勢／多元化的產品服務
+  tw.8279#e11:
+    locator: 雲科廠產品段落
+    published_date: '2025-02-05'
+    publisher: 生展生物科技股份有限公司
+    quote_check: found
+    title: 生展生技雲科廠通過PIC/S GMP、GDP以及清真產品驗證
+    url: https://www.syngen.com.tw/index.php?id=700&index=3&lang=cht&option=module&task=pageinfo
+  tw.8279#e12:
+    locator: 第71頁，預防醫學產品
+    published_date: '2026-04-24'
+    publisher: 生展生物科技股份有限公司
+    quote_check: found
+    title: 生展114年度年報
+    url: https://www.syngen.com.tw/index.php?i=1&id=185&lang=cht&option=module&task=dfile#page=76
+  tw.8279#e13:
+    locator: 第71頁，寵物保健產品
+    published_date: '2026-04-24'
+    publisher: 生展生物科技股份有限公司
+    quote_check: found
+    title: 生展114年度年報
+    url: https://www.syngen.com.tw/index.php?i=1&id=185&lang=cht&option=module&task=dfile#page=76
+  tw.8279#e14:
+    locator: 第11頁，公司沿革第三項
+    published_date: '2025-10-28'
+    publisher: 生展生物科技股份有限公司
+    quote_check: found
+    title: 生展114年第三季合併財務報告
+    url: https://www.syngen.com.tw/index.php?i=1&id=713&lang=cht&option=module&task=dfile#page=11
+  tw.8279#e15:
+    locator: 第6頁，關聯企業說明，生達列，資料截至2025年底
+    published_date: null
+    publisher: 生展生物科技股份有限公司
+    quote_check: not_found
+    title: 生展2025年永續報告書
+    url: https://www.syngen.com.tw/userfiles/ESG/%E7%94%9F%E5%B1%95%E7%94%9F%E7%89%A9%E7%A7%91%E6%8A%80%E8%82%A1%E4%BB%BD%E6%9C%89%E9%99%90%E5%85%AC%E5%8F%B82025%E5%B9%B4%E6%B0%B8%E7%BA%8C%E5%A0%B1%E5%91%8A%E6%9B%B8_CH.pdf#page=8
+  tw.8279#e16:
+    locator: 第6頁，關聯企業說明，馬來西亞子公司列為100%
     published_date: null
     publisher: 生展生物科技股份有限公司
     quote_check: found
-    title: 產品開發服務
-    url: https://www.syngen.com.tw/index.php?lang=cht&temp=service2
-  tw.8279#e_identity:
-    locator: 公司簡介
+    title: 生展2025年永續報告書
+    url: https://www.syngen.com.tw/userfiles/ESG/%E7%94%9F%E5%B1%95%E7%94%9F%E7%89%A9%E7%A7%91%E6%8A%80%E8%82%A1%E4%BB%BD%E6%9C%89%E9%99%90%E5%85%AC%E5%8F%B82025%E5%B9%B4%E6%B0%B8%E7%BA%8C%E5%A0%B1%E5%91%8A%E6%9B%B8_CH.pdf#page=8
+  tw.8279#e17:
+    locator: 第6頁，關聯企業說明，展碩列為100%子公司
+    published_date: null
+    publisher: 生展生物科技股份有限公司
+    quote_check: found
+    title: 生展2025年永續報告書
+    url: https://www.syngen.com.tw/userfiles/ESG/%E7%94%9F%E5%B1%95%E7%94%9F%E7%89%A9%E7%A7%91%E6%8A%80%E8%82%A1%E4%BB%BD%E6%9C%89%E9%99%90%E5%85%AC%E5%8F%B82025%E5%B9%B4%E6%B0%B8%E7%BA%8C%E5%A0%B1%E5%91%8A%E6%9B%B8_CH.pdf#page=8
+  tw.8279#e18:
+    locator: 附表三，馬來西亞轉投資列之營業項目及持股
+    published_date: '2025-10-28'
+    publisher: 生展生物科技股份有限公司
+    quote_check: found
+    title: 生展114年第三季合併財務報告
+    url: https://www.syngen.com.tw/index.php?i=1&id=713&lang=cht&option=module&task=dfile#page=52
+  tw.8279#e19:
+    locator: 附表三，展碩列之營業項目及持股
+    published_date: '2025-10-28'
+    publisher: 生展生物科技股份有限公司
+    quote_check: found
+    title: 生展114年第三季合併財務報告
+    url: https://www.syngen.com.tw/index.php?i=1&id=713&lang=cht&option=module&task=dfile#page=52
+  tw.8279#e20:
+    locator: 附表二，生展對生達的銷貨列
+    published_date: '2025-10-28'
+    publisher: 生展生物科技股份有限公司
+    quote_check: found
+    title: 生展114年第三季合併財務報告
+    url: https://www.syngen.com.tw/index.php?i=1&id=713&lang=cht&option=module&task=dfile#page=51
+  tw.8279#e21:
+    locator: 第37頁，關係人交易，商品購買生達列
+    published_date: '2025-10-28'
+    publisher: 生展生物科技股份有限公司
+    quote_check: found
+    title: 生展114年第三季合併財務報告
+    url: https://www.syngen.com.tw/index.php?i=1&id=713&lang=cht&option=module&task=dfile#page=37
+  tw.8279#e22:
+    locator: 第40頁，關係人銷貨交易，商品銷售生展列
+    published_date: '2026-03-05'
+    publisher: 金穎生物科技股份有限公司
+    quote_check: found
+    title: 金穎114年度合併財務報告
+    url: https://www.geneferm.com/data/investor-1/114-Q4.pdf#page=40
+  tw.8279#e23:
+    locator: 第37頁，關係人交易，商品購買金穎列
+    published_date: '2025-10-28'
+    publisher: 生展生物科技股份有限公司
+    quote_check: found
+    title: 生展114年第三季合併財務報告
+    url: https://www.syngen.com.tw/index.php?i=1&id=713&lang=cht&option=module&task=dfile#page=37
+  tw.8279#e24:
+    locator: 聲明正文第三段
+    published_date: '2024-03-23'
+    publisher: WEIDER威德臺灣官網
+    quote_check: found
+    title: 威德納豆紅麴成分安全性聲明
+    url: https://www.weider.tw/zh-TW/pages/statement_240325
+  tw.8279#e25:
+    locator: 品牌授權與合規性
+    published_date: null
+    publisher: 望德斯國際股份有限公司
+    quote_check: found
+    title: 威德官方總聲明
+    url: https://www.weider.tw/zh-TW/pages/statement_202511
+  tw.8279#e26:
+    locator: 產品介紹，三方合作
+    published_date: null
+    publisher: SNQ國家品質標章
+    quote_check: not_found
+    title: 威德雙酵益生菌
+    url: https://www.snq.org.tw/chinese/02_products/02_detail.php?pdid=6783
+  tw.8279#e27:
+    locator: 葡萄王董事長談各事業體的市場同業
+    published_date: '2024-04-09'
+    publisher: 經理人
+    quote_check: found
+    title: 接班前交資料還用磁碟片！葡萄王二代董事長曾盛麟，怎麼說服「資深老將」也投入轉型？
+    url: https://www.managertoday.com.tw/articles/view/67969
+  tw.8279#e28:
+    locator: 營運概況，臺灣葡萄王代工業務
+    published_date: null
+    publisher: 葡萄王生技股份有限公司
+    quote_check: found
+    title: 葡萄王113年度年報
+    url: https://www.grapeking.com.tw/index.php/investor/shareholder/annual-reports/download/xV0Dbaeb3KRd/20250430_%E5%B9%B4%E5%A0%B1_%E6%95%B4%E5%90%88ALL_%E5%A3%93%E7%B8%AE.pdf#page=126
+  tw.8279#e29:
+    locator: 大江生醫CDMO業務段落
+    published_date: null
+    publisher: 大江生醫股份有限公司
+    quote_check: found
+    title: 聽過保健食品代工OEM/ODM還不夠！您知道最新趨勢CDMO嗎？
+    url: https://www.tci-bio.com/zh-hant/news/supplement-manufacturers-not-only-provide-oem-odm-but-cdmo/
+  tw.8279#e30:
+    locator: 第79頁，次世代益生菌研發合作
+    published_date: '2026-04-24'
+    publisher: 生展生物科技股份有限公司
+    quote_check: found
+    title: 生展114年度年報
+    url: https://www.syngen.com.tw/index.php?i=1&id=185&lang=cht&option=module&task=dfile#page=84
+  tw.8279#e31:
+    locator: 報導首段，共同開發產品
+    published_date: '2024-06-18'
+    publisher: 今周刊
+    quote_check: found
+    title: 台大研發出台灣「純本土」AKK菌，和生展產學合作
+    url: https://www.businesstoday.com.tw/article/category/183029/post/202406180040/
+  tw.8279#e32:
+    locator: 報導首段
+    published_date: '2026-12-03'
+    publisher: 經濟日報
+    quote_check: found
+    title: 生展攜手馬偕醫院開發機能飲品 搶攻日常保健商機
+    url: https://money.udn.com/money/amp/story/5612/9918316
+  tw.8279#e33:
+    locator: 附表一，生展持有雷文虎克特別股200萬股
+    published_date: '2024-08-01'
+    publisher: 生展生物科技股份有限公司
+    quote_check: found
+    title: 生展113年第二季合併財務報告
+    url: https://www.syngen.com.tw/index.php?i=1&id=688&lang=cht&option=module&task=dfile#page=49
+  tw.8279#e34:
+    locator: 第17頁，附註六之五，權益工具投資成本，金額單位為新臺幣仟元
+    published_date: '2024-08-01'
+    publisher: 生展生物科技股份有限公司
+    quote_check: found
+    title: 生展113年第二季合併財務報告
+    url: https://www.syngen.com.tw/index.php?i=1&id=688&lang=cht&option=module&task=dfile#page=17
+  tw.8279#e35:
+    locator: 重大訊息第1至4項及第21項，標的、相對人、金額與用途
+    published_date: '2024-02-26'
+    publisher: 生展生物科技股份有限公司，銀行證券資料庫轉載
+    quote_check: unreachable
+    title: 生展公告向關係人取得租賃使用權資產
+    url: https://www.1458.com.tw/newsD355233.html
+  tw.8279#e36:
+    locator: 第37頁，關係人交易，承租人之租賃標的
+    published_date: '2024-08-01'
+    publisher: 生展生物科技股份有限公司
+    quote_check: found
+    title: 生展113年第二季合併財務報告
+    url: https://www.syngen.com.tw/index.php?i=1&id=688&lang=cht&option=module&task=dfile#page=37
+  tw.8279#e37:
+    locator: 重大訊息第1至4項，決議日期、標的、股數與金額
+    published_date: '2021-01-12'
+    publisher: 生展生物科技股份有限公司，Genet轉載
+    quote_check: found
+    title: 生展參與金穎以私募方式辦理現金增資發行之普通股
+    url: https://www.genetinfo.com/investment/company-news/item/44869.html
+  tw.8279#e38:
+    locator: 公司沿革，2021年
     published_date: null
     publisher: 生展生物科技股份有限公司
     quote_check: found
     title: 公司簡介
-    url: https://www.syngen.com.tw/index.php?id=16&index=1&lang=cht&option=module&task=pageinfo
-  tw.8279#e_mupirocin:
-    locator: 原料藥／莫匹羅星
+    url: https://www.syngen.com.tw/index.php?lang=cht&temp=intro
+  tw.8279#e39:
+    locator: 第6頁，關聯企業說明，金穎列，資料截至2025年底
     published_date: null
     publisher: 生展生物科技股份有限公司
-    quote_check: found
-    title: 原料
-    url: https://www.syngen.com.tw/index.php?lang=cht&temp=service1
-  tw.8279#e_oem:
-    locator: 生展全方位優勢／專業化客製服務
+    quote_check: not_found
+    title: 生展2025年永續報告書
+    url: https://www.syngen.com.tw/userfiles/ESG/%E7%94%9F%E5%B1%95%E7%94%9F%E7%89%A9%E7%A7%91%E6%8A%80%E8%82%A1%E4%BB%BD%E6%9C%89%E9%99%90%E5%85%AC%E5%8F%B82025%E5%B9%B4%E6%B0%B8%E7%BA%8C%E5%A0%B1%E5%91%8A%E6%9B%B8_CH.pdf#page=8
+  tw.8279#e40:
+    locator: 應付代收款明細表，收入傳票100193
     published_date: null
-    publisher: 生展生物科技股份有限公司
+    publisher: 衛生福利部國家中醫藥研究所
     quote_check: found
-    title: 產品開發服務
-    url: https://www.syngen.com.tw/index.php?lang=cht&temp=service2
-  tw.8279#e_parent:
-    locator: 第11頁，公司沿革（三）
-    published_date: '2025-10-28'
-    publisher: 生展生物科技股份有限公司
+    title: 國家中醫藥研究所113年11月會計月報
+    url: https://www.nricm.edu.tw/var/file/0/1000/img/157/145011823.pdf#page=41
+  tw.8279#e41:
+    locator: 中醫藥所技術移轉成果第8項
+    published_date: null
+    publisher: 經濟部
+    quote_check: unreachable
+    title: 2025生技產業白皮書
+    url: https://ipv6.biopharm.org.tw/images/2025/2025%20Biotechnology%20Industry%20in%20Taiwan%28V1001%29.pdf#page=242
+  tw.8279#e42:
+    locator: 決標公告，機關資料及第14品項動脈硬化測量儀
+    published_date: '2025-12-31'
+    publisher: 臺中榮民總醫院，台灣標案網轉載
     quote_check: found
-    title: 生展生物科技股份有限公司及子公司114年及113年第三季合併財務報告
-    url: https://www.syngen.com.tw/index.php?i=1&id=713&lang=cht&option=module&task=dfile
-  tw.8279#e_seg_api:
-    locator: 印刷頁70／PDF第75頁，公司目前主要業務之營業比重，原料藥列113年度欄
-    published_date: '2025-04-24'
-    publisher: 生展生物科技股份有限公司
+    title: 臺中榮民總醫院暨所屬醫療機構115年度設備集中採購
+    url: https://bid.twincn.com/item.aspx?sn=16796437246
+  tw.8279#e43:
+    locator: 決標公告，第14品項動脈硬化測量儀的個別金額
+    published_date: '2025-12-31'
+    publisher: 臺中榮民總醫院，台灣標案網轉載
     quote_check: found
-    title: 生展生物科技股份有限公司113年度年報
-    url: https://www.syngen.com.tw/index.php?i=1&id=185&lang=cht&option=module&task=dfile
-  tw.8279#e_seg_health:
-    locator: 印刷頁70／PDF第75頁，公司目前主要業務之營業比重，保健食品列113年度欄
-    published_date: '2025-04-24'
-    publisher: 生展生物科技股份有限公司
-    quote_check: found
-    title: 生展生物科技股份有限公司113年度年報
-    url: https://www.syngen.com.tw/index.php?i=1&id=185&lang=cht&option=module&task=dfile
-  tw.8279#e_seg_other:
-    locator: 印刷頁70／PDF第75頁，公司目前主要業務之營業比重，其他列113年度欄
-    published_date: '2025-04-24'
-    publisher: 生展生物科技股份有限公司
-    quote_check: found
-    title: 生展生物科技股份有限公司113年度年報
-    url: https://www.syngen.com.tw/index.php?i=1&id=185&lang=cht&option=module&task=dfile
-  tw.8279#e_seg_pet:
-    locator: 印刷頁70／PDF第75頁，公司目前主要業務之營業比重，寵物保健列113年度欄
-    published_date: '2025-04-24'
-    publisher: 生展生物科技股份有限公司
-    quote_check: found
-    title: 生展生物科技股份有限公司113年度年報
-    url: https://www.syngen.com.tw/index.php?i=1&id=185&lang=cht&option=module&task=dfile
-  tw.8279#e_seg_prevention:
-    locator: 印刷頁70／PDF第75頁，公司目前主要業務之營業比重，預防醫學列113年度欄
-    published_date: '2025-04-24'
-    publisher: 生展生物科技股份有限公司
-    quote_check: found
-    title: 生展生物科技股份有限公司113年度年報
-    url: https://www.syngen.com.tw/index.php?i=1&id=185&lang=cht&option=module&task=dfile
-  tw.8279#e_sub_malaysia:
-    locator: 第13頁，附註四（三）2列入合併財務報告之子公司
-    published_date: '2025-10-28'
-    publisher: 生展生物科技股份有限公司
-    quote_check: found
-    title: 生展生物科技股份有限公司及子公司114年及113年第三季合併財務報告
-    url: https://www.syngen.com.tw/index.php?i=1&id=713&lang=cht&option=module&task=dfile
-  tw.8279#e_sub_zhanshuo:
-    locator: 第13頁，附註四（三）2列入合併財務報告之子公司
-    published_date: '2025-10-28'
-    publisher: 生展生物科技股份有限公司
-    quote_check: found
-    title: 生展生物科技股份有限公司及子公司114年及113年第三季合併財務報告
-    url: https://www.syngen.com.tw/index.php?i=1&id=713&lang=cht&option=module&task=dfile
+    title: 臺中榮民總醫院暨所屬醫療機構115年度設備集中採購
+    url: https://bid.twincn.com/item.aspx?sn=16796437246

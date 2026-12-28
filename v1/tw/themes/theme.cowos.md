@@ -4,10 +4,10 @@
 
 - 英文：CoWoS Advanced Packaging
 - 別名：CoWoS、先進封裝、2.5D 封裝
-- 成員：76 家
+- 成員：77 家
 - 完整成員與證據見同目錄同名 YAML，或 themes.json
 
-## 設備（上游，45 家）
+## 設備（上游，46 家）
 
 | 代號 | 名稱 | 說明 |
 | --- | --- | --- |
@@ -51,6 +51,7 @@
 | [7730](../companies/7730.md) | 暉盛-創 | CoWoS 製程用電漿蝕刻設備 |
 | [7734](../companies/7734.md) | 印能科技 | CoWoS製程翹曲抑制設備 |
 | [7751](../companies/7751.md) | 竑騰 | CoWoS之oS段設備 |
+| [7772](../companies/7772.md) | 耀穎 | CoWoS曝光機驗收用測試晶圓 |
 | [7822](../companies/7822.md) | 倍利科 | CoWoS製程檢測設備 |
 | [7828](../companies/7828.md) | 創新服務 | CoWoS基板元件返修設備 |
 | [7848](../companies/7848.md) | 騏億鑫 | CoWoS先進封裝廠務工程 |

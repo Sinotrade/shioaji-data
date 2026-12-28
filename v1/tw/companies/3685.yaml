@@ -26,27 +26,45 @@ chain_stage:
   stage_name: 汽車零組件與模組
   tier: midstream
 primary_chain_position: midstream
-summary_short: 以汽車金屬沖壓焊接件、車用光學產品及太陽能工程取得營收。
-summary_long: 元創精密以集團方式經營汽車零組件，主要產品涵蓋車身金屬沖壓焊接件、車用導光板、膠框、透鏡及相關模具，並提供車用照明與自行車LED燈具。2026年上半年以金屬沖壓為最大外部營收部門，其次為光學射出與太陽能事業。汽車金屬件業務透過襄陽元創、湖南寶元及河南寶合元等子公司營運，光學產品由坦德科技承作，太陽能案場設計、施工與維運則由元傑光電等子公司經營。公司雖僅持有坦德科技36.91%股權，仍因董事會控制安排將其納入合併報表。
+summary_short: 主要銷售車身金屬沖焊件及車用光學件，另有自行車燈、模具及太陽能統包工程收入。
+summary_long: 元創精密以車用零組件為主要收入來源。2026年前三季，金屬沖壓件占合併營收57.17%，是最大產品線，光學射出件占25.38%。金屬部件包括車身立柱內外板、門檻加強件與底盤樑，由襄陽元創、湖南寶元及河南寶合元等子公司生產，服務東風日產、上汽大眾等車廠。子公司坦德科技生產車用顯示器導光板與膠框，並研發、生產電輔自行車燈，AUDI與BMW是車用顯示零件的終端品牌。太陽能工程由子公司元傑光電承作，服務涵蓋案場規劃、設計、施工及維運。元創精密於2024年取得元傑光電55%股權，2025年增持至82%。
 segments:
 - evidence_ids:
-  - e1
-  id: seg_metal
-  name: 金屬沖壓
-  period: 2026-01-01至2026-06-30
-  revenue_share_pct: null
+  - e01
+  id: metal
+  name: 金屬沖壓件
+  period: 2026-01至2026-09
+  revenue_share_pct: 57.17
 - evidence_ids:
-  - e1
-  id: seg_optical
-  name: 光學射出
-  period: 2026-01-01至2026-06-30
-  revenue_share_pct: null
+  - e01
+  id: optics
+  name: 光學射出件
+  period: 2026-01至2026-09
+  revenue_share_pct: 25.38
 - evidence_ids:
-  - e1
-  id: seg_solar
-  name: 太陽能事業
-  period: 2026-01-01至2026-06-30
-  revenue_share_pct: null
+  - e01
+  id: tooling
+  name: 模具
+  period: 2026-01至2026-09
+  revenue_share_pct: 5.06
+- evidence_ids:
+  - e01
+  id: lighting
+  name: 車燈
+  period: 2026-01至2026-09
+  revenue_share_pct: 2.94
+- evidence_ids:
+  - e01
+  id: engineering
+  name: 工程
+  period: 2026-01至2026-09
+  revenue_share_pct: 7.11
+- evidence_ids:
+  - e01
+  id: other
+  name: 其他
+  period: 2026-01至2026-09
+  revenue_share_pct: 2.34
 main_theme: theme.ev
 themes:
 - also: []
@@ -54,83 +72,238 @@ themes:
   theme: theme.ev
   tier: midstream
 relations:
+  customers:
+  - as_of: '2026-12-24'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 車用金屬沖壓件
+    details:
+    - 車用金屬沖壓件
+    edge: e42c4d0587d8c
+    evidence_level: primary
+    id: cn.600104
+    name: 上海汽車
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-12-24'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 太陽能發電案場EPC統包
+    details:
+    - 太陽能發電案場EPC統包
+    edge: ed2042ad0479d
+    evidence_level: primary
+    id: jp.8015
+    name: 豊田通商株式会社
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-12-24'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 車身金屬零組件
+    details:
+    - 車身金屬零組件
+    edge: e8e1623001081
+    evidence_level: primary
+    id: org.dongfeng-nissan
+    name: 東風日產
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-12-24'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 車身沖壓件及隔熱罩
+    details:
+    - 車身沖壓件及隔熱罩
+    edge: ef7666f0ab70e
+    evidence_level: primary
+    id: org.saic-volkswagen
+    name: 上海大眾汽車
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-09-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 關係人銷貨
+    details:
+    - 關係人銷貨
+    edge: eb291f44c4b35
+    evidence_level: primary
+    id: org.shanghai-baoshan-mainland-auto-parts
+    name: 上海寶山大陸汽車配件有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-12-24'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 自行車照明產品
+    details:
+    - 自行車照明產品
+    edge: efdb99fd88520
+    evidence_level: primary
+    id: org.supernova-design
+    name: SUPERNOVA
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-12-24'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 再生能源設備建置及維運
+    details:
+    - 再生能源設備建置及維運
+    edge: ea40d130e1886
+    evidence_level: primary
+    id: org.tradetool-energy
+    name: 元創能源股份有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-12-24'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 車用金屬部件
+    details:
+    - 車用金屬部件
+    edge: e5e91e3164bfa
+    evidence_level: primary
+    id: org.zhengzhou-nissan
+    name: 鄭州日產
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-12-24'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 新能源車車身沖壓件
+    details:
+    - 新能源車車身沖壓件
+    edge: ed73ee7424cc0
+    evidence_level: primary
+    id: org.北京汽車
+    name: 北京汽車
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-12-24'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 自行車照明產品
+    details:
+    - 自行車照明產品
+    edge: ee7f063d719e8
+    evidence_level: primary
+    id: tw.9921
+    name: 巨大
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
   subsidiaries:
-  - as_of: '2026-06-30'
+  - as_of: '2026-09-30'
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 再生能源設備建置及維運子公司
+    detail: 車用金屬沖焊件營運子公司
     details:
-    - 再生能源設備建置及維運子公司
-    edge: eae36c98d66ed
+    - 車用金屬沖焊件營運子公司
+    edge: e6cd7e074da5f
     evidence_level: primary
-    id: org.元傑光電系統股份有限公司
-    name: 元傑光電系統股份有限公司
-    ranking_basis: unranked
-    share_basis: null
-    share_pct: null
-    weight: 1
-  - as_of: '2026-06-30'
-    confidence: ai_cross_checked
-    counterparty_shares: []
-    detail: 投資控股子公司
-    details:
-    - 投資控股子公司
-    edge: e521ad22c8aef
-    evidence_level: primary
-    id: org.元創新綠能股份有限公司
-    name: 元創新綠能股份有限公司
-    ranking_basis: unranked
-    share_basis: null
-    share_pct: null
-    weight: 1
-  - as_of: '2026-06-30'
-    confidence: ai_cross_checked
-    counterparty_shares: []
-    detail: 透過襄陽元創持有的汽車零組件子公司
-    details:
-    - 透過襄陽元創持有的汽車零組件子公司
-    edge: ed7a4404d4e9d
-    evidence_level: primary
-    id: org.河南寶合元汽車配件有限公司
+    id: org.henan-baoheyuan-auto-parts
     name: 河南寶合元汽車配件有限公司
     ranking_basis: unranked
     share_basis: null
     share_pct: null
     weight: 1
-  - as_of: '2026-06-30'
+  - as_of: '2026-09-30'
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 間接持有的汽車零組件子公司
+    detail: 車用金屬沖壓件營運子公司
     details:
-    - 間接持有的汽車零組件子公司
-    edge: e9d558775c8f7
+    - 車用金屬沖壓件營運子公司
+    edge: e3c8ad6a904ac
     evidence_level: primary
-    id: org.湖南寶元汽車部件有限公司
+    id: org.hunan-baoyuan-auto-parts
     name: 湖南寶元汽車部件有限公司
     ranking_basis: unranked
     share_basis: null
     share_pct: null
     weight: 1
-  - as_of: '2026-06-30'
+  - as_of: '2026-09-30'
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 間接全資汽車零組件子公司
+    detail: 綠能投資控股子公司
     details:
-    - 間接全資汽車零組件子公司
-    edge: ef7c177004304
+    - 綠能投資控股子公司
+    edge: e0e97612ac1c3
     evidence_level: primary
-    id: org.襄陽元創汽車零部件實業有限公司
+    id: org.tradetool-green-energy
+    name: 元創新綠能股份有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-09-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 泰國再生能源發電設備建置子公司
+    details:
+    - 泰國再生能源發電設備建置子公司
+    edge: e7f3700e7af19
+    evidence_level: primary
+    id: org.tradetool-green-energy-thailand
+    name: 元創新綠能(泰國)有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-09-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 車用金屬沖焊件營運子公司
+    details:
+    - 車用金屬沖焊件營運子公司
+    edge: eeeacce0075af
+    evidence_level: primary
+    id: org.xiangyang-tradetool-auto-parts
     name: 襄陽元創汽車零部件實業有限公司
     ranking_basis: unranked
     share_basis: null
     share_pct: null
     weight: 1
-  - as_of: '2026-06-30'
+  - as_of: '2026-09-30'
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 具控制力的光學業務子公司
+    detail: 太陽能工程營運子公司
     details:
-    - 具控制力的光學業務子公司
+    - 太陽能工程營運子公司
+    edge: e8769f9904ce3
+    evidence_level: primary
+    id: org.yuan-jie-photovoltaics-system
+    name: 元傑光電系統股份有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-09-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 車用光學及照明營運子公司
+    details:
+    - 車用光學及照明營運子公司
     edge: e08a3188c3542
     evidence_level: primary
     id: tw.6867
@@ -139,102 +312,355 @@ relations:
     share_basis: null
     share_pct: null
     weight: 1
+  suppliers:
+  - as_of: '2026-09-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 關係人進貨及加工費合計
+    details:
+    - 關係人進貨及加工費合計
+    edge: e5b28c346c447
+    evidence_level: primary
+    id: org.hunan-tradetool-machinery
+    name: 湖南元創機械有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-09-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 關係人進貨及加工費合計
+    details:
+    - 關係人進貨及加工費合計
+    edge: eff7457f60b55
+    evidence_level: primary
+    id: org.shanghai-baoshan-mainland-auto-parts
+    name: 上海寶山大陸汽車配件有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  transactions:
+  - amount: null
+    as_of: '2026-11-12'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 簽署國瑞能源股權收購評估備忘錄
+    details:
+    - 簽署國瑞能源股權收購評估備忘錄
+    edge: eaf7deae4ae92
+    event_date: '2026-02-03'
+    events:
+    - amount: null
+      detail: 簽署國瑞能源股權收購評估備忘錄
+      event_date: '2026-02-03'
+    evidence_level: primary
+    id: org.guorui-green-energy
+    name: 國瑞綠能股份有限公司
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: 新臺幣6,102仟元
+    as_of: '2025-06-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 買入元傑光電27%股權
+    details:
+    - 買入元傑光電27%股權
+    edge: eb4b4afb8a6a1
+    event_date: null
+    events:
+    - amount: 新臺幣6,102仟元
+      detail: 買入元傑光電27%股權
+      event_date: null
+    evidence_level: primary
+    id: org.tradetool-energy
+    name: 元創能源股份有限公司
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: null
+    as_of: '2024-05-28'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 按持股比例認購增資
+    details:
+    - 按持股比例認購增資
+    edge: eea34da9f9593
+    event_date: null
+    events:
+    - amount: null
+      detail: 按持股比例認購增資
+      event_date: null
+    evidence_level: primary
+    id: org.tradetool-green-energy
+    name: 元創新綠能股份有限公司
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: 新臺幣11,000仟元
+    as_of: '2024-07-01'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 認購增資取得控制權
+    details:
+    - 認購增資取得控制權
+    edge: efee596888180
+    event_date: null
+    events:
+    - amount: 新臺幣11,000仟元
+      detail: 認購增資取得控制權
+      event_date: null
+    evidence_level: primary
+    id: org.yuan-jie-photovoltaics-system
+    name: 元傑光電系統股份有限公司
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+unresolved_mentions:
+- 2025年度車規鋼板供應商A公司
+- 2025年度PC塑膠粒子供應商乙公司
+- 2025年度車用顯示器供應業務的同一客戶集團，年報代號B公司與D公司
+- 2025年度金屬沖壓件採購客戶，年報代號A公司與C公司
+- 2025年度汽車車燈相關設備受讓方
 website: Http://www.tradetools.com.tw
 tax_id: '52811070'
 incorporated: '1983-09-27'
 listed: '2010-12-08'
-as_of: '2026-10-23'
+as_of: '2026-12-27'
 confidence: ai_cross_checked
 has_research: true
 evidence:
-  tw.3685#e1:
-    locator: 第56頁，十四、部門資訊，2026年上半年外部收入
-    published_date: '2026-08-11'
+  tw.3685#e01:
+    locator: 第24頁，重要會計項目之說明，營業收入細分
+    published_date: '2026-11-12'
     publisher: 元創精密車業股份有限公司
     quote_check: found
-    title: 2026年第二季合併財務報告
-    url: https://www.tradetools.com.tw/pdf/financial/115Q2.pdf
+    title: 115年第三季合併財務報告
+    url: https://www.tradetools.com.tw/pdf/financial/115Q3.pdf#page=24
+  tw.3685#e02:
+    locator: 第18頁，產品技術－車用金屬部件沖壓焊接
+    published_date: '2026-12-24'
+    publisher: 元創精密車業股份有限公司
+    quote_check: found
+    title: 115年12月24日法人說明會
+    url: https://www.tradetools.com.tw/pdf/investor-conference/2026.pdf#page=18
+  tw.3685#e03:
+    locator: 子公司介紹首段
+    published_date: null
+    publisher: 元創精密車業股份有限公司
+    quote_check: found
+    title: 企業組織－襄陽元創汽車零部件實業有限公司
+    url: https://www.tradetools.com.tw/about-xiangyang.html
+  tw.3685#e04:
+    locator: 子公司介紹首段
+    published_date: null
+    publisher: 元創精密車業股份有限公司
+    quote_check: found
+    title: 企業組織－坦德科技股份有限公司
+    url: https://www.tradetools.com.tw/about-tande.html
+  tw.3685#e05:
+    locator: 公司簡介首段
+    published_date: null
+    publisher: 坦德科技股份有限公司
+    quote_check: found
+    title: 關於我們－坦德科技
+    url: https://www.tdtech.com.tw/about.html
+  tw.3685#e06:
+    locator: 第34頁，汽車儀表板與中控資訊顯示器
+    published_date: '2026-12-24'
+    publisher: 元創精密車業股份有限公司
+    quote_check: found
+    title: 115年12月24日法人說明會
+    url: https://www.tradetools.com.tw/pdf/investor-conference/2026.pdf#page=34
+  tw.3685#e07:
+    locator: 第4頁，致股東報告書
+    published_date: '2026-03-31'
+    publisher: 元創精密車業股份有限公司
+    quote_check: found
+    title: 114年度年報
+    url: https://www.tradetools.com.tw/pdf/annual-report/114.pdf#page=5
+  tw.3685#e08:
+    locator: 第11頁，自行車照明產品。第33頁另列坦德科技服務對象
+    published_date: '2026-12-24'
+    publisher: 元創精密車業股份有限公司
+    quote_check: found
+    title: 115年12月24日法人說明會
+    url: https://www.tradetools.com.tw/pdf/investor-conference/2026.pdf#page=11
+  tw.3685#e09:
+    locator: 第24頁，集團分佈－湖北襄陽元創
+    published_date: '2026-12-24'
+    publisher: 元創精密車業股份有限公司
+    quote_check: found
+    title: 115年12月24日法人說明會
+    url: https://www.tradetools.com.tw/pdf/investor-conference/2026.pdf#page=24
   tw.3685#e10:
-    locator: 第14頁，合併財務報表編製主體表
-    published_date: '2026-08-11'
+    locator: 第26頁，集團分佈－湖南寶元汽配
+    published_date: '2026-12-24'
     publisher: 元創精密車業股份有限公司
     quote_check: found
-    title: 2026年第二季合併財務報告
-    url: https://www.tradetools.com.tw/pdf/financial/115Q2.pdf
+    title: 115年12月24日法人說明會
+    url: https://www.tradetools.com.tw/pdf/investor-conference/2026.pdf#page=26
   tw.3685#e11:
-    locator: 第14頁，合併財務報表編製主體表
-    published_date: '2026-08-11'
+    locator: 第28頁，集團分佈－河南寶合元
+    published_date: '2026-12-24'
     publisher: 元創精密車業股份有限公司
     quote_check: found
-    title: 2026年第二季合併財務報告
-    url: https://www.tradetools.com.tw/pdf/financial/115Q2.pdf
+    title: 115年12月24日法人說明會
+    url: https://www.tradetools.com.tw/pdf/investor-conference/2026.pdf#page=28
   tw.3685#e12:
-    locator: 第14頁，合併財務報表編製主體表
-    published_date: '2026-08-11'
+    locator: 子公司介紹，量產車型及主要客戶
+    published_date: null
     publisher: 元創精密車業股份有限公司
     quote_check: found
-    title: 2026年第二季合併財務報告
-    url: https://www.tradetools.com.tw/pdf/financial/115Q2.pdf
+    title: 企業組織－湖南寶元汽車部件有限公司
+    url: https://www.tradetools.com.tw/about-huana.html
   tw.3685#e13:
-    locator: 第14頁，合併財務報表編製主體表
-    published_date: '2026-08-11'
+    locator: 第79頁，市場及產銷概況，金屬沖壓件
+    published_date: '2026-03-31'
     publisher: 元創精密車業股份有限公司
     quote_check: found
-    title: 2026年第二季合併財務報告
-    url: https://www.tradetools.com.tw/pdf/financial/115Q2.pdf
-  tw.3685#e2:
-    locator: 第17頁，產品技術－車用金屬部件沖壓焊接
-    published_date: '2025-12-29'
+    title: 114年度年報
+    url: https://www.tradetools.com.tw/pdf/annual-report/114.pdf#page=80
+  tw.3685#e14:
+    locator: 子公司介紹，案場實績及服務
+    published_date: null
     publisher: 元創精密車業股份有限公司
     quote_check: found
-    title: 2025年12月法人說明會簡報
-    url: https://www.tradetools.com.tw/cn/pdf/investor-conference/2025.pdf
-  tw.3685#e3:
-    locator: 第18頁，產品技術－車用光學部件射出、車燈光學開發
-    published_date: '2025-12-29'
+    title: 企業組織－元傑光電系統股份有限公司
+    url: https://www.tradetools.com.tw/about-yuanjie.html
+  tw.3685#e15:
+    locator: 第37頁，集團分佈－元傑光電。第20頁列示設計、機電整合、施工及維運
+    published_date: '2026-12-24'
     publisher: 元創精密車業股份有限公司
     quote_check: found
-    title: 2025年12月法人說明會簡報
-    url: https://www.tradetools.com.tw/cn/pdf/investor-conference/2025.pdf
-  tw.3685#e4:
-    locator: 第16頁，公司簡介－基本資料
-    published_date: '2025-12-29'
+    title: 115年12月24日法人說明會
+    url: https://www.tradetools.com.tw/pdf/investor-conference/2026.pdf#page=37
+  tw.3685#e16:
+    locator: 第37頁，關係人交易，關係人名稱及銷貨表
+    published_date: '2026-11-12'
     publisher: 元創精密車業股份有限公司
     quote_check: found
-    title: 2025年12月法人說明會簡報
-    url: https://www.tradetools.com.tw/cn/pdf/investor-conference/2025.pdf
-  tw.3685#e5:
-    locator: 第19頁，產品技術－再生能源發電設備建置
-    published_date: '2025-12-29'
+    title: 115年第三季合併財務報告
+    url: https://www.tradetools.com.tw/pdf/financial/115Q3.pdf#page=37
+  tw.3685#e17:
+    locator: 第37頁，關係人名稱及關係
+    published_date: '2026-11-12'
     publisher: 元創精密車業股份有限公司
     quote_check: found
-    title: 2025年12月法人說明會簡報
-    url: https://www.tradetools.com.tw/cn/pdf/investor-conference/2025.pdf
-  tw.3685#e6:
-    locator: 第31頁，新能源車產品應用
-    published_date: '2025-12-29'
+    title: 115年第三季合併財務報告
+    url: https://www.tradetools.com.tw/pdf/financial/115Q3.pdf#page=37
+  tw.3685#e18:
+    locator: 第38頁，關係人交易，進貨（含加工費）
+    published_date: '2026-11-12'
     publisher: 元創精密車業股份有限公司
     quote_check: found
-    title: 2025年12月法人說明會簡報
-    url: https://www.tradetools.com.tw/cn/pdf/investor-conference/2025.pdf
-  tw.3685#e7:
-    locator: 第32頁，集團分佈－坦德科技
-    published_date: '2025-12-29'
+    title: 115年第三季合併財務報告
+    url: https://www.tradetools.com.tw/pdf/financial/115Q3.pdf#page=38
+  tw.3685#e19:
+    locator: 第14頁，合併財務報表子公司，註1
+    published_date: '2026-11-12'
     publisher: 元創精密車業股份有限公司
     quote_check: found
-    title: 2025年12月法人說明會簡報
-    url: https://www.tradetools.com.tw/cn/pdf/investor-conference/2025.pdf
-  tw.3685#e8:
-    locator: 第14頁，合併概況，註1
-    published_date: '2026-08-11'
+    title: 115年第三季合併財務報告
+    url: https://www.tradetools.com.tw/pdf/financial/115Q3.pdf#page=14
+  tw.3685#e20:
+    locator: 第14頁，合併財務報表子公司及所持有權益百分比表
+    published_date: '2026-11-12'
     publisher: 元創精密車業股份有限公司
     quote_check: found
-    title: 2026年第二季合併財務報告
-    url: https://www.tradetools.com.tw/pdf/financial/115Q2.pdf
-  tw.3685#e9:
-    locator: 第14頁，合併財務報表編製主體表
-    published_date: '2026-08-11'
+    title: 115年第三季合併財務報告
+    url: https://www.tradetools.com.tw/pdf/financial/115Q3.pdf#page=14
+  tw.3685#e21:
+    locator: 第14頁，合併財務報表子公司，元創新綠能及元傑光電
+    published_date: '2026-11-12'
     publisher: 元創精密車業股份有限公司
     quote_check: found
-    title: 2026年第二季合併財務報告
-    url: https://www.tradetools.com.tw/pdf/financial/115Q2.pdf
+    title: 115年第三季合併財務報告
+    url: https://www.tradetools.com.tw/pdf/financial/115Q3.pdf#page=14
+  tw.3685#e22:
+    locator: 第14頁，合併財務報表子公司，元創新綠能（泰國）及元傑光電持股
+    published_date: '2026-11-12'
+    publisher: 元創精密車業股份有限公司
+    quote_check: found
+    title: 115年第三季合併財務報告
+    url: https://www.tradetools.com.tw/pdf/financial/115Q3.pdf#page=14
+  tw.3685#e23:
+    locator: 第18頁，合併財務報表子公司，註4
+    published_date: '2026-03-10'
+    publisher: 元創精密車業股份有限公司
+    quote_check: found
+    title: 114年度合併財務報告
+    url: https://www.tradetools.com.tw/pdf/financial/114Q4.pdf#page=18
+  tw.3685#e24:
+    locator: 第32頁，新能源上市車型
+    published_date: '2026-12-24'
+    publisher: 元創精密車業股份有限公司
+    quote_check: found
+    title: 115年12月24日法人說明會
+    url: https://www.tradetools.com.tw/pdf/investor-conference/2026.pdf#page=32
+  tw.3685#e25:
+    locator: 第53頁，企業合併，取得子公司元傑光電
+    published_date: '2026-03-10'
+    publisher: 元創精密車業股份有限公司
+    quote_check: found
+    title: 114年度合併財務報告
+    url: https://www.tradetools.com.tw/pdf/financial/114Q4.pdf#page=53
+  tw.3685#e26:
+    locator: 第34頁，收購子公司已發行之股份
+    published_date: '2026-11-12'
+    publisher: 元創精密車業股份有限公司
+    quote_check: found
+    title: 115年第三季合併財務報告
+    url: https://www.tradetools.com.tw/pdf/financial/115Q3.pdf#page=34
+  tw.3685#e27:
+    locator: 第39頁，關係人交易，財產交易
+    published_date: '2026-11-12'
+    publisher: 元創精密車業股份有限公司
+    quote_check: found
+    title: 115年第三季合併財務報告
+    url: https://www.tradetools.com.tw/pdf/financial/115Q3.pdf#page=39
+  tw.3685#e28:
+    locator: 第18頁，合併財務報表子公司，註2
+    published_date: '2026-03-10'
+    publisher: 元創精密車業股份有限公司
+    quote_check: found
+    title: 114年度合併財務報告
+    url: https://www.tradetools.com.tw/pdf/financial/114Q4.pdf#page=18
+  tw.3685#e29:
+    locator: 第5頁，致股東報告書，營業外收支
+    published_date: '2026-03-31'
+    publisher: 元創精密車業股份有限公司
+    quote_check: found
+    title: 114年度年報
+    url: https://www.tradetools.com.tw/pdf/annual-report/114.pdf#page=6
+  tw.3685#e30:
+    locator: 第105頁，特別記載事項，重大影響事項
+    published_date: '2026-03-31'
+    publisher: 元創精密車業股份有限公司
+    quote_check: found
+    title: 114年度年報
+    url: https://www.tradetools.com.tw/pdf/annual-report/114.pdf#page=106
+  tw.3685#e31:
+    locator: 重大訊息第8項，其他重要約定事項
+    published_date: '2026-09-24'
+    publisher: 公開資訊觀測站（MoneyDJ轉載）
+    quote_check: found
+    title: 元創精密簽署投資備忘錄補充協議
+    url: https://www.moneydj.com/KMDJ/news/newsviewer.aspx?a=21bfa6f9-e7a0-4bf9-8772-654f6409acaa
+  tw.3685#e32:
+    locator: 第50頁，其他事項，國瑞能源股權投資評估及保證金
+    published_date: '2026-11-12'
+    publisher: 元創精密車業股份有限公司
+    quote_check: found
+    title: 115年第三季合併財務報告
+    url: https://www.tradetools.com.tw/pdf/financial/115Q3.pdf#page=50

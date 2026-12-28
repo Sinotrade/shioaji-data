@@ -11,12 +11,12 @@ industry:
   l1: tech
   l1_name: 科技
   l1_name_en: Technology
-  l2: tech.distribution
-  l2_name: 電子通路
-  l2_name_en: Electronics Distribution
-  l3: dist.components
-  l3_name: 電子零組件通路
-  l3_name_en: Electronic Components Distribution
+  l2: tech.display
+  l2_name: 光電與顯示
+  l2_name_en: Optoelectronics & Displays
+  l3: disp.panel
+  l3_name: 面板
+  l3_name_en: Display Panels
 chain: chain.display
 chain_stage:
   agreement: both
@@ -28,44 +28,141 @@ chain_stage:
   stage: panel
   stage_name: 面板與模組
   tier: midstream
-primary_chain_position: downstream
-summary_short: 主要從事光學面板代理及觸控顯示產品銷售，另經營動力系統與能源整合。
-summary_long: 銘旺科以光學面板代理與觸控顯示產品銷售為主要業務，2024年光學面板占合併營收95.45%，其他占4.55%。其顯示產品包括互動式電子白板與液晶面板，另提供電動摩托車及電輔自行車中置動力系統。能源業務涵蓋太陽能設備安裝工程，以及太陽能、儲能和微電網整合；無人載具業務則提供無人機系統解決方案。已讀年報列有銘旺綠能、亮崴電力、銘電壹能源及銘電貳能源等子公司。
+primary_chain_position: midstream
+summary_short: 主要收入來自TFT液晶面板代理銷售，另經營顯示模組、太陽能與無人載具。
+summary_long: 2026年前三季，TFT液晶面板占合併營收83%，綠能、無人機等其他業務合計占17%。面板事業以原廠面板代理銷售為主，也提供觸控及顯示模組整合、互動式電子白板與玻璃加工。綠能業務涵蓋太陽能案場開發、建置與營運，旗下亮崴電力持有太陽能電廠。無人載具業務提供設計及製造代工，並取得菲律賓AVI Corporation的首批無人機訂單。2026年11月，董事會核准追加AI算力中心設備投資，總投資金額上限為新臺幣11億元。
 segments:
 - evidence_ids:
-  - e2
-  id: seg_panel
-  name: 光學面板
-  period: '2024'
-  revenue_share_pct: 95.45
+  - e02
+  - e03
+  id: display
+  name: TFT液晶面板與顯示業務
+  period: 2026-01至2026-09
+  revenue_share_pct: 83
 - evidence_ids:
-  - e2
-  id: seg_other
-  name: 其他
-  period: '2024'
-  revenue_share_pct: 4.55
-main_theme: theme.ev
+  - e02
+  id: other
+  name: 其他業務（綠能、無人載具等）
+  period: 2026-01至2026-09
+  revenue_share_pct: 17
+main_theme: theme.drone
 themes:
-- also: []
-  stage: parts
-  theme: theme.ev
-  tier: midstream
-- also: []
-  stage: engineering
-  theme: theme.power_grid
-  tier: downstream
 - also: []
   stage: system
   theme: theme.drone
   tier: downstream
+- also: []
+  stage: operation
+  theme: theme.data_center
+  tier: downstream
 relations:
-  subsidiaries:
-  - as_of: '2025-03-13'
+  customers:
+  - as_of: 2022-12
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 年報列示之子公司
+    detail: 玻璃基板等原材料
     details:
-    - 年報列示之子公司
+    - 玻璃基板等原材料
+    edge: ef1c091241cac
+    evidence_level: primary
+    id: tw.3615
+    name: 安可
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  partners:
+  - as_of: '2026-06-16'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 無人機技術與市場合作備忘錄
+    details:
+    - 無人機技術與市場合作備忘錄
+    edge: e085acc57067c
+    evidence_level: primary
+    id: org.argosdyne
+    name: ARGOSDYNE
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2025-06
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 半導體測試介面專用電路板封裝技術授權
+    details:
+    - 半導體測試介面專用電路板封裝技術授權
+    edge: ec5f9914d9821
+    evidence_level: primary
+    id: org.xin-ju-xing-technology
+    name: 欣鉅興科技股份有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2025-09-18'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 農業與民生用多軸無人機合作
+    details:
+    - 農業與民生用多軸無人機合作
+    edge: ea4fc5570da1e
+    evidence_level: primary
+    id: org.台灣彩光科技
+    name: 台灣彩光科技
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2025-07-03'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 子公司銘旺綠能的太陽能合作備忘錄
+    details:
+    - 子公司銘旺綠能的太陽能合作備忘錄
+    edge: ea29639b51078
+    evidence_level: primary
+    id: tw.3576
+    name: 聯合再生
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  subsidiaries:
+  - as_of: 2025-09
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 再生能源發電子公司
+    details:
+    - 再生能源發電子公司
+    edge: e4eb52e504f62
+    evidence_level: primary
+    id: org.abonmax-green-energy
+    name: 銘旺綠能股份有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2025-09
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 漁電共生開發子公司
+    details:
+    - 漁電共生開發子公司
+    edge: ef9c81ac590db
+    evidence_level: primary
+    id: org.kai-fu-sheng
+    name: 凱富盛股份有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2025-09
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 太陽能電廠子公司
+    details:
+    - 太陽能電廠子公司
     edge: e7d1fa95af895
     evidence_level: primary
     id: org.liang-wei-power
@@ -74,44 +171,59 @@ relations:
     share_basis: null
     share_pct: null
     weight: 1
-  - as_of: '2024-12-31'
+  - as_of: 2026-01
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 年報列示之子公司
+    detail: 再生能源發電子公司
     details:
-    - 年報列示之子公司
-    edge: ec2b9fb860aca
+    - 再生能源發電子公司
+    edge: e72b967997403
     evidence_level: primary
-    id: org.ming-dian-one-energy
-    name: 銘電壹能源股份有限公司
+    id: org.ming-wei-solar
+    name: 銘威日光股份有限公司
     ranking_basis: unranked
     share_basis: null
     share_pct: null
     weight: 1
-  - as_of: '2025-02-07'
+  - as_of: 2025-06
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 年報列示之子公司
+    detail: 太陽能案場子公司
     details:
-    - 年報列示之子公司
-    edge: e2b0bb5af8329
+    - 太陽能案場子公司
+    edge: e86c046186bc1
     evidence_level: primary
-    id: org.ming-dian-two-energy
-    name: 銘電貳能源股份有限公司
+    id: org.xin-li-energy
+    name: 鑫利能源有限公司
     ranking_basis: unranked
     share_basis: null
     share_pct: null
     weight: 1
-  - as_of: '2025-03-13'
+  suppliers:
+  - as_of: 2025-04
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 年報列示之子公司
+    detail: TFT-LCD原廠面板
     details:
-    - 年報列示之子公司
-    edge: e1d239affe1ab
+    - TFT-LCD原廠面板
+    edge: e187bb9645475
     evidence_level: primary
-    id: org.ming-wang-green-energy
-    name: 銘旺綠能股份有限公司
+    id: tw.2409
+    name: 友達
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2025-04
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: TFT-LCD原廠面板
+    details:
+    - TFT-LCD原廠面板
+    edge: ebbd22446541a
+    evidence_level: primary
+    id: tw.3481
+    name: 群創
     ranking_basis: unranked
     share_basis: null
     share_pct: null
@@ -121,14 +233,15 @@ relations:
     as_of: '2025-01-21'
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 桃園中壢中園路預售廠辦
+    detail: 桃園中壢中園路房地預定買賣
     details:
+    - 桃園中壢中園路房地預定買賣
     - 桃園中壢中園路預售廠辦
     edge: ebeaac0f90912
     event_date: '2025-01-21'
     events:
     - amount: 新臺幣275,000千元
-      detail: 桃園中壢中園路預售廠辦
+      detail: 桃園中壢中園路房地預定買賣
       event_date: '2025-01-21'
     evidence_level: primary
     id: tw.2596
@@ -137,89 +250,512 @@ relations:
     role: buyer
     share_basis: null
     share_pct: null
+    weight: 2
+  - amount: 新臺幣17,580,000元
+    as_of: '2026-09-04'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 銘旺科技私募普通股
+    details:
+    - 銘旺科技私募普通股
+    edge: eac9e747ee35c
+    event_date: '2026-09-04'
+    events:
+    - amount: 新臺幣17,580,000元
+      detail: 銘旺科技私募普通股
+      event_date: '2026-09-04'
+    evidence_level: primary
+    id: org.cheng-yi-environmental-technology
+    name: 澄易環境科技股份有限公司
+    ranking_basis: unranked
+    role: seller
+    share_basis: null
+    share_pct: null
     weight: 1
+  - amount: 新臺幣20,257千元
+    as_of: '2024-12-03'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 收購鑫利能源100%股權
+    details:
+    - 收購鑫利能源100%股權
+    edge: e9e0a4c3f75ac
+    event_date: '2024-10-17'
+    events:
+    - amount: 新臺幣20,257千元
+      detail: 收購鑫利能源100%股權
+      event_date: '2024-10-17'
+    evidence_level: primary
+    id: org.csptuk-1
+    name: CSPTUK 1 LTD.
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: 新臺幣19,800千元
+    as_of: 2025-06
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 參與現金增資
+    details:
+    - 參與現金增資
+    edge: e92dd350557f3
+    event_date: '2025-03-13'
+    events:
+    - amount: 新臺幣19,800千元
+      detail: 參與現金增資
+      event_date: '2025-03-13'
+    evidence_level: primary
+    id: org.formosa-reference-standards
+    name: 福爾摩沙標準品股份有限公司
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: 新臺幣88,330,639元
+    as_of: '2024-12-27'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 買入亮崴電力剩餘51%股權
+    details:
+    - 買入亮崴電力剩餘51%股權
+    edge: ee6f1511e06f2
+    event_date: '2024-12-25'
+    events:
+    - amount: 新臺幣88,330,639元
+      detail: 買入亮崴電力剩餘51%股權
+      event_date: '2024-12-25'
+    evidence_level: primary
+    id: org.fu-nuo-capital
+    name: 馥諾資本股份有限公司
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: 新臺幣61,246千元（未稅）
+    as_of: '2025-05-21'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 出售旭旺綠能展境案及恆銨案發電設備
+    details:
+    - 出售旭旺綠能展境案及恆銨案發電設備
+    - 出售旭旺綠能傳說案發電設備
+    edge: ef04366b15cc2
+    event_date: '2025-03-18'
+    events:
+    - amount: 新臺幣29,774千元（未稅）
+      detail: 出售旭旺綠能傳說案發電設備
+      event_date: '2025-05-21'
+    - amount: 新臺幣61,246千元（未稅）
+      detail: 出售旭旺綠能展境案及恆銨案發電設備
+      event_date: '2025-03-18'
+    evidence_level: primary
+    id: org.guang-ting-energy
+    name: 光庭能源股份有限公司
+    ranking_basis: unranked
+    role: seller
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: null
+    as_of: '2025-06-09'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 孫公司銘渝取得利寶達51%股權
+    details:
+    - 孫公司銘渝取得利寶達51%股權
+    edge: e9aa7b7ff72d1
+    event_date: null
+    events:
+    - amount: null
+      detail: 孫公司銘渝取得利寶達51%股權
+      event_date: null
+    evidence_level: primary
+    id: org.li-bao-da
+    name: 利寶達有限公司
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: 新臺幣55,510千元
+    as_of: '2025-03-18'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 銘電貳能源收購凱富盛100%股權
+    details:
+    - 銘電貳能源收購凱富盛100%股權
+    edge: e1fb4aef43000
+    event_date: '2024-12-25'
+    events:
+    - amount: 新臺幣55,510千元
+      detail: 銘電貳能源收購凱富盛100%股權
+      event_date: '2024-12-25'
+    evidence_level: primary
+    id: org.ri-li-system-technology
+    name: 日力系統科技有限公司
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: 新臺幣126,419,030元
+    as_of: '2026-01-22'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 銘威日光買入臺東海端三處地面型太陽能案場
+    details:
+    - 銘威日光買入臺東海端三處地面型太陽能案場
+    edge: e35bd39f58b93
+    event_date: '2026-01-22'
+    events:
+    - amount: 新臺幣126,419,030元
+      detail: 銘威日光買入臺東海端三處地面型太陽能案場
+      event_date: '2026-01-22'
+    evidence_level: primary
+    id: org.xin-li-energy
+    name: 鑫利能源有限公司
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: 新臺幣20,706,545元
+    as_of: '2026-08-13'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 亮崴電力買入旭旺綠能股權
+    details:
+    - 亮崴電力買入旭旺綠能股權
+    edge: eaeb0be92c614
+    event_date: '2026-08-04'
+    events:
+    - amount: 新臺幣20,706,545元
+      detail: 亮崴電力買入旭旺綠能股權
+      event_date: '2026-08-04'
+    evidence_level: primary
+    id: org.yun-an-energy-development
+    name: 雲安能源開發投資股份有限公司
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: 新臺幣84,866,692元
+    as_of: '2024-12-13'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 買入亮崴電力49%股權
+    details:
+    - 買入亮崴電力49%股權
+    edge: ed6b65c3a506e
+    event_date: '2024-11-07'
+    events:
+    - amount: 新臺幣84,866,692元
+      detail: 買入亮崴電力49%股權
+      event_date: '2024-11-07'
+    evidence_level: primary
+    id: tw.6869
+    name: 雲豹能源
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+unresolved_mentions:
+- 113年度年報以GA0001列示的第一大TFT-LCD面板供應商
+- 113年度年報所述未具名的主要光學面板客戶
+- 2019年SATA固態硬碟使用的國際快閃記憶體顆粒廠商
+- 2026年法說報導所述的兩家美國無人機客戶
+- 泰國AI算力中心當地合作夥伴及設備供應商
 website: https://www.abonmax.com.tw
 tax_id: '12206203'
 incorporated: '1978-11-30'
 listed: '2000-09-11'
-as_of: '2026-10-23'
+as_of: '2026-12-27'
 confidence: ai_cross_checked
 has_research: true
 evidence:
-  tw.2429#e10:
-    locator: 印刷頁38，114年3月13日董事會決議第7項
-    published_date: null
+  tw.2429#e01:
+    locator: 第1頁，公司基本資料
+    published_date: '2026-11-02'
+    publisher: 臺灣證券交易所
+    quote_check: not_found
+    title: 銘旺科技股份有限公司個股資訊
+    url: https://www.twse.com.tw/pdf/ch/2429_ch.pdf#page=1
+  tw.2429#e02:
+    locator: 末段，前三季營收結構
+    published_date: '2026-12-11'
+    publisher: 時報資訊
+    quote_check: found
+    title: 《光電股》銘旺科轉型雙引擎 無人機、AI算力中心明年拚放量
+    url: https://ww2.money-link.com.tw/RealtimeNews/NewsContent.aspx?PU=1002&SN=6388916001
+  tw.2429#e03:
+    locator: 印刷頁53，市場未來之供需狀況與成長性
+    published_date: '2025-04-15'
     publisher: 銘旺科技股份有限公司
     quote_check: found
     title: 銘旺科技113年度年報
-    url: https://www.abonmax.com.tw/download/1763693836.pdf
-  tw.2429#e11:
-    locator: 印刷頁37，董事會重要決議
+    url: https://www.abonmax.com.tw/download/1763693836.pdf#page=57
+  tw.2429#e04:
+    locator: 一站式顯示模組整合服務
     published_date: null
     publisher: 銘旺科技股份有限公司
     quote_check: found
-    title: 銘旺科技113年度年報
-    url: https://www.abonmax.com.tw/download/1763693836.pdf
-  tw.2429#e12:
-    locator: 印刷頁38，114年2月7日董事會決議第1項
-    published_date: null
-    publisher: 銘旺科技股份有限公司
-    quote_check: found
-    title: 銘旺科技113年度年報
-    url: https://www.abonmax.com.tw/download/1763693836.pdf
-  tw.2429#e2:
-    locator: 印刷頁46，產品營業比重，113年度欄
-    published_date: null
-    publisher: 銘旺科技股份有限公司
-    quote_check: found
-    title: 銘旺科技113年度年報
-    url: https://www.abonmax.com.tw/download/1763693836.pdf
-  tw.2429#e3:
-    locator: 印刷頁53，市場分析
-    published_date: null
-    publisher: 銘旺科技股份有限公司
-    quote_check: found
-    title: 銘旺科技113年度年報
-    url: https://www.abonmax.com.tw/download/1763693836.pdf
-  tw.2429#e4:
-    locator: 第5頁，公司簡介之產品欄
+    title: 多尺寸面板模組解決方案
+    url: https://www.abonmax.com.tw/index.php?news_id=64&route=news%2Fnews_detail
+  tw.2429#e05:
+    locator: 第5頁，公司產品
     published_date: '2025-06-19'
     publisher: 銘旺科技股份有限公司
     quote_check: found
     title: 銘旺科技2025年法人說明會
-    url: https://www.abonmax.com.tw/image/files/20250619%E6%B3%95%E8%AA%AA%E6%9C%83_cht.pdf
-  tw.2429#e5:
-    locator: 產品介紹；電動摩托車中置系統分類
+    url: https://mopsov.twse.com.tw/nas/STR/242920250618M001.pdf#page=5
+  tw.2429#e06:
+    locator: 產品介紹，玻璃加工特色
     published_date: null
     publisher: 銘旺科技股份有限公司
     quote_check: found
-    title: 48V高效動力系統
-    url: https://www.abonmax.com.tw/index.php?path=142_150&product_id=197&route=product/product
-  tw.2429#e6:
-    locator: 產品分類與產品名稱
+    title: 玻璃加工
+    url: https://www.abonmax.com.tw/index.php?product_id=200&route=product%2Fproduct
+  tw.2429#e07:
+    locator: 觸控面板產品介紹
     published_date: null
     publisher: 銘旺科技股份有限公司
     quote_check: found
-    title: 電動車輔助自行車中置系統
-    url: https://www.abonmax.com.tw/index.php?path=142_143&route=product/category
-  tw.2429#e7:
-    locator: 事業二：綠能、儲能與微電網
+    title: 觸控面板
+    url: https://www.abonmax.com.tw/index.php?product_id=202&route=product%2Fproduct
+  tw.2429#e08:
+    locator: 產品介紹，高效率馬達方案
     published_date: null
     publisher: 銘旺科技股份有限公司
     quote_check: found
-    title: 銘旺科技AbonMax以科技整合，打造事業版圖韌性未來
-    url: https://www.abonmax.com.tw/index.php?news_id=86&route=news/news_detail
-  tw.2429#e8:
-    locator: AI無人載具，國防應用介紹
+    title: 銘旺科技官網
+    url: https://www.abonmax.com.tw/
+  tw.2429#e09:
+    locator: ASU300及ASU500產品介紹
+    published_date: '2019-10-07'
+    publisher: DIGITIMES
+    quote_check: found
+    title: 銘旺科技推出全新SATA SSD產品
+    url: https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000569769_FHE6ST3H73MWM685BP6HA
+  tw.2429#e10:
+    locator: 服務項目
     published_date: null
     publisher: 銘旺科技股份有限公司
     quote_check: found
-    title: AI無人載具
-    url: https://www.abonmax.com.tw/index.php?information_id=55&route=information/nproduct
-  tw.2429#e9:
-    locator: 印刷頁38，董事會重要決議
+    title: 台灣綠能實力走向東南亞
+    url: https://www.abonmax.com.tw/index.php?news_id=101&route=news%2Fnews_detail
+  tw.2429#e11:
+    locator: 第20頁，無人載具
+    published_date: '2025-06-19'
+    publisher: 銘旺科技股份有限公司
+    quote_check: found
+    title: 銘旺科技2025年法人說明會
+    url: https://mopsov.twse.com.tw/nas/STR/242920250618M001.pdf#page=20
+  tw.2429#e12:
+    locator: 第7頁，AUO及Innolux標誌位於指向AbonMax的供應流程圖左側
+    published_date: '2023-12-19'
+    publisher: 銘旺科技股份有限公司
+    quote_check: not_found
+    title: 銘旺科技2023年法人說明會
+    url: https://www.abonmax.com.tw/image/files/2023%20%E9%8A%98%E6%97%BA%E7%A7%91%E6%B3%95%E8%AA%AA%E6%9C%831219%20%28%E4%B8%AD%E6%96%87%E7%89%88%29Final.pdf#page=7
+  tw.2429#e13:
+    locator: 印刷頁57，主要原料供應狀況
+    published_date: null
+    publisher: 安可光電股份有限公司
+    quote_check: found
+    title: 安可光電111年度年報
+    url: https://www.aimcore.com.tw/pdf/2022_%E5%AE%89%E5%8F%AF%E5%B9%B4%E5%A0%B1.pdf#page=61
+  tw.2429#e15:
+    locator: 首段，銘旺科技宣布菲律賓訂單
+    published_date: '2025-10-07'
+    publisher: 經濟日報
+    quote_check: unreachable
+    title: 銘旺科無人機傳捷報 台菲共建AI無人系統基地強攻東協市場
+    url: https://money.udn.com/money/story/5635/9055506
+  tw.2429#e16:
+    locator: 首段，台北國際航太暨國防工業展簽約
+    published_date: '2025-09-18'
+    publisher: 銘旺科技股份有限公司
+    quote_check: found
+    title: 銘旺科技、彩光科技強強聯手 導入AI無人機助台灣農業升級
+    url: https://www.abonmax.com.tw/index.php?news_id=54&route=news%2Fnews_detail
+  tw.2429#e17:
+    locator: 公司供稿，備忘錄及合作範圍
+    published_date: '2026-06-16'
+    publisher: 銘旺科技股份有限公司，台灣產經新聞網刊載
+    quote_check: found
+    title: 銘旺科技拓展台韓無人機戰略合作
+    url: https://news.taiwannet.com.tw/news/208664/%E9%8A%98%E6%97%BA%E7%A7%91%E6%8A%80%E6%8B%93%E5%B1%95%E5%8F%B0%E9%9F%93%E7%84%A1%E4%BA%BA%E6%A9%9F%E6%88%B0%E7%95%A5%E5%90%88%E4%BD%9C-%E6%94%9C%E6%89%8Bargosdyne%E5%B8%83%E5%B1%80%E9%9F%93%E5%9C%8B%E5%AE%98%E6%96%B9%E8%88%87%E6%AD%90%E6%B4%B2%E9%9D%9E%E7%B4%85%E4%BE%9B%E6%87%89%E9%8F%88%E5%B8%82%E5%A0%B4.html?categoryId=Industry
+  tw.2429#e18:
+    locator: 新聞稿首段
+    published_date: '2025-07-03'
+    publisher: 聯合再生能源股份有限公司
+    quote_check: found
+    title: 聯合再生能源、銘旺綠能簽署合作備忘錄
+    url: https://www.urecorp.com/investors_detail/79/
+  tw.2429#e19:
+    locator: 第32頁，取得子公司亮崴電力
+    published_date: '2025-11-13'
+    publisher: 銘旺科技股份有限公司
+    quote_check: found
+    title: 銘旺科技114年第三季合併財務報告
+    url: https://www.abonmax.com.tw/download/1763706666.pdf#page=32
+  tw.2429#e20:
+    locator: 第18頁，列入合併財務報告之子公司，銘旺綠能列
+    published_date: '2025-11-13'
+    publisher: 銘旺科技股份有限公司
+    quote_check: found
+    title: 銘旺科技114年第三季合併財務報告
+    url: https://www.abonmax.com.tw/download/1763706666.pdf#page=18
+  tw.2429#e21:
+    locator: 第18頁，子公司表註，亮崴電力
+    published_date: '2025-11-13'
+    publisher: 銘旺科技股份有限公司
+    quote_check: found
+    title: 銘旺科技114年第三季合併財務報告
+    url: https://www.abonmax.com.tw/download/1763706666.pdf#page=18
+  tw.2429#e22:
+    locator: 第18頁，列入合併財務報告之子公司，銘威日光列
+    published_date: '2025-11-13'
+    publisher: 銘旺科技股份有限公司
+    quote_check: found
+    title: 銘旺科技114年第三季合併財務報告
+    url: https://www.abonmax.com.tw/download/1763706666.pdf#page=18
+  tw.2429#e23:
+    locator: 印刷頁17，取得子公司鑫利能源
+    published_date: '2025-08-12'
+    publisher: 銘旺科技股份有限公司
+    quote_check: found
+    title: 銘旺科技114年第二季合併財務報告
+    url: https://www.abonmax.com.tw/download/1763706647.pdf#page=17
+  tw.2429#e24:
+    locator: 第19頁，子公司表註，凱富盛
+    published_date: '2025-11-13'
+    publisher: 銘旺科技股份有限公司
+    quote_check: found
+    title: 銘旺科技114年第三季合併財務報告
+    url: https://www.abonmax.com.tw/download/1763706666.pdf#page=19
+  tw.2429#e25:
+    locator: 印刷頁15，取得子公司凱富盛
+    published_date: '2025-08-12'
+    publisher: 銘旺科技股份有限公司
+    quote_check: found
+    title: 銘旺科技114年第二季合併財務報告
+    url: https://www.abonmax.com.tw/download/1763706647.pdf#page=16
+  tw.2429#e26:
+    locator: 說明第3至4點，分批金額及交易相對人
+    published_date: '2024-12-26'
+    publisher: 公開資訊觀測站，MoneyDJ刊載
+    quote_check: found
+    title: 董事會決議通過取得亮崴電力股份有限公司100%股權
+    url: https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=ccb25b50-6082-42fd-bf0f-2de2c67359a9
+  tw.2429#e27:
+    locator: 說明第2至3點
+    published_date: '2026-10-08'
+    publisher: 公開資訊觀測站，MoneyDJ刊載
+    quote_check: found
+    title: 投資AI算力中心設備建置案
+    url: https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=84a8c7d9-078c-4d0f-881b-73d6cb425e20
+  tw.2429#e28:
+    locator: 說明第1至3點
+    published_date: '2026-11-12'
+    publisher: 公開資訊觀測站，MoneyDJ刊載
+    quote_check: found
+    title: 投資AI算力中心設備建置追加案
+    url: https://m.moneydj.com/f1a.aspx?a=83f69433-c279-4cb7-8e1a-b23aea88b744&c=MB00
+  tw.2429#e29:
+    locator: 公告主旨及說明第2至6點
+    published_date: '2026-01-23'
+    publisher: 公開資訊觀測站，MoneyDJ刊載
+    quote_check: found
+    title: 代子公司銘威日光公告取得鑫利能源台東海端地面型太陽能三案場
+    url: https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=6820aa23-c90a-41dc-b74e-1260bafa3a92
+  tw.2429#e30:
+    locator: 關係人交易，鑫利能源股權收購
     published_date: null
     publisher: 銘旺科技股份有限公司
     quote_check: found
-    title: 銘旺科技113年度年報
-    url: https://www.abonmax.com.tw/download/1763693836.pdf
+    title: 銘旺科技114年第一季合併財務報告
+    url: https://www.abonmax.com.tw/download/1763706620.pdf#page=41
+  tw.2429#e31:
+    locator: 關係人交易，凱富盛股權收購
+    published_date: null
+    publisher: 銘旺科技股份有限公司
+    quote_check: found
+    title: 銘旺科技114年第一季合併財務報告
+    url: https://www.abonmax.com.tw/download/1763706620.pdf#page=41
+  tw.2429#e32:
+    locator: 印刷頁48，重大承諾，桃園中壢廠房
+    published_date: '2025-08-12'
+    publisher: 銘旺科技股份有限公司
+    quote_check: found
+    title: 銘旺科技114年第二季合併財務報告
+    url: https://www.abonmax.com.tw/download/1763706647.pdf#page=49
+  tw.2429#e33:
+    locator: 印刷頁19，採用權益法之投資
+    published_date: '2025-08-12'
+    publisher: 銘旺科技股份有限公司
+    quote_check: found
+    title: 銘旺科技114年第二季合併財務報告
+    url: https://www.abonmax.com.tw/download/1763706647.pdf#page=20
+  tw.2429#e34:
+    locator: 印刷頁45，處分不動產、廠房及設備A項
+    published_date: '2025-08-12'
+    publisher: 銘旺科技股份有限公司
+    quote_check: found
+    title: 銘旺科技114年第二季合併財務報告
+    url: https://www.abonmax.com.tw/download/1763706647.pdf#page=46
+  tw.2429#e35:
+    locator: 印刷頁45，處分不動產、廠房及設備B項
+    published_date: '2025-08-12'
+    publisher: 銘旺科技股份有限公司
+    quote_check: found
+    title: 銘旺科技114年第二季合併財務報告
+    url: https://www.abonmax.com.tw/download/1763706647.pdf#page=46
+  tw.2429#e36:
+    locator: 第19頁，子公司表註，利寶達
+    published_date: '2025-11-13'
+    publisher: 銘旺科技股份有限公司
+    quote_check: found
+    title: 銘旺科技114年第三季合併財務報告
+    url: https://www.abonmax.com.tw/download/1763706666.pdf#page=19
+  tw.2429#e37:
+    locator: 公告主旨及說明第3至6點
+    published_date: '2026-08-05'
+    publisher: 公開資訊觀測站，第一銀行刊載
+    quote_check: found
+    title: 代子公司亮崴電力公告取得旭旺綠能股權
+    url: https://wealth.firstbank.com.tw/investment-tips/trend-insight/news/news-detail?id=%7B7A71A50B-6A74-4DE8-8B6E-42D5E1B20545%7D
+  tw.2429#e38:
+    locator: 第5點第2款，變更案
+    published_date: '2026-08-13'
+    publisher: 公開資訊觀測站，PChome股市刊載
+    quote_check: not_found
+    title: 亮崴電力取得旭旺綠能太陽能案場變更為取得股權
+    url: https://pchome.megatime.com.tw/news/cat1/20260813/9700002429202608134.html
+  tw.2429#e39:
+    locator: 說明第5點第3款
+    published_date: '2026-09-04'
+    publisher: 公開資訊觀測站，非凡新聞刊載
+    quote_check: found
+    title: 公告本公司115年第一次私募普通股收足股款暨增資基準日
+    url: https://news.ustv.com.tw/companynews/256469
+  tw.2429#e40:
+    locator: 說明第5點，凱富盛七股租地及開發權
+    published_date: '2025-08-13'
+    publisher: 公開資訊觀測站，第一銀行刊載
+    quote_check: found
+    title: 代子公司公告取得使用權資產
+    url: https://wealth.firstbank.com.tw/investment-tips/trend-insight/news/news-detail?id=%7BAA0F4EDA-60DF-47B2-B605-9A1BBED5BDCC%7D
+  tw.2429#e41:
+    locator: 印刷頁43，關係人交易之預付款項
+    published_date: '2025-08-12'
+    publisher: 銘旺科技股份有限公司
+    quote_check: found
+    title: 銘旺科技114年第二季合併財務報告
+    url: https://www.abonmax.com.tw/download/1763706647.pdf#page=44
