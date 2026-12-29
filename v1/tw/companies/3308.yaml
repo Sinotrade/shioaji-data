@@ -18,49 +18,144 @@ industry:
   l3_name: 商用不動產與資產管理
   l3_name_en: Commercial Real Estate & Asset Management
 primary_chain_position: not_applicable
-summary_short: 目前營收以租賃為主，另有電源產品及無人機銷售。
-summary_long: 聯德電子目前以租賃及電子產品銷售取得營收。2025年合併租賃收入638.1萬元，高於商品銷售149.9萬元；2026年上半年租賃收入307.3萬元，商品銷售5.9萬元，租賃仍為最大營收來源。公司揭露的電源業務包括交換式電源供應器及電源轉換器，合併財報另列有無人機銷售。集團透過聯耀投資持有東莞市萬霖電子，從事電源產品生產及內銷；寶泰建設從事不動產開發買賣，聯德株式會社則從事飯店經營及租賃相關業務。
+summary_short: 聯德2026年前三季合併營收以不動產租賃為主，10月銷售無人機零件，11月銷售電池。
+summary_long: 聯德電子2024年營收以事務機電源為主，占96.15%。2025年租賃收入占80.90%，2026年前三季占96.93%，同期商品銷貨收入占3.07%。日本全資子公司聯德株式會社於2024年取得東京豐島區不動產，從事不動產出租。聯德另開發無人機整機、遙控器及飛控模組，並於2025年在嘉義馬稠後產業園區開工興建新廠。公司申報2026年10月無人機零件銷售約新臺幣293萬元，11月電池銷售約313萬元。
 segments:
 - evidence_ids:
-  - e2
-  id: rental
-  name: 租賃收入
-  period: 2026年上半年
+  - e4
+  - e5
+  - e6
+  id: property_leasing
+  name: 不動產租賃
+  period: 2026-01至2026-09
+  revenue_share_pct: 96.93
+- evidence_ids:
+  - e4
+  - e6
+  id: goods_sales
+  name: 商品銷貨
+  period: 2026-01至2026-09
+  revenue_share_pct: 3.07
+- evidence_ids:
+  - e7
+  - e9
+  id: drones
+  name: 無人機、遙控器、飛控模組及零件
+  period: 2026-10
   revenue_share_pct: null
 - evidence_ids:
-  - e2
-  id: goods
-  name: 商品銷售
-  period: 2026年上半年
+  - e8
+  id: batteries
+  name: 電池銷售
+  period: 2026-11
   revenue_share_pct: null
+- evidence_ids:
+  - e3
+  id: power_supplies
+  name: 事務機電源
+  period: '2024'
+  revenue_share_pct: 96.15
 main_theme: theme.drone
 themes:
-- also: []
+- also:
+  - stage: modules
+    tier: midstream
   stage: system
   theme: theme.drone
   tier: downstream
 relations:
-  subsidiaries:
-  - as_of: '2026-06-30'
+  customers:
+  - as_of: '2026-09-30'
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 不動產開發及買賣子公司
+    detail: 關係人銷貨
     details:
-    - 不動產開發及買賣子公司
-    edge: e731ca780c19f
+    - 關係人銷貨
+    edge: e877096fa375d
     evidence_level: primary
-    id: org.bestec-baotai-construction
+    id: org.rdata-system-integration
+    name: 原資系統整合股份有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2025-12-16'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 訓練用無人機採購
+    details:
+    - 訓練用無人機採購
+    edge: e9c02ab424d11
+    evidence_level: other
+    id: org.roc-army-command
+    name: 國防部陸軍司令部
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2010-09-29'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 歷史電源供應器ODM客戶
+    details:
+    - 歷史電源供應器ODM客戶
+    edge: e0cb32f6f6bc8
+    evidence_level: primary
+    id: us.DELL
+    name: Dell
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2010-09-29'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 歷史電源供應器ODM客戶
+    details:
+    - 歷史電源供應器ODM客戶
+    edge: eeece2946a104
+    evidence_level: media
+    id: us.HPQ
+    name: HP
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  subsidiaries:
+  - as_of: '2026-09-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 不動產開發及買賣
+    details:
+    - 不動產開發及買賣
+    edge: e8d4c8953c62d
+    evidence_level: primary
+    id: org.baotai-construction
     name: 寶泰建設股份有限公司
     ranking_basis: unranked
     share_basis: null
     share_pct: null
     weight: 1
-  - as_of: '2026-06-30'
+  - as_of: '2026-09-30'
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 日本飯店經營及租賃子公司
+    detail: 生物技術服務
     details:
-    - 日本飯店經營及租賃子公司
+    - 生物技術服務
+    edge: ef6b359cb9cc7
+    evidence_level: primary
+    id: org.bestec-biotechnology
+    name: 聯德生物科技股份有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-09-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 日本全資子公司
+    details:
+    - 日本全資子公司
     edge: e1acfe1370fc4
     evidence_level: primary
     id: org.bestec-japan
@@ -69,21 +164,7 @@ relations:
     share_basis: null
     share_pct: null
     weight: 1
-  - as_of: '2026-06-30'
-    confidence: ai_cross_checked
-    counterparty_shares: []
-    detail: 直接持有的投資子公司
-    details:
-    - 直接持有的投資子公司
-    edge: e44a4db01ae24
-    evidence_level: primary
-    id: org.bestec-lianyao-investment
-    name: 聯耀投資股份有限公司
-    ranking_basis: unranked
-    share_basis: null
-    share_pct: null
-    weight: 1
-  - as_of: '2026-06-30'
+  - as_of: '2026-09-30'
     confidence: ai_cross_checked
     counterparty_shares: []
     detail: 透過聯耀投資持有的電源產品子公司
@@ -97,67 +178,446 @@ relations:
     share_basis: null
     share_pct: null
     weight: 1
+  - as_of: '2026-09-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 投資相關業務
+    details:
+    - 投資相關業務
+    edge: e05e40014027a
+    evidence_level: primary
+    id: org.lianyao-investment
+    name: 聯耀投資股份有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  suppliers:
+  - as_of: '2024-12-31'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 歷史集團內進貨
+    details:
+    - 歷史集團內進貨
+    edge: e4e78ff3648a1
+    evidence_level: primary
+    id: org.dongguan-wanlin-electronics
+    name: 東莞市萬霖電子有限公司
+    ranking_basis: disclosed
+    share_basis: purchases
+    share_pct: 100
+    weight: 1
+  - as_of: 2026-05
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 馬達
+    details:
+    - 馬達
+    edge: eabe6e819de70
+    evidence_level: primary
+    id: org.hec-electric
+    name: 宏昕
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2026-05
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 馬達
+    details:
+    - 馬達
+    edge: eb1475d07ef7e
+    evidence_level: primary
+    id: org.king-motor
+    name: 虹印
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2025-12-31'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 關係人進貨
+    details:
+    - 關係人進貨
+    edge: ef060d37430a5
+    evidence_level: primary
+    id: org.rdata-system-integration
+    name: 原資系統整合股份有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2026-05
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 印刷電路板
+    details:
+    - 印刷電路板
+    edge: e035b89ce8e45
+    evidence_level: primary
+    id: org.勤鵬
+    name: 勤鵬
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2026-05
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 電容
+    details:
+    - 電容
+    edge: e7ada73ca789d
+    evidence_level: primary
+    id: org.豐賓
+    name: 豐賓
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2026-05
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 電容
+    details:
+    - 電容
+    edge: e73e38ceea094
+    evidence_level: primary
+    id: tw.6204
+    name: 艾華
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  transactions:
+  - amount: 新臺幣5,000萬元
+    as_of: '2024-05-03'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 全資子公司增資
+    details:
+    - 全資子公司增資
+    edge: e2b895838338a
+    event_date: '2024-03-15'
+    events:
+    - amount: 新臺幣5,000萬元
+      detail: 全資子公司增資
+      event_date: '2024-03-15'
+    evidence_level: primary
+    id: org.baotai-construction
+    name: 寶泰建設股份有限公司
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: 日圓9,900仟元
+    as_of: 2024-07
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 設立日本全資子公司
+    details:
+    - 設立日本全資子公司
+    edge: e4275da133e94
+    event_date: '2024-06-21'
+    events:
+    - amount: 日圓9,900仟元
+      detail: 設立日本全資子公司
+      event_date: '2024-06-21'
+    evidence_level: primary
+    id: org.bestec-japan
+    name: 聯德株式會社
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: JPY760,000,000，折合新臺幣165,452,000元
+    as_of: '2024-09-10'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 日本子公司取得東京豐島區不動產
+    details:
+    - 日本子公司取得東京豐島區不動產
+    edge: eeab84165610e
+    event_date: '2024-07-12'
+    events:
+    - amount: JPY760,000,000，折合新臺幣165,452,000元
+      detail: 日本子公司取得東京豐島區不動產
+      event_date: '2024-07-12'
+    evidence_level: primary
+    id: org.totsu-real-estate-investment
+    name: 東通不動產投資株式會社
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+unresolved_mentions:
+- 2025年年報所列匿名銷貨客戶A公司、B公司及C公司
+- 2025年年報進貨表所列匿名供應商A公司
+- 2025年年報所列配合EPSON、DELL的機殼廠與EMS廠
+- 不動產承租人
+- 2026年10月無人機零件及11月電池買方
 website: www.bestec.com.tw
 tax_id: '22749711'
 incorporated: '1988-02-02'
 listed: '2008-03-12'
-as_of: '2026-10-24'
+as_of: '2026-12-29'
 confidence: ai_cross_checked
 has_research: true
 evidence:
-  tw.3308#e2:
-    locator: 綜合損益表；欄序為2026及2025年第二季、2026及2025年上半年，單位新台幣仟元
-    published_date: '2026-08-14'
-    publisher: 聯德電子股份有限公司；FinancialFilings申報文件鏡像
+  tw.3308#e10:
+    locator: 各關係企業基本資料，聯德株式會社設立日期與主要營業項目
+    published_date: '2026-06-10'
+    publisher: 聯德電子股份有限公司
     quote_check: unreachable
-    title: 聯德電子2026年第二季合併財務報告
-    url: https://financialfilings.com/filings/bestec-3308/interim-quarterly-report/2026/60580963/
+    title: 聯德電子114年度年報
+    url: https://financialfilings.com/filings/bestec-3308/annual-report/2026/48031413/
+  tw.3308#e11:
+    locator: 致股東報告書，研究發展狀況，已開發產品列表
+    published_date: '2026-06-10'
+    publisher: 聯德電子股份有限公司
+    quote_check: unreachable
+    title: 聯德電子114年度年報
+    url: https://financialfilings.com/filings/bestec-3308/annual-report/2026/48031413/
+  tw.3308#e12:
+    locator: 第14頁，無人機新產品
+    published_date: '2026-12-23'
+    publisher: 聯德電子股份有限公司
+    quote_check: found
+    title: 聯德電子115年法人說明會
+    url: https://mopsov.twse.com.tw/server-java/FileDownLoad?fileName=330820261223M001.pdf&filePath=/home/html/nas/STR/&functionName=t100sb02_1&step=9
+  tw.3308#e13:
+    locator: 陳怡潔報導第2段
+    published_date: '2010-09-29'
+    publisher: 精實新聞（MoneyDJ）
+    quote_check: found
+    title: Ampower悔婚，聯德嫁鴻海集團生變
+    url: https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=8f1605be-ae1e-4083-92df-6f059e9e0237
+  tw.3308#e14:
+    locator: 第65頁，進貨或銷貨集中風險
+    published_date: '2026-06-10'
+    publisher: 聯德電子股份有限公司
+    quote_check: unreachable
+    title: 聯德電子114年度年報
+    url: https://financialfilings.com/filings/bestec-3308/annual-report/2026/48031413/
+  tw.3308#e15:
+    locator: 政府採購資料鏡像，案號GC14005P105，公告時間軸
+    published_date: '2025-12-16'
+    publisher: 國防部陸軍司令部
+    quote_check: found
+    title: 訓練用無人機等2項決標公告
+    url: https://tender.twtools.cc/t/3.5.47/GC14005P105/
+  tw.3308#e16:
+    locator: 政府採購資料鏡像，標案名稱、機關資訊與得標廠商
+    published_date: '2025-12-16'
+    publisher: 國防部陸軍司令部
+    quote_check: found
+    title: 訓練用無人機等2項／國防部陸軍司令部
+    url: https://pcc.mlwmlw.org/tender/%E5%9C%8B%E9%98%B2%E9%83%A8%E9%99%B8%E8%BB%8D%E5%8F%B8%E4%BB%A4%E9%83%A8/GC14005P105
+  tw.3308#e17:
+    locator: 關係人交易，關係人名稱及關係
+    published_date: '2026-03-11'
+    publisher: 聯德電子股份有限公司
+    quote_check: unreachable
+    title: 聯德電子及子公司114年度合併財務報告
+    url: https://financialfilings.com/filings/bestec-3308/annual-report/2026/60570719/
+  tw.3308#e18:
+    locator: 關係人交易，進貨表，原資公司本年度1,342仟元
+    published_date: '2026-03-11'
+    publisher: 聯德電子股份有限公司
+    quote_check: unreachable
+    title: 聯德電子及子公司114年度合併財務報告
+    url: https://financialfilings.com/filings/bestec-3308/annual-report/2026/60570719/
+  tw.3308#e19:
+    locator: 附註二六，關係人名稱及其關係
+    published_date: '2026-11-16'
+    publisher: 聯德電子股份有限公司
+    quote_check: unreachable
+    title: 聯德電子及子公司115年第3季合併財務報告
+    url: https://financialfilings.com/filings/bestec-3308/interim-quarterly-report/2026/76307982/
+  tw.3308#e20:
+    locator: 附註二六，營業收入表，115年前三季銷貨28仟元
+    published_date: '2026-11-16'
+    publisher: 聯德電子股份有限公司
+    quote_check: unreachable
+    title: 聯德電子及子公司115年第3季合併財務報告
+    url: https://financialfilings.com/filings/bestec-3308/interim-quarterly-report/2026/76307982/
+  tw.3308#e21:
+    locator: 第54頁，主要進貨客戶名單，113年度東莞市萬霖欄位
+    published_date: '2026-06-10'
+    publisher: 聯德電子股份有限公司
+    quote_check: unreachable
+    title: 聯德電子114年度年報
+    url: https://financialfilings.com/filings/bestec-3308/annual-report/2026/48031413/
+  tw.3308#e22:
+    locator: 第16頁，列入合併財務報表之子公司，東莞市萬霖列
+    published_date: '2026-11-16'
+    publisher: 聯德電子股份有限公司
+    quote_check: unreachable
+    title: 聯德電子及子公司115年第3季合併財務報告
+    url: https://financialfilings.com/filings/bestec-3308/interim-quarterly-report/2026/76307982/
+  tw.3308#e23:
+    locator: 第53頁，主要原料供應狀況，馬達列
+    published_date: '2026-06-10'
+    publisher: 聯德電子股份有限公司
+    quote_check: unreachable
+    title: 聯德電子114年度年報
+    url: https://financialfilings.com/filings/bestec-3308/annual-report/2026/48031413/
+  tw.3308#e24:
+    locator: 官網首頁，公司名稱
+    published_date: null
+    publisher: 宏昕電機股份有限公司
+    quote_check: found
+    title: 宏昕電機公司簡介
+    url: https://www.hec.com.tw/
+  tw.3308#e25:
+    locator: 公司簡介首段
+    published_date: null
+    publisher: 虹印機電股份有限公司
+    quote_check: found
+    title: 虹印機電公司簡介
+    url: https://www.king-motor.com.tw/company.html
+  tw.3308#e26:
+    locator: 第53頁，主要原料供應狀況，PCB列
+    published_date: '2026-06-10'
+    publisher: 聯德電子股份有限公司
+    quote_check: unreachable
+    title: 聯德電子114年度年報
+    url: https://financialfilings.com/filings/bestec-3308/annual-report/2026/48031413/
+  tw.3308#e27:
+    locator: 第53頁，主要原料供應狀況，電容列
+    published_date: '2026-06-10'
+    publisher: 聯德電子股份有限公司
+    quote_check: unreachable
+    title: 聯德電子114年度年報
+    url: https://financialfilings.com/filings/bestec-3308/annual-report/2026/48031413/
+  tw.3308#e28:
+    locator: 第16頁，列入合併財務報表之子公司，聯德株式會社列
+    published_date: '2026-11-16'
+    publisher: 聯德電子股份有限公司
+    quote_check: unreachable
+    title: 聯德電子及子公司115年第3季合併財務報告
+    url: https://financialfilings.com/filings/bestec-3308/interim-quarterly-report/2026/76307982/
+  tw.3308#e29:
+    locator: 第16頁，列入合併財務報表之子公司，寶泰建設列
+    published_date: '2026-11-16'
+    publisher: 聯德電子股份有限公司
+    quote_check: unreachable
+    title: 聯德電子及子公司115年第3季合併財務報告
+    url: https://financialfilings.com/filings/bestec-3308/interim-quarterly-report/2026/76307982/
   tw.3308#e3:
-    locator: 綜合損益表；2025及2024年度欄，單位新台幣仟元
-    published_date: '2026-03-11'
-    publisher: 聯德電子股份有限公司；FinancialFilings申報文件鏡像
+    locator: 第43頁，業務內容，2024至2025年營業比重表
+    published_date: '2026-06-10'
+    publisher: 聯德電子股份有限公司
     quote_check: unreachable
-    title: 聯德電子2025年度合併財務報告
+    title: 聯德電子114年度年報
+    url: https://financialfilings.com/filings/bestec-3308/annual-report/2026/48031413/
+  tw.3308#e30:
+    locator: 第16頁，列入合併財務報表之子公司，聯耀投資列
+    published_date: '2026-11-16'
+    publisher: 聯德電子股份有限公司
+    quote_check: unreachable
+    title: 聯德電子及子公司115年第3季合併財務報告
+    url: https://financialfilings.com/filings/bestec-3308/interim-quarterly-report/2026/76307982/
+  tw.3308#e31:
+    locator: 第16頁，列入合併財務報表之子公司，聯德生物科技列
+    published_date: '2026-11-16'
+    publisher: 聯德電子股份有限公司
+    quote_check: unreachable
+    title: 聯德電子及子公司115年第3季合併財務報告
+    url: https://financialfilings.com/filings/bestec-3308/interim-quarterly-report/2026/76307982/
+  tw.3308#e32:
+    locator: 合併報表編製原則，子公司備註二，寶泰增資
+    published_date: '2026-03-11'
+    publisher: 聯德電子股份有限公司
+    quote_check: unreachable
+    title: 聯德電子及子公司114年度合併財務報告
     url: https://financialfilings.com/filings/bestec-3308/annual-report/2026/60570719/
+  tw.3308#e33:
+    locator: 重大訊息轉載，第十四項
+    published_date: '2024-03-15'
+    publisher: 聯德電子股份有限公司
+    quote_check: unreachable
+    title: 聯德公告本公司董事會重大決議事項
+    url: https://www.1458.com.tw/newsD364748.html
+  tw.3308#e34:
+    locator: 合併報表編製原則，子公司備註三，聯德株式會社設立
+    published_date: '2026-03-11'
+    publisher: 聯德電子股份有限公司
+    quote_check: unreachable
+    title: 聯德電子及子公司114年度合併財務報告
+    url: https://financialfilings.com/filings/bestec-3308/annual-report/2026/60570719/
+  tw.3308#e35:
+    locator: 重大訊息轉載，第1至4項，標的、簽約日、金額與交易相對人
+    published_date: '2024-09-10'
+    publisher: 聯德電子股份有限公司
+    quote_check: found
+    title: 公告本公司子公司聯德株式會社取得日本東京都不動產
+    url: https://news.ustv.com.tw/companynews/78475
+  tw.3308#e36:
+    locator: 第1頁，東京不動產案
+    published_date: '2024-09-12'
+    publisher: 臺灣證券交易所
+    quote_check: found
+    title: 臺灣證券交易所對聯德電子股份有限公司違反重大訊息規定處以違約金
+    url: https://wwwc.twse.com.tw/staticFiles/news/news/tsecnews/8a8216d691e550e30191e5badcbe0001.pdf#page=1
+  tw.3308#e37:
+    locator: 重大訊息轉載，董事會決議第一案
+    published_date: '2025-04-02'
+    publisher: 聯德電子股份有限公司
+    quote_check: found
+    title: 聯德董事會重大決議事項
+    url: https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=b4fab2f4-c9c3-4e04-8262-f885e0195ac9
+  tw.3308#e38:
+    locator: 聯德電子企業動態，首段
+    published_date: null
+    publisher: 聯德電子股份有限公司
+    quote_check: unreachable
+    title: 聯德電子嘉義馬稠後新廠開工動土
+    url: https://www.104.com.tw/company/ag8l9co/feeds?postNo=vip_post_1e338369-cbcb-44ba-9ac0-13a371e2a8aa
   tw.3308#e4:
-    locator: 財務報表附註：公司沿革及業務範圍
-    published_date: '2026-08-14'
-    publisher: 聯德電子股份有限公司；FinancialFilings申報文件鏡像
+    locator: 第22頁，附註二十收入，115年前三季收入明細
+    published_date: '2026-11-16'
+    publisher: 聯德電子股份有限公司
     quote_check: unreachable
-    title: 聯德電子2026年第二季合併財務報告
-    url: https://financialfilings.com/filings/bestec-3308/interim-quarterly-report/2026/60580963/
+    title: 聯德電子及子公司115年第3季合併財務報告
+    url: https://financialfilings.com/filings/bestec-3308/interim-quarterly-report/2026/76307982/
   tw.3308#e5:
-    locator: 重大會計政策之彙總說明：（十二）收入認列
-    published_date: '2026-03-11'
-    publisher: 聯德電子股份有限公司；FinancialFilings申報文件鏡像
+    locator: 第18頁，附註十三不動產、廠房及設備
+    published_date: '2026-11-16'
+    publisher: 聯德電子股份有限公司
     quote_check: unreachable
-    title: 聯德電子2025年度合併財務報告
-    url: https://financialfilings.com/filings/bestec-3308/annual-report/2026/60570719/
+    title: 聯德電子及子公司115年第3季合併財務報告
+    url: https://financialfilings.com/filings/bestec-3308/interim-quarterly-report/2026/76307982/
   tw.3308#e6:
-    locator: 列入合併財務報表之子公司表：聯耀投資
-    published_date: '2026-08-14'
-    publisher: 聯德電子股份有限公司；FinancialFilings申報文件鏡像
-    quote_check: unreachable
-    title: 聯德電子2026年第二季合併財務報告
-    url: https://financialfilings.com/filings/bestec-3308/interim-quarterly-report/2026/60580963/
+    locator: 公開資訊觀測站損益表資料，本期累計營業收入
+    published_date: '2026-11-13'
+    publisher: 玉山證券
+    quote_check: found
+    title: 聯德115年第3季綜合損益表
+    url: https://m.esunsec.com.tw/news/instant-detail.aspx?id=%7B19FE87E6-8F31-4B9A-9B2C-B1B0BC7CA49A%7D
   tw.3308#e7:
-    locator: 列入合併財務報表之子公司表：寶泰建設
-    published_date: '2026-08-14'
-    publisher: 聯德電子股份有限公司；FinancialFilings申報文件鏡像
-    quote_check: unreachable
-    title: 聯德電子2026年第二季合併財務報告
-    url: https://financialfilings.com/filings/bestec-3308/interim-quarterly-report/2026/60580963/
+    locator: 月營收申報轉載，營收變化原因說明
+    published_date: '2026-11-10'
+    publisher: 聯德電子股份有限公司
+    quote_check: not_found
+    title: 聯德115年10月營業收入申報
+    url: https://www.nstock.tw/news/article_m?id=561485
   tw.3308#e8:
-    locator: 列入合併財務報表之子公司表：聯德株式會社
-    published_date: '2026-08-14'
-    publisher: 聯德電子股份有限公司；FinancialFilings申報文件鏡像
-    quote_check: unreachable
-    title: 聯德電子2026年第二季合併財務報告
-    url: https://financialfilings.com/filings/bestec-3308/interim-quarterly-report/2026/60580963/
+    locator: 月營收申報轉載，營收變化原因說明
+    published_date: '2026-12-10'
+    publisher: 聯德電子股份有限公司
+    quote_check: not_found
+    title: 聯德115年11月營業收入申報
+    url: https://www.nstock.tw/news/article_m?id=578076
   tw.3308#e9:
-    locator: 列入合併財務報表之子公司表：萬霖電子
-    published_date: '2026-08-14'
-    publisher: 聯德電子股份有限公司；FinancialFilings申報文件鏡像
+    locator: 第43頁，目前商品及服務項目
+    published_date: '2026-06-10'
+    publisher: 聯德電子股份有限公司
     quote_check: unreachable
-    title: 聯德電子2026年第二季合併財務報告
-    url: https://financialfilings.com/filings/bestec-3308/interim-quarterly-report/2026/60580963/
+    title: 聯德電子114年度年報
+    url: https://financialfilings.com/filings/bestec-3308/annual-report/2026/48031413/

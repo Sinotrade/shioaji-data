@@ -17,27 +17,55 @@ industry:
   l3: comp.quartz
   l3_name: 石英元件與頻率元件
   l3_name_en: Quartz & Frequency Components
-primary_chain_position: not_applicable
-summary_short: 研發、製造及銷售石英晶體與振盪器，以SMD石英元件為主要營收來源。
-summary_long: 安碁科技從事石英元件的研發、製造及銷售，2025年營收以SMD石英元件為主，占93.64%。主要產品涵蓋石英諧振器、石英振盪器、溫度補償振盪器與壓控振盪器，提供電子系統所需的頻率與時脈控制。公司推出312.5 MHz差分振盪器，供AI資料中心與高速光通訊應用選用；另提供5G網通、電動車控制器及充電器，以及無人機導航、控制與通訊使用的頻率元件方案。旗下設有美國、香港與深圳三家全資子公司。
+chain: chain.auto
+chain_stage:
+  agreement: both
+  also: []
+  reason: 主要產品為石英晶體與振盪器，屬上游電子元件；車用電子占營收52.56%，為最大應用。
+  stage: materials
+  stage_name: 材料與電子元件
+  tier: upstream
+primary_chain_position: upstream
+summary_short: 研發、製造及銷售石英晶體與振盪器，車用電子是最大營收應用。
+summary_long: 安碁科技主要研發、製造及銷售石英頻率控制元件。2025年表面黏著型石英元件占營收93.64%，主要產品包括石英晶體及石英振盪器，振盪器涵蓋溫度補償、壓控及差動輸出款式。2026年前三季，車用電子占營收52.56%，為最大應用，其次是工業控制及電腦與消費性產品。車用元件可為先進駕駛輔助系統提供時脈，也可應用於電動車電池管理系統及馬達控制器。安碁另有用於5G通訊及AI伺服器的頻率控制元件。
 segments:
 - evidence_ids:
-  - e4
-  id: s1
-  name: SMD石英元件
-  period: '2025'
+  - E02
+  id: smd_quartz
+  name: 表面黏著型石英元件
+  period: 2025年度
   revenue_share_pct: 93.64
 - evidence_ids:
-  - e4
-  id: s2
-  name: 其他
-  period: '2025'
-  revenue_share_pct: 6.51
+  - E03
+  id: automotive
+  name: 車用電子
+  period: 2026年前三季
+  revenue_share_pct: 52.56
+- evidence_ids:
+  - E03
+  id: industrial
+  name: 工業控制
+  period: 2026年前三季
+  revenue_share_pct: 11.63
+- evidence_ids:
+  - E03
+  id: pc_consumer
+  name: 電腦與消費性產品
+  period: 2026年前三季
+  revenue_share_pct: 10.14
 main_theme: theme.ev
 themes:
 - also: []
   stage: parts
   theme: theme.ev
+  tier: midstream
+- also: []
+  stage: components
+  theme: theme.robotics
+  tier: upstream
+- also: []
+  stage: components
+  theme: theme.ai_server
   tier: midstream
 - also: []
   stage: components
@@ -53,6 +81,34 @@ themes:
   tier: midstream
 relations:
   competitors:
+  - as_of: 2026-04
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 臺灣石英晶體元件市場
+    details:
+    - 臺灣石英晶體元件市場
+    edge: e1a0c6f50f5ba
+    evidence_level: primary
+    id: tw.2484
+    name: 希華
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2026-04
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 臺灣石英晶體元件市場
+    details:
+    - 臺灣石英晶體元件市場
+    edge: e4cc1b5413571
+    evidence_level: primary
+    id: tw.3042
+    name: 晶技
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
   - as_of: 2024-12
     confidence: ai_cross_checked
     counterparty_shares: []
@@ -67,8 +123,51 @@ relations:
     share_basis: null
     share_pct: null
     weight: 1
+  partners:
+  - as_of: 2026-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 石英頻率控制元件經銷
+    details:
+    - 石英頻率控制元件經銷
+    edge: ee3658889780a
+    evidence_level: primary
+    id: org.digikey
+    name: DigiKey
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-08-13'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 安碁美國子公司的頻率元件經銷合作
+    details:
+    - 安碁美國子公司的頻率元件經銷合作
+    edge: ef275ddd64191
+    evidence_level: primary
+    id: org.nrc-electronics
+    name: NRC Electronics
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-08-13'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 安碁美國子公司的頻率元件經銷合作
+    details:
+    - 安碁美國子公司的頻率元件經銷合作
+    edge: e1b85839a0d5a
+    evidence_level: primary
+    id: org.projections-unlimited
+    name: Projections Unlimited, Inc.
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
   subsidiaries:
-  - as_of: '2025-12-31'
+  - as_of: 2026-03
     confidence: ai_cross_checked
     counterparty_shares: []
     detail: 香港全資子公司
@@ -77,26 +176,26 @@ relations:
     edge: e824fccaed090
     evidence_level: primary
     id: org.aker-tech-hong-kong
-    name: AKER Tech (Hong Kong) Limited.
+    name: AKER Tech (Hong Kong) Limited
     ranking_basis: unranked
     share_basis: null
     share_pct: null
     weight: 1
-  - as_of: '2025-12-31'
+  - as_of: 2026-03
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 深圳全資子公司
+    detail: 透過香港子公司持有的深圳子公司
     details:
-    - 深圳全資子公司
+    - 透過香港子公司持有的深圳子公司
     edge: ef0b0255c7818
     evidence_level: primary
     id: org.aker-technology-shenzhen
-    name: AKER Technology (Shen Zhen) Co., Ltd.
+    name: 安碁科技(深圳)有限公司
     ranking_basis: unranked
     share_basis: null
     share_pct: null
     weight: 1
-  - as_of: '2025-12-31'
+  - as_of: 2026-03
     confidence: ai_cross_checked
     counterparty_shares: []
     detail: 美國全資子公司
@@ -110,81 +209,287 @@ relations:
     share_basis: null
     share_pct: null
     weight: 1
+  transactions:
+  - amount: 新臺幣1,000仟元
+    as_of: '2025-05-05'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 參與晶越晶體現金增資
+    details:
+    - 參與晶越晶體現金增資
+    edge: e35b6a92b0457
+    event_date: null
+    events:
+    - amount: 新臺幣1,000仟元
+      detail: 參與晶越晶體現金增資
+      event_date: null
+    evidence_level: primary
+    id: org.24920822
+    name: 晶越晶體科技股份有限公司
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: 新臺幣22,458仟元
+    as_of: '2026-01-26'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 處分星鑫有限合夥出資額及相關權利
+    details:
+    - 處分星鑫有限合夥出資額及相關權利
+    edge: eb90d46ae704f
+    event_date: '2026-01-26'
+    events:
+    - amount: 新臺幣22,458仟元
+      detail: 處分星鑫有限合夥出資額及相關權利
+      event_date: '2026-01-26'
+    evidence_level: primary
+    id: org.83506315
+    name: 磊昇資產管理有限公司
+    ranking_basis: unranked
+    role: seller
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: 新臺幣11,981仟元
+    as_of: '2025-12-16'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 首次參與Beyond Fountain現金增資
+    details:
+    - 首次參與Beyond Fountain現金增資
+    - 按持股比例再參與Beyond Fountain現金增資
+    edge: e407953f53c80
+    event_date: '2025-05-19'
+    events:
+    - amount: 新臺幣11,738仟元
+      detail: 按持股比例再參與Beyond Fountain現金增資
+      event_date: '2025-12-05'
+    - amount: 新臺幣11,981仟元
+      detail: 首次參與Beyond Fountain現金增資
+      event_date: '2025-05-19'
+    evidence_level: primary
+    id: org.beyond-fountain
+    name: Beyond Fountain Co., Ltd.
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+unresolved_mentions:
+- 2025年年報以代號列示的A客戶及B客戶
+- 2025年年報以代號列示的A廠商及B廠商
+- 2026年10月法說會報導提及的工控客戶及光模組送樣對象
+- 2025年11月董事會擬購併廠房案的交易對象
 website: www.aker.com.tw
 tax_id: '22100469'
 incorporated: '1990-12-01'
 listed: '2002-05-02'
-as_of: '2026-10-23'
+as_of: '2026-12-29'
 confidence: ai_cross_checked
 has_research: true
 evidence:
-  tw.6174#e10:
-    locator: Aker無人機專用頻率解決方案
-    published_date: '2025-10-15'
-    publisher: 安碁科技股份有限公司
-    quote_check: found
-    title: 無人機應用的晶體與振盪器選型指南
-    url: https://www.aker.com.tw/news/新產品與應用/drone-crystal-oscillator-selection-guide
-  tw.6174#e11:
-    locator: 第67頁，114年12月31日關係企業組織圖，安碁科技下方三家子公司及100%持股標示；PDF第71頁
-    published_date: '2026-04-30'
-    publisher: 安碁科技股份有限公司
-    quote_check: found
-    title: 安碁科技股份有限公司一一四年度年報
-    url: https://www.aker.com.tw/upload-files/company/shareholders-meeting-ebook/______114______.pdf
-  tw.6174#e2:
+  tw.6174#E01:
     locator: 營運概況
     published_date: null
     publisher: 安碁科技股份有限公司
     quote_check: found
     title: 投資人關係
     url: https://www.aker.com.tw/investors
-  tw.6174#e3:
-    locator: 產品分類
-    published_date: null
-    publisher: 安碁科技股份有限公司
-    quote_check: found
-    title: 產品介紹
-    url: https://www.aker.com.tw/product
-  tw.6174#e4:
-    locator: 第49頁，營業比重表，SMD石英元件及其他兩列；PDF第53頁
+  tw.6174#E02:
+    locator: 第49頁，業務內容，營業比重
     published_date: '2026-04-30'
     publisher: 安碁科技股份有限公司
     quote_check: found
-    title: 安碁科技股份有限公司一一四年度年報
-    url: https://www.aker.com.tw/upload-files/company/shareholders-meeting-ebook/______114______.pdf
-  tw.6174#e5:
-    locator: 文章標題
-    published_date: '2026-01-16'
+    title: 安碁科技一一四年度年報
+    url: https://www.aker.com.tw/upload-files/company/shareholders-meeting-ebook/______114______.pdf#page=53
+  tw.6174#E03:
+    locator: 內文第2段，蕭燕翔報導
+    published_date: '2026-11-24'
+    publisher: MoneyDJ新聞
+    quote_check: found
+    title: 安碁Q4營運拚全年高，明年新產能挹注續正向
+    url: https://5850web.moneydj.com/z/zf/zufzVIP_34FF490A-D588-4723-BD81-01B494E5EA7D_E_.djhtm
+  tw.6174#E04:
+    locator: 第56頁，最近二年度主要進銷貨廠商名單
+    published_date: '2026-04-30'
     publisher: 安碁科技股份有限公司
     quote_check: found
-    title: 安碁科技推出全新1612超小型溫度補償石英振盪器TCXO系列
-    url: https://www.aker.com.tw/news/新產品與應用/aker-1612-tcxo-series
-  tw.6174#e6:
-    locator: 文章標題
-    published_date: '2026-06-22'
+    title: 安碁科技一一四年度年報
+    url: https://www.aker.com.tw/upload-files/company/shareholders-meeting-ebook/______114______.pdf#page=60
+  tw.6174#E05:
+    locator: 安碁科技差分輸出晶體振盪器
+    published_date: null
     publisher: 安碁科技股份有限公司
     quote_check: found
-    title: 安碁科技推出VXON-211系列微型壓控石英振盪器
-    url: https://www.aker.com.tw/news/新產品與應用/aker-launches-vxon-211-vcxos-series
-  tw.6174#e7:
-    locator: 文章標題
+    title: 5G 和 網際網路
+    url: https://www.aker.com.tw/blog/%E5%B8%82%E5%A0%B4%E6%87%89%E7%94%A8/5G-and-Networking-2
+  tw.6174#E06:
+    locator: 車用解決方案
+    published_date: null
+    publisher: 安碁科技股份有限公司
+    quote_check: found
+    title: 車用應用
+    url: https://www.aker.com.tw/application/%E8%BB%8A%E7%94%A8
+  tw.6174#E07:
+    locator: 車用解決方案
+    published_date: null
+    publisher: 安碁科技股份有限公司
+    quote_check: found
+    title: 車用應用
+    url: https://www.aker.com.tw/application/%E8%BB%8A%E7%94%A8
+  tw.6174#E08:
+    locator: 頻率控制產品的適用領域及庫存品項
+    published_date: null
+    publisher: 安碁科技股份有限公司
+    quote_check: found
+    title: DigiKey Stocks Large Selection of Aker Ready-to-Ship Frequency Control Products
+    url: https://www.aker.com.tw/en/news/News-And-Events/DigiKey-Stocks-Large-Selection-of-Aker-Ready-to-Ship-Frequency-Control-Products
+  tw.6174#E09:
+    locator: 第49頁，公司目前之商品項目，網路通訊電子產品應用
+    published_date: '2026-04-30'
+    publisher: 安碁科技股份有限公司
+    quote_check: found
+    title: 安碁科技一一四年度年報
+    url: https://www.aker.com.tw/upload-files/company/shareholders-meeting-ebook/______114______.pdf#page=53
+  tw.6174#E10:
+    locator: 內文第2段，法說會報導
     published_date: '2026-10-08'
-    publisher: 安碁科技股份有限公司
+    publisher: MoneyDJ新聞
     quote_check: found
-    title: 312.5 MHz超低抖動差分振盪器，為AI資料中心與高速光通訊提供精準時脈
-    url: https://www.aker.com.tw/news/新產品與應用/aker-312-5mhz-differential-oscillators
-  tw.6174#e8:
-    locator: 車用產品系列清單前說明
+    title: 安碁Q4漲價效益浮現，明年營運續走揚
+    url: https://taishinbankrwd.moneydj.com/ETFWeb/HTML/ETKMDJNEWSContent.DJHTM?A=%7BE25E4A4A-4A56-4C1C-AD05-73A5AAC29F34%7D&cls=SPX%2CHW00&type=1
+  tw.6174#E11:
+    locator: 應用中的智能解決方案
     published_date: null
     publisher: 安碁科技股份有限公司
     quote_check: found
-    title: 車用石英晶體振盪器
-    url: https://www.aker.com.tw/application/車用
-  tw.6174#e9:
-    locator: 5G和網絡的應用
+    title: 工業應用
+    url: https://www.aker.com.tw/application/%E5%B7%A5%E6%A5%AD
+  tw.6174#E12:
+    locator: 第49頁，公司目前之商品項目，航太產品應用
+    published_date: '2026-04-30'
+    publisher: 安碁科技股份有限公司
+    quote_check: not_found
+    title: 安碁科技一一四年度年報
+    url: https://www.aker.com.tw/upload-files/company/shareholders-meeting-ebook/______114______.pdf#page=53
+  tw.6174#E13:
+    locator: 晶體振盪器的應用領域，LVPECL產品表，SMEN系列
     published_date: null
     publisher: 安碁科技股份有限公司
     quote_check: found
-    title: 網路通訊晶體振盪器
-    url: https://www.aker.com.tw/application/網通
+    title: 5G 和 網際網路
+    url: https://www.aker.com.tw/blog/%E5%B8%82%E5%A0%B4%E6%87%89%E7%94%A8/5G-and-Networking-2
+  tw.6174#E14:
+    locator: 第52至53頁，市場及產銷概況，市場佔有率
+    published_date: '2026-04-30'
+    publisher: 安碁科技股份有限公司
+    quote_check: found
+    title: 安碁科技一一四年度年報
+    url: https://www.aker.com.tw/upload-files/company/shareholders-meeting-ebook/______114______.pdf#page=56
+  tw.6174#E15:
+    locator: 第1頁，主要經營業務
+    published_date: null
+    publisher: 臺灣證券交易所
+    quote_check: found
+    title: 個股資訊，台灣晶技股份有限公司
+    url: https://www.twse.com.tw/pdf/ch/3042_ch.pdf#page=1
+  tw.6174#E16:
+    locator: 第4頁，關於本報告書
+    published_date: null
+    publisher: 希華晶體科技股份有限公司
+    quote_check: found
+    title: 希華2025永續報告書
+    url: https://www.siward.com/uploads/images/%E5%B8%8C%E8%8F%AF2025ESG%E6%B0%B8%E7%BA%8C%E5%A0%B1%E5%91%8A%E6%9B%B8.pdf#page=4
+  tw.6174#E17:
+    locator: 第14頁，附註四（三）2，投資公司、子公司名稱、業務性質及持股欄
+    published_date: '2026-05-12'
+    publisher: 安碁科技股份有限公司
+    quote_check: found
+    title: 安碁科技及子公司2026年第一季合併財務報告
+    url: https://www.aker.com.tw/upload-files/company/financial-report/2026/2026Q1.pdf#page=14
+  tw.6174#E18:
+    locator: 附表五，大陸投資資訊，安碁科技(深圳)有限公司列
+    published_date: '2026-05-12'
+    publisher: 安碁科技股份有限公司
+    quote_check: found
+    title: 安碁科技及子公司2026年第一季合併財務報告
+    url: https://www.aker.com.tw/upload-files/company/financial-report/2026/2026Q1.pdf#page=49
+  tw.6174#E19:
+    locator: 內文第1段
+    published_date: '2023-03-09'
+    publisher: 安碁科技股份有限公司
+    quote_check: found
+    title: DigiKey 擁有全球最大規模的電子元件和自動化產品現貨庫存
+    url: https://www.aker.com.tw/news/%E6%96%B0%E8%A8%8A%E8%88%87%E6%B4%BB%E5%8B%95/DigiKey-%E6%93%81%E6%9C%89%E5%85%A8%E7%90%83%E6%9C%80%E5%A4%A7%E8%A6%8F%E6%A8%A1%E7%9A%84%E9%9B%BB%E5%AD%90%E5%85%83%E4%BB%B6%E5%92%8C%E8%87%AA%E5%8B%95%E5%8C%96%E7%94%A2%E5%93%81%E7%8F%BE%E8%B2%A8%E5%BA%AB%E5%AD%98
+  tw.6174#E20:
+    locator: About Aker Technology USA
+    published_date: null
+    publisher: DigiKey
+    quote_check: unreachable
+    title: Aker Technology USA Distributor
+    url: https://www.digikey.com/en/supplier-centers/aker-technology-usa
+  tw.6174#E21:
+    locator: 標題
+    published_date: '2026-08-13'
+    publisher: Aker Technology USA Corporation
+    quote_check: found
+    title: Aker Technology Announces Strategic Distribution Partnership with NRC Electronics and PUI
+    url: https://aker-usa.com/partnership-nrc-electronics-and-pui
+  tw.6174#E22:
+    locator: 貼文首句
+    published_date: null
+    publisher: NRC Electronics
+    quote_check: found
+    title: NRC Electronics與PUI宣布和安碁美國子公司合作
+    url: https://www.linkedin.com/posts/nrc-electronics-inc._nrc-electronics-and-pui-projections-unlimited-activity-7488939280174825472-wajn
+  tw.6174#E23:
+    locator: 第18頁，附註六（五）2
+    published_date: '2026-05-12'
+    publisher: 安碁科技股份有限公司
+    quote_check: found
+    title: 安碁科技及子公司2026年第一季合併財務報告
+    url: https://www.aker.com.tw/upload-files/company/financial-report/2026/2026Q1.pdf#page=18
+  tw.6174#E24:
+    locator: 第19頁，附註六，採用權益法之投資
+    published_date: null
+    publisher: 安碁科技股份有限公司
+    quote_check: found
+    title: 安碁科技及子公司2025年第二季合併財務報告
+    url: https://www.aker.com.tw/upload-files/company/financial-report/2025/2025Q2.pdf#page=19
+  tw.6174#E25:
+    locator: 第18至19頁，附註六（六）3
+    published_date: '2026-05-12'
+    publisher: 安碁科技股份有限公司
+    quote_check: found
+    title: 安碁科技及子公司2026年第一季合併財務報告
+    url: https://www.aker.com.tw/upload-files/company/financial-report/2026/2026Q1.pdf#page=18
+  tw.6174#E26:
+    locator: 第15頁，2026年3月4日董事會第15案
+    published_date: '2026-04-30'
+    publisher: 安碁科技股份有限公司
+    quote_check: found
+    title: 安碁科技一一四年度年報
+    url: https://www.aker.com.tw/upload-files/company/shareholders-meeting-ebook/______114______.pdf#page=19
+  tw.6174#E27:
+    locator: 第18頁，附註六（五）3
+    published_date: '2026-05-12'
+    publisher: 安碁科技股份有限公司
+    quote_check: found
+    title: 安碁科技及子公司2026年第一季合併財務報告
+    url: https://www.aker.com.tw/upload-files/company/financial-report/2026/2026Q1.pdf#page=18
+  tw.6174#E28:
+    locator: 第11頁，合併現金流量表，處分金融資產價款列
+    published_date: '2026-05-12'
+    publisher: 安碁科技股份有限公司
+    quote_check: not_found
+    title: 安碁科技及子公司2026年第一季合併財務報告
+    url: https://www.aker.com.tw/upload-files/company/financial-report/2026/2026Q1.pdf#page=11
+  tw.6174#E29:
+    locator: 第14頁，2025年11月13日第十四屆第九次董事會
+    published_date: '2026-04-30'
+    publisher: 安碁科技股份有限公司
+    quote_check: found
+    title: 安碁科技一一四年度年報
+    url: https://www.aker.com.tw/upload-files/company/shareholders-meeting-ebook/______114______.pdf#page=18

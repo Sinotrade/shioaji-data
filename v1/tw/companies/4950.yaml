@@ -26,29 +26,98 @@ chain_stage:
   stage_name: 軋延與鋼材
   tier: midstream
 primary_chain_position: midstream
-summary_short: 以特殊鋼材料通路、不鏽鋼製品銷售及裁切加工為主要業務。
-summary_long: 金耘國際以特殊鋼材料通路及不鏽鋼製品裁切加工與銷售為主要業務。2025年度不鏽鋼製品占營收61%，其他占39%。官網產品涵蓋不鏽鋼、合金工具鋼、高速鋼與粉末鋼及非鐵合金，合金工具鋼包含冷作與熱作用途。公司另提供台灣地區鋼材鋸切加工服務。榮剛材料科技為其母公司，金耘國際直接持有金耘鋼鐵71.04%股權。
+summary_short: 以不鏽鋼、工具鋼等工業鋼材的通路銷售及裁切加工為主。
+summary_long: 金耘國際經營不鏽鋼及工業材料通路，提供鋼材裁切、表面處理及調質服務。2026年前三季銷售中，不鏽鋼占67%，工具鋼占22%。母公司榮剛材料科技也是鋼材供應商，2025年供貨占金耘國際合併進貨66%。金耘國際自2024年起分批取得金耘鋼鐵股權，持股增至71.04%，並透過間接控制的越南公司銷售特殊鋼與合金鋼。原由南通四合承作的廚刀與餐刀代工業務，隨2025年出售其控股公司而移出合併範圍。2026年8月，金耘國際取得台鋼航太科技32.14%股權，以整合機械加工能力。
 segments:
 - evidence_ids:
-  - e1
-  id: seg_stainless
-  name: 不鏽鋼製品
-  period: 2025年度
-  revenue_share_pct: 61
+  - e02
+  id: stainless
+  name: 不鏽鋼
+  period: 2026Q1–Q3
+  revenue_share_pct: 67
 - evidence_ids:
-  - e1
-  id: seg_other
-  name: 其他
-  period: 2025年度
-  revenue_share_pct: 39
+  - e03
+  id: tool_steel
+  name: 工具鋼
+  period: 2026Q1–Q3
+  revenue_share_pct: 22
+- evidence_ids:
+  - e04
+  id: low_alloy
+  name: 低合金鋼
+  period: 2026Q1–Q3
+  revenue_share_pct: 2
+- evidence_ids:
+  - e05
+  id: other
+  name: 其他產品
+  period: 2026Q1–Q3
+  revenue_share_pct: 8
 relations:
-  parents:
-  - as_of: '2026-10-24'
+  customers:
+  - as_of: '2025-09-30'
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 母公司
+    detail: 合併集團對關係人銷貨
     details:
-    - 母公司
+    - 合併集團對關係人銷貨
+    edge: e2ab935f46712
+    evidence_level: primary
+    id: org.guangzhou-golden-win-special-metals
+    name: 廣州金耘特殊金屬有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2025-09-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 合併集團對關係人銷貨
+    details:
+    - 合併集團對關係人銷貨
+    edge: ec2c51ea79a0e
+    evidence_level: primary
+    id: org.ou-ying-enterprise
+    name: 歐盈企業有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2025-09-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 合併集團對關係人銷貨
+    details:
+    - 合併集團對關係人銷貨
+    edge: e6e7f84c555fc
+    evidence_level: primary
+    id: org.zhejiang-jiaxing-xiangyang-metal-materials
+    name: 浙江嘉興翔陽金屬材料科技有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-09-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 向金耘鋼鐵子公司採購
+    details:
+    - 向金耘鋼鐵子公司採購
+    edge: ea2fc40726e61
+    evidence_level: primary
+    id: tw.5009
+    name: 榮剛
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  parents:
+  - as_of: '2026-09-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 控制公司
+    details:
+    - 控制公司
     - 持股53.83%的子公司，原名牧東光電
     edge: e080d460c1b33
     evidence_level: primary
@@ -59,12 +128,12 @@ relations:
     share_pct: null
     weight: 2
   subsidiaries:
-  - as_of: '2026-03-26'
+  - as_of: '2026-09-30'
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 直接持股71.04%之子公司
+    detail: 特殊鋼、碳鋼與超合金材料經銷加工
     details:
-    - 直接持股71.04%之子公司
+    - 特殊鋼、碳鋼與超合金材料經銷加工
     edge: e2e7770aac297
     evidence_level: primary
     id: org.golden-win-steel
@@ -73,17 +142,64 @@ relations:
     share_basis: null
     share_pct: null
     weight: 1
-  transactions:
-  - amount: 新台幣434,500,000元整
-    as_of: '2024-09-12'
+  - as_of: '2026-09-30'
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 認購私募普通股
+    detail: 越南特殊鋼與合金鋼銷售
     details:
+    - 越南特殊鋼與合金鋼銷售
+    edge: e3c23952bc5d9
+    evidence_level: primary
+    id: org.golden-win-steel-vietnam
+    name: 金耘鋼鐵股份有限公司(越南)
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-09-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 越南轉投資與三角貿易
+    details:
+    - 越南轉投資與三角貿易
+    edge: e7a1999617217
+    evidence_level: primary
+    id: org.rainbow-shines
+    name: RAINBOW SHINES LIMITED
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  suppliers:
+  - as_of: '2025-12-31'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 不鏽鋼及特殊鋼材
+    details:
+    - 不鏽鋼及特殊鋼材
+    edge: e5edf6aab7cf2
+    evidence_level: primary
+    id: tw.5009
+    name: 榮剛
+    ranking_basis: disclosed
+    share_basis: purchases
+    share_pct: 66
+    weight: 1
+  transactions:
+  - amount: 新台幣434,500仟元
+    as_of: '2024-09-13'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 認購金耘國際私募普通股
+    details:
+    - 認購金耘國際私募普通股
     - 認購私募普通股
     edge: e53abb4780a18
     event_date: '2024-09-12'
     events:
+    - amount: 新台幣434,500仟元
+      detail: 認購金耘國際私募普通股
+      event_date: '2024-09-12'
     - amount: 新台幣434,500,000元整
       detail: 認購私募普通股
       event_date: '2024-09-12'
@@ -94,27 +210,36 @@ relations:
     role: seller
     share_basis: null
     share_pct: null
-    weight: 1
+    weight: 2
   - amount: 新台幣148,877仟元
     as_of: '2025-07-31'
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 集團重組出售金耘鋼鐵13%股權
+    detail: 買入金耘鋼鐵13%股權
     details:
+    - 買入金耘鋼鐵13%股權
+    - 增購金耘鋼鐵18.99%股權
+    - 增購金耘鋼鐵17.38%股權
     - 集團重組出售金耘鋼鐵13%股權
     - 集團重組出售金耘鋼鐵18.99%股權
     - 出售金耘鋼鐵705仟股
     edge: e6beca6965a9e
     event_date: '2024-10-31'
     events:
+    - amount: 新台幣105,411,149元
+      detail: 增購金耘鋼鐵17.38%股權
+      event_date: '2025-07-31'
     - amount: 新台幣105,411仟元
       detail: 出售金耘鋼鐵705仟股
       event_date: '2025-07-31'
+    - amount: 新台幣147,515,000元
+      detail: 增購金耘鋼鐵18.99%股權
+      event_date: '2024-12-27'
     - amount: 新台幣147,515仟元
       detail: 集團重組出售金耘鋼鐵18.99%股權
       event_date: '2024-12-27'
     - amount: 新台幣148,877仟元
-      detail: 集團重組出售金耘鋼鐵13%股權
+      detail: 買入金耘鋼鐵13%股權
       event_date: '2024-10-31'
     evidence_level: primary
     id: tw.5009
@@ -123,82 +248,279 @@ relations:
     role: buyer
     share_basis: null
     share_pct: null
+    weight: 2
+  - amount: 新台幣4,940,000元
+    as_of: '2025-02-05'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 出售四合創新全部股權
+    details:
+    - 出售四合創新全部股權
+    - 出售Honest Mount Investments Limited全部股權
+    edge: efdaa33a1ed5e
+    event_date: '2025-02-05'
+    events:
+    - amount: 新台幣4,940,000元
+      detail: 出售四合創新全部股權
+      event_date: '2025-02-05'
+    - amount: 美金41,000元
+      detail: 出售Honest Mount Investments Limited全部股權
+      event_date: '2025-02-05'
+    evidence_level: primary
+    id: org.qian-yu-enterprise
+    name: 乾宇企業有限公司
+    ranking_basis: unranked
+    role: seller
+    share_basis: null
+    share_pct: null
     weight: 1
+  - amount: 新台幣72,990仟元
+    as_of: 2026-08
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 投資台鋼航太科技32.14%股權
+    details:
+    - 投資台鋼航太科技32.14%股權
+    edge: ed4c120d14916
+    event_date: null
+    events:
+    - amount: 新台幣72,990仟元
+      detail: 投資台鋼航太科技32.14%股權
+      event_date: null
+    evidence_level: primary
+    id: org.tsg-aerospace-technology
+    name: 台鋼航太科技股份有限公司
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+unresolved_mentions:
+- 2025年度年報列為B公司的供應商，占全年進貨14%。
+- 南通四合歷史廚刀及餐刀OEM、ODM業務服務的多家大型刀具品牌。
+- 2024年10月出售金耘鋼鐵21.67%股權的其他股東。
 website: www.gwinic.com
 tax_id: '24302624'
 incorporated: '2008-10-24'
 listed: '2012-04-27'
-as_of: '2026-10-24'
+as_of: '2026-12-29'
 confidence: ai_cross_checked
 has_research: true
 evidence:
-  tw.4950#e1:
-    locator: 第75頁，業務範圍之營業比重表；114年度，單位新台幣仟元
+  tw.4950#e01:
+    locator: 第75頁，肆、一、業務範圍
     published_date: '2026-05-04'
     publisher: 金耘國際股份有限公司
     quote_check: found
-    title: 金耘國際股份有限公司114年度年報
-    url: https://www.gwinic.com/proimages/investor/financial_information/annual_report/2025_4950_20260525F04_20260514_171619.pdf
+    title: 金耘國際114年度年報
+    url: https://www.gwinic.com/proimages/investor/financial_information/annual_report/2025_4950_20260525F04_20260514_171619.pdf#page=76
+  tw.4950#e02:
+    locator: PDF第9頁，銷售概況，產品別圖表
+    published_date: '2026-12-10'
+    publisher: 金耘國際股份有限公司
+    quote_check: not_found
+    title: 金耘國際2026年12月10日法人說明會簡報
+    url: https://www.gwinic.com/proimages/investor/Investor_Message/Investor_Conference/chinese_PPT/495020261210M001.pdf#page=9
+  tw.4950#e03:
+    locator: PDF第9頁，銷售概況，產品別圖表
+    published_date: '2026-12-10'
+    publisher: 金耘國際股份有限公司
+    quote_check: not_found
+    title: 金耘國際2026年12月10日法人說明會簡報
+    url: https://www.gwinic.com/proimages/investor/Investor_Message/Investor_Conference/chinese_PPT/495020261210M001.pdf#page=9
+  tw.4950#e04:
+    locator: PDF第9頁，銷售概況，產品別圖表
+    published_date: '2026-12-10'
+    publisher: 金耘國際股份有限公司
+    quote_check: not_found
+    title: 金耘國際2026年12月10日法人說明會簡報
+    url: https://www.gwinic.com/proimages/investor/Investor_Message/Investor_Conference/chinese_PPT/495020261210M001.pdf#page=9
+  tw.4950#e05:
+    locator: PDF第9頁，銷售概況，產品別圖表
+    published_date: '2026-12-10'
+    publisher: 金耘國際股份有限公司
+    quote_check: not_found
+    title: 金耘國際2026年12月10日法人說明會簡報
+    url: https://www.gwinic.com/proimages/investor/Investor_Message/Investor_Conference/chinese_PPT/495020261210M001.pdf#page=9
+  tw.4950#e06:
+    locator: 第76頁，產業上中下游之關聯性
+    published_date: '2026-05-04'
+    publisher: 金耘國際股份有限公司
+    quote_check: found
+    title: 金耘國際114年度年報
+    url: https://www.gwinic.com/proimages/investor/financial_information/annual_report/2025_4950_20260525F04_20260514_171619.pdf#page=77
+  tw.4950#e07:
+    locator: 第75頁，營業比重表
+    published_date: '2026-05-04'
+    publisher: 金耘國際股份有限公司
+    quote_check: found
+    title: 金耘國際114年度年報
+    url: https://www.gwinic.com/proimages/investor/financial_information/annual_report/2025_4950_20260525F04_20260514_171619.pdf#page=76
+  tw.4950#e09:
+    locator: 第93頁，從屬公司與控制公司間之關係概況
+    published_date: '2026-05-04'
+    publisher: 金耘國際股份有限公司
+    quote_check: found
+    title: 金耘國際114年度年報
+    url: https://www.gwinic.com/proimages/investor/financial_information/annual_report/2025_4950_20260525F04_20260514_171619.pdf#page=94
   tw.4950#e10:
-    locator: 第70頁，轉投資事業持股表，本公司投資欄；115年3月26日
+    locator: 附註十一，列入合併財務報告之子公司
+    published_date: '2026-11-13'
+    publisher: 榮剛材料科技股份有限公司
+    quote_check: unreachable
+    title: 榮剛材料科技115年第三季合併財務報告
+    url: https://financialfilings.com/filings/company-613/interim-quarterly-report/2026/76215065/
+  tw.4950#e11:
+    locator: 第86頁，進貨或銷貨集中所面臨之風險及因應措施
     published_date: '2026-05-04'
     publisher: 金耘國際股份有限公司
     quote_check: found
-    title: 金耘國際股份有限公司114年度年報
-    url: https://www.gwinic.com/proimages/investor/financial_information/annual_report/2025_4950_20260525F04_20260514_171619.pdf
-  tw.4950#e2:
-    locator: 公司簡介
-    published_date: null
+    title: 金耘國際114年度年報
+    url: https://www.gwinic.com/proimages/investor/financial_information/annual_report/2025_4950_20260525F04_20260514_171619.pdf#page=87
+  tw.4950#e12:
+    locator: 附表四，金耘鋼鐵進貨列
+    published_date: '2026-11-13'
+    publisher: 榮剛材料科技股份有限公司
+    quote_check: unreachable
+    title: 榮剛材料科技115年第三季合併財務報告
+    url: https://financialfilings.com/filings/company-613/interim-quarterly-report/2026/76215065/
+  tw.4950#e13:
+    locator: 第88頁，整體關係企業經營業務所涵蓋之行業及往來
+    published_date: '2026-05-04'
     publisher: 金耘國際股份有限公司
     quote_check: found
-    title: 關於金耘
-    url: https://www.gwinic.com/webls-zh-tw/msg/message-%E9%97%9C%E6%96%BC%E9%87%91%E8%80%98-22.html
-  tw.4950#e3:
-    locator: 產品分類
-    published_date: null
-    publisher: 金耘國際股份有限公司
-    quote_check: not_found
-    title: 產品與詢價
-    url: https://www.gwinic.com/webls-zh-tw/product.html
-  tw.4950#e4:
-    locator: 合金工具鋼產品清單
-    published_date: null
-    publisher: 金耘國際股份有限公司
-    quote_check: not_found
-    title: 合金工具鋼
-    url: https://www.gwinic.com/category-Alloy-Tool-Steel-ATS.html
-  tw.4950#e5:
-    locator: 合金工具鋼產品清單
-    published_date: null
-    publisher: 金耘國際股份有限公司
-    quote_check: not_found
-    title: 合金工具鋼
-    url: https://www.gwinic.com/category-Alloy-Tool-Steel-ATS.html
-  tw.4950#e6:
-    locator: 產品分類
-    published_date: null
+    title: 金耘國際114年度年報
+    url: https://www.gwinic.com/proimages/investor/financial_information/annual_report/2025_4950_20260525F04_20260514_171619.pdf#page=89
+  tw.4950#e14:
+    locator: 附表六，金耘鋼鐵對榮剛銷貨收入列
+    published_date: '2026-11-13'
+    publisher: 榮剛材料科技股份有限公司
+    quote_check: unreachable
+    title: 榮剛材料科技115年第三季合併財務報告
+    url: https://financialfilings.com/filings/company-613/interim-quarterly-report/2026/76215065/
+  tw.4950#e15:
+    locator: 第45頁關係人名稱及第46頁營業收入表
+    published_date: '2025-10-29'
     publisher: 金耘國際股份有限公司
     quote_check: found
-    title: 產品與詢價
-    url: https://www.gwinic.com/webls-zh-tw/product.html
-  tw.4950#e7:
-    locator: 產品分類
-    published_date: null
-    publisher: 金耘國際股份有限公司
-    quote_check: not_found
-    title: 產品與詢價
-    url: https://www.gwinic.com/webls-zh-tw/product.html
-  tw.4950#e8:
-    locator: 加工服務說明
-    published_date: null
+    title: 金耘國際114年第三季合併財務報告
+    url: https://www.gwinic.com/proimages/investor/financial_information/financial_report/2025/202503_4950_AI1_20260304_132609.pdf#page=46
+  tw.4950#e16:
+    locator: 附表七，金耘國際投資金耘鋼鐵列
+    published_date: '2026-11-13'
+    publisher: 榮剛材料科技股份有限公司
+    quote_check: found
+    title: 榮剛材料科技115年第三季合併財務報告
+    url: https://cdn.financialreports.eu/financialreports/media/filings/73382/2026/RNS/73382_rns_2026-11-13_58dc1b02-de5b-49ab-bba2-e5b9507589ea.html
+  tw.4950#e17:
+    locator: 附註十一，RAINBOW SHINES及越南金耘鋼鐵兩列
+    published_date: '2026-11-13'
+    publisher: 榮剛材料科技股份有限公司
+    quote_check: unreachable
+    title: 榮剛材料科技115年第三季合併財務報告
+    url: https://financialfilings.com/filings/company-613/interim-quarterly-report/2026/76215065/
+  tw.4950#e18:
+    locator: 第87至88頁，關係企業組織圖及各公司業務
+    published_date: '2026-05-04'
     publisher: 金耘國際股份有限公司
     quote_check: found
-    title: 加工服務
-    url: https://www.gwinic.com/webls-zh-tw/msg/message-%E5%8A%A0%E5%B7%A5%E6%9C%8D%E5%8B%99-6.html
-  tw.4950#e9:
-    locator: 關係企業清單
+    title: 金耘國際114年度年報
+    url: https://www.gwinic.com/proimages/investor/financial_information/annual_report/2025_4950_20260525F04_20260514_171619.pdf#page=89
+  tw.4950#e19:
+    locator: 第62頁，附註二六企業合併
     published_date: null
+    publisher: 榮剛材料科技股份有限公司
+    quote_check: unreachable
+    title: 榮剛材料科技113年度合併財務報告
+    url: https://www.gmtc.com.tw/download/eyJpdiI6Im9na05OVHVmTkphUUJGNDQ2anBLY1E9PSIsInZhbHVlIjoiUkZxUGxBRVhRSnBlR3pnNU1hZjB1SzBMT1dYRmhQZUJDTzRseSs4VTM1UT0iLCJtYWMiOiI3ZGU1Yjk2ZTgxNTczM2RmNjgyMTkzMWNkZjQ4YWRmODgwMjEyZWMwNjViMmQyYjlkN2JlZWQyNGY5YjdkYmNiIn0%3D#page=62
+  tw.4950#e20:
+    locator: 重大訊息第5項第4點
+    published_date: '2024-09-13'
+    publisher: 牧東光電股份有限公司，鉅亨網刊載
+    quote_check: found
+    title: 牧東公告113年第1次私募普通股收足股款
+    url: https://news.cnyes.com/news/id/5717336
+  tw.4950#e21:
+    locator: 第49頁，附註七，共同控制下之組織重組
+    published_date: '2025-02-24'
     publisher: 金耘國際股份有限公司
     quote_check: found
-    title: 關係企業
-    url: https://www.gwinic.com/webls-zh-tw/msg/message-%E9%97%9C%E4%BF%82%E4%BC%81%E6%A5%AD-21.html
+    title: 金耘國際113年度合併財務報告
+    url: https://www.gwinic.com/proimages/investor/financial_information/financial_report/2024/202404_4950_AI1_20260304_132135.pdf#page=49
+  tw.4950#e22:
+    locator: 第46頁，附註六、23，與非控制權益之交易
+    published_date: '2025-02-24'
+    publisher: 金耘國際股份有限公司
+    quote_check: found
+    title: 金耘國際113年度合併財務報告
+    url: https://www.gwinic.com/proimages/investor/financial_information/financial_report/2024/202404_4950_AI1_20260304_132135.pdf#page=46
+  tw.4950#e23:
+    locator: 第38頁，重大之期後事項第3點
+    published_date: null
+    publisher: 牧東光電股份有限公司
+    quote_check: found
+    title: 牧東光電113年第三季合併財務報告
+    url: https://www.gwinic.com/proimages/investor/financial_information/financial_report/2024/202403_4950_AI1_20260304_132125.pdf#page=38
+  tw.4950#e24:
+    locator: 重大訊息第2至4項，MoneyDJ於2024年12月30日刊載
+    published_date: '2024-12-27'
+    publisher: 牧東光電股份有限公司，MoneyDJ刊載
+    quote_check: found
+    title: 牧東董事會決議取得金耘鋼鐵股權
+    url: https://www.moneydj.com/KMDJ/news/newsviewer.aspx?a=6f7226fa-683c-4332-b30e-687644b6e764
+  tw.4950#e25:
+    locator: 第16頁，合併子公司註2
+    published_date: '2025-10-29'
+    publisher: 金耘國際股份有限公司
+    quote_check: found
+    title: 金耘國際114年第三季合併財務報告
+    url: https://www.gwinic.com/proimages/investor/financial_information/financial_report/2025/202503_4950_AI1_20260304_132609.pdf#page=16
+  tw.4950#e26:
+    locator: 重大訊息第5至6項及第14項
+    published_date: '2025-07-31'
+    publisher: 金耘國際股份有限公司，MoneyDJ刊載
+    quote_check: found
+    title: 金耘國際董事會決議取得金耘鋼鐵股權
+    url: https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=e4d3fda7-3a7d-456f-a4ec-3543a04b55d1
+  tw.4950#e27:
+    locator: 重大訊息第2至5項
+    published_date: '2025-02-05'
+    publisher: 金耘國際股份有限公司，Goodinfo!刊載
+    quote_check: unreachable
+    title: 金耘國際董事會決議出售四合創新股權
+    url: https://goodinfo.tw/tw/StockAnnounceDetail.asp?CLAIM_TIME=2025%2F02%2F05+17%3A18%3A36&STOCK_ID=4950&SUBJECT=%E6%9C%AC%E5%85%AC%E5%8F%B8%E8%91%A3%E4%BA%8B%E6%9C%83%E6%B1%BA%E8%AD%B0%E5%87%BA%E5%94%AE%E9%87%8D%E8%A6%81%E5%AD%90%E5%85%AC%E5%8F%B8%E3%80%8C%E5%9B%9B%E5%90%88%E5%89%B5%E6%96%B0%E8%82%A1%E4%BB%BD%E6%9C%89%E9%99%90%E5%85%AC%E5%8F%B8%E3%80%8D%E9%81%94%E5%96%AA%E5%A4%B1%E6%8E%A7%E5%88%B6%E5%8A%9B%E4%B9%8B%E7%9B%B8%E9%97%9C%E4%BA%8B%E5%AE%9C
+  tw.4950#e28:
+    locator: 第44頁，處分子公司
+    published_date: '2025-10-29'
+    publisher: 金耘國際股份有限公司
+    quote_check: found
+    title: 金耘國際114年第三季合併財務報告
+    url: https://www.gwinic.com/proimages/investor/financial_information/financial_report/2025/202503_4950_AI1_20260304_132609.pdf#page=44
+  tw.4950#e29:
+    locator: 重大訊息第3至5項
+    published_date: '2025-02-05'
+    publisher: 牧東光電股份有限公司，鉅亨網刊載
+    quote_check: found
+    title: 牧東董事會決議出售Honest Mount Investments Limited及其所屬子公司
+    url: https://news.cnyes.com/news/id/5851970
+  tw.4950#e30:
+    locator: 報導第4段，牧東歷史刀具業務
+    published_date: '2024-09-13'
+    publisher: MoneyDJ理財網
+    quote_check: found
+    title: 榮剛整合通路平台，認購牧東私募普通股
+    url: https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=ab5d0238-ce4e-4c1c-9c18-7fddafda2990
+  tw.4950#e31:
+    locator: PDF第4頁，公司歷程
+    published_date: '2026-12-10'
+    publisher: 金耘國際股份有限公司
+    quote_check: found
+    title: 金耘國際2026年12月10日法人說明會簡報
+    url: https://www.gwinic.com/proimages/investor/Investor_Message/Investor_Conference/chinese_PPT/495020261210M001.pdf#page=4
+  tw.4950#e32:
+    locator: 附註十二採用權益法之投資及附表七
+    published_date: '2026-11-13'
+    publisher: 榮剛材料科技股份有限公司
+    quote_check: unreachable
+    title: 榮剛材料科技115年第三季合併財務報告
+    url: https://financialfilings.com/filings/company-613/interim-quarterly-report/2026/76215065/

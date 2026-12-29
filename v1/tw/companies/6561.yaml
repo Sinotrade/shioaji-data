@@ -53,15 +53,15 @@ segments:
   name: 語音通信服務
   period: '2025'
   revenue_share_pct: 1.24
-main_theme: theme.data_center
+main_theme: theme.liquid_cooling
 themes:
-- also: []
-  stage: operation
-  theme: theme.data_center
-  tier: downstream
 - also: []
   stage: system
   theme: theme.liquid_cooling
+  tier: downstream
+- also: []
+  stage: operation
+  theme: theme.data_center
   tier: downstream
 relations:
   customers:
@@ -103,6 +103,20 @@ relations:
     evidence_level: primary
     id: org.google
     name: Google LLC
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2024-07-01'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 原AICC機房機櫃租用服務
+    details:
+    - 原AICC機房機櫃租用服務
+    edge: eed4f5f1e38ce
+    evidence_level: primary
+    id: tw.2438
+    name: 翔耀
     ranking_basis: unranked
     share_basis: null
     share_pct: null
@@ -308,11 +322,12 @@ relations:
     share_basis: purchases
     share_pct: 27.36
     weight: 1
-  - as_of: '2026-03-31'
+  - as_of: '2026-09-30'
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 以融資租賃方式供應機房水冷設施
+    detail: 水冷機房設施融資租賃
     details:
+    - 水冷機房設施融資租賃
     - 以融資租賃方式供應機房水冷設施
     edge: e45651626be49
     evidence_level: primary
@@ -321,7 +336,7 @@ relations:
     ranking_basis: unranked
     share_basis: null
     share_pct: null
-    weight: 1
+    weight: 2
   - as_of: '2026-06-30'
     confidence: ai_cross_checked
     counterparty_shares: []
@@ -351,6 +366,31 @@ relations:
     share_pct: null
     weight: 1
   transactions:
+  - amount: 新臺幣1,334,546千元
+    as_of: '2025-08-29'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 簽訂機房機櫃租用合約
+    details:
+    - 簽訂機房機櫃租用合約
+    - 出租機房使用權的歷史契約，後已中止
+    edge: e54302cdd3316
+    event_date: '2024-07-01'
+    events:
+    - amount: 新台幣1,334,546,000元（翔耀公告之使用權資產價值）
+      detail: 出租機房使用權的歷史契約，後已中止
+      event_date: '2025-03-14'
+    - amount: 新臺幣1,334,546千元
+      detail: 簽訂機房機櫃租用合約
+      event_date: '2024-07-01'
+    evidence_level: primary
+    id: tw.2438
+    name: 翔耀
+    ranking_basis: unranked
+    role: seller
+    share_basis: null
+    share_pct: null
+    weight: 2
   - amount: 每年新台幣27,343仟元（固定租賃給付）
     as_of: '2026-03-31'
     confidence: ai_cross_checked
@@ -369,27 +409,6 @@ relations:
     name: 翔耀
     ranking_basis: unranked
     role: buyer
-    share_basis: null
-    share_pct: null
-    weight: 1
-  - amount: 新台幣1,334,546,000元（翔耀公告之使用權資產價值）
-    as_of: '2025-08-29'
-    confidence: ai_cross_checked
-    counterparty_shares: []
-    detail: 出租機房使用權的歷史契約，後已中止
-    details:
-    - 出租機房使用權的歷史契約，後已中止
-    edge: e54302cdd3316
-    event_date: '2025-03-14'
-    events:
-    - amount: 新台幣1,334,546,000元（翔耀公告之使用權資產價值）
-      detail: 出租機房使用權的歷史契約，後已中止
-      event_date: '2025-03-14'
-    evidence_level: primary
-    id: tw.2438
-    name: 翔耀
-    ranking_basis: unranked
-    role: seller
     share_basis: null
     share_pct: null
     weight: 1

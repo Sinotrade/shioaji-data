@@ -28,34 +28,42 @@ chain_stage:
   stage: fab
   stage_name: 晶圓製造
   tier: midstream
-primary_chain_position: midstream
-summary_short: 製造二極體、功率電晶體與MOSFET等功率半導體。
-summary_long: 統懋主要從事分離式功率半導體製造，業務涵蓋晶片及封裝測試，主要產品包含蕭特基二極體與功率電晶體。2025年營收中，二極體占80.44%、電晶體占18.04%，其他占1.52%。官網另列有功率場效電晶體、碳化矽功率場效電晶體、碳化矽蕭特基二極體及IGBT產品。集團透過新和懋控股有限公司持有和懋半導體（四川）有限公司，分別形成直接與間接子公司關係。
+primary_chain_position: downstream
+summary_short: 以功率半導體封裝與銷售為主，二極體是最大營收來源，其次為電晶體。
+summary_long: 統懋以MOSPEC品牌封裝與銷售功率半導體。2025年合併營收中，二極體占80.44%，電晶體占18.04%。2026年前三季兩者分別占72.67%及26.62%，二極體仍是最大營收來源。產品包括蕭特基二極體、快速恢復整流二極體、突波抑制二極體、橋式整流器及功率電晶體，應用於電源轉換與電路保護。公司具備磊晶、晶圓製造及封裝測試能力，並於2025年完成高密度表面黏著元件封測產線的架設及試車。四川子公司向統懋採購晶片，也承接統懋委託的半成品加工。
 segments:
 - evidence_ids:
-  - e2
-  id: seg_diode
+  - e03
+  id: diodes
   name: 二極體
-  period: '2025'
-  revenue_share_pct: 80.44
+  period: 2026Q1–Q3
+  revenue_share_pct: 72.67
 - evidence_ids:
-  - e2
-  id: seg_transistor
+  - e03
+  id: transistors
   name: 電晶體
-  period: '2025'
-  revenue_share_pct: 18.04
+  period: 2026Q1–Q3
+  revenue_share_pct: 26.62
 - evidence_ids:
-  - e2
-  id: seg_other
+  - e03
+  id: other
   name: 其他
-  period: '2025'
-  revenue_share_pct: 1.52
-main_theme: theme.sic
+  period: 2026Q1–Q3
+  revenue_share_pct: 0.71
+main_theme: theme.ev
 themes:
+- also: []
+  stage: materials
+  theme: theme.ev
+  tier: upstream
 - also: []
   stage: devices
   theme: theme.sic
   tier: midstream
+- also: []
+  stage: fab
+  theme: theme.silicon_wafer
+  tier: downstream
 relations:
   competitors:
   - as_of: 2026-12
@@ -90,8 +98,9 @@ relations:
   - as_of: '2025-12-31'
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 供貨，品項未揭露
+    detail: 商品銷售
     details:
+    - 商品銷售
     - 供貨，品項未揭露
     edge: e157cd85b13b9
     evidence_level: primary
@@ -100,17 +109,73 @@ relations:
     ranking_basis: unranked
     share_basis: null
     share_pct: null
+    weight: 2
+  - as_of: '2024-12-31'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 商品銷售
+    details:
+    - 商品銷售
+    edge: e519870753a25
+    evidence_level: primary
+    id: org.haoyang-semiconductor
+    name: 浩陽半導體股份有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2025-12-31'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 集團內晶片銷售
+    details:
+    - 集團內晶片銷售
+    edge: e3251e44ce9f7
+    evidence_level: primary
+    id: org.homao-semiconductor-sichuan
+    name: 和懋半導體(四川)有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2024-12-31'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 商品銷售
+    details:
+    - 商品銷售
+    edge: e64101cf3dfad
+    evidence_level: primary
+    id: org.shengdian-industrial
+    name: 聲電實業有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2025-12-31'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 商品銷售
+    details:
+    - 商品銷售
+    edge: e1499ebe1d732
+    evidence_level: primary
+    id: org.weicheng-technology
+    name: 緯澄科技有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
     weight: 1
   subsidiaries:
   - as_of: '2025-12-31'
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 透過新和懋控股間接持有100%的子公司
+    detail: 全資電子元件製造子公司
     details:
-    - 透過新和懋控股間接持有100%的子公司
-    edge: e9be83cd68c1b
+    - 全資電子元件製造子公司
+    edge: e41383714a11f
     evidence_level: primary
-    id: org.和懋半導體-四川-有限公司
+    id: org.homao-semiconductor-sichuan
     name: 和懋半導體(四川)有限公司
     ranking_basis: unranked
     share_basis: null
@@ -119,85 +184,380 @@ relations:
   - as_of: '2025-12-31'
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 直接持有100%的控股子公司
+    detail: 全資投資控股子公司
     details:
-    - 直接持有100%的控股子公司
-    edge: ea46063fd4358
+    - 全資投資控股子公司
+    edge: e95b5718cb72b
     evidence_level: primary
-    id: org.英屬維京群島新和懋控股有限公司
+    id: org.new-homao-holdings
     name: 英屬維京群島新和懋控股有限公司
     ranking_basis: unranked
     share_basis: null
     share_pct: null
     weight: 1
+  suppliers:
+  - as_of: '2025-12-31'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 集團內半成品委託加工
+    details:
+    - 集團內半成品委託加工
+    edge: e44598c38f992
+    evidence_level: primary
+    id: org.homao-semiconductor-sichuan
+    name: 和懋半導體(四川)有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2025-12-31'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 商品或物料進貨
+    details:
+    - 商品或物料進貨
+    edge: e985d3af7b67f
+    evidence_level: primary
+    id: org.jinan-yide-electronics
+    name: 濟南易得電子有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2025-12-31'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 關係人進貨
+    details:
+    - 關係人進貨
+    edge: e24ce7ac88e91
+    evidence_level: primary
+    id: tw.5285
+    name: 界霖
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  transactions:
+  - amount: 新台幣24,041仟元
+    as_of: '2024-12-31'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 出售機器設備
+    details:
+    - 出售機器設備
+    edge: eb98204735fbf
+    event_date: null
+    events:
+    - amount: 新台幣24,041仟元
+      detail: 出售機器設備
+      event_date: null
+    evidence_level: primary
+    id: org.homao-semiconductor-sichuan
+    name: 和懋半導體(四川)有限公司
+    ranking_basis: unranked
+    role: seller
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: 新台幣5,000仟元
+    as_of: '2024-12-31'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 購入機器設備
+    details:
+    - 購入機器設備
+    edge: eab13e0849451
+    event_date: null
+    events:
+    - amount: 新台幣5,000仟元
+      detail: 購入機器設備
+      event_date: null
+    evidence_level: primary
+    id: org.jielong-industrial
+    name: 界龍工業股份有限公司
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: 新台幣25,758仟元
+    as_of: '2025-12-31'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 取得台灣特品化學股票
+    details:
+    - 取得台灣特品化學股票
+    edge: eea2a8e3a8736
+    event_date: null
+    events:
+    - amount: 新台幣25,758仟元
+      detail: 取得台灣特品化學股票
+      event_date: null
+    evidence_level: primary
+    id: tw.4772
+    name: 台特化
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+unresolved_mentions:
+- 年報主要銷貨客戶代號CY、GL、BLM（e37）
+- 年報主要供應商代號X.S.、S.Y.、H.W.、E.D.（e38）
+- 個體財報列名GL ELECTRONICS及PREMIER的應收貨款客戶，完整法…
+- 國內外矽晶圓片供應商（e16）
+- 導線架及其他封裝材料供應商（e36）
 website: http://www.mospec.com.tw/
 tax_id: '22404266'
 incorporated: '1987-03-09'
 listed: '2000-09-11'
-as_of: '2026-10-23'
+as_of: '2026-12-29'
 confidence: ai_cross_checked
 has_research: true
 evidence:
-  tw.2434#e1:
-    locator: 公司簡介／成立於1987年的專業堅持、全方位封裝方案
+  tw.2434#e01:
+    locator: 第5頁，1.02 關於本公司
+    published_date: '2026-08-28'
+    publisher: 統懋半導體股份有限公司
+    quote_check: found
+    title: 2025年永續報告書
+    url: https://www.mospec.com.tw/upload_files/web/corporate_sustainability/2025_ESG.pdf#page=5
+  tw.2434#e02:
+    locator: 印刷第52頁，營業比重
+    published_date: '2026-08-11'
+    publisher: 統懋半導體股份有限公司
+    quote_check: found
+    title: 民國114年度年報（股東會後修訂本）
+    url: https://cdn.financialreports.eu/financialreports/media/filings/52082/2026/RNS/52082_rns_2026-08-11_f1e58cfa-4f26-4ea0-88ff-b66740be0edc.pdf#page=54
+  tw.2434#e03:
+    locator: 第13頁，產品比重
+    published_date: '2026-12-23'
+    publisher: 統懋半導體股份有限公司
+    quote_check: found
+    title: 2026年法人說明會簡報
+    url: https://www.mospec.com.tw/upload_files/web/investor-conference/2026/2026_MOSPEC_Investor_Conference_ZH.pdf#page=13
+  tw.2434#e04:
+    locator: 第9頁，核心產品
+    published_date: '2026-12-23'
+    publisher: 統懋半導體股份有限公司
+    quote_check: found
+    title: 2026年法人說明會簡報
+    url: https://www.mospec.com.tw/upload_files/web/investor-conference/2026/2026_MOSPEC_Investor_Conference_ZH.pdf#page=9
+  tw.2434#e05:
+    locator: 公司簡介，主要產品
     published_date: null
     publisher: 統懋半導體股份有限公司
     quote_check: found
     title: 公司簡介
     url: https://www.mospec.com.tw/aboutus.htm
-  tw.2434#e2:
-    locator: 印刷第71頁（PDF第73頁），The FY 2025產品營收占比表；日期採封面刊印日
-    published_date: '2026-04-24'
-    publisher: 統懋半導體股份有限公司
-    quote_check: found
-    title: 2025 ANNUAL REPORT
-    url: https://www.mospec.com.tw/upload_files/web/investor-annual-report-eng/115-year-report.pdf
-  tw.2434#e3:
-    locator: 關於統懋／主要產品
+  tw.2434#e06:
+    locator: 可使用產品
     published_date: null
     publisher: 統懋半導體股份有限公司
     quote_check: found
-    title: 統懋半導體股份有限公司
-    url: https://www.mospec.com.tw/
-  tw.2434#e4:
-    locator: 產品介紹／場效電晶體／功率場效電晶體
+    title: 汽車電子
+    url: https://www.mospec.com.tw/application/automotive-electronics.html
+  tw.2434#e07:
+    locator: 可使用產品
     published_date: null
     publisher: 統懋半導體股份有限公司
     quote_check: found
-    title: 功率場效電晶體產品列表
+    title: 汽車電子
+    url: https://www.mospec.com.tw/application/automotive-electronics.html
+  tw.2434#e08:
+    locator: 第39頁，4.04 供應商管理
+    published_date: '2026-08-28'
+    publisher: 統懋半導體股份有限公司
+    quote_check: found
+    title: 2025年永續報告書
+    url: https://www.mospec.com.tw/upload_files/web/corporate_sustainability/2025_ESG.pdf#page=39
+  tw.2434#e09:
+    locator: 印刷第54頁，產業上、中、下游之關聯性
+    published_date: '2026-08-11'
+    publisher: 統懋半導體股份有限公司
+    quote_check: found
+    title: 民國114年度年報（股東會後修訂本）
+    url: https://cdn.financialreports.eu/financialreports/media/filings/52082/2026/RNS/52082_rns_2026-08-11_f1e58cfa-4f26-4ea0-88ff-b66740be0edc.pdf#page=56
+  tw.2434#e10:
+    locator: 產品規格表，0Z9N20S
+    published_date: null
+    publisher: 統懋半導體股份有限公司
+    quote_check: found
+    title: 功率場效電晶體
     url: https://www.mospec.com.tw/power-mosfet.htm
-  tw.2434#e5:
-    locator: 產品介紹／場效電晶體／碳化矽功率場效電晶體
+  tw.2434#e11:
+    locator: 產品規格表，M100R07G63L
     published_date: null
     publisher: 統懋半導體股份有限公司
     quote_check: found
-    title: 碳化矽功率場效電晶體產品列表
-    url: https://www.mospec.com.tw/sic-power-mosfet.htm
-  tw.2434#e6:
-    locator: 產品介紹／碳化矽肖特基二極體
+    title: 絕緣閘極雙極性電晶體模組
+    url: https://www.mospec.com.tw/module.htm
+  tw.2434#e12:
+    locator: 產品分類
     published_date: null
     publisher: 統懋半導體股份有限公司
     quote_check: found
-    title: 碳化矽肖特基二極體產品列表
+    title: 碳化矽肖特基二極體
     url: https://www.mospec.com.tw/sic-schottky-diode.htm
-  tw.2434#e7:
-    locator: 產品介紹／絕緣閘極雙極性電晶體
+  tw.2434#e13:
+    locator: 產品規格表，MIM270N65E
     published_date: null
     publisher: 統懋半導體股份有限公司
     quote_check: found
-    title: 絕緣閘極雙極性電晶體
-    url: https://www.mospec.com.tw/igbt.htm
-  tw.2434#e8:
-    locator: PDF第89頁，合併財務報表附註第15頁，合併子公司及持股比例表，114.12.31欄
-    published_date: null
+    title: 碳化矽功率場效電晶體
+    url: https://www.mospec.com.tw/sic-power-mosfet.htm
+  tw.2434#e14:
+    locator: 印刷第5頁，重要之產銷政策
+    published_date: '2026-08-11'
     publisher: 統懋半導體股份有限公司
     quote_check: found
-    title: 114年度年報
-    url: https://www.mospec.com.tw/upload_files/web/investor-annual-report/115-year-report.pdf
-  tw.2434#e9:
-    locator: PDF第89頁，合併財務報表附註第15頁；投資公司為新和懋控股，兩年度持股均為100%
-    published_date: null
+    title: 民國114年度年報（股東會後修訂本）
+    url: https://cdn.financialreports.eu/financialreports/media/filings/52082/2026/RNS/52082_rns_2026-08-11_f1e58cfa-4f26-4ea0-88ff-b66740be0edc.pdf#page=7
+  tw.2434#e15:
+    locator: 印刷第4頁，開發成功之技術或產品
+    published_date: '2026-08-11'
     publisher: 統懋半導體股份有限公司
     quote_check: found
-    title: 114年度年報
-    url: https://www.mospec.com.tw/upload_files/web/investor-annual-report/115-year-report.pdf
+    title: 民國114年度年報（股東會後修訂本）
+    url: https://cdn.financialreports.eu/financialreports/media/filings/52082/2026/RNS/52082_rns_2026-08-11_f1e58cfa-4f26-4ea0-88ff-b66740be0edc.pdf#page=6
+  tw.2434#e16:
+    locator: 印刷第62頁，主要原料之供應狀況
+    published_date: '2026-08-11'
+    publisher: 統懋半導體股份有限公司
+    quote_check: found
+    title: 民國114年度年報（股東會後修訂本）
+    url: https://cdn.financialreports.eu/financialreports/media/filings/52082/2026/RNS/52082_rns_2026-08-11_f1e58cfa-4f26-4ea0-88ff-b66740be0edc.pdf#page=64
+  tw.2434#e17:
+    locator: 第58頁，採用權益法之投資變動明細表
+    published_date: '2026-03-06'
+    publisher: 統懋半導體股份有限公司
+    quote_check: found
+    title: 民國114年度個體財務報告
+    url: https://www.mospec.com.tw/upload_files/web/investor-financial-reports/114/114-q4-individual.pdf#page=58
+  tw.2434#e18:
+    locator: 合併財務報表附註第15頁，合併財務報表編製主體
+    published_date: '2026-08-11'
+    publisher: 統懋半導體股份有限公司
+    quote_check: found
+    title: 民國114年度年報（股東會後修訂本）
+    url: https://cdn.financialreports.eu/financialreports/media/filings/52082/2026/RNS/52082_rns_2026-08-11_f1e58cfa-4f26-4ea0-88ff-b66740be0edc.pdf#page=90
+  tw.2434#e19:
+    locator: 第39頁，關係人交易及銷貨
+    published_date: '2026-03-06'
+    publisher: 統懋半導體股份有限公司
+    quote_check: found
+    title: 民國114年度個體財務報告
+    url: https://www.mospec.com.tw/upload_files/web/investor-financial-reports/114/114-q4-individual.pdf#page=39
+  tw.2434#e20:
+    locator: 第39頁，關係人進貨
+    published_date: '2026-03-06'
+    publisher: 統懋半導體股份有限公司
+    quote_check: found
+    title: 民國114年度個體財務報告
+    url: https://www.mospec.com.tw/upload_files/web/investor-financial-reports/114/114-q4-individual.pdf#page=39
+  tw.2434#e21:
+    locator: 第60頁，應付帳款－關係人明細表
+    published_date: '2026-03-06'
+    publisher: 統懋半導體股份有限公司
+    quote_check: found
+    title: 民國114年度個體財務報告
+    url: https://www.mospec.com.tw/upload_files/web/investor-financial-reports/114/114-q4-individual.pdf#page=60
+  tw.2434#e22:
+    locator: 第1頁，公司名稱及股票代號
+    published_date: '2026-11-02'
+    publisher: 臺灣證券交易所
+    quote_check: found
+    title: 界霖科技個股資訊
+    url: https://www.twse.com.tw/pdf/ch/5285_ch.pdf#page=1
+  tw.2434#e23:
+    locator: 第60頁，應付帳款明細表
+    published_date: '2026-03-06'
+    publisher: 統懋半導體股份有限公司
+    quote_check: found
+    title: 民國114年度個體財務報告
+    url: https://www.mospec.com.tw/upload_files/web/investor-financial-reports/114/114-q4-individual.pdf#page=60
+  tw.2434#e24:
+    locator: 第54頁，應收帳款淨額明細表
+    published_date: '2026-03-06'
+    publisher: 統懋半導體股份有限公司
+    quote_check: found
+    title: 民國114年度個體財務報告
+    url: https://www.mospec.com.tw/upload_files/web/investor-financial-reports/114/114-q4-individual.pdf#page=54
+  tw.2434#e25:
+    locator: 公告事項六
+    published_date: '2024-12-25'
+    publisher: 證券櫃檯買賣中心
+    quote_check: found
+    title: 博盛半導體股份有限公司初次上櫃公告
+    url: https://www.tpex.org.tw/storage/eb_data/11312/11300803531.html
+  tw.2434#e26:
+    locator: 第55頁，應收帳款淨額明細表
+    published_date: '2025-03-04'
+    publisher: 統懋半導體股份有限公司
+    quote_check: found
+    title: 民國113年度個體財務報告
+    url: https://www.mospec.com.tw/upload_files/web/investor-financial-reports/113/113-q4-individual.pdf#page=55
+  tw.2434#e27:
+    locator: 第55頁，應收票據淨額明細表
+    published_date: '2025-03-04'
+    publisher: 統懋半導體股份有限公司
+    quote_check: found
+    title: 民國113年度個體財務報告
+    url: https://www.mospec.com.tw/upload_files/web/investor-financial-reports/113/113-q4-individual.pdf#page=55
+  tw.2434#e28:
+    locator: 第38頁，關係人交易，取得不動產、廠房及設備
+    published_date: '2025-03-04'
+    publisher: 統懋半導體股份有限公司
+    quote_check: found
+    title: 民國113年度個體財務報告
+    url: https://www.mospec.com.tw/upload_files/web/investor-financial-reports/113/113-q4-individual.pdf#page=38
+  tw.2434#e29:
+    locator: 第39頁，關係人交易，處分不動產、廠房及設備
+    published_date: '2026-03-06'
+    publisher: 統懋半導體股份有限公司
+    quote_check: found
+    title: 民國114年度個體財務報告
+    url: https://www.mospec.com.tw/upload_files/web/investor-financial-reports/114/114-q4-individual.pdf#page=39
+  tw.2434#e30:
+    locator: 第39頁，採購支出比例
+    published_date: '2026-08-28'
+    publisher: 統懋半導體股份有限公司
+    quote_check: found
+    title: 2025年永續報告書
+    url: https://www.mospec.com.tw/upload_files/web/corporate_sustainability/2025_ESG.pdf#page=39
+  tw.2434#e31:
+    locator: 第58頁，透過損益按公允價值衡量之金融資產－變動明細表
+    published_date: '2025-03-04'
+    publisher: 統懋半導體股份有限公司
+    quote_check: found
+    title: 民國113年度個體財務報告
+    url: https://www.mospec.com.tw/upload_files/web/investor-financial-reports/113/113-q4-individual.pdf#page=58
+  tw.2434#e32:
+    locator: 第57頁，透過損益按公允價值衡量之金融資產－變動明細表
+    published_date: '2026-03-06'
+    publisher: 統懋半導體股份有限公司
+    quote_check: found
+    title: 民國114年度個體財務報告
+    url: https://www.mospec.com.tw/upload_files/web/investor-financial-reports/114/114-q4-individual.pdf#page=57
+  tw.2434#e33:
+    locator: 公告事項十
+    published_date: null
+    publisher: 證券櫃檯買賣中心
+    quote_check: found
+    title: 台灣特品化學股份有限公司初次上櫃公告
+    url: https://www.tpex.org.tw/storage/eb_data/11309/11300090081.html
+  tw.2434#e34:
+    locator: 重大訊息全文，第1至2項
+    published_date: '2026-01-02'
+    publisher: 鉅亨網
+    quote_check: found
+    title: 統懋公告本公司處分有價證券
+    url: https://news.cnyes.com/news/id/6296814
+  tw.2434#e35:
+    locator: 重大訊息全文，第5項
+    published_date: '2026-01-02'
+    publisher: 鉅亨網
+    quote_check: found
+    title: 統懋公告本公司處分有價證券
+    url: https://news.cnyes.com/news/id/6296814

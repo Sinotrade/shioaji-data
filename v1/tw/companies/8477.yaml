@@ -18,30 +18,70 @@ industry:
   l3_name: 網路零售
   l3_name_en: Online Retail
 primary_chain_position: not_applicable
-summary_short: 以生活市集網路零售為主，並經營企業採購及子公司自動化設備業務。
-summary_long: 創業家數位主要經營「生活市集」B2C電商平台，銷售日用消費品、生活家電、居家用品與食品，並提供封閉式B2B企業採購服務。2025年合併營收組成以無店面網路零售為主，占92.85%；網路交易平台經營占2.27%，其他業務占4.88%。公司直接母公司為森啟股份有限公司，最終母公司為森鉅科技材料股份有限公司。截至2026年6月底，公司持有松果購物全部股權，另持有從事機械設備製造的漢錸科技60%股權。
+summary_short: 以生活市集網路零售為主要營收來源，另提供企業採購及自動化設備服務。
+summary_long: 創業家數位經營生活市集，銷售日用消費品、生活家電、居家用品與食品。2026年前三季，網路零售占合併營收51.0%，居各部門之首，其次為自動化設備33.1%及企業採購15.9%。企業採購以封閉式平台服務企業與工廠，供應包裝耗材、作業用具及設備零件。自動化設備業務由漢錸科技及其子公司承作，涵蓋設備製造、銷售與維修。創業家於2026年3月取得漢錸經營控制權，7月增資後持股76.47%，漢錸同月收購墨鉅智造。原子公司松果購物於2025年讓與電商平台業務，法人實體仍由創業家全資持有，並於2026年更名為創藝品牌。
 segments:
 - evidence_ids:
-  - e1
+  - e01
+  - e02
+  - e03
   id: online_retail
-  name: 無店面網路零售部門
-  period: '2025'
-  revenue_share_pct: 92.85
+  name: 無店面網路零售
+  period: 2026Q1–Q3
+  revenue_share_pct: 51.0
 - evidence_ids:
-  - e1
-  id: marketplace
-  name: 網路交易平台經營部門
-  period: '2025'
-  revenue_share_pct: 2.27
+  - e01
+  - e05
+  id: automation
+  name: 自動化設備
+  period: 2026Q1–Q3
+  revenue_share_pct: 33.1
 - evidence_ids:
-  - e1
-  id: other
-  name: 其他
-  period: '2025'
-  revenue_share_pct: 4.88
+  - e01
+  - e04
+  id: enterprise_procurement
+  name: 企業採購
+  period: 2026Q1–Q3
+  revenue_share_pct: 15.9
+main_theme: theme.robotics
+themes:
+- also: []
+  stage: system
+  theme: theme.robotics
+  tier: downstream
 relations:
+  competitors:
+  - as_of: '2025-12-31'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 台灣消費者網路購物
+    details:
+    - 台灣消費者網路購物
+    edge: ee5c242d455b9
+    evidence_level: primary
+    id: org.shopee-taiwan
+    name: 新加坡商蝦皮娛樂電商有限公司台灣分公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  customers:
+  - as_of: '2026-09-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 企業採購合作與關係人銷貨
+    details:
+    - 企業採購合作與關係人銷貨
+    edge: e9c4b728ec1cc
+    evidence_level: primary
+    id: tw.8942
+    name: 森鉅
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
   parents:
-  - as_of: '2026-06-30'
+  - as_of: '2026-09-30'
     confidence: ai_cross_checked
     counterparty_shares: []
     detail: 最終母公司
@@ -56,45 +96,102 @@ relations:
     share_basis: null
     share_pct: null
     weight: 2
-  - as_of: '2026-06-30'
+  - as_of: '2026-09-30'
     confidence: ai_cross_checked
     counterparty_shares: []
     detail: 直接母公司
     details:
     - 直接母公司
-    edge: e1d39b3319971
+    edge: ebcd15a2189db
     evidence_level: primary
-    id: org.senchi
+    id: org.senqi
     name: 森啟股份有限公司
     ranking_basis: unranked
     share_basis: null
     share_pct: null
     weight: 1
   subsidiaries:
-  - as_of: '2026-06-30'
+  - as_of: '2026-09-30'
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 持股60%的機械設備製造子公司
+    detail: 自動化設備子公司
     details:
-    - 持股60%的機械設備製造子公司
-    edge: e7886e4aec090
+    - 自動化設備子公司
+    edge: edfc0e6430744
     evidence_level: primary
-    id: org.han-rui-technology
+    id: org.iamech
     name: 漢錸科技股份有限公司
     ranking_basis: unranked
     share_basis: null
     share_pct: null
     weight: 1
-  - as_of: '2026-06-30'
+  - as_of: '2026-09-30'
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 全資子公司
+    detail: 全資子公司及品牌通路
     details:
-    - 全資子公司
-    edge: e0b4cdadf07ce
+    - 全資子公司及品牌通路
+    edge: eb5d3bd27ec70
     evidence_level: primary
-    id: org.pcone
-    name: 松果購物股份有限公司
+    id: org.mobix
+    name: 創藝品牌股份有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-09-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 漢錸科技全資子公司
+    details:
+    - 漢錸科技全資子公司
+    edge: e57af62849f86
+    evidence_level: primary
+    id: org.mojuzhizao
+    name: 墨鉅智造股份有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  suppliers:
+  - as_of: 2018-09
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 電商雲端主機
+    details:
+    - 電商雲端主機
+    edge: ef53c4dbda771
+    evidence_level: media
+    id: org.aws
+    name: Amazon Web Services
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-04-17'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 街口支付結帳
+    details:
+    - 街口支付結帳
+    edge: e7a36265c9e09
+    evidence_level: primary
+    id: org.jkopay
+    name: 街口電子支付股份有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2019-05
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: Facebook動態廣告投放
+    details:
+    - Facebook動態廣告投放
+    edge: e29d2ae7fd465
+    evidence_level: primary
+    id: us.META
+    name: Meta
     ranking_basis: unranked
     share_basis: null
     share_pct: null
@@ -107,12 +204,16 @@ relations:
     detail: 出售漢錸科技60%股權
     details:
     - 出售漢錸科技60%股權
+    - 取得漢錸科技60%股權
     edge: e88fa22bdbcb8
     event_date: '2026-02-24'
     events:
     - amount: 新台幣42,000千元
       detail: 出售漢錸科技60%股權
       event_date: '2026-02-24'
+    - amount: 新台幣4,200萬元
+      detail: 取得漢錸科技60%股權
+      event_date: '2026-02-02'
     evidence_level: primary
     id: tw.8064
     name: 東捷
@@ -120,23 +221,224 @@ relations:
     role: buyer
     share_basis: null
     share_pct: null
-    weight: 1
-  - amount: 新台幣38,183千元
+    weight: 2
+  - amount: 新台幣11,983,103元（使用權資產，未稅）
     as_of: '2026-08-12'
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 陽昇出售歸仁北段六筆土地
+    detail: 取得台南仁德辦公室使用權資產
     details:
+    - 取得台南仁德辦公室使用權資產
     - 陽昇出售歸仁北段六筆土地
     edge: e7c7497b7526e
-    event_date: '2026-08-12'
+    event_date: '2025-05-12'
     events:
     - amount: 新台幣38,183千元
       detail: 陽昇出售歸仁北段六筆土地
       event_date: '2026-08-12'
+    - amount: 新台幣11,983,103元（使用權資產，未稅）
+      detail: 取得台南仁德辦公室使用權資產
+      event_date: '2025-05-12'
     evidence_level: primary
     id: tw.8942
     name: 森鉅
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 2
+  - amount: 新台幣25,000,000元（含稅）
+    as_of: 2025-05
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 松果購物平台業務及無形資產讓與
+    details:
+    - 松果購物平台業務及無形資產讓與
+    edge: e379054523972
+    event_date: '2025-05-05'
+    events:
+    - amount: 新台幣25,000,000元（含稅）
+      detail: 松果購物平台業務及無形資產讓與
+      event_date: '2025-05-05'
+    evidence_level: primary
+    id: org.chuang-ecommerce
+    name: 創電商有限公司
+    ranking_basis: unranked
+    role: seller
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: null
+    as_of: '2024-12-20'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 2024年度私募普通股認購
+    details:
+    - 2024年度私募普通股認購
+    edge: e83babef31d7c
+    event_date: '2024-12-06'
+    events:
+    - amount: null
+      detail: 2024年度私募普通股認購
+      event_date: '2024-12-06'
+    evidence_level: primary
+    id: org.haixin-investment
+    name: 海信投資股份有限公司
+    ranking_basis: unranked
+    role: seller
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: 新台幣70,000,000元
+    as_of: '2026-07-07'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 認購漢錸現金增資
+    details:
+    - 認購漢錸現金增資
+    edge: eae57b8b21739
+    event_date: '2026-07-01'
+    events:
+    - amount: 新台幣70,000,000元
+      detail: 認購漢錸現金增資
+      event_date: '2026-07-01'
+    evidence_level: primary
+    id: org.iamech
+    name: 漢錸科技股份有限公司
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: 新台幣3,520萬元
+    as_of: '2026-07-29'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 子公司漢錸收購墨鉅全部股權
+    details:
+    - 子公司漢錸收購墨鉅全部股權
+    edge: e1ddfac31455d
+    event_date: '2026-07-29'
+    events:
+    - amount: 新台幣3,520萬元
+      detail: 子公司漢錸收購墨鉅全部股權
+      event_date: '2026-07-29'
+    evidence_level: primary
+    id: org.mojuzhizao
+    name: 墨鉅智造股份有限公司
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: 新台幣250,000,000元
+    as_of: '2026-06-08'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 公開收購創業家普通股
+    details:
+    - 公開收購創業家普通股
+    - 2024年度私募普通股認購
+    - 2026年度私募普通股認購
+    edge: e816a0ed20eb9
+    event_date: '2024-02-06'
+    events:
+    - amount: 新台幣45,184,680元
+      detail: 2026年度私募普通股認購
+      event_date: '2026-06-05'
+    - amount: 新台幣250,000,000元
+      detail: 2024年度私募普通股認購
+      event_date: '2024-12-06'
+    - amount: null
+      detail: 公開收購創業家普通股
+      event_date: '2024-02-06'
+    evidence_level: primary
+    id: org.senqi
+    name: 森啟股份有限公司
+    ranking_basis: unranked
+    role: seller
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: 新台幣250萬元
+    as_of: '2026-09-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 取得無形資產
+    details:
+    - 取得無形資產
+    edge: e2e935152ac13
+    event_date: null
+    events:
+    - amount: 新台幣250萬元
+      detail: 取得無形資產
+      event_date: null
+    evidence_level: primary
+    id: org.six-hertz
+    name: 六赫茲股份有限公司
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: 新台幣648萬元
+    as_of: 2024-06
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 處分饌元全數持股
+    details:
+    - 處分饌元全數持股
+    edge: ea85d0680e71d
+    event_date: '2024-06-11'
+    events:
+    - amount: 新台幣648萬元
+      detail: 處分饌元全數持股
+      event_date: '2024-06-11'
+    evidence_level: primary
+    id: org.twentytwentyfour
+    name: 二零二四股份有限公司
+    ranking_basis: unranked
+    role: seller
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: 新台幣3,818.3萬元
+    as_of: '2026-09-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 取得台南歸仁北段六筆土地
+    details:
+    - 取得台南歸仁北段六筆土地
+    edge: e3dd16e36cf14
+    event_date: '2026-08-06'
+    events:
+    - amount: 新台幣3,818.3萬元
+      detail: 取得台南歸仁北段六筆土地
+      event_date: '2026-08-06'
+    evidence_level: primary
+    id: org.yangsheng-green-energy
+    name: 陽昇綠能科技股份有限公司
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: null
+    as_of: '2026-09-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 子公司創藝品牌長期股權投資
+    details:
+    - 子公司創藝品牌長期股權投資
+    edge: e0bf10e1a389a
+    event_date: null
+    events:
+    - amount: null
+      detail: 子公司創藝品牌長期股權投資
+      event_date: null
+    evidence_level: primary
+    id: tw.7918
+    name: 創鉅先進材料股份有限公司
     ranking_basis: unranked
     role: buyer
     share_basis: null
@@ -171,67 +473,353 @@ relations:
     share_basis: null
     share_pct: null
     weight: 1
+unresolved_mentions:
+- 企業採購服務的不鏽鋼生產商及工具機生產商
+- 2026年前三季有成交的31家非關係人企業採購客戶
+- 生活市集合作商品供應商各自採用的宅配業者
+- 漢錸科技案例中的未具名網購電商客戶
+- 墨鉅智造處分元析科技股權時未具名的關係人及非關係人買方
 website: https://www.xxtechec.com/
 tax_id: '53761823'
 incorporated: '2012-05-03'
 listed: '2016-10-31'
-as_of: '2026-10-24'
+as_of: '2026-12-29'
 confidence: ai_cross_checked
 has_research: true
 evidence:
-  tw.8477#e1:
-    locator: 印刷頁50，營業比重；欄位依序為113年度及114年度
+  tw.8477#e01:
+    locator: 投影片3「公司簡介」三部門營收及占比
+    published_date: '2026-12-24'
+    publisher: 創業家數位股份有限公司
+    quote_check: not_found
+    title: 創業家數位（8477）2026法人說明會
+    url: https://xxtechec.com/wp-content/uploads/2026/12/8477_2026%E6%B3%95%E8%AA%AA%E6%9C%83%E7%B0%A1%E5%A0%B1_%E4%B8%8A%E5%82%B3%E7%89%88.pdf#page=4
+  tw.8477#e02:
+    locator: 平台介紹首段
+    published_date: '2025-06-30'
+    publisher: 生活市集
+    quote_check: found
+    title: 生活市集平台介紹
+    url: https://help.buy123.com.tw/zh-TW/articles/4190518-%E7%94%9F%E6%B4%BB%E5%B8%82%E9%9B%86%E5%B9%B3%E5%8F%B0%E4%BB%8B%E7%B4%B9
+  tw.8477#e03:
+    locator: 營運概況／公司目前主要之商品（服務）項目
     published_date: null
     publisher: 創業家數位股份有限公司
     quote_check: found
     title: 創業家數位114年度年報
-    url: https://xxtechec.com/wp-content/uploads/2026/08/shareholders_115_annual_report.pdf
-  tw.8477#e2:
-    locator: 印刷頁50，公司目前主要之商品（服務）項目
+    url: https://xxtechec.com/wp-content/uploads/2026/08/shareholders_115_annual_report.pdf#page=54
+  tw.8477#e04:
+    locator: 投影片10「企業採購」
+    published_date: '2026-12-24'
+    publisher: 創業家數位股份有限公司
+    quote_check: found
+    title: 創業家數位（8477）2026法人說明會
+    url: https://xxtechec.com/wp-content/uploads/2026/12/8477_2026%E6%B3%95%E8%AA%AA%E6%9C%83%E7%B0%A1%E5%A0%B1_%E4%B8%8A%E5%82%B3%E7%89%88.pdf#page=11
+  tw.8477#e05:
+    locator: 投影片11「自動化設備」部門營收
+    published_date: '2026-12-24'
+    publisher: 創業家數位股份有限公司
+    quote_check: found
+    title: 創業家數位（8477）2026法人說明會
+    url: https://xxtechec.com/wp-content/uploads/2026/12/8477_2026%E6%B3%95%E8%AA%AA%E6%9C%83%E7%B0%A1%E5%A0%B1_%E4%B8%8A%E5%82%B3%E7%89%88.pdf#page=12
+  tw.8477#e06:
+    locator: 致股東報告書／開發新核心營運系統
     published_date: null
     publisher: 創業家數位股份有限公司
     quote_check: found
     title: 創業家數位114年度年報
-    url: https://xxtechec.com/wp-content/uploads/2026/08/shareholders_115_annual_report.pdf
-  tw.8477#e3:
-    locator: 官方新聞，2025年12月30日新聞稿，營運主軸段落
-    published_date: '2025-12-30'
-    publisher: 創業家數位股份有限公司
-    quote_check: found
-    title: 創業家數位聚焦轉型精實營運 B2B採購初現成效、布局長期獲利體質
-    url: https://xxtechec.com/news/
-  tw.8477#e4:
-    locator: 印刷頁41，附註三十關係人交易；2026年6月底持股53.81%
+    url: https://xxtechec.com/wp-content/uploads/2026/08/shareholders_115_annual_report.pdf#page=6
+  tw.8477#e07:
+    locator: 應募人及其與公司之關係
+    published_date: '2026-06-05'
+    publisher: 公開資訊觀測站重大訊息（銀行證券資料庫轉載）
+    quote_check: unreachable
+    title: 創業家董事會決議辦理115年度第1次及第2次私募普通股定價及相關事宜（補充洽定應募人）
+    url: https://www.1458.com.tw/newsD548536.html
+  tw.8477#e08:
+    locator: 附註三十四「關係人交易」開首，印刷頁46至47
     published_date: null
     publisher: 創業家數位股份有限公司
     quote_check: found
-    title: 創業家數位115年第二季合併財務報告
-    url: https://xxtechec.com/wp-content/uploads/2026/08/kbc006a4202602-ifrse59088e4bdb5e8b2a1e58b99e5a0b1e5918a-s.pdf
-  tw.8477#e5:
-    locator: 印刷頁41，關係人名稱及其關係
+    title: 創業家數位115年第3季合併財務報告
+    url: https://xxtechec.com/wp-content/uploads/2026/11/KBC006A4202603-IFRS%E5%90%88%E4%BD%B5%E8%B2%A1%E5%8B%99%E5%A0%B1%E5%91%8A-S.pdf#page=46
+  tw.8477#e09:
+    locator: 企業採購服務市場可行性測試
+    published_date: '2025-04-08'
+    publisher: 創業家數位股份有限公司
+    quote_check: found
+    title: 創業家啟動企業採購服務助力產業轉型並強化供應鏈競爭力
+    url: https://xxtechec.com/2025/04/08/%E5%89%B5%E6%A5%AD%E5%AE%B6%E5%95%9F%E5%8B%95%E4%BC%81%E6%A5%AD%E6%8E%A1%E8%B3%BC%E6%9C%8D%E5%8B%99%E5%8A%A9%E5%8A%9B%E7%94%A2%E6%A5%AD%E8%BD%89%E5%9E%8B%E4%B8%A6%E5%BC%B7%E5%8C%96%E4%BE%9B%E6%87%89/
+  tw.8477#e10:
+    locator: 附註三十四（二）營業收入，銷貨收入列
     published_date: null
     publisher: 創業家數位股份有限公司
     quote_check: found
-    title: 創業家數位115年第二季合併財務報告
-    url: https://xxtechec.com/wp-content/uploads/2026/08/kbc006a4202602-ifrse59088e4bdb5e8b2a1e58b99e5a0b1e5918a-s.pdf
-  tw.8477#e6:
-    locator: 印刷頁21，附註十二子公司，松果購物列；三期持股均為100%
+    title: 創業家數位115年第3季合併財務報告
+    url: https://xxtechec.com/wp-content/uploads/2026/11/KBC006A4202603-IFRS%E5%90%88%E4%BD%B5%E8%B2%A1%E5%8B%99%E5%A0%B1%E5%91%8A-S.pdf#page=48
+  tw.8477#e11:
+    locator: 附表三「被投資公司資訊」，創藝品牌持股列
     published_date: null
     publisher: 創業家數位股份有限公司
     quote_check: found
-    title: 創業家數位115年第二季合併財務報告
-    url: https://xxtechec.com/wp-content/uploads/2026/08/kbc006a4202602-ifrse59088e4bdb5e8b2a1e58b99e5a0b1e5918a-s.pdf
-  tw.8477#e7:
-    locator: 印刷頁46，部門資訊；2026年上半年無店面網路零售、自動化設備、企業採購收入依序為120,465、59,217、41,715千元
+    title: 創業家數位115年第3季合併財務報告
+    url: https://xxtechec.com/wp-content/uploads/2026/11/KBC006A4202603-IFRS%E5%90%88%E4%BD%B5%E8%B2%A1%E5%8B%99%E5%A0%B1%E5%91%8A-S.pdf#page=57
+  tw.8477#e12:
+    locator: 附註十二（一），創藝品牌原名與更名月份
     published_date: null
     publisher: 創業家數位股份有限公司
     quote_check: found
-    title: 創業家數位115年第二季合併財務報告
-    url: https://xxtechec.com/wp-content/uploads/2026/08/kbc006a4202602-ifrse59088e4bdb5e8b2a1e58b99e5a0b1e5918a-s.pdf
-  tw.8477#e8:
-    locator: 印刷頁21，附註十二子公司，漢錸科技列；業務性質為機械設備製造業，持股60%
+    title: 創業家數位115年第3季合併財務報告
+    url: https://xxtechec.com/wp-content/uploads/2026/11/KBC006A4202603-IFRS%E5%90%88%E4%BD%B5%E8%B2%A1%E5%8B%99%E5%A0%B1%E5%91%8A-S.pdf#page=22
+  tw.8477#e13:
+    locator: 投影片12「電商」
+    published_date: '2026-12-24'
+    publisher: 創業家數位股份有限公司
+    quote_check: found
+    title: 創業家數位（8477）2026法人說明會
+    url: https://xxtechec.com/wp-content/uploads/2026/12/8477_2026%E6%B3%95%E8%AA%AA%E6%9C%83%E7%B0%A1%E5%A0%B1_%E4%B8%8A%E5%82%B3%E7%89%88.pdf#page=13
+  tw.8477#e14:
+    locator: 公告第1、3、5、6、14項
+    published_date: '2026-08-06'
+    publisher: 公開資訊觀測站重大訊息（鉅亨網轉載）
+    quote_check: found
+    title: 創業家公告董事會決議對子公司漢錸科技股份有限公司增加投資
+    url: https://news.cnyes.com/news/print/6563081
+  tw.8477#e15:
+    locator: 投影片11「自動化設備」併購及增資時間軸
+    published_date: '2026-12-24'
+    publisher: 創業家數位股份有限公司
+    quote_check: found
+    title: 創業家數位（8477）2026法人說明會
+    url: https://xxtechec.com/wp-content/uploads/2026/12/8477_2026%E6%B3%95%E8%AA%AA%E6%9C%83%E7%B0%A1%E5%A0%B1_%E4%B8%8A%E5%82%B3%E7%89%88.pdf#page=12
+  tw.8477#e16:
+    locator: 附註十二「子公司」，墨鉅智造列
     published_date: null
     publisher: 創業家數位股份有限公司
     quote_check: found
-    title: 創業家數位115年第二季合併財務報告
-    url: https://xxtechec.com/wp-content/uploads/2026/08/kbc006a4202602-ifrse59088e4bdb5e8b2a1e58b99e5a0b1e5918a-s.pdf
+    title: 創業家數位115年第3季合併財務報告
+    url: https://xxtechec.com/wp-content/uploads/2026/11/KBC006A4202603-IFRS%E5%90%88%E4%BD%B5%E8%B2%A1%E5%8B%99%E5%A0%B1%E5%91%8A-S.pdf#page=21
+  tw.8477#e17:
+    locator: 產品介紹／機械手臂無人車
+    published_date: null
+    publisher: 漢錸科技股份有限公司
+    quote_check: found
+    title: 協作型無人搬運車
+    url: https://www.iamech.com.tw/product_d.php?id=255&lang=tw&tb=1
+  tw.8477#e18:
+    locator: 生活市集案例
+    published_date: '2019-05-10'
+    publisher: Meta for Business
+    quote_check: unreachable
+    title: 「總業績增幅」（下）：實際行動方案
+    url: https://zh-tw.facebook.com/business/news/incrementality-step-2/
+  tw.8477#e19:
+    locator: 創業家兄弟共同創辦人郭家齊訪談
+    published_date: '2018-09-22'
+    publisher: iThome
+    quote_check: found
+    title: 如何突破傳統零售商框架，靠AI自動化打造小而美電商
+    url: https://www.ithome.com.tw/people/126000
+  tw.8477#e20:
+    locator: 付款方式及街口支付段落
+    published_date: '2026-04-17'
+    publisher: 生活市集
+    quote_check: found
+    title: 付款方式有那些呢?
+    url: https://help.buy123.com.tw/zh-TW/articles/4190472-%E4%BB%98%E6%AC%BE%E6%96%B9%E5%BC%8F%E6%9C%89%E9%82%A3%E4%BA%9B%E5%91%A2
+  tw.8477#e21:
+    locator: 營運概況／競爭情形／國外電子商務服務
+    published_date: null
+    publisher: 創業家數位股份有限公司
+    quote_check: found
+    title: 創業家數位114年度年報
+    url: https://xxtechec.com/wp-content/uploads/2026/08/shareholders_115_annual_report.pdf#page=58
+  tw.8477#e22:
+    locator: 服務條款第1節
+    published_date: null
+    publisher: 蝦皮購物
+    quote_check: found
+    title: 蝦皮服務條款
+    url: https://help.shopee.tw/portal/4/article/77267
+  tw.8477#e23:
+    locator: 預定收購價格
+    published_date: '2024-02-06'
+    publisher: 公開資訊觀測站重大訊息（鉅亨網轉載）
+    quote_check: found
+    title: 森鉅代子公司森啟股份有限公司公告公開收購創業家兄弟股份有限公司普通股
+    url: https://news.cnyes.com/news/id/5448098
+  tw.8477#e24:
+    locator: 第8項成交股數
+    published_date: '2024-03-27'
+    publisher: 公開資訊觀測站重大訊息（MoneyDJ理財網轉載）
+    quote_check: found
+    title: 森鉅：森啟公開收購創業家普通股之公開收購期間屆滿
+    url: https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=38b88e49-d87e-473f-bf80-ccb6a7c1c1a8
+  tw.8477#e25:
+    locator: 公司沿革／民國113年3月
+    published_date: null
+    publisher: 創業家數位股份有限公司
+    quote_check: found
+    title: 關於我們
+    url: https://xxtechec.com/about/
+  tw.8477#e26:
+    locator: 附註三十「處分子公司」
+    published_date: null
+    publisher: 森鉅科技材料股份有限公司
+    quote_check: found
+    title: 森鉅114年第2季合併財務報告
+    url: https://www.xxentria-tech.com/assets/uploads/invester/financialreport/33/q2report69f2c25889b45.pdf#page=45
+  tw.8477#e27:
+    locator: 附註三十（一）「收取之對價」，金額單位為新台幣千元
+    published_date: null
+    publisher: 森鉅科技材料股份有限公司
+    quote_check: not_found
+    title: 森鉅114年第2季合併財務報告
+    url: https://www.xxentria-tech.com/assets/uploads/invester/financialreport/33/q2report69f2c25889b45.pdf#page=45
+  tw.8477#e28:
+    locator: 郭書齊設立二零二四及買回饌元段落
+    published_date: '2025-02-27'
+    publisher: 遠見雜誌
+    quote_check: unreachable
+    title: 電商新局》創業老將郭書齊，挑戰運動營養新賽道
+    url: https://www.gvm.com.tw/article/119328
+  tw.8477#e29:
+    locator: 2024年度第一次私募增資發行普通股，應募人資料與認購價格
+    published_date: null
+    publisher: 創業家數位股份有限公司
+    quote_check: unreachable
+    title: 創業家數位115年股東常會議事手冊
+    url: https://www.xxtechec.com/uploads/1/2/4/6/124634814/%E5%89%B5%E6%A5%AD%E5%AE%B6%E6%95%B8%E4%BD%8D115%E5%B9%B4%E8%82%A1%E6%9D%B1%E6%9C%83%E8%AD%B0%E4%BA%8B%E6%89%8B%E5%86%8A-%E5%AE%9A%E7%A8%BFnew.pdf#page=19
+  tw.8477#e30:
+    locator: 附註十八（一）股本，2024年度私募
+    published_date: null
+    publisher: 創業家數位股份有限公司
+    quote_check: unreachable
+    title: 創業家數位114年第2季合併財務報告
+    url: https://www.xxtechec.com/uploads/1/2/4/6/124634814/kbc006a4202502-ifrs%E5%90%88%E4%BD%B5%E8%B2%A1%E5%8B%99%E5%A0%B1%E5%91%8A-s.pdf#page=22
+  tw.8477#e31:
+    locator: 第2至4項標的、價格及相對人
+    published_date: '2025-05-13'
+    publisher: 公開資訊觀測站重大訊息（MoneyDJ理財網轉載）
+    quote_check: found
+    title: 創業家代子公司松果購物公告讓與主要部分之營業或無形資產
+    url: https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=ae9e4c1f-5cad-4848-8c67-b5cb53148cae
+  tw.8477#e32:
+    locator: 其他收入／出售平台收入註釋
+    published_date: null
+    publisher: 創業家數位股份有限公司
+    quote_check: unreachable
+    title: 創業家數位114年第2季合併財務報告
+    url: https://www.xxtechec.com/uploads/1/2/4/6/124634814/kbc006a4202502-ifrs%E5%90%88%E4%BD%B5%E8%B2%A1%E5%8B%99%E5%A0%B1%E5%91%8A-s.pdf#page=25
+  tw.8477#e33:
+    locator: 第1至4項標的、金額與交易相對人
+    published_date: '2025-05-12'
+    publisher: 公開資訊觀測站重大訊息（MoneyDJ理財網轉載）
+    quote_check: found
+    title: 創業家董事會決議取得台南市仁德區使用權資產
+    url: https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=193af2ff-1fe5-41d8-8149-55dc99c78d70
+  tw.8477#e34:
+    locator: 115年2月2日第六屆第十六次董事會
+    published_date: null
+    publisher: 創業家數位股份有限公司
+    quote_check: found
+    title: 創業家數位114年度年報
+    url: https://xxtechec.com/wp-content/uploads/2026/08/shareholders_115_annual_report.pdf#page=44
+  tw.8477#e35:
+    locator: 附註二十九（一）收購子公司，漢錸與墨鉅收購日及對價
+    published_date: null
+    publisher: 創業家數位股份有限公司
+    quote_check: found
+    title: 創業家數位115年第3季合併財務報告
+    url: https://xxtechec.com/wp-content/uploads/2026/11/KBC006A4202603-IFRS%E5%90%88%E4%BD%B5%E8%B2%A1%E5%8B%99%E5%A0%B1%E5%91%8A-S.pdf#page=36
+  tw.8477#e36:
+    locator: 子公司註3
+    published_date: '2026-05-15'
+    publisher: 東捷科技股份有限公司（Financial Filings轉載）
+    quote_check: unreachable
+    title: 東捷科技115年第1季合併財務報告
+    url: https://financialfilings.com/filings/contrel-technology-co-ltd/interim-quarterly-report/2026/60572620/
+  tw.8477#e37:
+    locator: 第2、3及6項，當次與前次交易
+    published_date: '2026-07-14'
+    publisher: 公開資訊觀測站重大訊息（鉅亨網轉載）
+    quote_check: found
+    title: 森鉅更正事實發生日代子公司公告認購創業家數位私募普通股
+    url: https://news.cnyes.com/news/id/6534426
+  tw.8477#e38:
+    locator: 前次移轉日期及金額
+    published_date: '2026-07-14'
+    publisher: 第一銀行市場新聞轉載重大訊息
+    quote_check: found
+    title: 森鉅子公司認購創業家私募普通股360.9萬股，計約4518萬元
+    url: https://wealth.firstbank.com.tw/investment-tips/trend-insight/news/news-detail?id=%7B2BD75B81-03B7-4521-ADB9-BDA58E464950%7D
+  tw.8477#e39:
+    locator: 投影片13「已公告事項與公司治理」私募普通股
+    published_date: '2026-12-24'
+    publisher: 創業家數位股份有限公司
+    quote_check: found
+    title: 創業家數位（8477）2026法人說明會
+    url: https://xxtechec.com/wp-content/uploads/2026/12/8477_2026%E6%B3%95%E8%AA%AA%E6%9C%83%E7%B0%A1%E5%A0%B1_%E4%B8%8A%E5%82%B3%E7%89%88.pdf#page=14
+  tw.8477#e40:
+    locator: 投影片13「已公告事項與公司治理」向關係人取得不動產
+    published_date: '2026-12-24'
+    publisher: 創業家數位股份有限公司
+    quote_check: found
+    title: 創業家數位（8477）2026法人說明會
+    url: https://xxtechec.com/wp-content/uploads/2026/12/8477_2026%E6%B3%95%E8%AA%AA%E6%9C%83%E7%B0%A1%E5%A0%B1_%E4%B8%8A%E5%82%B3%E7%89%88.pdf#page=14
+  tw.8477#e41:
+    locator: 附註十六「投資性不動產」，另見附註三十四（九）相對人
+    published_date: null
+    publisher: 創業家數位股份有限公司
+    quote_check: found
+    title: 創業家數位115年第3季合併財務報告
+    url: https://xxtechec.com/wp-content/uploads/2026/11/KBC006A4202603-IFRS%E5%90%88%E4%BD%B5%E8%B2%A1%E5%8B%99%E5%A0%B1%E5%91%8A-S.pdf#page=25
+  tw.8477#e42:
+    locator: 附註十三「採用權益法之投資」元析持股變動
+    published_date: null
+    publisher: 創業家數位股份有限公司
+    quote_check: found
+    title: 創業家數位115年第3季合併財務報告
+    url: https://xxtechec.com/wp-content/uploads/2026/11/KBC006A4202603-IFRS%E5%90%88%E4%BD%B5%E8%B2%A1%E5%8B%99%E5%A0%B1%E5%91%8A-S.pdf#page=22
+  tw.8477#e43:
+    locator: 附註三十「處分子公司」淨現金流入
+    published_date: null
+    publisher: 創業家數位股份有限公司
+    quote_check: found
+    title: 創業家數位115年第3季合併財務報告
+    url: https://xxtechec.com/wp-content/uploads/2026/11/KBC006A4202603-IFRS%E5%90%88%E4%BD%B5%E8%B2%A1%E5%8B%99%E5%A0%B1%E5%91%8A-S.pdf#page=39
+  tw.8477#e44:
+    locator: 附註三十四（十二）取得其他資產
+    published_date: null
+    publisher: 創業家數位股份有限公司
+    quote_check: found
+    title: 創業家數位115年第3季合併財務報告
+    url: https://xxtechec.com/wp-content/uploads/2026/11/KBC006A4202603-IFRS%E5%90%88%E4%BD%B5%E8%B2%A1%E5%8B%99%E5%A0%B1%E5%91%8A-S.pdf#page=50
+  tw.8477#e45:
+    locator: 合併現金流量表，投資活動
+    published_date: null
+    publisher: 創業家數位股份有限公司
+    quote_check: found
+    title: 創業家數位115年第3季合併財務報告
+    url: https://xxtechec.com/wp-content/uploads/2026/11/KBC006A4202603-IFRS%E5%90%88%E4%BD%B5%E8%B2%A1%E5%8B%99%E5%A0%B1%E5%91%8A-S.pdf#page=10
+  tw.8477#e46:
+    locator: 附表二「期末持有之重大有價證券」，創藝品牌持有創鉅先進材料列
+    published_date: null
+    publisher: 創業家數位股份有限公司
+    quote_check: found
+    title: 創業家數位115年第3季合併財務報告
+    url: https://xxtechec.com/wp-content/uploads/2026/11/KBC006A4202603-IFRS%E5%90%88%E4%BD%B5%E8%B2%A1%E5%8B%99%E5%A0%B1%E5%91%8A-S.pdf#page=56
+  tw.8477#e47:
+    locator: 附註八「透過其他綜合損益按公允價值衡量之金融資產」
+    published_date: null
+    publisher: 創業家數位股份有限公司
+    quote_check: found
+    title: 創業家數位115年第3季合併財務報告
+    url: https://xxtechec.com/wp-content/uploads/2026/11/KBC006A4202603-IFRS%E5%90%88%E4%BD%B5%E8%B2%A1%E5%8B%99%E5%A0%B1%E5%91%8A-S.pdf#page=18
+  tw.8477#e48:
+    locator: 公告第一項公司名稱與股票代號
+    published_date: null
+    publisher: 證券櫃檯買賣中心
+    quote_check: found
+    title: 創鉅先進材料股份有限公司申請股票上櫃案意見徵詢
+    url: https://www.tpex.org.tw/storage/eb_data/11509/11501018921.html

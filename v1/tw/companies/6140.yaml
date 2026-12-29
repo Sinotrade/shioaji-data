@@ -11,188 +11,629 @@ industry:
   l1: tech
   l1_name: 科技
   l1_name_en: Technology
-  l2: tech.software
-  l2_name: 軟體與資訊服務
-  l2_name_en: Software & IT Services
-  l3: sw.it_services
-  l3_name: 系統整合與資訊服務
-  l3_name_en: System Integration & IT Services
+  l2: tech.distribution
+  l2_name: 電子通路
+  l2_name_en: Electronics Distribution
+  l3: dist.it
+  l3_name: 資訊產品通路
+  l3_name_en: IT Products Distribution
 primary_chain_position: not_applicable
-summary_short: 以電腦軟硬體銷售、企業系統整合及維護顧問服務取得收入。
-summary_long: 訊達電腦以企業資訊系統整合為主要業務，提供軟硬體規劃、建置、售後維修及加值服務，並提供企業資源規劃顧問服務。產品涵蓋伺服器、個人電腦與工作站、儲存備份設備、網路設備及軟體；整合方案包括虛擬化、資訊安全與雲端應用。另提供裝機、移機、教育訓練、異地備援與駐點服務。2025年上半年財報將營收分為商品銷售、勞務提供及其他營業收入，商品銷售為最大來源；集團透過直接及間接子公司經營越南、中國大陸等海外業務。
+summary_short: 以銷售企業用電腦、工作站及伺服器為主，並提供軟硬體整合、建置與維護。
+summary_long: 訊達電腦向企業銷售個人電腦、工作站、伺服器、網路設備與軟體，並提供系統規劃、建置及售後維修。2025年年報列示，個人電腦與工作站占營收42.65%，伺服器占20.65%，是營收最大的兩類產品。公司在法說會將台積電與聯發科列為科技製造業客戶，並曾得標台灣中油的工作站與網路交換器採購案。2026年，公司公告取得一家具上市製造業集團背景的客戶所下的伺服器設備與機房建置訂單，總額約新台幣1億元，含稅。
 segments:
 - evidence_ids:
-  - e6
-  id: seg_goods
-  name: 商品銷售收入
-  period: 2025年上半年
-  revenue_share_pct: null
+  - e01
+  id: pc_workstation
+  name: 個人電腦／工作站
+  period: '2025'
+  revenue_share_pct: 42.65
 - evidence_ids:
-  - e6
-  id: seg_services
-  name: 勞務提供收入
-  period: 2025年上半年
-  revenue_share_pct: null
+  - e02
+  id: server
+  name: 伺服器
+  period: '2025'
+  revenue_share_pct: 20.65
 - evidence_ids:
-  - e6
-  id: seg_other
-  name: 其他營業收入
-  period: 2025年上半年
-  revenue_share_pct: null
+  - e03
+  id: parts_consumables
+  name: 零件、耗材
+  period: '2025'
+  revenue_share_pct: 4.79
+- evidence_ids:
+  - e04
+  id: technical_services
+  name: 技術服務及其他
+  period: '2025'
+  revenue_share_pct: 6.74
+- evidence_ids:
+  - e05
+  id: server_options
+  name: 伺服器周邊選件
+  period: '2025'
+  revenue_share_pct: 5.38
+- evidence_ids:
+  - e06
+  id: network
+  name: 網路產品
+  period: '2025'
+  revenue_share_pct: 5.19
+- evidence_ids:
+  - e07
+  id: software
+  name: 軟體產品
+  period: '2025'
+  revenue_share_pct: 6.82
+- evidence_ids:
+  - e08
+  id: pc_options
+  name: 個人電腦／工作站周邊選件
+  period: '2025'
+  revenue_share_pct: 4.78
+- evidence_ids:
+  - e13
+  id: display
+  name: 顯示器
+  period: '2025'
+  revenue_share_pct: 2.9
+- evidence_ids:
+  - e14
+  id: printer
+  name: 印表機
+  period: '2025'
+  revenue_share_pct: 0.11
+main_theme: theme.ai_server
+themes:
+- also: []
+  stage: assembly
+  theme: theme.ai_server
+  tier: downstream
+- also:
+  - stage: operation
+    tier: downstream
+  stage: it
+  theme: theme.data_center
+  tier: midstream
 relations:
-  subsidiaries:
-  - as_of: '2025-06-30'
+  competitors:
+  - as_of: 2025-11
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 越南買賣及進出口業務子公司
+    detail: 工作站與網路交換器標案
     details:
-    - 越南買賣及進出口業務子公司
-    edge: ecbb5c255c242
+    - 工作站與網路交換器標案
+    edge: e1e963a42dfb5
+    evidence_level: other
+    id: tw.6214
+    name: 精誠
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  customers:
+  - as_of: 2025-02
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 直立式工作站與網路交換器
+    details:
+    - 直立式工作站與網路交換器
+    edge: ef18781cba729
+    evidence_level: other
+    id: org.cpc
+    name: 台灣中油股份有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2025-11-27'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 科技製造業客戶
+    details:
+    - 科技製造業客戶
+    edge: ea0a2b9f023be
     evidence_level: primary
-    id: org.computer-technology-dimension-vietnam-company-li
+    id: tw.2330
+    name: 台積電
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2025-11-27'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 科技製造業客戶
+    details:
+    - 科技製造業客戶
+    edge: ec6667feceef7
+    evidence_level: primary
+    id: tw.2454
+    name: 聯發科
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  partners:
+  - as_of: '2026-06-09'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: Veeam 產品金級合作
+    details:
+    - Veeam 產品金級合作
+    edge: e1b6194882fe7
+    evidence_level: primary
+    id: org.veeam
+    name: Veeam
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-06-09'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: Broadcom 解決方案經銷
+    details:
+    - Broadcom 解決方案經銷
+    edge: ed15c8f2b1635
+    evidence_level: primary
+    id: us.AVGO
+    name: Broadcom
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-06-09'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: Cisco 產品通路與優選認證合作
+    details:
+    - Cisco 產品通路與優選認證合作
+    edge: e28a4ae3917a8
+    evidence_level: primary
+    id: us.CSCO
+    name: Cisco
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-08-18'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: Dell EMC 電腦產品金級經銷
+    details:
+    - Dell EMC 電腦產品金級經銷
+    edge: ed67f7162eced
+    evidence_level: primary
+    id: us.DELL
+    name: Dell
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-06-09'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: HPE 電腦產品經銷
+    details:
+    - HPE 電腦產品經銷
+    edge: e953f085f9815
+    evidence_level: primary
+    id: us.HPE
+    name: Hewlett Packard Enterprise
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-08-18'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: HP 電腦產品經銷
+    details:
+    - HP 電腦產品經銷
+    edge: eae6ccd2bceb4
+    evidence_level: primary
+    id: us.HPQ
+    name: HP
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-06-09'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 微軟中型企業解決方案
+    details:
+    - 微軟中型企業解決方案
+    edge: e60dceb9a67e4
+    evidence_level: primary
+    id: us.MSFT
+    name: Microsoft
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  subsidiaries:
+  - as_of: '2026-09-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 越南直接全資子公司
+    details:
+    - 越南直接全資子公司
+    edge: e164f6f5eb983
+    evidence_level: primary
+    id: org.computer-technology-dimension-vietnam
     name: Computer Technology Dimension (Vietnam) Company Limited
     ranking_basis: unranked
     share_basis: null
     share_pct: null
     weight: 1
-  - as_of: '2025-06-30'
+  - as_of: '2026-09-30'
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 已設立、尚未投入資本的日本子公司
+    detail: 2024年設立日本子公司
     details:
-    - 已設立、尚未投入資本的日本子公司
-    edge: e311340ad86c7
+    - 2024年設立日本子公司
+    edge: e08aa287ca9bc
     evidence_level: primary
-    id: org.dct-japan合同會社
-    name: DCT Japan合同會社
+    id: org.dct-japan
+    name: ＤＣＴ　ＪＡＰＡＮ合同會社
     ranking_basis: unranked
     share_basis: null
     share_pct: null
     weight: 1
-  - as_of: '2025-06-30'
+  - as_of: '2026-09-30'
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 已設立、尚未投入資本的美國子公司
+    detail: 2024年設立美國子公司
     details:
-    - 已設立、尚未投入資本的美國子公司
-    edge: e7d5747c172b6
+    - 2024年設立美國子公司
+    edge: e813afc7364ec
     evidence_level: primary
-    id: org.dimension-computer-technology-us-corp
+    id: org.dimension-computer-technology-us
     name: Dimension Computer Technology US Corp
     ranking_basis: unranked
     share_basis: null
     share_pct: null
     weight: 1
-  - as_of: '2025-06-30'
+  - as_of: '2026-09-30'
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 直接持有的投資子公司
+    detail: 直接全資投資子公司
     details:
-    - 直接持有的投資子公司
-    edge: e66e1fb6e6723
+    - 直接全資投資子公司
+    edge: e71b3242907bf
     evidence_level: primary
-    id: org.pacific-capital-assets-investment-inc
+    id: org.pacific-capital-assets-investment
     name: Pacific Capital Assets Investment Inc.
     ranking_basis: unranked
     share_basis: null
     share_pct: null
     weight: 1
-  - as_of: '2025-06-30'
+  - as_of: '2026-09-30'
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 透過Pacific Capital間接持有的孫公司
+    detail: 天津間接全資子公司
     details:
-    - 透過Pacific Capital間接持有的孫公司
-    edge: e4444a225c46a
+    - 天津間接全資子公司
+    edge: e21b4f2457cc2
     evidence_level: primary
-    id: org.天津訊安達電腦有限公司
+    id: org.tianjin-xunanda-computer
     name: 天津訊安達電腦有限公司
     ranking_basis: unranked
     share_basis: null
     share_pct: null
     weight: 1
-  - as_of: '2025-06-30'
+  - as_of: '2026-09-30'
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 透過Pacific Capital間接持有的孫公司
+    detail: 深圳間接全資子公司
     details:
-    - 透過Pacific Capital間接持有的孫公司
-    edge: eb0951ff758db
+    - 深圳間接全資子公司
+    edge: eeb869f8d1147
     evidence_level: primary
-    id: org.訊大電腦-深圳-有限公司
+    id: org.xunda-computer-shenzhen
     name: 訊大電腦(深圳)有限公司
     ranking_basis: unranked
     share_basis: null
     share_pct: null
     weight: 1
+unresolved_mentions:
+- 2026年8月伺服器設備及機房建置訂單的國內上市製造業集團旗下子公司
+- 2025年年報主要銷貨客戶表中的A客戶及2026年第一季B客戶
+- 2025年年報主要進貨供應商表中的乙公司與丙公司
+- 2025年年報所述匿名客戶及其政府機關終端客戶
+- 2026年第三季財報所述持有特定專案關鍵技術銷售權的未具名公司
 website: www.dimension.com.tw
 tax_id: '30990747'
 incorporated: '1982-11-08'
 listed: '2002-02-04'
-as_of: '2026-10-24'
+as_of: '2026-12-29'
 confidence: ai_cross_checked
 has_research: true
 evidence:
-  tw.6140#e1:
-    locator: 印刷頁69，伍、營運概況／公司目前之商品及服務項目
-    published_date: '2024-05-31'
+  tw.6140#e01:
+    locator: 第63頁，公司主要產品之營業比重，個人電腦／工作站列
+    published_date: '2026-06-09'
+    publisher: 訊達電腦股份有限公司
+    quote_check: unreachable
+    title: 訊達電腦114年度年報
+    url: https://financialfilings.com/filings/company-712/annual-report/2026/48931337/
+  tw.6140#e02:
+    locator: 第63頁，公司主要產品之營業比重，伺服器列
+    published_date: '2026-06-09'
+    publisher: 訊達電腦股份有限公司
+    quote_check: unreachable
+    title: 訊達電腦114年度年報
+    url: https://financialfilings.com/filings/company-712/annual-report/2026/48931337/
+  tw.6140#e03:
+    locator: 第63頁，公司主要產品之營業比重，零件、耗材列
+    published_date: '2026-06-09'
+    publisher: 訊達電腦股份有限公司
+    quote_check: unreachable
+    title: 訊達電腦114年度年報
+    url: https://financialfilings.com/filings/company-712/annual-report/2026/48931337/
+  tw.6140#e04:
+    locator: 第63頁，公司主要產品之營業比重，技術服務及其他列
+    published_date: '2026-06-09'
+    publisher: 訊達電腦股份有限公司
+    quote_check: unreachable
+    title: 訊達電腦114年度年報
+    url: https://financialfilings.com/filings/company-712/annual-report/2026/48931337/
+  tw.6140#e05:
+    locator: 第63頁，公司主要產品之營業比重，伺服器周邊選件列
+    published_date: '2026-06-09'
+    publisher: 訊達電腦股份有限公司
+    quote_check: unreachable
+    title: 訊達電腦114年度年報
+    url: https://financialfilings.com/filings/company-712/annual-report/2026/48931337/
+  tw.6140#e06:
+    locator: 第63頁，公司主要產品之營業比重，網路產品列
+    published_date: '2026-06-09'
+    publisher: 訊達電腦股份有限公司
+    quote_check: unreachable
+    title: 訊達電腦114年度年報
+    url: https://financialfilings.com/filings/company-712/annual-report/2026/48931337/
+  tw.6140#e07:
+    locator: 第63頁，公司主要產品之營業比重，軟體產品列
+    published_date: '2026-06-09'
+    publisher: 訊達電腦股份有限公司
+    quote_check: unreachable
+    title: 訊達電腦114年度年報
+    url: https://financialfilings.com/filings/company-712/annual-report/2026/48931337/
+  tw.6140#e08:
+    locator: 第63頁，公司主要產品之營業比重，個人電腦／工作站周邊選件列
+    published_date: '2026-06-09'
+    publisher: 訊達電腦股份有限公司
+    quote_check: unreachable
+    title: 訊達電腦114年度年報
+    url: https://financialfilings.com/filings/company-712/annual-report/2026/48931337/
+  tw.6140#e09:
+    locator: 第36頁，附註六第15項，115年前三季商品銷售收入，單位新台幣仟元
+    published_date: '2026-11-11'
+    publisher: 訊達電腦股份有限公司
+    quote_check: unreachable
+    title: 訊達電腦及子公司115年第三季合併財務報告
+    url: https://financialfilings.com/filings/company-712/interim-quarterly-report/2026/76310480/
+  tw.6140#e10:
+    locator: 第36頁，附註六第15項，115年前三季勞務提供收入，單位新台幣仟元
+    published_date: '2026-11-11'
+    publisher: 訊達電腦股份有限公司
+    quote_check: unreachable
+    title: 訊達電腦及子公司115年第三季合併財務報告
+    url: https://financialfilings.com/filings/company-712/interim-quarterly-report/2026/76310480/
+  tw.6140#e11:
+    locator: 第85頁，主要產品之產製過程
+    published_date: '2026-08-18'
+    publisher: 訊達電腦股份有限公司
+    quote_check: unreachable
+    title: 訊達電腦114年度年報
+    url: https://financialfilings.com/filings/company-712/annual-report/2026/56500199/
+  tw.6140#e12:
+    locator: 會計師查核報告，關鍵查核事項之收入認列
+    published_date: null
+    publisher: 訊達電腦股份有限公司
+    quote_check: unreachable
+    title: 訊達電腦及子公司114年度合併財務報告
+    url: https://financialfilings.com/filings/company-712/annual-report/2026/60569130/
+  tw.6140#e13:
+    locator: 第63頁，公司主要產品之營業比重，顯示器列
+    published_date: '2026-06-09'
+    publisher: 訊達電腦股份有限公司
+    quote_check: unreachable
+    title: 訊達電腦114年度年報
+    url: https://financialfilings.com/filings/company-712/annual-report/2026/48931337/
+  tw.6140#e14:
+    locator: 第63頁，公司主要產品之營業比重，印表機列
+    published_date: '2026-06-09'
+    publisher: 訊達電腦股份有限公司
+    quote_check: unreachable
+    title: 訊達電腦114年度年報
+    url: https://financialfilings.com/filings/company-712/annual-report/2026/48931337/
+  tw.6140#e15:
+    locator: 第64頁，公司目前之商品及服務項目，網路系統設備列
+    published_date: '2026-06-09'
+    publisher: 訊達電腦股份有限公司
+    quote_check: unreachable
+    title: 訊達電腦114年度年報
+    url: https://financialfilings.com/filings/company-712/annual-report/2026/48931337/
+  tw.6140#e16:
+    locator: 團隊介紹
+    published_date: null
     publisher: 訊達電腦股份有限公司
     quote_check: found
-    title: 訊達電腦112年年報
-    url: https://tvr02.dimension.com.tw/OA/DCT_SHA.nsf/B8398443D602682148258C3D0037CA93/%24FILE/11402-01.pdf
-  tw.6140#e2:
-    locator: 印刷頁70，解決方案顧問諮詢服務
-    published_date: '2024-05-31'
+    title: 訊達電腦顧問團隊
+    url: https://www02.dimension.com.tw/news_pagination/news/news_detail_page/SH-11102-001/
+  tw.6140#e17:
+    locator: 第64頁，公司目前之商品及服務項目，軟體產品列
+    published_date: '2026-06-09'
+    publisher: 訊達電腦股份有限公司
+    quote_check: unreachable
+    title: 訊達電腦114年度年報
+    url: https://financialfilings.com/filings/company-712/annual-report/2026/48931337/
+  tw.6140#e18:
+    locator: 第8頁，我們的客戶，科技製造
+    published_date: null
     publisher: 訊達電腦股份有限公司
     quote_check: found
-    title: 訊達電腦112年年報
-    url: https://tvr02.dimension.com.tw/OA/DCT_SHA.nsf/B8398443D602682148258C3D0037CA93/%24FILE/11402-01.pdf
-  tw.6140#e3:
-    locator: 印刷頁70，主要產品內容／電腦系統設備及網路系統設備
-    published_date: '2024-05-31'
+    title: 訊達電腦114年法人說明會簡報
+    url: https://mopsov.twse.com.tw/nas/STR/614020251127M001.pdf#page=8
+  tw.6140#e19:
+    locator: 第8頁，我們的客戶，科技製造
+    published_date: null
     publisher: 訊達電腦股份有限公司
     quote_check: found
-    title: 訊達電腦112年年報
-    url: https://tvr02.dimension.com.tw/OA/DCT_SHA.nsf/B8398443D602682148258C3D0037CA93/%24FILE/11402-01.pdf
-  tw.6140#e4:
-    locator: 印刷頁70，主要產品內容／軟體產品
-    published_date: '2024-05-31'
+    title: 訊達電腦114年法人說明會簡報
+    url: https://mopsov.twse.com.tw/nas/STR/614020251127M001.pdf#page=8
+  tw.6140#e20:
+    locator: 案號D06133017，機關名稱、標案名稱及歷次公告
+    published_date: '2024-12-27'
+    publisher: 標案輕鬆查
+    quote_check: found
+    title: 直立式工作站及網路交換器設備購置
+    url: https://twtendercase.com/publicbid/biddetail?bid=3179770
+  tw.6140#e21:
+    locator: 台灣中油案號D06133017，得標廠商
+    published_date: null
+    publisher: 台灣政府採購與標案情報站
+    quote_check: not_found
+    title: 直立式工作站及網路交換器設備購置決標資料
+    url: https://cf.ezbid.tw/detail/3.13.50/D06133017
+  tw.6140#e22:
+    locator: 第93頁，重要契約第2項
+    published_date: '2026-08-18'
+    publisher: 訊達電腦股份有限公司
+    quote_check: unreachable
+    title: 訊達電腦114年度年報
+    url: https://financialfilings.com/filings/company-712/annual-report/2026/56500199/
+  tw.6140#e23:
+    locator: 第83頁，重要契約第1項
+    published_date: '2026-06-09'
+    publisher: 訊達電腦股份有限公司
+    quote_check: unreachable
+    title: 訊達電腦114年度年報
+    url: https://financialfilings.com/filings/company-712/annual-report/2026/48931337/
+  tw.6140#e24:
+    locator: 惠普分拆後的通路關係
+    published_date: null
     publisher: 訊達電腦股份有限公司
     quote_check: found
-    title: 訊達電腦112年年報
-    url: https://tvr02.dimension.com.tw/OA/DCT_SHA.nsf/B8398443D602682148258C3D0037CA93/%24FILE/11402-01.pdf
-  tw.6140#e5:
-    locator: 印刷頁70，服務性產品及其他
-    published_date: '2024-05-31'
+    title: 訊達電腦公司沿革
+    url: https://www02.dimension.com.tw/about/history/
+  tw.6140#e25:
+    locator: 第84頁，重要契約第7項
+    published_date: '2026-06-09'
     publisher: 訊達電腦股份有限公司
-    quote_check: found
-    title: 訊達電腦112年年報
-    url: https://tvr02.dimension.com.tw/OA/DCT_SHA.nsf/B8398443D602682148258C3D0037CA93/%24FILE/11402-01.pdf
-  tw.6140#e6:
-    locator: 印刷頁38，附註六、14營業收入；第三欄為2025年上半年，金額單位為新台幣仟元
-    published_date: '2025-08-12'
+    quote_check: unreachable
+    title: 訊達電腦114年度年報
+    url: https://financialfilings.com/filings/company-712/annual-report/2026/48931337/
+  tw.6140#e26:
+    locator: 第84頁，重要契約附註2
+    published_date: '2026-06-09'
     publisher: 訊達電腦股份有限公司
-    quote_check: found
-    title: 訊達電腦2025年第2季合併財務報告
-    url: https://tvr02.dimension.com.tw/OA/DCT_SHA.nsf/CBBF1A1489D4215248258D5600262300/%24FILE/11406-01.pdf
-  tw.6140#e7:
-    locator: 印刷頁16，附註四、3合併概況；投資公司、子公司及權益百分比表
-    published_date: '2025-08-12'
+    quote_check: unreachable
+    title: 訊達電腦114年度年報
+    url: https://financialfilings.com/filings/company-712/annual-report/2026/48931337/
+  tw.6140#e27:
+    locator: 第83頁，重要契約第4項
+    published_date: '2026-06-09'
     publisher: 訊達電腦股份有限公司
-    quote_check: found
-    title: 訊達電腦2025年第2季合併財務報告
-    url: https://tvr02.dimension.com.tw/OA/DCT_SHA.nsf/CBBF1A1489D4215248258D5600262300/%24FILE/11406-01.pdf
-  tw.6140#e8:
-    locator: 印刷頁16，附註四、3合併概況；Pacific Capital持有的子公司
-    published_date: '2025-08-12'
+    quote_check: unreachable
+    title: 訊達電腦114年度年報
+    url: https://financialfilings.com/filings/company-712/annual-report/2026/48931337/
+  tw.6140#e28:
+    locator: 第83頁，重要契約第3項
+    published_date: '2026-06-09'
     publisher: 訊達電腦股份有限公司
-    quote_check: found
-    title: 訊達電腦2025年第2季合併財務報告
-    url: https://tvr02.dimension.com.tw/OA/DCT_SHA.nsf/CBBF1A1489D4215248258D5600262300/%24FILE/11406-01.pdf
-  tw.6140#e9:
-    locator: 印刷頁16，附註四、3合併概況；美國及日本子公司列與註1、註2
-    published_date: '2025-08-12'
+    quote_check: unreachable
+    title: 訊達電腦114年度年報
+    url: https://financialfilings.com/filings/company-712/annual-report/2026/48931337/
+  tw.6140#e29:
+    locator: 第83頁，重要契約第5項
+    published_date: '2026-06-09'
     publisher: 訊達電腦股份有限公司
+    quote_check: unreachable
+    title: 訊達電腦114年度年報
+    url: https://financialfilings.com/filings/company-712/annual-report/2026/48931337/
+  tw.6140#e30:
+    locator: 第84頁，重要契約第6項
+    published_date: '2026-06-09'
+    publisher: 訊達電腦股份有限公司
+    quote_check: unreachable
+    title: 訊達電腦114年度年報
+    url: https://financialfilings.com/filings/company-712/annual-report/2026/48931337/
+  tw.6140#e31:
+    locator: 2025年11月19日台灣中油工作站與網路交換器案，得標廠商欄
+    published_date: null
+    publisher: 台灣標案網
     quote_check: found
-    title: 訊達電腦2025年第2季合併財務報告
-    url: https://tvr02.dimension.com.tw/OA/DCT_SHA.nsf/CBBF1A1489D4215248258D5600262300/%24FILE/11406-01.pdf
+    title: 訊達電腦股份有限公司投標紀錄
+    url: https://bid.twincn.com/c.aspx?fd_sel=2&sn=568675
+  tw.6140#e32:
+    locator: 同案未得標廠商欄
+    published_date: null
+    publisher: 台灣標案網
+    quote_check: found
+    title: 訊達電腦股份有限公司投標紀錄
+    url: https://bid.twincn.com/c.aspx?fd_sel=2&sn=568675
+  tw.6140#e33:
+    locator: 重大訊息第2及第5項，契約相對人及主要內容
+    published_date: '2026-08-21'
+    publisher: 訊達電腦股份有限公司，鉅亨網刊載
+    quote_check: found
+    title: 本公司公告取得國內某上市製造業集團旗下子公司訂單
+    url: https://news.cnyes.com/news/print/6583964
+  tw.6140#e34:
+    locator: 24:47，行銷總監說明AI系統的硬體整合
+    published_date: '2026-12-04'
+    publisher: 財報狗
+    quote_check: unreachable
+    title: 訊達電腦2026年12月4日法說會逐字稿
+    url: https://statementdog.com/analysis/6140/earnings-calls/573
+  tw.6140#e35:
+    locator: 26:44，行銷總監說明客戶導入案例
+    published_date: '2026-12-04'
+    publisher: 財報狗
+    quote_check: unreachable
+    title: 訊達電腦2026年12月4日法說會逐字稿
+    url: https://statementdog.com/analysis/6140/earnings-calls/573
+  tw.6140#e36:
+    locator: 第14頁，合併財報編製主體，Pacific Capital Assets Investment Inc.列
+    published_date: '2026-11-11'
+    publisher: 訊達電腦股份有限公司
+    quote_check: unreachable
+    title: 訊達電腦及子公司115年第三季合併財務報告
+    url: https://financialfilings.com/filings/company-712/interim-quarterly-report/2026/76310480/
+  tw.6140#e37:
+    locator: 第14頁，合併財報編製主體，越南子公司列
+    published_date: '2026-11-11'
+    publisher: 訊達電腦股份有限公司
+    quote_check: unreachable
+    title: 訊達電腦及子公司115年第三季合併財務報告
+    url: https://financialfilings.com/filings/company-712/interim-quarterly-report/2026/76310480/
+  tw.6140#e38:
+    locator: 第14頁，合併財報編製主體，美國子公司列與註1
+    published_date: '2026-11-11'
+    publisher: 訊達電腦股份有限公司
+    quote_check: unreachable
+    title: 訊達電腦及子公司115年第三季合併財務報告
+    url: https://financialfilings.com/filings/company-712/interim-quarterly-report/2026/76310480/
+  tw.6140#e39:
+    locator: 第14頁，合併財報編製主體，日本子公司列與註2
+    published_date: '2026-11-11'
+    publisher: 訊達電腦股份有限公司
+    quote_check: unreachable
+    title: 訊達電腦及子公司115年第三季合併財務報告
+    url: https://financialfilings.com/filings/company-712/interim-quarterly-report/2026/76310480/
+  tw.6140#e40:
+    locator: 法人基本情報，法人名及法人番號
+    published_date: null
+    publisher: 日本經濟產業省 Gビズインフォ
+    quote_check: found
+    title: ＤＣＴ　ＪＡＰＡＮ合同會社
+    url: https://info.gbiz.go.jp/hojin/ichiran?hojinBango=8010103002364
+  tw.6140#e41:
+    locator: 附表六，大陸投資資訊，註5
+    published_date: '2026-11-11'
+    publisher: 訊達電腦股份有限公司
+    quote_check: unreachable
+    title: 訊達電腦及子公司115年第三季合併財務報告
+    url: https://financialfilings.com/filings/company-712/interim-quarterly-report/2026/76226031/

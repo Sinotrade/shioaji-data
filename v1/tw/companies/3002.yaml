@@ -26,29 +26,33 @@ chain_stage:
   stage_name: 終端產品
   tier: downstream
 primary_chain_position: downstream
-summary_short: 銷售博弈機觸控螢幕與周邊設備、電路保護元件及電源管理裝置。
-summary_long: 歐格電子的產品涵蓋博弈機觸控螢幕及周邊設備、電路保護元件，以及電源及雲端智慧管理裝置。2025年三項業務營收占比分別為46.77%、33.24%及19.99%，以博弈機觸控螢幕及周邊設備為最大項目。電源產品包括機櫃PDU、旅行轉接插頭及USB充電器，另有智慧家庭物聯網產品。公司推出適用AI資料中心的83 kW雲端智慧管理裝置。主要子公司包括AHOKU ATLANTIC INC.與華格科技，並透過前者持有東莞歐陸電子。
+summary_short: 以博弈機觸控螢幕及周邊設備為最大營收來源，另銷售電路保護元件及機櫃電源分配器。
+summary_long: 歐格2025年合併營收中，博弈機觸控螢幕及周邊設備占46.77%，電路保護元件占33.24%，電源及雲端智慧管理裝置占19.99%。博弈機產品包括觸控螢幕、揚聲器與LED燈條，電路保護產品包括壓敏電阻與氣體放電管。間接子公司東莞歐陸負責電源管理裝置及博弈機觸控螢幕等產品的製造與買賣。歐格於2026年推出搭配專利IEC複合插座的125A智慧機櫃電源分配器，並提供貨櫃式AI資料中心的集中電源管理方案。其他產品包括小安照顧助理及已導入醫院場域的自主移動機器人。
 segments:
 - evidence_ids:
-  - e1
-  id: seg_display
+  - e02
+  id: gaming_displays
   name: 博弈機觸控螢幕及周邊設備
   period: '2025'
   revenue_share_pct: 46.77
 - evidence_ids:
-  - e2
-  id: seg_protection
+  - e03
+  id: circuit_protection
   name: 電路保護元件
   period: '2025'
   revenue_share_pct: 33.24
 - evidence_ids:
-  - e3
-  id: seg_power
+  - e04
+  id: power_management
   name: 電源及雲端智慧管理裝置
   period: '2025'
   revenue_share_pct: 19.99
-main_theme: theme.ai_server
+main_theme: theme.robotics
 themes:
+- also: []
+  stage: system
+  theme: theme.robotics
+  tier: downstream
 - also: []
   stage: components
   theme: theme.ai_server
@@ -57,14 +61,118 @@ themes:
   stage: equipment
   theme: theme.data_center
   tier: upstream
+- also: []
+  stage: application
+  theme: theme.gan
+  tier: downstream
 relations:
-  subsidiaries:
-  - as_of: '2026-06-30'
+  competitors:
+  - as_of: 2026-12
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 直接子公司
+    detail: 高密度運算機櫃PDU
     details:
-    - 直接子公司
+    - 高密度運算機櫃PDU
+    edge: e403e7a3ff832
+    evidence_level: primary
+    id: us.VRT
+    name: Vertiv Holdings Co
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  partners:
+  - as_of: '2025-08-15'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 小安智慧照護策略合作
+    details:
+    - 小安智慧照護策略合作
+    edge: e85042b5d8bea
+    evidence_level: primary
+    id: org.corbit
+    name: corbit
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2026-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 小安智慧照顧系統介接
+    details:
+    - 小安智慧照顧系統介接
+    edge: eca587cda8014
+    evidence_level: primary
+    id: org.jubo-health
+    name: 智齡科技股份有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2025-08-15'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 小安智慧照護策略合作
+    details:
+    - 小安智慧照護策略合作
+    edge: ef5720014f20c
+    evidence_level: primary
+    id: org.shuoyun-technology
+    name: 爍雲科技股份有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  subsidiaries:
+  - as_of: '2026-09-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 電路保護元件生產及銷售
+    details:
+    - 電路保護元件生產及銷售
+    edge: e8df29839abc1
+    evidence_level: primary
+    id: org.acpa-kunshan
+    name: 華格電子（昆山）有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-09-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 電路保護元件銷售
+    details:
+    - 電路保護元件銷售
+    edge: e03cb1e4778d7
+    evidence_level: primary
+    id: org.acpa-shanghai
+    name: 上海華格電子有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-09-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 電路保護元件銷售
+    details:
+    - 電路保護元件銷售
+    edge: e0e0a72fb9f2f
+    evidence_level: primary
+    id: org.acpa-technology
+    name: 華格科技股份有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-09-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 全資直接子公司
+    details:
+    - 全資直接子公司
     edge: efa1854d10ac4
     evidence_level: primary
     id: org.ahoku-atlantic
@@ -73,116 +181,277 @@ relations:
     share_basis: null
     share_pct: null
     weight: 1
-  - as_of: '2025-12-31'
+  - as_of: '2026-09-30'
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 透過AHOKU ATLANTIC INC.持有的間接子公司
+    detail: 電源管理裝置及博弈機觸控螢幕的製造
     details:
-    - 透過AHOKU ATLANTIC INC.持有的間接子公司
-    edge: e0e8cd041908b
+    - 電源管理裝置及博弈機觸控螢幕的製造
+    edge: e3c7f59e4a031
     evidence_level: primary
-    id: org.dongguan-oulu-electronics
+    id: org.dongguan-techland-electronics
     name: 東莞歐陸電子有限公司
     ranking_basis: unranked
     share_basis: null
     share_pct: null
     weight: 1
-  - as_of: '2026-06-30'
+  suppliers:
+  - as_of: '2025-12-31'
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 直接子公司
+    detail: 集團內商品供應
     details:
-    - 直接子公司
-    edge: eb17c3bb5f93b
+    - 集團內商品供應
+    edge: e40382fdfc94b
     evidence_level: primary
-    id: org.varo-technology
-    name: 華格科技股份有限公司
+    id: org.ahoku-atlantic
+    name: AHOKU ATLANTIC INC.
+    ranking_basis: disclosed
+    share_basis: purchases
+    share_pct: 39.32
+    weight: 1
+  - as_of: '2025-12-31'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 集團內商品供應
+    details:
+    - 集團內商品供應
+    edge: e92a3c5d11ccc
+    evidence_level: primary
+    id: org.dongguan-techland-electronics
+    name: 東莞歐陸電子有限公司
     ranking_basis: unranked
     share_basis: null
     share_pct: null
     weight: 1
+  transactions:
+  - amount: 2,500,000美元
+    as_of: '2025-07-28'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 全資子公司取得ENSSER三年期私募債券
+    details:
+    - 全資子公司取得ENSSER三年期私募債券
+    edge: eabd0b69f8606
+    event_date: '2025-07-28'
+    events:
+    - amount: 2,500,000美元
+      detail: 全資子公司取得ENSSER三年期私募債券
+      event_date: '2025-07-28'
+    evidence_level: primary
+    id: tw.5870
+    name: 花旗(台灣)商業銀行股份有限公司
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+unresolved_mentions:
+- 2025年年報以A公司代稱的主要客戶，全年銷貨淨額占48.35%。
+- 2026年下半年陸續採購機櫃型PDU的歐洲及中東客戶。
+- 與歐格共同開發車載電源產品的歐洲車廠。
+- 導入歐格自主移動載台的醫院及使用小安的長照機構。
 website: http://www.ahoku.com.tw
 tax_id: '31306250'
 incorporated: '1983-08-01'
 listed: '2002-01-23'
-as_of: '2026-10-23'
+as_of: '2026-12-29'
 confidence: ai_cross_checked
 has_research: true
 evidence:
-  tw.3002#e1:
-    locator: 第56頁，主要產品項目及營業比重，114年度
+  tw.3002#e02:
+    locator: 第57頁，主要產品項目及營業比重
     published_date: '2026-04-30'
     publisher: 歐格電子股份有限公司
     quote_check: found
-    title: 歐格電子股份有限公司114年度年報
-    url: https://www.ahoku.com.tw/Templates/att/20260609d.pdf?lng=zh-TW
+    title: 歐格電子114年度年報
+    url: https://www.ahoku.com.tw/Templates/att/20260609d.pdf?lng=zh-TW#page=60
+  tw.3002#e03:
+    locator: 第57頁，主要產品項目及營業比重
+    published_date: '2026-04-30'
+    publisher: 歐格電子股份有限公司
+    quote_check: found
+    title: 歐格電子114年度年報
+    url: https://www.ahoku.com.tw/Templates/att/20260609d.pdf?lng=zh-TW#page=60
+  tw.3002#e04:
+    locator: 第57頁，主要產品項目及營業比重
+    published_date: '2026-04-30'
+    publisher: 歐格電子股份有限公司
+    quote_check: found
+    title: 歐格電子114年度年報
+    url: https://www.ahoku.com.tw/Templates/att/20260609d.pdf?lng=zh-TW#page=60
+  tw.3002#e05:
+    locator: 第58頁，公司目前之商品項目
+    published_date: '2026-04-30'
+    publisher: 歐格電子股份有限公司
+    quote_check: found
+    title: 歐格電子114年度年報
+    url: https://www.ahoku.com.tw/Templates/att/20260609d.pdf?lng=zh-TW#page=61
+  tw.3002#e06:
+    locator: 第67頁，主要產品之重要用途
+    published_date: '2026-04-30'
+    publisher: 歐格電子股份有限公司
+    quote_check: found
+    title: 歐格電子114年度年報
+    url: https://www.ahoku.com.tw/Templates/att/20260609d.pdf?lng=zh-TW#page=70
+  tw.3002#e07:
+    locator: 第58頁，公司目前之商品項目
+    published_date: '2026-04-30'
+    publisher: 歐格電子股份有限公司
+    quote_check: found
+    title: 歐格電子114年度年報
+    url: https://www.ahoku.com.tw/Templates/att/20260609d.pdf?lng=zh-TW#page=61
+  tw.3002#e08:
+    locator: 第15張，125A高功率PDU與控制器升級
+    published_date: '2026-12-03'
+    publisher: 歐格電子股份有限公司
+    quote_check: found
+    title: 歐格電子2026年法人說明會簡報
+    url: https://www.ahoku.com.tw/Templates/att/20261203-Corporate-briefing.pdf?lng=zh-TW#page=15
+  tw.3002#e09:
+    locator: 內文首段
+    published_date: '2026-10-30'
+    publisher: 歐格電子股份有限公司
+    quote_check: found
+    title: 歐格電子Omni Power Orchestrator獲2027台灣精品獎
+    url: https://www.ahoku.com.tw/zh-TW/news/AHOKU-news-2026-004.html
   tw.3002#e10:
-    locator: 第19頁，附註十三、子公司，母公司投資華格科技列
+    locator: 公司簡介，智慧家庭產品
     published_date: null
     publisher: 歐格電子股份有限公司
     quote_check: found
-    title: 歐格電子股份有限公司及子公司115年第二季合併財務報告
-    url: https://www.ahoku.com.tw/Templates/att/115Q2-financial-report.pdf?lng=zh-TW
+    title: 關於歐格
+    url: https://www.ahoku.com.tw/zh-TW/page/company-profile.html
   tw.3002#e11:
-    locator: 第33頁，附註十三、子公司，泛歐公司投資東莞歐陸電子列
+    locator: 產品概述
+    published_date: null
+    publisher: 衛生福利部長期照顧輔具產品資料庫查詢平臺
+    quote_check: found
+    title: 小安照顧助理
+    url: https://ltcat.mohw.gov.tw/Public/ProductDetail/111
+  tw.3002#e12:
+    locator: EEC-155PD65產品標題
     published_date: null
     publisher: 歐格電子股份有限公司
     quote_check: found
-    title: 歐格電子股份有限公司及子公司114年度合併財務報告
-    url: https://www.ahoku.com.tw/Templates/att/114Q4-financial-report.pdf?lng=zh-TW
-  tw.3002#e2:
-    locator: 第56頁，主要產品項目及營業比重，114年度
+    title: GaN 65W 氮化鎵全球通用萬國旅行轉換器
+    url: https://www.ahoku.com.tw/zh-TW/product/Travel-USB-Charger_EEC-155PD65.html
+  tw.3002#e13:
+    locator: 第27張，智慧醫療自主移動機器人
+    published_date: '2026-12-03'
+    publisher: 歐格電子股份有限公司
+    quote_check: found
+    title: 歐格電子2026年法人說明會簡報
+    url: https://www.ahoku.com.tw/Templates/att/20261203-Corporate-briefing.pdf?lng=zh-TW#page=27
+  tw.3002#e14:
+    locator: 附註十三，列入合併財務報表之子公司，華格科技列
+    published_date: '2026-11-12'
+    publisher: 歐格電子股份有限公司
+    quote_check: unreachable
+    title: 歐格電子及子公司115年第3季合併財務報告
+    url: https://financialfilings.com/filings/ahoku-3002/interim-quarterly-report/2026/76167318/
+  tw.3002#e15:
+    locator: 附註十三，列入合併財務報表之子公司，泛歐公司列
+    published_date: '2026-11-12'
+    publisher: 歐格電子股份有限公司
+    quote_check: unreachable
+    title: 歐格電子及子公司115年第3季合併財務報告
+    url: https://financialfilings.com/filings/ahoku-3002/interim-quarterly-report/2026/76167318/
+  tw.3002#e16:
+    locator: 附註十三，列入合併財務報表之子公司，東莞歐陸列
+    published_date: '2026-11-12'
+    publisher: 歐格電子股份有限公司
+    quote_check: unreachable
+    title: 歐格電子及子公司115年第3季合併財務報告
+    url: https://financialfilings.com/filings/ahoku-3002/interim-quarterly-report/2026/76167318/
+  tw.3002#e17:
+    locator: 附註十三，列入合併財務報表之子公司，昆山華格列
+    published_date: '2026-11-12'
+    publisher: 歐格電子股份有限公司
+    quote_check: unreachable
+    title: 歐格電子及子公司115年第3季合併財務報告
+    url: https://financialfilings.com/filings/ahoku-3002/interim-quarterly-report/2026/76167318/
+  tw.3002#e18:
+    locator: 附註十三，列入合併財務報表之子公司，上海華格列
+    published_date: '2026-11-12'
+    publisher: 歐格電子股份有限公司
+    quote_check: unreachable
+    title: 歐格電子及子公司115年第3季合併財務報告
+    url: https://financialfilings.com/filings/ahoku-3002/interim-quarterly-report/2026/76167318/
+  tw.3002#e19:
+    locator: 第68頁，主要進貨廠商
     published_date: '2026-04-30'
     publisher: 歐格電子股份有限公司
     quote_check: found
-    title: 歐格電子股份有限公司114年度年報
-    url: https://www.ahoku.com.tw/Templates/att/20260609d.pdf?lng=zh-TW
-  tw.3002#e3:
-    locator: 第56頁，主要產品項目及營業比重，電源及雲端智慧管理裝置列
-    published_date: '2026-04-30'
+    title: 歐格電子114年度年報
+    url: https://www.ahoku.com.tw/Templates/att/20260609d.pdf?lng=zh-TW#page=71
+  tw.3002#e20:
+    locator: 第54頁，附註二八，進貨
+    published_date: '2026-03-12'
     publisher: 歐格電子股份有限公司
     quote_check: found
-    title: 歐格電子股份有限公司114年度年報
-    url: https://www.ahoku.com.tw/Templates/att/20260609d.pdf?lng=zh-TW
-  tw.3002#e4:
-    locator: 產品介紹，PDU分類
+    title: 歐格電子114年度個體財務報告
+    url: https://www.ahoku.com.tw/Templates/att/114ALL-financial-report.pdf?lng=zh-TW#page=54
+  tw.3002#e21:
+    locator: 第54頁，附註二八，進貨
+    published_date: '2026-03-12'
+    publisher: 歐格電子股份有限公司
+    quote_check: found
+    title: 歐格電子114年度個體財務報告
+    url: https://www.ahoku.com.tw/Templates/att/114ALL-financial-report.pdf?lng=zh-TW#page=54
+  tw.3002#e22:
+    locator: 內文第二段
+    published_date: '2025-08-15'
+    publisher: 歐格電子股份有限公司
+    quote_check: found
+    title: 歐格電子「ANT 小安照顧助理」入選2025台灣創新技術博覽會智慧永續館
+    url: https://www.ahoku.com.tw/zh-TW/news/AHOKU-news-2025-005.html
+  tw.3002#e23:
+    locator: 公司名稱
     published_date: null
-    publisher: 歐格電子股份有限公司
+    publisher: 經濟部商業發展署
     quote_check: found
-    title: 雲端電源管理裝置 機櫃PDU智慧插座
-    url: https://www.ahoku.com.tw/zh-TW/category/A.html
-  tw.3002#e5:
-    locator: 產品分類標題
+    title: 爍雲科技股份有限公司商工登記
+    url: https://findbiz.nat.gov.tw/fts/company/94032309
+  tw.3002#e24:
+    locator: IoT串接設備總覽，歐格電子列
     published_date: null
+    publisher: 智齡科技股份有限公司
+    quote_check: found
+    title: 智慧照護 IoT 設備整合與合作夥伴列表
+    url: https://www.jubo-health.com/resources/iot-partners
+  tw.3002#e25:
+    locator: 新聞稿首段
+    published_date: '2025-09-02'
+    publisher: Vertiv Holdings Co
+    quote_check: found
+    title: Vertiv expands rack PDU portfolio for high-density computing applications for AI and HPC deployments in North America and EMEA
+    url: https://www.vertiv.com/en-us/about/news-and-events/corporate-news/vertiv-expands-rack-pdu-portfolio-for-high-density-computing-applications-for-ai-and-hpc-deployments-in-north-america-and-emea/
+  tw.3002#e26:
+    locator: 重大訊息轉載，主旨
+    published_date: '2025-07-28'
     publisher: 歐格電子股份有限公司
     quote_check: found
-    title: 旅行萬用插頭 USB充電變壓器
-    url: https://www.ahoku.com.tw/zh-TW/category/C.html
-  tw.3002#e6:
-    locator: 智慧家庭物聯網產品副標題
-    published_date: null
+    title: 代子公司泛歐國際有限公司公告取得私募債券
+    url: https://www.nstock.tw/news/article_m?id=337619
+  tw.3002#e27:
+    locator: 重大訊息轉載，說明第3項
+    published_date: '2025-07-28'
+    publisher: 歐格電子股份有限公司
+    quote_check: not_found
+    title: 代子公司泛歐國際有限公司公告取得私募債券
+    url: https://www.nstock.tw/news/article_m?id=337619
+  tw.3002#e28:
+    locator: 重大訊息轉載，說明第4項
+    published_date: '2025-07-28'
+    publisher: 歐格電子股份有限公司
+    quote_check: not_found
+    title: 代子公司泛歐國際有限公司公告取得私募債券
+    url: https://www.nstock.tw/news/article_m?id=337619
+  tw.3002#e29:
+    locator: 第73頁，附表一期末持有有價證券
+    published_date: '2026-03-12'
     publisher: 歐格電子股份有限公司
     quote_check: found
-    title: 智慧家庭物聯網
-    url: https://www.ahoku.com.tw/zh-TW/category/CAT-Smart-Home_Security.html
-  tw.3002#e7:
-    locator: 新聞正文，產品推出段落
-    published_date: '2025-08-19'
-    publisher: 歐格電子股份有限公司
-    quote_check: found
-    title: AHOKU 83 kW 雲端智慧管理裝置
-    url: https://www.ahoku.com.tw/zh-TW/news/AHOKU-news-2025-007.html
-  tw.3002#e8:
-    locator: 新聞正文，應用架構說明
-    published_date: '2025-08-19'
-    publisher: 歐格電子股份有限公司
-    quote_check: found
-    title: AHOKU 83 kW 雲端智慧管理裝置
-    url: https://www.ahoku.com.tw/zh-TW/news/AHOKU-news-2025-007.html
-  tw.3002#e9:
-    locator: 第19頁，附註十三、子公司，歐格電子投資AHOKU ATLANTIC INC.列；泛歐公司簡稱亦見該列
-    published_date: null
-    publisher: 歐格電子股份有限公司
-    quote_check: found
-    title: 歐格電子股份有限公司及子公司115年第二季合併財務報告
-    url: https://www.ahoku.com.tw/Templates/att/115Q2-financial-report.pdf?lng=zh-TW
+    title: 歐格電子及子公司114年度合併財務報告
+    url: https://www.ahoku.com.tw/Templates/att/114Q4-financial-report.pdf?lng=zh-TW#page=73

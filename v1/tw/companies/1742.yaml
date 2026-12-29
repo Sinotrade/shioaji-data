@@ -26,49 +26,137 @@ chain_stage:
   stage_name: 中間原料
   tier: midstream
 primary_chain_position: midstream
-summary_short: 以精製石蠟、半微晶蠟及微晶蠟製造銷售為主，另經營太陽能售電。
-summary_long: 台蠟以精製石蠟、半微晶蠟及微晶蠟的製造與銷售為核心，蠟品經分餾、脫油、提純、脫色及脫臭等程序製成。官網列示多種熔點的全精煉石蠟，以及160°F半微晶蠟與180°F微晶蠟。2026年上半年，合併蠟品銷售收入為2,858.4萬元，售電收入為1,274萬元，水產部門收入為零。公司另提供太陽能光電系統規劃、設計及建置服務；主要子公司包括經營太陽能設備銷售與安裝的冠達綠能，以及經營水產產品銷售的京海水產（上海）。
+summary_short: 主要銷售精煉石蠟與微晶蠟，另有光電設備租賃及水產代購收入。
+summary_long: 台蠟以蠟品銷售為主要收入來源。2025年精煉白蠟及微晶蠟占合併營收64.56%，光電設備租賃占24.80%，水產代購占10.64%。精煉石蠟用於蠟燭、紙箱防潮塗層及橡膠輪胎用蠟，微晶蠟則可用於油墨添加與電子絕緣。公司另經營配方蠟及凡士林原料，年報指出粗蠟原料均由海外進口。光電業務包括系統建置及向台電躉售電力，旗下冠達綠能從事太陽能設備銷售與安裝。2026年前三季，蠟品仍是合併營收最大的部門。
 segments:
 - evidence_ids:
-  - e3
-  id: seg_wax
-  name: 蠟品銷售
-  period: 2026年上半年
-  revenue_share_pct: null
+  - e01
+  id: wax
+  name: 精煉白蠟及微晶蠟
+  period: '2025'
+  revenue_share_pct: 64.56
 - evidence_ids:
-  - e3
-  id: seg_solar
-  name: 光電售電
-  period: 2026年上半年
-  revenue_share_pct: null
+  - e01
+  - e11
+  id: solar
+  name: 光電設備租賃
+  period: '2025'
+  revenue_share_pct: 24.8
 - evidence_ids:
-  - e3
-  id: seg_seafood
-  name: 水產
-  period: 2026年上半年
-  revenue_share_pct: null
+  - e01
+  - e11
+  id: seafood
+  name: 水產代購
+  period: '2025'
+  revenue_share_pct: 10.64
 relations:
-  subsidiaries:
-  - as_of: '2026-06-30'
+  customers:
+  - as_of: '2023-05-08'
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 太陽能設備銷售及安裝子公司
+    detail: 粗蠟萃餘油採購
     details:
-    - 太陽能設備銷售及安裝子公司
-    edge: e4d44351980df
+    - 粗蠟萃餘油採購
+    edge: e911386dbff94
     evidence_level: primary
-    id: org.guan-da-green-energy
+    id: org.cpc
+    name: 台灣中油股份有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2025-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 太陽光電躉售
+    details:
+    - 太陽光電躉售
+    edge: e5931d580e688
+    evidence_level: primary
+    id: org.taipower
+    name: 台灣電力公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2024-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 蠟
+    details:
+    - 蠟
+    edge: e200a9213d2e3
+    evidence_level: primary
+    id: tw.4767
+    name: 誠泰科技
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  parents:
+  - as_of: '2026-03-27'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 直接及間接持股控制
+    details:
+    - 直接及間接持股控制
+    edge: e70728b682f8b
+    evidence_level: primary
+    id: org.xin-jin-long-wealth
+    name: 新金龍財富股份有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  subsidiaries:
+  - as_of: '2026-05-12'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 原全資子公司解散清算
+    details:
+    - 原全資子公司解散清算
+    edge: e4d866b4bcc73
+    evidence_level: primary
+    id: org.gong-zhe-yan-seafood
+    name: 恭哲妍生鮮水產有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-09-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 太陽能設備銷售與安裝
+    details:
+    - 太陽能設備銷售與安裝
+    edge: e441ef1cdda4f
+    evidence_level: primary
+    id: org.guanda-green-energy
     name: 冠達綠能事業有限公司
     ranking_basis: unranked
     share_basis: null
     share_pct: null
     weight: 1
-  - as_of: '2026-06-30'
+  - as_of: '2026-09-30'
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 水產產品銷售子公司
+    detail: 間接持有的水產銷售公司
     details:
-    - 水產產品銷售子公司
+    - 間接持有的水產銷售公司
+    edge: e96f9e5504e0b
+    evidence_level: primary
+    id: org.jinghai-seafood-chongqing
+    name: 京海水產(重慶)有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-09-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 水產銷售
+    details:
+    - 水產銷售
     edge: e7f19f85b492e
     evidence_level: primary
     id: org.jinghai-seafood-shanghai
@@ -77,60 +165,306 @@ relations:
     share_basis: null
     share_pct: null
     weight: 1
+  - as_of: '2026-09-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 間接持有的配方蠟銷售公司
+    details:
+    - 間接持有的配方蠟銷售公司
+    edge: e55c3cd40d1a2
+    evidence_level: primary
+    id: org.panxing-trading-shanghai
+    name: 盤興商貿(上海)有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-09-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 配方蠟及文創品銷售
+    details:
+    - 配方蠟及文創品銷售
+    edge: e4a08e5202cf9
+    evidence_level: primary
+    id: org.tai-wax-holding
+    name: TAI-WAX HOLDING CO., LTD.
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-09-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 泰國蠟品子公司
+    details:
+    - 泰國蠟品子公司
+    edge: e5f8d8b27059c
+    evidence_level: primary
+    id: org.tai-wax-thailand
+    name: TAI-WAX (THAILAND) CO., LTD.
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  suppliers:
+  - as_of: 2014-09
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 歷史粗蠟油供應
+    details:
+    - 歷史粗蠟油供應
+    edge: e0f5bee9c7d22
+    evidence_level: primary
+    id: org.cpc
+    name: 台灣中油股份有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  transactions:
+  - amount: 新台幣30,000千元
+    as_of: '2026-06-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 取得非上市公司股權
+    details:
+    - 取得非上市公司股權
+    edge: efe45b72985ea
+    event_date: null
+    events:
+    - amount: 新台幣30,000千元
+      detail: 取得非上市公司股權
+      event_date: null
+    evidence_level: primary
+    id: org.stockfeel
+    name: 股感媒體科技股份有限公司
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+unresolved_mentions:
+- 114年度年報匿名進貨對象A公司、B公司及C公司
+- 114年度年報匿名銷貨對象E公司，以及115年第一季的F公司及G公司
+- 目前實際交貨的境外粗蠟與中間蠟供應商
+- 蠟燭、造紙、橡膠及化妝品相關蠟品的未具名客戶
+- 公司年報泛稱的中國大陸石油蠟廠商及日本精蠟競爭來源
 website: http://www.wax.com.tw/
 tax_id: '22625269'
 incorporated: '1987-08-13'
 listed: '2004-05-14'
-as_of: '2026-10-23'
+as_of: '2026-12-29'
 confidence: ai_cross_checked
 has_research: true
 evidence:
-  tw.1742#e1:
-    locator: 產品介紹首段
+  tw.1742#e01:
+    locator: 第51頁，主要產品之營業比重，金額單位為新台幣仟元
+    published_date: null
+    publisher: 台灣蠟品股份有限公司
+    quote_check: found
+    title: 台灣蠟品114年度年報
+    url: https://www.wax.com.tw/upload/files/Shareholder/annual_report/2025_1742_20260525F04.pdf#page=55
+  tw.1742#e02:
+    locator: 第35頁，附註十四，115年1至9月部門資訊，依序為蠟品、光電、水產、調整及銷除、合計，單位為新台幣千元
+    published_date: '2026-11-10'
+    publisher: 台灣蠟品股份有限公司
+    quote_check: found
+    title: 台灣蠟品115年第三季合併財務報告
+    url: https://www.wax.com.tw/upload/files/Quarterly/115/202603_1742_AI1.pdf#page=38
+  tw.1742#e03:
+    locator: 蠟品，產品介紹
     published_date: null
     publisher: 台灣蠟品股份有限公司
     quote_check: found
     title: 產品介紹
     url: https://www.wax.com.tw/products_detail/2.htm
-  tw.1742#e2:
-    locator: 主要產品
+  tw.1742#e04:
+    locator: 第52頁，蠟品產業上、中、下游之關聯性
     published_date: null
     publisher: 台灣蠟品股份有限公司
     quote_check: found
-    title: 產品介紹
-    url: https://www.wax.com.tw/products_detail/2.htm
-  tw.1742#e3:
-    locator: 印刷頁35，附註十四部門資訊；115年1月至6月，欄序為蠟品、光電、水產、調整及銷除、合計；單位新台幣千元
-    published_date: '2026-08-13'
+    title: 台灣蠟品114年度年報
+    url: https://www.wax.com.tw/upload/files/Shareholder/annual_report/2025_1742_20260525F04.pdf#page=56
+  tw.1742#e05:
+    locator: 精製石蠟，產品用途
+    published_date: null
     publisher: 台灣蠟品股份有限公司
     quote_check: found
-    title: 民國115年第二季合併財務報告暨會計師核閱報告
-    url: https://www.wax.com.tw/upload/files/Quarterly/115/202602_1742_AI1.pdf
-  tw.1742#e4:
-    locator: 印刷頁10，附註四（二）列入合併財務報告之子公司
-    published_date: '2026-08-13'
+    title: 蠟的分類
+    url: https://www.wax.com.tw/products_detail/3.htm
+  tw.1742#e06:
+    locator: 微晶蠟，產品用途
+    published_date: null
     publisher: 台灣蠟品股份有限公司
     quote_check: found
-    title: 民國115年第二季合併財務報告暨會計師核閱報告
-    url: https://www.wax.com.tw/upload/files/Quarterly/115/202602_1742_AI1.pdf
-  tw.1742#e5:
-    locator: 印刷頁10，附註四（二）列入合併財務報告之子公司
-    published_date: '2026-08-13'
+    title: 蠟的分類
+    url: https://www.wax.com.tw/products_detail/3.htm
+  tw.1742#e07:
+    locator: 第51頁，所營業務之主要內容
+    published_date: null
     publisher: 台灣蠟品股份有限公司
     quote_check: found
-    title: 民國115年第二季合併財務報告暨會計師核閱報告
-    url: https://www.wax.com.tw/upload/files/Quarterly/115/202602_1742_AI1.pdf
-  tw.1742#e6:
-    locator: 太陽能事業
+    title: 台灣蠟品114年度年報
+    url: https://www.wax.com.tw/upload/files/Shareholder/annual_report/2025_1742_20260525F04.pdf#page=55
+  tw.1742#e08:
+    locator: 第13頁，嘉義縣石油及煤製品製造業，工廠編號99654797主要產品
+    published_date: null
+    publisher: 經濟部統計處
+    quote_check: not_found
+    title: 經濟部114年工廠調查名錄
+    url: https://www.moea.gov.tw/Mns/DOS/content/wHandMenuFile.ashx?file_id=3820#page=13
+  tw.1742#e09:
+    locator: 第4頁，經營者的話，凡士林
+    published_date: null
+    publisher: 台灣蠟品股份有限公司
+    quote_check: not_found
+    title: 台灣蠟品2014年企業社會責任報告書
+    url: https://www.wax.com.tw/upload/files/CSR/t100sa11_1742_103-revised.pdf#page=5
+  tw.1742#e10:
+    locator: 第62頁，主要產品，配方蠟
+    published_date: null
+    publisher: 台灣蠟品股份有限公司
+    quote_check: found
+    title: 台灣蠟品114年度年報
+    url: https://www.wax.com.tw/upload/files/Shareholder/annual_report/2025_1742_20260525F04.pdf#page=66
+  tw.1742#e11:
+    locator: 第40頁，附註六（二二）營業收入，114年度及113年度，單位為新台幣仟元
+    published_date: '2026-03-10'
+    publisher: 台灣蠟品股份有限公司
+    quote_check: found
+    title: 台灣蠟品114年度合併財務報告
+    url: https://www.wax.com.tw/upload/files/Quarterly/114/202504_1742_AI1.pdf#page=40
+  tw.1742#e12:
+    locator: 第58頁，技術及研發概況
+    published_date: null
+    publisher: 台灣蠟品股份有限公司
+    quote_check: found
+    title: 台灣蠟品114年度年報
+    url: https://www.wax.com.tw/upload/files/Shareholder/annual_report/2025_1742_20260525F04.pdf#page=62
+  tw.1742#e13:
+    locator: 太陽光電事業說明
     published_date: null
     publisher: 台灣蠟品股份有限公司
     quote_check: found
     title: 台灣蠟品股份有限公司簡介
     url: https://www.wax.com.tw/about/3.htm
-  tw.1742#e7:
-    locator: 印刷頁54，產業上、中、下游之關聯性
-    published_date: '2025-05-02'
+  tw.1742#e14:
+    locator: 第31頁，附註六（九），營業租賃出租及電能購售契約
+    published_date: '2026-03-10'
     publisher: 台灣蠟品股份有限公司
     quote_check: found
-    title: 113年度年報
-    url: https://www.wax.com.tw/upload/files/Shareholder/annual_report/2024_1742_20250603F04.pdf
+    title: 台灣蠟品114年度個體財務報告
+    url: https://www.wax.com.tw/upload/files/Quarterly/114/202504_1742_AI3.pdf#page=31
+  tw.1742#e15:
+    locator: 公告說明第2至4項
+    published_date: '2014-09-01'
+    publisher: 公開資訊觀測站重大訊息，MoneyDJ刊載
+    quote_check: found
+    title: 台蠟與主要銷售買主及進貨供應商中油停止業務往來事宜（補公告）
+    url: https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=e9f14308-c743-4c5f-bf82-dbf20a9d480f
+  tw.1742#e16:
+    locator: 第139頁，煉製事業部契約資訊，台灣蠟品股份有限公司的財物採購契約列
+    published_date: null
+    publisher: 台灣中油股份有限公司
+    quote_check: unreachable
+    title: 台灣中油111年股東會年報
+    url: https://ws.cpc.com.tw/Download.ashx?n=MTEx5bm05bqm6IKh5p2x5pyD5bm05aCxLnBkZg%3D%3D&u=LzAwMS9VcGxvYWQvMS9yZWxmaWxlLzg5ODAvNzExNTAvMDY3OGJiM2MtYWE0ZS00ZWQ5LTg3YjgtNGUzMmYzMDEwMTcxLnBkZg%3D%3D#page=140
+  tw.1742#e17:
+    locator: 第10頁，附註四（二）列入合併財務報告之子公司表，含投資公司、業務及持股比例
+    published_date: '2026-11-10'
+    publisher: 台灣蠟品股份有限公司
+    quote_check: found
+    title: 台灣蠟品115年第三季合併財務報告
+    url: https://www.wax.com.tw/upload/files/Quarterly/115/202603_1742_AI1.pdf#page=13
+  tw.1742#e18:
+    locator: 第39頁，2025年3月13日董事會重要決議
+    published_date: null
+    publisher: 台灣蠟品股份有限公司
+    quote_check: found
+    title: 台灣蠟品114年度年報
+    url: https://www.wax.com.tw/upload/files/Shareholder/annual_report/2025_1742_20260525F04.pdf#page=43
+  tw.1742#e19:
+    locator: 第9頁，組織架構，京海水產（上海）及京海水產（重慶）兩列
+    published_date: null
+    publisher: 台灣蠟品股份有限公司
+    quote_check: found
+    title: 台灣蠟品2024年度永續報告書
+    url: https://www.wax.com.tw/upload/files/CSR/t100sa11_1742_113.pdf#page=10
+  tw.1742#e20:
+    locator: 第10頁，附註四（二）蠟品及文創子公司、表下註二至註四
+    published_date: '2026-11-10'
+    publisher: 台灣蠟品股份有限公司
+    quote_check: found
+    title: 台灣蠟品115年第三季合併財務報告
+    url: https://www.wax.com.tw/upload/files/Quarterly/115/202603_1742_AI1.pdf#page=13
+  tw.1742#e21:
+    locator: 第48頁，2026年3月27日主要股東名單
+    published_date: null
+    publisher: 台灣蠟品股份有限公司
+    quote_check: found
+    title: 台灣蠟品114年度年報
+    url: https://www.wax.com.tw/upload/files/Shareholder/annual_report/2025_1742_20260525F04.pdf#page=52
+  tw.1742#e22:
+    locator: 第10頁，2026年3月27日法人股東之主要股東
+    published_date: null
+    publisher: 台灣蠟品股份有限公司
+    quote_check: found
+    title: 台灣蠟品114年度年報
+    url: https://www.wax.com.tw/upload/files/Shareholder/annual_report/2025_1742_20260525F04.pdf#page=14
+  tw.1742#e24:
+    locator: 第31頁，附註六（九）不動產、廠房及設備，第6項
+    published_date: '2025-03-13'
+    publisher: 台灣蠟品股份有限公司
+    quote_check: found
+    title: 台灣蠟品113年度個體財務報告
+    url: https://www.wax.com.tw/upload/files/Quarterly/113/202404_1742_AI3.pdf#page=31
+  tw.1742#e25:
+    locator: 公告第5至6項，三處標的及後續交易程序
+    published_date: '2025-03-13'
+    publisher: 公開資訊觀測站重大訊息，Goodinfo!刊載
+    quote_check: unreachable
+    title: 台蠟公告處分本公司不動產案
+    url: https://goodinfo.tw/tw/StockAnnounceDetail.asp?CLAIM_TIME=2025%2F03%2F13+15%3A50%3A24&STOCK_ID=1742&SUBJECT=%E8%99%95%E5%88%86%E6%9C%AC%E5%85%AC%E5%8F%B8%E4%B8%8D%E5%8B%95%E7%94%A2%E6%A1%88%E3%80%82
+  tw.1742#e26:
+    locator: 第5項，民雄標的及標售受託人
+    published_date: '2026-07-27'
+    publisher: 公開資訊觀測站重大訊息，PChome股市刊載
+    quote_check: not_found
+    title: 台蠟公告本公司公開標售不動產委託事宜
+    url: https://pchome.megatime.com.tw/news/cat1/20260727/9700001742202607272.html
+  tw.1742#e27:
+    locator: 第31頁，附註十二（四），民雄土地及建物標售進度
+    published_date: '2026-11-10'
+    publisher: 台灣蠟品股份有限公司
+    quote_check: found
+    title: 台灣蠟品115年第三季合併財務報告
+    url: https://www.wax.com.tw/upload/files/Quarterly/115/202603_1742_AI1.pdf#page=34
+  tw.1742#e28:
+    locator: 第33頁，附註十三（一）第3項，台灣蠟品持有股感媒體科技股份有限公司股票列
+    published_date: '2026-08-13'
+    publisher: 台灣蠟品股份有限公司
+    quote_check: found
+    title: 台灣蠟品115年第二季合併財務報告
+    url: https://www.wax.com.tw/upload/files/Quarterly/115/202602_1742_AI1.pdf#page=36
+  tw.1742#e29:
+    locator: 第27頁，第三等級公允價值變動明細，單位為新台幣千元
+    published_date: '2026-08-13'
+    publisher: 台灣蠟品股份有限公司
+    quote_check: found
+    title: 台灣蠟品115年第二季合併財務報告
+    url: https://www.wax.com.tw/upload/files/Quarterly/115/202602_1742_AI1.pdf#page=30
+  tw.1742#e30:
+    locator: 公告第5項，設立目的、持股及投資額度
+    published_date: '2026-07-16'
+    publisher: 公開資訊觀測站重大訊息，PChome股市刊載
+    quote_check: not_found
+    title: 台蠟公告董事會決議通過設立新加坡營運子公司
+    url: https://pchome.megatime.com.tw/m/news/cat2/20260716/9700001742202607162.html
+  tw.1742#e31:
+    locator: 第10頁，附註四（二）註五，恭哲妍生鮮水產解散及清算
+    published_date: '2026-11-10'
+    publisher: 台灣蠟品股份有限公司
+    quote_check: found
+    title: 台灣蠟品115年第三季合併財務報告
+    url: https://www.wax.com.tw/upload/files/Quarterly/115/202603_1742_AI1.pdf#page=13

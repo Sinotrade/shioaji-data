@@ -26,53 +26,78 @@ chain_stage:
   stage_name: 面板與模組
   tier: midstream
 primary_chain_position: midstream
-summary_short: 以LED元件、顯示器與照明產品為主，另提供半導體零組件及製造服務。
-summary_long: 李洲科技主要經營LED元件與顯示器，產品涵蓋數位顯示器、貼片型顯示器、點陣顯示器、SMD LED及插件型LED。依2024年度年報，發光二極體光電產品占營業比重93.51%，磊晶占6.32%，其他占0.17%。官網另列有LED吊燈、線型燈與面板燈，以及記憶卡、隨身碟、固態硬碟，並提供電子專業製造及半導體設計製造服務。依2025年第三季合併財報，子公司包括洲磊科技、LORBITS及綠洲醫藥生技，並透過海外控股公司持有東莞李洲。
+summary_short: 主要營收來自LED光電產品，涵蓋封裝元件、數位顯示器、照明燈具及客製模組。
+summary_long: 李洲以LED光電產品為主要營收來源，2025年前三季光電部門收入為新台幣1億4,680萬1千元，居各部門之首。產品包括數位與點陣LED顯示器、貼片型LED及照明燈具，並提供結合光學模擬、封裝測試與電路設計的客製照明模組，以及SMT打件、組裝、測試與包裝服務。集團另有LED晶粒及半導體晶片加工與買賣業務，美國子公司LORBITS INC.負責照明產品銷售。公司亦提供Mini／Micro LED顯示用封裝方案，LED背光模組已用於電動車充電樁的狀態顯示。
 segments:
 - evidence_ids:
-  - e2
-  id: seg_led
-  name: 發光二極體光電產品
-  period: '2024'
-  revenue_share_pct: 93.51
+  - e01
+  - e03
+  id: opto
+  name: 發光二極體光電部門
+  period: 2025-01至2025-09
+  revenue_share_pct: null
 - evidence_ids:
-  - e2
-  id: seg_epi
-  name: 磊晶
-  period: '2024'
-  revenue_share_pct: 6.32
+  - e01
+  - e07
+  id: epi
+  name: 磊晶部門
+  period: 2025-01至2025-09
+  revenue_share_pct: null
 - evidence_ids:
-  - e2
-  id: seg_other
-  name: 其他
-  period: '2024'
-  revenue_share_pct: 0.17
+  - e01
+  - e07
+  id: semi
+  name: 半導體部門
+  period: 2025-01至2025-09
+  revenue_share_pct: null
+- evidence_ids:
+  - e01
+  - e07
+  id: other
+  name: 其他部門
+  period: 2025-01至2025-09
+  revenue_share_pct: null
+main_theme: theme.ev
+themes:
+- also: []
+  stage: parts
+  theme: theme.ev
+  tier: midstream
+- also: []
+  stage: components
+  theme: theme.robotics
+  tier: upstream
+- also: []
+  stage: packaging
+  theme: theme.mini_led
+  tier: midstream
 relations:
-  subsidiaries:
-  - as_of: '2025-09-30'
+  customers:
+  - as_of: '2024-12-31'
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 照明產品銷售子公司
+    detail: 集團內銷貨
     details:
-    - 照明產品銷售子公司
-    edge: e9eabddabe1fe
+    - 集團內銷貨
+    edge: e3abb870f37af
     evidence_level: primary
-    id: org.lorbits-inc
+    id: org.lorbits
     name: LORBITS INC.
     ranking_basis: unranked
     share_basis: null
     share_pct: null
     weight: 1
+  subsidiaries:
   - as_of: '2025-09-30'
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 海外控股子公司
+    detail: 間接持有的LED元件及顯示器產銷公司
     details:
-    - 海外控股子公司
-    edge: eb03aaa30581a
+    - 間接持有的LED元件及顯示器產銷公司
+    edge: e78597c7b62c4
     evidence_level: primary
-    id: org.oasis-investments-holdings-ltd
-    name: OASIS INVESTMENTS HOLDINGS LTD.
+    id: org.dongguan-oasistek
+    name: 東莞李洲電子科技有限公司
     ranking_basis: unranked
     share_basis: null
     share_pct: null
@@ -80,13 +105,13 @@ relations:
   - as_of: '2025-09-30'
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 透過海外控股公司間接持有的LED製造子公司
+    detail: 美國照明銷售子公司
     details:
-    - 透過海外控股公司間接持有的LED製造子公司
-    edge: e4a479be5f31a
+    - 美國照明銷售子公司
+    edge: ea3faea5c18ea
     evidence_level: primary
-    id: org.東莞李洲電子科技有限公司
-    name: 東莞李洲電子科技有限公司
+    id: org.lorbits
+    name: LORBITS INC.
     ranking_basis: unranked
     share_basis: null
     share_pct: null
@@ -97,9 +122,9 @@ relations:
     detail: 光電零組件子公司
     details:
     - 光電零組件子公司
-    edge: e36b851115e11
+    edge: e2aec390792f2
     evidence_level: primary
-    id: org.洲磊科技股份有限公司
+    id: org.luxtaltek
     name: 洲磊科技股份有限公司
     ranking_basis: unranked
     share_basis: null
@@ -108,99 +133,457 @@ relations:
   - as_of: '2025-09-30'
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 生物技術諮詢服務子公司
+    detail: 原連山易生物電科技
     details:
-    - 生物技術諮詢服務子公司
-    edge: e1239d8f22386
+    - 原連山易生物電科技
+    edge: ec18d2be10491
     evidence_level: primary
-    id: org.綠洲醫藥生技股份有限公司
+    id: org.oasis-biopharma
     name: 綠洲醫藥生技股份有限公司
     ranking_basis: unranked
     share_basis: null
     share_pct: null
     weight: 1
+  - as_of: '2025-09-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 英屬維京群島投資控股子公司
+    details:
+    - 英屬維京群島投資控股子公司
+    edge: e28c0fa7d71c8
+    evidence_level: primary
+    id: org.oasis-investments-holdings
+    name: OASIS INVESTMENTS HOLDINGS LTD.
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  suppliers:
+  - as_of: '2025-09-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 集團內進貨
+    details:
+    - 集團內進貨
+    edge: e3f8d4f9dd48c
+    evidence_level: primary
+    id: org.dongguan-oasistek
+    name: 東莞李洲電子科技有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2025-06-19'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 歷史半導體晶片採購
+    details:
+    - 歷史半導體晶片採購
+    edge: e60ee8b93fa63
+    evidence_level: primary
+    id: org.yosun
+    name: 友尚股份有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  transactions:
+  - amount: 新台幣8,640仟元
+    as_of: '2025-09-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 洲磊科技參與立普思增資
+    details:
+    - 洲磊科技參與立普思增資
+    edge: e95142207f90b
+    event_date: null
+    events:
+    - amount: 新台幣8,640仟元
+      detail: 洲磊科技參與立普思增資
+      event_date: null
+    evidence_level: primary
+    id: org.lips
+    name: 立普思股份有限公司
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: 美金1,600仟元
+    as_of: 2024-05
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 按持股比例參與現金增資
+    details:
+    - 按持股比例參與現金增資
+    edge: e98969761370b
+    event_date: null
+    events:
+    - amount: 美金1,600仟元
+      detail: 按持股比例參與現金增資
+      event_date: null
+    evidence_level: primary
+    id: org.lorbits
+    name: LORBITS INC.
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: null
+    as_of: 2025-08
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 增持洲磊科技
+    details:
+    - 增持洲磊科技
+    edge: eed2324292d6b
+    event_date: null
+    events:
+    - amount: null
+      detail: 增持洲磊科技
+      event_date: null
+    evidence_level: primary
+    id: org.luxtaltek
+    name: 洲磊科技股份有限公司
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: 新台幣10,000仟元
+    as_of: '2024-05-21'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 投資設立連山易生物電科技
+    details:
+    - 投資設立連山易生物電科技
+    edge: eb3aa45b20ea5
+    event_date: null
+    events:
+    - amount: 新台幣10,000仟元
+      detail: 投資設立連山易生物電科技
+      event_date: null
+    evidence_level: primary
+    id: org.oasis-biopharma
+    name: 綠洲醫藥生技股份有限公司
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: null
+    as_of: '2026-12-17'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 轉投資舊衣回收利用業者
+    details:
+    - 轉投資舊衣回收利用業者
+    edge: ec018661cd46c
+    event_date: null
+    events:
+    - amount: null
+      detail: 轉投資舊衣回收利用業者
+      event_date: null
+    evidence_level: primary
+    id: org.pade-technology
+    name: 沛德永續科技股份有限公司
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: 美金232,000元
+    as_of: '2024-12-31'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: LORBITS INC.投資YOKOV LLC
+    details:
+    - LORBITS INC.投資YOKOV LLC
+    edge: ed1451757d0a6
+    event_date: null
+    events:
+    - amount: 美金232,000元
+      detail: LORBITS INC.投資YOKOV LLC
+      event_date: null
+    evidence_level: primary
+    id: org.yokov
+    name: YOKOV LLC
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: null
+    as_of: 2021-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 歷史晶圓預定訂單
+    details:
+    - 歷史晶圓預定訂單
+    edge: efdb2a8013ff5
+    event_date: null
+    events:
+    - amount: null
+      detail: 歷史晶圓預定訂單
+      event_date: null
+    evidence_level: media
+    id: org.薩摩亞商新聯集團公司
+    name: 薩摩亞商新聯集團公司
+    ranking_basis: unranked
+    role: party
+    share_basis: null
+    share_pct: null
+    weight: 1
+unresolved_mentions:
+- 113年度年報以BTD002標示的主要銷貨客戶
+- 113年度年報以BBQ002標示的主要進貨供應商
+- 採購指示燈組件的國際家電業者
+- 與李洲合作開發風扇燈的台灣電子燈具廠
+- 採用AI算力中心LED指示燈模組的國際客戶
 website: http://www.oasistek.com
 tax_id: 04541794
 incorporated: '1974-05-24'
 listed: '2004-12-02'
-as_of: '2026-10-23'
+as_of: '2026-12-29'
 confidence: ai_cross_checked
 has_research: true
 evidence:
-  tw.3066#e10:
-    locator: 第19頁，附註十一、列入合併財務報告之子公司／LORBITS列
+  tw.3066#e01:
+    locator: 第28頁，附註二一「營業收入」，114年前三季欄
+    published_date: '2025-11-14'
+    publisher: 李洲科技股份有限公司
+    quote_check: found
+    title: 李洲科技及子公司114年第三季合併財務報告
+    url: https://www.oasistek.com/upload/1769061150.pdf#page=28
+  tw.3066#e02:
+    locator: 印刷頁51，主要原料之供應狀況
     published_date: null
     publisher: 李洲科技股份有限公司
     quote_check: found
-    title: 李洲科技股份有限公司及子公司114年第3季合併財務報告
-    url: https://www.oasistek.com/upload/1769061150.pdf
-  tw.3066#e11:
-    locator: 第19頁，附註十一、列入合併財務報告之子公司／綠洲醫藥公司列
+    title: 李洲科技113年度年報
+    url: https://www.oasistek.com/upload/1752196407.pdf#page=54
+  tw.3066#e03:
+    locator: 發光二極體零組件，產品說明
     published_date: null
     publisher: 李洲科技股份有限公司
     quote_check: found
-    title: 李洲科技股份有限公司及子公司114年第3季合併財務報告
-    url: https://www.oasistek.com/upload/1769061150.pdf
-  tw.3066#e12:
-    locator: 第19頁，附註十一、列入合併財務報告之子公司／OASIS HOLDINGS投資項目
-    published_date: null
-    publisher: 李洲科技股份有限公司
-    quote_check: found
-    title: 李洲科技股份有限公司及子公司114年第3季合併財務報告
-    url: https://www.oasistek.com/upload/1769061150.pdf
-  tw.3066#e2:
-    locator: 印刷頁40，肆、營運概況／各主要產品之營業比重
-    published_date: null
-    publisher: 李洲科技股份有限公司
-    quote_check: found
-    title: 李洲科技股份有限公司113年度年報
-    url: https://www.oasistek.com/upload/1752196385.pdf
-  tw.3066#e3:
-    locator: 發光二極體零組件介紹第二段
-    published_date: null
-    publisher: 李洲科技股份有限公司
-    quote_check: found
-    title: 產品介紹：發光二極體零組件
+    title: 發光二極體零組件
     url: https://www.oasistek.com/zh-tw/Products/LED-Components/
-  tw.3066#e4:
-    locator: 照明應用產品目錄
+  tw.3066#e04:
+    locator: 第6張投影片，LED SMD優勢應用
+    published_date: '2026-12-17'
+    publisher: 李洲科技股份有限公司
+    quote_check: found
+    title: 李洲科技2026年線上法人說明會簡報
+    url: https://mopsov.twse.com.tw/nas/STR/306620261217M001.pdf#page=6
+  tw.3066#e05:
+    locator: 照明應用產品，分類選單
     published_date: null
     publisher: 李洲科技股份有限公司
     quote_check: found
-    title: 產品介紹：照明應用產品
+    title: 照明應用產品
     url: https://www.oasistek.com/zh-tw/Products/LED-Lighting-Series/
-  tw.3066#e5:
-    locator: 半導體零組件目錄：記憶卡、隨身碟、固態硬碟
+  tw.3066#e06:
+    locator: LED照明模組應用服務，ODM說明
     published_date: null
     publisher: 李洲科技股份有限公司
     quote_check: found
-    title: 產品介紹：半導體零組件
-    url: https://www.oasistek.com/zh-tw/Products/Semiconductor/
-  tw.3066#e6:
-    locator: 主要業務／服務項目
+    title: LED照明模組應用服務
+    url: https://www.oasistek.com/zh-tw/Solutions/ODM
+  tw.3066#e07:
+    locator: 第40頁，附註三二「部門資訊」
+    published_date: '2025-11-14'
+    publisher: 李洲科技股份有限公司
+    quote_check: found
+    title: 李洲科技及子公司114年第三季合併財務報告
+    url: https://www.oasistek.com/upload/1769061150.pdf#page=40
+  tw.3066#e08:
+    locator: 製程項目及能力
     published_date: null
     publisher: 李洲科技股份有限公司
     quote_check: found
-    title: 投資中心：主要業務
-    url: https://www.oasistek.com/zh-tw/Investor/OverView
-  tw.3066#e7:
-    locator: 印刷頁40，公司目前之商品項目
+    title: 電子專業製造服務
+    url: https://www.oasistek.com/zh-tw/Solutions/OEM
+  tw.3066#e09:
+    locator: 公司說明Mini／Micro LED技術段落
+    published_date: '2026-09-14'
+    publisher: 經濟日報
+    quote_check: found
+    title: 李洲攻高附加價值節能
+    url: https://money.udn.com/money/amp/story/11074/9752069
+  tw.3066#e10:
+    locator: 電動車充電樁與機器人應用段落
+    published_date: '2026-02-23'
+    publisher: 經濟日報
+    quote_check: found
+    title: 李洲LED客製化創新 成熟產業再創新局
+    url: https://money.udn.com/money/story/5640/9338523
+  tw.3066#e11:
+    locator: 電動車充電樁與機器人應用段落
+    published_date: '2026-02-23'
+    publisher: 經濟日報
+    quote_check: found
+    title: 李洲LED客製化創新 成熟產業再創新局
+    url: https://money.udn.com/money/story/5640/9338523
+  tw.3066#e12:
+    locator: 車用與AI算力中心應用段落
+    published_date: '2026-04-17'
+    publisher: 經濟日報
+    quote_check: found
+    title: 李洲科技LED 插旗車載到算力中心
+    url: https://money.udn.com/money/story/5735/9446123
+  tw.3066#e13:
+    locator: 重大訊息第5項，發生原委
+    published_date: '2025-06-20'
+    publisher: 李洲科技股份有限公司，公開資訊觀測站公告經第一銀行轉載
+    quote_check: found
+    title: 李洲接獲士林地方法院民事判決通知
+    url: https://wealth.firstbank.com.tw/investment-tips/trend-insight/news/news-detail?id=%7B530E24DC-FFE9-4F3A-97D8-4451AEF608DD%7D
+  tw.3066#e14:
+    locator: 導言及起訴內容段落
+    published_date: '2025-11-24'
+    publisher: 聯合報
+    quote_check: unreachable
+    title: LED廠李洲科技董座虛增營收9021萬 證交法起訴
+    url: https://udn.com/news/story/7321/9159053
+  tw.3066#e15:
+    locator: 第47頁，附表五，大陸被投資公司進銷貨
+    published_date: '2025-11-14'
+    publisher: 李洲科技股份有限公司
+    quote_check: found
+    title: 李洲科技及子公司114年第三季合併財務報告
+    url: https://www.oasistek.com/upload/1769061150.pdf#page=47
+  tw.3066#e16:
+    locator: 第19頁，附註十一，合併子公司及股權表
+    published_date: '2025-11-14'
+    publisher: 李洲科技股份有限公司
+    quote_check: found
+    title: 李洲科技及子公司114年第三季合併財務報告
+    url: https://www.oasistek.com/upload/1769061150.pdf#page=19
+  tw.3066#e17:
+    locator: 第65頁，附表六，李洲科技對LORBITS INC.的銷貨資料
     published_date: null
     publisher: 李洲科技股份有限公司
     quote_check: found
-    title: 李洲科技股份有限公司113年度年報
-    url: https://www.oasistek.com/upload/1752196385.pdf
-  tw.3066#e8:
-    locator: 第19頁，附註十一、列入合併財務報告之子公司／李洲直接投資項目
+    title: 李洲科技及子公司113年度合併財務報告
+    url: https://www.oasistek.com/upload/1742977849.pdf#page=65
+  tw.3066#e18:
+    locator: 第44頁，附表三，LORBITS INC.列
+    published_date: '2025-11-14'
+    publisher: 李洲科技股份有限公司
+    quote_check: found
+    title: 李洲科技及子公司114年第三季合併財務報告
+    url: https://www.oasistek.com/upload/1769061150.pdf#page=44
+  tw.3066#e19:
+    locator: 第30頁，附註十一，註3
     published_date: null
     publisher: 李洲科技股份有限公司
     quote_check: found
-    title: 李洲科技股份有限公司及子公司114年第3季合併財務報告
-    url: https://www.oasistek.com/upload/1769061150.pdf
-  tw.3066#e9:
-    locator: 第19頁，附註十一、列入合併財務報告之子公司／洲磊公司列
+    title: 李洲科技113年度個體財務報告
+    url: https://www.oasistek.com/upload/1742977902.pdf#page=30
+  tw.3066#e20:
+    locator: 第30頁，附註十一，註1
     published_date: null
     publisher: 李洲科技股份有限公司
     quote_check: found
-    title: 李洲科技股份有限公司及子公司114年第3季合併財務報告
-    url: https://www.oasistek.com/upload/1769061150.pdf
+    title: 李洲科技113年度個體財務報告
+    url: https://www.oasistek.com/upload/1742977902.pdf#page=30
+  tw.3066#e21:
+    locator: 第19頁，附註十一，註三
+    published_date: '2025-11-14'
+    publisher: 李洲科技股份有限公司
+    quote_check: found
+    title: 李洲科技及子公司114年第三季合併財務報告
+    url: https://www.oasistek.com/upload/1769061150.pdf#page=19
+  tw.3066#e22:
+    locator: 第30頁，附註十一，註2
+    published_date: null
+    publisher: 李洲科技股份有限公司
+    quote_check: found
+    title: 李洲科技113年度個體財務報告
+    url: https://www.oasistek.com/upload/1742977902.pdf#page=30
+  tw.3066#e23:
+    locator: 公司基本資料，名稱變更
+    published_date: null
+    publisher: 經濟部商業發展署
+    quote_check: not_found
+    title: 綠洲醫藥生技股份有限公司商工登記公示資料
+    url: https://findbiz.nat.gov.tw/fts/company/96655195
+  tw.3066#e24:
+    locator: 重大訊息第5至6項，相對人及預算
+    published_date: '2026-03-12'
+    publisher: 李洲科技股份有限公司，公開資訊觀測站公告經MoneyDJ理財網轉載
+    quote_check: found
+    title: 李洲董事會通過以自地委建方式進行桃園廠改建案
+    url: https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=f1d1ddf4-ca7d-4c6a-a36f-eea964abfafd
+  tw.3066#e25:
+    locator: 新事業與轉投資段落
+    published_date: '2026-12-17'
+    publisher: 經濟日報
+    quote_check: found
+    title: 李洲法說會／第4季本業營運平穩 明年營收與毛利率拚雙升
+    url: https://udn.com/news/story/7252/9946376
+  tw.3066#e26:
+    locator: 單位名稱
+    published_date: null
+    publisher: 經濟部中小及新創企業署
+    quote_check: found
+    title: 創業亮點：沛德永續科技股份有限公司
+    url: https://startup.sme.gov.tw/home/modules/highlight/detail/?sId=596
+  tw.3066#e27:
+    locator: 第18頁，附註十一，註一
+    published_date: null
+    publisher: 李洲科技股份有限公司
+    quote_check: found
+    title: 李洲科技及子公司113年第三季合併財務報告
+    url: https://www.oasistek.com/upload/1737598948.pdf#page=18
+  tw.3066#e28:
+    locator: 第30頁，附註十一，LORBITS INC.註3
+    published_date: null
+    publisher: 李洲科技股份有限公司
+    quote_check: found
+    title: 李洲科技113年度個體財務報告
+    url: https://www.oasistek.com/upload/1742977902.pdf#page=30
+  tw.3066#e29:
+    locator: 第61頁，附表三，LORBITS INC.投資列
+    published_date: null
+    publisher: 李洲科技股份有限公司
+    quote_check: found
+    title: 李洲科技及子公司113年度合併財務報告
+    url: https://www.oasistek.com/upload/1742977849.pdf#page=61
+  tw.3066#e30:
+    locator: 第21頁，附註十二，YOKOV LLC投資說明
+    published_date: '2025-11-14'
+    publisher: 李洲科技股份有限公司
+    quote_check: found
+    title: 李洲科技及子公司114年第三季合併財務報告
+    url: https://www.oasistek.com/upload/1769061150.pdf#page=21
+  tw.3066#e31:
+    locator: 第21頁，附註十二，青島李洲股權處分
+    published_date: '2025-11-14'
+    publisher: 李洲科技股份有限公司
+    quote_check: found
+    title: 李洲科技及子公司114年第三季合併財務報告
+    url: https://www.oasistek.com/upload/1769061150.pdf#page=21
+  tw.3066#e32:
+    locator: PDF第99頁，合併財務報告附註，東莞李洲持股變動
+    published_date: null
+    publisher: 李洲科技股份有限公司
+    quote_check: not_found
+    title: 李洲科技110年度年報
+    url: https://www.oasistek.com/upload/1737532127.pdf#page=99
+  tw.3066#e33:
+    locator: 第24頁，附註十七，其他資產註釋
+    published_date: '2025-11-14'
+    publisher: 李洲科技股份有限公司
+    quote_check: found
+    title: 李洲科技及子公司114年第三季合併財務報告
+    url: https://www.oasistek.com/upload/1769061150.pdf#page=24
+  tw.3066#e34:
+    locator: 第24頁，附註十七，非流動其他資產
+    published_date: '2025-11-14'
+    publisher: 李洲科技股份有限公司
+    quote_check: found
+    title: 李洲科技及子公司114年第三季合併財務報告
+    url: https://www.oasistek.com/upload/1769061150.pdf#page=24

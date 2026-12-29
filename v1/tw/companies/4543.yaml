@@ -26,29 +26,34 @@ chain_stage:
   stage_name: 汽車零組件與模組
   tier: midstream
 primary_chain_position: midstream
-summary_short: 研發、製造及銷售汽車空調、冷卻與機電散熱模組。
-summary_long: 萬在研發、生產及銷售汽車空調、汽機車冷卻與機電散熱模組，汽車空調產品包括冷凝器、蒸發器及暖氣芯子。2025年汽車空調模組占營收70.15%，冷卻模組占29.20%，其他占0.65%。汽機車產品包含鋁塑水箱；機電產品應用於CPU、VGA、LED及汽車電子散熱。公司亦開發AI伺服器機櫃水冷散熱系統，並提供浸沒式機櫃使用的水冷散熱器；產品應用另涵蓋電動車車載系統、電池組及資料中心散熱。
+summary_short: 以汽車空調模組為主要收入，另銷售車用與機電冷卻模組。
+summary_long: 萬在研發、製造並銷售汽車空調與冷卻模組。2025 年汽車空調模組占營收 70.15%，產品包括冷凝器、暖氣芯子與蒸發器。冷卻模組占 29.20%，涵蓋汽機車水箱、油冷卻器與機電設備散熱模組，2026 年前三季占比升至 36.1%。公司兼營原廠代工與售後零件市場，並開發 AI 伺服器水冷側櫃、浸沒式機櫃散熱模組及電動車水冷系統。萬在透過薩摩亞子公司間接持有廈門萬載工業有限公司，2024 年另簽約購入日本橫濱商業大樓作為投資性不動產。
 segments:
 - evidence_ids:
-  - e2
-  id: seg_auto_ac
+  - e02
+  id: auto_hvac
   name: 汽車空調模組
   period: '2025'
   revenue_share_pct: 70.15
 - evidence_ids:
-  - e2
-  id: seg_cooling
+  - e02
+  - e03
+  id: cooling
   name: 冷卻模組
   period: '2025'
   revenue_share_pct: 29.2
 - evidence_ids:
-  - e2
-  id: seg_other
+  - e02
+  id: other
   name: 其他
   period: '2025'
   revenue_share_pct: 0.65
-main_theme: theme.ai_server
+main_theme: theme.ev
 themes:
+- also: []
+  stage: parts
+  theme: theme.ev
+  tier: midstream
 - also: []
   stage: components
   theme: theme.ai_server
@@ -57,14 +62,77 @@ themes:
   stage: modules
   theme: theme.liquid_cooling
   tier: midstream
+- also: []
+  stage: equipment
+  theme: theme.data_center
+  tier: upstream
 relations:
-  subsidiaries:
-  - as_of: '2025-12-31'
+  competitors:
+  - as_of: 2026-05
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 直接持股100%的子公司
+    detail: 汽車水箱
     details:
-    - 直接持股100%的子公司
+    - 汽車水箱
+    edge: ed477c4f5bc09
+    evidence_level: primary
+    id: tw.1587
+    name: 吉茂
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  customers:
+  - as_of: '2025-09-19'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 鋁製冷凝器、水箱與油冷卻器
+    details:
+    - 鋁製冷凝器、水箱與油冷卻器
+    edge: ee06abb16fdb9
+    evidence_level: other
+    id: org.genera-corporation
+    name: GENERA CORPORATION
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2026-05
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 歷史車用空調與散熱零件原廠代工
+    details:
+    - 歷史車用空調與散熱零件原廠代工
+    edge: e795f8d1b59ae
+    evidence_level: primary
+    id: tw.2204
+    name: 中華
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  partners:
+  - as_of: 2026-05
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 車用零組件技術合作
+    details:
+    - 車用零組件技術合作
+    edge: eda817fe3acf3
+    evidence_level: other
+    id: org.delphi
+    name: Delphi
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  subsidiaries:
+  - as_of: 2025-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 薩摩亞全資投資子公司
+    details:
+    - 薩摩亞全資投資子公司
     edge: e0156c179078d
     evidence_level: primary
     id: org.cavalier-holding-samoa
@@ -73,88 +141,177 @@ relations:
     share_basis: null
     share_pct: null
     weight: 1
-  - as_of: '2025-12-31'
+  - as_of: 2025-12
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 透過CAVALIER間接持股100%的子公司
+    detail: 廈門間接全資子公司
     details:
-    - 透過CAVALIER間接持股100%的子公司
-    edge: e0d210e9e0c3e
+    - 廈門間接全資子公司
+    edge: e623f0931b1b2
     evidence_level: primary
-    id: org.xiamen-manzai-industrial
+    id: org.xiamen-manzai-industries
     name: 廈門萬載工業有限公司
     ranking_basis: unranked
     share_basis: null
     share_pct: null
     weight: 1
+  transactions:
+  - amount: 日圓680,000仟元（約新台幣144,000仟元）
+    as_of: '2024-05-22'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 取得日本橫濱投資性不動產
+    details:
+    - 取得日本橫濱投資性不動產
+    edge: e105e7743ca32
+    event_date: '2024-05-22'
+    events:
+    - amount: 日圓680,000仟元（約新台幣144,000仟元）
+      detail: 取得日本橫濱投資性不動產
+      event_date: '2024-05-22'
+    evidence_level: primary
+    id: org.sky-city-property
+    name: 株式会社スカイシティプロパティ
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+unresolved_mentions:
+- 2025 年年報以 A 公司代稱的銷貨客戶，占當年度銷貨淨額 24.78%。
+- 2025 年年報以乙公司及丙公司代稱的進貨廠商，分別占當年度進貨淨額 16% …
+- 2026 年法說會報導所述將車用水箱訂單轉至台灣採購的部分美國客戶。
 website: http://www.manzai.com.tw
 tax_id: '22212598'
 incorporated: '1984-05-07'
 listed: '2016-03-15'
-as_of: '2026-10-23'
+as_of: '2026-12-29'
 confidence: ai_cross_checked
 has_research: true
 evidence:
-  tw.4543#e1:
-    locator: 第51頁，業務範圍
-    published_date: null
+  tw.4543#e02:
+    locator: 印刷頁 51，營業比重，114 年度為第一組欄位
+    published_date: '2026-05-06'
     publisher: 萬在工業股份有限公司
+    quote_check: unreachable
+    title: 萬在工業股份有限公司 114 年度年報
+    url: https://doc.twse.com.tw/pdf/2025_4543_20260525F04_20261228_010849.pdf
+  tw.4543#e03:
+    locator: 印刷頁 51，業務範圍，現有商品項目
+    published_date: '2026-05-06'
+    publisher: 萬在工業股份有限公司
+    quote_check: unreachable
+    title: 萬在工業股份有限公司 114 年度年報
+    url: https://doc.twse.com.tw/pdf/2025_4543_20260525F04_20261228_010849.pdf
+  tw.4543#e04:
+    locator: 首段，2026 年 12 月法說會報導
+    published_date: '2026-12-05'
+    publisher: 優分析產業數據中心
     quote_check: found
-    title: 萬在工業股份有限公司114年度年報
-    url: http://125.227.245.109/isupply/sop/mzweb/shareholder/115/114_1.pdf
+    title: 萬在(4543)車用水箱營收續增　車用與機電冷卻模組前三季成長六成
+    url: https://uanalyze.com.tw/articles/6209862657
+  tw.4543#e05:
+    locator: 印刷頁 56，市場競爭情形，原廠代工與售後服務
+    published_date: '2026-05-06'
+    publisher: 萬在工業股份有限公司
+    quote_check: unreachable
+    title: 萬在工業股份有限公司 114 年度年報
+    url: https://doc.twse.com.tw/pdf/2025_4543_20260525F04_20261228_010849.pdf
+  tw.4543#e06:
+    locator: 印刷頁 57，研發成果，AI 伺服器機櫃高效水冷散熱系統
+    published_date: '2026-05-06'
+    publisher: 萬在工業股份有限公司
+    quote_check: unreachable
+    title: 萬在工業股份有限公司 114 年度年報
+    url: https://doc.twse.com.tw/pdf/2025_4543_20260525F04_20261228_010849.pdf
+  tw.4543#e07:
+    locator: 印刷頁 57，研發成果，浸泡式 AI 伺服器機櫃散熱模組
+    published_date: '2026-05-06'
+    publisher: 萬在工業股份有限公司
+    quote_check: unreachable
+    title: 萬在工業股份有限公司 114 年度年報
+    url: https://doc.twse.com.tw/pdf/2025_4543_20260525F04_20261228_010849.pdf
+  tw.4543#e08:
+    locator: 印刷頁 58，研發成果，背門式氣冷機櫃散熱系統
+    published_date: '2026-05-06'
+    publisher: 萬在工業股份有限公司
+    quote_check: unreachable
+    title: 萬在工業股份有限公司 114 年度年報
+    url: https://doc.twse.com.tw/pdf/2025_4543_20260525F04_20261228_010849.pdf
+  tw.4543#e09:
+    locator: PDF 第 115 頁，會員 10161，主要產品
+    published_date: null
+    publisher: 台灣區車輛工業同業公會
+    quote_check: found
+    title: 2026 台灣區車輛工業同業公會會員名錄
+    url: https://www.ezb2b.com/ebook/vehicle/2026/pages/TTVMA_Members.pdf#page=115
+  tw.4543#e10:
+    locator: Supplier Shipments，提單 EGLV001500322014，欄位依序為產品、進口商、供應商、到港日
+    published_date: null
+    publisher: ImportGenius
+    quote_check: unreachable
+    title: Man Zai Industrial Co., Ltd. | See Recent Shipments
+    url: https://www.importgenius.com/suppliers/man-zai-industrial-co-ltd
   tw.4543#e11:
-    locator: 第75頁，各關係企業董事、監察人與總經理資料，持有股份表
+    locator: Trading Partners，買方說明
     published_date: null
-    publisher: 萬在工業股份有限公司
-    quote_check: found
-    title: 萬在工業股份有限公司114年度年報
-    url: http://125.227.245.109/isupply/sop/mzweb/shareholder/115/114_1.pdf
+    publisher: Trademo
+    quote_check: unreachable
+    title: Supply Chain Data Of Man Zai Industrial Co Ltd Company Profile
+    url: https://www.trademo.com/companies/man-zai-industrial-company/3548304
   tw.4543#e12:
-    locator: 第74頁組織圖及第75頁持有股份表，廈門萬載項目
-    published_date: null
+    locator: 印刷頁 56，市場競爭情形
+    published_date: '2026-05-06'
     publisher: 萬在工業股份有限公司
-    quote_check: found
-    title: 萬在工業股份有限公司114年度年報
-    url: http://125.227.245.109/isupply/sop/mzweb/shareholder/115/114_1.pdf
-  tw.4543#e2:
-    locator: 第51頁，營業比重；114年度銷售金額及比例
+    quote_check: unreachable
+    title: 萬在工業股份有限公司 114 年度年報
+    url: https://doc.twse.com.tw/pdf/2025_4543_20260525F04_20261228_010849.pdf
+  tw.4543#e13:
+    locator: PDF 第 6 頁，公司簡介，主要產品項目
     published_date: null
-    publisher: 萬在工業股份有限公司
+    publisher: 吉茂精密股份有限公司
     quote_check: found
-    title: 萬在工業股份有限公司114年度年報
-    url: http://125.227.245.109/isupply/sop/mzweb/shareholder/115/114_1.pdf
-  tw.4543#e3:
-    locator: 第55頁，產業上、中、下游之關聯性
+    title: 吉茂精密 2024 年永續報告書
+    url: https://www.cryomaxcooling.com/upload_files/Corporate-Governance/2024-ESG.pdf#page=6
+  tw.4543#e15:
+    locator: PDF 第 134 頁，會員 10161，技術合作廠商欄
     published_date: null
+    publisher: 台灣區車輛工業同業公會
+    quote_check: unreachable
+    title: 2025 台灣區車輛工業同業公會會員名錄
+    url: https://www.ezb2b.com/ebook/vehicle/2025/pages/TTVMA_Members.pdf#page=134
+  tw.4543#e16:
+    locator: 印刷頁 75，各關係企業董事、監察人與總經理資料，CAVALIER 持股欄
+    published_date: '2026-05-06'
     publisher: 萬在工業股份有限公司
-    quote_check: found
-    title: 萬在工業股份有限公司114年度年報
-    url: http://125.227.245.109/isupply/sop/mzweb/shareholder/115/114_1.pdf
-  tw.4543#e4:
-    locator: 第51頁，集團目前之商品項目
+    quote_check: unreachable
+    title: 萬在工業股份有限公司 114 年度年報
+    url: https://doc.twse.com.tw/pdf/2025_4543_20260525F04_20261228_010849.pdf
+  tw.4543#e17:
+    locator: 印刷頁 75，各關係企業董事、監察人與總經理資料，廈門萬載持股欄
+    published_date: '2026-05-06'
+    publisher: 萬在工業股份有限公司
+    quote_check: unreachable
+    title: 萬在工業股份有限公司 114 年度年報
+    url: https://doc.twse.com.tw/pdf/2025_4543_20260525F04_20261228_010849.pdf
+  tw.4543#e18:
+    locator: 公告第 29 項，決議及正式簽約日期
+    published_date: '2024-05-22'
+    publisher: 萬在工業股份有限公司（銀行證券資料庫轉載重大訊息）
+    quote_check: unreachable
+    title: 萬在董事會決議取得投資性不動產之簽約資訊
+    url: https://www.1458.com.tw/newsD379873.html
+  tw.4543#e19:
+    locator: 公告第 1、3、4 項，標的、金額及交易相對人，原頁含舊式編碼字元
+    published_date: '2024-05-22'
+    publisher: 萬在工業股份有限公司（銀行證券資料庫轉載重大訊息）
+    quote_check: unreachable
+    title: 萬在董事會決議取得投資性不動產之簽約資訊
+    url: https://www.1458.com.tw/newsD379873.html
+  tw.4543#e20:
+    locator: 法人名稱及法人編號
     published_date: null
-    publisher: 萬在工業股份有限公司
+    publisher: 日本經濟產業省 gBizINFO
     quote_check: found
-    title: 萬在工業股份有限公司114年度年報
-    url: http://125.227.245.109/isupply/sop/mzweb/shareholder/115/114_1.pdf
-  tw.4543#e5:
-    locator: 正文首段
-    published_date: null
-    publisher: 萬在工業股份有限公司
-    quote_check: found
-    title: 汽機車冷卻模組
-    url: http://www.manzai.com.tw/index.php?option=module&lang=cht&task=pageinfo&id=9&index=4
-  tw.4543#e6:
-    locator: 正文首段
-    published_date: null
-    publisher: 萬在工業股份有限公司
-    quote_check: found
-    title: 機電熱流冷卻模組
-    url: http://www.manzai.com.tw/index.php?option=module&lang=cht&task=pageinfo&id=10&index=5
-  tw.4543#e7:
-    locator: 第57頁，開發成功之技術或產品，AI伺服器機櫃高效水冷散熱系統
-    published_date: null
-    publisher: 萬在工業股份有限公司
-    quote_check: found
-    title: 萬在工業股份有限公司114年度年報
-    url: http://125.227.245.109/isupply/sop/mzweb/shareholder/115/114_1.pdf
+    title: 株式会社スカイシティプロパティ 法人基本情報
+    url: https://info.gbiz.go.jp/hojin/ichiran?hojinBango=1010501042423

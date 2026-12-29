@@ -29,36 +29,277 @@ chain_stage:
   stage_name: 系統與電廠
   tier: downstream
 primary_chain_position: downstream
-summary_short: 以太陽能電廠售電為主要收入，另經營系統工程、模組銷售與維運。
-summary_long: 新晶投控以太陽能相關業務為核心，集團投資太陽能電廠並經營售電，同時提供太陽能發電系統的規劃、設計及安裝服務。2025年度售電收入占合併營收52.31%，為最大收入來源。集團另銷售各型太陽能面板模組，並以自有監控系統與維運團隊監控發電量及處理電廠異常。綠電業務涵蓋整合自有電廠發電資源與外部綠電供應，轉供國內企業。新晶投控持有頂晶科技100%股權，上述營運服務以集團口徑呈現。
+summary_short: 透過子公司經營太陽能電廠售電、綠電轉供、電廠統包及維運。
+summary_long: 新晶投控透過頂晶科技等子公司投資、開發及建置太陽能電廠，並提供統包工程與維運服務。2026年前三季，自有電廠售電占營收41%，綠電轉供占39%，工程及勞務占14%，商品銷售占6%。截至2026年第三季，自有電廠累計併聯44.1 MW，包含採權益法投資公司。旗下新晶太陽光電科技負責綠電轉供，2026年11月已向半導體業及其他金屬製品製造業售電。台電按購售電合約向集團購電，2025年占集團銷貨淨額48.88%。
 segments:
 - evidence_ids:
-  - e5
-  id: seg_electricity
-  name: 售電收入
-  period: 2025年度
-  revenue_share_pct: 52.31
+  - e2
+  - e3
+  id: owned_power
+  name: 自有電廠售電
+  period: 2026年1至9月
+  revenue_share_pct: 41
+- evidence_ids:
+  - e2
+  - e3
+  id: green_wheeling
+  name: 綠電轉供
+  period: 2026年1至9月
+  revenue_share_pct: 39
+- evidence_ids:
+  - e2
+  - e3
+  id: engineering
+  name: 工程及勞務
+  period: 2026年1至9月
+  revenue_share_pct: 14
+- evidence_ids:
+  - e2
+  - e3
+  id: goods
+  name: 商品銷售
+  period: 2026年1至9月
+  revenue_share_pct: 6
 relations:
-  subsidiaries:
-  - as_of: 2026-10
+  customers:
+  - as_of: 2025-12
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 全資子公司
+    detail: 依購售電合約躉購電力
     details:
-    - 全資子公司
-    edge: eab9178421f33
+    - 依購售電合約躉購電力
+    edge: ed9315f18b69e
     evidence_level: primary
-    id: org.topcell-solar-international
+    id: org.taipower
+    name: 台灣電力公司
+    ranking_basis: disclosed
+    share_basis: revenue
+    share_pct: 48.88
+    weight: 1
+  - as_of: 2025-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 關係人銷貨
+    details:
+    - 關係人銷貨
+    edge: eedf192e97236
+    evidence_level: primary
+    id: org.hsinjing-engineering
+    name: 欣晶工程有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  subsidiaries:
+  - as_of: 2026-06
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 全資子公司，電廠投資及建置
+    details:
+    - 全資子公司，電廠投資及建置
+    edge: e3bbe98ee99ae
+    evidence_level: primary
+    id: org.dingyu
+    name: 定裕股份有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2026-06
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 間接子公司，新能源
+    details:
+    - 間接子公司，新能源
+    edge: e4d22185edc00
+    evidence_level: primary
+    id: org.hsinjing-hydrogen
+    name: 新晶氫能股份有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2026-06
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 子公司，電廠投資及建置
+    details:
+    - 子公司，電廠投資及建置
+    edge: eda5a6503706f
+    evidence_level: primary
+    id: org.hsinjing-renewable-energy-investment
+    name: 新晶再生能源投資股份有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2026-06
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 間接子公司，民營再生能源售電
+    details:
+    - 間接子公司，民營再生能源售電
+    edge: ee0478cb3c431
+    evidence_level: primary
+    id: org.hsinjing-solar-photovoltaic
+    name: 新晶太陽光電科技股份有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2026-06
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 間接子公司，商品代理銷售
+    details:
+    - 間接子公司，商品代理銷售
+    edge: e8f762e7538b7
+    evidence_level: primary
+    id: org.pengteng-aerospace
+    name: 鵬騰航太科技股份有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2026-06
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 全資子公司，電廠投資及建置
+    details:
+    - 全資子公司，電廠投資及建置
+    edge: e8d46393aad07
+    evidence_level: primary
+    id: org.tynsolar
     name: 頂晶科技股份有限公司
     ranking_basis: unranked
     share_basis: null
     share_pct: null
     weight: 1
+  suppliers:
+  - as_of: 2025-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 太陽能電池模組
+    details:
+    - 太陽能電池模組
+    edge: efb88e2b8c9ad
+    evidence_level: primary
+    id: tw.3576
+    name: 聯合再生
+    ranking_basis: disclosed
+    share_basis: purchases
+    share_pct: 14.42
+    weight: 1
+  - as_of: 2025-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 再生能源電能
+    details:
+    - 再生能源電能
+    edge: ef1ba525ff9e1
+    evidence_level: primary
+    id: org.yuanyu-renewable-energy
+    name: 元裕新能源有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  transactions:
+  - amount: null
+    as_of: '2025-12-01'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 欣晶工程參與集團售電子公司增資
+    details:
+    - 欣晶工程參與集團售電子公司增資
+    edge: e5b786566ddaf
+    event_date: null
+    events:
+    - amount: null
+      detail: 欣晶工程參與集團售電子公司增資
+      event_date: null
+    evidence_level: primary
+    id: org.hsinjing-engineering
+    name: 欣晶工程有限公司
+    ranking_basis: unranked
+    role: seller
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: 新台幣12,000千元
+    as_of: 2025-05
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 合資公司現金減資退回股款
+    details:
+    - 合資公司現金減資退回股款
+    edge: e4af9578ad9c4
+    event_date: null
+    events:
+    - amount: 新台幣12,000千元
+      detail: 合資公司現金減資退回股款
+      event_date: null
+    evidence_level: primary
+    id: org.sanding-energy
+    name: 三鼎能源股份有限公司
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: 新台幣36,630千元
+    as_of: 2024-03
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 按持股比例參與合資公司增資
+    details:
+    - 按持股比例參與合資公司增資
+    edge: e22ac740491fd
+    event_date: null
+    events:
+    - amount: 新台幣36,630千元
+      detail: 按持股比例參與合資公司增資
+      event_date: null
+    evidence_level: primary
+    id: org.tailai-energy
+    name: 泰來能源股份有限公司
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: 新台幣4,000千元
+    as_of: 2026-05
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 認購現金增資取得40%股權
+    details:
+    - 認購現金增資取得40%股權
+    edge: e18921b11ecd5
+    event_date: null
+    events:
+    - amount: 新台幣4,000千元
+      detail: 認購現金增資取得40%股權
+      event_date: null
+    evidence_level: primary
+    id: org.tianbo-energy
+    name: 天博能源股份有限公司
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+unresolved_mentions:
+- 2025年度年報匿名列示的A客戶及甲供應商
+- 2026年第一季年報匿名列示的B客戶
+- 新晶太陽光電科技售電月報所列半導體業與其他金屬製品製造業用戶
+- 年報僅以Sunlx、日發、世昕及日永昇列示的供應商完整法人名稱
+- 2025年第一季太陽能發電設備處分的買方及集團內實際出售法人
 website: www.hsinjing-holding.com.tw
 tax_id: '83423700'
 incorporated: '2020-02-27'
 listed: '2020-02-27'
-as_of: '2026-10-24'
+as_of: '2026-12-29'
 confidence: ai_cross_checked
 has_research: true
 evidence:
@@ -69,31 +310,185 @@ evidence:
     quote_check: found
     title: 關於新晶
     url: https://www.hsinjing-holding.com.tw/intro
+  tw.3713#e10:
+    locator: 印刷第53頁，PDF第57頁，主要銷貨客戶表，114年度欄
+    published_date: '2026-06-25'
+    publisher: 新晶投資控股股份有限公司
+    quote_check: not_found
+    title: 114年度年報
+    url: https://doc.twse.com.tw/server-java/t57sb01?co_id=3713&colorchg=1&filename=2025_3713_20260625F04.pdf&kind=F&step=9
+  tw.3713#e11:
+    locator: PDF第51頁，附註七（二）1，對關係人之重大銷售
+    published_date: '2026-03-12'
+    publisher: 新晶投資控股股份有限公司
+    quote_check: found
+    title: 114年度合併財務報告
+    url: https://www.hsinjing-holding.com.tw/media/documents/3713_114Q4_C.pdf#page=51
+  tw.3713#e12:
+    locator: 印刷第51頁，PDF第55頁，主要原料之供應狀況
+    published_date: '2026-06-25'
+    publisher: 新晶投資控股股份有限公司
+    quote_check: not_found
+    title: 114年度年報
+    url: https://doc.twse.com.tw/server-java/t57sb01?co_id=3713&colorchg=1&filename=2025_3713_20260625F04.pdf&kind=F&step=9
+  tw.3713#e13:
+    locator: 印刷第52頁，PDF第56頁，主要供應商表，第1項113年度欄與第2項114年度欄
+    published_date: '2026-06-25'
+    publisher: 新晶投資控股股份有限公司
+    quote_check: not_found
+    title: 114年度年報
+    url: https://doc.twse.com.tw/server-java/t57sb01?co_id=3713&colorchg=1&filename=2025_3713_20260625F04.pdf&kind=F&step=9
+  tw.3713#e14:
+    locator: PDF第74頁，主要原料供應狀況表
+    published_date: null
+    publisher: 新晶投資控股股份有限公司
+    quote_check: found
+    title: 113年股東會年報英文版
+    url: https://www.hsinjing-holding.com.tw/media/documents/113%E5%B9%B4%E8%82%A1%E6%9D%B1%E6%9C%83%E5%B9%B4%E5%A0%B1%E8%8B%B1%E6%96%87%E7%89%88.pdf#page=74
+  tw.3713#e15:
+    locator: 印刷第51頁，PDF第55頁，主要原料之供應狀況
+    published_date: '2026-06-25'
+    publisher: 新晶投資控股股份有限公司
+    quote_check: not_found
+    title: 114年度年報
+    url: https://doc.twse.com.tw/server-java/t57sb01?co_id=3713&colorchg=1&filename=2025_3713_20260625F04.pdf&kind=F&step=9
+  tw.3713#e16:
+    locator: PDF第48頁，第1120筆
+    published_date: '2023-07-31'
+    publisher: 經濟部
+    quote_check: found
+    title: 112年06月公司變更登記清冊
+    url: https://serv.gcis.nat.gov.tw/pub/cmpy/reportAction.do?fileName=11206CTC.pdf&method=report&reportClass=cmpy&subPath=11206#page=48
+  tw.3713#e19:
+    locator: PDF第11頁，附註四（二）合併基礎，母公司直接投資的前四筆子公司
+    published_date: '2026-08-13'
+    publisher: 新晶投資控股股份有限公司
+    quote_check: not_found
+    title: 115年第二季合併財務報告
+    url: https://www.hsinjing-holding.com.tw/media/documents/3713_115Q2_C.pdf#page=11
   tw.3713#e2:
-    locator: 集團簡介；頂晶公司為頂晶科技股份有限公司之簡稱
+    locator: PDF第12頁，115年1至9月營收比重
+    published_date: '2026-12-17'
+    publisher: 新晶投資控股股份有限公司
+    quote_check: found
+    title: 115年法人說明會簡報
+    url: https://mopsov.twse.com.tw/nas/STR/371320261217M001.pdf#page=12
+  tw.3713#e20:
+    locator: PDF第11頁，附註四（二）子公司表及註4
+    published_date: '2026-08-13'
+    publisher: 新晶投資控股股份有限公司
+    quote_check: found
+    title: 115年第二季合併財務報告
+    url: https://www.hsinjing-holding.com.tw/media/documents/3713_115Q2_C.pdf#page=11
+  tw.3713#e21:
+    locator: PDF第11頁，附註四（二）子公司表註1
+    published_date: '2026-08-13'
+    publisher: 新晶投資控股股份有限公司
+    quote_check: found
+    title: 115年第二季合併財務報告
+    url: https://www.hsinjing-holding.com.tw/media/documents/3713_115Q2_C.pdf#page=11
+  tw.3713#e22:
+    locator: PDF第41頁，轉投資事業附表，頂晶科技及新晶再生所持各公司股權
+    published_date: '2026-08-13'
+    publisher: 新晶投資控股股份有限公司
+    quote_check: not_found
+    title: 115年第二季合併財務報告
+    url: https://www.hsinjing-holding.com.tw/media/documents/3713_115Q2_C.pdf#page=41
+  tw.3713#e23:
+    locator: PDF第57頁，附註十三，背書保證表註5
+    published_date: '2026-03-12'
+    publisher: 新晶投資控股股份有限公司
+    quote_check: found
+    title: 114年度合併財務報告
+    url: https://www.hsinjing-holding.com.tw/media/documents/3713_114Q4_C.pdf#page=57
+  tw.3713#e24:
+    locator: PDF第58頁，轉投資事業附表註5
+    published_date: '2026-03-12'
+    publisher: 新晶投資控股股份有限公司
+    quote_check: found
+    title: 114年度合併財務報告
+    url: https://www.hsinjing-holding.com.tw/media/documents/3713_114Q4_C.pdf#page=58
+  tw.3713#e25:
+    locator: PDF第17頁，附註六，天博能源
+    published_date: '2026-08-13'
+    publisher: 新晶投資控股股份有限公司
+    quote_check: found
+    title: 115年第二季合併財務報告
+    url: https://www.hsinjing-holding.com.tw/media/documents/3713_115Q2_C.pdf#page=17
+  tw.3713#e26:
+    locator: 印刷第28頁，泰來能源第3項
     published_date: null
     publisher: 新晶投資控股股份有限公司
     quote_check: found
-    title: 關於新晶
-    url: https://www.hsinjing-holding.com.tw/intro
+    title: 113年度合併財務報告
+    url: https://www.hsinjing-holding.com.tw/media/documents/%E6%96%B0%E6%99%B6%E6%8A%95%E6%8E%A7_113Q4_%E5%90%88%E4%BD%B5%E8%B2%A1%E5%A0%B1_%E7%94%A8%E5%8D%B0.pdf#page=30
+  tw.3713#e27:
+    locator: PDF第28頁，三鼎能源第2項
+    published_date: '2026-03-12'
+    publisher: 新晶投資控股股份有限公司
+    quote_check: found
+    title: 114年度合併財務報告
+    url: https://www.hsinjing-holding.com.tw/media/documents/3713_114Q4_C.pdf#page=28
+  tw.3713#e28:
+    locator: PDF第18頁，不動產、廠房及設備附註
+    published_date: null
+    publisher: 新晶投資控股股份有限公司
+    quote_check: found
+    title: 114年第一季合併財務報告
+    url: https://www.hsinjing-holding.com.tw/media/documents/3713_114Q1_C.pdf#page=18
+  tw.3713#e29:
+    locator: PDF第27頁，附註六（廿二）其他收益及費損
+    published_date: null
+    publisher: 新晶投資控股股份有限公司
+    quote_check: found
+    title: 114年第一季合併財務報告
+    url: https://www.hsinjing-holding.com.tw/media/documents/3713_114Q1_C.pdf#page=27
+  tw.3713#e3:
+    locator: 第2段，2026年前三季營收結構
+    published_date: '2026-12-18'
+    publisher: 工商時報，富聯網刊載
+    quote_check: not_found
+    title: 《綠能環》新晶投控 營運目標拚140MW
+    url: https://ww2.money-link.com.tw/RealTimeNews/NewsContent.aspx?PU=1002&SN=6395217001
   tw.3713#e4:
-    locator: 團隊服務項目／監控維護
-    published_date: null
+    locator: 印刷第42頁，PDF第46頁，公司目前之商品（服務）項目
+    published_date: '2026-06-25'
+    publisher: 新晶投資控股股份有限公司
+    quote_check: not_found
+    title: 114年度年報
+    url: https://doc.twse.com.tw/server-java/t57sb01?co_id=3713&colorchg=1&filename=2025_3713_20260625F04.pdf&kind=F&step=9
+  tw.3713#e5:
+    locator: PDF第6頁，綠電服務
+    published_date: '2026-12-17'
     publisher: 新晶投資控股股份有限公司
     quote_check: found
-    title: 關於新晶
-    url: https://www.hsinjing-holding.com.tw/intro
-  tw.3713#e5:
-    locator: 項家麟報導；首段
-    published_date: '2026-06-25'
-    publisher: 經濟日報
-    quote_check: found
-    title: 新晶投控綠電轉型成效顯現！114年售電達1.69億元 營收占比逾五成
-    url: https://money.udn.com/money/story/11799/9587415
+    title: 115年法人說明會簡報
+    url: https://mopsov.twse.com.tw/nas/STR/371320261217M001.pdf#page=6
   tw.3713#e6:
-    locator: 綠電轉供與售電平台業務段落
-    published_date: '2026-06-25'
-    publisher: 經濟日報
+    locator: PDF第8頁，電廠實績，累計至2026年第三季
+    published_date: '2026-12-17'
+    publisher: 新晶投資控股股份有限公司
     quote_check: found
-    title: 新晶投控綠電轉型成效顯現！114年售電達1.69億元 營收占比逾五成
-    url: https://money.udn.com/money/story/11799/9587415
+    title: 115年法人說明會簡報
+    url: https://mopsov.twse.com.tw/nas/STR/371320261217M001.pdf#page=8
+  tw.3713#e7:
+    locator: PDF第5頁，集團架構圖中的電廠投資及建置、綠電銷售、新能源及商品代理銷售欄
+    published_date: '2026-12-17'
+    publisher: 新晶投資控股股份有限公司
+    quote_check: found
+    title: 115年法人說明會簡報
+    url: https://mopsov.twse.com.tw/nas/STR/371320261217M001.pdf#page=5
+  tw.3713#e8:
+    locator: PDF第10頁，表2-2，再生能源售電業售電情形
+    published_date: null
+    publisher: 新晶太陽光電科技股份有限公司
+    quote_check: found
+    title: 新晶太陽光電科技115年11月售電業簡明月報
+    url: https://www.hsinjing-holding.com.tw/media/documents/%E6%96%B0%E6%99%B6%E5%A4%AA%E9%99%BD%E5%85%89%E9%9B%BB%E7%A7%91%E6%8A%80%E5%94%AE%E9%9B%BB%E6%A5%AD%E7%B0%A1%E6%98%8E%E6%9C%88%E5%A0%B1115.11.pdf#page=10
+  tw.3713#e9:
+    locator: PDF第54頁，附註九（二）重大購售電合約
+    published_date: '2026-03-12'
+    publisher: 新晶投資控股股份有限公司
+    quote_check: found
+    title: 114年度合併財務報告
+    url: https://www.hsinjing-holding.com.tw/media/documents/3713_114Q4_C.pdf#page=54

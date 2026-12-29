@@ -4,40 +4,40 @@
 
 | 名稱 | 類型 | 成員數 |
 | --- | --- | ---: |
-| [汽車產業鏈](chain.auto.md) | 產業鏈 | 104 |
-| [生技醫療產業鏈](chain.biotech.md) | 產業鏈 | 160 |
-| [顯示器產業鏈](chain.display.md) | 產業鏈 | 60 |
-| [金融](chain.finance.md) | 產業鏈 | 51 |
-| [通信網路產業鏈](chain.networking.md) | 產業鏈 | 90 |
+| [汽車產業鏈](chain.auto.md) | 產業鏈 | 107 |
+| [生技醫療產業鏈](chain.biotech.md) | 產業鏈 | 162 |
+| [顯示器產業鏈](chain.display.md) | 產業鏈 | 61 |
+| [金融](chain.finance.md) | 產業鏈 | 50 |
+| [通信網路產業鏈](chain.networking.md) | 產業鏈 | 94 |
 | [印刷電路板產業鏈](chain.pcb.md) | 產業鏈 | 81 |
-| [石化產業鏈](chain.petrochem.md) | 產業鏈 | 61 |
-| [半導體產業鏈](chain.semiconductor.md) | 產業鏈 | 292 |
-| [伺服器產業鏈](chain.server.md) | 產業鏈 | 72 |
-| [太陽能產業鏈](chain.solar.md) | 產業鏈 | 18 |
-| [鋼鐵產業鏈](chain.steel.md) | 產業鏈 | 54 |
+| [石化產業鏈](chain.petrochem.md) | 產業鏈 | 63 |
+| [半導體產業鏈](chain.semiconductor.md) | 產業鏈 | 297 |
+| [伺服器產業鏈](chain.server.md) | 產業鏈 | 74 |
+| [太陽能產業鏈](chain.solar.md) | 產業鏈 | 20 |
+| [鋼鐵產業鏈](chain.steel.md) | 產業鏈 | 53 |
 | [紡織產業鏈](chain.textile.md) | 產業鏈 | 73 |
-| [5G 通訊](theme.5g.md) | 題材 | 184 |
+| [5G 通訊](theme.5g.md) | 題材 | 198 |
 | [ABF 載板](theme.abf.md) | 題材 | 28 |
-| [AI 伺服器](theme.ai_server.md) | 題材 | 346 |
-| [Apple 供應鏈](theme.apple.md) | 題材 | 45 |
-| [CoWoS 先進封裝](theme.cowos.md) | 題材 | 77 |
-| [CPO 共封裝光學](theme.cpo.md) | 題材 | 81 |
-| [資料中心](theme.data_center.md) | 題材 | 244 |
-| [無人機](theme.drone.md) | 題材 | 131 |
+| [AI 伺服器](theme.ai_server.md) | 題材 | 374 |
+| [Apple 供應鏈](theme.apple.md) | 題材 | 46 |
+| [CoWoS 先進封裝](theme.cowos.md) | 題材 | 80 |
+| [CPO 共封裝光學](theme.cpo.md) | 題材 | 84 |
+| [資料中心](theme.data_center.md) | 題材 | 264 |
+| [無人機](theme.drone.md) | 題材 | 148 |
 | [EUV 極紫外光微影](theme.euv.md) | 題材 | 16 |
-| [電動車](theme.ev.md) | 題材 | 309 |
-| [氮化鎵](theme.gan.md) | 題材 | 51 |
+| [電動車](theme.ev.md) | 題材 | 341 |
+| [氮化鎵](theme.gan.md) | 題材 | 57 |
 | [HBM 高頻寬記憶體](theme.hbm.md) | 題材 | 14 |
 | [磷化銦](theme.inp.md) | 題材 | 12 |
-| [低軌衛星](theme.leo_satellite.md) | 題材 | 85 |
-| [液冷散熱](theme.liquid_cooling.md) | 題材 | 116 |
-| [Mini／Micro LED](theme.mini_led.md) | 題材 | 62 |
-| [NVIDIA 供應鏈](theme.nvidia.md) | 題材 | 81 |
+| [低軌衛星](theme.leo_satellite.md) | 題材 | 91 |
+| [液冷散熱](theme.liquid_cooling.md) | 題材 | 125 |
+| [Mini／Micro LED](theme.mini_led.md) | 題材 | 67 |
+| [NVIDIA 供應鏈](theme.nvidia.md) | 題材 | 85 |
 | [光阻液](theme.photoresist.md) | 題材 | 8 |
-| [重電與電網](theme.power_grid.md) | 題材 | 54 |
-| [機器人](theme.robotics.md) | 題材 | 194 |
-| [碳化矽](theme.sic.md) | 題材 | 52 |
-| [矽光子](theme.silicon_photonics.md) | 題材 | 34 |
-| [矽晶圓](theme.silicon_wafer.md) | 題材 | 7 |
-| [Tesla 供應鏈](theme.tesla.md) | 題材 | 21 |
-| [VCSEL](theme.vcsel.md) | 題材 | 22 |
+| [重電與電網](theme.power_grid.md) | 題材 | 58 |
+| [機器人](theme.robotics.md) | 題材 | 217 |
+| [碳化矽](theme.sic.md) | 題材 | 53 |
+| [矽光子](theme.silicon_photonics.md) | 題材 | 37 |
+| [矽晶圓](theme.silicon_wafer.md) | 題材 | 8 |
+| [Tesla 供應鏈](theme.tesla.md) | 題材 | 22 |
+| [VCSEL](theme.vcsel.md) | 題材 | 23 |

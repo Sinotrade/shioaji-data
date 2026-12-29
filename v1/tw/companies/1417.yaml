@@ -29,169 +29,571 @@ chain_stage:
   stage_name: 成衣、製鞋與品牌
   tier: downstream
 primary_chain_position: downstream
-summary_short: 以成衣製造與銷售為主，經營嘉裕西服、量身訂製及團體制服。
-summary_long: 嘉裕以成衣製造與銷售為主要業務，經營嘉裕西服 Carnival，提供男士西服及 MTM 量身訂製服務，並銷售商務襯衫、休閒服飾與高爾夫機能服飾。團體制服業務提供客製設計、布料生產及售後服務，產品涵蓋男女正裝與休閒服。依2025年報，全年營收100%來自男女成衣、服飾配件及其他銷售。2025年底直接持有100%股權的公司包括嘉裕國際、嘉裕海外、嘉裕環球與嘉元投資。
+summary_short: 製售自有品牌西服與休閒服飾，承製團體制服，並經營不動產出租。
+summary_long: 嘉裕製售自有品牌西服、休閒服及高爾夫服飾，透過直營門市與百貨專櫃銷售，並提供西服量身訂製。團體制服業務由中壢廠裁剪、縫製，服務企業及機關團體，2025年約占嘉裕個體營業收入55%。嘉裕曾承接國防部海、空軍服裝供售站案，2024年另取得國防部海軍司令部的短式風衣夾克採購案。台元紡織為具實質控制力的母公司。嘉裕於2026年新增資產管理事業，前三季營收約新臺幣3,600萬元。同年1月，間接子公司凱納爾國際貿易（上海）完成清算。
 segments:
 - evidence_ids:
-  - e2
-  id: seg1
-  name: 男女成衣、服飾與配件及其他銷售
-  period: '2025'
-  revenue_share_pct: 100
+  - e02
+  - e06
+  id: uniforms
+  name: 團體制服
+  period: 2025年度個體營業收入，約數
+  revenue_share_pct: 55
+- evidence_ids:
+  - e03
+  - e04
+  - e05
+  id: brand
+  name: 自有品牌服飾
+  period: 2026年11月
+  revenue_share_pct: null
+- evidence_ids:
+  - e07
+  - e08
+  - e09
+  id: asset_management
+  name: 資產管理
+  period: 2026年前三季合併
+  revenue_share_pct: null
 relations:
+  customers:
+  - as_of: '2026-08-04'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 接待訪賓公關人員制服
+    details:
+    - 接待訪賓公關人員制服
+    edge: e327ee3c6ca71
+    evidence_level: other
+    id: org.legislative-yuan
+    name: 立法院
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2021-03-15'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 海、空軍服裝供售站委商經營
+    details:
+    - 海、空軍服裝供售站委商經營
+    edge: e1eeb59acd19f
+    evidence_level: primary
+    id: org.mnd-tw
+    name: 國防部
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2025-03
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 勤務服裝採購
+    details:
+    - 勤務服裝採購
+    edge: eba2d5f90ef56
+    evidence_level: other
+    id: org.nsb-tw
+    name: 國家安全局
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2024-11
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 短式風衣夾克採購
+    details:
+    - 短式風衣夾克採購
+    edge: ed19a961d64d0
+    evidence_level: other
+    id: org.roc-navy-command
+    name: 國防部海軍司令部
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  parents:
+  - as_of: '2026-09-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 指派董事長並具實質控制力
+    details:
+    - 指派董事長並具實質控制力
+    edge: e3c5ffe412357
+    evidence_level: primary
+    id: org.tai-yuen-textile
+    name: 台元紡織股份有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  partners:
+  - as_of: 2020-09
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 海、空軍服裝供售站共同投標
+    details:
+    - 海、空軍服裝供售站共同投標
+    edge: eae8f63902969
+    evidence_level: primary
+    id: org.magictex
+    name: 神采時尚事業股份有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2020-09
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 海、空軍服裝供售站共同投標
+    details:
+    - 海、空軍服裝供售站共同投標
+    edge: ef12eb8200943
+    evidence_level: primary
+    id: org.shubo-integration
+    name: 數博整合股份有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2020-09
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 空軍服裝供售站共同投標
+    details:
+    - 空軍服裝供售站共同投標
+    edge: ed1a5c2c7ed62
+    evidence_level: media
+    id: tw.1449
+    name: 佳和
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2019-08
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: S.Café咖啡紗西裝合作
+    details:
+    - S.Café咖啡紗西裝合作
+    edge: ea48658f297c1
+    evidence_level: media
+    id: tw.4433
+    name: 興采
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
   subsidiaries:
-  - as_of: '2025-12-31'
+  - as_of: '2026-09-30'
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 直接持有100%股權的子公司
+    detail: 一般貿易與投資
     details:
-    - 直接持有100%股權的子公司
-    edge: ec1934c33ad55
+    - 一般貿易與投資
+    edge: eea80387ca524
     evidence_level: primary
-    id: org.嘉元投資-股
-    name: 嘉元投資(股)
+    id: org.carnival-global-bvi
+    name: 嘉裕環球公司
     ranking_basis: unranked
     share_basis: null
     share_pct: null
     weight: 1
-  - as_of: '2025-12-31'
+  - as_of: '2026-09-30'
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 直接持有100%股權的子公司
+    detail: 一般貿易與投資
     details:
-    - 直接持有100%股權的子公司
-    edge: eddd703e2f390
+    - 一般貿易與投資
+    edge: e881b92a2bf09
     evidence_level: primary
-    id: org.嘉裕國際-股
-    name: 嘉裕國際(股)
+    id: org.carnival-international-bvi
+    name: 英屬維京群島嘉裕國際有限公司
     ranking_basis: unranked
     share_basis: null
     share_pct: null
     weight: 1
-  - as_of: '2025-12-31'
+  - as_of: '2026-09-30'
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 直接持有100%股權的子公司
+    detail: 一般貿易與菲律賓轉投資
     details:
-    - 直接持有100%股權的子公司
-    edge: e854201a6acf3
+    - 一般貿易與菲律賓轉投資
+    edge: e13d9bb5e03cf
     evidence_level: primary
-    id: org.嘉裕海外-股
-    name: 嘉裕海外(股)
+    id: org.carnival-overseas-bvi
+    name: 嘉裕海外公司
     ranking_basis: unranked
     share_basis: null
     share_pct: null
     weight: 1
-  - as_of: '2025-12-31'
+  - as_of: '2026-09-30'
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 直接持有100%股權的子公司
+    detail: 一般投資
     details:
-    - 直接持有100%股權的子公司
-    edge: e2c8df5dd6744
+    - 一般投資
+    edge: e09b0b18bef1a
     evidence_level: primary
-    id: org.嘉裕環球-股
-    name: 嘉裕環球(股)
+    id: org.jiayuan-investment
+    name: 嘉元投資股份有限公司
     ranking_basis: unranked
     share_basis: null
     share_pct: null
     weight: 1
+  - as_of: '2026-09-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 嘉裕國際持有的間接子公司
+    details:
+    - 嘉裕國際持有的間接子公司
+    edge: ef25f07ac3530
+    evidence_level: primary
+    id: org.wuxi-hujia-garments
+    name: 無錫湖嘉服裝有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  suppliers:
+  - as_of: '2020-12-03'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 空軍運動服代工
+    details:
+    - 空軍運動服代工
+    edge: e3c720fee70bc
+    evidence_level: other
+    id: org.rui-ma
+    name: 銳鎷股份有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  transactions:
+  - amount: 美元10,500,000元
+    as_of: '2025-12-05'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 直接子公司現金減資
+    details:
+    - 直接子公司現金減資
+    edge: e9e60b25a724f
+    event_date: '2025-12-01'
+    events:
+    - amount: 美元10,500,000元
+      detail: 直接子公司現金減資
+      event_date: '2025-12-01'
+    evidence_level: primary
+    id: org.carnival-international-bvi
+    name: 英屬維京群島嘉裕國際有限公司
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: 人民幣50,000,000元
+    as_of: '2026-01-17'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 間接子公司現金減資
+    details:
+    - 間接子公司現金減資
+    - 間接子公司完成清算
+    edge: eadb6718abb37
+    event_date: '2025-05-07'
+    events:
+    - amount: 人民幣50,000,000元
+      detail: 間接子公司現金減資
+      event_date: '2025-05-07'
+    - amount: null
+      detail: 間接子公司完成清算
+      event_date: null
+    evidence_level: primary
+    id: org.carnival-international-trade-shanghai
+    name: 凱納爾國際貿易(上海)有限公司
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: 新臺幣103,500仟元整（未稅）
+    as_of: '2021-07-02'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 出售臺灣Armani代理業務相關資產
+    details:
+    - 出售臺灣Armani代理業務相關資產
+    edge: e36d72ac235a8
+    event_date: '2021-07-02'
+    events:
+    - amount: 新臺幣103,500仟元整（未稅）
+      detail: 出售臺灣Armani代理業務相關資產
+      event_date: '2021-07-02'
+    evidence_level: primary
+    id: org.tai-yuen-textile
+    name: 台元紡織股份有限公司
+    ranking_basis: unranked
+    role: seller
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: 美元8,400,000元
+    as_of: '2025-09-09'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 間接子公司現金減資
+    details:
+    - 間接子公司現金減資
+    edge: e0abed3a8f143
+    event_date: '2025-06-30'
+    events:
+    - amount: 美元8,400,000元
+      detail: 間接子公司現金減資
+      event_date: '2025-06-30'
+    evidence_level: primary
+    id: org.wuxi-hujia-garments
+    name: 無錫湖嘉服裝有限公司
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+unresolved_mentions:
+- 2025年年報匿名列示的A客戶、B客戶與C客戶
+- 2025年年報匿名列示的甲廠商與乙廠商
+- 永續報告書所述國內外布料廠、成衣副料供應商與外部加工廠
+- 2025年嘉裕國際體系海外房產處分的買方
 website: https://www.carnival.com.tw/index.php?lang=tw
 tax_id: '11825825'
 incorporated: '1969-12-12'
 listed: '1976-12-28'
-as_of: '2026-10-24'
+as_of: '2026-12-29'
 confidence: ai_cross_checked
 has_research: true
 evidence:
-  tw.1417#e1:
-    locator: 第44頁，產業上、中、下游之關聯性與公司定位
-    published_date: '2026-03-31'
-    publisher: 嘉裕股份有限公司（FinancialFilings轉錄）
-    quote_check: unreachable
-    title: 嘉裕股份有限公司2025年報
-    url: https://financialfilings.com/filings/carnival-1417/annual-report/2026/35208163/
-  tw.1417#e10:
-    locator: 第40頁，轉投資事業持股表／本公司投資欄，基準日2025-12-31
-    published_date: '2026-03-31'
-    publisher: 嘉裕股份有限公司（FinancialFilings轉錄）
-    quote_check: unreachable
-    title: 嘉裕股份有限公司2025年報
-    url: https://financialfilings.com/filings/carnival-1417/annual-report/2026/35208163/
-  tw.1417#e11:
-    locator: 第40頁，轉投資事業持股表／本公司投資欄，基準日2025-12-31
-    published_date: '2026-03-31'
-    publisher: 嘉裕股份有限公司（FinancialFilings轉錄）
-    quote_check: unreachable
-    title: 嘉裕股份有限公司2025年報
-    url: https://financialfilings.com/filings/carnival-1417/annual-report/2026/35208163/
-  tw.1417#e12:
-    locator: 第40頁，轉投資事業持股表／本公司投資欄，基準日2025-12-31
-    published_date: '2026-03-31'
-    publisher: 嘉裕股份有限公司（FinancialFilings轉錄）
-    quote_check: unreachable
-    title: 嘉裕股份有限公司2025年報
-    url: https://financialfilings.com/filings/carnival-1417/annual-report/2026/35208163/
-  tw.1417#e13:
-    locator: 第40頁，轉投資事業持股表／本公司投資欄，基準日2025-12-31
-    published_date: '2026-03-31'
-    publisher: 嘉裕股份有限公司（FinancialFilings轉錄）
-    quote_check: unreachable
-    title: 嘉裕股份有限公司2025年報
-    url: https://financialfilings.com/filings/carnival-1417/annual-report/2026/35208163/
-  tw.1417#e2:
+  tw.1417#e01:
     locator: 第43頁，所營事業營業比重及公司目前之商品
-    published_date: '2026-03-31'
-    publisher: 嘉裕股份有限公司（FinancialFilings轉錄）
+    published_date: '2026-04-22'
+    publisher: 嘉裕股份有限公司
     quote_check: unreachable
-    title: 嘉裕股份有限公司2025年報
+    title: 嘉裕股份有限公司一一四年度年報
     url: https://financialfilings.com/filings/carnival-1417/annual-report/2026/35208163/
-  tw.1417#e3:
+  tw.1417#e02:
+    locator: 會計師查核報告，關鍵查核事項「團體制服收入之發生」
+    published_date: '2026-03-16'
+    publisher: 嘉裕股份有限公司
+    quote_check: unreachable
+    title: 嘉裕股份有限公司民國114及113年度個體財務報告暨會計師查核報告
+    url: https://financialfilings.com/filings/carnival-1417/annual-report/2026/33252361/
+  tw.1417#e03:
+    locator: 第4頁，公司簡介
+    published_date: '2026-11-19'
+    publisher: 嘉裕股份有限公司
+    quote_check: unreachable
+    title: 嘉裕2026年法人說明會簡報
+    url: https://financialfilings.com/filings/carnival-1417/investor-presentation/2026/76383834/
+  tw.1417#e04:
     locator: 品牌起源
     published_date: null
     publisher: 嘉裕股份有限公司
     quote_check: found
     title: 關於嘉裕介紹
     url: https://www.carnival.com.tw/article.php?lang=tw&tb=16
-  tw.1417#e4:
-    locator: 服務項目／MTM 量身訂製服務
-    published_date: null
+  tw.1417#e05:
+    locator: 第7頁，產出物流與市場行銷
+    published_date: '2026-08-14'
     publisher: 嘉裕股份有限公司
     quote_check: found
-    title: 關於嘉裕介紹
-    url: https://www.carnival.com.tw/article.php?lang=tw&tb=16
-  tw.1417#e5:
-    locator: 服裝系列選單
-    published_date: null
-    publisher: 嘉裕股份有限公司
-    quote_check: not_found
-    title: 男士西裝與服裝系列
-    url: https://www.carnival.com.tw/product.php?lang=tw&tb=1
-  tw.1417#e6:
-    locator: 品牌起源
-    published_date: null
+    title: 嘉裕股份有限公司2025年度永續報告書
+    url: https://www.yulon-group.com/resource/20261008095736523.pdf#page=7
+  tw.1417#e06:
+    locator: 第7頁，價值鏈與主要營運活動
+    published_date: '2026-08-14'
     publisher: 嘉裕股份有限公司
     quote_check: found
-    title: 關於嘉裕介紹
-    url: https://www.carnival.com.tw/article.php?lang=tw&tb=16
-  tw.1417#e7:
-    locator: Golf 高爾夫系列
-    published_date: null
+    title: 嘉裕股份有限公司2025年度永續報告書
+    url: https://www.yulon-group.com/resource/20261008095736523.pdf#page=7
+  tw.1417#e07:
+    locator: 第6頁，2026年前三季經營成果重點
+    published_date: '2026-11-19'
+    publisher: 嘉裕股份有限公司
+    quote_check: unreachable
+    title: 嘉裕2026年法人說明會簡報
+    url: https://financialfilings.com/filings/carnival-1417/investor-presentation/2026/76383834/
+  tw.1417#e08:
+    locator: 第39頁，附註三十部門資訊，部門營收表及註一
+    published_date: '2026-11-11'
+    publisher: 嘉裕股份有限公司
+    quote_check: unreachable
+    title: 嘉裕股份有限公司及子公司民國115及114年第3季合併財務報告
+    url: https://financialfilings.com/filings/carnival-1417/interim-quarterly-report/2026/76130367/
+  tw.1417#e09:
+    locator: 第19頁，附註十四投資性不動產
+    published_date: '2026-11-11'
+    publisher: 嘉裕股份有限公司
+    quote_check: unreachable
+    title: 嘉裕股份有限公司及子公司民國115及114年第3季合併財務報告
+    url: https://financialfilings.com/filings/carnival-1417/interim-quarterly-report/2026/76130367/
+  tw.1417#e10:
+    locator: 第7頁，生產與客製
+    published_date: '2026-08-14'
     publisher: 嘉裕股份有限公司
     quote_check: found
-    title: Carnival 嘉裕西服
-    url: https://www.carnival.com.tw/index.php?lang=tw
-  tw.1417#e8:
-    locator: 關於我們
+    title: 嘉裕股份有限公司2025年度永續報告書
+    url: https://www.yulon-group.com/resource/20261008095736523.pdf#page=7
+  tw.1417#e11:
+    locator: 第2頁，國軍服裝供售站正式營運
+    published_date: '2021-05-10'
+    publisher: 國防部
+    quote_check: found
+    title: 國軍服裝供售站及副食供應站執行現況暨現地實務驗證報告
+    url: https://ppg.ly.gov.tw/ppg/SittingAttachment/download/2021050724/24722190010002581000.pdf#page=7
+  tw.1417#e12:
+    locator: 正文首二段，嘉裕新聞稿與共同投標名單
+    published_date: '2020-09-09'
+    publisher: 中央社
+    quote_check: found
+    title: 嘉裕取得海空軍標案 估挹注營收20億元
+    url: https://www.cna.com.tw/news/afe/202009090172.aspx
+  tw.1417#e13:
+    locator: 案號PA13455P018，決標摘要及得標廠商
     published_date: null
+    publisher: 台灣政府採購與標案情報站
+    quote_check: found
+    title: 短式風衣夾克乙項
+    url: https://cf.ezbid.tw/detail/3.5.48/PA13455P018
+  tw.1417#e14:
+    locator: 相關得標案件，2024年11月15日公告列，發標機關為國防部海軍司令部
+    published_date: null
+    publisher: 開放政府標案
+    quote_check: found
+    title: 嘉裕股份有限公司得標案件
+    url: https://pcc.mlwmlw.org/merchants/11825825
+  tw.1417#e15:
+    locator: 公告日期114/03/21，114年度勤務服裝及勤務鞋等2組採購案
+    published_date: null
+    publisher: 台灣標案網
+    quote_check: found
+    title: 投標廠商寬鼎開發股份有限公司之案件公告
+    url: https://bid.twincn.com/c.aspx?fd_order=0&fd_sel=0&sn=152716
+  tw.1417#e16:
+    locator: 案號1150600190，決標結果
+    published_date: '2026-08-20'
+    publisher: 台灣採購公報網
+    quote_check: found
+    title: 立法院「115年度購置接待訪賓公關人員制服採購案」決標資訊
+    url: https://www.taiwanbuying.com.tw/ShowCCDetailOri.ASP?RecNo=5330966
+  tw.1417#e17:
+    locator: 公開資訊觀測站重大訊息全文轉載，公司名稱及澄清內容
+    published_date: '2020-09-10'
+    publisher: 興采實業股份有限公司
+    quote_check: unreachable
+    title: 興采代子公司神采時尚澄清109年9月10日媒體報導
+    url: https://www.1458.com.tw/newsD137738.html
+  tw.1417#e18:
+    locator: 公司基本資料
+    published_date: null
+    publisher: 經濟部
+    quote_check: unreachable
+    title: 數博整合股份有限公司商工登記
+    url: https://findbiz.nat.gov.tw/fts/company/12642459?fhl=en
+  tw.1417#e19:
+    locator: 正文首段
+    published_date: '2018-09-14'
+    publisher: 中央社
+    quote_check: found
+    title: 興采董座穿自家研發超彈西裝 泳渡日月潭
+    url: https://www.cna.com.tw/news/afe/201809140051.aspx
+  tw.1417#e20:
+    locator: 正文，機能性布料與西裝產品段落
+    published_date: '2019-08-22'
+    publisher: 蕃新聞
+    quote_check: found
+    title: 經典傳承半世紀 嘉裕攜手原創設計共創Halfme
+    url: https://n.yam.com/Article/20190822712071
+  tw.1417#e21:
+    locator: 乙、實體部分，採購合約與交易背景
+    published_date: '2024-03-06'
+    publisher: 臺灣臺北地方法院
+    quote_check: found
+    title: 臺灣臺北地方法院111年度訴字第4826號民事判決
+    url: https://lawplayer.com/judgment/TPDV%2C111%2C%E8%A8%B4%2C4826%2C20240306%2C2_31870db7bca1f4727f660fbc8c05dbe01921295c
+  tw.1417#e22:
+    locator: 附註一，公司沿革
+    published_date: '2026-11-11'
+    publisher: 嘉裕股份有限公司
+    quote_check: unreachable
+    title: 嘉裕股份有限公司及子公司民國115及114年第3季合併財務報告
+    url: https://financialfilings.com/filings/carnival-1417/interim-quarterly-report/2026/76130367/
+  tw.1417#e23:
+    locator: 第17頁，附註十一列入合併財務報告之子公司，嘉裕海外、嘉裕環球、嘉裕國際、嘉元投資及CARNIVAL HOLDINGS各列
+    published_date: '2026-11-11'
+    publisher: 嘉裕股份有限公司
+    quote_check: unreachable
+    title: 嘉裕股份有限公司及子公司民國115及114年第3季合併財務報告
+    url: https://financialfilings.com/filings/carnival-1417/interim-quarterly-report/2026/76130367/
+  tw.1417#e24:
+    locator: 第17頁，附註十一，無錫湖嘉持股列及說明(4)、(5)
+    published_date: '2026-11-11'
+    publisher: 嘉裕股份有限公司
+    quote_check: unreachable
+    title: 嘉裕股份有限公司及子公司民國115及114年第3季合併財務報告
+    url: https://financialfilings.com/filings/carnival-1417/interim-quarterly-report/2026/76130367/
+  tw.1417#e25:
+    locator: 公開資訊觀測站重大訊息全文轉載，減資緣由與金額
+    published_date: '2025-06-30'
     publisher: 嘉裕股份有限公司
     quote_check: found
-    title: 團體制服訂製
-    url: https://www.carnival.com.tw/article_d.php?id=1&lang=tw&tb=2
-  tw.1417#e9:
-    locator: 團體制服產品介紹
+    title: 嘉裕代重要子公司無錫湖嘉服裝有限公司公告股東會決議通過辦理現金減資
+    url: https://wealth.firstbank.com.tw/investment-tips/trend-insight/news/news-detail?id=%7BA6710CB9-37F1-4EFC-BFC2-5D8B40F875C8%7D
+  tw.1417#e26:
+    locator: 公司全名、已發行股數及董監事所代表法人
     published_date: null
+    publisher: 公司資訊網
+    quote_check: found
+    title: 嘉元投資股份有限公司公司登記資料
+    url: https://tw-company.info/company/27995803
+  tw.1417#e27:
+    locator: 第17頁，附註十一說明(3)
+    published_date: '2026-11-11'
     publisher: 嘉裕股份有限公司
-    quote_check: not_found
-    title: 團體制服訂製
-    url: https://www.carnival.com.tw/article_d.php?id=1&lang=tw&tb=2
+    quote_check: unreachable
+    title: 嘉裕股份有限公司及子公司民國115及114年第3季合併財務報告
+    url: https://financialfilings.com/filings/carnival-1417/interim-quarterly-report/2026/76130367/
+  tw.1417#e28:
+    locator: 第7頁，品牌經營與代理
+    published_date: '2026-08-14'
+    publisher: 嘉裕股份有限公司
+    quote_check: found
+    title: 嘉裕股份有限公司2025年度永續報告書
+    url: https://www.yulon-group.com/resource/20261008095736523.pdf#page=7
+  tw.1417#e29:
+    locator: 公開資訊觀測站重大訊息全文轉載，減資緣由及金額
+    published_date: '2025-05-08'
+    publisher: 嘉裕股份有限公司
+    quote_check: found
+    title: 嘉裕代重要子公司凱納爾國際貿易(上海)有限公司公告現金減資
+    url: https://wealth.firstbank.com.tw/investment-tips/trend-insight/news/news-detail?id=%7B89CA62BF-A5E4-465B-8650-8B2A3D699787%7D
+  tw.1417#e30:
+    locator: 公開資訊觀測站重大訊息全文轉載，減資緣由與金額
+    published_date: '2025-12-02'
+    publisher: 嘉裕股份有限公司
+    quote_check: found
+    title: 嘉裕代重要子公司英屬維京群島嘉裕國際有限公司公告董事會決議通過辦理現金減資
+    url: https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=67c59439-c6a9-4873-b809-ff85bc74be64&c=MB06
+  tw.1417#e33:
+    locator: 正文首段
+    published_date: '2021-07-02'
+    publisher: 鉅亨網
+    quote_check: found
+    title: 嘉裕結束台灣Armani代理業務 以1.03億元轉讓台元紡織
+    url: https://m.cnyes.com/news/id/4670170?exp=a
+  tw.1417#e34:
+    locator: 公開資訊觀測站重大訊息全文轉載，交易對價及相對人
+    published_date: '2021-07-02'
+    publisher: 嘉裕股份有限公司
+    quote_check: unreachable
+    title: 本公司董事會決議結束Armani代理業務並出售相關資產事宜
+    url: https://www.1458.com.tw/newsD188813.html

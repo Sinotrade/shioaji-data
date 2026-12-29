@@ -4,10 +4,10 @@
 
 - 英文：CoWoS Advanced Packaging
 - 別名：CoWoS、先進封裝、2.5D 封裝
-- 成員：77 家
+- 成員：80 家
 - 完整成員與證據見同目錄同名 YAML，或 themes.json
 
-## 設備（上游，46 家）
+## 設備（上游，47 家）
 
 | 代號 | 名稱 | 說明 |
 | --- | --- | --- |
@@ -29,6 +29,7 @@
 | [4526](../companies/4526.md) | 東台 | CoWoS-L雷射加工設備 |
 | [4542](../companies/4542.md) | 科嶠 | CoWoS用Panel FOUP清洗設備 |
 | [4576](../companies/4576.md) | 大銀微系統 | CoWoS設備用精密定位方案 |
+| [4584](../companies/4584.md) | 君帆 | CoWoS濕式製程設備用氣壓缸 |
 | [5443](../companies/5443.md) | 均豪 | CoWoS相關AOI光學檢測設備開發 |
 | [6166](../companies/6166.md) | 凌華 | CoWoS製程運動控制與光學檢測方案 |
 | [6187](../companies/6187.md) | 萬潤 | CoWoS先進封裝製程設備 |
@@ -36,7 +37,7 @@
 | [6207](../companies/6207.md) | 雷科 | 代理SMT檢測設備用於CoWoS製程 |
 | [6425](../companies/6425.md) | 易發 | CoWoS 先進封裝製程設備 |
 | [6438](../companies/6438.md) | 迅得 | CoWoS晶圓機器人傳輸技術 |
-| [6570](../companies/6570.md) | 維田 | CoWoS設備控制器嵌入式系統 |
+| [6570](../companies/6570.md) | 維田 | CoWoS 設備控制器的嵌入式運算硬體 |
 | [6640](../companies/6640.md) | 均華 | CoWoS先進封裝製程設備 |
 | [6658](../companies/6658.md) | 聯策 | CoWoS 製程缺陷檢測設備 |
 | [6664](../companies/6664.md) | 群翊 | CoWoS相關製程設備 |
@@ -58,15 +59,17 @@
 | [7856](../companies/7856.md) | 漢測 | CoWoS相關回焊設備 |
 | [8070](../companies/8070.md) | 長華* | CoWoS製程相關日本封裝設備代理引進 |
 
-## 材料與載板（上游，18 家）
+## 材料與載板（上游，20 家）
 
 | 代號 | 名稱 | 說明 |
 | --- | --- | --- |
 | [1710](../companies/1710.md) | 東聯 | 支援CoWoS封裝需求的電子應用化學品 |
 | [1727](../companies/1727.md) | 中華化 | CoWoS顯影液及金屬蝕刻液布局 |
 | [3010](../companies/3010.md) | 華立 | 新一代CoWoS材料驗證與測試 |
+| [3467](../companies/3467.md) | 台灣精材 | 先進封裝陶瓷材料與嵌入式陶瓷載板 |
 | [3532](../companies/3532.md) | 台勝科 | CoWoS相關interposer晶圓材料送樣 |
 | [3680](../companies/3680.md) | 家登 | CoWoS系列製程載具 |
+| [4741](../companies/4741.md) | 泓瀚 | CoWoS先進封裝助焊劑材料研發 |
 | [4755](../companies/4755.md) | 三福化 | CoWoS製程化學材料 |
 | [4760](../companies/4760.md) | 勤凱科技 | CoWoS散熱介面材料 |
 | [5234](../companies/5234.md) | 達興材料 | CoWoS先進封裝用材料 |

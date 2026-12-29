@@ -18,55 +18,124 @@ industry:
   l3_name: 陸運與交通服務
   l3_name_en: Land Transport & Mobility Services
 primary_chain_position: not_applicable
-summary_short: 以貨櫃內陸運輸、重機件運輸及吊裝為主，另經營洋酒與油氣銷售。
-summary_long: 陸海以貨櫃內陸運輸為主要收入來源，2025年占營收57%；重機件運輸及吊裝占16%，洋酒進口與油氣站銷貨占22%，倉儲及租賃占5%。貨櫃服務包括航商船邊作業、跨區轉運及貨主進出口貨櫃運送。重機件業務處理超長、超寬、超高及超重貨物，提供路線調查、運輸規劃、許可申請及吊裝，並結合沿海拖駁船運輸。集團另有太陽能發電相關業務，旗下子公司包括從事洋酒食品進出口的陸海洋行，以及從事發電及能源技術服務的陸海天新。
+summary_short: 以進出口貨櫃內陸運輸為最大營收來源，另承作重機件運輸、吊裝及沿海拖駁。
+summary_long: 陸海以貨櫃內陸運輸為主，提供港口船邊作業、跨區轉運及貨主進出口貨櫃拖運。2025年合併外部營收以運輸部門占56.69%為最大，機件運輸與吊裝部門占17.04%，其餘來自油氣、洋酒進口貿易及其他業務。重件服務涵蓋路線規劃、沿海拖駁及吊裝，應用於電廠機組、離岸風電設備及軌道車輛。陸海曾受台電委託運輸及吊裝興達電廠燃氣機組，並於2026年完成台灣高鐵首組N700ST列車的碼頭卸載與陸運。集團與台灣中油訂有油品及液化石油氣採購合約，子公司陸海洋行經營洋酒進口代理。
 segments:
 - evidence_ids:
-  - e1
-  id: seg_container
-  name: 貨櫃內陸運輸業務
+  - e01
+  - e02
+  id: container_transport
+  name: 運輸部門（以貨櫃內陸運輸為主）
   period: '2025'
-  revenue_share_pct: 57
+  revenue_share_pct: 56.69
 - evidence_ids:
-  - e1
-  id: seg_heavy
-  name: 重機件運輸及吊裝業務
+  - e01
+  - e03
+  id: heavy_transport
+  name: 機件運輸與吊裝部門
   period: '2025'
-  revenue_share_pct: 16
+  revenue_share_pct: 17.04
 - evidence_ids:
-  - e1
-  id: seg_sales
-  name: 銷貨收入（洋酒進口、油氣站）
+  - e01
+  - e08
+  id: fuel
+  name: 液化石油部門
   period: '2025'
-  revenue_share_pct: 22
+  revenue_share_pct: 13.66
 - evidence_ids:
-  - e1
-  id: seg_warehouse_rental
-  name: 倉儲業務、租賃收入
+  - e01
+  - e11
+  id: wine
+  name: 洋酒進口貿易部門
   period: '2025'
-  revenue_share_pct: 5
+  revenue_share_pct: 8.42
+- evidence_ids:
+  - e01
+  - e09
+  id: other
+  name: 其他部門（含租賃、倉租及售電）
+  period: '2025'
+  revenue_share_pct: 4.19
 relations:
-  subsidiaries:
-  - as_of: '2026-03-31'
+  customers:
+  - as_of: 2024-12
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 再生能源發電設備子公司
+    detail: 觀塘液化天然氣接收站設備運輸及吊裝
     details:
-    - 再生能源發電設備子公司
-    edge: ec5533ca4ef22
+    - 觀塘液化天然氣接收站設備運輸及吊裝
+    edge: ebb745cde00f7
     evidence_level: primary
-    id: org.chiayi-new-energy
-    name: 嘉新能源股份有限公司
+    id: org.cpc-corporation-taiwan
+    name: 台灣中油
     ranking_basis: unranked
     share_basis: null
     share_pct: null
     weight: 1
-  - as_of: '2026-03-31'
+  - as_of: 2024-06
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 專業投資子公司
+    detail: 興達電廠燃氣機組運輸與吊裝
     details:
-    - 專業投資子公司
+    - 興達電廠燃氣機組運輸與吊裝
+    edge: e82214bda8c4e
+    evidence_level: primary
+    id: org.taipower
+    name: 台灣電力公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2004-09-23'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 歷史貨櫃內陸運輸合約
+    details:
+    - 歷史貨櫃內陸運輸合約
+    edge: e12403022dd8d
+    evidence_level: primary
+    id: tw.2609
+    name: 陽明
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2025-12-31'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 勞務銷售及營業租賃
+    details:
+    - 勞務銷售及營業租賃
+    edge: e187d1d202b66
+    evidence_level: primary
+    id: tw.7783
+    name: 佳運重機械工程股份有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  partners:
+  - as_of: 2025-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 重機件運輸及吊裝策略聯盟
+    details:
+    - 重機件運輸及吊裝策略聯盟
+    edge: ec96739fd1520
+    evidence_level: primary
+    id: tw.7783
+    name: 佳運重機械工程股份有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  subsidiaries:
+  - as_of: '2025-12-31'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 境外投資控股
+    details:
+    - 境外投資控股
     edge: eb54c64ec1b9b
     evidence_level: primary
     id: org.eternal-full-enterprise
@@ -75,29 +144,43 @@ relations:
     share_basis: null
     share_pct: null
     weight: 1
-  - as_of: '2026-03-31'
+  - as_of: '2025-12-31'
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 直接持有全部股權之子公司
+    detail: 再生能源發電設備
     details:
-    - 直接持有全部股權之子公司
-    edge: ee50d33482903
+    - 再生能源發電設備
+    edge: e80b17f688767
     evidence_level: primary
-    id: org.new-anho-gas-station
-    name: 新安和加氣站股份有限公司
+    id: org.jia-xin-renewable-energy
+    name: 嘉新能源股份有限公司
     ranking_basis: unranked
     share_basis: null
     share_pct: null
     weight: 1
-  - as_of: '2026-03-31'
+  - as_of: '2025-12-31'
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 發電及能源技術服務子公司
+    detail: 越南運輸及吊裝設備
     details:
-    - 發電及能源技術服務子公司
-    edge: ebd5c682de41d
+    - 越南運輸及吊裝設備
+    edge: ef7f5661796b3
     evidence_level: primary
-    id: org.sea-land-sinogreenergy
+    id: org.sea-and-land-formosa
+    name: CTY TNHH Sea and Land Formosa
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2025-12-31'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 發電及能源技術服務
+    details:
+    - 發電及能源技術服務
+    edge: ec8769b210415
+    evidence_level: primary
+    id: org.sea-land-tianxin
     name: 陸海天新股份有限公司
     ranking_basis: unranked
     share_basis: null
@@ -106,92 +189,457 @@ relations:
   - as_of: '2026-03-31'
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 洋酒食品進出口子公司
+    detail: 洋酒食品進出口與代理
     details:
-    - 洋酒食品進出口子公司
-    edge: e1fc929402282
+    - 洋酒食品進出口與代理
+    edge: e52772794a773
     evidence_level: primary
-    id: org.sea-land-wine-spirits
+    id: org.sea-land-wine
     name: 陸海洋行股份有限公司
     ranking_basis: unranked
     share_basis: null
     share_pct: null
     weight: 1
+  - as_of: '2025-12-31'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 石油製品批發及加氣站
+    details:
+    - 石油製品批發及加氣站
+    edge: e4a6400b0b788
+    evidence_level: primary
+    id: org.xin-an-he-gas-station
+    name: 新安和加氣站股份有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  suppliers:
+  - as_of: '2026-03-31'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 油品及液化石油氣
+    details:
+    - 油品及液化石油氣
+    edge: e899a258fa160
+    evidence_level: primary
+    id: org.cpc-corporation-taiwan
+    name: 台灣中油
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2025-12-31'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 關聯企業勞務採購
+    details:
+    - 關聯企業勞務採購
+    edge: e43aa3b354816
+    evidence_level: primary
+    id: tw.7783
+    name: 佳運重機械工程股份有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  transactions:
+  - amount: 新臺幣6,000仟元
+    as_of: 2019-08
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 歷史股權投資
+    details:
+    - 歷史股權投資
+    edge: ef70054d1fa4f
+    event_date: null
+    events:
+    - amount: 新臺幣6,000仟元
+      detail: 歷史股權投資
+      event_date: null
+    evidence_level: primary
+    id: org.century-heavy-industry
+    name: 世紀重工國際股份有限公司
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: null
+    as_of: '2024-01-17'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 被投資合資公司解散
+    details:
+    - 被投資合資公司解散
+    edge: e4b5e8f019f1a
+    event_date: null
+    events:
+    - amount: null
+      detail: 被投資合資公司解散
+      event_date: null
+    evidence_level: primary
+    id: org.diancai-sea-land
+    name: 電才陸海股份有限公司
+    ranking_basis: unranked
+    role: party
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: 新臺幣6,466仟元
+    as_of: '2024-03-11'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 按持股比例認購子公司現金增資
+    details:
+    - 按持股比例認購子公司現金增資
+    edge: eeaf7a5cfeae5
+    event_date: '2024-03-11'
+    events:
+    - amount: 新臺幣6,466仟元
+      detail: 按持股比例認購子公司現金增資
+      event_date: '2024-03-11'
+    evidence_level: primary
+    id: org.sea-land-tianxin
+    name: 陸海天新股份有限公司
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: 新臺幣20,189仟元
+    as_of: 2025-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 出售全部盛禾能源持股
+    details:
+    - 出售全部盛禾能源持股
+    edge: e49ee709b1a80
+    event_date: null
+    events:
+    - amount: 新臺幣20,189仟元
+      detail: 出售全部盛禾能源持股
+      event_date: null
+    evidence_level: primary
+    id: org.sheng-he-energy
+    name: 盛禾能源股份有限公司
+    ranking_basis: unranked
+    role: seller
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: 新臺幣39,530仟元
+    as_of: 2025-07
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 出售全部天泰光電持股
+    details:
+    - 出售全部天泰光電持股
+    edge: e377dcc136863
+    event_date: null
+    events:
+    - amount: 新臺幣39,530仟元
+      detail: 出售全部天泰光電持股
+      event_date: null
+    evidence_level: primary
+    id: org.tien-tai-photovoltaic
+    name: 天泰光電股份有限公司
+    ranking_basis: unranked
+    role: seller
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: 新臺幣31,422仟元
+    as_of: 2025-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 出售全部英利國際持股
+    details:
+    - 出售全部英利國際持股
+    edge: eaa808db7b6b7
+    event_date: null
+    events:
+    - amount: 新臺幣31,422仟元
+      detail: 出售全部英利國際持股
+      event_date: null
+    evidence_level: primary
+    id: org.ying-li-international
+    name: 英利國際股份有限公司
+    ranking_basis: unranked
+    role: seller
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: 新臺幣25,002仟元
+    as_of: 2025-07
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 認購睿禾控股現金增資
+    details:
+    - 認購睿禾控股現金增資
+    edge: ee550fa21395d
+    event_date: null
+    events:
+    - amount: 新臺幣25,002仟元
+      detail: 認購睿禾控股現金增資
+      event_date: null
+    evidence_level: primary
+    id: tw.7944
+    name: 睿禾金碳股份有限公司
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+unresolved_mentions:
+- 2024年度機件運輸與吊裝部門的甲客戶
+- 貨櫃運輸服務中的中大型航商及進出口貨主
+- 離岸風電設備吊卸與運輸案的個別委託方
+- N700ST列車卸載與陸運服務的直接簽約方
+- 2025年新造拖船及駁船採購的造船合約簽約方
 website: www.sea-land.com.tw
 tax_id: 04927158
 incorporated: '1973-06-21'
 listed: '1997-01-25'
-as_of: '2026-10-24'
+as_of: '2026-12-29'
 confidence: ai_cross_checked
 has_research: true
 evidence:
-  tw.5603#e1:
-    locator: 第79頁，Main Business and Revenue Proportion，PDF第86頁
-    published_date: '2026-04-15'
+  tw.5603#e01:
+    locator: 第69頁，114年度部門外部收入表，依表列部門順序
+    published_date: '2026-03-11'
     publisher: 陸海股份有限公司
     quote_check: found
-    title: 2025 Annual Report
-    url: https://www.sea-land.com.tw/data/10000/upload/files/17803709731359.pdf
-  tw.5603#e10:
-    locator: 第15頁，附註四（三）列入合併財務報告之子公司
-    published_date: null
-    publisher: 陸海股份有限公司
-    quote_check: found
-    title: 民國115年及114年第一季合併財務報告
-    url: https://www.sea-land.com.tw/data/10000/upload/files/17785585108713.pdf
-  tw.5603#e2:
+    title: 114年度及113年度合併財務報告
+    url: https://www.sea-land.com.tw/upload/files/17745034774874.pdf#page=69
+  tw.5603#e02:
     locator: 主要業務內容
     published_date: null
     publisher: 陸海股份有限公司
     quote_check: found
     title: 貨櫃內陸運輸
-    url: https://www.sea-land.com.tw/zh-tw/business
-  tw.5603#e3:
+    url: https://www.sea-land.com.tw/zh-tw/business/8
+  tw.5603#e03:
     locator: 重機件運輸及吊裝
     published_date: null
     publisher: 陸海股份有限公司
     quote_check: found
     title: 重機件運輸介紹
     url: https://www.sea-land.com.tw/zh-tw/business02
-  tw.5603#e4:
-    locator: 沿海船舶運輸
-    published_date: null
-    publisher: 陸海股份有限公司
-    quote_check: found
-    title: 重機件運輸介紹
-    url: https://www.sea-land.com.tw/zh-tw/business02
-  tw.5603#e5:
-    locator: 第9頁，太陽能發電；報告註明2025年8月發行
+  tw.5603#e04:
+    locator: 印刷第7頁，重機件運輸及吊裝服務範疇
     published_date: null
     publisher: 陸海股份有限公司
     quote_check: found
     title: 2024年陸海股份有限公司永續報告書
-    url: https://www.sea-land.com.tw/upload/files/17561773580819.pdf
-  tw.5603#e6:
-    locator: 第15頁，附註四（三）列入合併財務報告之子公司
+    url: https://www.sea-land.com.tw/data/10000/upload/files/17561773580819.pdf#page=9
+  tw.5603#e05:
+    locator: 內文第一段
     published_date: null
     publisher: 陸海股份有限公司
     quote_check: found
-    title: 民國115年及114年第一季合併財務報告
-    url: https://www.sea-land.com.tw/data/10000/upload/files/17785585108713.pdf
-  tw.5603#e7:
-    locator: 第15頁，附註四（三）列入合併財務報告之子公司
+    title: 公司展現重件運輸實力　圓滿完成高鐵 N700ST 首組列車運輸
+    url: https://www.sea-land.com.tw/zh-tw/news/14
+  tw.5603#e06:
+    locator: 首張照片圖說
+    published_date: '2026-08-18'
+    publisher: 中央通訊社
+    quote_check: found
+    title: 高鐵N700ST深夜陸運　3車廂運抵燕巢總機廠
+    url: https://www.cna.com.tw/news/aloc/202608180078.aspx
+  tw.5603#e07:
+    locator: 印刷第10頁，實績一
     published_date: null
     publisher: 陸海股份有限公司
     quote_check: found
-    title: 民國115年及114年第一季合併財務報告
-    url: https://www.sea-land.com.tw/data/10000/upload/files/17785585108713.pdf
-  tw.5603#e8:
-    locator: 第15頁，附註四（三）列入合併財務報告之子公司
+    title: 2024年陸海股份有限公司永續報告書
+    url: https://www.sea-land.com.tw/upload/files/17561773580819.pdf#page=12
+  tw.5603#e08:
+    locator: 第42頁，重大或有負債及未認列之合約承諾
+    published_date: '2026-05-08'
+    publisher: 陸海股份有限公司
+    quote_check: found
+    title: 115年及114年第一季合併財務報告
+    url: https://www.sea-land.com.tw/data/10000/upload/files/17785585108713.pdf#page=42
+  tw.5603#e09:
+    locator: 第68頁，部門資訊
+    published_date: '2026-03-11'
+    publisher: 陸海股份有限公司
+    quote_check: found
+    title: 114年度及113年度合併財務報告
+    url: https://www.sea-land.com.tw/upload/files/17745034774874.pdf#page=68
+  tw.5603#e10:
+    locator: 太陽能發電廠
     published_date: null
     publisher: 陸海股份有限公司
     quote_check: found
-    title: 民國115年及114年第一季合併財務報告
-    url: https://www.sea-land.com.tw/data/10000/upload/files/17785585108713.pdf
-  tw.5603#e9:
-    locator: 第15頁，附註四（三）列入合併財務報告之子公司
+    title: 多角化事業
+    url: https://www.sea-land.com.tw/zh-tw/business04
+  tw.5603#e11:
+    locator: 第15頁，合併子公司表，陸海洋行列
+    published_date: '2026-05-08'
+    publisher: 陸海股份有限公司
+    quote_check: found
+    title: 115年及114年第一季合併財務報告
+    url: https://www.sea-land.com.tw/data/10000/upload/files/17785585108713.pdf#page=15
+  tw.5603#e12:
+    locator: 創業起步，1980年
     published_date: null
     publisher: 陸海股份有限公司
     quote_check: found
-    title: 民國115年及114年第一季合併財務報告
-    url: https://www.sea-land.com.tw/data/10000/upload/files/17785585108713.pdf
+    title: 歷史沿革
+    url: https://www.sea-land.com.tw/zh-tw/about03/all
+  tw.5603#e13:
+    locator: 創業及貨櫃業務段落
+    published_date: '2004-09-23'
+    publisher: 今周刊
+    quote_check: found
+    title: 陸海穩占「重機吊裝」龍頭 P.98
+    url: https://www.businesstoday.com.tw/article/category/183016/post/200409230021/
+  tw.5603#e14:
+    locator: 印刷第12頁，實績三
+    published_date: null
+    publisher: 陸海股份有限公司
+    quote_check: found
+    title: 2024年陸海股份有限公司永續報告書
+    url: https://www.sea-land.com.tw/upload/files/17561773580819.pdf#page=14
+  tw.5603#e15:
+    locator: 第54頁，勞務購買表，佳運重機械工程列
+    published_date: '2026-03-11'
+    publisher: 陸海股份有限公司
+    quote_check: unreachable
+    title: 114年度及113年度合併財務報告
+    url: https://www.sea-land.com.tw/upload/files/17745034774874.pdf#page=54
+  tw.5603#e16:
+    locator: 第54頁，勞務銷售及租賃收入表，佳運重機械工程列
+    published_date: '2026-03-11'
+    publisher: 陸海股份有限公司
+    quote_check: unreachable
+    title: 114年度及113年度合併財務報告
+    url: https://www.sea-land.com.tw/upload/files/17745034774874.pdf#page=54
+  tw.5603#e17:
+    locator: 追求卓越，2020年
+    published_date: null
+    publisher: 陸海股份有限公司
+    quote_check: found
+    title: 歷史沿革
+    url: https://www.sea-land.com.tw/zh-tw/about03/all
+  tw.5603#e18:
+    locator: 第19頁，合併子公司表，新安和加氣站列
+    published_date: '2026-03-11'
+    publisher: 陸海股份有限公司
+    quote_check: found
+    title: 114年度及113年度合併財務報告
+    url: https://www.sea-land.com.tw/upload/files/17745034774874.pdf#page=19
+  tw.5603#e19:
+    locator: 第19頁，合併子公司表，陸海天新列
+    published_date: '2026-03-11'
+    publisher: 陸海股份有限公司
+    quote_check: found
+    title: 114年度及113年度合併財務報告
+    url: https://www.sea-land.com.tw/upload/files/17745034774874.pdf#page=19
+  tw.5603#e20:
+    locator: 第19頁，合併子公司表，嘉新能源列
+    published_date: '2026-03-11'
+    publisher: 陸海股份有限公司
+    quote_check: found
+    title: 114年度及113年度合併財務報告
+    url: https://www.sea-land.com.tw/upload/files/17745034774874.pdf#page=19
+  tw.5603#e21:
+    locator: 第19頁，合併子公司表，Eternal Full、Glory Base及越南子公司各列
+    published_date: '2026-03-11'
+    publisher: 陸海股份有限公司
+    quote_check: found
+    title: 114年度及113年度合併財務報告
+    url: https://www.sea-land.com.tw/upload/files/17745034774874.pdf#page=19
+  tw.5603#e22:
+    locator: 附表二，Glory Base Group Ltd.所持有之越南公司列
+    published_date: '2026-03-11'
+    publisher: 陸海股份有限公司
+    quote_check: found
+    title: 114年度及113年度合併財務報告
+    url: https://www.sea-land.com.tw/upload/files/17745034774874.pdf#page=72
+  tw.5603#e23:
+    locator: 公告第1至3項
+    published_date: '2025-05-12'
+    publisher: 陸海股份有限公司（公開資訊觀測站重大訊息，MoneyDJ刊載）
+    quote_check: found
+    title: 陸海公告董事會決議資本支出案
+    url: https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=e6ead02f-d64c-4870-88a5-61b3d2134c86
+  tw.5603#e24:
+    locator: 公告第3項，預計投資金額
+    published_date: '2025-05-12'
+    publisher: 陸海股份有限公司（公開資訊觀測站重大訊息，MoneyDJ刊載）
+    quote_check: found
+    title: 陸海公告董事會決議資本支出案
+    url: https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=e6ead02f-d64c-4870-88a5-61b3d2134c86
+  tw.5603#e25:
+    locator: 第19頁，合併子公司表註1
+    published_date: '2026-03-11'
+    publisher: 陸海股份有限公司
+    quote_check: found
+    title: 114年度及113年度合併財務報告
+    url: https://www.sea-land.com.tw/upload/files/17745034774874.pdf#page=19
+  tw.5603#e26:
+    locator: 附註六，透過其他綜合損益按公允價值衡量之金融資產，第7點
+    published_date: '2026-05-08'
+    publisher: 陸海股份有限公司
+    quote_check: found
+    title: 115年及114年第一季合併財務報告
+    url: https://www.sea-land.com.tw/data/10000/upload/files/17785585108713.pdf#page=20
+  tw.5603#e27:
+    locator: 第29頁，附註六（二）第3點
+    published_date: '2026-03-11'
+    publisher: 陸海股份有限公司
+    quote_check: found
+    title: 114年度及113年度合併財務報告
+    url: https://www.sea-land.com.tw/upload/files/17745034774874.pdf#page=29
+  tw.5603#e28:
+    locator: 第29頁，附註六（二）第7點
+    published_date: '2026-03-11'
+    publisher: 陸海股份有限公司
+    quote_check: found
+    title: 114年度及113年度合併財務報告
+    url: https://www.sea-land.com.tw/upload/files/17745034774874.pdf#page=29
+  tw.5603#e29:
+    locator: 第29頁，附註六（二）第6點
+    published_date: '2026-03-11'
+    publisher: 陸海股份有限公司
+    quote_check: found
+    title: 114年度及113年度合併財務報告
+    url: https://www.sea-land.com.tw/upload/files/17745034774874.pdf#page=29
+  tw.5603#e30:
+    locator: 第58頁，或有事項，日本船運公司船舶合約
+    published_date: '2026-03-11'
+    publisher: 陸海股份有限公司
+    quote_check: found
+    title: 114年度及113年度合併財務報告
+    url: https://www.sea-land.com.tw/upload/files/17745034774874.pdf#page=58
+  tw.5603#e31:
+    locator: 第34頁，採用權益法之投資，合資項目附註
+    published_date: '2025-03-12'
+    publisher: 陸海股份有限公司
+    quote_check: found
+    title: 113年度及112年度合併財務報告
+    url: https://www.sea-land.com.tw/upload/files/17425370604321.pdf#page=34
+  tw.5603#e32:
+    locator: 第14頁，序號311，核准解散日期113年1月17日
+    published_date: '2024-02-05'
+    publisher: 經濟部商業發展署
+    quote_check: found
+    title: 113年01月公司解散登記清冊
+    url: https://serv.gcis.nat.gov.tw/pub/cmpy/reportAction.do?fileName=11301DOD.pdf&method=report&reportClass=cmpy&subPath=11301#page=14
+  tw.5603#e33:
+    locator: 第28頁，透過其他綜合損益按公允價值衡量之金融資產
+    published_date: null
+    publisher: 陸海股份有限公司
+    quote_check: found
+    title: 109年度及108年度個體財務報告
+    url: https://www.sea-land.com.tw/upload/files/1740379818829.pdf#page=28
+  tw.5603#e34:
+    locator: 附件，112年第一季合併財務報表附註，關聯企業投資
+    published_date: null
+    publisher: 世紀鋼鐵結構股份有限公司
+    quote_check: unreachable
+    title: 世紀鋼六公開說明書
+    url: https://www.osc.com.tw/Upload/20230712/%E4%B8%96%E7%B4%80%E9%8B%BC%E5%85%AD-%E5%85%AC%E9%96%8B%E8%AA%AA%E6%98%8E%E6%9B%B8.pdf#page=778

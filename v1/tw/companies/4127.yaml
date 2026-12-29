@@ -26,41 +26,99 @@ chain_stage:
   stage_name: 通路與醫療服務
   tier: downstream
 primary_chain_position: downstream
-summary_short: 銷售中西藥與保健商品，以電視購物為主要營收通路。
-summary_long: 天良從事中西藥批發零售，透過電視購物、實體通路與電商銷售商品。依2025年1至9月法說會資料，電視購物占營收83%，實體通路占10%，電商占5%，其他占2%，收入主要來自電視購物。官網列示中藥天良救腎丹、西藥倍力骨膠囊250毫克，以及保健產品諾得清體素OCARB液態軟膠囊EXPLUS。天良持有諾得生技股份有限公司全部股權；依上曜2026年第二季合併財報，天良已納入其合併範圍，上曜為間接母公司。
+summary_short: 銷售中西藥、保健食品及生活商品，主要營收來自電視及電台購物。
+summary_long: 天良以「天良」、「諾得」等自有品牌銷售中西藥與保健食品，也外購食品、服飾及小家電販售。代表品項包括天良牌益腎保肝丸、諾得消炎治痛關節膜衣錠及諾得頂級紅麴膠囊，產品以委外生產為主。2025年電視及電台購物占營收83%，實體通路占9%，電商通路占6%，其他占2%。零售通路包括屈臣氏、康是美及momo購物網。天良於2025年通過投資諾得生技的計畫，截至2026年9月底持股100%。2026年6月，星雲電腦與世紀民生聯合公開收購天良普通股，星雲電腦透過股東表決權支持取得實質控制，成為直接母公司。
 segments:
 - evidence_ids:
-  - e3
-  id: seg.tv
-  name: 電視購物
-  period: 2025年1至9月
+  - e_channel_mix
+  id: tv_radio
+  name: 電視及電台購物
+  period: '2025'
   revenue_share_pct: 83
 - evidence_ids:
-  - e3
-  id: seg.physical
+  - e_channel_mix
+  id: physical
   name: 實體通路
-  period: 2025年1至9月
-  revenue_share_pct: 10
+  period: '2025'
+  revenue_share_pct: 9
 - evidence_ids:
-  - e3
-  id: seg.ecommerce
+  - e_channel_mix
+  id: ecommerce
   name: 電商通路
-  period: 2025年1至9月
-  revenue_share_pct: 5
+  period: '2025'
+  revenue_share_pct: 6
 - evidence_ids:
-  - e3
-  id: seg.other
+  - e_channel_mix
+  id: other
   name: 其他
-  period: 2025年1至9月
+  period: '2025'
   revenue_share_pct: 2
 relations:
-  parents:
-  - as_of: '2026-06-30'
+  customers:
+  - as_of: '2026-09-30'
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 間接母公司與上層合併控制方
+    detail: 關係人銷貨
     details:
-    - 間接母公司與上層合併控制方
+    - 關係人銷貨
+    edge: ec2398b1d89f2
+    evidence_level: primary
+    id: org.golden-phoenix-international
+    name: 金鳳凰國際實業股份有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-09-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 關係人銷貨
+    details:
+    - 關係人銷貨
+    edge: e3d9f0f69cdb5
+    evidence_level: primary
+    id: org.lihong
+    name: 利鴻股份有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2025-09-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 關係人銷貨
+    details:
+    - 關係人銷貨
+    edge: eb2fb09afba78
+    evidence_level: primary
+    id: org.ouyan-pharma
+    name: 歐研醫藥股份有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  parents:
+  - as_of: '2026-11-10'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 直接母公司
+    details:
+    - 直接母公司
+    - 保健食品及中西藥品銷售
+    edge: eeb63b963b868
+    evidence_level: primary
+    id: tw.8047
+    name: 星雲
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 2
+  - as_of: '2026-09-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 最終控制者
+    details:
+    - 最終控制者
     edge: e9d4e259ea0c3
     evidence_level: primary
     id: tw.1316
@@ -69,36 +127,390 @@ relations:
     share_basis: null
     share_pct: null
     weight: 1
-  - as_of: '2026-06-30'
+  - as_of: '2026-09-30'
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 具有控制力並納入合併的生技子公司
+    detail: 間接母公司
     details:
-    - 具有控制力並納入合併的生技子公司
-    edge: eeb63b963b868
+    - 間接母公司
+    edge: e3962b6cc6c90
     evidence_level: primary
-    id: tw.8047
-    name: 星雲
+    id: tw.5314
+    name: 世紀*
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  partners:
+  - as_of: '2026-12-16'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 康是美藥妝通路
+    details:
+    - 康是美藥妝通路
+    edge: ee1cc5ba23900
+    evidence_level: primary
+    id: org.cosmed
+    name: 統一生活事業股份有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-12-16'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 東森電視購物通路
+    details:
+    - 東森電視購物通路
+    edge: e57090b3e841e
+    evidence_level: primary
+    id: org.etmall
+    name: 東森得易購股份有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-12-16'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: friDay購物保健食品銷售
+    details:
+    - friDay購物保健食品銷售
+    edge: e4b528b26ed2a
+    evidence_level: primary
+    id: org.fet-friday-shopping
+    name: 遠時數位科技股份有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-12-16'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 連鎖藥妝通路
+    details:
+    - 連鎖藥妝通路
+    edge: e7521f3d8099b
+    evidence_level: primary
+    id: org.japan-medical-taiwan
+    name: 日藥本舖股份有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-12-16'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 蝦皮購物保健食品銷售
+    details:
+    - 蝦皮購物保健食品銷售
+    edge: edf4ead86f11e
+    evidence_level: primary
+    id: org.shopee-taiwan
+    name: 新加坡商蝦皮娛樂電商有限公司台灣分公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-12-16'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: ViVa電視購物通路
+    details:
+    - ViVa電視購物通路
+    edge: e62ceac143d88
+    evidence_level: primary
+    id: org.viva-home-shopping
+    name: 美好家庭購物股份有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-12-16'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 連鎖藥妝銷售通路
+    details:
+    - 連鎖藥妝銷售通路
+    edge: e35666689486f
+    evidence_level: primary
+    id: org.watsons-taiwan
+    name: 台灣屈臣氏個人用品商店股份有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-12-16'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 丁丁連鎖藥妝通路
+    details:
+    - 丁丁連鎖藥妝通路
+    edge: e0603457bbdd3
+    evidence_level: primary
+    id: tw.6844
+    name: 諾貝兒
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-12-16'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: PChome保健食品銷售
+    details:
+    - PChome保健食品銷售
+    edge: e604593b6077b
+    evidence_level: primary
+    id: tw.8044
+    name: 網家
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-12-16'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: momo購物網保健食品銷售
+    details:
+    - momo購物網保健食品銷售
+    edge: e1accd8e05aa0
+    evidence_level: primary
+    id: tw.8454
+    name: 富邦媒
     ranking_basis: unranked
     share_basis: null
     share_pct: null
     weight: 1
   subsidiaries:
-  - as_of: '2026-06-30'
+  - as_of: '2026-09-30'
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 全資子公司
+    detail: 全資批發零售子公司
     details:
-    - 全資子公司
-    edge: ecd73acdf31fb
+    - 全資批發零售子公司
+    edge: e7fd9729f060e
     evidence_level: primary
-    id: org.諾得生技股份有限公司
+    id: org.noritle-biotech
     name: 諾得生技股份有限公司
     ranking_basis: unranked
     share_basis: null
     share_pct: null
     weight: 1
+  suppliers:
+  - as_of: '2026-09-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 關係人進貨
+    details:
+    - 關係人進貨
+    edge: e11d36596aadc
+    evidence_level: primary
+    id: org.golden-phoenix-international
+    name: 金鳳凰國際實業股份有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-09-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 關係人進貨
+    details:
+    - 關係人進貨
+    edge: ef2541fc09035
+    evidence_level: primary
+    id: org.lihong
+    name: 利鴻股份有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-09-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 廣告服務
+    details:
+    - 廣告服務
+    edge: e857fbe6273a1
+    evidence_level: primary
+    id: org.noritle-biotech
+    name: 諾得生技股份有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2026-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 諾得化痰清肺膏製造
+    details:
+    - 諾得化痰清肺膏製造
+    edge: ef89787168240
+    evidence_level: primary
+    id: org.shin-tai-herb-pharmaceutical
+    name: 昕泰生技製藥股份有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2026-08
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 諾得保肝膠囊70毫克委託製造
+    details:
+    - 諾得保肝膠囊70毫克委託製造
+    edge: e5d52094d8550
+    evidence_level: primary
+    id: org.welcan-pharmaceutical
+    name: 衛肯生技製藥股份有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
   transactions:
+  - amount: 新臺幣365,795,930元
+    as_of: '2026-08-04'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 2026年聯合公開收購天良普通股
+    details:
+    - 2026年聯合公開收購天良普通股
+    - 與子公司星雲聯合公開收購普通股
+    edge: e23472db20071
+    event_date: '2026-05-13'
+    events:
+    - amount: 每股現金對價新台幣32.71元
+      detail: 與子公司星雲聯合公開收購普通股
+      event_date: '2026-06-03'
+    - amount: 新臺幣365,795,930元
+      detail: 2026年聯合公開收購天良普通股
+      event_date: '2026-05-13'
+    evidence_level: primary
+    id: tw.5314
+    name: 世紀*
+    ranking_basis: unranked
+    role: seller
+    share_basis: null
+    share_pct: null
+    weight: 2
+  - amount: 新臺幣23,469,764元
+    as_of: '2026-12-02'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 南港辦公室使用權資產
+    details:
+    - 南港辦公室使用權資產
+    - 南港辦公室使用權資產轉租
+    edge: e2f1b6f982bca
+    event_date: '2026-11-10'
+    events:
+    - amount: 新臺幣23,469,764元
+      detail: 南港辦公室使用權資產
+      event_date: '2026-11-10'
+    - amount: 新臺幣23,469,764元
+      detail: 南港辦公室使用權資產轉租
+      event_date: '2026-10-28'
+    evidence_level: primary
+    id: tw.8047
+    name: 星雲
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 2
+  - amount: 新臺幣200,021,650元
+    as_of: '2026-06-10'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 2026年聯合公開收購天良普通股
+    details:
+    - 2026年聯合公開收購天良普通股
+    - 聯合公開收購天良普通股
+    edge: ea41bf16a7d9b
+    event_date: '2026-05-13'
+    events:
+    - amount: 新臺幣200,021,650元
+      detail: 2026年聯合公開收購天良普通股
+      event_date: '2026-05-13'
+    - amount: 新台幣200,022千元
+      detail: 聯合公開收購天良普通股
+      event_date: '2026-05-13'
+    evidence_level: primary
+    id: tw.8047
+    name: 星雲
+    ranking_basis: unranked
+    role: seller
+    share_basis: null
+    share_pct: null
+    weight: 2
+  - amount: 每股新臺幣16.80元
+    as_of: '2024-05-06'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 2024年聯合公開收購天良普通股
+    details:
+    - 2024年聯合公開收購天良普通股
+    edge: e3d2ed8cda1d3
+    event_date: '2024-03-15'
+    events:
+    - amount: 每股新臺幣16.80元
+      detail: 2024年聯合公開收購天良普通股
+      event_date: '2024-03-15'
+    evidence_level: primary
+    id: org.dingyou-health
+    name: 鼎祐健康事業股份有限公司
+    ranking_basis: unranked
+    role: seller
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: 新臺幣5,998.2萬元
+    as_of: '2026-09-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 子公司投資
+    details:
+    - 子公司投資
+    edge: ebe5399fc968a
+    event_date: '2025-02-18'
+    events:
+    - amount: 新臺幣5,998.2萬元
+      detail: 子公司投資
+      event_date: '2025-02-18'
+    evidence_level: primary
+    id: org.noritle-biotech
+    name: 諾得生技股份有限公司
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: 每股新臺幣16.80元
+    as_of: '2025-08-19'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 2024年聯合公開收購天良普通股
+    details:
+    - 2024年聯合公開收購天良普通股
+    - 2025年7月至8月增持天良普通股
+    edge: e09477341ae46
+    event_date: '2024-03-15'
+    events:
+    - amount: 新臺幣16,853,100元
+      detail: 2025年7月至8月增持天良普通股
+      event_date: '2025-08-19'
+    - amount: 每股新臺幣16.80元
+      detail: 2024年聯合公開收購天良普通股
+      event_date: '2024-03-15'
+    evidence_level: primary
+    id: org.taipei-zuoxiang
+    name: 臺北作想股份有限公司
+    ranking_basis: unranked
+    role: seller
+    share_basis: null
+    share_pct: null
+    weight: 1
   - amount: 新臺幣565,818千元
     as_of: 2026-06
     confidence: ai_cross_checked
@@ -120,88 +532,381 @@ relations:
     share_basis: null
     share_pct: null
     weight: 1
-  - amount: 每股現金對價新台幣32.71元
-    as_of: '2026-06-03'
-    confidence: ai_cross_checked
-    counterparty_shares: []
-    detail: 與子公司星雲聯合公開收購普通股
-    details:
-    - 與子公司星雲聯合公開收購普通股
-    edge: e23472db20071
-    event_date: '2026-06-03'
-    events:
-    - amount: 每股現金對價新台幣32.71元
-      detail: 與子公司星雲聯合公開收購普通股
-      event_date: '2026-06-03'
-    evidence_level: primary
-    id: tw.5314
-    name: 世紀*
-    ranking_basis: unranked
-    role: seller
-    share_basis: null
-    share_pct: null
-    weight: 1
+unresolved_mentions:
+- 2024年度銷貨表的A客戶
+- 2026年第一季銷貨表的B客戶
+- 2026年第一季進貨表的A廠商
+- 年報所述供應原料與產品的其他國內外廠商及代理商
+- 年報所述其他代工廠及合作廠
 website: www.tlb.com.tw
 tax_id: '85086859'
 incorporated: '1971-04-22'
 listed: '2005-07-29'
-as_of: '2026-10-23'
+as_of: '2026-12-29'
 confidence: ai_cross_checked
 has_research: true
 evidence:
-  tw.4127#e2:
-    locator: 成立起源及發展簡介，第一段
-    published_date: null
+  tw.4127#e_2024_announcement:
+    locator: 113年3月15日19時29分59秒公告主旨
+    published_date: '2024-03-15'
     publisher: 天良生物科技企業股份有限公司
     quote_check: found
-    title: 公司簡介
-    url: https://www.tlb.com.tw/公司簡介/
-  tw.4127#e3:
-    locator: 第12頁，銷售分析－通路，2025年1至9月
-    published_date: '2025-12-02'
+    title: 天良113年重大訊息
+    url: https://www.tlb.com.tw/%E9%87%8D%E5%A4%A7%E8%A8%8A%E6%81%AF-113%E5%B9%B4/
+  tw.4127#e_2024_price:
+    locator: 重大訊息，收購條件公平性
+    published_date: '2024-03-27'
     publisher: 天良生物科技企業股份有限公司
     quote_check: found
-    title: 2025年法人說明會
-    url: https://fcdn.goodq.top/caches/e4ea8cae70f24dbbb4e2862a84408668/aHR0cHM6Ly93d3cudGxiLmNvbS50dy9xZnktY29udGVudC91cGxvYWRzLzIwMjUvMTIvOWRlZmFmODRhMjI2OWMyOTE1YmZlN2MzZmZhM2RlNTMucGRm.pdf
-  tw.4127#e4:
-    locator: 產品名稱與分類
-    published_date: null
+    title: 天良公告鼎祐與臺北作想公開收購案審議委員會結果
+    url: https://news.cnyes.com/news/id/5506094
+  tw.4127#e_2024_tender:
+    locator: 原公告取得人資料及取得或增減之股數、日期及方式
+    published_date: '2024-05-10'
     publisher: 天良生物科技企業股份有限公司
-    quote_check: found
-    title: 天良救腎丹（還少丹減味）
-    url: https://www.tlb.com.tw/?post_type=products&page_id=15898/
-  tw.4127#e5:
-    locator: 產品名稱與西藥產品分類
-    published_date: null
+    quote_check: not_found
+    title: 天良代臺北作想與鼎祐健康事業公告取得股份
+    url: https://www.nstock.tw/news/article_m?id=169138
+  tw.4127#e_aug_taipei:
+    locator: 取得股數及資金來源
+    published_date: '2025-08-19'
     publisher: 天良生物科技企業股份有限公司
-    quote_check: found
-    title: 倍力骨膠囊250毫克（硫酸固可沙明）
-    url: https://www.tlb.com.tw/?post_type=products&page_id=15799/
-  tw.4127#e6:
-    locator: 產品名稱與保健產品分類
-    published_date: null
-    publisher: 天良生物科技企業股份有限公司
-    quote_check: found
-    title: 諾得清體素OCARB液態軟膠囊 EXPLUS
-    url: https://www.tlb.com.tw/?post_type=products&page_id=20822/
-  tw.4127#e7:
-    locator: 第5頁，公司沿革，諾得子公司
-    published_date: '2025-12-02'
-    publisher: 天良生物科技企業股份有限公司
-    quote_check: found
-    title: 2025年法人說明會
-    url: https://fcdn.goodq.top/caches/e4ea8cae70f24dbbb4e2862a84408668/aHR0cHM6Ly93d3cudGxiLmNvbS50dy9xZnktY29udGVudC91cGxvYWRzLzIwMjUvMTIvOWRlZmFmODRhMjI2OWMyOTE1YmZlN2MzZmZhM2RlNTMucGRm.pdf
-  tw.4127#e8:
-    locator: 列入合併財務報表之子公司，天良公司投資諾得生技之列，持股比例100.00%
-    published_date: '2026-08-14'
-    publisher: 上曜建設開發股份有限公司；FinancialFilings轉載
     quote_check: unreachable
-    title: 上曜建設開發股份有限公司2026年第二季合併財務報告
-    url: https://financialfilings.com/filings/sun-yad-1316/interim-quarterly-report/2026/60579976/
-  tw.4127#e9:
-    locator: 列入合併財務報表之子公司，世紀民生與星雲持有天良之列及註7
-    published_date: '2026-08-14'
-    publisher: 上曜建設開發股份有限公司；FinancialFilings轉載
+    title: 天良代臺北作想公告取得股份
+    url: https://tw.tradingview.com/news/reuters.com%2C2025-08-19%3Anewsml_MOP2MV7lf%3A0/
+  tw.4127#e_bonds_amortized:
+    locator: 附註六，按攤銷後成本衡量之金融資產
+    published_date: '2026-11-12'
+    publisher: 天良生物科技企業股份有限公司
     quote_check: unreachable
-    title: 上曜建設開發股份有限公司2026年第二季合併財務報告
-    url: https://financialfilings.com/filings/sun-yad-1316/interim-quarterly-report/2026/60579976/
+    title: 天良115年第三季合併財務報告
+    url: https://financialfilings.com/filings/company-525/interim-quarterly-report/2026/76173232/
+  tw.4127#e_bonds_fvoci:
+    locator: 附註六，透過其他綜合損益按公允價值衡量之金融資產
+    published_date: '2026-11-12'
+    publisher: 天良生物科技企業股份有限公司
+    quote_check: unreachable
+    title: 天良115年第三季合併財務報告
+    url: https://financialfilings.com/filings/company-525/interim-quarterly-report/2026/76173232/
+  tw.4127#e_brands:
+    locator: 第1頁，產品開發狀況
+    published_date: '2026-06-05'
+    publisher: 天良生物科技企業股份有限公司
+    quote_check: unreachable
+    title: 天良114年度年報
+    url: https://doc.twse.com.tw/pdf/2025_4127_20260625F04_20261222_133035.pdf#page=5
+  tw.4127#e_channel_mix:
+    locator: 第54頁，114年度營業比重
+    published_date: '2026-06-05'
+    publisher: 天良生物科技企業股份有限公司
+    quote_check: unreachable
+    title: 天良114年度年報
+    url: https://doc.twse.com.tw/pdf/2025_4127_20260625F04_20261222_133035.pdf#page=58
+  tw.4127#e_chinese:
+    locator: 中藥產品清單
+    published_date: null
+    publisher: 天良生物科技企業股份有限公司
+    quote_check: found
+    title: 天良中藥產品
+    url: https://www.tlb.com.tw/%E4%B8%AD%E8%97%A5%E7%94%A2%E5%93%81/
+  tw.4127#e_cosmed:
+    locator: 活動注意事項
+    published_date: null
+    publisher: 統一生活事業股份有限公司
+    quote_check: not_found
+    title: 康是美活動辦法
+    url: https://www.cosmed.com.tw/news_detail.aspx?id=3056
+  tw.4127#e_ecommerce:
+    locator: 第27頁，通路－網路電商
+    published_date: '2026-12-16'
+    publisher: 天良生物科技企業股份有限公司
+    quote_check: found
+    title: 天良2026年12月法人說明會簡報
+    url: https://mopsov.twse.com.tw/nas/STR/412720261216M001.pdf#page=27
+  tw.4127#e_etmall:
+    locator: 會員權益條款開頭
+    published_date: null
+    publisher: 東森得易購股份有限公司
+    quote_check: found
+    title: 東森購物會員權益
+    url: https://www.etmall.com.tw/HelpCenter/MemberRight
+  tw.4127#e_fda_leaflet:
+    locator: 製造廠及委託者資訊
+    published_date: null
+    publisher: 衛生福利部食品藥物管理署
+    quote_check: unreachable
+    title: 諾得保肝膠囊70毫克仿單
+    url: https://www.fda.gov.tw/tc/includes/GetFile.ashx?id=f636708418904788328&type=1#page=1
+  tw.4127#e_friday:
+    locator: 公司簡介
+    published_date: null
+    publisher: 遠東集團
+    quote_check: found
+    title: 遠時數位科技股份有限公司
+    url: https://www.feg.com.tw/tw/business/company.aspx?id=71
+  tw.4127#e_gcc_agreement:
+    locator: 重大訊息，主要內容
+    published_date: '2026-06-10'
+    publisher: 星雲電腦股份有限公司
+    quote_check: found
+    title: 星雲公告與世紀民生等股東簽署合作協議書
+    url: https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=0f2d4f16-6102-4f32-9f5a-7e781f567ff3
+  tw.4127#e_gcc_parent:
+    locator: 第25頁，關係人交易，註一
+    published_date: '2026-11-12'
+    publisher: 天良生物科技企業股份有限公司
+    quote_check: unreachable
+    title: 天良115年第三季合併財務報告
+    url: https://financialfilings.com/filings/company-525/interim-quarterly-report/2026/76173232/
+  tw.4127#e_gcc_takeover:
+    locator: 附註六，取得子公司
+    published_date: '2026-11-12'
+    publisher: 星雲電腦股份有限公司
+    quote_check: unreachable
+    title: 星雲電腦115年第三季合併財務報告
+    url: https://financialfilings.com/filings/great-computer-corporation/interim-quarterly-report/2026/76165350/
+  tw.4127#e_herb_license:
+    locator: 衛署成製014581，詳細資料，製造廠與藥商欄
+    published_date: null
+    publisher: 衛生福利部
+    quote_check: found
+    title: “天良”諾得化痰清肺膏中藥許可證
+    url: https://service.mohw.gov.tw/DOCMAP/CusSite/TCMLResultDetail.aspx?LICENUM=014581&LICEWORDID=03
+  tw.4127#e_jpmed:
+    locator: 公司名稱及智財局商標資料
+    published_date: null
+    publisher: 經濟部商業發展署
+    quote_check: unreachable
+    title: 日藥本舖股份有限公司商工登記資料
+    url: https://findbiz.nat.gov.tw/fts/company/53536349
+  tw.4127#e_lease:
+    locator: 重大訊息第1至6項，標的、事實發生日及交易相對人
+    published_date: '2026-11-10'
+    publisher: 天良生物科技企業股份有限公司
+    quote_check: found
+    title: 天良公告向關係人承租辦公室取得使用權資產
+    url: https://www.tenmz.com/stocks/4127/announcements/1151110-2
+  tw.4127#e_lease_correction:
+    locator: 重大訊息第3項，變動緣由及主要內容
+    published_date: '2026-12-02'
+    publisher: 天良生物科技企業股份有限公司
+    quote_check: found
+    title: 天良更正向星雲電腦承租辦公室的使用權資產金額
+    url: https://www.tenmz.com/stocks/4127/announcements/1151202-1
+  tw.4127#e_merchandise:
+    locator: 第1頁，產品開發狀況，外購商品段落
+    published_date: '2026-06-05'
+    publisher: 天良生物科技企業股份有限公司
+    quote_check: unreachable
+    title: 天良114年度年報
+    url: https://doc.twse.com.tw/pdf/2025_4127_20260625F04_20261222_133035.pdf#page=5
+  tw.4127#e_momo:
+    locator: 關於momo，公司介紹
+    published_date: null
+    publisher: 富邦媒體科技股份有限公司
+    quote_check: found
+    title: momo富邦媒體科技公司介紹
+    url: https://corp.momo.com.tw/about/aboutmomo/
+  tw.4127#e_myson_agreement:
+    locator: 重大訊息第2至5項
+    published_date: '2026-06-10'
+    publisher: 世紀民生科技股份有限公司
+    quote_check: found
+    title: 世紀民生公告與星雲電腦簽署合作協議
+    url: https://chbfund.moneydj.com/z/zf/zfz/zfzNStkCHB1_774D70CF-0267-491D-A89D-10FF7035E245.djhtm
+  tw.4127#e_ncc:
+    locator: 第3頁，編號20，天良生物科技企業股份有限公司列
+    published_date: null
+    publisher: 國家通訊傳播委員會
+    quote_check: found
+    title: 違反他機關相關法規核處一覽表
+    url: https://api.ncc.gov.tw/chncc/app/data/doc?aplistdn=undefined&detailNo=1&id=69&module=commonMessage18&preview=undefined&serno=51785_5118_news&type=s#page=3
+  tw.4127#e_norbel:
+    locator: 第5頁，企業基本資料
+    published_date: '2024-01-23'
+    publisher: 諾貝兒寶貝股份有限公司
+    quote_check: found
+    title: 諾貝兒寶貝上櫃前業績發表會簡報
+    url: https://www.norbelbaby.com.tw/InvestorZone/doc/twse_shareholder/%E4%B8%8A%E6%AB%83%E5%89%8D%E6%A5%AD%E7%B8%BE%E7%99%BC%E8%A1%A8%E6%9C%83%E7%B0%A1%E5%A0%B1-1130123%E4%B8%AD%E6%96%87.pdf#page=5
+  tw.4127#e_noritle_ads:
+    locator: 附表一，母子公司間業務關係及重要交易往來情形
+    published_date: '2026-11-12'
+    publisher: 天良生物科技企業股份有限公司
+    quote_check: unreachable
+    title: 天良115年第三季合併財務報告
+    url: https://financialfilings.com/filings/company-525/interim-quarterly-report/2026/76173232/
+  tw.4127#e_noritle_cost:
+    locator: 轉投資事業相關資訊，諾得生技列，單位新臺幣仟元
+    published_date: '2026-11-12'
+    publisher: 天良生物科技企業股份有限公司
+    quote_check: unreachable
+    title: 天良115年第三季合併財務報告
+    url: https://financialfilings.com/filings/company-525/interim-quarterly-report/2026/76173232/
+  tw.4127#e_noritle_invest:
+    locator: 重大訊息第1至4項，投資計畫及預計金額
+    published_date: '2025-02-18'
+    publisher: 天良生物科技企業股份有限公司
+    quote_check: found
+    title: 天良公告董事會決議投資諾得生技
+    url: https://news.cnyes.com/news/id/5865905
+  tw.4127#e_noritle_purpose:
+    locator: 重大訊息第6項，投資目的
+    published_date: '2025-02-18'
+    publisher: 天良生物科技企業股份有限公司
+    quote_check: found
+    title: 天良公告董事會決議投資諾得生技
+    url: https://news.cnyes.com/news/id/5865905
+  tw.4127#e_noritle_sub:
+    locator: 附註四，列入合併財務報告的子公司
+    published_date: '2026-11-12'
+    publisher: 天良生物科技企業股份有限公司
+    quote_check: unreachable
+    title: 天良115年第三季合併財務報告
+    url: https://financialfilings.com/filings/company-525/interim-quarterly-report/2026/76173232/
+  tw.4127#e_outsourcing:
+    locator: 第60頁，主要產品之重要用途及產製過程
+    published_date: '2026-06-05'
+    publisher: 天良生物科技企業股份有限公司
+    quote_check: unreachable
+    title: 天良114年度年報
+    url: https://doc.twse.com.tw/pdf/2025_4127_20260625F04_20261222_133035.pdf#page=64
+  tw.4127#e_pchome:
+    locator: 集團介紹
+    published_date: null
+    publisher: 網路家庭國際資訊股份有限公司
+    quote_check: found
+    title: PChome Online網路家庭企業網站
+    url: https://corp.pchome.tw/
+  tw.4127#e_pchome_product:
+    locator: 商品名稱
+    published_date: null
+    publisher: 網路家庭國際資訊股份有限公司
+    quote_check: found
+    title: 諾得頂級紅麴膠囊商品頁
+    url: https://24h.pchome.com.tw/prod/DFAP0X-A900HWBAK
+  tw.4127#e_pharmacy_channels:
+    locator: 第25頁，通路－連鎖藥妝／藥局
+    published_date: '2026-12-16'
+    publisher: 天良生物科技企業股份有限公司
+    quote_check: found
+    title: 天良2026年12月法人說明會簡報
+    url: https://mopsov.twse.com.tw/nas/STR/412720261216M001.pdf#page=25
+  tw.4127#e_purchase:
+    locator: 第25至26頁，附註七，關係人名稱及進貨
+    published_date: '2026-11-12'
+    publisher: 天良生物科技企業股份有限公司
+    quote_check: unreachable
+    title: 天良115年第三季合併財務報告
+    url: https://financialfilings.com/filings/company-525/interim-quarterly-report/2026/76173232/
+  tw.4127#e_rnd:
+    locator: 第57頁，開發成功之技術或產品
+    published_date: '2026-06-05'
+    publisher: 天良生物科技企業股份有限公司
+    quote_check: unreachable
+    title: 天良114年度年報
+    url: https://doc.twse.com.tw/pdf/2025_4127_20260625F04_20261222_133035.pdf#page=61
+  tw.4127#e_sales:
+    locator: 第25至26頁，附註七，關係人名稱及營業收入
+    published_date: '2026-11-12'
+    publisher: 天良生物科技企業股份有限公司
+    quote_check: unreachable
+    title: 天良115年第三季合併財務報告
+    url: https://financialfilings.com/filings/company-525/interim-quarterly-report/2026/76173232/
+  tw.4127#e_sales_lihong:
+    locator: 第26頁，附註七，營業收入表，利鴻列
+    published_date: '2026-11-12'
+    publisher: 天良生物科技企業股份有限公司
+    quote_check: unreachable
+    title: 天良115年第三季合併財務報告
+    url: https://financialfilings.com/filings/company-525/interim-quarterly-report/2026/76173232/
+  tw.4127#e_sales_ouyan:
+    locator: 第26頁，附註七，營業收入表，歐研醫藥列
+    published_date: '2026-11-12'
+    publisher: 天良生物科技企業股份有限公司
+    quote_check: unreachable
+    title: 天良115年第三季合併財務報告
+    url: https://financialfilings.com/filings/company-525/interim-quarterly-report/2026/76173232/
+  tw.4127#e_shopee:
+    locator: 第32條，公司資訊
+    published_date: null
+    publisher: 新加坡商蝦皮娛樂電商有限公司台灣分公司
+    quote_check: found
+    title: 蝦皮服務條款
+    url: https://help.shopee.tw/portal/4/article/77267
+  tw.4127#e_supplements:
+    locator: 第17頁，主力產品－保健營養品
+    published_date: '2026-12-16'
+    publisher: 天良生物科技企業股份有限公司
+    quote_check: found
+    title: 天良2026年12月法人說明會簡報
+    url: https://mopsov.twse.com.tw/nas/STR/412720261216M001.pdf#page=17
+  tw.4127#e_tender_allocation:
+    locator: 主要股東名單，115年8月4日
+    published_date: '2026-08-13'
+    publisher: 天良生物科技企業股份有限公司
+    quote_check: unreachable
+    title: 天良114年度年報，115年第二次股東常會版
+    url: https://financialfilings.com/filings/company-525/annual-report/2026/55970040/
+  tw.4127#e_tender_price:
+    locator: 重大訊息第1、10及23項，申報日期、股數與對價
+    published_date: '2026-05-14'
+    publisher: 星雲電腦股份有限公司
+    quote_check: found
+    title: 星雲公告與世紀民生聯合公開收購天良普通股，更正版
+    url: https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=66ae8a28-15d8-404c-a0f2-6329bcaac373
+  tw.4127#e_tender_settlement:
+    locator: 重大訊息第8至9項，成交股數及交割期限
+    published_date: '2026-06-03'
+    publisher: 世紀民生科技股份有限公司
+    quote_check: found
+    title: 世紀民生公告聯合公開收購天良普通股期間屆滿
+    url: https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=21b9ca01-1895-43f9-b9ab-7fb329b5aea0
+  tw.4127#e_tv_partners:
+    locator: 第26頁，通路－電視購物
+    published_date: '2026-12-16'
+    publisher: 天良生物科技企業股份有限公司
+    quote_check: found
+    title: 天良2026年12月法人說明會簡報
+    url: https://mopsov.twse.com.tw/nas/STR/412720261216M001.pdf#page=26
+  tw.4127#e_ultimate_parent:
+    locator: 附註七，母公司與最終控制者
+    published_date: '2026-11-12'
+    publisher: 天良生物科技企業股份有限公司
+    quote_check: unreachable
+    title: 天良115年第三季合併財務報告
+    url: https://financialfilings.com/filings/company-525/interim-quarterly-report/2026/76173232/
+  tw.4127#e_viva:
+    locator: 企業經營者資訊
+    published_date: null
+    publisher: 美好家庭購物股份有限公司
+    quote_check: found
+    title: ViVa美好購物網法令遵循
+    url: https://www.vivatv.com.tw/information/guide/regulatoryCompliance
+  tw.4127#e_watsons:
+    locator: 商品簡述與藥商許可執照
+    published_date: null
+    publisher: 台灣屈臣氏個人用品商店股份有限公司
+    quote_check: unreachable
+    title: 屈臣氏諾得清體素商品頁
+    url: https://www.watsons.com.tw/noritle%E8%AB%BE%E5%BE%97-%E8%AB%BE%E5%BE%97%E6%B8%85%E9%AB%94%E7%B4%A0%E8%86%A0%E5%9B%8Aex-gold-60%E7%B2%92/p/BP_308819
+  tw.4127#e_welcan:
+    locator: 公司基本資料，更名紀錄
+    published_date: null
+    publisher: 經濟部商業發展署
+    quote_check: unreachable
+    title: 衛肯生技製藥股份有限公司商工登記資料
+    url: https://findbiz.nat.gov.tw/fts/company/01458440
+  tw.4127#e_welcan_license:
+    locator: 藥品基本資料
+    published_date: null
+    publisher: 藥品喵
+    quote_check: unreachable
+    title: “天良”諾得保肝膠囊70毫克藥品資料
+    url: https://drugmeow.com.tw/drug/%E8%A1%9B%E7%BD%B2%E8%97%A5%E8%A3%BD%E5%AD%97%E7%AC%AC054984/
+  tw.4127#e_western:
+    locator: 西藥產品清單
+    published_date: null
+    publisher: 天良生物科技企業股份有限公司
+    quote_check: found
+    title: 天良西藥產品
+    url: https://www.tlb.com.tw/%E8%A5%BF%E8%97%A5%E7%94%A2%E5%93%81/

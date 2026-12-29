@@ -29,30 +29,30 @@ chain_stage:
   stage_name: 整車與售後
   tier: downstream
 primary_chain_position: downstream
-summary_short: 以ATV／UTV整車製造為主要營收，另銷售燃油機車、電動機車及零件。
-summary_long: 宏佳騰主要開發與製造全地形車、越野多功能車、燃油機車及智慧電動車。2025年營收以ATV／UTV為主，占71.35%；摩托車占13.07%、電動機車占8.10%，零件及其他占7.48%。產品涵蓋二輪速可達、三輪與四輪重型機車，並推出CROXERA車聯網智慧系統。公司旗下包括名成車業、華成車業、宏佳騰創新科技、Asia Energy及越南子公司，另透過Asia Energy持有佛山子公司。
+summary_short: 以全地形車及多功能越野車製造銷售為主，另銷售燃油與電動機車及零件。
+summary_long: 宏佳騰以全地形車及多功能越野車為主要營收來源，2025 年兩者合計占 71.35%，摩托車占 13.07%，電動機車占 8.10%，零件及其他占 7.48%。公司為 Polaris 與山葉代工沙灘車，也銷售自有品牌機車，並開發 CROXERA 智慧儀表。電動機車產品涵蓋 Ai-1、Ai-3 系列及 EV-C1，後者由韓國 Dotstation 委託宏佳騰代工，採用 Gogoro 換電技術。越南全資子公司先組裝引擎及零件，於 2025 年擴至整車生產。宏佳騰亦出資設立威杰能源，該子公司從事能源技術開發及發電裝置製造。
 segments:
 - evidence_ids:
-  - e3
-  id: seg_atv_utv
-  name: ATV／UTV
+  - e01
+  id: atv_utv
+  name: 全地形車與多功能越野車
   period: '2025'
   revenue_share_pct: 71.35
 - evidence_ids:
-  - e3
-  id: seg_motorcycle
+  - e02
+  id: motorcycle
   name: 摩托車
   period: '2025'
   revenue_share_pct: 13.07
 - evidence_ids:
-  - e3
-  id: seg_electric
+  - e03
+  id: electric_motorcycle
   name: 電動機車
   period: '2025'
   revenue_share_pct: 8.1
 - evidence_ids:
-  - e3
-  id: seg_parts_other
+  - e04
+  id: parts_other
   name: 零件及其他
   period: '2025'
   revenue_share_pct: 7.48
@@ -63,69 +63,184 @@ themes:
   theme: theme.ev
   tier: downstream
 relations:
-  subsidiaries:
-  - as_of: '2026-04-30'
+  competitors:
+  - as_of: 2024-03
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 透過Asia Energy Ltd.持有之子公司
+    detail: 臺灣機車市場
     details:
-    - 透過Asia Energy Ltd.持有之子公司
-    edge: e59470004daf4
-    evidence_level: primary
-    id: org.aeon-foshan-technology
-    name: 宏佳騰(佛山)科技有限公司
+    - 臺灣機車市場
+    edge: e5ad765fc59e9
+    evidence_level: media
+    id: org.kymco
+    name: 光陽
     ranking_basis: unranked
     share_basis: null
     share_pct: null
     weight: 1
-  - as_of: '2026-04-30'
+  - as_of: 2024-03
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 直接持股100%之子公司
+    detail: 臺灣機車市場
     details:
-    - 直接持股100%之子公司
-    edge: e4a43e0506e45
+    - 臺灣機車市場
+    edge: e53987d63d4c8
+    evidence_level: media
+    id: tw.2206
+    name: 三陽工業
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  customers:
+  - as_of: 2026-05
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: ATV 沙灘車代工
+    details:
+    - ATV 沙灘車代工
+    edge: eeb8965dff9a1
     evidence_level: primary
-    id: org.aeon-innovation-technology
+    id: jp.7272
+    name: Yamaha Motor Co., Ltd.
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2024-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: EV-C1 電動機車整車代工
+    details:
+    - EV-C1 電動機車整車代工
+    edge: efc88325dfd66
+    evidence_level: primary
+    id: org.dotstation
+    name: 닷스테이션 주식회사
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-11-25'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 日本規格電動載具代工
+    details:
+    - 日本規格電動載具代工
+    edge: e78a33054b5d8
+    evidence_level: primary
+    id: org.lean-mobility
+    name: Lean Mobility 株式會社
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2024-07
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 休閒車代工訂單
+    details:
+    - 休閒車代工訂單
+    edge: eebe76b5ab0f8
+    evidence_level: primary
+    id: us.DOO
+    name: BRP Inc.
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2026-05
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: ATV 沙灘車代工
+    details:
+    - ATV 沙灘車代工
+    edge: e3b9382119b19
+    evidence_level: primary
+    id: us.PII
+    name: Polaris Inc.
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  partners:
+  - as_of: 2024-08
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: EV-C1 共同開發及換電技術
+    details:
+    - EV-C1 共同開發及換電技術
+    edge: e23a8ee1c1c96
+    evidence_level: primary
+    id: us.GGR
+    name: Gogoro Inc.
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  subsidiaries:
+  - as_of: '2026-09-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 經 Asia Energy Ltd. 持有的間接子公司
+    details:
+    - 經 Asia Energy Ltd. 持有的間接子公司
+    edge: e3814e18acc4f
+    evidence_level: primary
+    id: org.aeontek-foshan
+    name: 佛山宏佳騰科技有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-09-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 汽機車與零件批發銷售
+    details:
+    - 汽機車與零件批發銷售
+    edge: e8b1957264987
+    evidence_level: primary
+    id: org.aeontek-innovation
     name: 宏佳騰創新科技股份有限公司
     ranking_basis: unranked
     share_basis: null
     share_pct: null
     weight: 1
-  - as_of: '2026-04-30'
+  - as_of: '2026-09-30'
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 越南整車及零件製造子公司
+    detail: 越南全資生產子公司
     details:
-    - 越南整車及零件製造子公司
+    - 越南全資生產子公司
     edge: ea23929476875
     evidence_level: primary
     id: org.aeontek-vietnam
-    name: Aeontek Vietnam Co., Ltd.
+    name: AEONTEK VIETNAM COMPANY LIMITED
     ranking_basis: unranked
     share_basis: null
     share_pct: null
     weight: 1
-  - as_of: '2026-04-30'
+  - as_of: '2026-09-30'
     confidence: ai_cross_checked
     counterparty_shares: []
     detail: 薩摩亞投資子公司
     details:
     - 薩摩亞投資子公司
-    edge: e54fe784aa01c
+    edge: eca8c778f5032
     evidence_level: primary
-    id: org.asia-energy-samoa
+    id: org.asia-energy-aeontek
     name: Asia Energy Ltd.
     ranking_basis: unranked
     share_basis: null
     share_pct: null
     weight: 1
-  - as_of: '2026-04-30'
+  - as_of: '2026-09-30'
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 直接持股100%之子公司
+    detail: 汽機車與零件批發銷售
     details:
-    - 直接持股100%之子公司
+    - 汽機車與零件批發銷售
     edge: e71c19c003d9d
     evidence_level: primary
     id: org.hua-cheng-motor
@@ -134,12 +249,12 @@ relations:
     share_basis: null
     share_pct: null
     weight: 1
-  - as_of: '2026-04-30'
+  - as_of: '2026-09-30'
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 直接持股100%之子公司
+    detail: 汽機車與零件批發銷售
     details:
-    - 直接持股100%之子公司
+    - 汽機車與零件批發銷售
     edge: e2b4131128ea4
     evidence_level: primary
     id: org.ming-cheng-motor
@@ -148,12 +263,27 @@ relations:
     share_basis: null
     share_pct: null
     weight: 1
-  suppliers:
-  - as_of: 2025-12
+  - as_of: '2026-09-30'
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 橡膠輪胎
+    detail: 能源技術開發及發電裝置製造
     details:
+    - 能源技術開發及發電裝置製造
+    edge: e71d5208ac157
+    evidence_level: primary
+    id: org.nexcellent-energy
+    name: 威杰能源股份有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  suppliers:
+  - as_of: 2026-05
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 輪胎
+    details:
+    - 輪胎
     - 橡膠輪胎
     edge: e47031b130cd5
     evidence_level: primary
@@ -162,61 +292,357 @@ relations:
     ranking_basis: unranked
     share_basis: null
     share_pct: null
+    weight: 2
+  - as_of: 2026-05
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 電動機車電子套件
+    details:
+    - 電動機車電子套件
+    edge: ea75048bb6ce3
+    evidence_level: primary
+    id: org.gogoro-taiwan
+    name: 睿能創意股份有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
     weight: 1
+  - as_of: 2026-05
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 車輛電裝
+    details:
+    - 車輛電裝
+    edge: edeb0ebba47e6
+    evidence_level: primary
+    id: tw.1503
+    name: 士電
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2026-05
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 輪胎
+    details:
+    - 輪胎
+    edge: e66b9615e0b3f
+    evidence_level: primary
+    id: tw.2105
+    name: 正新
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  transactions:
+  - amount: 新臺幣3,600萬元
+    as_of: '2025-12-31'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 出資設立威杰能源
+    details:
+    - 出資設立威杰能源
+    - 威杰能源現金增資及持股變動
+    edge: e7f5aa7dd7f82
+    event_date: null
+    events:
+    - amount: 新臺幣3,600萬元
+      detail: 出資設立威杰能源
+      event_date: null
+    - amount: null
+      detail: 威杰能源現金增資及持股變動
+      event_date: null
+    evidence_level: primary
+    id: org.nexcellent-energy
+    name: 威杰能源股份有限公司
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+unresolved_mentions:
+- 114 年度年報銷貨表代稱甲公司與乙公司，未具名對照。
+- 114 年度年報進貨表代稱 A 公司與 B 公司，未具名對照。
+- 2026 年 11 月法說會所述合作開發電動商務車的國際電池大廠。
 website: www.aeontek-motor.com
 tax_id: '80621419'
 incorporated: '2003-12-25'
 listed: '2012-12-25'
-as_of: '2026-10-24'
+as_of: '2026-12-29'
 confidence: ai_cross_checked
 has_research: true
 evidence:
-  tw.1599#e1:
-    locator: 公司介紹，產品說明段落
+  tw.1599#e01:
+    locator: 第 48 頁，業務範圍，營業比重表，ATV/UTV 列、114 年度營業比重欄
+    published_date: '2026-05-29'
+    publisher: 宏佳騰動力科技股份有限公司
+    quote_check: unreachable
+    title: 宏佳騰 114 年度年報
+    url: https://financialfilings.com/filings/aeon-motor-co-ltd/annual-report/2026/48083557/
+  tw.1599#e02:
+    locator: 第 48 頁，業務範圍，營業比重表，摩托車列、114 年度營業比重欄
+    published_date: '2026-05-29'
+    publisher: 宏佳騰動力科技股份有限公司
+    quote_check: unreachable
+    title: 宏佳騰 114 年度年報
+    url: https://financialfilings.com/filings/aeon-motor-co-ltd/annual-report/2026/48083557/
+  tw.1599#e03:
+    locator: 第 48 頁，業務範圍，營業比重表，電動機車列、114 年度營業比重欄
+    published_date: '2026-05-29'
+    publisher: 宏佳騰動力科技股份有限公司
+    quote_check: unreachable
+    title: 宏佳騰 114 年度年報
+    url: https://financialfilings.com/filings/aeon-motor-co-ltd/annual-report/2026/48083557/
+  tw.1599#e04:
+    locator: 第 48 頁，業務範圍，營業比重表，零件及其他列、114 年度營業比重欄
+    published_date: '2026-05-29'
+    publisher: 宏佳騰動力科技股份有限公司
+    quote_check: unreachable
+    title: 宏佳騰 114 年度年報
+    url: https://financialfilings.com/filings/aeon-motor-co-ltd/annual-report/2026/48083557/
+  tw.1599#e05:
+    locator: 提供服務的市場
     published_date: null
     publisher: 宏佳騰動力科技股份有限公司
     quote_check: found
-    title: 宏佳騰機車－關於宏佳騰
-    url: https://www.aeontek-motor.com.tw/pages/milestone
-  tw.1599#e2:
-    locator: 產品介紹導覽分類
+    title: 認識宏佳騰
+    url: https://www.aeontek-motor.com.tw/pages/esg-%E8%AA%8D%E8%AD%98%E5%AE%8F%E4%BD%B3%E9%A8%B0
+  tw.1599#e06:
+    locator: 營運概況，產業概況，競爭情形
+    published_date: '2026-05-29'
+    publisher: 宏佳騰動力科技股份有限公司
+    quote_check: unreachable
+    title: 宏佳騰 114 年度年報
+    url: https://financialfilings.com/filings/aeon-motor-co-ltd/annual-report/2026/48083557/
+  tw.1599#e07:
+    locator: 活動辦法第 1 點，指定車款
     published_date: null
     publisher: 宏佳騰動力科技股份有限公司
     quote_check: found
-    title: 宏佳騰機車｜Aeonmotor
-    url: https://www.aeontek-motor.com.tw/
-  tw.1599#e3:
-    locator: 第48頁，肆、營運概況／一、業務內容／營業比重；各列依序為113年度金額、比重及114年度金額、比重
-    published_date: '2026-05-11'
+    title: 初出職場聰明選！智慧電車現折萬元
+    url: https://www.aeontek-motor.com.tw/pages/202606-jun-ai1-ai3
+  tw.1599#e08:
+    locator: Ai-1 Sport 智慧儀表說明
+    published_date: '2019-08-28'
+    publisher: INSIDE
+    quote_check: found
+    title: 宏佳騰電動車 Ai-1 Sport 降臨！自主研發智慧儀表可導航、預警測速照相
+    url: https://www.inside.com.tw/article/17354-aeon-ai-1-sport
+  tw.1599#e09:
+    locator: 營運概況，技術及研發概況，研發計畫
+    published_date: '2026-05-29'
+    publisher: 宏佳騰動力科技股份有限公司
+    quote_check: unreachable
+    title: 宏佳騰 114 年度年報
+    url: https://financialfilings.com/filings/aeon-motor-co-ltd/annual-report/2026/48083557/
+  tw.1599#e10:
+    locator: 重要契約，銷售合約列、當事人欄
+    published_date: '2026-05-29'
+    publisher: 宏佳騰動力科技股份有限公司
+    quote_check: unreachable
+    title: 宏佳騰 114 年度年報
+    url: https://financialfilings.com/filings/aeon-motor-co-ltd/annual-report/2026/48083557/
+  tw.1599#e11:
+    locator: Prospectus Supplement Summary，Polaris Inc. 段
+    published_date: '2025-11-05'
+    publisher: Polaris Inc.
+    quote_check: unreachable
+    title: Polaris Inc. Prospectus Supplement
+    url: https://www.sec.gov/Archives/edgar/data/931015/000119312525265943/d925061d424b5.htm
+  tw.1599#e12:
+    locator: Share Information，Stock code 欄
+    published_date: null
+    publisher: Yamaha Motor Co., Ltd.
+    quote_check: not_found
+    title: Share Information
+    url: https://global.yamaha-motor.com/ir/stock/stock-info/
+  tw.1599#e13:
+    locator: 國際代工客戶段落
+    published_date: '2023-10-19'
+    publisher: MoneyDJ 理財網
+    quote_check: found
+    title: 宏佳騰慶25周年推新車，越南廠明年加入營運
+    url: https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=ce9620af-1b84-481a-8012-e04aa0aad44c
+  tw.1599#e14:
+    locator: 鍾亞成說明代工接單情形
+    published_date: '2024-07-16'
+    publisher: MoneyDJ 理財網
+    quote_check: found
+    title: 宏佳騰聯名新品齊發，EV-C1代工訂單超過千張
+    url: https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=ebfd4ed2-9cbd-44b2-bb6b-8de6284efecf
+  tw.1599#e15:
+    locator: Highlights，公司股票代號異動
+    published_date: '2025-12-04'
+    publisher: BRP Inc.
+    quote_check: unreachable
+    title: BRP Inc. Reports Third Quarter Results for Fiscal Year 2026
+    url: https://www.sec.gov/Archives/edgar/data/1748797/000119312525307451/d847897dex991.htm
+  tw.1599#e16:
+    locator: 傳統燃油車與電動機車的配置與策略，董事長答覆
+    published_date: '2025-06-09'
+    publisher: 經濟日報，經濟部產業發展署台灣品牌耀飛計畫轉載
+    quote_check: found
+    title: 越南新廠投產 首批美規機車輸北美 宏佳騰征戰世界盃
+    url: https://keid.nat.gov.tw/branding-taiwan/news/news_more?id=a325e78edde34bb39e71867ec98de67b
+  tw.1599#e17:
+    locator: 頁尾公司名稱
+    published_date: null
+    publisher: 닷스테이션 주식회사
+    quote_check: not_found
+    title: Dotstation 官方網站
+    url: https://www.dotstation.kr/news/board/detail?id=3
+  tw.1599#e18:
+    locator: 海外市場產品及展望，電動車代工投影片標題
+    published_date: '2026-11-25'
+    publisher: 宏佳騰動力科技股份有限公司
+    quote_check: unreachable
+    title: 宏佳騰 115 年 11 月法人說明會簡報
+    url: https://financialfilings.com/filings/aeon-motor-co-ltd/investor-presentation/2026/76581604/
+  tw.1599#e19:
+    locator: 海外市場產品及展望，Lean Mobility 供應鏈投影片
+    published_date: '2026-11-25'
+    publisher: 宏佳騰動力科技股份有限公司
+    quote_check: unreachable
+    title: 宏佳騰 115 年 11 月法人說明會簡報
+    url: https://financialfilings.com/filings/aeon-motor-co-ltd/investor-presentation/2026/76581604/
+  tw.1599#e20:
+    locator: 新聞稿首段，公司名稱與所在地
+    published_date: null
+    publisher: Lean Mobility 株式會社
+    quote_check: found
+    title: Lean Mobility 與豐田通商簽訂都市微型電動車「Lean3」日本國內企業銷售代理契約
+    url: https://leanmobility.net/ct/news/ap6ji5qqw0g/
+  tw.1599#e21:
+    locator: 重要契約，睿能創意股份有限公司供應契約列，起訖欄為 108-迄今
+    published_date: '2026-05-29'
+    publisher: 宏佳騰動力科技股份有限公司
+    quote_check: unreachable
+    title: 宏佳騰 114 年度年報
+    url: https://financialfilings.com/filings/aeon-motor-co-ltd/annual-report/2026/48083557/
+  tw.1599#e22:
+    locator: 鍾亞成說明 EV-C1 合作分工
+    published_date: '2024-07-17'
+    publisher: 經濟日報，經濟部產業發展署台灣品牌耀飛計畫轉載
+    quote_check: found
+    title: 宏佳騰Gogoro聯手攻韓國
+    url: https://keid.nat.gov.tw/branding-taiwan//news/news_more?id=1308ad5fd9dd4a10b2649e756f27625c
+  tw.1599#e23:
+    locator: 第 5 頁，財務長說明韓國市場與 EV-C1
+    published_date: '2024-08-15'
+    publisher: Gogoro Inc.
+    quote_check: unreachable
+    title: Gogoro Inc. Q2 2024 Earnings Call
+    url: https://investor.gogoro.com/static-files/0776a1ff-51c3-4e18-8c2d-bbf8f2018482#page=5
+  tw.1599#e24:
+    locator: 第 56 頁，主要原料之供應狀況，輪胎列
+    published_date: '2026-05-29'
+    publisher: 宏佳騰動力科技股份有限公司
+    quote_check: unreachable
+    title: 宏佳騰 114 年度年報
+    url: https://financialfilings.com/filings/aeon-motor-co-ltd/annual-report/2026/48083557/
+  tw.1599#e25:
+    locator: 第 56 頁，主要原料之供應狀況，電裝列
+    published_date: '2026-05-29'
+    publisher: 宏佳騰動力科技股份有限公司
+    quote_check: unreachable
+    title: 宏佳騰 114 年度年報
+    url: https://financialfilings.com/filings/aeon-motor-co-ltd/annual-report/2026/48083557/
+  tw.1599#e26:
+    locator: 首段，臺灣機車市場競爭與新車推出情形
+    published_date: '2024-03-21'
+    publisher: 中央社
+    quote_check: found
+    title: 台灣機車市場首季競爭激烈 車廠推新車訂營運目標
+    url: https://www.cna.com.tw/news/afe/202403210257.aspx
+  tw.1599#e27:
+    locator: 3.1 產品與服務，電車開發與 PBGN
+    published_date: null
+    publisher: 宏佳騰動力科技股份有限公司
+    quote_check: found
+    title: 產品與服務－AEON
+    url: https://www.aeontek-motor.com.tw/pages/esg-%E7%94%A2%E5%93%81%E8%88%87%E6%9C%8D%E5%8B%99-aeon
+  tw.1599#e28:
+    locator: 附表七，越南子公司列，持股比率 100.00%
+    published_date: '2026-11-13'
+    publisher: 宏佳騰動力科技股份有限公司
+    quote_check: unreachable
+    title: 宏佳騰 115 年第三季合併財務報告
+    url: https://financialfilings.com/filings/aeon-motor-co-ltd/interim-quarterly-report/2026/76210799/
+  tw.1599#e29:
+    locator: 董事長說明越南廠產線進度
+    published_date: '2025-06-09'
+    publisher: 經濟日報，經濟部產業發展署台灣品牌耀飛計畫轉載
+    quote_check: found
+    title: 越南新廠投產 首批美規機車輸北美 宏佳騰征戰世界盃
+    url: https://keid.nat.gov.tw/branding-taiwan/news/news_more?id=a325e78edde34bb39e71867ec98de67b
+  tw.1599#e30:
+    locator: 附表七，名成車業列，持股比率 100.00%
+    published_date: '2026-11-13'
+    publisher: 宏佳騰動力科技股份有限公司
+    quote_check: unreachable
+    title: 宏佳騰 115 年第三季合併財務報告
+    url: https://financialfilings.com/filings/aeon-motor-co-ltd/interim-quarterly-report/2026/76210799/
+  tw.1599#e31:
+    locator: 附表七，華成車業列，持股比率 100.00%
+    published_date: '2026-11-13'
+    publisher: 宏佳騰動力科技股份有限公司
+    quote_check: unreachable
+    title: 宏佳騰 115 年第三季合併財務報告
+    url: https://financialfilings.com/filings/aeon-motor-co-ltd/interim-quarterly-report/2026/76210799/
+  tw.1599#e32:
+    locator: 附表七，宏佳騰創新科技列，持股比率 100.00%
+    published_date: '2026-11-13'
+    publisher: 宏佳騰動力科技股份有限公司
+    quote_check: unreachable
+    title: 宏佳騰 115 年第三季合併財務報告
+    url: https://financialfilings.com/filings/aeon-motor-co-ltd/interim-quarterly-report/2026/76210799/
+  tw.1599#e33:
+    locator: 附表七，Asia Energy Ltd. 列，持股比率 100.00%，業務為一般投資
+    published_date: '2026-11-13'
+    publisher: 宏佳騰動力科技股份有限公司
+    quote_check: unreachable
+    title: 宏佳騰 115 年第三季合併財務報告
+    url: https://financialfilings.com/filings/aeon-motor-co-ltd/interim-quarterly-report/2026/76210799/
+  tw.1599#e34:
+    locator: 附註四（三）合併基礎，列入合併財務報表之子公司，Asia Energy Ltd. 持有佛山子公司 100.00%
+    published_date: '2026-11-13'
+    publisher: 宏佳騰動力科技股份有限公司
+    quote_check: unreachable
+    title: 宏佳騰 115 年第三季合併財務報告
+    url: https://financialfilings.com/filings/aeon-motor-co-ltd/interim-quarterly-report/2026/76210799/
+  tw.1599#e35:
+    locator: 合併基礎，威杰能源現金增資及控制力註釋
+    published_date: '2026-11-11'
+    publisher: 宏佳騰動力科技股份有限公司
+    quote_check: found
+    title: 宏佳騰 115 年第三季合併財務報告
+    url: https://cdn.financialreports.eu/financialreports/media/filings/72854/2026/RNS/72854_rns_2026-11-11_0c222649-9120-4b8b-a954-d0fa5eecfb24.html
+  tw.1599#e36:
+    locator: 合併基礎，列入合併財務報表之子公司，威杰能源設立註釋
+    published_date: '2025-03-13'
+    publisher: 宏佳騰動力科技股份有限公司
+    quote_check: found
+    title: 宏佳騰 113 年第四季合併財務報告
+    url: https://cdn.financialreports.eu/financialreports/media/filings/72854/2025/RNS/72854_rns_2025-03-13_80a086b7-9db5-4e41-a39c-fc3be6e00788.html
+  tw.1599#e37:
+    locator: 被投資公司名稱、所在地區等相關資訊表，威杰能源列，原始投資金額單位為新臺幣仟元，期末持股 60.00%
+    published_date: '2025-03-13'
     publisher: 宏佳騰動力科技股份有限公司
     quote_check: not_found
-    title: 宏佳騰動力科技股份有限公司114年度年報
-    url: https://doc.twse.com.tw/server-java/t57sb01?co_id=1599&colorchg=1&filename=2025_1599_20260615F04.pdf&kind=F&step=9
-  tw.1599#e4:
-    locator: 第72頁，控制與從屬關係資料，轉投資事業名稱、主要股東及持股比例表，資料日115年4月30日
-    published_date: '2026-05-11'
+    title: 宏佳騰 113 年第四季合併財務報告
+    url: https://cdn.financialreports.eu/financialreports/media/filings/72854/2025/RNS/72854_rns_2025-03-13_80a086b7-9db5-4e41-a39c-fc3be6e00788.html
+  tw.1599#e38:
+    locator: 關係企業相關資料，各關係企業基本資料表，威杰能源設立日期欄
+    published_date: '2026-05-29'
+    publisher: 宏佳騰動力科技股份有限公司
+    quote_check: unreachable
+    title: 宏佳騰 114 年度年報
+    url: https://financialfilings.com/filings/aeon-motor-co-ltd/annual-report/2026/48083557/
+  tw.1599#e39:
+    locator: 被投資公司名稱、所在地區等相關資訊表，威杰能源列，本期與上年底原始投資金額依序為新臺幣 48,000 仟元及 36,000 仟元，期末持股 53.33%
+    published_date: '2026-03-12'
     publisher: 宏佳騰動力科技股份有限公司
     quote_check: not_found
-    title: 宏佳騰動力科技股份有限公司114年度年報
-    url: https://doc.twse.com.tw/server-java/t57sb01?co_id=1599&colorchg=1&filename=2025_1599_20260615F04.pdf&kind=F&step=9
-  tw.1599#e5:
-    locator: 第71頁，關係企業基本資料；第72頁，控制與從屬關係資料，Asia Energy Ltd.列
-    published_date: '2026-05-11'
-    publisher: 宏佳騰動力科技股份有限公司
-    quote_check: not_found
-    title: 宏佳騰動力科技股份有限公司114年度年報
-    url: https://doc.twse.com.tw/server-java/t57sb01?co_id=1599&colorchg=1&filename=2025_1599_20260615F04.pdf&kind=F&step=9
-  tw.1599#e6:
-    locator: 第71頁，關係企業組織圖及基本資料；第72頁，控制與從屬關係資料，Aeontek Vietnam Co., Ltd.列
-    published_date: '2026-05-11'
-    publisher: 宏佳騰動力科技股份有限公司
-    quote_check: not_found
-    title: 宏佳騰動力科技股份有限公司114年度年報
-    url: https://doc.twse.com.tw/server-java/t57sb01?co_id=1599&colorchg=1&filename=2025_1599_20260615F04.pdf&kind=F&step=9
-  tw.1599#e7:
-    locator: 第71頁，關係企業組織圖；第72頁，控制與從屬關係資料，宏佳騰(佛山)科技有限公司列，持股比例100%
-    published_date: '2026-05-11'
-    publisher: 宏佳騰動力科技股份有限公司
-    quote_check: not_found
-    title: 宏佳騰動力科技股份有限公司114年度年報
-    url: https://doc.twse.com.tw/server-java/t57sb01?co_id=1599&colorchg=1&filename=2025_1599_20260615F04.pdf&kind=F&step=9
+    title: 宏佳騰 114 年第四季合併財務報告
+    url: https://cdn.financialreports.eu/financialreports/media/filings/72854/2026/RNS/72854_rns_2026-03-12_380ee7ed-567a-4cd5-b29e-71e0f942f144.html

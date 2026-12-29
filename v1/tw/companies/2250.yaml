@@ -26,46 +26,134 @@ chain_stage:
   stage_name: 汽車零組件與模組
   tier: midstream
 primary_chain_position: midstream
-summary_short: 透過子公司製造汽車精密塑膠零組件、衛浴家電及辦公設備模組。
-summary_long: IKKA-KY透過旗下子公司提供精密塑膠射出成型零件及模組，應用涵蓋汽車、電動車、住宅設備與事務機器，服務範圍從設計、開發延伸至量產。依最新年報揭露，2026年第一季汽車類占營收64.18%，智能生活類占21.29%，事務機器類占2.51%，其他占12.02%。智能生活產品包括沖洗噴頭與便座便蓋自動開關模組，事務機器產品包括磁鼓驅動機模組。集團直接子公司包括日本第一化成及香港Sol-Plus，並間接持有東莞亞昕。
+summary_short: 設計與製造精密塑膠零組件及模組，以汽車零件銷售為主，另供應衛浴與事務機器零件。
+summary_long: 第一化成控股以精密塑膠射出成型零組件及模組的設計、製造與銷售為主要業務。2025年合併營收以汽車類為主，占66.25%，智能生活類占20.26%，事務機器類占3.26%。車用產品包括電子駐車煞車零件、電動動力轉向齒輪及繼電盒零件，主要供應愛信、住友電裝等一階供應商，再進入豐田、本田與日產等終端車廠的供應鏈。智能生活產品包括免治馬桶噴嘴與便座便蓋自動開關模組，經YOKO通路供應TOTO。2025年集團取得Shine Trade全部股權並間接取得東莞亞昕，2026年由東莞一化另租廠房以整併生產據點。
 segments:
 - evidence_ids:
-  - e2
-  id: automotive
+  - e03
+  id: auto
   name: 汽車類
-  period: 2026Q1
-  revenue_share_pct: 64.18
+  period: '2025'
+  revenue_share_pct: 66.25
 - evidence_ids:
-  - e2
+  - e04
   id: smart_living
   name: 智能生活類
-  period: 2026Q1
-  revenue_share_pct: 21.29
+  period: '2025'
+  revenue_share_pct: 20.26
 - evidence_ids:
-  - e2
-  id: office_equipment
+  - e05
+  id: office
   name: 事務機器類
-  period: 2026Q1
-  revenue_share_pct: 2.51
+  period: '2025'
+  revenue_share_pct: 3.26
 - evidence_ids:
-  - e2
+  - e06
   id: other
   name: 其他
-  period: 2026Q1
-  revenue_share_pct: 12.02
+  period: '2025'
+  revenue_share_pct: 10.23
 main_theme: theme.ev
 themes:
 - also: []
   stage: parts
   theme: theme.ev
   tier: midstream
+- also: []
+  stage: components
+  theme: theme.robotics
+  tier: upstream
+- also: []
+  stage: components
+  theme: theme.ai_server
+  tier: midstream
+- also: []
+  stage: components
+  theme: theme.drone
+  tier: upstream
+- also: []
+  stage: parts
+  theme: theme.liquid_cooling
+  tier: upstream
 relations:
+  customers:
+  - as_of: '2025-03-25'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 車用繼電盒及連接盒零件
+    details:
+    - 車用繼電盒及連接盒零件
+    edge: e7d4181e6ddcf
+    evidence_level: primary
+    id: org.sumitomo-wiring-systems
+    name: 住友電装株式会社
+    ranking_basis: disclosed
+    share_basis: revenue
+    share_pct: 28
+    weight: 1
+  - as_of: '2025-03-25'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 電子駐車煞車與電動滑門零件
+    details:
+    - 電子駐車煞車與電動滑門零件
+    edge: e80d29db6da75
+    evidence_level: primary
+    id: jp.7259
+    name: 株式会社アイシン
+    ranking_basis: disclosed
+    share_basis: revenue
+    share_pct: 18
+    weight: 1
+  - as_of: '2025-03-25'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 免治馬桶模組通路，終端品牌為TOTO
+    details:
+    - 免治馬桶模組通路，終端品牌為TOTO
+    edge: e7790fe9db8a6
+    evidence_level: primary
+    id: org.yoko
+    name: YOKO
+    ranking_basis: disclosed
+    share_basis: revenue
+    share_pct: 14
+    weight: 1
+  - as_of: '2026-04-27'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 汽車零組件供應
+    details:
+    - 汽車零組件供應
+    edge: e1a187084a66d
+    evidence_level: primary
+    id: jp.6995
+    name: Tokai Rika Electric Works
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2025-03-25'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 電動工具機齒輪箱
+    details:
+    - 電動工具機齒輪箱
+    edge: ebbd592962311
+    evidence_level: primary
+    id: org.bosch
+    name: Bosch
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
   parents:
   - as_of: '2026-09-30'
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 精密塑膠製造子公司
+    detail: 經捷邦國際科技間接控制
     details:
+    - 經捷邦國際科技間接控制
     - 精密塑膠製造子公司
     edge: e524c2c4ee9ac
     evidence_level: primary
@@ -74,140 +162,225 @@ relations:
     ranking_basis: unranked
     share_basis: null
     share_pct: null
-    weight: 1
-  subsidiaries:
-  - as_of: '2026-03-31'
+    weight: 2
+  - as_of: 2026-09
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 日本第一化成，直接子公司
+    detail: 最終母公司與最終控制者
     details:
-    - 日本第一化成，直接子公司
+    - 最終母公司與最終控制者
+    edge: ed65b300fb51b
+    evidence_level: primary
+    id: org.chia-mei-investment
+    name: 佳美投資股份有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2026-09
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 直接母公司
+    details:
+    - 直接母公司
+    edge: ed69aebf3bf1a
+    evidence_level: primary
+    id: org.jabon-international
+    name: 捷邦國際科技股份有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  partners:
+  - as_of: '2026-12-17'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 車窗模組零組件共同開發
+    details:
+    - 車窗模組零組件共同開發
+    edge: eee40f0aa133c
+    evidence_level: media
+    id: jp.5201
+    name: AGC
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-12-17'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 終端車廠及車用零組件開發
+    details:
+    - 終端車廠及車用零組件開發
+    edge: e33ff678601b4
+    evidence_level: primary
+    id: jp.7201
+    name: 日本日產
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-12-17'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 終端車廠及次世代電子駐車煞車產品開發合作
+    details:
+    - 終端車廠及次世代電子駐車煞車產品開發合作
+    edge: ecb1c6eed53b2
+    evidence_level: primary
+    id: jp.7203
+    name: Toyota
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2024-03-25'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 共同開發電動車散熱水泵
+    details:
+    - 共同開發電動車散熱水泵
+    edge: e41e5f346e34e
+    evidence_level: media
+    id: jp.7259
+    name: 株式会社アイシン
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-12-17'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 終端車廠及車用零組件開發
+    details:
+    - 終端車廠及車用零組件開發
+    edge: ee48a99eab586
+    evidence_level: primary
+    id: jp.7267
+    name: Honda
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  subsidiaries:
+  - as_of: 2026-09
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 日本營運子公司
+    details:
+    - 日本營運子公司
     edge: e1d1c2fd35c12
     evidence_level: primary
     id: org.daiichikasei
-    name: DaiichiKasei Co.,Ltd.
+    name: 第一化成株式會社
     ranking_basis: unranked
     share_basis: null
     share_pct: null
     weight: 1
-  - as_of: '2026-03-31'
+  - as_of: 2026-09
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 東莞亞昕，間接子公司
+    detail: 東莞精密塑膠配件及模具子公司
     details:
-    - 東莞亞昕，間接子公司
-    edge: e45c578e12bd1
+    - 東莞精密塑膠配件及模具子公司
+    edge: e2297967f4df9
     evidence_level: primary
-    id: org.dongguan-ashine-precision-plastics
-    name: 東莞亞昕精密塑膠有限公司
-    ranking_basis: unranked
-    share_basis: null
-    share_pct: null
-    weight: 1
-  - as_of: '2026-03-31'
-    confidence: ai_cross_checked
-    counterparty_shares: []
-    detail: 泰國 Hiraiseimitsu，間接子公司
-    details:
-    - 泰國 Hiraiseimitsu，間接子公司
-    edge: eaa303cbc4ce6
-    evidence_level: primary
-    id: org.hiraiseimitsu-thailand
-    name: Hiraiseimitsu(Thailand)Co., Ltd.
-    ranking_basis: unranked
-    share_basis: null
-    share_pct: null
-    weight: 1
-  - as_of: '2026-03-31'
-    confidence: ai_cross_checked
-    counterparty_shares: []
-    detail: 東莞 IKKA，間接子公司
-    details:
-    - 東莞 IKKA，間接子公司
-    edge: e58ec9d6cbee1
-    evidence_level: primary
-    id: org.ikka-dongguan
+    id: org.dongguan-ikka
     name: 東莞一化精密注塑模具有限公司
     ranking_basis: unranked
     share_basis: null
     share_pct: null
     weight: 1
-  - as_of: '2026-03-31'
+  - as_of: 2026-09
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 香港 IKKA，間接子公司
+    detail: 東莞塑膠製品及模具子公司
     details:
-    - 香港 IKKA，間接子公司
-    edge: e6af65b4f2fd0
+    - 東莞塑膠製品及模具子公司
+    edge: e7018d4ed5d8b
     evidence_level: primary
-    id: org.ikka-hong-kong
-    name: IKKA (Hong Kong) Co., Limited
+    id: org.dongguan-yaxin-precision-plastics
+    name: 東莞亞昕精密塑膠有限公司
     ranking_basis: unranked
     share_basis: null
     share_pct: null
     weight: 1
-  - as_of: '2026-03-31'
+  - as_of: 2026-09
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 越南 IKKA，間接子公司
+    detail: 泰國塑膠製品及模具子公司
     details:
-    - 越南 IKKA，間接子公司
+    - 泰國塑膠製品及模具子公司
+    edge: eaa303cbc4ce6
+    evidence_level: primary
+    id: org.hiraiseimitsu-thailand
+    name: Hiraiseimitsu(Thailand) Co.,Ltd.
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2026-09
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 越南零組件製造子公司
+    details:
+    - 越南零組件製造子公司
     edge: e6f5f753cce0f
     evidence_level: primary
     id: org.ikka-technology-vietnam
-    name: IKKA Technology(Vietnam)Co.,Ltd
+    name: IKKA Technology(Vietnam) Co., Ltd.
     ranking_basis: unranked
     share_basis: null
     share_pct: null
     weight: 1
-  - as_of: '2026-03-31'
+  - as_of: 2026-09
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 馬來西亞 IKKA，間接子公司
+    detail: 馬來西亞零組件製造子公司
     details:
-    - 馬來西亞 IKKA，間接子公司
+    - 馬來西亞零組件製造子公司
     edge: ed5ebc5ddef20
     evidence_level: primary
     id: org.mac-technology-malaysia
-    name: M.A.C Technology(Malaysia)Sdn.Bhd
+    name: M.A.C.Technology(Malaysia)Sdn.Bhd.
     ranking_basis: unranked
     share_basis: null
     share_pct: null
     weight: 1
-  - as_of: '2026-03-31'
+  - as_of: 2026-09
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: ShineTrade，間接子公司
+    detail: 全資子公司及東莞亞昕持股平台
     details:
-    - ShineTrade，間接子公司
+    - 全資子公司及東莞亞昕持股平台
     edge: e1ba8586dba92
     evidence_level: primary
     id: org.shine-trade-international
-    name: ShineTrade International Limited.
+    name: Shine Trade International Ltd.
     ranking_basis: unranked
     share_basis: null
     share_pct: null
     weight: 1
-  - as_of: '2026-03-31'
+  - as_of: 2026-09
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 香港 Sol-Plus，直接子公司
+    detail: 香港投資控股子公司
     details:
-    - 香港 Sol-Plus，直接子公司
+    - 香港投資控股子公司
     edge: ee71bfe980601
     evidence_level: primary
     id: org.sol-plus-hk
-    name: Sol-Plus(HK)Co.,Ltd.
+    name: Sol-Plus (HK) Co., Limited
     ranking_basis: unranked
     share_basis: null
     share_pct: null
     weight: 1
-  - as_of: '2026-03-31'
+  - as_of: 2026-09
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 日本 Sol-Plus，間接子公司
+    detail: 日本塑膠製品及模具子公司
     details:
-    - 日本 Sol-Plus，間接子公司
+    - 日本塑膠製品及模具子公司
     edge: e19d829c8b051
     evidence_level: primary
     id: org.sol-plus-japan
@@ -216,75 +389,503 @@ relations:
     share_basis: null
     share_pct: null
     weight: 1
+  suppliers:
+  - as_of: 2025-05
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 合成樹脂膠粒
+    details:
+    - 合成樹脂膠粒
+    edge: e2ce8cce24591
+    evidence_level: primary
+    id: jp.2768
+    name: Sojitz Corporation
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2023-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 合成樹脂膠粒
+    details:
+    - 合成樹脂膠粒
+    edge: ebe02be30e776
+    evidence_level: primary
+    id: jp.8012
+    name: 長瀨產業株式會社
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2025-05
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 合成樹脂膠粒
+    details:
+    - 合成樹脂膠粒
+    edge: eb9e82d9e97ce
+    evidence_level: primary
+    id: jp.8053
+    name: 住友商事株式会社
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  transactions:
+  - amount: null
+    as_of: 2025-03
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 共同投資協作機器人公司
+    details:
+    - 共同投資協作機器人公司
+    edge: e5bb427a9b537
+    event_date: '2025-03-04'
+    events:
+    - amount: null
+      detail: 共同投資協作機器人公司
+      event_date: '2025-03-04'
+    evidence_level: primary
+    id: org.mantis-robotics
+    name: Mantis Robotics Inc
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: 美金1元
+    as_of: '2025-11-01'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 收購Shine Trade全部股權
+    details:
+    - 收購Shine Trade全部股權
+    edge: ed8a300cd4fac
+    event_date: '2025-09-11'
+    events:
+    - amount: 美金1元
+      detail: 收購Shine Trade全部股權
+      event_date: '2025-09-11'
+    evidence_level: primary
+    id: org.prosper-plastic-factory-hk
+    name: Prosper Plastic Factory (HK) Co., Ltd.
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: 不超過新台幣135,000,032元
+    as_of: '2026-12-10'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 認購毅金精密現金增資普通股
+    details:
+    - 認購毅金精密現金增資普通股
+    edge: ed3d0ee2972c7
+    event_date: '2026-08-12'
+    events:
+    - amount: 不超過新台幣135,000,032元
+      detail: 認購毅金精密現金增資普通股
+      event_date: '2026-08-12'
+    evidence_level: primary
+    id: org.yi-jin-precision
+    name: 毅金精密股份有限公司
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: 10年合計人民幣43,593,480元
+    as_of: '2026-01-22'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 東莞一化取得廠房使用權
+    details:
+    - 東莞一化取得廠房使用權
+    edge: e014c90c723dd
+    event_date: '2026-01-22'
+    events:
+    - amount: 10年合計人民幣43,593,480元
+      detail: 東莞一化取得廠房使用權
+      event_date: '2026-01-22'
+    evidence_level: primary
+    id: org.中國東莞市美達裝飾設計工程
+    name: 中國東莞市美達裝飾設計工程
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+unresolved_mentions:
+- 年報進貨集中表以甲公司及乙公司表示的供應商
+- 年報銷貨集中表以A公司及B公司表示的客戶
+- YOKO通路的完整法人名稱
+- 與第一化成控股共同開發AI伺服器液冷分歧管的日本一階供應商
+- 日本名古屋廠的出租人與設備供應商
 website: www.ikka.com.tw
 tax_id: '91165085'
 incorporated: '2016-03-31'
 listed: '2021-05-31'
 foreign_registration: KY 開曼群島
-as_of: '2026-10-23'
+as_of: '2026-12-29'
 confidence: ai_cross_checked
 has_research: true
 evidence:
-  tw.2250#e10:
-    locator: 第118頁，關係企業基本資料；ShineTrade為間接孫公司，東莞亞昕為間接曾孫公司
-    published_date: '2026-05-15'
-    publisher: 第一化成控股（開曼）股份有限公司
-    quote_check: found
-    title: 第一化成控股2025年報
-    url: https://www.ikka.com.tw/proimages/pdf/2026/114年股東常會年報.pdf
-  tw.2250#e2:
-    locator: 第74頁「營業比重」；各列最後兩欄為115年第1季營業額與比重
-    published_date: '2026-05-15'
-    publisher: 第一化成控股（開曼）股份有限公司
-    quote_check: found
-    title: 第一化成控股2025年報
-    url: https://www.ikka.com.tw/proimages/pdf/2026/114年股東常會年報.pdf
-  tw.2250#e3:
-    locator: 關於第一化成，主要產品與服務段落
+  tw.2250#e02:
+    locator: 關於第一化成
     published_date: null
-    publisher: 第一化成控股（開曼）股份有限公司
+    publisher: 第一化成控股
     quote_check: found
     title: 公司介紹
     url: https://www.ikka.com.tw/msg/message-Company-Profile.html
-  tw.2250#e4:
-    locator: 第75頁「公司目前之商品（服務）項目」，智能生活類
-    published_date: '2026-05-15'
-    publisher: 第一化成控股（開曼）股份有限公司
+  tw.2250#e03:
+    locator: 營運概況，營業比重，114年度汽車類
+    published_date: '2026-06-04'
+    publisher: 第一化成控股
+    quote_check: unreachable
+    title: 第一化成控股2025年度年報
+    url: https://financialfilings.com/filings/ikka-ky-2250/annual-report/2026/47961000/
+  tw.2250#e04:
+    locator: 營運概況，營業比重，114年度智能生活類
+    published_date: '2026-06-04'
+    publisher: 第一化成控股
+    quote_check: unreachable
+    title: 第一化成控股2025年度年報
+    url: https://financialfilings.com/filings/ikka-ky-2250/annual-report/2026/47961000/
+  tw.2250#e05:
+    locator: 營運概況，營業比重，114年度事務機器類
+    published_date: '2026-06-04'
+    publisher: 第一化成控股
+    quote_check: unreachable
+    title: 第一化成控股2025年度年報
+    url: https://financialfilings.com/filings/ikka-ky-2250/annual-report/2026/47961000/
+  tw.2250#e06:
+    locator: 營運概況，營業比重，114年度其他
+    published_date: '2026-06-04'
+    publisher: 第一化成控股
+    quote_check: unreachable
+    title: 第一化成控股2025年度年報
+    url: https://financialfilings.com/filings/ikka-ky-2250/annual-report/2026/47961000/
+  tw.2250#e07:
+    locator: 紙本第70頁，公司目前之商品項目
+    published_date: '2025-05-16'
+    publisher: 第一化成控股
     quote_check: found
-    title: 第一化成控股2025年報
-    url: https://www.ikka.com.tw/proimages/pdf/2026/114年股東常會年報.pdf
-  tw.2250#e5:
-    locator: 第75頁「公司目前之商品（服務）項目」，事務機器類
-    published_date: '2026-05-15'
-    publisher: 第一化成控股（開曼）股份有限公司
+    title: 第一化成控股2024年度年報
+    url: https://www.ikka.com.tw/proimages/pdf/2024/113%E5%B9%B4%E8%82%A1%E6%9D%B1%E6%9C%83%E5%B9%B4%E5%A0%B1.pdf#page=76
+  tw.2250#e08:
+    locator: 第7頁，汽車零組件事業服務模式
+    published_date: '2025-03-25'
+    publisher: 第一化成控股
     quote_check: found
-    title: 第一化成控股2025年報
-    url: https://www.ikka.com.tw/proimages/pdf/2026/114年股東常會年報.pdf
-  tw.2250#e6:
-    locator: 第117頁，關係企業基本資料；基準日2026年3月31日
-    published_date: '2026-05-15'
-    publisher: 第一化成控股（開曼）股份有限公司
+    title: 2025年3月25日法人說明會簡報
+    url: https://www.ikka.com.tw/proimages/pdf/2025/2025.03.25_IKKA%28KY%29_%E6%B3%95%E4%BA%BA%E8%AA%AA%E6%98%8E%E6%9C%83%E6%9C%83%E7%B0%A1%E5%A0%B1%E8%B3%87%E6%96%99-%E4%B8%AD%E6%96%87.pdf#page=7
+  tw.2250#e09:
+    locator: 紙本第70頁，公司目前之商品項目，衛浴家電類
+    published_date: '2025-05-16'
+    publisher: 第一化成控股
     quote_check: found
-    title: 第一化成控股2025年報
-    url: https://www.ikka.com.tw/proimages/pdf/2026/114年股東常會年報.pdf
-  tw.2250#e7:
-    locator: 第117頁，關係企業基本資料；越南、香港及馬來西亞列均標示間接投資之孫公司
-    published_date: '2026-05-15'
-    publisher: 第一化成控股（開曼）股份有限公司
+    title: 第一化成控股2024年度年報
+    url: https://www.ikka.com.tw/proimages/pdf/2024/113%E5%B9%B4%E8%82%A1%E6%9D%B1%E6%9C%83%E5%B9%B4%E5%A0%B1.pdf#page=76
+  tw.2250#e10:
+    locator: 紙本第90頁，主要產品之重要用途
+    published_date: '2025-05-16'
+    publisher: 第一化成控股
     quote_check: found
-    title: 第一化成控股2025年報
-    url: https://www.ikka.com.tw/proimages/pdf/2026/114年股東常會年報.pdf
-  tw.2250#e8:
-    locator: 第118頁，關係企業基本資料；東莞一化為間接曾孫公司，香港Sol-Plus為直接子公司
-    published_date: '2026-05-15'
-    publisher: 第一化成控股（開曼）股份有限公司
+    title: 第一化成控股2024年度年報
+    url: https://www.ikka.com.tw/proimages/pdf/2024/113%E5%B9%B4%E8%82%A1%E6%9D%B1%E6%9C%83%E5%B9%B4%E5%A0%B1.pdf#page=96
+  tw.2250#e11:
+    locator: 第12頁，主要客戶別營收結構圖，住友電裝28%、AISIN 18%、東海理化
+    published_date: '2025-03-25'
+    publisher: 第一化成控股
     quote_check: found
-    title: 第一化成控股2025年報
-    url: https://www.ikka.com.tw/proimages/pdf/2026/114年股東常會年報.pdf
-  tw.2250#e9:
-    locator: 第118頁，關係企業基本資料；日本Sol-Plus與泰國Hiraiseimitsu
-    published_date: '2026-05-15'
-    publisher: 第一化成控股（開曼）股份有限公司
+    title: 2025年3月25日法人說明會簡報
+    url: https://www.ikka.com.tw/proimages/pdf/2025/2025.03.25_IKKA%28KY%29_%E6%B3%95%E4%BA%BA%E8%AA%AA%E6%98%8E%E6%9C%83%E6%9C%83%E7%B0%A1%E5%A0%B1%E8%B3%87%E6%96%99-%E4%B8%AD%E6%96%87.pdf#page=12
+  tw.2250#e12:
+    locator: 末段，汽車客戶與終端車廠
+    published_date: '2026-12-17'
+    publisher: 中央社
     quote_check: found
-    title: 第一化成控股2025年報
-    url: https://www.ikka.com.tw/proimages/pdf/2026/114年股東常會年報.pdf
+    title: IKKA-KY：機器人非紅供應鏈不缺席　明年營運看增
+    url: https://www.cna.com.tw/news/afe/202612170317.aspx
+  tw.2250#e13:
+    locator: 第8頁，現行主要產品
+    published_date: '2025-03-25'
+    publisher: 第一化成控股
+    quote_check: found
+    title: 2025年3月25日法人說明會簡報
+    url: https://www.ikka.com.tw/proimages/pdf/2025/2025.03.25_IKKA%28KY%29_%E6%B3%95%E4%BA%BA%E8%AA%AA%E6%98%8E%E6%9C%83%E6%9C%83%E7%B0%A1%E5%A0%B1%E8%B3%87%E6%96%99-%E4%B8%AD%E6%96%87.pdf#page=8
+  tw.2250#e14:
+    locator: 第8頁，現行主要產品，愛信產品圖框
+    published_date: '2025-03-25'
+    publisher: 第一化成控股
+    quote_check: found
+    title: 2025年3月25日法人說明會簡報
+    url: https://www.ikka.com.tw/proimages/pdf/2025/2025.03.25_IKKA%28KY%29_%E6%B3%95%E4%BA%BA%E8%AA%AA%E6%98%8E%E6%9C%83%E6%9C%83%E7%B0%A1%E5%A0%B1%E8%B3%87%E6%96%99-%E4%B8%AD%E6%96%87.pdf#page=8
+  tw.2250#e15:
+    locator: 第12頁，主要客戶別營收結構圖，YOKO(TOTO)欄位
+    published_date: '2025-03-25'
+    publisher: 第一化成控股
+    quote_check: found
+    title: 2025年3月25日法人說明會簡報
+    url: https://www.ikka.com.tw/proimages/pdf/2025/2025.03.25_IKKA%28KY%29_%E6%B3%95%E4%BA%BA%E8%AA%AA%E6%98%8E%E6%9C%83%E6%9C%83%E7%B0%A1%E5%A0%B1%E8%B3%87%E6%96%99-%E4%B8%AD%E6%96%87.pdf#page=12
+  tw.2250#e16:
+    locator: 企業情報，商號
+    published_date: null
+    publisher: 住友電装株式会社
+    quote_check: found
+    title: 會社概要
+    url: https://www.sws.co.jp/corporation/outline/overview.html
+  tw.2250#e17:
+    locator: 商號
+    published_date: null
+    publisher: 株式会社アイシン
+    quote_check: found
+    title: 會社概要
+    url: https://www.aisin.com/jp/profile/outline/
+  tw.2250#e18:
+    locator: 首段，愛信合作專案
+    published_date: '2024-03-25'
+    publisher: MoneyDJ理財網
+    quote_check: found
+    title: IKKA-KY名古屋廠剪綵；新專案將陸續發酵
+    url: https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=00f4833b-6194-44dd-9d7d-6c179b029e6a
+  tw.2250#e19:
+    locator: 紙本第1頁，致股東報告書
+    published_date: '2025-05-16'
+    publisher: 第一化成控股
+    quote_check: found
+    title: 第一化成控股2024年度年報
+    url: https://www.ikka.com.tw/proimages/pdf/2024/113%E5%B9%B4%E8%82%A1%E6%9D%B1%E6%9C%83%E5%B9%B4%E5%A0%B1.pdf#page=7
+  tw.2250#e20:
+    locator: 致股東報告書
+    published_date: '2026-06-04'
+    publisher: 第一化成控股
+    quote_check: unreachable
+    title: 第一化成控股2025年度年報
+    url: https://financialfilings.com/filings/ikka-ky-2250/annual-report/2026/47961000/
+  tw.2250#e21:
+    locator: 客戶與終端產品段落
+    published_date: '2021-05-03'
+    publisher: 中央社
+    quote_check: found
+    title: 首家日商來台上市 第一化成5月下旬掛牌
+    url: https://www.cna.com.tw/news/afe/202105030176.aspx
+  tw.2250#e22:
+    locator: 附註四，列入合併財務報告之子公司，DaiichiKasei及Sol-Plus HK列
+    published_date: '2026-11-05'
+    publisher: 第一化成控股
+    quote_check: unreachable
+    title: 第一化成控股2026年第3季合併財務報告
+    url: https://financialfilings.com/filings/ikka-ky-2250/interim-quarterly-report/2026/76108039/
+  tw.2250#e23:
+    locator: 第5頁，IKKA馬來西亞廠
+    published_date: '2025-03-25'
+    publisher: 第一化成控股
+    quote_check: found
+    title: 2025年3月25日法人說明會簡報
+    url: https://www.ikka.com.tw/proimages/pdf/2025/2025.03.25_IKKA%28KY%29_%E6%B3%95%E4%BA%BA%E8%AA%AA%E6%98%8E%E6%9C%83%E6%9C%83%E7%B0%A1%E5%A0%B1%E8%B3%87%E6%96%99-%E4%B8%AD%E6%96%87.pdf#page=5
+  tw.2250#e24:
+    locator: 客戶與終端產品段落，電動工具機
+    published_date: '2021-05-03'
+    publisher: 中央社
+    quote_check: found
+    title: 首家日商來台上市 第一化成5月下旬掛牌
+    url: https://www.cna.com.tw/news/afe/202105030176.aspx
+  tw.2250#e25:
+    locator: 公告內文
+    published_date: '2026-04-27'
+    publisher: 第一化成控股
+    quote_check: found
+    title: IKKA of Japan供應商提案獎公告
+    url: https://www.ikka.com.tw/webls-en-us/msg/msg193.html
+  tw.2250#e26:
+    locator: 車用新品與AGC合作段落
+    published_date: '2026-12-17'
+    publisher: MoneyDJ理財網
+    quote_check: found
+    title: IKKA-KY明年東莞廠可望轉盈；攻非紅機器人商機
+    url: https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=f11c012d-4746-47d9-99d5-068be5f37a11
+  tw.2250#e27:
+    locator: 紙本第52頁，主要原料之供應狀況，合成樹脂膠粒列
+    published_date: null
+    publisher: 第一化成控股
+    quote_check: not_found
+    title: 第一化成控股公開說明書
+    url: https://www.kgi.com.tw/zh-tw/-/media/files/kgis/3_2_6_ipo/public-subscription/2250-1.pdf#page=60
+  tw.2250#e28:
+    locator: 紙本第91頁，主要原料之供應狀況，合成樹脂膠粒列
+    published_date: '2025-05-16'
+    publisher: 第一化成控股
+    quote_check: found
+    title: 第一化成控股2024年度年報
+    url: https://www.ikka.com.tw/proimages/pdf/2024/113%E5%B9%B4%E8%82%A1%E6%9D%B1%E6%9C%83%E5%B9%B4%E5%A0%B1.pdf#page=97
+  tw.2250#e29:
+    locator: 附註七之一，母公司與最終控制者，附註七之二另列東莞能率全名
+    published_date: '2026-11-05'
+    publisher: 第一化成控股
+    quote_check: unreachable
+    title: 第一化成控股2026年第3季合併財務報告
+    url: https://financialfilings.com/filings/ikka-ky-2250/interim-quarterly-report/2026/76108039/
+  tw.2250#e30:
+    locator: 關於第一化成，旗下子公司
+    published_date: null
+    publisher: 第一化成控股
+    quote_check: found
+    title: 公司介紹
+    url: https://www.ikka.com.tw/msg/message-Company-Profile.html
+  tw.2250#e31:
+    locator: 附註四，合併子公司表，DaiichiKasei投資越南及馬來西亞公司各100%
+    published_date: '2026-11-05'
+    publisher: 第一化成控股
+    quote_check: unreachable
+    title: 第一化成控股2026年第3季合併財務報告
+    url: https://financialfilings.com/filings/ikka-ky-2250/interim-quarterly-report/2026/76108039/
+  tw.2250#e32:
+    locator: 附註四，合併子公司表，東莞一化、Shine Trade、東莞亞昕及Sol-Plus JP列
+    published_date: '2026-11-05'
+    publisher: 第一化成控股
+    quote_check: unreachable
+    title: 第一化成控股2026年第3季合併財務報告
+    url: https://financialfilings.com/filings/ikka-ky-2250/interim-quarterly-report/2026/76108039/
+  tw.2250#e33:
+    locator: 關於第一化成，Sol-Plus收購說明
+    published_date: null
+    publisher: 第一化成控股
+    quote_check: found
+    title: 公司介紹
+    url: https://www.ikka.com.tw/msg/message-Company-Profile.html
+  tw.2250#e34:
+    locator: 附註四，合併子公司表，日本Sol-Plus對泰國Hiraiseimitsu持股
+    published_date: '2026-11-05'
+    publisher: 第一化成控股
+    quote_check: unreachable
+    title: 第一化成控股2026年第3季合併財務報告
+    url: https://financialfilings.com/filings/ikka-ky-2250/interim-quarterly-report/2026/76108039/
+  tw.2250#e35:
+    locator: 附註四，合併子公司表及註1
+    published_date: '2026-11-05'
+    publisher: 第一化成控股
+    quote_check: unreachable
+    title: 第一化成控股2026年第3季合併財務報告
+    url: https://financialfilings.com/filings/ikka-ky-2250/interim-quarterly-report/2026/76108039/
+  tw.2250#e36:
+    locator: 關於第一化成，東莞事業整合
+    published_date: null
+    publisher: 第一化成控股
+    quote_check: found
+    title: 公司介紹
+    url: https://www.ikka.com.tw/msg/message-Company-Profile.html
+  tw.2250#e37:
+    locator: 財務狀況及財務績效之檢討分析與風險事項，擴充廠房
+    published_date: '2025-05-16'
+    publisher: 第一化成控股
+    quote_check: found
+    title: 第一化成控股2024年度年報
+    url: https://www.ikka.com.tw/proimages/pdf/2024/113%E5%B9%B4%E8%82%A1%E6%9D%B1%E6%9C%83%E5%B9%B4%E5%A0%B1.pdf
+  tw.2250#e38:
+    locator: 首段，名古屋廠剪綵日期
+    published_date: '2024-03-25'
+    publisher: MoneyDJ理財網
+    quote_check: found
+    title: IKKA-KY名古屋廠剪綵；新專案將陸續發酵
+    url: https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=00f4833b-6194-44dd-9d7d-6c179b029e6a
+  tw.2250#e39:
+    locator: 紙本第1頁，致股東報告書，Mantis共同投資
+    published_date: '2025-05-16'
+    publisher: 第一化成控股
+    quote_check: found
+    title: 第一化成控股2024年度年報
+    url: https://www.ikka.com.tw/proimages/pdf/2024/113%E5%B9%B4%E8%82%A1%E6%9D%B1%E6%9C%83%E5%B9%B4%E5%A0%B1.pdf#page=7
+  tw.2250#e40:
+    locator: 首段，簽約及參與投資的公司
+    published_date: '2025-03-04'
+    publisher: 鉅亨網
+    quote_check: found
+    title: 能率集團旗下佳能企業等投資美機器人公司拿下約5%股權
+    url: https://news.cnyes.com/news/id/5881509
+  tw.2250#e41:
+    locator: 重大訊息轉載，主旨及第1、3、5項
+    published_date: '2026-01-22'
+    publisher: 第一化成控股
+    quote_check: found
+    title: 代重要子公司東莞IKKA公告取得使用權資產
+    url: https://stockgo.tw/stock/2250/news/366064/
+  tw.2250#e42:
+    locator: 重大訊息轉載，第6項交易相對人
+    published_date: '2026-01-22'
+    publisher: 第一化成控股
+    quote_check: found
+    title: 代重要子公司東莞IKKA公告取得使用權資產
+    url: https://wealth.firstbank.com.tw/investment-tips/trend-insight/news/news-detail?id=%7BA2A9D8F7-1DF6-4822-AE12-C9102089C055%7D
+  tw.2250#e44:
+    locator: 重大訊息轉載，2026年8月12日，第5、6及14項
+    published_date: '2026-08-12'
+    publisher: 第一化成控股
+    quote_check: found
+    title: 公告本公司董事會決議通過投資毅金精密股份有限公司
+    url: https://www.tenmz.com/stocks/2250/announcements
+  tw.2250#e45:
+    locator: 附註十一，重大之期後事項
+    published_date: '2026-11-05'
+    publisher: 第一化成控股
+    quote_check: unreachable
+    title: 第一化成控股2026年第3季合併財務報告
+    url: https://financialfilings.com/filings/ikka-ky-2250/interim-quarterly-report/2026/76108039/
+  tw.2250#e46:
+    locator: 毅金股權與投資目的段落
+    published_date: '2026-08-12'
+    publisher: 自由時報
+    quote_check: found
+    title: IKKA-KY斥資1.35億入股毅金精密 部署日本人形機器人商機
+    url: https://ec.ltn.com.tw/article/breakingnews/5537362
+  tw.2250#e47:
+    locator: 紙本第1頁，致股東報告書，Sol-Plus及泰國子公司業務
+    published_date: '2025-05-16'
+    publisher: 第一化成控股
+    quote_check: found
+    title: 第一化成控股2024年度年報
+    url: https://www.ikka.com.tw/proimages/pdf/2024/113%E5%B9%B4%E8%82%A1%E6%9D%B1%E6%9C%83%E5%B9%B4%E5%A0%B1.pdf#page=7
+  tw.2250#e48:
+    locator: 車用新品段落，電動車冷卻模組
+    published_date: '2026-12-17'
+    publisher: MoneyDJ理財網
+    quote_check: found
+    title: IKKA-KY明年東莞廠可望轉盈；攻非紅機器人商機
+    url: https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=f11c012d-4746-47d9-99d5-068be5f37a11
+  tw.2250#e49:
+    locator: 第11頁，智能生活事業成長性
+    published_date: '2025-03-25'
+    publisher: 第一化成控股
+    quote_check: found
+    title: 2025年3月25日法人說明會簡報
+    url: https://www.ikka.com.tw/proimages/pdf/2025/2025.03.25_IKKA%28KY%29_%E6%B3%95%E4%BA%BA%E8%AA%AA%E6%98%8E%E6%9C%83%E6%9C%83%E7%B0%A1%E5%A0%B1%E8%B3%87%E6%96%99-%E4%B8%AD%E6%96%87.pdf#page=11
+  tw.2250#e50:
+    locator: 無人機布局段落
+    published_date: '2025-08-07'
+    publisher: 中央社
+    quote_check: found
+    title: IKKA看日美15%關稅帶動營運　攻無人機應用
+    url: https://www.cna.com.tw/news/afe/202508070249.aspx
+  tw.2250#e51:
+    locator: 未來事業發展重點續頁，機器人開發資源
+    published_date: '2025-03-25'
+    publisher: 第一化成控股
+    quote_check: found
+    title: 2025年3月25日法人說明會簡報
+    url: https://www.ikka.com.tw/proimages/pdf/2025/2025.03.25_IKKA%28KY%29_%E6%B3%95%E4%BA%BA%E8%AA%AA%E6%98%8E%E6%9C%83%E6%9C%83%E7%B0%A1%E5%A0%B1%E8%B3%87%E6%96%99-%E4%B8%AD%E6%96%87.pdf#page=17
+  tw.2250#e52:
+    locator: 首段，開發項目
+    published_date: '2024-05-14'
+    publisher: MoneyDJ理財網
+    quote_check: found
+    title: 看好機器人，IKKA-KY將布局減速機齒輪零件模組
+    url: https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=d34fb1a1-2aae-4b4b-834b-7d71f8a49aa9
+  tw.2250#e53:
+    locator: AI伺服器散熱開發段落
+    published_date: '2026-08-12'
+    publisher: 自由時報
+    quote_check: found
+    title: IKKA-KY斥資1.35億入股毅金精密 部署日本人形機器人商機
+    url: https://ec.ltn.com.tw/article/breakingnews/5537362

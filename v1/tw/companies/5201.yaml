@@ -18,35 +18,36 @@ industry:
   l3_name: 系統整合與資訊服務
   l3_name_en: System Integration & IT Services
 primary_chain_position: not_applicable
-summary_short: 提供證券期貨資訊系統、維修與授權服務，並代理交易軟體及伺服器。
-summary_long: 凱衛資訊提供證券與期貨業資訊系統，涵蓋交易、帳務、行情及FIX等軟體解決方案，產品包括XBOS現貨帳務系統。另代理MultiCharts程式交易軟體及eXtreme系列高頻交易伺服器，並提供nStock台股基本面資料與選股APP。2025年前三季營收分為軟硬體系統整合、勞務及維修與授權三類，其中勞務及維修收入金額最高。依2025年第三季合併財報，凱衛投資為全資子公司，並由其持有凱旭證券投資顧問85%股權；凱旭原名亨達證券投資顧問。
+summary_short: 為證券商與期貨商建置交易及帳務系統，收入來自系統整合、維修勞務與授權。
+summary_long: 凱衛為證券商與期貨商建置交易、通訊閘道與帳務結算系統。2025年合併營收為新台幣3億459萬7千元，其中軟硬體系統整合占39.95%，勞務及維修占38.66%，租用及軟體授權占21.39%。自研產品包括DT3與FT3交易系統，以及XBOS現貨與XFBOS期貨帳務系統。公司另外代理MultiCharts程式交易軟體，並透過nStock提供籌碼大股東、高股息存股等投資工具。2026年，凱衛與群益期貨共同發表AI策略生成器，由凱衛提供MultiCharts技術支援。
 segments:
 - evidence_ids:
-  - e8
-  id: seg_system
+  - ev_revenue
+  id: integration
   name: 軟硬體系統整合收入
-  period: 2025年1月至9月
-  revenue_share_pct: null
+  period: '2025'
+  revenue_share_pct: 39.95
 - evidence_ids:
-  - e8
-  id: seg_service
+  - ev_revenue
+  id: service
   name: 勞務及維修收入
-  period: 2025年1月至9月
-  revenue_share_pct: null
+  period: '2025'
+  revenue_share_pct: 38.66
 - evidence_ids:
-  - e8
-  id: seg_license
-  name: 授權收入
-  period: 2025年1月至9月
-  revenue_share_pct: null
+  - ev_revenue
+  id: licensing
+  name: 授權收入（租用及軟體）
+  period: '2025'
+  revenue_share_pct: 21.39
 relations:
   competitors:
-  - as_of: 2024-12
+  - as_of: 2026-06
     confidence: ai_cross_checked
     counterparty_shares: []
     detail: 券商電腦版線上交易軟體
     details:
     - 券商電腦版線上交易軟體
+    - 程式交易及網路下單系統
     edge: e03999b2937c2
     evidence_level: primary
     id: tw.3158
@@ -54,12 +55,13 @@ relations:
     ranking_basis: unranked
     share_basis: null
     share_pct: null
-    weight: 1
+    weight: 2
   - as_of: 2026-08
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 券商交易與帳務系統
+    detail: 券商前後台管理及交易下單管理系統
     details:
+    - 券商前後台管理及交易下單管理系統
     - 券商交易與帳務系統
     edge: e603f6843ab23
     evidence_level: primary
@@ -68,90 +70,561 @@ relations:
     ranking_basis: unranked
     share_basis: null
     share_pct: null
-    weight: 1
-  subsidiaries:
-  - as_of: '2025-09-30'
+    weight: 2
+  - as_of: 2026-06
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 透過凱衛投資持有的證券投顧子公司
+    detail: 券商前後台管理及交易下單管理系統
     details:
-    - 透過凱衛投資持有的證券投顧子公司
-    edge: eb6b4d70bc788
+    - 券商前後台管理及交易下單管理系統
+    edge: eb4b0874769ae
     evidence_level: primary
-    id: org.凱旭證券投資顧問股份有限公司
+    id: tw.2453
+    name: 凌群
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2026-06
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 券商交易下單管理系統
+    details:
+    - 券商交易下單管理系統
+    edge: e9abf3b954e76
+    evidence_level: primary
+    id: tw.6214
+    name: 精誠
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2026-06
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 手機網路交易系統
+    details:
+    - 手機網路交易系統
+    edge: e46f6f99d350f
+    evidence_level: primary
+    id: tw.8284
+    name: 三竹
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  customers:
+  - as_of: '2022-12-19'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 期貨資訊系統客戶
+    details:
+    - 期貨資訊系統客戶
+    edge: e8b5f550a3b90
+    evidence_level: primary
+    id: org.fubon-futures
+    name: 富邦期貨
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2022-12-19'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 券商資訊系統客戶
+    details:
+    - 券商資訊系統客戶
+    edge: eed9fbcf311e1
+    evidence_level: primary
+    id: org.fubon-securities
+    name: 富邦綜合證券股份有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2022-12-19'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 金融資訊系統客戶
+    details:
+    - 金融資訊系統客戶
+    edge: e5f5fbc67a9ec
+    evidence_level: primary
+    id: org.goldman-sachs
+    name: Goldman Sachs
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2022-12-19'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 金融資訊系統客戶
+    details:
+    - 金融資訊系統客戶
+    edge: e8d763351ea96
+    evidence_level: primary
+    id: org.jp-morgan
+    name: JP Morgan
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2022-12-19'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 券商資訊系統客戶
+    details:
+    - 券商資訊系統客戶
+    edge: eed68d6687c3f
+    evidence_level: primary
+    id: org.kgi-securities
+    name: 凱基證券股份有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2022-12-19'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 金融資訊系統客戶
+    details:
+    - 金融資訊系統客戶
+    edge: e575aa2538df4
+    evidence_level: primary
+    id: org.ubs
+    name: UBS
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2022-12-19'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 券商資訊系統客戶
+    details:
+    - 券商資訊系統客戶
+    edge: ed7a6777582e5
+    evidence_level: primary
+    id: org.yuanta-securities
+    name: 元大證券股份有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2022-12-19'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 期貨資訊系統客戶
+    details:
+    - 期貨資訊系統客戶
+    edge: eb2ac7f76079e
+    evidence_level: primary
+    id: tw.6023
+    name: 元大期貨
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  partners:
+  - as_of: 2026-06
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: AI與量子運算產學研發
+    details:
+    - AI與量子運算產學研發
+    edge: e4bad7273add2
+    evidence_level: primary
+    id: org.cycu
+    name: 中原大學
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2025-12-18'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 生成式AI及量子運算技術合作
+    details:
+    - 生成式AI及量子運算技術合作
+    edge: eca23c9c34f52
+    evidence_level: primary
+    id: org.groovenauts
+    name: 株式会社グルーヴノーツ
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2025-12-31'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: AXE AI交易系統台灣獨家代理
+    details:
+    - AXE AI交易系統台灣獨家代理
+    edge: e9235637468da
+    evidence_level: primary
+    id: org.qraft-technologies
+    name: QRAFT
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-07-17'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 群益AI策略生成器與MultiCharts技術支援
+    details:
+    - 群益AI策略生成器與MultiCharts技術支援
+    edge: e1c766a1cdd66
+    evidence_level: primary
+    id: tw.6024
+    name: 群益期
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  subsidiaries:
+  - as_of: '2025-12-31'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 間接持有的證券投資顧問子公司
+    details:
+    - 間接持有的證券投資顧問子公司
+    edge: ef149420c21cc
+    evidence_level: primary
+    id: org.kaihsu-securities-investment-consulting
     name: 凱旭證券投資顧問股份有限公司
     ranking_basis: unranked
     share_basis: null
     share_pct: null
     weight: 1
-  - as_of: '2025-09-30'
+  - as_of: '2025-12-31'
     confidence: ai_cross_checked
     counterparty_shares: []
     detail: 全資投資控股子公司
     details:
     - 全資投資控股子公司
-    edge: e37ad89dd655e
+    edge: ee5f81803ca7c
     evidence_level: primary
-    id: org.凱衛投資股份有限公司
+    id: org.kway-investment
     name: 凱衛投資股份有限公司
     ranking_basis: unranked
     share_basis: null
     share_pct: null
     weight: 1
+  suppliers:
+  - as_of: '2025-12-31'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: eXtreme高頻交易伺服器代理
+    details:
+    - eXtreme高頻交易伺服器代理
+    edge: ee764e03f3d05
+    evidence_level: primary
+    id: org.xenon
+    name: XENON
+    ranking_basis: disclosed
+    share_basis: purchases
+    share_pct: 13.55
+    weight: 1
+  - as_of: '2026-03-31'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 資訊服務採購
+    details:
+    - 資訊服務採購
+    edge: ed4742d14bd65
+    evidence_level: primary
+    id: org.xinrui-information
+    name: 昕睿資訊股份有限公司
+    ranking_basis: disclosed
+    share_basis: purchases
+    share_pct: 11.78
+    weight: 1
+  - as_of: 2026-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 集中市場行情及即時指數資料
+    details:
+    - 集中市場行情及即時指數資料
+    edge: ecd332d9c019a
+    evidence_level: primary
+    id: org.twse
+    name: 台灣證券交易所
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  transactions:
+  - amount: 新台幣27,625千元
+    as_of: '2024-10-24'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 子公司收購85%股權
+    details:
+    - 子公司收購85%股權
+    edge: edb00b7550581
+    event_date: '2024-10-24'
+    events:
+    - amount: 新台幣27,625千元
+      detail: 子公司收購85%股權
+      event_date: '2024-10-24'
+    evidence_level: primary
+    id: org.kaihsu-securities-investment-consulting
+    name: 凱旭證券投資顧問股份有限公司
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+unresolved_mentions:
+- 2025年年報以甲公司及乙公司稱呼的客戶，分別占全年銷貨淨額14.22%及7.…
+- 2026年第一季以戊公司稱呼的客戶，占該季銷貨淨額13.11%
+- 外國金融機構客戶名單中Goldman Sachs、UBS及JP Morgan的…
+- 2025年購入復興北路自用辦公室的非關係人賣方
 website: WWW.KWAY.COM.TW
 tax_id: '21261212'
 incorporated: '1985-05-22'
 listed: '2000-10-12'
-as_of: '2026-10-24'
+as_of: '2026-12-29'
 confidence: ai_cross_checked
 has_research: true
 evidence:
-  tw.5201#e2:
-    locator: 產品與服務／證券暨期貨業解決方案
+  tw.5201#ev_acquisition:
+    locator: PDF第31頁，企業合併
+    published_date: '2026-03-12'
+    publisher: 凱衛資訊股份有限公司
+    quote_check: found
+    title: 凱衛資訊及子公司114年度合併財務報告
+    url: https://www.kway.com.tw/wp-content/uploads/2026/03/114%E5%B9%B4%E5%BA%A6%E8%B2%A1%E5%A0%B1-%E5%90%88%E4%BD%B5-%E7%94%A8%E5%8D%B0.pdf#page=31
+  tw.5201#ev_acquisition_announcement:
+    locator: 113年10月24日重大訊息列
+    published_date: '2024-10-24'
+    publisher: 凱衛資訊股份有限公司
+    quote_check: found
+    title: 凱衛資訊重大訊息
+    url: https://www.kway.com.tw/en/investors_announcements/
+  tw.5201#ev_capital:
+    locator: 新聞稿標題及發表會說明
+    published_date: '2026-07-17'
+    publisher: 凱衛資訊股份有限公司
+    quote_check: found
+    title: 群益期貨推出AI策略生成器
+    url: https://www.kway.com.tw/en/blog/product-updates/5958/
+  tw.5201#ev_comp_front:
+    locator: PDF第82頁，競爭情形
+    published_date: '2026-06-16'
+    publisher: 凱衛資訊股份有限公司
+    quote_check: unreachable
+    title: 凱衛資訊股份有限公司114年度年報
+    url: https://doc.twse.com.tw/pdf/2025_5201_20260616F04_20260809_182049.pdf#page=82
+  tw.5201#ev_comp_online:
+    locator: PDF第83頁，競爭情形
+    published_date: '2026-06-16'
+    publisher: 凱衛資訊股份有限公司
+    quote_check: unreachable
+    title: 凱衛資訊股份有限公司114年度年報
+    url: https://doc.twse.com.tw/pdf/2025_5201_20260616F04_20260809_182049.pdf#page=83
+  tw.5201#ev_comp_order:
+    locator: PDF第82頁，競爭情形
+    published_date: '2026-06-16'
+    publisher: 凱衛資訊股份有限公司
+    quote_check: unreachable
+    title: 凱衛資訊股份有限公司114年度年報
+    url: https://doc.twse.com.tw/pdf/2025_5201_20260616F04_20260809_182049.pdf#page=82
+  tw.5201#ev_comp_program:
+    locator: PDF第82頁，競爭情形
+    published_date: '2026-06-16'
+    publisher: 凱衛資訊股份有限公司
+    quote_check: unreachable
+    title: 凱衛資訊股份有限公司114年度年報
+    url: https://doc.twse.com.tw/pdf/2025_5201_20260616F04_20260809_182049.pdf#page=82
+  tw.5201#ev_cycu:
+    locator: 2026年6月
     published_date: null
     publisher: 凱衛資訊股份有限公司
     quote_check: found
-    title: 證券暨期貨業解決方案
-    url: https://www.kway.com.tw/services_securities/
-  tw.5201#e3:
+    title: 凱衛資訊公司沿革
+    url: https://www.kway.com.tw/about_timeline/
+  tw.5201#ev_foreign_a:
+    locator: 第8頁，營運發展／客戶基礎／國外金融機構
+    published_date: '2022-12-19'
+    publisher: 凱衛資訊股份有限公司
+    quote_check: found
+    title: 凱衛資訊2022年12月19日法人說明會
+    url: https://www.kway.com.tw/wp-content/uploads/2023/11/%E5%87%B1%E8%A1%9B1219%E6%B3%95%E8%AA%AA%E6%9C%83tw.pdf#page=8
+  tw.5201#ev_foreign_b:
+    locator: 第8頁，營運發展／客戶基礎／國外金融機構
+    published_date: '2022-12-19'
+    publisher: 凱衛資訊股份有限公司
+    quote_check: found
+    title: 凱衛資訊2022年12月19日法人說明會
+    url: https://www.kway.com.tw/wp-content/uploads/2023/11/%E5%87%B1%E8%A1%9B1219%E6%B3%95%E8%AA%AA%E6%9C%83tw.pdf#page=8
+  tw.5201#ev_groovenauts_scope:
+    locator: 2025年12月
+    published_date: null
+    publisher: 凱衛資訊股份有限公司
+    quote_check: found
+    title: 凱衛資訊公司沿革
+    url: https://www.kway.com.tw/about_timeline/
+  tw.5201#ev_groovenauts_signing:
+    locator: 首段，簽約活動回顧
+    published_date: null
+    publisher: 凱衛資訊股份有限公司
+    quote_check: found
+    title: 凱衛資訊與Groovenauts持續對話未來合作布局
+    url: https://www.kway.com.tw/en/blog/corporate-news/5811/
+  tw.5201#ev_kaihsu_cost:
+    locator: PDF第60頁，凱旭投顧原始投資金額及持股
+    published_date: '2026-03-12'
+    publisher: 凱衛資訊股份有限公司
+    quote_check: not_found
+    title: 凱衛資訊及子公司114年度合併財務報告
+    url: https://www.kway.com.tw/wp-content/uploads/2026/03/114%E5%B9%B4%E5%BA%A6%E8%B2%A1%E5%A0%B1-%E5%90%88%E4%BD%B5-%E7%94%A8%E5%8D%B0.pdf#page=60
+  tw.5201#ev_kaihsu_q3:
+    locator: PDF第40頁，轉投資事業，期末持股
+    published_date: '2025-11-12'
+    publisher: 凱衛資訊股份有限公司
+    quote_check: found
+    title: 凱衛資訊及子公司114年第三季合併財務報告
+    url: https://www.kway.com.tw/wp-content/uploads/2025/11/114Q3%E8%B2%A1%E5%A0%B1-%E7%94%A8%E5%8D%B0.pdf#page=40
+  tw.5201#ev_local_a:
+    locator: 第8頁，營運發展／客戶基礎／國內金融機構
+    published_date: '2022-12-19'
+    publisher: 凱衛資訊股份有限公司
+    quote_check: found
+    title: 凱衛資訊2022年12月19日法人說明會
+    url: https://www.kway.com.tw/wp-content/uploads/2023/11/%E5%87%B1%E8%A1%9B1219%E6%B3%95%E8%AA%AA%E6%9C%83tw.pdf#page=8
+  tw.5201#ev_local_b:
+    locator: 第8頁，營運發展／客戶基礎／國內金融機構
+    published_date: '2022-12-19'
+    publisher: 凱衛資訊股份有限公司
+    quote_check: found
+    title: 凱衛資訊2022年12月19日法人說明會
+    url: https://www.kway.com.tw/wp-content/uploads/2023/11/%E5%87%B1%E8%A1%9B1219%E6%B3%95%E8%AA%AA%E6%9C%83tw.pdf#page=8
+  tw.5201#ev_local_c:
+    locator: 第8頁，營運發展／客戶基礎／國內金融機構
+    published_date: '2022-12-19'
+    publisher: 凱衛資訊股份有限公司
+    quote_check: found
+    title: 凱衛資訊2022年12月19日法人說明會
+    url: https://www.kway.com.tw/wp-content/uploads/2023/11/%E5%87%B1%E8%A1%9B1219%E6%B3%95%E8%AA%AA%E6%9C%83tw.pdf#page=8
+  tw.5201#ev_low_latency:
+    locator: PDF第5頁，自行研發產品
+    published_date: '2026-06-16'
+    publisher: 凱衛資訊股份有限公司
+    quote_check: unreachable
+    title: 凱衛資訊股份有限公司114年度年報
+    url: https://doc.twse.com.tw/pdf/2025_5201_20260616F04_20260809_182049.pdf#page=5
+  tw.5201#ev_mc_distribution:
+    locator: 2009年
+    published_date: null
+    publisher: 凱衛資訊股份有限公司
+    quote_check: found
+    title: 凱衛資訊公司沿革
+    url: https://www.kway.com.tw/about_timeline/
+  tw.5201#ev_mc_features:
+    locator: MultiCharts產品介紹
+    published_date: null
+    publisher: 凱衛資訊股份有限公司
+    quote_check: found
+    title: 程式交易專區
+    url: https://www.kway.com.tw/services_multicharts/
+  tw.5201#ev_nstock:
+    locator: PDF第5頁，APP產品
+    published_date: '2026-06-16'
+    publisher: 凱衛資訊股份有限公司
+    quote_check: unreachable
+    title: 凱衛資訊股份有限公司114年度年報
+    url: https://doc.twse.com.tw/pdf/2025_5201_20260616F04_20260809_182049.pdf#page=5
+  tw.5201#ev_office_announcement:
+    locator: 公開資訊觀測站重大訊息第1、2及5項，第一銀行刊載
+    published_date: '2025-07-16'
+    publisher: 凱衛資訊股份有限公司
+    quote_check: found
+    title: 本公司經董事會通過購買自用辦公大樓不動產案
+    url: https://wealth.firstbank.com.tw/investment-tips/trend-insight/news/news-detail?id=%7B884EA158-A684-4ED6-A24F-7DA5495D04B0%7D
+  tw.5201#ev_office_completion:
+    locator: PDF第33頁，不動產、廠房及設備
+    published_date: '2026-03-12'
+    publisher: 凱衛資訊股份有限公司
+    quote_check: found
+    title: 凱衛資訊及子公司114年度合併財務報告
+    url: https://www.kway.com.tw/wp-content/uploads/2026/03/114%E5%B9%B4%E5%BA%A6%E8%B2%A1%E5%A0%B1-%E5%90%88%E4%BD%B5-%E7%94%A8%E5%8D%B0.pdf#page=33
+  tw.5201#ev_qraft:
+    locator: 公司沿革，QRAFT代理
+    published_date: null
+    publisher: 凱衛資訊股份有限公司
+    quote_check: found
+    title: 凱衛資訊公司沿革
+    url: https://www.kway.com.tw/about_timeline/
+  tw.5201#ev_revenue:
+    locator: PDF第80頁，營業比重
+    published_date: '2026-06-16'
+    publisher: 凱衛資訊股份有限公司
+    quote_check: unreachable
+    title: 凱衛資訊股份有限公司114年度年報
+    url: https://doc.twse.com.tw/pdf/2025_5201_20260616F04_20260809_182049.pdf#page=80
+  tw.5201#ev_settlement:
     locator: 帳務結算系統
     published_date: null
     publisher: 凱衛資訊股份有限公司
     quote_check: found
     title: 證券暨期貨業解決方案
     url: https://www.kway.com.tw/services_securities/
-  tw.5201#e4:
-    locator: 各主要部門業務／第二事業群
+  tw.5201#ev_sub_holdings:
+    locator: PDF第16頁，列入合併財務報告之子公司
+    published_date: '2026-03-12'
+    publisher: 凱衛資訊股份有限公司
+    quote_check: found
+    title: 凱衛資訊及子公司114年度合併財務報告
+    url: https://www.kway.com.tw/wp-content/uploads/2026/03/114%E5%B9%B4%E5%BA%A6%E8%B2%A1%E5%A0%B1-%E5%90%88%E4%BD%B5-%E7%94%A8%E5%8D%B0.pdf#page=16
+  tw.5201#ev_systems:
+    locator: PDF第85頁，主要產品重要用途
+    published_date: '2026-06-16'
+    publisher: 凱衛資訊股份有限公司
+    quote_check: unreachable
+    title: 凱衛資訊股份有限公司114年度年報
+    url: https://doc.twse.com.tw/pdf/2025_5201_20260616F04_20260809_182049.pdf#page=85
+  tw.5201#ev_twse_feed:
+    locator: PDF第14頁，指數資訊揭露
+    published_date: null
+    publisher: 富邦綜合證券股份有限公司
+    quote_check: not_found
+    title: 富邦證券指數投資證券申報文件
+    url: https://warrants.fbs.com.tw/j/data/iETN/file/FD-020000-6.pdf#page=14
+  tw.5201#ev_twse_history:
+    locator: 1996年
     published_date: null
     publisher: 凱衛資訊股份有限公司
     quote_check: found
-    title: 公司治理專區－組織架構
-    url: https://www.kway.com.tw/investors_cg_co/
-  tw.5201#e5:
-    locator: nStock APP介紹
+    title: 凱衛資訊公司沿革
+    url: https://www.kway.com.tw/about_timeline/
+  tw.5201#ev_twse_vendor:
+    locator: PDF第14頁，指數資訊廠商表
     published_date: null
-    publisher: 凱衛資訊股份有限公司
-    quote_check: found
-    title: nStock APP
-    url: https://www.kway.com.tw/services_nstock/
-  tw.5201#e6:
-    locator: 超頻機專區介紹
+    publisher: 富邦綜合證券股份有限公司
+    quote_check: not_found
+    title: 富邦證券指數投資證券申報文件
+    url: https://warrants.fbs.com.tw/j/data/iETN/file/FD-020000-6.pdf#page=14
+  tw.5201#ev_xenon_product:
+    locator: 高頻交易伺服器介紹
     published_date: null
     publisher: 凱衛資訊股份有限公司
     quote_check: found
     title: 超頻機專區
     url: https://www.kway.com.tw/services_hft/
-  tw.5201#e7:
-    locator: 印刷第10頁，附註四（二）合併基礎
+  tw.5201#ev_xenon_purchase:
+    locator: PDF第87頁，主要進貨客戶，114年度與115年第一季
+    published_date: '2026-06-16'
+    publisher: 凱衛資訊股份有限公司
+    quote_check: unreachable
+    title: 凱衛資訊股份有限公司114年度年報
+    url: https://doc.twse.com.tw/pdf/2025_5201_20260616F04_20260809_182049.pdf#page=87
+  tw.5201#ev_xinrui_identity:
+    locator: PDF第40頁，期末持有之有價證券
     published_date: '2025-11-12'
     publisher: 凱衛資訊股份有限公司
     quote_check: found
-    title: 民國114年第三季合併財務報告
-    url: https://www.kway.com.tw/wp-content/uploads/2025/11/114Q3%E8%B2%A1%E5%A0%B1-%E7%94%A8%E5%8D%B0.pdf
-  tw.5201#e8:
-    locator: 印刷第23頁，附註六（二十）收入細分，114年1月至9月；單位為新台幣千元
-    published_date: '2025-11-12'
-    publisher: 凱衛資訊股份有限公司
-    quote_check: found
-    title: 民國114年第三季合併財務報告
-    url: https://www.kway.com.tw/wp-content/uploads/2025/11/114Q3%E8%B2%A1%E5%A0%B1-%E7%94%A8%E5%8D%B0.pdf
+    title: 凱衛資訊及子公司114年第三季合併財務報告
+    url: https://www.kway.com.tw/wp-content/uploads/2025/11/114Q3%E8%B2%A1%E5%A0%B1-%E7%94%A8%E5%8D%B0.pdf#page=40

@@ -26,35 +26,43 @@ chain_stage:
   stage_name: IP 與 IC 設計
   tier: upstream
 primary_chain_position: upstream
-summary_short: 以微控制器與語音控制IC的設計、研發及銷售為主要業務。
-summary_long: 九齊主要研發、設計與銷售消費性IC，產品涵蓋語音控制IC及4、8、32位元微控制器。113年度微控制器IC占營收86.01%，語音控制IC占12.90%，其他占1.09%。NX1系列整合32位元MCU與語音、MIDI功能；NY8A/B為家電應用的8位元微控制器；NY5提供4位元MCU及四通道語音／MIDI功能，NY3則為單通道語音合成IC。依113年度年報，九齊持有世榮有限公司，並經其間接持有九齊微電子（深圳）有限公司。
+summary_short: 設計與銷售消費性微控制器及語音控制晶片，以微控制器為主要營收來源。
+summary_long: 九齊設計與銷售消費性積體電路。2025 年微控制器占營業比重 86.41%，語音控制 IC 占 12.75%。微控制器涵蓋 4、8、32 位元，應用於發聲玩具、個人電子產品與小家電。公司提供軟體開發支援，透過專業代理商拓展銷售，晶圓製造及後段封測由專業廠商代工。新唐科技是具名晶圓供應商，九齊另與晶合集成簽有晶圓代工產能預約合約。2025 年 8 月，九齊以新台幣 300 萬元收購旭邦全部股權，並將旭邦全資持有的深圳兆合納入合併報表。
 segments:
 - evidence_ids:
-  - e2
-  id: seg_mcu
-  name: 微控制器IC
-  period: '2024'
-  revenue_share_pct: 86.01
+  - e02
+  - e03
+  id: mcu
+  name: 微控制器 IC
+  period: '2025'
+  revenue_share_pct: 86.41
 - evidence_ids:
-  - e2
-  id: seg_voice
-  name: 語音控制IC
-  period: '2024'
-  revenue_share_pct: 12.9
+  - e06
+  id: voice_ic
+  name: 語音控制 IC
+  period: '2025'
+  revenue_share_pct: 12.75
 - evidence_ids:
-  - e2
-  id: seg_other
+  - e07
+  id: other
   name: 其他
-  period: '2024'
-  revenue_share_pct: 1.09
+  period: '2025'
+  revenue_share_pct: 0.84
+main_theme: theme.ev
+themes:
+- also: []
+  stage: parts
+  theme: theme.ev
+  tier: midstream
 relations:
   competitors:
-  - as_of: '2025-03-31'
+  - as_of: 2026-07
     confidence: ai_cross_checked
     counterparty_shares: []
     detail: 語音應用微控制器
     details:
     - 語音應用微控制器
+    - 微控制器
     edge: e9f40bace29a6
     evidence_level: primary
     id: tw.4952
@@ -62,13 +70,14 @@ relations:
     ranking_basis: unranked
     share_basis: null
     share_pct: null
-    weight: 1
-  - as_of: '2022-05-05'
+    weight: 2
+  - as_of: 2026-07
     confidence: ai_cross_checked
     counterparty_shares: []
     detail: 國內微控制器市場
     details:
     - 國內微控制器市場
+    - 微控制器
     edge: e6b7fe77ea144
     evidence_level: primary
     id: tw.6202
@@ -76,104 +85,449 @@ relations:
     ranking_basis: unranked
     share_basis: null
     share_pct: null
-    weight: 1
-  subsidiaries:
-  - as_of: '2024-12-31'
+    weight: 2
+  - as_of: 2025-05
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 直接持有100%的投資子公司
+    detail: 微控制器
     details:
-    - 直接持有100%的投資子公司
-    edge: e61ee3dc2b53a
+    - 微控制器
+    edge: e33d7e6b14498
     evidence_level: primary
-    id: org.世榮有限公司
+    id: tw.5471
+    name: 松翰
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2019-12-31'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: Mask ROM 語音 IC
+    details:
+    - Mask ROM 語音 IC
+    edge: eb5c0f913086f
+    evidence_level: primary
+    id: tw.8024
+    name: 佑華
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  partners:
+  - as_of: 2025-04
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 技術授權使用
+    details:
+    - 技術授權使用
+    edge: ee61447e7c048
+    evidence_level: primary
+    id: tw.6423
+    name: 億而得
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  subsidiaries:
+  - as_of: '2025-12-31'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 透過世榮持有的子公司
+    details:
+    - 透過世榮持有的子公司
+    edge: eb097303f8d66
+    evidence_level: primary
+    id: org.nyquest-shenzhen
+    name: 九齊微電子（深圳）有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-03-31'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 透過旭邦持有的子公司
+    details:
+    - 透過旭邦持有的子公司
+    edge: eeaecbcfa90de
+    evidence_level: primary
+    id: org.shenzhen-zhaohe-microelectronics
+    name: 深圳兆合微電子有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2025-12-31'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 全資投資子公司
+    details:
+    - 全資投資子公司
+    edge: e424613808ef2
+    evidence_level: primary
+    id: org.shirong-investment
     name: 世榮有限公司
     ranking_basis: unranked
     share_basis: null
     share_pct: null
     weight: 1
-  - as_of: '2024-12-31'
+  - as_of: '2026-03-31'
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 透過世榮有限公司間接持有100%的子公司
+    detail: 全資子公司
     details:
-    - 透過世榮有限公司間接持有100%的子公司
-    edge: efdd1ff2ff3ea
+    - 全資子公司
+    edge: e2d00478cb9a2
     evidence_level: primary
-    id: org.九齊微電子-深圳-有限公司
-    name: 九齊微電子(深圳)有限公司
+    id: org.xubang
+    name: 旭邦有限公司
     ranking_basis: unranked
     share_basis: null
     share_pct: null
     weight: 1
+  suppliers:
+  - as_of: '2026-03-31'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 6 吋晶圓代工
+    details:
+    - 6 吋晶圓代工
+    edge: e464ea0fb2ff0
+    evidence_level: primary
+    id: tw.4919
+    name: 新唐
+    ranking_basis: disclosed
+    share_basis: purchases
+    share_pct: 10
+    weight: 1
+  - as_of: 2026-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 晶圓代工產能預約
+    details:
+    - 晶圓代工產能預約
+    edge: ee62b002365ac
+    evidence_level: primary
+    id: cn.688249
+    name: 合肥晶合集成電路股份有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  transactions:
+  - amount: null
+    as_of: '2024-12-31'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 中長期策略持股
+    details:
+    - 中長期策略持股
+    edge: ee10245b877b7
+    event_date: null
+    events:
+    - amount: null
+      detail: 中長期策略持股
+      event_date: null
+    evidence_level: primary
+    id: org.changying-technology
+    name: 長瀛科技股份有限公司
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: 新台幣300萬元
+    as_of: '2025-08-07'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 收購旭邦全部股權
+    details:
+    - 收購旭邦全部股權
+    edge: e20439d54aa75
+    event_date: '2025-08-07'
+    events:
+    - amount: 新台幣300萬元
+      detail: 收購旭邦全部股權
+      event_date: '2025-08-07'
+    evidence_level: primary
+    id: org.xubang
+    name: 旭邦有限公司
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: 新台幣1億元整
+    as_of: '2025-06-27'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 取得聯電發行的無擔保綠色公司債
+    details:
+    - 取得聯電發行的無擔保綠色公司債
+    edge: e1796c0a84b93
+    event_date: '2025-06-27'
+    events:
+    - amount: 新台幣1億元整
+      detail: 取得聯電發行的無擔保綠色公司債
+      event_date: '2025-06-27'
+    evidence_level: primary
+    id: tw.2303
+    name: 聯電
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+unresolved_mentions:
+- 2025 年度合併財報所列重要外部客戶 A 公司、B 公司與 C 公司
+- 2025 年度年報資料所列主要供應商甲公司與乙公司
+- 公司簡介所述專業代理商
+- 承接晶圓切割、封裝及測試的專業廠商
+- 2025 年 8 月受讓部分聯電公司債的交易對象
 website: www.nyquest.com.tw
 tax_id: '28509490'
 incorporated: '2006-10-30'
 listed: '2016-05-09'
-as_of: '2026-10-24'
+as_of: '2026-12-29'
 confidence: ai_cross_checked
 has_research: true
 evidence:
-  tw.6494#e1:
-    locator: 企業簡介／專業IC設計公司
+  tw.6494#e02:
+    locator: 第 5 頁，關鍵查核事項
+    published_date: '2026-02-25'
+    publisher: 九齊科技股份有限公司
+    quote_check: found
+    title: 114 年度合併財務報告暨會計師查核報告
+    url: https://www.nyquest.com.tw/upload/2026_03_094/2025Q4.pdf#page=5
+  tw.6494#e03:
+    locator: 營收分布－產品組合－114 年度，微控制器 IC 列
+    published_date: null
+    publisher: Treelazy
+    quote_check: found
+    title: 九齊年報查詢
+    url: https://stock.treelazy.com/stock/6494#revenue
+  tw.6494#e04:
+    locator: 第 8 頁，1.4 產品與價值鏈
     published_date: null
     publisher: 九齊科技股份有限公司
     quote_check: found
-    title: 九齊科技－企業簡介
+    title: 2024 永續報告書
+    url: https://www.nyquest.com.tw/upload/2025_08_144/%E4%B9%9D%E9%BD%8A%E7%A7%91%E6%8A%80-2024%E6%B0%B8%E7%BA%8C%E5%A0%B1%E5%91%8A%E6%9B%B8--0808.pdf#page=9
+  tw.6494#e05:
+    locator: PDF 第 68 頁，主要產品之產製過程
+    published_date: '2020-04-20'
+    publisher: 九齊科技股份有限公司
+    quote_check: found
+    title: 108 年度年報
+    url: https://www.nyquest.com.tw/upload/2020_05_204/108%E5%B9%B4%E5%BA%A6%E5%B9%B4%E5%A0%B1.pdf#page=68
+  tw.6494#e06:
+    locator: 營收分布－產品組合－114 年度，語音控制 IC 列
+    published_date: null
+    publisher: Treelazy
+    quote_check: found
+    title: 九齊年報查詢
+    url: https://stock.treelazy.com/stock/6494#revenue
+  tw.6494#e07:
+    locator: 營收分布－產品組合－114 年度，其他列
+    published_date: null
+    publisher: Treelazy
+    quote_check: found
+    title: 九齊年報查詢
+    url: https://stock.treelazy.com/stock/6494#revenue
+  tw.6494#e08:
+    locator: 第 8 頁，1.4 產品與價值鏈，終端應用
+    published_date: null
+    publisher: 九齊科技股份有限公司
+    quote_check: found
+    title: 2024 永續報告書
+    url: https://www.nyquest.com.tw/upload/2025_08_144/%E4%B9%9D%E9%BD%8A%E7%A7%91%E6%8A%80-2024%E6%B0%B8%E7%BA%8C%E5%A0%B1%E5%91%8A%E6%9B%B8--0808.pdf#page=9
+  tw.6494#e09:
+    locator: 產品與技術
+    published_date: null
+    publisher: 九齊科技股份有限公司
+    quote_check: found
+    title: 公司簡介
     url: https://www.nyquest.com.tw/tw/about
-  tw.6494#e2:
-    locator: 印刷頁48，主要產品之營業比重，113年度
-    published_date: '2025-03-31'
-    publisher: 九齊科技股份有限公司
-    quote_check: found
-    title: 九齊科技股份有限公司113年度年報
-    url: https://www.nyquest.com.tw/upload/2025_04_294/%E4%B9%9D%E9%BD%8A113%E5%B9%B4%E5%BA%A6%E5%B9%B4%E5%A0%B1final.pdf
-  tw.6494#e3:
-    locator: 印刷頁48，業務範圍／目前之商品項目
-    published_date: '2025-03-31'
-    publisher: 九齊科技股份有限公司
-    quote_check: found
-    title: 九齊科技股份有限公司113年度年報
-    url: https://www.nyquest.com.tw/upload/2025_04_294/%E4%B9%9D%E9%BD%8A113%E5%B9%B4%E5%BA%A6%E5%B9%B4%E5%A0%B1final.pdf
-  tw.6494#e4:
-    locator: NX1產品詳情副標題
+  tw.6494#e10:
+    locator: 專業代理商制度拓展市場規模
     published_date: null
     publisher: 九齊科技股份有限公司
     quote_check: found
-    title: 九齊科技－NX1 Series
-    url: https://www.nyquest.com.tw/tw/product/32_Bit_MCU/NX1_Series
-  tw.6494#e5:
-    locator: NY8A/B Series產品詳情副標題
+    title: 公司簡介
+    url: https://www.nyquest.com.tw/tw/about
+  tw.6494#e11:
+    locator: 產品說明
     published_date: null
     publisher: 九齊科技股份有限公司
     quote_check: found
-    title: 九齊科技－NY8A/B Series
+    title: NY5+ Series
+    url: https://www.nyquest.com.tw/tw/product/MultiChannelSpeech_MelodyIC/NY5plus_Series
+  tw.6494#e12:
+    locator: 產品說明
+    published_date: null
+    publisher: 九齊科技股份有限公司
+    quote_check: found
+    title: NY8A/B Series
     url: https://www.nyquest.com.tw/tw/product/HomeAppliances/NY8_Series
-  tw.6494#e6:
-    locator: NY3 Series產品詳情副標題
+  tw.6494#e13:
+    locator: 產品規格標題
     published_date: null
     publisher: 九齊科技股份有限公司
     quote_check: found
-    title: 九齊科技－NY3 Series
-    url: https://www.nyquest.com.tw/tw/product/SpeechIC/NY3_Series
-  tw.6494#e7:
-    locator: NY5 Series產品詳情副標題
+    title: NX1 Series
+    url: https://www.nyquest.com.tw/tw/product/32_Bit_MCU/NX1_Series
+  tw.6494#e14:
+    locator: ADC 型 MCU 應用段落
+    published_date: '2026-08-13'
+    publisher: MoneyDJ理財網
+    quote_check: found
+    title: 九齊ADC型MCU出貨增，惟成熟製程產能趨緊
+    url: https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=c575394f-9faf-4835-8238-a52b8af54cfc
+  tw.6494#e15:
+    locator: 第 51 頁，附表二，九齊與新唐進貨列
+    published_date: '2026-02-25'
+    publisher: 九齊科技股份有限公司
+    quote_check: found
+    title: 114 年度合併財務報告暨會計師查核報告
+    url: https://www.nyquest.com.tw/upload/2026_03_094/2025Q4.pdf#page=51
+  tw.6494#e16:
+    locator: 附註二六，關係人交易，進貨表
+    published_date: '2026-05-07'
+    publisher: 九齊科技股份有限公司
+    quote_check: found
+    title: 115 年第一季合併財務報告暨會計師核閱報告
+    url: https://www.nyquest.com.tw/upload/2026_05_134/2026Q1.pdf#page=29
+  tw.6494#e17:
+    locator: 內文，供應商與代工說明
+    published_date: '2021-12-20'
+    publisher: 鉅亨網
+    quote_check: found
+    title: 九齊確保6吋晶圓供應 與新唐簽訂4年採購合約
+    url: https://gfe-desktop.cnyes.com/news/id/4789834
+  tw.6494#e18:
+    locator: 內文末段，晶圓代工產能合約
+    published_date: '2022-01-21'
+    publisher: 中央通訊社
+    quote_check: found
+    title: 九齊去年營收成長稱冠業界 可望躍居MCU每股獲利王
+    url: https://www.cna.com.tw/news/afe/202201210074.aspx
+  tw.6494#e19:
+    locator: 企業簡介
+    published_date: null
+    publisher: 合肥晶合集成電路股份有限公司
+    quote_check: found
+    title: 晶合集成企業簡介
+    url: https://www.nexchip.com.cn/zh-tw/About/Introduce
+  tw.6494#e20:
+    locator: 重要契約表，九齊科技列
+    published_date: null
+    publisher: 億而得微電子股份有限公司
+    quote_check: not_found
+    title: 113 年度年報
+    url: https://www.ymc.com.tw/upload/shareholders/20250429143451317.pdf
+  tw.6494#e21:
+    locator: PDF 第 60 頁，產業競爭情形
+    published_date: '2020-04-20'
+    publisher: 九齊科技股份有限公司
+    quote_check: found
+    title: 108 年度年報
+    url: https://www.nyquest.com.tw/upload/2020_05_204/108%E5%B9%B4%E5%BA%A6%E5%B9%B4%E5%A0%B1.pdf#page=60
+  tw.6494#e22:
+    locator: 首段，台灣 MCU 業者
+    published_date: '2026-07-17'
+    publisher: 台視財經，原文為 MoneyDJ 新聞
+    quote_check: found
+    title: 成熟製程產能排擠 MCU業憂晶圓更吃緊
+    url: https://www.ttv.com.tw/finance/view/default.asp?from=587&i=07202617095012F3B63CF14149BB81A303CE2396887B064F
+  tw.6494#e23:
+    locator: PDF 第 45 頁，消費性 IC 及微控制器
+    published_date: null
+    publisher: 松翰科技股份有限公司
+    quote_check: found
+    title: 松翰 113 年度年報
+    url: https://www.sonix.com.tw/webapi/fl004246/2024-AnnualReport-CN.pdf#page=45
+  tw.6494#e24:
+    locator: PDF 第 60 頁，產業競爭情形
+    published_date: '2020-04-20'
+    publisher: 九齊科技股份有限公司
+    quote_check: found
+    title: 108 年度年報
+    url: https://www.nyquest.com.tw/upload/2020_05_204/108%E5%B9%B4%E5%BA%A6%E5%B9%B4%E5%A0%B1.pdf#page=60
+  tw.6494#e25:
+    locator: 第 40 頁，附註二四，企業合併
+    published_date: '2026-02-25'
+    publisher: 九齊科技股份有限公司
+    quote_check: found
+    title: 114 年度合併財務報告暨會計師查核報告
+    url: https://www.nyquest.com.tw/upload/2026_03_094/2025Q4.pdf#page=40
+  tw.6494#e26:
+    locator: 公告第 7 項，對價條件
+    published_date: '2025-08-08'
+    publisher: 公開資訊觀測站重大訊息，第一銀行轉載
+    quote_check: found
+    title: 九齊董事會通過以300萬元收購旭邦100%股權，預定8/22前完成款項支付
+    url: https://wealth.firstbank.com.tw/investment-tips/trend-insight/news/news-detail?id=%7BF851648D-FB00-4B0A-B254-893558FB9A3E%7D
+  tw.6494#e27:
+    locator: 第 17 頁，列入合併財務報告之子公司，說明一
+    published_date: '2026-05-07'
+    publisher: 九齊科技股份有限公司
+    quote_check: found
+    title: 115 年第一季合併財務報告暨會計師核閱報告
+    url: https://www.nyquest.com.tw/upload/2026_05_134/2026Q1.pdf#page=17
+  tw.6494#e28:
+    locator: 第 29 頁，附註十二，世榮股權列
+    published_date: '2026-02-25'
+    publisher: 九齊科技股份有限公司
+    quote_check: found
+    title: 114 年度合併財務報告暨會計師查核報告
+    url: https://www.nyquest.com.tw/upload/2026_03_094/2025Q4.pdf#page=29
+  tw.6494#e29:
+    locator: 第 29 頁，附註十二，九齊微電子（深圳）股權列
+    published_date: '2026-02-25'
+    publisher: 九齊科技股份有限公司
+    quote_check: found
+    title: 114 年度合併財務報告暨會計師查核報告
+    url: https://www.nyquest.com.tw/upload/2026_03_094/2025Q4.pdf#page=29
+  tw.6494#e30:
+    locator: 第 17 頁，列入合併財務報告之子公司，說明二
+    published_date: '2026-05-07'
+    publisher: 九齊科技股份有限公司
+    quote_check: found
+    title: 115 年第一季合併財務報告暨會計師核閱報告
+    url: https://www.nyquest.com.tw/upload/2026_05_134/2026Q1.pdf#page=17
+  tw.6494#e31:
+    locator: 公告第 1 至 2 項
+    published_date: '2025-06-27'
+    publisher: 公開資訊觀測站重大訊息，MoneyDJ理財網轉載
+    quote_check: found
+    title: 九齊取得聯華電子股份有限公司114年度第一期無擔保普通公司債甲券
+    url: https://www.moneydj.com/KMDJ/news/newsviewer.aspx?a=faa7c752-d25d-4f32-a519-29a3f4d48ba3
+  tw.6494#e32:
+    locator: 第 27 頁，附註八，第五項
+    published_date: '2026-02-25'
+    publisher: 九齊科技股份有限公司
+    quote_check: found
+    title: 114 年度合併財務報告暨會計師查核報告
+    url: https://www.nyquest.com.tw/upload/2026_03_094/2025Q4.pdf#page=27
+  tw.6494#e33:
+    locator: 第 15 頁，附註九，未上市櫃股權投資
+    published_date: '2026-05-07'
+    publisher: 九齊科技股份有限公司
+    quote_check: found
+    title: 115 年第一季合併財務報告暨會計師核閱報告
+    url: https://www.nyquest.com.tw/upload/2026_05_134/2026Q1.pdf#page=15
+  tw.6494#e34:
+    locator: 第 48 頁，附表一，長瀛科技持股列
     published_date: null
     publisher: 九齊科技股份有限公司
     quote_check: found
-    title: 九齊科技－NY5 Series
-    url: https://www.nyquest.com.tw/tw/product/MultiChannelSpeech_MelodyIC/NY5_Series
-  tw.6494#e8:
-    locator: 印刷頁80，關係企業組織圖
-    published_date: '2025-03-31'
+    title: 113 年度合併財務報告暨會計師查核報告
+    url: https://www.nyquest.com.tw/upload/2025_03_034/2024Q4.pdf#page=48
+  tw.6494#e35:
+    locator: 第 33 頁，附表一，長瀛科技持股列
+    published_date: null
     publisher: 九齊科技股份有限公司
     quote_check: found
-    title: 九齊科技股份有限公司113年度年報
-    url: https://www.nyquest.com.tw/upload/2025_04_294/%E4%B9%9D%E9%BD%8A113%E5%B9%B4%E5%BA%A6%E5%B9%B4%E5%A0%B1final.pdf
-  tw.6494#e9:
-    locator: 印刷頁80，關係企業經營業務及往來分工表
-    published_date: '2025-03-31'
-    publisher: 九齊科技股份有限公司
-    quote_check: found
-    title: 九齊科技股份有限公司113年度年報
-    url: https://www.nyquest.com.tw/upload/2025_04_294/%E4%B9%9D%E9%BD%8A113%E5%B9%B4%E5%BA%A6%E5%B9%B4%E5%A0%B1final.pdf
+    title: 111 年第三季合併財務報告暨會計師核閱報告
+    url: https://www.nyquest.com.tw/upload/2022_11_114/2022Q3.pdf#page=33

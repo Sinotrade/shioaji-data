@@ -14,9 +14,9 @@ industry:
   l2: tech.network
   l2_name: 通信網路
   l2_name_en: Communications & Networking
-  l3: net.wireless
-  l3_name: 無線通訊與射頻
-  l3_name_en: Wireless & RF
+  l3: net.switch
+  l3_name: 網通設備（交換器、路由器）
+  l3_name_en: Networking Equipment (Switches, Routers)
 chain: chain.networking
 chain_stage:
   agreement: both
@@ -32,33 +32,242 @@ chain_stage:
   stage_name: 網通設備與系統
   tier: downstream
 primary_chain_position: downstream
-summary_short: 以網通產品設計製造為主，提供無線感測、路由器與電力線通訊產品。
-summary_long: 兆勁主要從事網通產品設計與製造，2025年前九月網通事業營收約8.74億元，占公司營收約99.8%。主要產品包括物聯網藍牙溫度感測器、工業級Wi-Fi／LTE路由器、電力線智能插座與醫療影音傳輸模組。記憶體事業提供SSD、MicroSD等儲存產品，以及裸晶測試、組裝及成品測試服務。子公司兆通光電從事以砷化鎵與磷化銦為基板的化合物半導體磊晶製造，並提供VCSEL與EEL雷射磊晶片及晶片的設計、製造服務。
+summary_short: 以網通設備設計及代工為主要收入，產品包括工業路由器、電力線通訊設備及醫療影音模組。
+summary_long: 兆勁以網通產品的設計與代工為主，2026 年前三季合併營收中，網通事業部占 86.9%，記憶體事業部占 0.5%。網通產品包括工業級 Wi-Fi／LTE 路由器、電力線通訊設備、物聯網藍牙溫度感測器及醫療影音傳輸模組。記憶體事業提供裸晶測試及組裝，官網也列有固態硬碟、記憶卡與 DRAM 產品。全資子公司兆通光電研發垂直共振腔面射型雷射與高速矽光子光源。公司另建置竹南 AI 算力機房，部分設備已驗收並列入固定資產。
 segments:
 - evidence_ids:
-  - e1
-  id: seg_networking
-  name: 網通事業
-  period: 2025年1至9月
-  revenue_share_pct: 99.8
-main_theme: theme.vcsel
+  - e02
+  id: network
+  name: 網通事業部
+  period: 2026 年前三季
+  revenue_share_pct: 86.9
+- evidence_ids:
+  - e02
+  id: memory
+  name: 記憶體事業部
+  period: 2026 年前三季
+  revenue_share_pct: 0.5
+- evidence_ids:
+  - e02
+  id: other
+  name: 其他事業（含新事業）
+  period: 2026 年前三季
+  revenue_share_pct: 12.7
+main_theme: theme.5g
 themes:
 - also: []
-  stage: epi
+  stage: equipment
+  theme: theme.5g
+  tier: midstream
+- also: []
+  stage: operation
+  theme: theme.data_center
+  tier: downstream
+- also: []
+  stage: devices
+  theme: theme.silicon_photonics
+  tier: midstream
+- also: []
+  stage: chip
   theme: theme.vcsel
-  tier: upstream
+  tier: midstream
 - also: []
   stage: substrate
   theme: theme.inp
   tier: upstream
 relations:
-  subsidiaries:
-  - as_of: '2026-10-24'
+  competitors:
+  - as_of: 2025-12
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 化合物半導體磊晶子公司
+    detail: 兆通光電在資料中心光通訊市場的競爭
     details:
-    - 化合物半導體磊晶子公司
+    - 兆通光電在資料中心光通訊市場的競爭
+    edge: e2ad12a0fa8dc
+    evidence_level: primary
+    id: org.leading-photonics
+    name: 先發電光股份有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2025-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 兆通光電在資料中心光通訊市場的競爭
+    details:
+    - 兆通光電在資料中心光通訊市場的競爭
+    edge: e2e7388ccedba
+    evidence_level: primary
+    id: tw.3081
+    name: 聯亞
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  customers:
+  - as_of: 2020-07
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 歷史記憶體產品訂單
+    details:
+    - 歷史記憶體產品訂單
+    edge: e5baae3525a86
+    evidence_level: media
+    id: kr.000660
+    name: SK hynix
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2018-11
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 歷史網通業務
+    details:
+    - 歷史網通業務
+    edge: e33d558610d59
+    evidence_level: primary
+    id: org.animom
+    name: Animom
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2018-11
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 歷史網通業務
+    details:
+    - 歷史網通業務
+    edge: ece9038f85dcf
+    evidence_level: primary
+    id: org.apption-labs
+    name: Apption Labs
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2018-11
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 歷史網通業務
+    details:
+    - 歷史網通業務
+    edge: ed1ed7126a62e
+    evidence_level: primary
+    id: org.chun-huei
+    name: Chun Huei
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2025-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 電力線通訊產品
+    details:
+    - 電力線通訊產品
+    edge: ea02cb88015de
+    evidence_level: primary
+    id: org.fritz
+    name: AVM
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2018-11
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 歷史網通業務
+    details:
+    - 歷史網通業務
+    edge: e79cc9dadaeff
+    evidence_level: primary
+    id: org.nextdrive
+    name: NextDrive
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2018-11
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 歷史網通業務
+    details:
+    - 歷史網通業務
+    edge: e98f8a53fd853
+    evidence_level: primary
+    id: org.synology
+    name: Synology
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2005-07
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 友旺時期的委託代工
+    details:
+    - 友旺時期的委託代工
+    edge: e70a81cd28a2d
+    evidence_level: primary
+    id: tw.3260
+    name: 威剛
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  partners:
+  - as_of: 2025-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 兆通光電磷化銦邊射型雷射樣品測試
+    details:
+    - 兆通光電磷化銦邊射型雷射樣品測試
+    edge: ed04d53e4a226
+    evidence_level: primary
+    id: org.ennostar-optoelectronics
+    name: 富采光電股份有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2020-08
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 歷史記憶體業務合作
+    details:
+    - 歷史記憶體業務合作
+    edge: e3a1846b449b8
+    evidence_level: media
+    id: org.kingston-technology
+    name: 金士頓
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2025-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 兆通光電可見光 VCSEL 與高功率 LED 後段驗證
+    details:
+    - 兆通光電可見光 VCSEL 與高功率 LED 後段驗證
+    edge: e630452121cb1
+    evidence_level: primary
+    id: tw.2426
+    name: 鼎元
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  subsidiaries:
+  - as_of: '2026-11-27'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 全資光電子公司
+    details:
+    - 全資光電子公司
     edge: ee0d393533d40
     evidence_level: primary
     id: org.gigacom
@@ -67,83 +276,415 @@ relations:
     share_basis: null
     share_pct: null
     weight: 1
+  - as_of: '2026-11-27'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 烘焙與展店業務
+    details:
+    - 烘焙與展店業務
+    edge: e2c5f02bbd147
+    evidence_level: primary
+    id: org.zhaopang-foods
+    name: 兆胖食品股份有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-11-27'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 全資能源子公司
+    details:
+    - 全資能源子公司
+    edge: e32e613c52e75
+    evidence_level: primary
+    id: org.zhaoyi-energy
+    name: 兆奕能源股份有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  suppliers:
+  - as_of: 2026-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 記憶體委外封裝
+    details:
+    - 記憶體委外封裝
+    edge: e9ad9512e7bc9
+    evidence_level: primary
+    id: tw.2329
+    name: 華泰
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  transactions:
+  - amount: 新臺幣100,000仟元
+    as_of: '2026-06-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 2024 年增加對兆通光電投資
+    details:
+    - 2024 年增加對兆通光電投資
+    - 2025 年兆通光電現金增資
+    edge: eb7abc1744707
+    event_date: '2025-11-12'
+    events:
+    - amount: 新臺幣98,800仟元
+      detail: 2025 年兆通光電現金增資
+      event_date: '2025-11-12'
+    - amount: 新臺幣100,000仟元
+      detail: 2024 年增加對兆通光電投資
+      event_date: null
+    evidence_level: primary
+    id: org.gigacom
+    name: 兆通光電股份有限公司
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: 新臺幣45,000仟元
+    as_of: '2026-06-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 2026 年投資兆胖食品
+    details:
+    - 2026 年投資兆胖食品
+    edge: ef80c104ffc6a
+    event_date: null
+    events:
+    - amount: 新臺幣45,000仟元
+      detail: 2026 年投資兆胖食品
+      event_date: null
+    evidence_level: primary
+    id: org.zhaopang-foods
+    name: 兆胖食品股份有限公司
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: 新臺幣50,000,000元
+    as_of: '2026-06-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 出資設立兆奕能源
+    details:
+    - 出資設立兆奕能源
+    edge: eb97d00b06417
+    event_date: null
+    events:
+    - amount: 新臺幣50,000,000元
+      detail: 出資設立兆奕能源
+      event_date: null
+    evidence_level: primary
+    id: org.zhaoyi-energy
+    name: 兆奕能源股份有限公司
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
 unresolved_mentions:
-- 國內最大記憶體供應商（官網未具名）
+- 兆勁官網所稱接受測試及組裝服務的國內大型記憶體供應商
+- 2022 年法說所稱自動量測產品切入 Amazon 供應鏈的第一大客戶
+- 2026 年法說所稱兩家 SSD 記憶體與儲存模組客戶
+- 工業 5G 路由器及高階醫療影音產品客戶
+- 竹南 AICC 智慧機房合約相對人
 website: http://www.abocom.com.tw
 tax_id: '89549446'
 incorporated: '1995-06-12'
 listed: '2000-12-08'
-as_of: '2026-10-24'
+as_of: '2026-12-29'
 confidence: ai_cross_checked
 has_research: true
 evidence:
-  tw.2444#e1:
-    locator: 第9頁，網通事業部門銷售業績
-    published_date: '2025-10-20'
+  tw.2444#e01:
+    locator: 更名緣由
+    published_date: '2018-07-02'
+    publisher: 公開資訊觀測站（鉅亨網轉載）
+    quote_check: found
+    title: 兆勁公告更名全面換發有價證券相關事宜
+    url: https://news.cnyes.com/news/id/4157419
+  tw.2444#e02:
+    locator: 第 9 頁，事業部營收結構表
+    published_date: '2026-11-27'
     publisher: 兆勁科技股份有限公司
     quote_check: found
-    title: 兆勁科技2025法人說明會
-    url: https://resource.iyp.tw/static.iyp.tw/38812/files/f379fbf5-a9ba-465e-982e-813e84642de5.pdf
-  tw.2444#e10:
-    locator: 關於我們
+    title: 兆勁科技 2026 法人說明會簡報
+    url: https://mopsov.twse.com.tw/nas/STR/244420261127M002.pdf#page=9
+  tw.2444#e03:
+    locator: 網路通訊設備設計製造
     published_date: null
-    publisher: 兆通光電股份有限公司
-    quote_check: found
-    title: 兆通光電股份有限公司官網
-    url: https://gigacom.com.tw/
-  tw.2444#e2:
-    locator: 第10頁，2025年1至8月產品營收表；感測器38.99%、路由器15.81%
-    published_date: '2025-10-20'
     publisher: 兆勁科技股份有限公司
     quote_check: found
-    title: 兆勁科技2025法人說明會
-    url: https://resource.iyp.tw/static.iyp.tw/38812/files/f379fbf5-a9ba-465e-982e-813e84642de5.pdf
-  tw.2444#e3:
-    locator: 專業代工服務及網通製造事業介紹
+    title: 專業代工
+    url: https://www.abocom.com.tw/ems.html
+  tw.2444#e04:
+    locator: 產品項目
+    published_date: null
+    publisher: 兆勁科技股份有限公司
+    quote_check: found
+    title: 專業代工
+    url: https://www.abocom.com.tw/ems.html
+  tw.2444#e05:
+    locator: 網通製造事業介紹
     published_date: null
     publisher: 兆勁科技股份有限公司
     quote_check: found
     title: 網通製造事業
     url: https://www.abocom.com.tw/netcom-manufacturing.html
-  tw.2444#e4:
-    locator: 專業代工服務產品清單
+  tw.2444#e06:
+    locator: 第 10 頁，網通事業部門銷售業績
     published_date: null
     publisher: 兆勁科技股份有限公司
     quote_check: found
-    title: 網通製造事業
-    url: https://www.abocom.com.tw/netcom-manufacturing.html
-  tw.2444#e5:
-    locator: 第10頁，網通事業產品營收表
-    published_date: '2025-10-20'
-    publisher: 兆勁科技股份有限公司
-    quote_check: found
-    title: 兆勁科技2025法人說明會
-    url: https://resource.iyp.tw/static.iyp.tw/38812/files/f379fbf5-a9ba-465e-982e-813e84642de5.pdf
-  tw.2444#e6:
-    locator: 記憶體產品清單
+    title: 兆勁科技 2025 法人說明會簡報
+    url: https://resource.iyp.tw/static.iyp.tw/38812/files/f379fbf5-a9ba-465e-982e-813e84642de5.pdf#page=10
+  tw.2444#e07:
+    locator: 第 10 頁，網通事業部門銷售業績
     published_date: null
     publisher: 兆勁科技股份有限公司
     quote_check: found
-    title: 關於兆勁
-    url: https://www.abocom.com.tw/about-us.html
-  tw.2444#e7:
-    locator: 記憶體部門服務介紹
+    title: 兆勁科技 2025 法人說明會簡報
+    url: https://resource.iyp.tw/static.iyp.tw/38812/files/f379fbf5-a9ba-465e-982e-813e84642de5.pdf#page=10
+  tw.2444#e08:
+    locator: 第 10 頁，網通事業部門銷售業績
+    published_date: null
+    publisher: 兆勁科技股份有限公司
+    quote_check: found
+    title: 兆勁科技 2025 法人說明會簡報
+    url: https://resource.iyp.tw/static.iyp.tw/38812/files/f379fbf5-a9ba-465e-982e-813e84642de5.pdf#page=10
+  tw.2444#e09:
+    locator: 製造及測試服務
     published_date: null
     publisher: 兆勁科技股份有限公司
     quote_check: found
     title: 記憶體事業
     url: https://www.abocom.com.tw/memory-business.html
-  tw.2444#e8:
+  tw.2444#e10:
+    locator: 記憶體事業產品分類
+    published_date: null
+    publisher: 兆勁科技股份有限公司
+    quote_check: found
+    title: 記憶體事業
+    url: https://www.abocom.com.tw/memory-business.html
+  tw.2444#e11:
+    locator: 封裝委託
+    published_date: null
+    publisher: 兆勁科技股份有限公司
+    quote_check: found
+    title: 記憶體事業
+    url: https://www.abocom.com.tw/memory-business.html
+  tw.2444#e12:
+    locator: 第一條
+    published_date: null
+    publisher: 華泰電子股份有限公司
+    quote_check: found
+    title: 華泰電子股份有限公司章程
+    url: https://www.ose.com.tw/wp-content/uploads/2025/06/%E5%85%AC%E5%8F%B8%E7%AB%A0%E7%A8%8B1140529%28%E7%B9%81%E4%B8%AD%29.pdf#page=1
+  tw.2444#e13:
+    locator: 首段
+    published_date: '2020-08-07'
+    publisher: 中央社（工研院 IEK 產業情報網轉載）
+    quote_check: found
+    title: 網通與記憶體訂單雙重挹注 兆勁7月營收年增7%
+    url: https://ieknet.iek.org.tw/ieknews/news_open.aspx?nsl_id=e5d846e19ff5474d9eb5c3c42209cc6f
+  tw.2444#e14:
+    locator: 記憶體事業段落
+    published_date: '2020-08-07'
+    publisher: 中央社（工研院 IEK 產業情報網轉載）
+    quote_check: found
+    title: 網通與記憶體訂單雙重挹注 兆勁7月營收年增7%
+    url: https://ieknet.iek.org.tw/ieknews/news_open.aspx?nsl_id=e5d846e19ff5474d9eb5c3c42209cc6f
+  tw.2444#e15:
+    locator: Network Communication Products
+    published_date: null
+    publisher: 兆勁科技股份有限公司
+    quote_check: found
+    title: Company History
+    url: https://en.abocom.com.tw/company-history.html
+  tw.2444#e16:
+    locator: 114 年度致股東報告，業務發展狀況，電力線
+    published_date: '2026-05-05'
+    publisher: 兆勁科技股份有限公司（Treelazy 刊載）
+    quote_check: found
+    title: 兆勁 114 年度致股東報告
+    url: https://stock.treelazy.com/stock/2444
+  tw.2444#e17:
+    locator: 第 5 頁，集團多元轉型進度
+    published_date: '2026-11-27'
+    publisher: 兆勁科技股份有限公司
+    quote_check: found
+    title: 兆勁科技 2026 法人說明會簡報
+    url: https://mopsov.twse.com.tw/nas/STR/244420261127M002.pdf#page=5
+  tw.2444#e18:
     locator: 關於我們
     published_date: null
     publisher: 兆通光電股份有限公司
     quote_check: found
-    title: 兆通光電股份有限公司官網
+    title: 兆通光電公司介紹
     url: https://gigacom.com.tw/
-  tw.2444#e9:
-    locator: 公司願景第一項
+  tw.2444#e19:
+    locator: 公司基本資料及董監事資料
     published_date: null
-    publisher: 兆通光電股份有限公司
+    publisher: 經濟部商業發展署
+    quote_check: not_found
+    title: 兆奕能源股份有限公司商工登記
+    url: https://findbiz.nat.gov.tw/fts/company/60375343
+  tw.2444#e20:
+    locator: 第 1 頁，苗栗縣，序號 5
+    published_date: null
+    publisher: 經濟部商業發展署
+    quote_check: not_found
+    title: 115 年 1 月公司設立登記清冊
+    url: https://serv.gcis.nat.gov.tw/pub/cmpy/reportAction.do?fileName=376450000Asetup11501.pdf&method=report&reportClass=cmpyCity&subPath=11501#page=1
+  tw.2444#e21:
+    locator: 公司基本資料，核准設立日期
+    published_date: null
+    publisher: 經濟部商業發展署
     quote_check: found
-    title: 兆通光電股份有限公司官網
-    url: https://gigacom.com.tw/
+    title: 兆胖食品股份有限公司商工登記
+    url: https://findbiz.nat.gov.tw/fts/company/60379951
+  tw.2444#e22:
+    locator: 董監事資料，董事長所代表法人及持有股份
+    published_date: null
+    publisher: 經濟部商業發展署
+    quote_check: found
+    title: 兆胖食品股份有限公司商工登記
+    url: https://findbiz.nat.gov.tw/fts/company/60379951
+  tw.2444#e23:
+    locator: 印刷第 178 頁，個體財報附註十一，採用權益法之投資
+    published_date: null
+    publisher: 兆勁科技股份有限公司
+    quote_check: found
+    title: 兆勁科技 113 年度年報
+    url: https://resource.iyp.tw/static.iyp.tw/38812/files/f63257b2-8c08-407a-9513-6da4fae5079d.pdf#page=183
+  tw.2444#e24:
+    locator: 印刷第 102 頁，關係企業間之關係、持股及投資金額
+    published_date: null
+    publisher: 兆勁科技股份有限公司
+    quote_check: found
+    title: 兆勁科技 113 年度年報
+    url: https://resource.iyp.tw/static.iyp.tw/38812/files/f63257b2-8c08-407a-9513-6da4fae5079d.pdf#page=107
+  tw.2444#e25:
+    locator: 第 5 頁，集團多元轉型進度
+    published_date: '2026-11-27'
+    publisher: 兆勁科技股份有限公司
+    quote_check: found
+    title: 兆勁科技 2026 法人說明會簡報
+    url: https://mopsov.twse.com.tw/nas/STR/244420261127M002.pdf#page=5
+  tw.2444#e26:
+    locator: 第 5 頁，集團多元轉型進度
+    published_date: '2026-11-27'
+    publisher: 兆勁科技股份有限公司
+    quote_check: found
+    title: 兆勁科技 2026 法人說明會簡報
+    url: https://mopsov.twse.com.tw/nas/STR/244420261127M002.pdf#page=5
+  tw.2444#e27:
+    locator: 重大訊息第 2 至 4 項
+    published_date: '2025-11-12'
+    publisher: 公開資訊觀測站（MoneyDJ 轉載）
+    quote_check: found
+    title: 兆勁代兆通光電公告董事會決議現金增資發行新股案
+    url: https://www.moneydj.com/KMDJ/News/NewsViewer.aspx?a=8c9a4e5b-5f31-4159-b8a3-1e085901be9a
+  tw.2444#e28:
+    locator: 2026 年第二季長期投資表，兆通光電、兆奕能源及兆胖食品各列
+    published_date: null
+    publisher: 富聯網
+    quote_check: not_found
+    title: 兆勁長期投資明細
+    url: https://ww2.money-link.com.tw/TWStock/StockBasic.aspx?SymId=2444&TWMId=Basic_inv05
+  tw.2444#e29:
+    locator: 第 5 頁，集團多元轉型進度
+    published_date: '2026-11-27'
+    publisher: 兆勁科技股份有限公司
+    quote_check: found
+    title: 兆勁科技 2026 法人說明會簡報
+    url: https://mopsov.twse.com.tw/nas/STR/244420261127M002.pdf#page=5
+  tw.2444#e30:
+    locator: 重大訊息第 3 項，應募人
+    published_date: '2026-08-12'
+    publisher: 公開資訊觀測站（PChome 股市轉載）
+    quote_check: not_found
+    title: 兆勁董事會決議 115 年第 1 次私募普通股定價相關事宜
+    url: https://pchome.megatime.com.tw/news/cat2/20260812/9700002444202608124.html
+  tw.2444#e31:
+    locator: 第 5 頁，帳上現金與現增
+    published_date: '2026-11-27'
+    publisher: 兆勁科技股份有限公司
+    quote_check: found
+    title: 兆勁科技 2026 法人說明會簡報
+    url: https://mopsov.twse.com.tw/nas/STR/244420261127M002.pdf#page=5
+  tw.2444#e32:
+    locator: 更名說明
+    published_date: '2025-08-05'
+    publisher: FRITZ! GmbH
+    quote_check: found
+    title: Fokus auf FRITZ! – Produkte und Unternehmen unter einer starken Marke vereint
+    url: https://about.fritz.com/en/presse/pressemeldungen/2025/08/fokus-auf-fritz-produkte-und-unternehmen-unter-einer-starken-marke-vereint
+  tw.2444#e33:
+    locator: 與記憶體大廠威剛的戰略合作
+    published_date: '2023-07-06'
+    publisher: 台灣經濟新報
+    quote_check: found
+    title: 經營權易手多次，兆勁的轉型之路
+    url: https://www.tejwin.com/insight/%E7%B6%93%E7%87%9F%E6%AC%8A%E6%98%93%E6%89%8B%E5%A4%9A%E6%AC%A1%EF%BC%8C%E5%85%86%E5%8B%81%E7%9A%84%E8%BD%89%E5%9E%8B%E4%B9%8B%E8%B7%AF/
+  tw.2444#e34:
+    locator: 第 13 頁，工業網通與高階醫療影音
+    published_date: '2026-11-27'
+    publisher: 兆勁科技股份有限公司
+    quote_check: found
+    title: 兆勁科技 2026 法人說明會簡報
+    url: https://mopsov.twse.com.tw/nas/STR/244420261127M002.pdf#page=13
+  tw.2444#e35:
+    locator: 兆通光電投資案
+    published_date: '2023-07-18'
+    publisher: 新竹科學園區管理局
+    quote_check: found
+    title: 科學園區審議會第 9 次會議核准投資案
+    url: https://www.sipa.gov.tw/home.jsp?contlink=ap%2Finformation_1_view.jsp&dataserno=202307180002&menudata=null&mserno=201001210001&serno=201001210002
+  tw.2444#e36:
+    locator: 第 25 頁，兆通光電矽光子產品路線圖
+    published_date: '2026-11-27'
+    publisher: 兆勁科技股份有限公司
+    quote_check: found
+    title: 兆勁科技 2026 法人說明會簡報
+    url: https://mopsov.twse.com.tw/nas/STR/244420261127M002.pdf#page=25
+  tw.2444#e37:
+    locator: 子公司兆通光電，2025 年研發及驗證進度
+    published_date: '2026-05-05'
+    publisher: 兆勁科技股份有限公司（Treelazy 刊載）
+    quote_check: found
+    title: 兆勁 114 年度致股東報告
+    url: https://stock.treelazy.com/stock/2444
+  tw.2444#e38:
+    locator: 子公司兆通光電，2025 年研發及驗證進度
+    published_date: '2026-05-05'
+    publisher: 兆勁科技股份有限公司（Treelazy 刊載）
+    quote_check: found
+    title: 兆勁 114 年度致股東報告
+    url: https://stock.treelazy.com/stock/2444
+  tw.2444#e39:
+    locator: 兆通光電，資料中心光通訊布局
+    published_date: '2026-05-05'
+    publisher: 兆勁科技股份有限公司（Treelazy 刊載）
+    quote_check: found
+    title: 兆勁 114 年度致股東報告
+    url: https://stock.treelazy.com/stock/2444
+  tw.2444#e40:
+    locator: 公司介紹
+    published_date: null
+    publisher: 聯亞光電工業股份有限公司
+    quote_check: found
+    title: 聯亞光電工業股份有限公司官網
+    url: https://www.lmoc.com.tw/
+  tw.2444#e41:
+    locator: 先發電光產品與技術介紹
+    published_date: null
+    publisher: 中國國際光電博覽會
+    quote_check: unreachable
+    title: 先發電光股份有限公司參展商資料
+    url: https://exhibitors.cioe.cn/jtycn/zs70162.html

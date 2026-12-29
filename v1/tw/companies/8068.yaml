@@ -11,12 +11,12 @@ industry:
   l1: tech
   l1_name: 科技
   l1_name_en: Technology
-  l2: tech.distribution
-  l2_name: 電子通路
-  l2_name_en: Electronics Distribution
-  l3: dist.components
-  l3_name: 電子零組件通路
-  l3_name_en: Electronic Components Distribution
+  l2: tech.semi
+  l2_name: 半導體
+  l2_name_en: Semiconductors
+  l3: semi.distribution
+  l3_name: IC 通路
+  l3_name_en: IC Distribution
 chain: chain.semiconductor
 chain_stage:
   agreement: both
@@ -25,28 +25,28 @@ chain_stage:
   stage: distribution
   stage_name: IC 通路與模組
   tier: downstream
-primary_chain_position: downstream
-summary_short: 經營電子零組件與軟體代理、經銷及整合服務。
-summary_long: 全達經營電子零組件與軟體代理及整合服務，官網產品涵蓋通用介面IC、特定應用IC、處理器、記憶體及儲存媒體，並列有Windows IoT與Microsoft 365。可核實的2022年報顯示，電子零組件占營收74.80%、軟體22.92%、其他2.28%。充電業務方面，官網於2024年消息中將達拉電能稱為旗下子公司；達拉的E-HERO 3移動充電機器人具70kWh電池及自動導航功能，可移至一般車位提供充電服務。
+primary_chain_position: midstream
+summary_short: 主要經銷電子元件及代理微軟嵌入式軟體，旗下另經營記憶體銷售與電動車充電。
+summary_long: 全達主要代理銷售特定應用IC等電子元件，並經銷Microsoft的Windows IoT嵌入式軟體授權。2025年電子零組件占合併營收93.77%，酒品買賣占4.93%。2026年前三季電子元件買賣收入約新台幣10.42億元，仍是最大營收來源。母公司為光聚晶電聯合。全達透過子公司三全科技經營IC通路，並由三全控股的閃點半導體銷售快閃記憶體、固態硬碟及記憶卡。另一子公司達拉電能提供固定式快充與E-HERO移動式充電服務。
 segments:
 - evidence_ids:
-  - e4
-  id: seg_electronics
+  - e_2025_electronics
+  id: electronics
   name: 電子零組件
-  period: '2022'
-  revenue_share_pct: 74.8
+  period: '2025'
+  revenue_share_pct: 93.77
 - evidence_ids:
-  - e4
-  id: seg_software
-  name: 軟體
-  period: '2022'
-  revenue_share_pct: 22.92
+  - e_2025_wine
+  id: wine
+  name: 酒品買賣
+  period: '2025'
+  revenue_share_pct: 4.93
 - evidence_ids:
-  - e4
-  id: seg_other
+  - e_2025_other
+  id: other
   name: 其他
-  period: '2022'
-  revenue_share_pct: 2.28
+  period: '2025'
+  revenue_share_pct: 1.3
 main_theme: theme.ev
 themes:
 - also: []
@@ -54,14 +54,43 @@ themes:
   theme: theme.ev
   tier: downstream
 relations:
-  parents:
-  - as_of: '2026-06-30'
+  competitors:
+  - as_of: 2026-05
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 電子通路合併子公司
+    detail: 特定應用IC代理
     details:
-    - 電子通路合併子公司
-    edge: e958196e30389
+    - 特定應用IC代理
+    edge: e631f47635b4e
+    evidence_level: primary
+    id: org.silicon-application
+    name: 品佳股份有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2026-05
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 特定應用IC代理
+    details:
+    - 特定應用IC代理
+    edge: e46f9b9645ee0
+    evidence_level: primary
+    id: tw.3033
+    name: 威健
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  customers:
+  - as_of: 2026-09
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 關係人銷貨
+    details:
+    - 關係人銷貨
+    edge: ef9ea6848a42b
     evidence_level: primary
     id: tw.6111
     name: 光聚晶電
@@ -69,89 +98,663 @@ relations:
     share_basis: null
     share_pct: null
     weight: 1
-  subsidiaries:
-  - as_of: '2024-07-26'
+  parents:
+  - as_of: 2026-09
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 官網2024年消息所揭露的子公司
+    detail: 電子通路合併子公司
     details:
-    - 官網2024年消息所揭露的子公司
-    edge: e7270a3ca38ad
+    - 電子通路合併子公司
+    - 母公司與最終控制者
+    edge: e958196e30389
     evidence_level: primary
-    id: org.達拉電能股份有限公司
+    id: tw.6111
+    name: 光聚晶電
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 2
+  partners:
+  - as_of: 2024-07
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 首府門市移動充電部署
+    details:
+    - 首府門市移動充電部署
+    edge: e0b4db831cdb2
+    evidence_level: primary
+    id: tw.2912
+    name: 統一超
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2024-04
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: Windows IoT on Arm64智慧販賣機
+    details:
+    - Windows IoT on Arm64智慧販賣機
+    edge: e42ec5d5b4670
+    evidence_level: primary
+    id: tw.6189
+    name: 豐藝
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  subsidiaries:
+  - as_of: 2026-09
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 香港電子元件經銷
+    details:
+    - 香港電子元件經銷
+    edge: ea242a4527445
+    evidence_level: primary
+    id: org.chander-electronics-hong-kong
+    name: 全達國際（香港）有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2026-09
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 電動車充電技術服務
+    details:
+    - 電動車充電技術服務
+    edge: e71008db4fd6b
+    evidence_level: primary
+    id: org.dara-power
     name: 達拉電能股份有限公司
     ranking_basis: unranked
     share_basis: null
     share_pct: null
     weight: 1
+  - as_of: 2026-09
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 記憶體產品批發及零售
+    details:
+    - 記憶體產品批發及零售
+    edge: e9d19205c32ef
+    evidence_level: primary
+    id: org.flashpoint-semiconductor
+    name: 閃點半導體股份有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2026-09
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 電子元件經銷
+    details:
+    - 電子元件經銷
+    edge: e0ad7e4160c7f
+    evidence_level: primary
+    id: org.quantuo-metal
+    name: 全柘金屬股份有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2026-09
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 2024年設立管理顧問子公司
+    details:
+    - 2024年設立管理顧問子公司
+    edge: e379de91c41ee
+    evidence_level: primary
+    id: org.quanxin-sustainability
+    name: 全新永續管顧股份有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2026-09
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 半導體IC通路
+    details:
+    - 半導體IC通路
+    edge: e0d67189ee411
+    evidence_level: primary
+    id: org.sanquan-technology
+    name: 三全科技股份有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  suppliers:
+  - as_of: 2025-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 嵌入式軟體授權
+    details:
+    - 嵌入式軟體授權
+    edge: ef083fcd42e3b
+    evidence_level: primary
+    id: us.MSFT
+    name: Microsoft
+    ranking_basis: disclosed
+    share_basis: purchases
+    share_pct: 27.04
+    weight: 1
+  - as_of: 2026-05
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 電子零組件代理
+    details:
+    - 電子零組件代理
+    edge: e81447f4e1142
+    evidence_level: primary
+    id: org.intelligo
+    name: Intelligo
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2026-05
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 電子零組件代理
+    details:
+    - 電子零組件代理
+    edge: e2e942730df91
+    evidence_level: primary
+    id: org.sigmastar
+    name: SigmaStar
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  transactions:
+  - amount: 新台幣45,000千元
+    as_of: 2026-03
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 三全科技取得閃點半導體控制權
+    details:
+    - 三全科技取得閃點半導體控制權
+    - 三全科技認購閃點半導體現金增資
+    edge: e264716319e89
+    event_date: null
+    events:
+    - amount: 新台幣45,000千元
+      detail: 三全科技取得閃點半導體控制權
+      event_date: null
+    - amount: 新台幣30,000千元
+      detail: 三全科技認購閃點半導體現金增資
+      event_date: null
+    evidence_level: primary
+    id: org.flashpoint-semiconductor
+    name: 閃點半導體股份有限公司
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: 新台幣10,000千元
+    as_of: 2025-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 認購桔豐科技現金增資
+    details:
+    - 認購桔豐科技現金增資
+    edge: e6b2f0a38152f
+    event_date: null
+    events:
+    - amount: 新台幣10,000千元
+      detail: 認購桔豐科技現金增資
+      event_date: null
+    evidence_level: primary
+    id: org.jufeng-technology
+    name: 桔豐科技股份有限公司
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: 新台幣2.125億元以內
+    as_of: '2026-12-15'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 董事會通過參與三全科技現金增資
+    details:
+    - 董事會通過參與三全科技現金增資
+    edge: ea032cdd8ddb8
+    event_date: '2026-12-15'
+    events:
+    - amount: 新台幣2.125億元以內
+      detail: 董事會通過參與三全科技現金增資
+      event_date: '2026-12-15'
+    evidence_level: primary
+    id: org.sanquan-technology
+    name: 三全科技股份有限公司
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: 新台幣37,000千元
+    as_of: 2026-08
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 出售雲芳全部股權
+    details:
+    - 出售雲芳全部股權
+    edge: e2a7d6d12423d
+    event_date: null
+    events:
+    - amount: 新台幣37,000千元
+      detail: 出售雲芳全部股權
+      event_date: null
+    evidence_level: primary
+    id: org.zhuyuanwu-food
+    name: 筑員屋餐飲股份有限公司
+    ranking_basis: unranked
+    role: seller
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: 新台幣37,000千元
+    as_of: 2026-08
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 參與筑員屋餐飲現金增資
+    details:
+    - 參與筑員屋餐飲現金增資
+    edge: e727104e37863
+    event_date: null
+    events:
+    - amount: 新台幣37,000千元
+      detail: 參與筑員屋餐飲現金增資
+      event_date: null
+    evidence_level: primary
+    id: org.zhuyuanwu-food
+    name: 筑員屋餐飲股份有限公司
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: 新台幣340千元
+    as_of: 2026-08
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 閃點半導體取得友羽全部股權
+    details:
+    - 閃點半導體取得友羽全部股權
+    edge: e12e29e3ecd84
+    event_date: null
+    events:
+    - amount: 新台幣340千元
+      detail: 閃點半導體取得友羽全部股權
+      event_date: null
+    evidence_level: primary
+    id: org.友羽株式會社
+    name: 友羽株式會社
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: 新台幣3,000萬元
+    as_of: 2024-04
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 達拉電能現金增資引進威剛
+    details:
+    - 達拉電能現金增資引進威剛
+    edge: ead966a9c2b89
+    event_date: '2024-04-29'
+    events:
+    - amount: 新台幣3,000萬元
+      detail: 達拉電能現金增資引進威剛
+      event_date: '2024-04-29'
+    evidence_level: primary
+    id: tw.3260
+    name: 威剛
+    ranking_basis: unranked
+    role: seller
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: 新台幣1,898,160元
+    as_of: '2025-01-02'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 達拉電能取得土地使用權資產
+    details:
+    - 達拉電能取得土地使用權資產
+    edge: e2f4fcc938f56
+    event_date: '2025-12-12'
+    events:
+    - amount: 新台幣1,898,160元
+      detail: 達拉電能取得土地使用權資產
+      event_date: '2025-12-12'
+    evidence_level: primary
+    id: tw.6111
+    name: 光聚晶電
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+unresolved_mentions:
+- 主要銷貨客戶L公司、LU公司及M公司
+- 主要進貨供應商S公司、I公司及CH公司
+- 達拉電能充電服務的個別電動車車主
+- 2024年度及2025年下半年藍新科技股權處分中未具名的自然人買方
 website: http://www.chander.com.tw/
 tax_id: '16003714'
 incorporated: '1997-05-15'
 listed: '2004-03-25'
-as_of: '2026-10-24'
+as_of: '2026-12-29'
 confidence: ai_cross_checked
 has_research: true
 evidence:
-  tw.8068#e1:
-    locator: 代理與整合
-    published_date: null
-    publisher: 全達國際股份有限公司
-    quote_check: found
-    title: 半導體及軟體代理｜關於全達
-    url: https://www.chander.com.tw/about-us
-  tw.8068#e2:
-    locator: 產品與服務
-    published_date: null
-    publisher: 全達國際股份有限公司
-    quote_check: found
-    title: 全達國際股份有限公司官網
-    url: https://www.chander.com.tw/
-  tw.8068#e3:
-    locator: 產品與服務
-    published_date: null
-    publisher: 全達國際股份有限公司
-    quote_check: found
-    title: 全達國際股份有限公司官網
-    url: https://www.chander.com.tw/
-  tw.8068#e4:
-    locator: 印刷頁49，PDF第53頁，主要產品營業比重
-    published_date: '2023-05-31'
+  tw.8068#e_2025_electronics:
+    locator: 印刷頁45，主要產品營業比重表，電子零組件比率
+    published_date: '2026-05-27'
     publisher: 全達國際股份有限公司
     quote_check: unreachable
-    title: 全達國際股份有限公司111年度年報
-    url: https://www.chander.com.tw/%E6%8A%95%E8%B3%87%E4%BA%BA%E5%B0%88%E5%8D%80/%E8%82%A1%E6%9D%B1%E6%9C%83%E8%B3%87%E8%A8%8A/111%E5%B9%B4%E5%BA%A6%E5%B9%B4%E5%A0%B1.pdf
-  tw.8068#e5:
+    title: 全達國際股份有限公司114年度年報
+    url: https://financialfilings.com/filings/chander-electronics-corp/annual-report/2026/47890387/
+  tw.8068#e_2025_other:
+    locator: 印刷頁45，主要產品營業比重表，其他比率
+    published_date: '2026-05-27'
+    publisher: 全達國際股份有限公司
+    quote_check: unreachable
+    title: 全達國際股份有限公司114年度年報
+    url: https://financialfilings.com/filings/chander-electronics-corp/annual-report/2026/47890387/
+  tw.8068#e_2025_wine:
+    locator: 印刷頁45，主要產品營業比重表，酒品買賣比率
+    published_date: '2026-05-27'
+    publisher: 全達國際股份有限公司
+    quote_check: unreachable
+    title: 全達國際股份有限公司114年度年報
+    url: https://financialfilings.com/filings/chander-electronics-corp/annual-report/2026/47890387/
+  tw.8068#e_2026_electronics:
+    locator: 第27頁，收入之細分，115年1月至9月電子元件買賣收入
+    published_date: '2026-11-12'
+    publisher: 全達國際股份有限公司
+    quote_check: unreachable
+    title: 全達國際股份有限公司及子公司115年第三季合併財務報告
+    url: https://financialfilings.com/filings/chander-electronics-corp/interim-quarterly-report/2026/76282905/
+  tw.8068#e_adata:
+    locator: 首段，達拉電能現增決議及威剛認購
+    published_date: '2024-04-29'
+    publisher: MoneyDJ理財網
+    quote_check: found
+    title: 全達旗下子公司達拉電能 引進威剛入股
+    url: https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=b5f6afdc-9a36-445e-be1b-9f8ec6fb228a
+  tw.8068#e_brands:
+    locator: 印刷頁48，市場分析，市場占有率
+    published_date: '2026-05-27'
+    publisher: 全達國際股份有限公司
+    quote_check: unreachable
+    title: 全達國際股份有限公司114年度年報
+    url: https://financialfilings.com/filings/chander-electronics-corp/annual-report/2026/47890387/
+  tw.8068#e_dara_dilution:
+    locator: 重大會計政策，合併財報編製主體，註1
+    published_date: '2026-03-31'
+    publisher: 全達國際股份有限公司
+    quote_check: unreachable
+    title: 全達國際股份有限公司及子公司114年度合併財務報告
+    url: https://financialfilings.com/filings/chander-electronics-corp/annual-report/2026/48097599/
+  tw.8068#e_dara_filing:
+    locator: 第10頁，合併財報編製主體，達拉電能列
+    published_date: '2026-11-12'
+    publisher: 全達國際股份有限公司
+    quote_check: unreachable
+    title: 全達國際股份有限公司及子公司115年第三季合併財務報告
+    url: https://financialfilings.com/filings/chander-electronics-corp/interim-quarterly-report/2026/76282905/
+  tw.8068#e_dara_products:
+    locator: 關係企業，達拉電能
+    published_date: null
+    publisher: 全達國際股份有限公司
+    quote_check: found
+    title: 關於全達國際
+    url: https://www.chander.com.tw/about-us
+  tw.8068#e_dara_sites:
     locator: 最新消息，113.7.26
     published_date: '2024-07-26'
     publisher: 全達國際股份有限公司
     quote_check: found
-    title: 全達國際官網：達拉電E-HERO 3消息
+    title: 全達國際官網，E-HERO 3場站部署消息
     url: https://www.chander.com.tw/
-  tw.8068#e6:
-    locator: 產品規格：儲能電池容量
+  tw.8068#e_dara_stations:
+    locator: 混合式超級快充站啟用消息
     published_date: null
     publisher: 達拉電能股份有限公司
     quote_check: found
-    title: E-HERO移動充電機器人
-    url: https://www.darapower.com/ehero
-  tw.8068#e7:
-    locator: 自動導航系統
+    title: 達拉電能最新消息
+    url: https://www.darapower.com/news
+  tw.8068#e_flash_brands:
+    locator: 自有品牌，行銷全球市場
+    published_date: null
+    publisher: 全達國際股份有限公司
+    quote_check: found
+    title: Moment
+    url: https://www.chander.com.tw/via-ai-pixetto
+  tw.8068#e_flash_control:
+    locator: 第10頁，合併財報編製主體，註6
+    published_date: '2026-11-12'
+    publisher: 全達國際股份有限公司
+    quote_check: unreachable
+    title: 全達國際股份有限公司及子公司115年第三季合併財務報告
+    url: https://financialfilings.com/filings/chander-electronics-corp/interim-quarterly-report/2026/76282905/
+  tw.8068#e_flash_cost:
+    locator: 第49頁，轉投資事業相關資訊，三全科技投資閃點半導體，原始投資金額
+    published_date: '2026-11-12'
+    publisher: 全達國際股份有限公司
+    quote_check: unreachable
+    title: 全達國際股份有限公司及子公司115年第三季合併財務報告
+    url: https://financialfilings.com/filings/chander-electronics-corp/interim-quarterly-report/2026/76282905/
+  tw.8068#e_flash_holding:
+    locator: 第10頁，合併財報編製主體，閃點半導體列及註3
+    published_date: '2026-11-12'
+    publisher: 全達國際股份有限公司
+    quote_check: unreachable
+    title: 全達國際股份有限公司及子公司115年第三季合併財務報告
+    url: https://financialfilings.com/filings/chander-electronics-corp/interim-quarterly-report/2026/76282905/
+  tw.8068#e_flash_products:
+    locator: 關係企業，閃點半導體
+    published_date: null
+    publisher: 全達國際股份有限公司
+    quote_check: found
+    title: 關於全達國際
+    url: https://www.chander.com.tw/about-us
+  tw.8068#e_hk:
+    locator: 第10頁，合併財報編製主體，香港全達列
+    published_date: '2026-11-12'
+    publisher: 全達國際股份有限公司
+    quote_check: unreachable
+    title: 全達國際股份有限公司及子公司115年第三季合併財務報告
+    url: https://financialfilings.com/filings/chander-electronics-corp/interim-quarterly-report/2026/76282905/
+  tw.8068#e_ic:
+    locator: 印刷頁46，產業概況，產品之競爭情形
+    published_date: '2026-05-27'
+    publisher: 全達國際股份有限公司
+    quote_check: unreachable
+    title: 全達國際股份有限公司114年度年報
+    url: https://financialfilings.com/filings/chander-electronics-corp/annual-report/2026/47890387/
+  tw.8068#e_iot:
+    locator: Microsoft，頁首授權代理說明及Windows IoT產品
+    published_date: null
+    publisher: 全達國際股份有限公司
+    quote_check: found
+    title: 微軟嵌入式軟體
+    url: https://www.chander.com.tw/microsoft
+  tw.8068#e_jufeng_dec:
+    locator: 第28頁，採用權益法之投資，關聯企業，2025年12月增資
+    published_date: '2026-03-31'
+    publisher: 全達國際股份有限公司
+    quote_check: unreachable
+    title: 全達國際股份有限公司及子公司114年度合併財務報告
+    url: https://financialfilings.com/filings/chander-electronics-corp/annual-report/2026/48097599/
+  tw.8068#e_jufeng_name:
+    locator: 第15頁，採用權益法之投資，桔豐科技列，114年底及115年9月底
+    published_date: '2026-11-12'
+    publisher: 全達國際股份有限公司
+    quote_check: unreachable
+    title: 全達國際股份有限公司及子公司115年第三季合併財務報告
+    url: https://financialfilings.com/filings/chander-electronics-corp/interim-quarterly-report/2026/76282905/
+  tw.8068#e_lease:
+    locator: 重大訊息第1至6項，標的、金額及交易相對人
+    published_date: '2025-12-12'
+    publisher: 全達國際股份有限公司，鉅亨網轉載
+    quote_check: found
+    title: 全達補公告子公司達拉電能股份有限公司114.1.2向關係人取得使用權資產
+    url: https://news.cnyes.com/news/id/6273130
+  tw.8068#e_microsoft:
+    locator: Asia Pacific，Taiwan經銷商
+    published_date: '2026-09-17'
+    publisher: Microsoft
+    quote_check: found
+    title: Windows IoT Distributors
+    url: https://learn.microsoft.com/en-us/windows/iot/iot-enterprise/windows-iot-distributors
+  tw.8068#e_ms_share:
+    locator: 市場及產銷概況，主要進銷貨客戶名單，114年度Microsoft Corporation列
+    published_date: '2026-05-27'
+    publisher: 全達國際股份有限公司
+    quote_check: unreachable
+    title: 全達國際股份有限公司114年度年報
+    url: https://financialfilings.com/filings/chander-electronics-corp/annual-report/2026/47890387/
+  tw.8068#e_new_filing:
+    locator: 第10頁，合併財報編製主體，全新永續列
+    published_date: '2026-11-12'
+    publisher: 全達國際股份有限公司
+    quote_check: unreachable
+    title: 全達國際股份有限公司及子公司115年第三季合併財務報告
+    url: https://financialfilings.com/filings/chander-electronics-corp/interim-quarterly-report/2026/76282905/
+  tw.8068#e_new_formation:
+    locator: 重大會計政策，合併財報編製主體，註2
+    published_date: '2026-03-31'
+    publisher: 全達國際股份有限公司
+    quote_check: unreachable
+    title: 全達國際股份有限公司及子公司114年度合併財務報告
+    url: https://financialfilings.com/filings/chander-electronics-corp/annual-report/2026/48097599/
+  tw.8068#e_neweb_2024:
+    locator: 附表四，第145頁，全達國際列，賣出售價與交易對象註一
+    published_date: null
+    publisher: 大宇資訊股份有限公司
+    quote_check: found
+    title: 大宇資訊股份有限公司及子公司113年度合併財務報告
+    url: https://group.softstar.com.tw/en/uploads/investors/1745465625_24_%E5%A4%A7%E5%AE%87_%E5%90%88%E4%BD%B5%E8%B2%A1%E5%A0%B1%28%E7%94%A8%E5%8D%B0%29.pdf#page=145
+  tw.8068#e_neweb_2025:
+    locator: 公開資訊觀測站重大訊息，第1至6項
+    published_date: '2026-12-16'
+    publisher: 全達國際股份有限公司，MoneyDJ理財網轉載
+    quote_check: found
+    title: 全達114年7月10日至12月29日處分藍新科技452.3萬股（補公告）
+    url: https://www.moneydj.com/KMDJ/news/newsviewer.aspx?a=ab97f443-9a2b-48c6-9d1e-dca23682c6dc
+  tw.8068#e_parent:
+    locator: 第38頁，關係人交易，母公司與最終控制者
+    published_date: '2026-11-12'
+    publisher: 全達國際股份有限公司
+    quote_check: unreachable
+    title: 全達國際股份有限公司及子公司115年第三季合併財務報告
+    url: https://financialfilings.com/filings/chander-electronics-corp/interim-quarterly-report/2026/76282905/
+  tw.8068#e_parent_sales:
+    locator: 第39頁，關係人交易，營業收入表，母公司列，115年1月至9月
+    published_date: '2026-11-12'
+    publisher: 全達國際股份有限公司
+    quote_check: unreachable
+    title: 全達國際股份有限公司及子公司115年第三季合併財務報告
+    url: https://financialfilings.com/filings/chander-electronics-corp/interim-quarterly-report/2026/76282905/
+  tw.8068#e_peers:
+    locator: 印刷頁46，產品之競爭情形，品佳、奇普仕與威健產品線比較表
+    published_date: '2026-05-27'
+    publisher: 全達國際股份有限公司
+    quote_check: unreachable
+    title: 全達國際股份有限公司114年度年報
+    url: https://financialfilings.com/filings/chander-electronics-corp/annual-report/2026/47890387/
+  tw.8068#e_president:
+    locator: E-HERO 3進駐7-ELEVEN、宏匯廣場
     published_date: null
     publisher: 達拉電能股份有限公司
+    quote_check: not_found
+    title: 達拉電能最新消息
+    url: https://www.darapower.com/news
+  tw.8068#e_promate:
+    locator: 標題及合作案說明
+    published_date: '2024-04-11'
+    publisher: 豐藝電子，轉載DIGITIMES
     quote_check: found
-    title: E-HERO移動充電機器人
-    url: https://www.darapower.com/ehero
-  tw.8068#e8:
-    locator: 快速部署、多場景適用
+    title: 微軟代理商全達國際攜手豐藝電子 打造台灣Windows on Arm 64嵌入式系統商機
+    url: https://www.promate.com.tw/news-20240411-2/
+  tw.8068#e_promate_project:
+    locator: 黑松合作案，雙方分工
+    published_date: '2024-04-11'
+    publisher: 豐藝電子，轉載DIGITIMES
+    quote_check: found
+    title: 微軟代理商全達國際攜手豐藝電子 打造台灣Windows on Arm 64嵌入式系統商機
+    url: https://www.promate.com.tw/news-20240411-2/
+  tw.8068#e_quantuo:
+    locator: 第10頁，合併財報編製主體，全柘金屬列及註2
+    published_date: '2026-11-12'
+    publisher: 全達國際股份有限公司
+    quote_check: unreachable
+    title: 全達國際股份有限公司及子公司115年第三季合併財務報告
+    url: https://financialfilings.com/filings/chander-electronics-corp/interim-quarterly-report/2026/76282905/
+  tw.8068#e_sac_name:
+    locator: 公司基本資料，公司名稱
     published_date: null
-    publisher: 達拉電能股份有限公司
+    publisher: 經濟部商業發展署
+    quote_check: unreachable
+    title: 品佳股份有限公司商工登記公示資料
+    url: https://findbiz.nat.gov.tw/fts/company/22355027
+  tw.8068#e_sanquan_dec:
+    locator: 公開資訊觀測站重大訊息，第1至7項
+    published_date: '2026-12-15'
+    publisher: 全達國際股份有限公司，MoneyDJ理財網轉載
     quote_check: found
-    title: E-HERO移動充電機器人
-    url: https://www.darapower.com/ehero
-  tw.8068#e9:
-    locator: 頁尾公司名稱
+    title: 全達董事會決議通過參與三全科技股份有限公司現金增資案
+    url: https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=f814d8cd-3a16-49b9-b498-16777b3b76d5
+  tw.8068#e_sanquan_filing:
+    locator: 第10頁，合併財報編製主體，三全科技列及註1
+    published_date: '2026-11-12'
+    publisher: 全達國際股份有限公司
+    quote_check: unreachable
+    title: 全達國際股份有限公司及子公司115年第三季合併財務報告
+    url: https://financialfilings.com/filings/chander-electronics-corp/interim-quarterly-report/2026/76282905/
+  tw.8068#e_sanquan_web:
+    locator: 關係企業，三全科技
     published_date: null
-    publisher: 達拉電能股份有限公司
+    publisher: 全達國際股份有限公司
     quote_check: found
-    title: E-HERO移動充電機器人
-    url: https://www.darapower.com/ehero
+    title: 關於全達國際
+    url: https://www.chander.com.tw/about-us
+  tw.8068#e_yunfang_amount:
+    locator: 第10頁，合併財報編製主體，註5
+    published_date: '2026-11-12'
+    publisher: 全達國際股份有限公司
+    quote_check: unreachable
+    title: 全達國際股份有限公司及子公司115年第三季合併財務報告
+    url: https://financialfilings.com/filings/chander-electronics-corp/interim-quarterly-report/2026/76282905/
+  tw.8068#e_yunfang_sale:
+    locator: 第39頁，關係人名稱及關係，註2
+    published_date: '2026-11-12'
+    publisher: 全達國際股份有限公司
+    quote_check: unreachable
+    title: 全達國際股份有限公司及子公司115年第三季合併財務報告
+    url: https://financialfilings.com/filings/chander-electronics-corp/interim-quarterly-report/2026/76282905/
+  tw.8068#e_yuyu:
+    locator: 第10頁，合併財報編製主體，註4
+    published_date: '2026-11-12'
+    publisher: 全達國際股份有限公司
+    quote_check: unreachable
+    title: 全達國際股份有限公司及子公司115年第三季合併財務報告
+    url: https://financialfilings.com/filings/chander-electronics-corp/interim-quarterly-report/2026/76282905/
+  tw.8068#e_zhuyuanwu:
+    locator: 第11、15至16頁，關聯企業重大影響力判斷及採用權益法之投資
+    published_date: '2026-11-12'
+    publisher: 全達國際股份有限公司
+    quote_check: unreachable
+    title: 全達國際股份有限公司及子公司115年第三季合併財務報告
+    url: https://financialfilings.com/filings/chander-electronics-corp/interim-quarterly-report/2026/76282905/

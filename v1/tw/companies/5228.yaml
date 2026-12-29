@@ -17,24 +17,70 @@ industry:
   l3: comp.passive
   l3_name: 被動元件
   l3_name_en: Passive Components
-primary_chain_position: midstream
-summary_short: 製造晶片磁珠、晶片電感與高頻電感等磁性被動元件。
-summary_long: 鈺鎧以積層式晶片磁珠與晶片電感為主要產品，2025年兩項產品營收比重分別約為77%與12%。其晶片磁珠與電感具有封閉磁路、磁遮蔽及無磁漏等特性，用於處理電子電路的電磁干擾。這類產品採表面黏著形式，以小型、薄型元件配合電子產品高密度裝配的需求，產品尺寸涵蓋0201至3312。公司另提供積層式高頻陶瓷晶片電感及GHz磁珠，相關產品用於抑制電子電路中1GHz以上的超高頻雜訊。
+chain: chain.auto
+chain_stage:
+  agreement: both
+  also: []
+  reason: 營收以晶片磁珠及晶片電感等磁性被動元件為主，供應車用電子應用，屬上游電子元件。
+  stage: materials
+  stage_name: 材料與電子元件
+  tier: upstream
+primary_chain_position: upstream
+summary_short: 設計、製造及銷售磁性被動元件，以晶片磁珠為主要收入來源，其次為晶片電感。
+summary_long: 鈺鎧設計及製造磁性被動元件。2025年營收以晶片磁珠為主，約占77%，晶片電感約占12%，其他產品約占11%。晶片磁珠用於抑制電磁干擾，產品另有高頻及繞線電感、共模濾波器與近場通訊線圈模組。公司具備乾式、濕式與繞線製程，並取得IATF 16949品質管理系統認證。2026年9月公司說明，車用電子約占營收四成，應用包括儀錶板、先進駕駛輔助系統及車內影音。網通產品包括用于5G基地台雜訊抑制的元件，客製化無線充電模組則已供應人工電子耳供應鏈。
 segments:
 - evidence_ids:
-  - e1
-  id: seg_bead
+  - e02
+  id: chip_beads
   name: 晶片磁珠
   period: '2025'
   revenue_share_pct: 77
 - evidence_ids:
-  - e1
-  id: seg_inductor
+  - e03
+  id: chip_inductors
   name: 晶片電感
   period: '2025'
   revenue_share_pct: 12
+- evidence_ids:
+  - e04
+  id: other
+  name: 其他產品
+  period: '2025'
+  revenue_share_pct: 11
+main_theme: theme.ev
+themes:
+- also: []
+  stage: parts
+  theme: theme.ev
+  tier: midstream
+- also: []
+  stage: components
+  theme: theme.robotics
+  tier: upstream
+- also: []
+  stage: components
+  theme: theme.ai_server
+  tier: midstream
+- also: []
+  stage: components
+  theme: theme.5g
+  tier: upstream
 relations:
   competitors:
+  - as_of: 2025-07
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 高頻晶片電感
+    details:
+    - 高頻晶片電感
+    edge: ebf866fac4acb
+    evidence_level: primary
+    id: jp.6981
+    name: Murata
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
   - as_of: 2026-03
     confidence: ai_cross_checked
     counterparty_shares: []
@@ -49,31 +95,355 @@ relations:
     share_basis: null
     share_pct: null
     weight: 1
+  customers:
+  - as_of: 2025-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 越南廠採購
+    details:
+    - 越南廠採購
+    edge: ea9544c588377
+    evidence_level: primary
+    id: org.vietnam-accton-technology
+    name: Vietnam Accton Technology Co.,Ltd.
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-07-07'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 電路板用鐵氧體磁珠
+    details:
+    - 電路板用鐵氧體磁珠
+    edge: e289c670104fe
+    evidence_level: other
+    id: org.wurth-electronics-midcom
+    name: Wurth Electronics Midcom Inc.
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2025-07
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 鐵氧體晶片磁珠
+    details:
+    - 鐵氧體晶片磁珠
+    edge: e1e25032867e9
+    evidence_level: other
+    id: org.wurth-electronics-services-india
+    name: Wurth Electronics Services India Pvt. Ltd.
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  partners:
+  - as_of: '2021-04-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 片式電感、磁珠及濾波器歷史銷售代理
+    details:
+    - 片式電感、磁珠及濾波器歷史銷售代理
+    edge: e2ef94372fa9d
+    evidence_level: primary
+    id: org.abeco-electronics
+    name: 能遠國際股份有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2026-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 土耳其電子零組件銷售通路
+    details:
+    - 土耳其電子零組件銷售通路
+    edge: e0f97775c9d23
+    evidence_level: primary
+    id: org.demsay-elektronik
+    name: Demsay Elektronik Sanayi ve Ticaret A.Ş.
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2025-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 電子零組件線上通路
+    details:
+    - 電子零組件線上通路
+    edge: ee1fef19bc3e9
+    evidence_level: primary
+    id: org.digikey
+    name: DigiKey
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  suppliers:
+  - as_of: 2025-02
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 漆包銅線
+    details:
+    - 漆包銅線
+    edge: e4f60b5b52e71
+    evidence_level: other
+    id: org.elektrisola-malaysia
+    name: ELEKTRISOLA (MALAYSIA) SDN. BHD.
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-09-02'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 銀漿供應管道
+    details:
+    - 銀漿供應管道
+    edge: e5c2c045be008
+    evidence_level: primary
+    id: org.namics
+    name: NAMICS Corporation
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+unresolved_mentions:
+- 採用鈺鎧無線充電模組的人工電子耳品牌及直接採購法人
+- 上櫃公開說明書以A集團揭露的德國客戶集團及其下單子公司
+- 2022年報導所述5G基地台專案的美系網通晶片廠
+- 2022年報導所述採購晶片磁珠的台灣電子代工服務大廠
+- NAMICS相關銀漿供應管道的直接交易法人
 website: http://www.maxecho.com.tw
 tax_id: '86667046'
 incorporated: '1992-05-21'
 listed: '2022-05-20'
-as_of: '2026-10-23'
+as_of: '2026-12-29'
 confidence: ai_cross_checked
 has_research: true
 evidence:
-  tw.5228#e1:
-    locator: （一）公司簡介／2.營業項目與產品結構；瀏覽器實際頁面
-    published_date: '2026-09-16'
-    publisher: MoneyDJ理財網／嘉實投顧
+  tw.5228#e02:
+    locator: 營收分布—產品組合—114年度，晶片磁珠列
+    published_date: null
+    publisher: Treelazy
     quote_check: found
-    title: 鈺鎧科技股份有限公司
-    url: https://www.moneydj.com/KMDJ/Wiki/WikiViewer.aspx?KeyID=a33abcf9-d28d-461e-a695-27a392dc0565
-  tw.5228#e2:
-    locator: （二）產品與競爭條件／1.產品與技術簡介
-    published_date: '2026-09-16'
-    publisher: MoneyDJ理財網／嘉實投顧
+    title: 5228 鈺鎧年報查詢
+    url: https://stock.treelazy.com/stock/5228
+  tw.5228#e03:
+    locator: 營收分布—產品組合—114年度，晶片電感列
+    published_date: null
+    publisher: Treelazy
     quote_check: found
-    title: 鈺鎧科技股份有限公司
-    url: https://www.moneydj.com/KMDJ/Wiki/WikiViewer.aspx?KeyID=a33abcf9-d28d-461e-a695-27a392dc0565
-  tw.5228#e3:
-    locator: （二）產品與競爭條件／1.產品與技術簡介
-    published_date: '2026-09-16'
+    title: 5228 鈺鎧年報查詢
+    url: https://stock.treelazy.com/stock/5228
+  tw.5228#e04:
+    locator: 營收分布—產品組合—114年度，其他列
+    published_date: null
+    publisher: Treelazy
+    quote_check: found
+    title: 5228 鈺鎧年報查詢
+    url: https://stock.treelazy.com/stock/5228
+  tw.5228#e05:
+    locator: 第1頁，Name欄
+    published_date: null
+    publisher: 鈺鎧科技股份有限公司
+    quote_check: found
+    title: 鈺鎧科技 ACMS201209A600 規格標準書
+    url: https://mm.digikey.com/Volume0/opasdata/d220001/medias/docus/5530/ACMS201209A600.pdf#page=1
+  tw.5228#e06:
+    locator: 精選影片，HBLS及HBWS系列
+    published_date: null
+    publisher: DigiKey
+    quote_check: unreachable
+    title: Max Echo 供應商專頁
+    url: https://www.digikey.tw/zh/supplier-centers/max-echo
+  tw.5228#e07:
+    locator: EOW Series WW Common Mode Filter
+    published_date: null
+    publisher: DigiKey
+    quote_check: unreachable
+    title: Max Echo, From Powder to Inductor
+    url: https://www.digikey.com/en/videos/m/max-echo/max-echo-from-powder-to-inductor
+  tw.5228#e08:
+    locator: 第17頁，車用產品應用
+    published_date: '2025-08-26'
+    publisher: 鈺鎧科技股份有限公司
+    quote_check: found
+    title: 鈺鎧科技2025年法人說明會簡報
+    url: https://mopsov.twse.com.tw/nas/STR/522820250825M001.pdf#page=17
+  tw.5228#e09:
+    locator: 產品應用結構段
+    published_date: '2026-09-03'
+    publisher: 時報新聞
+    quote_check: found
+    title: 鈺鎧訂單能見度佳 衝刺機器人、航太
+    url: https://ww2.money-link.com.tw/RealtimeNews/NewsContent.aspx?pu=News_0002_3&sn=6290370001
+  tw.5228#e10:
+    locator: 第15頁，產品項目及重要用途
+    published_date: '2025-08-26'
+    publisher: 鈺鎧科技股份有限公司
+    quote_check: found
+    title: 鈺鎧科技2025年法人說明會簡報
+    url: https://mopsov.twse.com.tw/nas/STR/522820250825M001.pdf#page=15
+  tw.5228#e11:
+    locator: 第21頁，產線優勢
+    published_date: '2025-08-26'
+    publisher: 鈺鎧科技股份有限公司
+    quote_check: found
+    title: 鈺鎧科技2025年法人說明會簡報
+    url: https://mopsov.twse.com.tw/nas/STR/522820250825M001.pdf#page=21
+  tw.5228#e12:
+    locator: 第37張投影片，品質系統
+    published_date: '2026-09-02'
+    publisher: 鈺鎧科技股份有限公司
+    quote_check: found
+    title: 鈺鎧科技2026年第二季法人說明會簡報
+    url: https://finmoconf.diveinvest.net/presentation/6a96df14a16a75b813c074d6
+  tw.5228#e13:
+    locator: 產品應用結構段，醫療
+    published_date: '2026-09-03'
+    publisher: 時報新聞
+    quote_check: found
+    title: 鈺鎧訂單能見度佳 衝刺機器人、航太
+    url: https://ww2.money-link.com.tw/RealtimeNews/NewsContent.aspx?pu=News_0002_3&sn=6290370001
+  tw.5228#e14:
+    locator: PDF第100頁，研發產品說明
+    published_date: null
+    publisher: 鈺鎧科技股份有限公司
+    quote_check: found
+    title: 鈺鎧科技初次上櫃公開說明書
+    url: https://www.fbs.com.tw/wcm/new_web/trade/trade_20220429_192349/20220429-op.pdf#page=100
+  tw.5228#e15:
+    locator: 第2頁，Wire Wound Ceramic Inductor HBWS Series
+    published_date: null
+    publisher: Koel Electronics
+    quote_check: not_found
+    title: Koel Electronics 與 Max Echo 產品型錄
+    url: https://koel.com.tr/wp-content/uploads/2023/09/max-echo-document.pdf#page=2
+  tw.5228#e16:
+    locator: 第31頁，一體成形合金電感
+    published_date: '2025-08-26'
+    publisher: 鈺鎧科技股份有限公司
+    quote_check: found
+    title: 鈺鎧科技2025年法人說明會簡報
+    url: https://mopsov.twse.com.tw/nas/STR/522820250825M001.pdf#page=31
+  tw.5228#e17:
+    locator: 第47及50張投影片，機器人應用及里程碑
+    published_date: '2026-09-02'
+    publisher: 鈺鎧科技股份有限公司
+    quote_check: found
+    title: 鈺鎧科技2026年第二季法人說明會簡報
+    url: https://finmoconf.diveinvest.net/presentation/6a96df14a16a75b813c074d6
+  tw.5228#e18:
+    locator: 2026年7月7日台灣至洛杉磯的晶片磁珠紀錄，供應方及買方欄
+    published_date: null
+    publisher: Seair Exim Solutions
+    quote_check: found
+    title: Wurth Electronics與Max Echo鐵氧體產品美國進口紀錄
+    url: https://www.seair.co.in/us-import/product-ferrite/i-wurth-electronics/e-max-echo-technology-corp.aspx
+  tw.5228#e19:
+    locator: 2026年7月7日買方及產品欄
+    published_date: null
+    publisher: Seair Exim Solutions
+    quote_check: found
+    title: Wurth Electronics Midcom Inc.鐵氧體產品進口紀錄
+    url: https://www.seair.co.in/us-import/product-ferrite/i-wurth-electronics-midcom-inc.aspx
+  tw.5228#e20:
+    locator: Export Data，印度出貨樣本產品與買方欄
+    published_date: null
+    publisher: Volza
+    quote_check: unreachable
+    title: Max Echo Technology Corporation公開進出口紀錄
+    url: https://www.volza.com/company-profile/max-echo-technology-corporation-1048039/
+  tw.5228#e21:
+    locator: Overview，出口買方清單，同頁Export Data列有磁珠出貨樣本
+    published_date: null
+    publisher: Volza
+    quote_check: unreachable
+    title: Max Echo Technology Corporation公開進出口紀錄
+    url: https://www.volza.com/company-profile/max-echo-technology-corporation-1048039/
+  tw.5228#e22:
+    locator: Trading Partners，年度出口買方表
+    published_date: null
+    publisher: Trademo
+    quote_check: unreachable
+    title: Max Echo Technology Corporation貿易對象資料
+    url: https://www.trademo.com/companies/max-echo-technology-corporation/17588037
+  tw.5228#e23:
+    locator: 第18頁，合併財報編製主體，越南子公司列
+    published_date: null
+    publisher: 智邦科技股份有限公司
+    quote_check: found
+    title: 智邦科技2024年第三季英文合併財報
+    url: https://www.accton.com/wp-content/uploads/2025/04/20250422053916.pdf#page=18
+  tw.5228#e25:
+    locator: 第51張投影片，銀漿供應集中
+    published_date: '2026-09-02'
+    publisher: 鈺鎧科技股份有限公司
+    quote_check: found
+    title: 鈺鎧科技2026年第二季法人說明會簡報
+    url: https://finmoconf.diveinvest.net/presentation/6a96df14a16a75b813c074d6
+  tw.5228#e26:
+    locator: Company Profile
+    published_date: null
+    publisher: NAMICS Corporation
+    quote_check: found
+    title: NAMICS公司概要
+    url: https://www.namics.co.jp/en/company/outline/
+  tw.5228#e27:
+    locator: Import Data，ELEKTRISOLA MALAYSIA SDN BHD供應紀錄的產品欄
+    published_date: null
+    publisher: Volza
+    quote_check: unreachable
+    title: Max Echo Technology Corporation公開進出口紀錄
+    url: https://www.volza.com/company-profile/max-echo-technology-corporation-1048039/
+  tw.5228#e28:
+    locator: 第1頁，受認證公司名稱
+    published_date: null
+    publisher: SIRIM QAS International
+    quote_check: found
+    title: Elektrisola馬來西亞公司IATF 16949證書
+    url: https://www.elektrisola.com/Attachments/Quality/Certificate_EM_IATF_16949_eng.pdf#page=1
+  tw.5228#e29:
+    locator: 致股東報告書，115年度營業計畫概要，行銷策略
+    published_date: null
+    publisher: 鈺鎧科技股份有限公司
+    quote_check: found
+    title: 鈺鎧114年度年報致股東報告書摘錄
+    url: https://stock.treelazy.com/stock/5228
+  tw.5228#e30:
+    locator: Max Echo品牌頁，產品類別下方
+    published_date: null
+    publisher: DigiKey
+    quote_check: unreachable
+    title: Max Echo 供應商專頁
+    url: https://www.digikey.tw/zh/supplier-centers/max-echo
+  tw.5228#e31:
+    locator: Max Echo品牌段及經銷產品清單
+    published_date: null
+    publisher: Demsay Elektronik Sanayi ve Ticaret A.Ş.
+    quote_check: found
+    title: Demsay Elektronik的Max Echo經銷頁
+    url: https://www.demsay.com/distributor/max-echo
+  tw.5228#e32:
+    locator: 第1頁，中文授權內容及有效期間
+    published_date: null
+    publisher: 鈺鎧科技股份有限公司
+    quote_check: unreachable
+    title: 鈺鎧科技授權能遠國際代理證書
+    url: https://www.abeco.com.tw/wp-content/uploads/2021/12/26-2018-%E9%88%BA%E9%8E%A7MAX-ECHO_%E4%BB%A3%E7%90%86%E8%AD%89.pdf#page=1
+  tw.5228#e33:
+    locator: PDF第103頁，高頻產品競爭條件
+    published_date: null
+    publisher: 鈺鎧科技股份有限公司
+    quote_check: found
+    title: 鈺鎧科技初次上櫃公開說明書
+    url: https://www.fbs.com.tw/wcm/new_web/trade/trade_20220429_192349/20220429-op.pdf#page=103
+  tw.5228#e34:
+    locator: 市場銷售與競爭，國內外競爭廠商
+    published_date: null
     publisher: MoneyDJ理財網／嘉實投顧
     quote_check: found
     title: 鈺鎧科技股份有限公司

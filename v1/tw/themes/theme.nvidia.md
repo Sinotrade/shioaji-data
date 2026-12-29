@@ -4,7 +4,7 @@
 
 - 英文：NVIDIA Supply Chain
 - 別名：NVIDIA、輝達
-- 成員：81 家
+- 成員：85 家
 - 完整成員與證據見同目錄同名 YAML，或 themes.json
 
 ## 晶圓與封測（上游，3 家）
@@ -15,7 +15,7 @@
 | [2449](../companies/2449.md) | 京元電子 | NVIDIA晶片測試供應鏈 |
 | [3711](../companies/3711.md) | 日月光投控 | 子公司矽品為NVIDIA提供封測支援 |
 
-## 零組件與板材（中游，44 家）
+## 零組件與板材（中游，47 家）
 
 | 代號 | 名稱 | 說明 |
 | --- | --- | --- |
@@ -45,6 +45,7 @@
 | [4549](../companies/4549.md) | 桓達 | 輝達 GB200、GB300 平台液冷流量計 |
 | [4912](../companies/4912.md) | 聯德控股-KY | NVIDIA GB200 平台相關零組件 |
 | [4958](../companies/4958.md) | 臻鼎-KY | MGX生態系高階PCB |
+| [5230](../companies/5230.md) | 雷笛克光學 | NVIDIA平台水冷散熱零配件 |
 | [5426](../companies/5426.md) | 振發 | NVIDIA MGX 機構件 |
 | [5474](../companies/5474.md) | 聰泰 | NVIDIA Holoscan感測器橋接模組 |
 | [6176](../companies/6176.md) | 瑞儀 | RTX Spark AI PC高亮度背光模組 |
@@ -55,16 +56,18 @@
 | [6272](../companies/6272.md) | 驊陞 | NVIDIA顯示卡平台連接零組件 |
 | [6290](../companies/6290.md) | 良維 | Vera Rubin電力線及機櫃套件 |
 | [6584](../companies/6584.md) | 南俊國際 | 輝達GB300伺服器推薦供應商資格 |
+| [6591](../companies/6591.md) | 動力-KY | GeForce RTX 50系列顯示卡應用散熱風扇 |
 | [6805](../companies/6805.md) | 富世達 | GB300平台NV QD快接頭 |
 | [6862](../companies/6862.md) | 三集瑞-KY | NVIDIA平台供電用電感 |
 | [6913](../companies/6913.md) | 鴻呈 | NVIDIA GB200平台用高速線組 |
+| [7872](../companies/7872.md) | 登豐 | 輝達顯示卡與DGX Spark電源管理IC |
 | [8042](../companies/8042.md) | 金山電 | 透過ODM及電池廠切入GB300電容供應鏈 |
 | [8103](../companies/8103.md) | 瀚荃 | NVIDIA GPU架構電源櫃板端連接器 |
 | [8147](../companies/8147.md) | 正淩 | 經Mellanox切入輝達交換器供應鏈 |
 | [8210](../companies/8210.md) | 勤誠 | NVIDIA MGX平台機構方案 |
 | [8996](../companies/8996.md) | 高力 | 子公司高力熱能科技之Vera Rubin NVL72參考設計相容Manifold |
 
-## 系統與機櫃（下游，36 家）
+## 系統與機櫃（下游，37 家）
 
 | 代號 | 名稱 | 說明 |
 | --- | --- | --- |
@@ -93,6 +96,7 @@
 | [3709](../companies/3709.md) | 鑫聯大投控 | 搭載NVIDIA GPU的AI系統通路 |
 | [4938](../companies/4938.md) | 和碩 | NVIDIA GB300 NVL72機櫃 |
 | [5474](../companies/5474.md) | 聰泰 | NVIDIA Jetson Thor邊緣運算系統 |
+| [5484](../companies/5484.md) | 慧友 | NVIDIA Jetson邊緣AI系統 |
 | [6117](../companies/6117.md) | 迎廣 | NVIDIA平台機架與系統組裝 |
 | [6245](../companies/6245.md) | 立端 | 採用NVIDIA GPU的認證系統平台 |
 | [6465](../companies/6465.md) | 威潤 | 採用 NVIDIA 平台的邊緣運算系統 |

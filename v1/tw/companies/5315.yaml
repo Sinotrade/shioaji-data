@@ -26,29 +26,69 @@ chain_stage:
   stage_name: 面板與模組
   tier: midstream
 primary_chain_position: midstream
-summary_short: 以液晶顯示器模組為主要營收來源，提供LCD、觸控面板及光學貼合方案。
-summary_long: 光聯科技以液晶顯示器模組為主要收入來源，2025年LCM占營收96.79%，LCD占1.56%，其他占1.65%。產品包括液晶顯示器、顯示模組及觸控面板，應用涵蓋工業控制、醫療設備、白色家電、戶外、車載與船舶領域，並提供OCA片膠、OCR水膠及PVB光學貼合方案。依2025年底合併財報，直接子公司包括香港光聯與BRIGHT YEH，另透過BRIGHT YEH持有光曄光電科技（惠州）有限公司。
+summary_short: 製造與銷售中小尺寸液晶顯示模組，主要應用於家電與工業儀器。
+summary_long: 光聯設計、製造及銷售中小尺寸液晶顯示器與模組。2025 年液晶顯示器模組占營收 96.79%，液晶顯示器占 1.56%。2025 年第三季法說資料中，家電與工業儀器為前兩大銷售應用。產品涵蓋單色與 TFT 顯示，並提供觸控、光學貼合及系統板整合。2026 年公布的新開發項目包括全彩電子紙告示整機及核磁共振設備用顯示模組。公司也與荷蘭 Miortech 共同開發戶外看板用的反射式電濕潤顯示技術。
 segments:
 - evidence_ids:
-  - e2
-  id: seg_lcm
-  name: 液晶顯示器模組（LCM）
+  - e03
+  id: lcm
+  name: 液晶顯示器模組
   period: '2025'
   revenue_share_pct: 96.79
 - evidence_ids:
-  - e2
-  id: seg_lcd
-  name: 液晶顯示器（LCD）
+  - e03
+  id: lcd
+  name: 液晶顯示器
   period: '2025'
   revenue_share_pct: 1.56
 - evidence_ids:
-  - e2
-  id: seg_other
+  - e03
+  id: other
   name: 其他
   period: '2025'
   revenue_share_pct: 1.65
+- evidence_ids:
+  - e06
+  id: appliance
+  name: 家電應用
+  period: 2025Q3
+  revenue_share_pct: 58
+- evidence_ids:
+  - e06
+  id: industrial
+  name: 工業與儀器應用
+  period: 2025Q3
+  revenue_share_pct: 34
+main_theme: theme.ev
+themes:
+- also: []
+  stage: parts
+  theme: theme.ev
+  tier: midstream
+- also: []
+  stage: modules
+  theme: theme.drone
+  tier: midstream
+- also: []
+  stage: display
+  theme: theme.mini_led
+  tier: downstream
 relations:
   competitors:
+  - as_of: 2026-05
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 液晶顯示器模組
+    details:
+    - 液晶顯示器模組
+    edge: e792e4df8dc6f
+    evidence_level: primary
+    id: tw.6916
+    name: 華凌
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
   - as_of: '2025-12-31'
     confidence: ai_cross_checked
     counterparty_shares: []
@@ -63,117 +103,393 @@ relations:
     share_basis: null
     share_pct: null
     weight: 1
-  subsidiaries:
-  - as_of: '2025-12-31'
+  customers:
+  - as_of: '2023-02-13'
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 直接持有之子公司
+    detail: 歷史車用顯示訂單
     details:
-    - 直接持有之子公司
-    edge: e85f9abdc2811
+    - 歷史車用顯示訂單
+    edge: e7e39f2f9151a
+    evidence_level: media
+    id: eu.P911
+    name: 保時捷（Porsche）
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2023-02-13'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 歷史車用顯示供應
+    details:
+    - 歷史車用顯示供應
+    edge: e396bea38f0a0
+    evidence_level: media
+    id: jp.7269
+    name: Suzuki
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2023-02-13'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 歷史車用顯示供應
+    details:
+    - 歷史車用顯示供應
+    edge: eb043fd3aed63
+    evidence_level: media
+    id: kr.005380
+    name: 現代汽車
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2023-02-13'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 歷史車用顯示供應
+    details:
+    - 歷史車用顯示供應
+    edge: e29d5674b45af
+    evidence_level: media
+    id: us.F
+    name: Ford Motor Company
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  partners:
+  - as_of: 2026-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 日本液晶模組與觸控面板通路
+    details:
+    - 日本液晶模組與觸控面板通路
+    edge: e9314f57b93f9
     evidence_level: primary
-    id: org.bright-yeh-ltd
+    id: org.macnica
+    name: Macnica, Inc.
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2025-11-21'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 共同開發反射式電濕潤顯示技術
+    details:
+    - 共同開發反射式電濕潤顯示技術
+    edge: e9189ec8c46e2
+    evidence_level: primary
+    id: org.miortech
+    name: Miortech
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  subsidiaries:
+  - as_of: '2025-09-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 直接持有的投資子公司
+    details:
+    - 直接持有的投資子公司
+    edge: e85b8097b2074
+    evidence_level: primary
+    id: org.bright-yeh
     name: BRIGHT YEH, LTD.
     ranking_basis: unranked
     share_basis: null
     share_pct: null
     weight: 1
-  - as_of: '2025-12-31'
+  - as_of: 2025-03
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 直接持有之香港子公司
+    detail: 原全資子公司解散清算
     details:
-    - 直接持有之香港子公司
-    edge: e9a3ecfad2ce8
+    - 原全資子公司解散清算
+    edge: ef24376d0265b
     evidence_level: primary
-    id: org.united-radiant-technology-h-k-co-ltd
+    id: org.firsthill-limited
+    name: FIRSTHILL LIMITED
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2025-09-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 香港子公司
+    details:
+    - 香港子公司
+    edge: e7580511ce105
+    evidence_level: primary
+    id: org.united-radiant-technology-hk
     name: UNITED RADIANT TECHNOLOGY (H.K.) CO., LTD.
     ranking_basis: unranked
     share_basis: null
     share_pct: null
     weight: 1
-  - as_of: '2025-12-31'
+  suppliers:
+  - as_of: '2023-12-31'
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 透過BRIGHT YEH間接持有之子公司
+    detail: 歷史供應商，品項未揭露
     details:
-    - 透過BRIGHT YEH間接持有之子公司
-    edge: e00d83c61c995
+    - 歷史供應商，品項未揭露
+    edge: ebc63b6651380
     evidence_level: primary
-    id: org.光曄光電科技-惠州-有限公司
-    name: 光曄光電科技（惠州）有限公司
+    id: org.leadray-energy
+    name: 賀喜能源股份有限公司
     ranking_basis: unranked
     share_basis: null
     share_pct: null
     weight: 1
+  transactions:
+  - amount: 新台幣30,000仟元
+    as_of: '2026-03-31'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 量子點光學公司股權投資及持股稀釋
+    details:
+    - 量子點光學公司股權投資及持股稀釋
+    edge: e4e6a5a0102e8
+    event_date: null
+    events:
+    - amount: 新台幣30,000仟元
+      detail: 量子點光學公司股權投資及持股稀釋
+      event_date: null
+    evidence_level: primary
+    id: org.hongyi-optical
+    name: 汯益光學股份有限公司
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: null
+    as_of: '2026-03-31'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 持股關聯企業決議解散清算
+    details:
+    - 持股關聯企業決議解散清算
+    edge: ed37342124688
+    event_date: '2026-02-05'
+    events:
+    - amount: null
+      detail: 持股關聯企業決議解散清算
+      event_date: '2026-02-05'
+    evidence_level: primary
+    id: org.immense-oak-technology
+    name: 博象科技股份有限公司
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+unresolved_mentions:
+- 歐洲家電客戶
+- 2025 年報初版以代號列示的 L 公司、I 公司與 J 公司
+- 臺灣及日本的 ITO 薄膜供應商
+- 2023 年車用訂單與供應關係的實際採購法人及供應層級
+- 2026 年 5 月富邦金股票處分的買方
 website: www.urt.com.tw
 tax_id: '22100405'
 incorporated: '1990-06-26'
 listed: '1996-11-02'
-as_of: '2026-10-23'
+as_of: '2026-12-29'
 confidence: ai_cross_checked
 has_research: true
 evidence:
+  tw.5315#e03:
+    locator: 第 49 頁，主要產品及其營業比重
+    published_date: '2026-04-29'
+    publisher: 光聯科技股份有限公司
+    quote_check: found
+    title: 光聯科技 114 年度年報
+    url: https://www.urt.com.tw/upload-files/Investors/CSR/Shareholder/2025_Annual_Report_chinese_.pdf#page=52
+  tw.5315#e04:
+    locator: 第 54 頁，主要商品銷售地區
+    published_date: '2026-04-29'
+    publisher: 光聯科技股份有限公司
+    quote_check: found
+    title: 光聯科技 114 年度年報
+    url: https://www.urt.com.tw/upload-files/Investors/CSR/Shareholder/2025_Annual_Report_chinese_.pdf#page=57
+  tw.5315#e05:
+    locator: PDF 第 23 頁，完整產品整合服務
+    published_date: '2025-11-21'
+    publisher: 光聯科技股份有限公司
+    quote_check: found
+    title: 2025 年第三季法人說明會
+    url: https://www.urt.com.tw/upload-files/Investors/CSR/Shareholder/114_Corporate_briefing_session_pdf.pdf#page=23
+  tw.5315#e06:
+    locator: PDF 第 13 頁，銷售分析應用別
+    published_date: '2025-11-21'
+    publisher: 光聯科技股份有限公司
+    quote_check: found
+    title: 2025 年第三季法人說明會
+    url: https://www.urt.com.tw/upload-files/Investors/CSR/Shareholder/114_Corporate_briefing_session_pdf.pdf#page=13
+  tw.5315#e07:
+    locator: PDF 第 22 頁，完整產品整合服務
+    published_date: '2025-11-21'
+    publisher: 光聯科技股份有限公司
+    quote_check: found
+    title: 2025 年第三季法人說明會
+    url: https://www.urt.com.tw/upload-files/Investors/CSR/Shareholder/114_Corporate_briefing_session_pdf.pdf#page=22
+  tw.5315#e08:
+    locator: 第 56 頁，主要原料之供應狀況，觸控面板
+    published_date: '2026-04-29'
+    publisher: 光聯科技股份有限公司
+    quote_check: found
+    title: 光聯科技 114 年度年報
+    url: https://www.urt.com.tw/upload-files/Investors/CSR/Shareholder/2025_Annual_Report_chinese_.pdf#page=59
+  tw.5315#e09:
+    locator: 內文，光聯說明車用業務
+    published_date: '2023-02-13'
+    publisher: 經濟日報，豐雲學堂轉載
+    quote_check: not_found
+    title: 光聯車用接單大爆發
+    url: https://www.sinotrade.com.tw/richclub/news/63e9302ae4d28a05a89a353f
   tw.5315#e10:
-    locator: 印刷頁33，附註十二子公司；投資公司為BRIGHT YEH公司之列
+    locator: 明細表七，應付帳款明細表
     published_date: null
     publisher: 光聯科技股份有限公司
     quote_check: found
-    title: 光聯科技股份有限公司及子公司114及113年度合併財務報告
-    url: https://www.urt.com.tw/upload-files/Investors/Financials/114__Consolidated_Financial_Statements.pdf
-  tw.5315#e2:
-    locator: 印刷頁49，主要產品及其營業比重（114年度）
+    title: 光聯科技 112 年度個體財務報告
+    url: https://www.urt.com.tw/upload-files/Investors/Financials/112__Parent_Company_Only_Financial_Statements.pdf#page=64
+  tw.5315#e11:
+    locator: 關係人交易，關係人名稱及其關係
     published_date: null
     publisher: 光聯科技股份有限公司
     quote_check: found
-    title: 光聯科技股份有限公司114年度年報
-    url: https://www.urt.com.tw/upload-files/Investors/CSR/Shareholder/2025_Annual_Report_chinese_.pdf
-  tw.5315#e3:
-    locator: 印刷頁3，115年營業計畫概要／營業計畫
+    title: 光聯科技 112 年度個體財務報告
+    url: https://www.urt.com.tw/upload-files/Investors/Financials/112__Parent_Company_Only_Financial_Statements.pdf#page=48
+  tw.5315#e12:
+    locator: PDF 第 28 頁，反射式顯示技術開發
+    published_date: '2025-11-21'
+    publisher: 光聯科技股份有限公司
+    quote_check: found
+    title: 2025 年第三季法人說明會
+    url: https://www.urt.com.tw/upload-files/Investors/CSR/Shareholder/114_Corporate_briefing_session_pdf.pdf#page=28
+  tw.5315#e13:
+    locator: 光聯產品頁，主な製品及お問い合わせ先
+    published_date: null
+    publisher: Macnica, Inc.
+    quote_check: not_found
+    title: United Radiant Technology Corporation
+    url: https://www.macnica.co.jp/en/business/semiconductor/manufacturers/united_radiant_technology/
+  tw.5315#e14:
+    locator: 附註十二，子公司名單及各期持股權
+    published_date: null
+    publisher: 光聯科技股份有限公司
+    quote_check: not_found
+    title: 光聯科技 114 年第三季合併財務報告
+    url: https://www.urt.com.tw/upload-files/Investors/Financials/114Q3_Consolidated_Financial_Statements.pdf#page=19
+  tw.5315#e15:
+    locator: 重大訊息第 4、5 項
+    published_date: '2025-01-10'
+    publisher: 光聯科技股份有限公司，鉅亨網轉載
+    quote_check: found
+    title: 公告董事會決議通過辦理子公司 FIRSTHILL LIMITED 解散清算
+    url: https://news.cnyes.com/news/id/5834123
+  tw.5315#e16:
+    locator: 附註十二，子公司
     published_date: null
     publisher: 光聯科技股份有限公司
     quote_check: found
-    title: 光聯科技股份有限公司114年度年報
-    url: https://www.urt.com.tw/upload-files/Investors/CSR/Shareholder/2025_Annual_Report_chinese_.pdf
-  tw.5315#e4:
-    locator: 印刷頁56，主要產品之重要用途及服務
+    title: 光聯科技 114 年第三季合併財務報告
+    url: https://www.urt.com.tw/upload-files/Investors/Financials/114Q3_Consolidated_Financial_Statements.pdf#page=19
+  tw.5315#e17:
+    locator: 重大訊息第 1、2 項，證券名稱及交易日期
+    published_date: '2026-05-29'
+    publisher: 光聯科技股份有限公司，鉅亨網轉載
+    quote_check: found
+    title: 光聯公告本公司處分有價證券
+    url: https://news.cnyes.com/news/print/6477183
+  tw.5315#e18:
+    locator: 重大訊息第 5 項，交易數量及總金額
+    published_date: '2026-05-29'
+    publisher: 光聯科技股份有限公司，鉅亨網轉載
+    quote_check: found
+    title: 光聯公告本公司處分有價證券
+    url: https://news.cnyes.com/news/print/6477183
+  tw.5315#e19:
+    locator: 葉時安報導，法說會新產品段落
+    published_date: '2026-11-20'
+    publisher: 時報新聞，nStock 轉載
+    quote_check: found
+    title: 光聯加速轉型 強攻無人機、醫療等利基應用
+    url: https://www.nstock.tw/news/article_c?id=20261120-100810080000
+  tw.5315#e20:
+    locator: 葉時安報導，法說會新產品段落
+    published_date: '2026-11-20'
+    publisher: 時報新聞，nStock 轉載
+    quote_check: found
+    title: 光聯加速轉型 強攻無人機、醫療等利基應用
+    url: https://www.nstock.tw/news/article_c?id=20261120-100810080000
+  tw.5315#e21:
+    locator: 葉時安報導，法說會新產品段落
+    published_date: '2026-11-20'
+    publisher: 時報新聞，nStock 轉載
+    quote_check: found
+    title: 光聯加速轉型 強攻無人機、醫療等利基應用
+    url: https://www.nstock.tw/news/article_c?id=20261120-100810080000
+  tw.5315#e22:
+    locator: 第 69 頁，未來研發計畫
+    published_date: '2026-04-29'
+    publisher: 光聯科技股份有限公司
+    quote_check: found
+    title: 光聯科技 114 年度年報
+    url: https://www.urt.com.tw/upload-files/Investors/CSR/Shareholder/2025_Annual_Report_chinese_.pdf#page=72
+  tw.5315#e23:
+    locator: 抗衝擊達到 IK10 等級
     published_date: null
     publisher: 光聯科技股份有限公司
     quote_check: found
-    title: 光聯科技股份有限公司114年度年報
-    url: https://www.urt.com.tw/upload-files/Investors/CSR/Shareholder/2025_Annual_Report_chinese_.pdf
-  tw.5315#e5:
-    locator: 光學貼合產品列表
+    title: 光聯科技車用顯示應用
+    url: https://www.urt.com.tw/zh-TW/application/6
+  tw.5315#e24:
+    locator: 附註十三，採用權益法之投資
+    published_date: null
+    publisher: 光聯科技股份有限公司，FinancialFilings 收錄
+    quote_check: unreachable
+    title: 光聯科技 115 年第一季合併財務報告
+    url: https://financialfilings.com/filings/united-radiant-technology-corporation/interim-quarterly-report/2026/55980236/
+  tw.5315#e25:
+    locator: 第 44 頁，轉投資事業持股
+    published_date: '2026-04-29'
+    publisher: 光聯科技股份有限公司
+    quote_check: found
+    title: 光聯科技 114 年度年報
+    url: https://www.urt.com.tw/upload-files/Investors/CSR/Shareholder/2025_Annual_Report_chinese_.pdf#page=47
+  tw.5315#e26:
+    locator: 第 33 頁，序號 760
+    published_date: '2026-04-05'
+    publisher: 經濟部商業發展署
+    quote_check: found
+    title: 115 年 3 月公司解散登記清冊
+    url: https://serv.gcis.nat.gov.tw/pub/cmpy/reportAction.do?fileName=11503ALD.pdf&method=report&reportClass=cmpy&subPath=11503#page=33
+  tw.5315#e27:
+    locator: 採用權益法之投資
     published_date: null
     publisher: 光聯科技股份有限公司
     quote_check: found
-    title: 光聯科技TP產品介紹
-    url: https://www.urt.com.tw/zh-TW/product/3
-  tw.5315#e6:
-    locator: 光學貼合產品列表
+    title: 光聯科技 112 年度合併財務報告
+    url: https://www.urt.com.tw/upload-files/Investors/Financials/112__Consolidated_Financial_Statements.pdf#page=30
+  tw.5315#e28:
+    locator: 附註十三，關聯企業現金增資
     published_date: null
-    publisher: 光聯科技股份有限公司
-    quote_check: found
-    title: 光聯科技TP產品介紹
-    url: https://www.urt.com.tw/zh-TW/product/3
-  tw.5315#e7:
-    locator: 光學貼合產品列表
+    publisher: 光聯科技股份有限公司，FinancialFilings 收錄
+    quote_check: unreachable
+    title: 光聯科技 115 年第一季合併財務報告
+    url: https://financialfilings.com/filings/united-radiant-technology-corporation/interim-quarterly-report/2026/55980236/
+  tw.5315#e29:
+    locator: 董監事資料，序號 0004
     published_date: null
-    publisher: 光聯科技股份有限公司
+    publisher: 經濟部商業發展署
     quote_check: found
-    title: 光聯科技TP產品介紹
-    url: https://www.urt.com.tw/zh-TW/product/3
-  tw.5315#e8:
-    locator: 印刷頁33，附註十二子公司；114年12月31日持股欄
-    published_date: null
-    publisher: 光聯科技股份有限公司
-    quote_check: found
-    title: 光聯科技股份有限公司及子公司114及113年度合併財務報告
-    url: https://www.urt.com.tw/upload-files/Investors/Financials/114__Consolidated_Financial_Statements.pdf
-  tw.5315#e9:
-    locator: 印刷頁33，附註十二子公司；投資公司為本公司之列
-    published_date: null
-    publisher: 光聯科技股份有限公司
-    quote_check: found
-    title: 光聯科技股份有限公司及子公司114及113年度合併財務報告
-    url: https://www.urt.com.tw/upload-files/Investors/Financials/114__Consolidated_Financial_Statements.pdf
+    title: 汯益光學股份有限公司商工登記
+    url: https://findbiz.nat.gov.tw/fts/company/83178875

@@ -17,42 +17,112 @@ industry:
   l3: comp.power
   l3_name: 電源供應器與電源管理模組
   l3_name_en: Power Supplies & Power Modules
-primary_chain_position: not_applicable
-summary_short: 以ENERMAX品牌銷售電源供應器、散熱器、機殼與風扇。
-summary_long: 保銳科技以自有品牌ENERMAX行銷電腦零組件，產品包括電源供應器、CPU散熱器、機殼與風扇。2025年營收以電源供應器為主，占62.79%，散熱占20.50%，其他占16.71%。年報說明其採購商品後銷售，未自行生產製造。液冷產品包括工作站用一體式CPU水冷散熱器，官網標示解熱能力超過550W。主要海外子公司包括美國ENERMAX USA CORP.及德國Enermax Germany GmbH。
+primary_chain_position: midstream
+summary_short: 以ENERMAX品牌銷售電腦電源供應器、散熱器與機殼，電源是最大收入來源。
+summary_long: 保銳以自有品牌ENERMAX銷售電腦電源供應器、散熱產品與機殼。2025年產品組合中，電源供應器占銷售額62.79%，散熱產品占20.50%。PlatiGemini 1200W電源採全模組化設計，由深圳市瑞聲元科技有限公司代工。台灣由視博通獨家代理全系列產品，負責品牌推廣、通路銷售與售後服務。保銳於2025年發表雙相浸沒式液冷工作站，並於2026年台北國際電腦展展示CRPS伺服器電源、機櫃級電源及資料中心高壓直流供電平台。
 segments:
 - evidence_ids:
-  - e3
-  id: seg_power
+  - e_power_mix
+  - e_group_sales
+  id: power
   name: 電源供應器
   period: '2025'
   revenue_share_pct: 62.79
 - evidence_ids:
-  - e3
-  id: seg_thermal
-  name: 散熱
+  - e_thermal_mix
+  - e_group_sales
+  id: thermal
+  name: 散熱產品
   period: '2025'
   revenue_share_pct: 20.5
 - evidence_ids:
-  - e3
-  id: seg_other
-  name: 其他
+  - e_other_mix
+  - e_group_sales
+  id: other
+  name: 其他產品
   period: '2025'
   revenue_share_pct: 16.71
-main_theme: theme.liquid_cooling
+main_theme: theme.ai_server
 themes:
+- also: []
+  stage: components
+  theme: theme.ai_server
+  tier: midstream
 - also: []
   stage: modules
   theme: theme.liquid_cooling
   tier: midstream
+- also: []
+  stage: equipment
+  theme: theme.data_center
+  tier: upstream
 relations:
+  competitors:
+  - as_of: 2026-11
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 桌機CPU一體式水冷散熱器
+    details:
+    - 桌機CPU一體式水冷散熱器
+    edge: e3634fd9b8938
+    evidence_level: primary
+    id: org.cooler-master
+    name: Cooler Master Technology Inc.
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  customers:
+  - as_of: 2024-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 2024年度集團商品銷售
+    details:
+    - 2024年度集團商品銷售
+    edge: e93303c6580c2
+    evidence_level: primary
+    id: org.ecomaster-technology-japan
+    name: ECOMASTER Technology Japan株式会社
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  partners:
+  - as_of: '2025-05-19'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 台灣全系列產品獨家代理
+    details:
+    - 台灣全系列產品獨家代理
+    edge: e6f2ab52c08f0
+    evidence_level: primary
+    id: org.superchannel
+    name: 視博通國際股份有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
   subsidiaries:
   - as_of: '2026-03-31'
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 德國重要子公司
+    detail: 日本電腦硬體及週邊銷售子公司
     details:
-    - 德國重要子公司
+    - 日本電腦硬體及週邊銷售子公司
+    edge: efebe716d00e6
+    evidence_level: primary
+    id: org.coolergiant-computers-japan
+    name: COOLERGIANT COMPUTERS, JAPAN CORP.
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-03-31'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 德國電腦硬體及週邊銷售子公司
+    details:
+    - 德國電腦硬體及週邊銷售子公司
     edge: ef0671d4fefa0
     evidence_level: primary
     id: org.enermax-germany
@@ -64,9 +134,23 @@ relations:
   - as_of: '2026-03-31'
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 美國重要子公司
+    detail: 上海電腦硬體及週邊銷售孫公司
     details:
-    - 美國重要子公司
+    - 上海電腦硬體及週邊銷售孫公司
+    edge: e2bc46fb8211d
+    evidence_level: primary
+    id: org.enermax-shanghai
+    name: 銳派電腦貿易（上海）有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-03-31'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 美國電腦硬體及週邊銷售子公司
+    details:
+    - 美國電腦硬體及週邊銷售子公司
     edge: ead65c1465bd7
     evidence_level: primary
     id: org.enermax-usa
@@ -75,60 +159,495 @@ relations:
     share_basis: null
     share_pct: null
     weight: 1
+  - as_of: '2026-05-07'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 法國子公司處分程序
+    details:
+    - 法國子公司處分程序
+    edge: e9e36d1d6bc0c
+    evidence_level: primary
+    id: org.enerpoint-computers-france
+    name: ENERPOINT COMPUTERS FRANCE
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  suppliers:
+  - as_of: '2026-05-07'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 特定水冷產品ODM代工
+    details:
+    - 特定水冷產品ODM代工
+    edge: e1d7892edec78
+    evidence_level: primary
+    id: org.apaltek
+    name: APALTEK
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2024-11-12'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: PlatiGemini 1200W電源代工
+    details:
+    - PlatiGemini 1200W電源代工
+    edge: e3f068692cc62
+    evidence_level: media
+    id: org.shenzhen-ruishengyuan-technology
+    name: 深圳市瑞聲元科技有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  transactions:
+  - amount: null
+    as_of: '2026-03-31'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 由上海孫公司出資設立東莞公司
+    details:
+    - 由上海孫公司出資設立東莞公司
+    edge: e275994a4be17
+    event_date: '2026-02-05'
+    events:
+    - amount: null
+      detail: 由上海孫公司出資設立東莞公司
+      event_date: '2026-02-05'
+    evidence_level: primary
+    id: org.dongguan-huirui-electronics
+    name: 東莞市輝銳電子科技有限公司
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: 原使用權資產新台幣5,343,000元（未稅）
+    as_of: '2026-03-10'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 新店辦公室及停車位使用權資產
+    details:
+    - 新店辦公室及停車位使用權資產
+    edge: e8bd52e5b3a37
+    event_date: '2025-06-03'
+    events:
+    - amount: 原使用權資產新台幣5,343,000元（未稅）
+      detail: 新店辦公室及停車位使用權資產
+      event_date: '2025-06-03'
+    evidence_level: primary
+    id: org.paojia-investment-holdings
+    name: 寶嘉投資控股股份有限公司
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: 原擬新台幣109,092仟元（含稅）
+    as_of: '2025-09-26'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 桃園經國路不動產擬售案改為出租
+    details:
+    - 桃園經國路不動產擬售案改為出租
+    edge: eebc935f6ab9a
+    event_date: '2024-05-13'
+    events:
+    - amount: 原擬新台幣109,092仟元（含稅）
+      detail: 桃園經國路不動產擬售案改為出租
+      event_date: '2024-05-13'
+    evidence_level: primary
+    id: org.paoqiang
+    name: 寶強興業股份有限公司
+    ranking_basis: unranked
+    role: seller
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: 新台幣450萬元
+    as_of: '2024-12-03'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 出售安耐美健康生活館全部股權
+    details:
+    - 出售安耐美健康生活館全部股權
+    edge: e1c50ad45efd0
+    event_date: '2024-08-06'
+    events:
+    - amount: 新台幣450萬元
+      detail: 出售安耐美健康生活館全部股權
+      event_date: '2024-08-06'
+    evidence_level: primary
+    id: org.蘇彥文
+    name: 蘇彥文
+    ranking_basis: unranked
+    role: seller
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: 新台幣19,545,000元
+    as_of: '2024-05-20'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 臺慶科認購保銳私募普通股
+    details:
+    - 臺慶科認購保銳私募普通股
+    edge: e42734025f2d5
+    event_date: '2024-05-20'
+    events:
+    - amount: 新台幣19,545,000元
+      detail: 臺慶科認購保銳私募普通股
+      event_date: '2024-05-20'
+    evidence_level: primary
+    id: tw.3357
+    name: 臺慶科
+    ranking_basis: unranked
+    role: seller
+    share_basis: null
+    share_pct: null
+    weight: 1
+unresolved_mentions:
+- 2025年合併財報以客戶甲代稱的重要客戶
+- 2024年個體年報以Q137、Q158、R008及Q178等代號列示的進貨對象
+- 2026年兩次私募普通股的實際認購人
+- 2025年1月待出售不動產的買方
+- 2025年度購入投資性不動產的賣方
 website: www.enermax.com
 tax_id: '23725553'
 incorporated: '1990-04-02'
 listed: '2004-12-31'
-as_of: '2026-10-24'
+as_of: '2026-12-29'
 confidence: ai_cross_checked
 has_research: true
 evidence:
-  tw.8093#e2:
-    locator: 公司簡介第一、二段
+  tw.8093#e_aio:
+    locator: 首段，新品陣容
+    published_date: '2026-06-03'
+    publisher: 保銳科技股份有限公司
+    quote_check: found
+    title: ENERMAX保銳科技推出新世代散熱產品陣容
+    url: https://www.enermax.com/news/enermax%E4%BF%9D%E9%8A%B3%E7%A7%91%E6%8A%80%E6%8E%A8%E5%87%BA%E6%96%B0%E4%B8%96%E4%BB%A3%E6%95%A3%E7%86%B1%E7%94%A2%E5%93%81%E9%99%A3%E5%AE%B9%EF%BC%9Apfa%E7%84%A1%E5%B9%AB%E6%B5%A6%E4%B8%80%E9%AB%94%E5%BC%8F%E6%B0%B4%E5%86%B7%E3%80%81%E5%B7%A5%E4%BD%9C%E7%AB%99%E7%B4%9Aaio%E8%88%87%E9%AB%98%E6%95%88%E8%83%BD%E9%A2%A8%E6%89%87%E7%B3%BB%E5%88%97
+  tw.8093#e_annual_power:
+    locator: 第41頁，主要業務內容及營業比重，113年度電源供應器列
+    published_date: '2025-05-21'
+    publisher: 保銳科技股份有限公司
+    quote_check: not_found
+    title: 保銳科技股份有限公司一一三年度年報
+    url: https://www.enermax.com/archive/investors/item/114/113%E5%B9%B4%E5%A0%B1-1140521-%E4%B8%AD%E6%96%87-_%E4%B8%8A%E5%82%B3%E6%AA%94.pdf
+  tw.8093#e_apaltek:
+    locator: 第41頁，重大或有負債
+    published_date: '2026-05-07'
+    publisher: 保銳科技股份有限公司
+    quote_check: found
+    title: 保銳科技股份有限公司及子公司115年及114年第一季合併財務報告
+    url: https://www.enermax.com/archive/investors/item/115/115Q1%E5%90%88%E4%BD%B5%E8%B2%A1%E5%A0%B1.pdf#page=41
+  tw.8093#e_brand:
+    locator: 關於Enermax
+    published_date: '2025-05-20'
+    publisher: 保銳科技股份有限公司
+    quote_check: found
+    title: ENERMAX於COMPUTEX 2025發布浸沒式冷卻工作站與高效能電腦零組件
+    url: https://www.enermax.com/news/ENERMAX-%C2%AE%E6%96%BCCOMPUTEX-2025%E7%99%BC%E5%B8%83%E6%B5%B8%E6%B2%92%E5%BC%8F%E5%86%B7%E5%8D%BB%E5%B7%A5%E4%BD%9C%E7%AB%99%E8%88%87%E9%AB%98%E6%95%88%E8%83%BD%E9%9B%BB%E8%85%A6%E9%9B%B6%E7%B5%84%E4%BB%B6
+  tw.8093#e_case:
+    locator: EP 600A Scenic Black / White
+    published_date: '2025-05-20'
+    publisher: 保銳科技股份有限公司
+    quote_check: found
+    title: ENERMAX於COMPUTEX 2025發布浸沒式冷卻工作站與高效能電腦零組件
+    url: https://www.enermax.com/news/ENERMAX-%C2%AE%E6%96%BCCOMPUTEX-2025%E7%99%BC%E5%B8%83%E6%B5%B8%E6%B2%92%E5%BC%8F%E5%86%B7%E5%8D%BB%E5%B7%A5%E4%BD%9C%E7%AB%99%E8%88%87%E9%AB%98%E6%95%88%E8%83%BD%E9%9B%BB%E8%85%A6%E9%9B%B6%E7%B5%84%E4%BB%B6
+  tw.8093#e_catalog:
+    locator: 品牌與產品介紹
     published_date: null
     publisher: 保銳科技股份有限公司
     quote_check: found
-    title: 公司簡介
-    url: https://www.enermax.com/about/公司簡介
-  tw.8093#e3:
-    locator: 第47頁／主要業務內容及營業比重，金額單位仟元、比重單位%
-    published_date: '2026-04-30'
+    title: 關於我們
+    url: https://www.enermax.com/about
+  tw.8093#e_cirrus:
+    locator: Cirrus Mk 1
+    published_date: '2025-05-20'
     publisher: 保銳科技股份有限公司
+    quote_check: found
+    title: ENERMAX於COMPUTEX 2025發布浸沒式冷卻工作站與高效能電腦零組件
+    url: https://www.enermax.com/news/ENERMAX-%C2%AE%E6%96%BCCOMPUTEX-2025%E7%99%BC%E5%B8%83%E6%B5%B8%E6%B2%92%E5%BC%8F%E5%86%B7%E5%8D%BB%E5%B7%A5%E4%BD%9C%E7%AB%99%E8%88%87%E9%AB%98%E6%95%88%E8%83%BD%E9%9B%BB%E8%85%A6%E9%9B%B6%E7%B5%84%E4%BB%B6
+  tw.8093#e_cooler_compare:
+    locator: 120mm AIO產品評測段落
+    published_date: null
+    publisher: Tom's Hardware
+    quote_check: found
+    title: Best AIO Coolers 2026
+    url: https://www.tomshardware.com/best-picks/best-aio-coolers
+  tw.8093#e_cooler_master:
+    locator: 調查說明，申訴方法人名稱
+    published_date: '2024-03-15'
+    publisher: United States International Trade Commission
     quote_check: unreachable
-    title: 保銳科技股份有限公司114年度年報
-    url: https://doc.twse.com.tw/pdf/2025_8093_20260618F04_20261018_013030.pdf
-  tw.8093#e4:
-    locator: 第53頁／主要產品之重要用途及產製過程
-    published_date: '2026-04-30'
+    title: USITC Institutes Section 337 Investigation of Certain Liquid Coolers for Electronic Components in Computers
+    url: https://www.usitc.gov/press_room/news_release/2024/er0315_64974.htm
+  tw.8093#e_dongguan:
+    locator: 第16頁，納入合併財報之子公司表，東莞公司列
+    published_date: '2026-05-07'
     publisher: 保銳科技股份有限公司
+    quote_check: found
+    title: 保銳科技股份有限公司及子公司115年及114年第一季合併財務報告
+    url: https://www.enermax.com/archive/investors/item/115/115Q1%E5%90%88%E4%BD%B5%E8%B2%A1%E5%A0%B1.pdf#page=16
+  tw.8093#e_dongguan_date:
+    locator: 第16頁，合併基礎註4
+    published_date: '2026-05-07'
+    publisher: 保銳科技股份有限公司
+    quote_check: found
+    title: 保銳科技股份有限公司及子公司115年及114年第一季合併財務報告
+    url: https://www.enermax.com/archive/investors/item/115/115Q1%E5%90%88%E4%BD%B5%E8%B2%A1%E5%A0%B1.pdf#page=16
+  tw.8093#e_dongguan_stake:
+    locator: 附表四，大陸投資資訊，東莞公司直接或間接持股比例欄
+    published_date: '2026-05-07'
+    publisher: 保銳科技股份有限公司
+    quote_check: not_found
+    title: 保銳科技股份有限公司及子公司115年及114年第一季合併財務報告
+    url: https://www.enermax.com/archive/investors/item/115/115Q1%E5%90%88%E4%BD%B5%E8%B2%A1%E5%A0%B1.pdf#page=55
+  tw.8093#e_ecomaster_name:
+    locator: 第47頁，關係人之名稱及關係
+    published_date: '2025-03-11'
+    publisher: 保銳科技股份有限公司
+    quote_check: found
+    title: 保銳科技股份有限公司及子公司113年度及112年度合併財務報告
+    url: https://www.enermax.com/archive/investors/item/113/113Q4%E5%90%88%E4%BD%B5%E8%B2%A1%E5%A0%B1.pdf#page=47
+  tw.8093#e_ecomaster_sale:
+    locator: 第47至48頁，關係人銷貨交易，ECOMASTER JAP之113年度金額
+    published_date: '2025-03-11'
+    publisher: 保銳科技股份有限公司
+    quote_check: found
+    title: 保銳科技股份有限公司及子公司113年度及112年度合併財務報告
+    url: https://www.enermax.com/archive/investors/item/113/113Q4%E5%90%88%E4%BD%B5%E8%B2%A1%E5%A0%B1.pdf#page=48
+  tw.8093#e_france:
+    locator: 第16頁，納入合併財報之子公司表，法國子公司列
+    published_date: '2026-05-07'
+    publisher: 保銳科技股份有限公司
+    quote_check: found
+    title: 保銳科技股份有限公司及子公司115年及114年第一季合併財務報告
+    url: https://www.enermax.com/archive/investors/item/115/115Q1%E5%90%88%E4%BD%B5%E8%B2%A1%E5%A0%B1.pdf#page=16
+  tw.8093#e_france_disposal:
+    locator: 第16頁，合併基礎註1
+    published_date: '2026-05-07'
+    publisher: 保銳科技股份有限公司
+    quote_check: found
+    title: 保銳科技股份有限公司及子公司115年及114年第一季合併財務報告
+    url: https://www.enermax.com/archive/investors/item/115/115Q1%E5%90%88%E4%BD%B5%E8%B2%A1%E5%A0%B1.pdf#page=16
+  tw.8093#e_germany:
+    locator: 第16頁，納入合併財報之子公司表及註3
+    published_date: '2026-05-07'
+    publisher: 保銳科技股份有限公司
+    quote_check: found
+    title: 保銳科技股份有限公司及子公司115年及114年第一季合併財務報告
+    url: https://www.enermax.com/archive/investors/item/115/115Q1%E5%90%88%E4%BD%B5%E8%B2%A1%E5%A0%B1.pdf#page=16
+  tw.8093#e_group_sales:
+    locator: 第57頁，產品別及勞務別之資訊，114年度商品銷售收入
+    published_date: '2026-03-10'
+    publisher: 保銳科技股份有限公司
+    quote_check: found
+    title: 保銳科技股份有限公司及子公司114年度及113年度合併財務報告
+    url: https://www.enermax.com/archive/investors/item/114/114Q4%E5%90%88%E4%BD%B5%E8%B2%A1%E5%A0%B1.pdf#page=57
+  tw.8093#e_hvdc:
+    locator: HVDC與BBU電力系統
+    published_date: '2026-06-02'
+    publisher: 保銳科技股份有限公司
+    quote_check: found
+    title: ENERMAX保銳科技發表新世代AI散熱與HVDC電力基礎架構解決方案
+    url: https://www.enermax.com/news/enermax%E4%BF%9D%E9%8A%B3%E7%A7%91%E6%8A%80%E7%99%BC%E8%A1%A8%E6%96%B0%E4%B8%96%E4%BB%A3ai%E6%95%A3%E7%86%B1%E8%88%87hvdc%E9%9B%BB%E5%8A%9B%E5%9F%BA%E7%A4%8E%E6%9E%B6%E6%A7%8B%E8%A7%A3%E6%B1%BA%E6%96%B9%E6%A1%88
+  tw.8093#e_japan:
+    locator: 第16頁，納入合併財報之子公司表，日本子公司列
+    published_date: '2026-05-07'
+    publisher: 保銳科技股份有限公司
+    quote_check: found
+    title: 保銳科技股份有限公司及子公司115年及114年第一季合併財務報告
+    url: https://www.enermax.com/archive/investors/item/115/115Q1%E5%90%88%E4%BD%B5%E8%B2%A1%E5%A0%B1.pdf#page=16
+  tw.8093#e_japan_warehouse:
+    locator: 114年6月3日日本子公司不動產公告
+    published_date: '2025-06-03'
+    publisher: 保銳科技股份有限公司
+    quote_check: found
+    title: 重大訊息公告
+    url: https://www.enermax.com/investors/%E8%82%A1%E6%9D%B1%E5%B0%88%E5%8D%80/%E9%87%8D%E5%A4%A7%E8%A8%8A%E6%81%AF%E5%85%AC%E5%91%8A
+  tw.8093#e_lease:
+    locator: 第47頁，關係人租賃交易
+    published_date: '2026-03-10'
+    publisher: 保銳科技股份有限公司
+    quote_check: found
+    title: 保銳科技股份有限公司114年度及113年度個體財務報告
+    url: https://www.enermax.com/archive/investors/item/114/114Q4%E5%80%8B%E9%AB%94%E8%B2%A1%E5%A0%B1.pdf#page=47
+  tw.8093#e_lease_change:
+    locator: 第3項，變動緣由及主要內容
+    published_date: '2026-03-10'
+    publisher: 保銳科技股份有限公司（MoneyDJ轉載公開資訊觀測站公告）
+    quote_check: found
+    title: 保銳公告變更與寶嘉投資控股股份有限公司簽訂之使用權資產
+    url: https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=b87a79b7-ace9-4d19-a6d9-4c8087004d9e
+  tw.8093#e_lease_original:
+    locator: 第2項，原公告申報內容
+    published_date: '2026-03-10'
+    publisher: 保銳科技股份有限公司（MoneyDJ轉載公開資訊觀測站公告）
+    quote_check: found
+    title: 保銳公告變更與寶嘉投資控股股份有限公司簽訂之使用權資產
+    url: https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=b87a79b7-ace9-4d19-a6d9-4c8087004d9e
+  tw.8093#e_lohas:
+    locator: 第19頁，合併基礎，處分安耐美子公司之附註
+    published_date: '2025-03-11'
+    publisher: 保銳科技股份有限公司
+    quote_check: found
+    title: 保銳科技股份有限公司及子公司113年度及112年度合併財務報告
+    url: https://www.enermax.com/archive/investors/item/113/113Q4%E5%90%88%E4%BD%B5%E8%B2%A1%E5%A0%B1.pdf#page=19
+  tw.8093#e_lohas_close:
+    locator: 第47頁，關係人財產交易，處分金融資產
+    published_date: '2026-03-10'
+    publisher: 保銳科技股份有限公司
+    quote_check: found
+    title: 保銳科技股份有限公司114年度及113年度個體財務報告
+    url: https://www.enermax.com/archive/investors/item/114/114Q4%E5%80%8B%E9%AB%94%E8%B2%A1%E5%A0%B1.pdf#page=47
+  tw.8093#e_modular:
+    locator: 影片說明，產品特色
+    published_date: '2024-06-27'
+    publisher: ENERMAX
+    quote_check: not_found
+    title: ENERMAX - PlatiGemini 1200W ATX 3.1 & ATX12VO 白金牌全模電源供應器
+    url: https://www.youtube.com/watch?v=Q3EBHvHbTec
+  tw.8093#e_mosfet:
+    locator: Primary Side，APFC MOSFETs列
+    published_date: '2024-03-14'
+    publisher: Cybenetics
     quote_check: unreachable
-    title: 保銳科技股份有限公司114年度年報
-    url: https://doc.twse.com.tw/pdf/2025_8093_20260618F04_20261018_013030.pdf
-  tw.8093#e5:
-    locator: 產品特色及一體式CPU水冷散熱器介紹
+    title: Enermax PlatiGemini 1200W
+    url: https://www.cybenetics.com/evaluations/psus/2385/cert/en/
+  tw.8093#e_oem_lab:
+    locator: Product Identification Details，OEM/ODM列
+    published_date: '2024-03-14'
+    publisher: Cybenetics
+    quote_check: unreachable
+    title: Enermax PlatiGemini 1200W
+    url: https://www.cybenetics.com/evaluations/psus/2385/cert/en/
+  tw.8093#e_oem_media:
+    locator: 電源內部與代工廠段落
+    published_date: '2024-11-12'
+    publisher: Tom's Hardware
+    quote_check: found
+    title: Enermax PlatiGemini 1200W ATX 3.1 + ATX12VO PSU Review
+    url: https://www.tomshardware.com/pc-components/power-supplies/enermax-platigemini-1200w-atx-3-1-atx12vo-psu-review
+  tw.8093#e_other_mix:
+    locator: 營收分布－產品組合，114年度，其它列
     published_date: null
+    publisher: Treelazy
+    quote_check: not_found
+    title: 8093 保銳 年報查詢
+    url: https://stock.treelazy.com/stock/8093
+  tw.8093#e_paoqiang:
+    locator: 第3至4項，交易總金額及交易相對人
+    published_date: '2024-05-13'
+    publisher: 保銳科技股份有限公司（MoneyDJ轉載公開資訊觀測站公告）
+    quote_check: found
+    title: 保銳擬出售桃園市桃園區經國路不動產案，交易總金額約1.09億元（補正）
+    url: https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=1770082d-bb5f-47a5-a8c4-adac9303a5dd
+  tw.8093#e_paoqiang_change:
+    locator: 變動緣由及主要內容
+    published_date: '2025-09-26'
+    publisher: 保銳科技股份有限公司（鉅亨網轉載重大訊息）
+    quote_check: found
+    title: 保銳：公告本公司變更113年擬向關係人出售不動產交易案
+    url: https://news.cnyes.com/news/id/6169636
+  tw.8093#e_platigemini:
+    locator: 第11頁，PlatiGemini
+    published_date: null
+    publisher: ENERMAX Technology Corporation
+    quote_check: found
+    title: ENERMAX Computex 2024 Brochure
+    url: https://www.enermax.com/campaign/2024computex/assets/Brochure.pdf#page=11
+  tw.8093#e_power_mix:
+    locator: 營收分布－產品組合，114年度，電源供應器列
+    published_date: null
+    publisher: Treelazy
+    quote_check: not_found
+    title: 8093 保銳 年報查詢
+    url: https://stock.treelazy.com/stock/8093
+  tw.8093#e_private_2024:
+    locator: 第35頁，股本，113年度私募現金增資
+    published_date: '2026-03-10'
     publisher: 保銳科技股份有限公司
     quote_check: found
-    title: LIQTECH XTR 360 ARGB CPU水冷散熱器
-    url: https://www.enermax.com/products/liqtech-xtr-360mm-liquid-cooler
-  tw.8093#e6:
-    locator: 第16頁／附註四（三）2，列入合併財務報告之子公司
-    published_date: null
+    title: 保銳科技股份有限公司及子公司114年度及113年度合併財務報告
+    url: https://www.enermax.com/archive/investors/item/114/114Q4%E5%90%88%E4%BD%B5%E8%B2%A1%E5%A0%B1.pdf#page=35
+  tw.8093#e_private_2026:
+    locator: 第41頁，重大之期後事項，兩次私募
+    published_date: '2026-05-07'
     publisher: 保銳科技股份有限公司
     quote_check: found
-    title: 保銳科技股份有限公司及子公司115年第一季合併財務報告
-    url: https://www.enermax.com/archive/investors/item/115/115Q1合併財報.pdf
-  tw.8093#e7:
-    locator: 附表三／被投資公司名稱、所在地區及主要營業項目
-    published_date: null
+    title: 保銳科技股份有限公司及子公司115年及114年第一季合併財務報告
+    url: https://www.enermax.com/archive/investors/item/115/115Q1%E5%90%88%E4%BD%B5%E8%B2%A1%E5%A0%B1.pdf#page=41
+  tw.8093#e_property_purchase:
+    locator: 第42頁，現金流量補充資訊，114年度購置投資性不動產
+    published_date: '2026-03-10'
+    publisher: 保銳科技股份有限公司
+    quote_check: not_found
+    title: 保銳科技股份有限公司114年度及113年度個體財務報告
+    url: https://www.enermax.com/archive/investors/item/114/114Q4%E5%80%8B%E9%AB%94%E8%B2%A1%E5%A0%B1.pdf#page=42
+  tw.8093#e_property_sale:
+    locator: 第28頁，待出售非流動資產，第5點
+    published_date: '2026-03-10'
     publisher: 保銳科技股份有限公司
     quote_check: found
-    title: 保銳科技股份有限公司及子公司115年第一季合併財務報告
-    url: https://www.enermax.com/archive/investors/item/115/115Q1合併財報.pdf
-  tw.8093#e8:
-    locator: 附表三／被投資公司名稱、所在地區及主要營業項目
-    published_date: null
+    title: 保銳科技股份有限公司114年度及113年度個體財務報告
+    url: https://www.enermax.com/archive/investors/item/114/114Q4%E5%80%8B%E9%AB%94%E8%B2%A1%E5%A0%B1.pdf#page=28
+  tw.8093#e_server:
+    locator: CRPS到機櫃級電源架構
+    published_date: '2026-06-02'
     publisher: 保銳科技股份有限公司
     quote_check: found
-    title: 保銳科技股份有限公司及子公司115年第一季合併財務報告
-    url: https://www.enermax.com/archive/investors/item/115/115Q1合併財報.pdf
+    title: ENERMAX保銳科技發表新世代AI散熱與HVDC電力基礎架構解決方案
+    url: https://www.enermax.com/news/enermax%E4%BF%9D%E9%8A%B3%E7%A7%91%E6%8A%80%E7%99%BC%E8%A1%A8%E6%96%B0%E4%B8%96%E4%BB%A3ai%E6%95%A3%E7%86%B1%E8%88%87hvdc%E9%9B%BB%E5%8A%9B%E5%9F%BA%E7%A4%8E%E6%9E%B6%E6%A7%8B%E8%A7%A3%E6%B1%BA%E6%96%B9%E6%A1%88
+  tw.8093#e_shanghai:
+    locator: 附表四，大陸投資資訊，銳派列及投資方式註2（2）B
+    published_date: '2026-05-07'
+    publisher: 保銳科技股份有限公司
+    quote_check: found
+    title: 保銳科技股份有限公司及子公司115年及114年第一季合併財務報告
+    url: https://www.enermax.com/archive/investors/item/115/115Q1%E5%90%88%E4%BD%B5%E8%B2%A1%E5%A0%B1.pdf#page=55
+  tw.8093#e_superchannel:
+    locator: 首段，代理權及服務範圍
+    published_date: '2025-05-19'
+    publisher: 保銳科技股份有限公司
+    quote_check: found
+    title: ENERMAX保銳科技攜手視博通建立台灣地區獨家代理合作夥伴關係
+    url: https://www.enermax.com/news/enermax-%C2%AE%E4%BF%9D%E9%8A%B3%E7%A7%91%E6%8A%80%E6%94%9C%E6%89%8B%E8%A6%96%E5%8D%9A%E9%80%9A%E5%BB%BA%E7%AB%8B%E5%8F%B0%E7%81%A3%E5%9C%B0%E5%8D%80%E7%8D%A8%E5%AE%B6%E4%BB%A3%E7%90%86%E5%90%88%E4%BD%9C%E5%A4%A5%E4%BC%B4%E9%97%9C%E4%BF%82
+  tw.8093#e_taitech:
+    locator: 第1至4項，標的、股數、金額及交易對象
+    published_date: '2024-05-20'
+    publisher: 西北臺慶科技股份有限公司（Win投資轉載重大訊息）
+    quote_check: found
+    title: 臺慶科（3357）公告本公司認購私募有價證券
+    url: https://winvest.tw/News/Detail/16310
+  tw.8093#e_taitech_id:
+    locator: 公告事項十
+    published_date: null
+    publisher: 證券櫃檯買賣中心
+    quote_check: found
+    title: 西北臺慶科技股份有限公司上櫃公告
+    url: https://www.tpex.org.tw/storage/eb_data/11004/11000564091.html
+  tw.8093#e_thermal_mix:
+    locator: 營收分布－產品組合，114年度，散熱列
+    published_date: null
+    publisher: Treelazy
+    quote_check: not_found
+    title: 8093 保銳 年報查詢
+    url: https://stock.treelazy.com/stock/8093
+  tw.8093#e_usa:
+    locator: 第16頁，納入合併財報之子公司表及註2
+    published_date: '2026-05-07'
+    publisher: 保銳科技股份有限公司
+    quote_check: found
+    title: 保銳科技股份有限公司及子公司115年及114年第一季合併財務報告
+    url: https://www.enermax.com/archive/investors/item/115/115Q1%E5%90%88%E4%BD%B5%E8%B2%A1%E5%A0%B1.pdf#page=16
+  tw.8093#e_usitc:
+    locator: 被調查方名單，兩家Apaltek法人
+    published_date: '2024-03-15'
+    publisher: United States International Trade Commission
+    quote_check: unreachable
+    title: USITC Institutes Section 337 Investigation of Certain Liquid Coolers for Electronic Components in Computers
+    url: https://www.usitc.gov/press_room/news_release/2024/er0315_64974.htm

@@ -14,9 +14,9 @@ industry:
   l2: tech.network
   l2_name: 通信網路
   l2_name_en: Communications & Networking
-  l3: net.switch
-  l3_name: 網通設備（交換器、路由器）
-  l3_name_en: Networking Equipment (Switches, Routers)
+  l3: net.telecom_equipment
+  l3_name: 電信設備
+  l3_name_en: Telecom Equipment
 chain: chain.networking
 chain_stage:
   agreement: both
@@ -26,34 +26,80 @@ chain_stage:
   stage_name: 網通設備與系統
   tier: downstream
 primary_chain_position: downstream
-summary_short: 研發、製造及銷售寬頻通訊設備，主要產品為用戶端設備與寬頻中繼設備。
-summary_long: 康全電訊主要從事寬頻通訊設備的研發、製造與銷售，產品涵蓋寬頻用戶端設備及寬頻中繼設備。依2026年9月法說會揭露，2026年上半年寬頻用戶端設備占營收58%，寬頻中繼設備占16%，其他產品占26%。主要產品包含GPON與XGS-PON光纖接取方案、具Wi-Fi 6功能的VDSL閘道器、5G固定無線接取設備，以及G.hn電力線與同軸轉接器。依2025年第三季合併財報，母公司為訊舟科技，並在美國、荷蘭及印度設有從事寬頻通訊產品銷售與服務的直接子公司。
+summary_short: 以自有品牌銷售寬頻通訊設備，涵蓋光纖閘道器、用戶端路由器與中繼設備。
+summary_long: 康全電訊以 COMTREND 自有品牌研發及銷售寬頻通訊設備，客群涵蓋電信業者、有線電視系統業者與北美電信設備經銷商。2025年寬頻通訊設備占營收98.34%。2026年上半年，寬頻用戶端設備占58%，中繼接取設備占16%。產品涵蓋 GPON 與 XGS-PON 光纖閘道器、VDSL 與 Wi-Fi 6 路由器，以及 G.hn 電力線和同軸轉接器。公司曾為印度固定無線寬頻部署出貨反向供電中繼設備，並於2024年投資設立印度子公司。母公司訊舟科技也承接生產，2025年占康全全年進貨淨額30.36%。
 segments:
 - evidence_ids:
-  - e2
-  id: broadband_cpe
+  - e02
+  - e03
+  id: broadband
+  name: 寬頻通訊設備
+  period: '2025'
+  revenue_share_pct: 98.34
+- evidence_ids:
+  - e03
+  id: annual_other
+  name: 其他（年報口徑）
+  period: '2025'
+  revenue_share_pct: 1.66
+- evidence_ids:
+  - e04
+  - e05
+  id: cpe
   name: 寬頻用戶端設備
-  period: 2026年上半年
+  period: 2026H1
   revenue_share_pct: 58
 - evidence_ids:
-  - e3
-  id: broadband_relay
-  name: 寬頻中繼設備（DPU、MDU）
-  period: 2026年上半年
+  - e04
+  - e06
+  id: relay
+  name: 中繼接取設備
+  period: 2026H1
   revenue_share_pct: 16
 - evidence_ids:
-  - e4
-  id: other
-  name: 其他
-  period: 2026年上半年
-  revenue_share_pct: 26
+  - e07
+  id: home
+  name: 家庭網路設備
+  period: null
+  revenue_share_pct: null
 main_theme: theme.5g
 themes:
-- also: []
+- also:
+  - stage: equipment
+    tier: midstream
   stage: devices
   theme: theme.5g
   tier: downstream
 relations:
+  customers:
+  - as_of: '2024-02-29'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 客戶訂單與銷售
+    details:
+    - 客戶訂單與銷售
+    edge: e229095f18444
+    evidence_level: primary
+    id: org.netcomm-wireless
+    name: NetComm Wireless Pty Ltd
+    ranking_basis: disclosed
+    share_basis: revenue
+    share_pct: 2.47
+    weight: 1
+  - as_of: '2022-12-31'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 生產用晶片原料
+    details:
+    - 生產用晶片原料
+    edge: eb7c88c733938
+    evidence_level: primary
+    id: org.yilianwuxian
+    name: 深圳市億聯無限科技股份有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
   parents:
   - as_of: '2026-09-30'
     confidence: ai_cross_checked
@@ -61,7 +107,7 @@ relations:
     detail: 寬頻通訊設備子公司
     details:
     - 寬頻通訊設備子公司
-    - 母公司
+    - 實質控制及合併報表
     edge: eab11327bfac6
     evidence_level: primary
     id: tw.3047
@@ -70,41 +116,112 @@ relations:
     share_basis: null
     share_pct: null
     weight: 2
-  subsidiaries:
-  - as_of: '2025-09-30'
+  partners:
+  - as_of: '2024-10-11'
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 印度直接子公司；寬頻通訊產品銷售及服務
+    detail: OpenPON 光纖接取展示
     details:
-    - 印度直接子公司；寬頻通訊產品銷售及服務
-    edge: eca10b1b42e4b
+    - OpenPON 光纖接取展示
+    edge: e26ca145ba49b
     evidence_level: primary
-    id: org.comtrend-technology-india
-    name: COMTREND TECHNOLOGY (INDIA) PRIVATE LIMITED
+    id: org.fonex-data-systems
+    name: FONEX Data Systems Inc.
     ranking_basis: unranked
     share_basis: null
     share_pct: null
     weight: 1
-  - as_of: '2025-09-30'
+  - as_of: '2021-10-07'
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 荷蘭直接子公司；寬頻通訊產品銷售及服務
+    detail: OpenSync 閘道器及智慧家庭雲端服務
     details:
-    - 荷蘭直接子公司；寬頻通訊產品銷售及服務
-    edge: ee8c48754a83b
+    - OpenSync 閘道器及智慧家庭雲端服務
+    edge: e9161f080d36f
     evidence_level: primary
-    id: org.comtrend-technology-netherlands
+    id: org.plume
+    name: Plume
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2019-01-08'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: G.hn 家庭網路設備晶片整合
+    details:
+    - G.hn 家庭網路設備晶片整合
+    edge: e8c640113ab74
+    evidence_level: primary
+    id: us.MXL
+    name: MaxLinear, Inc.
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  subsidiaries:
+  - as_of: '2026-09-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 捷克寬頻通訊產品銷售及服務
+    details:
+    - 捷克寬頻通訊產品銷售及服務
+    edge: e78ed569e66a4
+    evidence_level: primary
+    id: org.comtrend-central-europe
+    name: Comtrend Central Europe S.R.O.
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-09-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 西班牙間接子公司清算
+    details:
+    - 西班牙間接子公司清算
+    edge: e0f830027d02a
+    evidence_level: primary
+    id: org.comtrend-iberia
+    name: Comtrend Iberia S.L.
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-09-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 印度寬頻通訊產品銷售及服務
+    details:
+    - 印度寬頻通訊產品銷售及服務
+    edge: ea3b188094e0c
+    evidence_level: primary
+    id: org.comtrend-india
+    name: Comtrend Technology (INDIA) Private Limited
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-09-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 荷蘭寬頻通訊產品銷售及服務
+    details:
+    - 荷蘭寬頻通訊產品銷售及服務
+    edge: eb970a2a37ef8
+    evidence_level: primary
+    id: org.comtrend-netherlands
     name: Comtrend Technology (Netherlands) B.V.
     ranking_basis: unranked
     share_basis: null
     share_pct: null
     weight: 1
-  - as_of: '2025-09-30'
+  - as_of: '2026-09-30'
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 美國直接子公司；寬頻通訊產品銷售及服務
+    detail: 美國寬頻通訊產品銷售及服務
     details:
-    - 美國直接子公司；寬頻通訊產品銷售及服務
+    - 美國寬頻通訊產品銷售及服務
     edge: ec5a8ece473b1
     evidence_level: primary
     id: org.comtrend-usa
@@ -113,95 +230,421 @@ relations:
     share_basis: null
     share_pct: null
     weight: 1
+  suppliers:
+  - as_of: '2025-12-31'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 委外代工生產
+    details:
+    - 委外代工生產
+    edge: e6c4a33a4aecc
+    evidence_level: primary
+    id: tw.3047
+    name: 訊舟
+    ranking_basis: disclosed
+    share_basis: purchases
+    share_pct: 30.36
+    weight: 1
+  - as_of: '2023-06-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 光網路終端、DSL 終端與無線路由器
+    details:
+    - 光網路終端、DSL 終端與無線路由器
+    edge: e4b00be1e5b5d
+    evidence_level: primary
+    id: org.yilianwuxian
+    name: 深圳市億聯無限科技股份有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2020-09
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 軟體授權
+    details:
+    - 軟體授權
+    edge: e379a2d5ab633
+    evidence_level: primary
+    id: us.AVGO
+    name: Broadcom
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  transactions:
+  - amount: null
+    as_of: '2024-08-09'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 荷蘭子公司對西班牙孫公司增資決議
+    details:
+    - 荷蘭子公司對西班牙孫公司增資決議
+    edge: e3c1e99da92ab
+    event_date: '2024-08-09'
+    events:
+    - amount: null
+      detail: 荷蘭子公司對西班牙孫公司增資決議
+      event_date: '2024-08-09'
+    evidence_level: primary
+    id: org.comtrend-iberia
+    name: Comtrend Iberia S.L.
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: 新臺幣17,397仟元（2024年底原始投資金額）
+    as_of: '2024-12-31'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 投資設立印度子公司
+    details:
+    - 投資設立印度子公司
+    edge: eed99ecc341e2
+    event_date: '2024-04-12'
+    events:
+    - amount: 新臺幣17,397仟元（2024年底原始投資金額）
+      detail: 投資設立印度子公司
+      event_date: '2024-04-12'
+    evidence_level: primary
+    id: org.comtrend-india
+    name: Comtrend Technology (INDIA) Private Limited
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: null
+    as_of: '2026-09-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 2025年對美國子公司增資
+    details:
+    - 2025年對美國子公司增資
+    - 2026年對美國子公司增資
+    edge: eb3db12245bc2
+    event_date: '2025-08-08'
+    events:
+    - amount: null
+      detail: 2026年對美國子公司增資
+      event_date: '2026-03-06'
+    - amount: null
+      detail: 2025年對美國子公司增資
+      event_date: '2025-08-08'
+    evidence_level: primary
+    id: org.comtrend-usa
+    name: Comtrend Corporation, USA
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+unresolved_mentions:
+- 印度5G FWA部署的終端電信業者及印度加工廠A公司、C公司。康全114年度年…
+- 康全114年度年報匿名揭露的主要進貨對象甲、乙、丙、丁及戊公司。
+- 國際電信業者、電信網路系統整合商、有線電視系統業者及北美電信設備經銷商中未具名…
+- 光收發模組供應商名稱與採購關係未獲查證。
 website: www.comtrend.com
 tax_id: '23727877'
 incorporated: '1990-04-07'
 listed: '2020-09-23'
-as_of: '2026-10-24'
+as_of: '2026-12-29'
 confidence: ai_cross_checked
 has_research: true
 evidence:
-  tw.8089#e1:
-    locator: 公司簡介第一段
-    published_date: null
+  tw.8089#e02:
+    locator: 第52頁，主要業務範圍
+    published_date: '2026-06-02'
     publisher: 康全電訊股份有限公司
-    quote_check: found
-    title: 公司簡介
-    url: https://www.comtrend.com/tw/shareholder/1-2.html
-  tw.8089#e10:
-    locator: 第15頁，附註十一，子公司明細表，CUSA列
-    published_date: '2025-11-07'
+    quote_check: unreachable
+    title: 康全電訊114年度年報
+    url: https://financialfilings.com/filings/comtrend-corp/annual-report/2026/47934929/
+  tw.8089#e03:
+    locator: 第52頁，商品及營業比重表。114年度寬頻通訊設備805,432仟元、98.34%，其他13,600仟元、1.66%
+    published_date: '2026-06-02'
     publisher: 康全電訊股份有限公司
-    quote_check: found
-    title: 民國114及113年第3季合併財務報告暨會計師核閱報告
-    url: https://www.comtrend.com/tw/shareholder/download/3-2-3-114.pdf
-  tw.8089#e11:
-    locator: 第15頁，附註十一；第42頁，附表三，CTBV列
-    published_date: '2025-11-07'
-    publisher: 康全電訊股份有限公司
-    quote_check: found
-    title: 民國114及113年第3季合併財務報告暨會計師核閱報告
-    url: https://www.comtrend.com/tw/shareholder/download/3-2-3-114.pdf
-  tw.8089#e12:
-    locator: 第15頁，附註十一；第42頁，附表三，INDIA列
-    published_date: '2025-11-07'
-    publisher: 康全電訊股份有限公司
-    quote_check: found
-    title: 民國114及113年第3季合併財務報告暨會計師核閱報告
-    url: https://www.comtrend.com/tw/shareholder/download/3-2-3-114.pdf
-  tw.8089#e2:
-    locator: 第6頁，2026 H1銷售分析－產品別，2026 H1圖
+    quote_check: unreachable
+    title: 康全電訊114年度年報
+    url: https://financialfilings.com/filings/comtrend-corp/annual-report/2026/47934929/
+  tw.8089#e04:
+    locator: 產品銷售組合段
     published_date: '2026-09-11'
-    publisher: 康全電訊股份有限公司
+    publisher: 鉅亨網
     quote_check: found
-    title: 2026年9月11日康全電訊法人說明會簡報
-    url: https://www.comtrend.com/tw/shareholder/download/20260911.pdf
-  tw.8089#e3:
-    locator: 第6頁，2026 H1銷售分析－產品別，2026 H1圖
-    published_date: '2026-09-11'
+    title: 康全電訊下半年歐洲寬頻出貨啟動 營運可望優於上半年
+    url: https://news.cnyes.com/news/id/6604643
+  tw.8089#e05:
+    locator: 第52頁，主要商品項目
+    published_date: '2026-06-02'
     publisher: 康全電訊股份有限公司
-    quote_check: found
-    title: 2026年9月11日康全電訊法人說明會簡報
-    url: https://www.comtrend.com/tw/shareholder/download/20260911.pdf
-  tw.8089#e4:
-    locator: 第6頁，2026 H1銷售分析－產品別，2026 H1圖
-    published_date: '2026-09-11'
+    quote_check: unreachable
+    title: 康全電訊114年度年報
+    url: https://financialfilings.com/filings/comtrend-corp/annual-report/2026/47934929/
+  tw.8089#e06:
+    locator: 第52頁，主要商品項目
+    published_date: '2026-06-02'
     publisher: 康全電訊股份有限公司
-    quote_check: found
-    title: 2026年9月11日康全電訊法人說明會簡報
-    url: https://www.comtrend.com/tw/shareholder/download/20260911.pdf
-  tw.8089#e5:
-    locator: 服務提供商
-    published_date: null
+    quote_check: unreachable
+    title: 康全電訊114年度年報
+    url: https://financialfilings.com/filings/comtrend-corp/annual-report/2026/47934929/
+  tw.8089#e07:
+    locator: 第52頁，主要商品項目
+    published_date: '2026-06-02'
     publisher: 康全電訊股份有限公司
-    quote_check: found
-    title: 公司簡介
-    url: https://www.comtrend.com/tw/corporate-profile.html
-  tw.8089#e6:
-    locator: Home Gateway，PBL-6201
+    quote_check: unreachable
+    title: 康全電訊114年度年報
+    url: https://financialfilings.com/filings/comtrend-corp/annual-report/2026/47934929/
+  tw.8089#e08:
+    locator: 光纖產品，GPON 與 XGS-PON 產品列表
     published_date: null
     publisher: 康全電訊股份有限公司
     quote_check: unreachable
-    title: VDSL
-    url: https://www.comtrend.com/service-providers-pro2.html
-  tw.8089#e7:
-    locator: FWA IDU，5GR-3525
+    title: Fiber
+    url: https://www.comtrend.com/tw/service-providers-pro1.html
+  tw.8089#e09:
+    locator: Overview
     published_date: null
     publisher: 康全電訊股份有限公司
-    quote_check: found
-    title: Mobile產品介紹
-    url: https://www.comtrend.com/tw/pro3.html
-  tw.8089#e8:
+    quote_check: unreachable
+    title: VR-3071v2 (VR-3073u)
+    url: https://www.comtrend.com/Product/377$prod.html
+  tw.8089#e10:
+    locator: 營運概況，市場分析，印度5G FWA及RMDU段
+    published_date: '2026-06-02'
+    publisher: 康全電訊股份有限公司
+    quote_check: unreachable
+    title: 康全電訊114年度年報
+    url: https://financialfilings.com/filings/comtrend-corp/annual-report/2026/47934929/
+  tw.8089#e11:
     locator: 家庭網路
     published_date: null
     publisher: 康全電訊股份有限公司
     quote_check: found
     title: 公司簡介
     url: https://www.comtrend.com/tw/corporate-profile.html
-  tw.8089#e9:
-    locator: 第9頁，附註一（二），母公司及持股比例
-    published_date: '2025-11-07'
+  tw.8089#e12:
+    locator: Overview
+    published_date: null
+    publisher: 康全電訊股份有限公司
+    quote_check: unreachable
+    title: 5GR-3552
+    url: https://www.comtrend.com/cee/Product/364$prod.html
+  tw.8089#e13:
+    locator: 產品用途
+    published_date: null
+    publisher: 康全電訊股份有限公司
+    quote_check: not_found
+    title: RMDU - Reverse Power Multi Dwelling Unit
+    url: https://www.comtrend.com/rmdu.html
+  tw.8089#e14:
+    locator: 第9頁，公司沿革
+    published_date: '2026-11-06'
+    publisher: 康全電訊股份有限公司
+    quote_check: unreachable
+    title: 康全電訊115年第三季合併財務報告
+    url: https://financialfilings.com/filings/comtrend-corp/interim-quarterly-report/2026/75890139/
+  tw.8089#e15:
+    locator: 第19頁，合併財務報告編製主體
+    published_date: '2026-11-09'
+    publisher: 訊舟科技股份有限公司
+    quote_check: unreachable
+    title: 訊舟科技115年第三季合併財務報告
+    url: https://financialfilings.com/filings/edimax-3047/interim-quarterly-report/2026/76044919/
+  tw.8089#e16:
+    locator: 第60頁，最近二年度主要進貨廠商
+    published_date: '2026-06-02'
+    publisher: 康全電訊股份有限公司
+    quote_check: unreachable
+    title: 康全電訊114年度年報
+    url: https://financialfilings.com/filings/comtrend-corp/annual-report/2026/47934929/
+  tw.8089#e17:
+    locator: 第60頁，114年度主要進貨廠商表第1列，訊舟科技，54,057仟元，占30.36%
+    published_date: '2026-06-02'
+    publisher: 康全電訊股份有限公司
+    quote_check: unreachable
+    title: 康全電訊114年度年報
+    url: https://financialfilings.com/filings/comtrend-corp/annual-report/2026/47934929/
+  tw.8089#e18:
+    locator: 第2頁，HARDWARE SPECIFICATIONS，Main CPU
+    published_date: null
+    publisher: 康全電訊股份有限公司
+    quote_check: unreachable
+    title: WR-2406u V3.2 規格書
+    url: https://www.comtrend.com/dbase/upload-img/download/DS_WR-2406u_V3.2.pdf#page=2
+  tw.8089#e19:
+    locator: 數據機相容性核可表，Comtrend GFR-9511U 列的 Chipset Manufacturer 與 Chipset Hardware 欄
+    published_date: null
+    publisher: The Kenton Group
+    quote_check: found
+    title: Approved device for use on WBC FTTC (G.fast)
+    url: https://thekentongroup.com/news/approved-device-for-use-on-wbc-fttc-g-fast/
+  tw.8089#e20:
+    locator: 第57頁，重要契約表。Broadcom 兩筆契約的主要內容均為軟體授權
+    published_date: null
+    publisher: 康全電訊股份有限公司
+    quote_check: unreachable
+    title: 康全電訊初次上櫃公開說明書
+    url: https://www.entrust.com.tw/upload/entrust/otherInfo/202009_8089_B04_20200911_075335.pdf
+  tw.8089#e21:
+    locator: 重大訊息第五點，發生緣由
+    published_date: '2024-03-14'
+    publisher: 公開資訊觀測站重大訊息（鉅亨網刊載）
+    quote_check: found
+    title: 康全電訊接獲客戶 NetComm Wireless Pty Ltd 聲請清算重整
+    url: https://news.cnyes.com/news/id/5491148
+  tw.8089#e22:
+    locator: 重大訊息第六點，更正後
+    published_date: '2024-03-29'
+    publisher: 公開資訊觀測站重大訊息（MoneyDJ 刊載）
+    quote_check: found
+    title: 康全電訊更正對 NetComm 的銷售占比
+    url: https://m.moneydj.com/news/headlines/2ce2ec18-7ad9-48f9-a4f5-b02cc09c7814
+  tw.8089#e23:
+    locator: 新聞稿正文，設備選用及晶片段
+    published_date: '2019-01-08'
+    publisher: 康全電訊股份有限公司
+    quote_check: unreachable
+    title: MaxLinear G.hn Technology Powers Comtrend Home-Networking Devices Selected by Chunghwa Telecom
+    url: https://www.comtrend.com/tw/News/219$prod.html
+  tw.8089#e24:
+    locator: 第1頁，晶片型號段
+    published_date: '2019-01-08'
+    publisher: MaxLinear, Inc.
+    quote_check: found
+    title: MaxLinear G.hn Technology Powers Comtrend Home-Networking Devices Selected by Chunghwa Telecom
+    url: https://d1io3yog0oux5.cloudfront.net/_021b09059da346954ed08b9ffd08c0aa/maxlinear/news/2019-01-08_MaxLinear_G_hn_Technology_Powers_Comtrend_Home_353.pdf
+  tw.8089#e25:
+    locator: PDF第362頁，與 COMTREND CORPORATION 交易
+    published_date: '2024-01-10'
+    publisher: 深圳市億聯無限科技股份有限公司、國金證券
+    quote_check: found
+    title: 深圳市億聯無限科技股份有限公司創業板上市審核問詢回覆
+    url: https://reportdocs.static.szse.cn/UpFiles/rasinfodisc1/202401/RAS_202401_171715AF794D1B44C9421D829E030E21743C90.pdf#page=362
+  tw.8089#e26:
+    locator: PDF第362頁，與 COMTREND CORPORATION 交易
+    published_date: '2024-01-10'
+    publisher: 深圳市億聯無限科技股份有限公司、國金證券
+    quote_check: found
+    title: 深圳市億聯無限科技股份有限公司創業板上市審核問詢回覆
+    url: https://reportdocs.static.szse.cn/UpFiles/rasinfodisc1/202401/RAS_202401_171715AF794D1B44C9421D829E030E21743C90.pdf#page=362
+  tw.8089#e27:
+    locator: OpenPON Demonstration
+    published_date: '2024-10-11'
+    publisher: Comtrend Corporation, USA
+    quote_check: found
+    title: Comtrend Showcases OpenPON and Latest Broadband Solutions at WISPAPALOOZA 2024
+    url: https://us.comtrend.com/comtrend-showcases-openpon-and-latest-broadband-solutions-at-wispapalooza-2024/
+  tw.8089#e28:
+    locator: Open PON 方案及頁尾公司名稱
+    published_date: null
+    publisher: FONEX Data Systems Inc.
+    quote_check: found
+    title: Open PON Solutions
+    url: https://www.fonex.com/solutions/open-pon/
+  tw.8089#e29:
+    locator: 新聞稿標題及首段
+    published_date: '2021-10-07'
+    publisher: Comtrend Corporation, USA
+    quote_check: found
+    title: Comtrend Partners with Plume to Launch OpenSync-Ready Gateways and New Cloud-Driven Services
+    url: https://us.comtrend.com/plume-partnership-press-release/
+  tw.8089#e30:
+    locator: 第16頁，合併子公司表，美國加州，本公司持股100%
+    published_date: '2026-11-06'
+    publisher: 康全電訊股份有限公司
+    quote_check: unreachable
+    title: 康全電訊115年第三季合併財務報告
+    url: https://financialfilings.com/filings/comtrend-corp/interim-quarterly-report/2026/75890139/
+  tw.8089#e31:
+    locator: 第16頁，合併子公司表，荷蘭，本公司持股100%
+    published_date: '2026-11-06'
+    publisher: 康全電訊股份有限公司
+    quote_check: unreachable
+    title: 康全電訊115年第三季合併財務報告
+    url: https://financialfilings.com/filings/comtrend-corp/interim-quarterly-report/2026/75890139/
+  tw.8089#e32:
+    locator: 第16頁，合併子公司表，印度，本公司持股欄100%
+    published_date: '2026-11-06'
+    publisher: 康全電訊股份有限公司
+    quote_check: unreachable
+    title: 康全電訊115年第三季合併財務報告
+    url: https://financialfilings.com/filings/comtrend-corp/interim-quarterly-report/2026/75890139/
+  tw.8089#e33:
+    locator: 第16頁，合併子公司表，捷克，CTBV持股100%
+    published_date: '2026-11-06'
+    publisher: 康全電訊股份有限公司
+    quote_check: unreachable
+    title: 康全電訊115年第三季合併財務報告
+    url: https://financialfilings.com/filings/comtrend-corp/interim-quarterly-report/2026/75890139/
+  tw.8089#e34:
+    locator: 第16頁，合併子公司表，西班牙，CTBV持股100%
+    published_date: '2026-11-06'
+    publisher: 康全電訊股份有限公司
+    quote_check: unreachable
+    title: 康全電訊115年第三季合併財務報告
+    url: https://financialfilings.com/filings/comtrend-corp/interim-quarterly-report/2026/75890139/
+  tw.8089#e35:
+    locator: 第16頁，合併子公司表註
+    published_date: '2026-11-06'
+    publisher: 康全電訊股份有限公司
+    quote_check: unreachable
+    title: 康全電訊115年第三季合併財務報告
+    url: https://financialfilings.com/filings/comtrend-corp/interim-quarterly-report/2026/75890139/
+  tw.8089#e36:
+    locator: 第1頁，113年4月12日董事會
+    published_date: null
     publisher: 康全電訊股份有限公司
     quote_check: found
-    title: 民國114及113年第3季合併財務報告暨會計師核閱報告
-    url: https://www.comtrend.com/tw/shareholder/download/3-2-3-114.pdf
+    title: 康全電訊113年度董事會決議事項
+    url: https://www.comtrend.com/tw/shareholder/download/2-1-1-19.pdf
+  tw.8089#e37:
+    locator: 列入合併財務報表之子公司，註1
+    published_date: '2026-03-31'
+    publisher: 康全電訊股份有限公司
+    quote_check: unreachable
+    title: 康全電訊114年度合併財務報告申報
+    url: https://financialfilings.com/filings/comtrend-corp/annual-report/2026/60568896/
+  tw.8089#e38:
+    locator: 被投資公司資訊，INDIA列，期末與去年年底原始投資金額均為17,397仟元
+    published_date: '2026-03-31'
+    publisher: 康全電訊股份有限公司
+    quote_check: unreachable
+    title: 康全電訊114年度合併財務報告申報
+    url: https://financialfilings.com/filings/comtrend-corp/annual-report/2026/60568896/
+  tw.8089#e39:
+    locator: 第1頁，113年8月9日董事會
+    published_date: null
+    publisher: 康全電訊股份有限公司
+    quote_check: found
+    title: 康全電訊113年度董事會決議事項
+    url: https://www.comtrend.com/tw/shareholder/download/2-1-1-19.pdf
+  tw.8089#e40:
+    locator: 第44頁，114年8月8日董事會
+    published_date: '2026-06-02'
+    publisher: 康全電訊股份有限公司
+    quote_check: unreachable
+    title: 康全電訊114年度年報
+    url: https://financialfilings.com/filings/comtrend-corp/annual-report/2026/47934929/
+  tw.8089#e41:
+    locator: 被投資公司資訊，CUSA列，期末及去年年底原始投資金額307,982及211,620仟元
+    published_date: '2026-03-31'
+    publisher: 康全電訊股份有限公司
+    quote_check: unreachable
+    title: 康全電訊114年度合併財務報告申報
+    url: https://financialfilings.com/filings/comtrend-corp/annual-report/2026/60568896/
+  tw.8089#e42:
+    locator: 第45頁，115年3月6日董事會
+    published_date: '2026-06-02'
+    publisher: 康全電訊股份有限公司
+    quote_check: unreachable
+    title: 康全電訊114年度年報
+    url: https://financialfilings.com/filings/comtrend-corp/annual-report/2026/47934929/
+  tw.8089#e43:
+    locator: 第42頁，附表三，CUSA列期末及期初原始投資金額365,731及307,982仟元
+    published_date: '2026-11-06'
+    publisher: 康全電訊股份有限公司
+    quote_check: unreachable
+    title: 康全電訊115年第三季合併財務報告
+    url: https://financialfilings.com/filings/comtrend-corp/interim-quarterly-report/2026/75890139/

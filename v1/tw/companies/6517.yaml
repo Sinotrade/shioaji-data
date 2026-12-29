@@ -18,27 +18,51 @@ industry:
   l3_name: 光學元件與鏡頭
   l3_name_en: Optical Components & Lenses
 primary_chain_position: midstream
-summary_short: 以光學鏡頭、鏡片的設計製造及客製化代工賺取收入。
-summary_long: 保勝光學以光學鏡頭與鏡片的設計、製造及OEM／ODM服務為業，鏡頭應用涵蓋高階投影機、數位家庭劇院、瞄準鏡、賞鳥鏡、半導體與AOI設備。2024年度營收中，光學鏡頭占60.10%、光學鏡片占35.37%，其他產品占4.53%，以鏡頭為主要收入來源。公司於2024年開發半導體光學元件、高倍率自動化光學檢測鏡頭及低軌衛星鏡頭，具低軌衛星光學零組件題材。依2024年底年報資料，公司持有保得士光學股份有限公司全部股權。
+summary_short: 研發、製造及銷售客製化光學鏡頭與玻璃鏡片，以運動光學和投影設備應用為主。
+summary_long: 保勝光學研發、製造及銷售客製化光學鏡頭與鏡片，主要服務大口徑玻璃光學應用。2025年光學鏡頭占營收61.09%，光學鏡片占34.00%。按產品用途，運動光學占54%，投影設備占28%，自動光學檢測、半導體及國防航太合計占16%。公司曾取得Barco投影鏡頭供應商認證。2026年10月，部分半導體光學元件通過客戶驗證並進入小批量試產。航太方面，公司與國家太空中心合作研發福衛八號的修正透鏡組，該透鏡組隨首顆衛星於2025年升空。全資子公司保得士光學提供光學儀器組裝代工。
 segments:
 - evidence_ids:
-  - e2
-  id: seg_lenses
+  - e01
+  id: optical_lens_assemblies
   name: 光學鏡頭
-  period: 2024年度
-  revenue_share_pct: 60.1
+  period: '2025'
+  revenue_share_pct: 61.09
 - evidence_ids:
-  - e2
-  id: seg_elements
+  - e01
+  id: optical_lens_elements
   name: 光學鏡片
-  period: 2024年度
-  revenue_share_pct: 35.37
+  period: '2025'
+  revenue_share_pct: 34.0
 - evidence_ids:
-  - e2
-  id: seg_other
-  name: 其他
-  period: 2024年度
-  revenue_share_pct: 4.53
+  - e01
+  id: other_products
+  name: 其他產品
+  period: '2025'
+  revenue_share_pct: 4.91
+- evidence_ids:
+  - e02
+  id: sports_optics
+  name: 運動光學
+  period: '2025'
+  revenue_share_pct: 54
+- evidence_ids:
+  - e02
+  id: projection
+  name: 投影設備
+  period: '2025'
+  revenue_share_pct: 28
+- evidence_ids:
+  - e02
+  id: industrial_and_aerospace
+  name: 自動光學檢測、半導體及國防航太
+  period: '2025'
+  revenue_share_pct: 16
+- evidence_ids:
+  - e02
+  id: other_applications
+  name: 其他應用
+  period: '2025'
+  revenue_share_pct: 2
 main_theme: theme.leo_satellite
 themes:
 - also: []
@@ -46,61 +70,281 @@ themes:
   theme: theme.leo_satellite
   tier: upstream
 relations:
-  subsidiaries:
-  - as_of: '2024-12-31'
+  customers:
+  - as_of: '2026-10-07'
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 全資子公司
+    detail: DLP投影鏡頭
     details:
-    - 全資子公司
-    edge: ecc4c378f6c13
+    - DLP投影鏡頭
+    edge: e11b8151bc2d0
     evidence_level: primary
-    id: org.保得士光學股份有限公司
+    id: eu.BAR
+    name: Barco NV
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-10-07'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 運動光學產品歷史供應關係
+    details:
+    - 運動光學產品歷史供應關係
+    edge: e776834391bdf
+    evidence_level: primary
+    id: org.swarovski-optik
+    name: Swarovski Optik
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  partners:
+  - as_of: '2025-12-04'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 福衛八號修正透鏡與立方衛星光機系統研發
+    details:
+    - 福衛八號修正透鏡與立方衛星光機系統研發
+    edge: e2e0b8ac8f469
+    evidence_level: media
+    id: org.tasa
+    name: 國家太空中心
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  subsidiaries:
+  - as_of: '2025-12-31'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 全資光學儀器製造子公司
+    details:
+    - 全資光學儀器製造子公司
+    edge: e1eb3005b2ed1
+    evidence_level: primary
+    id: org.batax
     name: 保得士光學股份有限公司
     ranking_basis: unranked
     share_basis: null
     share_pct: null
     weight: 1
+  suppliers:
+  - as_of: '2025-12-31'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 光學儀器組裝代工
+    details:
+    - 光學儀器組裝代工
+    edge: eed98f97412b6
+    evidence_level: primary
+    id: org.batax
+    name: 保得士光學股份有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  transactions:
+  - amount: 新台幣6,307,591元
+    as_of: '2026-08-12'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 租賃取得不動產使用權資產
+    details:
+    - 租賃取得不動產使用權資產
+    edge: e9f2b1b024edd
+    event_date: '2026-08-12'
+    events:
+    - amount: 新台幣6,307,591元
+      detail: 租賃取得不動產使用權資產
+      event_date: '2026-08-12'
+    evidence_level: primary
+    id: org.batax
+    name: 保得士光學股份有限公司
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+unresolved_mentions:
+- 114年度年報以H公司、I公司標示主要供應商。
+- 114年度年報以B公司、C公司、D公司、E公司及F公司等代號標示銷貨客戶。
+- 光學玻璃硝材來源包括台灣、中國大陸、馬來西亞及泰國，主要原料供應表未列廠商名稱。
+- 驗證部分半導體光學元件的知名半導體業者未具名。
+- 2024年引進的非球面研拋設備未查得交易對象。
 website: http://www.baso.com.tw
 tax_id: '55174031'
 incorporated: '1970-07-30'
 listed: '2022-12-15'
-as_of: '2026-10-23'
+as_of: '2026-12-29'
 confidence: ai_cross_checked
 has_research: true
 evidence:
-  tw.6517#e1:
-    locator: 公司介紹
+  tw.6517#e01:
+    locator: 印刷頁58，主要產品及其營業比重
+    published_date: '2026-05-20'
+    publisher: 保勝光學股份有限公司
+    quote_check: found
+    title: 114年度股東會年報
+    url: https://www.baso.com.tw/archive/investors/item/115%E5%B9%B4%E5%BA%A6%E8%82%A1%E6%9D%B1%E6%9C%83/114%E5%B9%B4%E5%BA%A6%E8%82%A1%E6%9D%B1%E6%9C%83%E5%B9%B4%E5%A0%B1.pdf#page=62
+  tw.6517#e02:
+    locator: 投影片13，產品功能別營收，2025年圓餅圖
+    published_date: '2026-10-07'
+    publisher: 保勝光學股份有限公司
+    quote_check: not_found
+    title: 115年法人說明會簡報
+    url: https://www.baso.com.tw/archive/investors/item/%E4%BF%9D%E5%8B%9D%E5%85%AC%E5%8F%B8115%E5%B9%B4%E6%B3%95%E8%AA%AA%E6%9C%83%E7%B0%A1%E5%A0%B1_1007.pdf#page=14
+  tw.6517#e03:
+    locator: 印刷頁60，光學產業上下游示意圖
+    published_date: '2026-05-20'
+    publisher: 保勝光學股份有限公司
+    quote_check: found
+    title: 114年度股東會年報
+    url: https://www.baso.com.tw/archive/investors/item/115%E5%B9%B4%E5%BA%A6%E8%82%A1%E6%9D%B1%E6%9C%83/114%E5%B9%B4%E5%BA%A6%E8%82%A1%E6%9D%B1%E6%9C%83%E5%B9%B4%E5%A0%B1.pdf#page=64
+  tw.6517#e04:
+    locator: 投影片3，關於保勝
+    published_date: '2026-10-07'
+    publisher: 保勝光學股份有限公司
+    quote_check: found
+    title: 115年法人說明會簡報
+    url: https://www.baso.com.tw/archive/investors/item/%E4%BF%9D%E5%8B%9D%E5%85%AC%E5%8F%B8115%E5%B9%B4%E6%B3%95%E8%AA%AA%E6%9C%83%E7%B0%A1%E5%A0%B1_1007.pdf#page=4
+  tw.6517#e05:
+    locator: 2020年產品沿革
     published_date: null
     publisher: 保勝光學股份有限公司
     quote_check: found
-    title: 保勝光學股份有限公司－公司介紹
-    url: https://www.baso.com.tw/
-  tw.6517#e2:
-    locator: 第55頁，主要產品及其營業比重
-    published_date: '2025-05-20'
-    publisher: 保勝光學股份有限公司
-    quote_check: found
-    title: 保勝光學股份有限公司113年度年報
-    url: https://www.baso.com.tw/archive/investors/item/114%E5%B9%B4%E5%BA%A6%E8%82%A1%E6%9D%B1%E6%9C%83/113%E5%B9%B4%E5%BA%A6%E8%82%A1%E6%9D%B1%E6%9C%83%E5%B9%B4%E5%A0%B1.pdf
-  tw.6517#e3:
-    locator: 公司介紹首段
+    title: Milestone
+    url: https://www.baso.com.tw/en/about/39
+  tw.6517#e06:
+    locator: 民國108年沿革
     published_date: null
     publisher: 保勝光學股份有限公司
     quote_check: found
-    title: 保勝光學股份有限公司－主要經營項目
-    url: https://www.baso.com.tw/
-  tw.6517#e4:
-    locator: 民國113年產品開發紀錄
-    published_date: null
-    publisher: 保勝光學股份有限公司
-    quote_check: found
-    title: 歷史沿革－保勝光學股份有限公司
+    title: 歷史沿革
     url: https://www.baso.com.tw/about/1
-  tw.6517#e5:
-    locator: 第73頁，關係企業持股資料
-    published_date: '2025-05-20'
+  tw.6517#e07:
+    locator: 民國113年產品開發
+    published_date: null
     publisher: 保勝光學股份有限公司
     quote_check: found
-    title: 保勝光學股份有限公司113年度年報
-    url: https://www.baso.com.tw/archive/investors/item/114%E5%B9%B4%E5%BA%A6%E8%82%A1%E6%9D%B1%E6%9C%83/113%E5%B9%B4%E5%BA%A6%E8%82%A1%E6%9D%B1%E6%9C%83%E5%B9%B4%E5%A0%B1.pdf
+    title: 歷史沿革
+    url: https://www.baso.com.tw/about/1
+  tw.6517#e08:
+    locator: 印刷頁60，開發成功之技術或產品，115年第一季
+    published_date: '2026-05-20'
+    publisher: 保勝光學股份有限公司
+    quote_check: found
+    title: 114年度股東會年報
+    url: https://www.baso.com.tw/archive/investors/item/115%E5%B9%B4%E5%BA%A6%E8%82%A1%E6%9D%B1%E6%9C%83/114%E5%B9%B4%E5%BA%A6%E8%82%A1%E6%9D%B1%E6%9C%83%E5%B9%B4%E5%A0%B1.pdf#page=64
+  tw.6517#e09:
+    locator: 首段，總經理說明產品驗證
+    published_date: '2026-10-08'
+    publisher: 經濟日報
+    quote_check: found
+    title: 保勝強攻航太、半導體
+    url: https://udn.com/news/amp/story/7252/9801195
+  tw.6517#e10:
+    locator: 第三期國家太空計畫段落
+    published_date: '2022-11-24'
+    publisher: 中央社
+    quote_check: found
+    title: 保勝光學預計12/15掛牌上櫃 承銷價暫定32.8元
+    url: https://www.cna.com.tw/news/afe/202211240224.aspx
+  tw.6517#e11:
+    locator: 投影片5，2025年公司沿革
+    published_date: '2026-10-07'
+    publisher: 保勝光學股份有限公司
+    quote_check: found
+    title: 115年法人說明會簡報
+    url: https://www.baso.com.tw/archive/investors/item/%E4%BF%9D%E5%8B%9D%E5%85%AC%E5%8F%B8115%E5%B9%B4%E6%B3%95%E8%AA%AA%E6%9C%83%E7%B0%A1%E5%A0%B1_1007.pdf#page=6
+  tw.6517#e12:
+    locator: 2004年公司沿革
+    published_date: null
+    publisher: 保勝光學股份有限公司
+    quote_check: found
+    title: Milestone
+    url: https://www.baso.com.tw/en/about/39
+  tw.6517#e13:
+    locator: 產業地位與競爭力，銷售
+    published_date: '2025-07-31'
+    publisher: MoneyDJ理財網
+    quote_check: found
+    title: 保勝光學股份有限公司
+    url: https://www.moneydj.com/kmdj/wiki/wikiviewer.aspx?keyid=bee0dbe0-ff74-4a67-9d50-28efd462cdf0
+  tw.6517#e14:
+    locator: 新聞稿首段
+    published_date: '2026-05-22'
+    publisher: Barco NV
+    quote_check: found
+    title: 'Transparency declaration by Barco NV: Downward crossing'
+    url: https://www.barco.com/fr/news/press-releases/2026/transparency-declaration-by-barco-nv--downward-crossing
+  tw.6517#e15:
+    locator: 投影片5，1995至2000年間公司沿革
+    published_date: '2026-10-07'
+    publisher: 保勝光學股份有限公司
+    quote_check: found
+    title: 115年法人說明會簡報
+    url: https://www.baso.com.tw/archive/investors/item/%E4%BF%9D%E5%8B%9D%E5%85%AC%E5%8F%B8115%E5%B9%B4%E6%B3%95%E8%AA%AA%E6%9C%83%E7%B0%A1%E5%A0%B1_1007.pdf#page=6
+  tw.6517#e16:
+    locator: 集結逾20家台廠能量，關鍵自主技術一次盤點
+    published_date: '2025-10-07'
+    publisher: TechOrange 科技報橘
+    quote_check: found
+    title: 台灣首個自製衛星星系「福衛八號」起運美國！集結逾 20 家台廠能量，有哪些自主技術？
+    url: https://techorange.com/2025/10/07/formosa-8-tasa/
+  tw.6517#e17:
+    locator: 太空中心說明光學酬載深耕計畫各參與廠商分工
+    published_date: '2025-12-04'
+    publisher: 中央社
+    quote_check: found
+    title: TASA授權首家台廠　原相科技銷售太空規光學元件
+    url: https://www.cna.com.tw/news/ait/202512040390.aspx
+  tw.6517#e18:
+    locator: 印刷頁76，關係企業及持股比例表
+    published_date: '2026-05-20'
+    publisher: 保勝光學股份有限公司
+    quote_check: found
+    title: 114年度股東會年報
+    url: https://www.baso.com.tw/archive/investors/item/115%E5%B9%B4%E5%BA%A6%E8%82%A1%E6%9D%B1%E6%9C%83/114%E5%B9%B4%E5%BA%A6%E8%82%A1%E6%9D%B1%E6%9C%83%E5%B9%B4%E5%A0%B1.pdf#page=80
+  tw.6517#e19:
+    locator: 印刷頁77，關係企業經營業務往來分工
+    published_date: '2026-05-20'
+    publisher: 保勝光學股份有限公司
+    quote_check: found
+    title: 114年度股東會年報
+    url: https://www.baso.com.tw/archive/investors/item/115%E5%B9%B4%E5%BA%A6%E8%82%A1%E6%9D%B1%E6%9C%83/114%E5%B9%B4%E5%BA%A6%E8%82%A1%E6%9D%B1%E6%9C%83%E5%B9%B4%E5%A0%B1.pdf#page=81
+  tw.6517#e20:
+    locator: 重大訊息第1至3項，標的及董事會日期
+    published_date: '2026-08-12'
+    publisher: 保勝光學股份有限公司（鉅亨網刊載公告原文）
+    quote_check: found
+    title: 保勝光學:公告向關係人租賃取得不動產使用權資產
+    url: https://news.cnyes.com/news/id/6573406
+  tw.6517#e21:
+    locator: 重大訊息第5項，資產金額
+    published_date: '2026-08-12'
+    publisher: 保勝光學股份有限公司（鉅亨網刊載公告原文）
+    quote_check: found
+    title: 保勝光學:公告向關係人租賃取得不動產使用權資產
+    url: https://news.cnyes.com/news/id/6573406
+  tw.6517#e22:
+    locator: 重大訊息第6項，交易相對人
+    published_date: '2026-08-12'
+    publisher: 保勝光學股份有限公司（鉅亨網刊載公告原文）
+    quote_check: found
+    title: 保勝光學:公告向關係人租賃取得不動產使用權資產
+    url: https://news.cnyes.com/news/id/6573406
+  tw.6517#e23:
+    locator: 民國113年設備引進
+    published_date: null
+    publisher: 保勝光學股份有限公司
+    quote_check: found
+    title: 歷史沿革
+    url: https://www.baso.com.tw/about/1
+  tw.6517#e24:
+    locator: 印刷頁11，BASO PRECISION OPTICS LTD
+    published_date: null
+    publisher: 台灣太空產業發展協會
+    quote_check: found
+    title: Taiwan Space Industry Development Association - 2024 Member Catalog
+    url: https://www.tsida.tw/upload/2024_TSIDA_Members_Catalog.pdf#page=7

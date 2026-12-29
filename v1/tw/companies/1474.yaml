@@ -29,59 +29,102 @@ chain_stage:
   stage_name: 織布與染整
   tier: midstream
 primary_chain_position: midstream
-summary_short: 製造與銷售工業、傢飾、成衣及醫療用梭織布料。
-summary_long: 弘裕以長、短纖織物的產銷為主，位於紡織產業中游，產品涵蓋工業用布、傢飾用布、成衣用布及醫療紡織品。袋材與裝備布可用於袋材、嬰兒車及鞋材；傢飾布應用於窗簾、沙發與戶外遮陽，成衣布用於襯衫、休閒服及外套；醫療紡織品包括手術衣、隔離衣與病人服。2024年長纖織物占營收91.08%，醫療用布占2.02%。截至2024年底，製造子公司包括裕展新創、九江德裕及透過控股公司持有的弘裕紡織（浙江）。
+summary_short: 弘裕以長纖梭織布為主要收入，供應工業袋材、成衣及傢飾面料，另有醫療用布。
+summary_long: 弘裕主要製造與銷售長、短纖織物，2025年長纖織物占營收90.15%，是最大產品類別。工業用布可用於背包、行李箱與帳篷，成衣面料涵蓋風衣與外套，傢飾面料則用於窗簾、沙發與遮陽捲簾。醫療用布可製成手術衣、隔離衣與外科用覆蓋巾，2025年占營收2.16%。公司位於紡織產業鏈中游，在彰化設有織造據點，透過子公司裕展新創提供染整與後整理加工，並在中國浙江及江西設有織造據點。
 segments:
 - evidence_ids:
-  - e2
-  id: long_fiber_fabric
+  - e03
+  id: long_filament
   name: 長纖織物
-  period: '2024'
-  revenue_share_pct: 91.08
+  period: '2025'
+  revenue_share_pct: 90.15
 - evidence_ids:
-  - e2
-  id: short_fiber_fabric
+  - e05
+  id: short_fiber
   name: 短纖織物
-  period: '2024'
-  revenue_share_pct: 2.38
+  period: '2025'
+  revenue_share_pct: 2.16
 - evidence_ids:
-  - e2
+  - e06
   id: yarn
   name: 原紗
-  period: '2024'
-  revenue_share_pct: 0.79
+  period: '2025'
+  revenue_share_pct: 0.83
 - evidence_ids:
-  - e2
+  - e07
   id: medical_fabric
   name: 醫療用布
-  period: '2024'
-  revenue_share_pct: 2.02
+  period: '2025'
+  revenue_share_pct: 2.16
 - evidence_ids:
-  - e2
+  - e08
   id: services
   name: 勞務
-  period: '2024'
-  revenue_share_pct: 4.27
+  period: '2025'
+  revenue_share_pct: 5.06
 - evidence_ids:
-  - e2
+  - e09
   id: other
   name: 其他
-  period: '2024'
-  revenue_share_pct: 1.09
-- evidence_ids:
-  - e2
-  id: sales_returns_allowances
-  name: 銷貨退回及折讓
-  period: '2024'
-  revenue_share_pct: -1.63
+  period: '2025'
+  revenue_share_pct: 0.87
+main_theme: theme.ev
+themes:
+- also: []
+  stage: parts
+  theme: theme.ev
+  tier: midstream
 relations:
-  subsidiaries:
-  - as_of: '2024-12-31'
+  customers:
+  - as_of: 2013-10
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 透過HONGYU HOLDINGS L.L.C.持有的製造子公司
+    detail: 箱包用布歷史客戶
     details:
-    - 透過HONGYU HOLDINGS L.L.C.持有的製造子公司
+    - 箱包用布歷史客戶
+    edge: e8055623c941b
+    evidence_level: media
+    id: org.samsonite
+    name: Samsonite
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2016-10
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 戶外機能面料歷史客戶
+    details:
+    - 戶外機能面料歷史客戶
+    edge: ebae5cabf5c52
+    evidence_level: media
+    id: org.the-north-face
+    name: The North Face
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  subsidiaries:
+  - as_of: '2026-09-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 境外投資控股子公司
+    details:
+    - 境外投資控股子公司
+    edge: e5e131f131346
+    evidence_level: primary
+    id: org.hongyu-holdings
+    name: HONGYU HOLDINGS L.L.C.
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-09-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 浙江織造子公司
+    details:
+    - 浙江織造子公司
     edge: e571babb571d8
     evidence_level: primary
     id: org.honmyue-textile-zhejiang
@@ -90,30 +133,58 @@ relations:
     share_basis: null
     share_pct: null
     weight: 1
-  - as_of: '2024-12-31'
+  - as_of: '2026-09-30'
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 直接持有的織染及後整理加工子公司
+    detail: 江西織造子公司
     details:
-    - 直接持有的織染及後整理加工子公司
-    edge: ebd3857b9b22d
+    - 江西織造子公司
+    edge: e4fd3f12619b6
     evidence_level: primary
-    id: org.jiujiang-deyu-textile-technology
+    id: org.jiujiang-deyu-textile
     name: 九江德裕紡織科技有限公司
     ranking_basis: unranked
     share_basis: null
     share_pct: null
     weight: 1
-  - as_of: '2024-12-31'
+  - as_of: '2026-09-30'
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 直接持有的織染及後整理加工子公司
+    detail: 江西織造及後整理子公司
     details:
-    - 直接持有的織染及後整理加工子公司
-    edge: ec282f4823240
+    - 江西織造及後整理子公司
+    edge: ee9609ea76ebe
     evidence_level: primary
-    id: org.yuzhan-innovation
+    id: org.jiujiang-hongzhi-textile
+    name: 九江弘治紡織科技有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-09-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 織染及後整理加工子公司
+    details:
+    - 織染及後整理加工子公司
+    edge: e2250ad7abd59
+    evidence_level: primary
+    id: org.utex-innovation
     name: 裕展新創股份有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-09-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 投資與醫療器材零售子公司
+    details:
+    - 投資與醫療器材零售子公司
+    edge: e0e0b13a4a322
+    evidence_level: primary
+    id: org.wenfa-development
+    name: 穩發綜合開發有限公司
     ranking_basis: unranked
     share_basis: null
     share_pct: null
@@ -125,6 +196,7 @@ relations:
     detail: 供應下游織布廠的紡織產品
     details:
     - 供應下游織布廠的紡織產品
+    - 聚酯加工絲
     edge: ef9dd7897c8ff
     evidence_level: primary
     id: tw.1444
@@ -132,82 +204,726 @@ relations:
     ranking_basis: unranked
     share_basis: null
     share_pct: null
+    weight: 2
+  - as_of: 2025-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 長纖綜合漿料
+    details:
+    - 長纖綜合漿料
+    edge: eb118d2fc7c64
+    evidence_level: primary
+    id: org.lisong-chemical
+    name: 立松化工(股)公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
     weight: 1
+  - as_of: '2026-09-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 集團內受託染整加工
+    details:
+    - 集團內受託染整加工
+    edge: e1852fe4e8829
+    evidence_level: primary
+    id: org.utex-innovation
+    name: 裕展新創股份有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2025-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 尼龍絲
+    details:
+    - 尼龍絲
+    edge: edf53eb307aae
+    evidence_level: primary
+    id: org.yutai-industrial
+    name: 羽台實業股份有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2025-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 尼龍絲
+    details:
+    - 尼龍絲
+    edge: e06fd2ee04256
+    evidence_level: primary
+    id: org.展頌股份有限公司
+    name: 展頌股份有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2024-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 聚酯加工絲
+    details:
+    - 聚酯加工絲
+    edge: eee0074ec9f4f
+    evidence_level: primary
+    id: tw.1303
+    name: 南亞
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2025-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 尼龍絲
+    details:
+    - 尼龍絲
+    edge: e3f48ffb96bad
+    evidence_level: primary
+    id: tw.1326
+    name: 台化
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2025-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 尼龍絲
+    details:
+    - 尼龍絲
+    edge: e36c2dc9020aa
+    evidence_level: primary
+    id: tw.1447
+    name: 力鵬
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2025-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 尼龍絲
+    details:
+    - 尼龍絲
+    edge: ed1ed74ec2c94
+    evidence_level: primary
+    id: tw.1466
+    name: 聚隆
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2025-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 聚酯加工絲
+    details:
+    - 聚酯加工絲
+    edge: eb2a6bc13d066
+    evidence_level: primary
+    id: tw.1718
+    name: 中纖
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2025-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 聚酯加工絲
+    details:
+    - 聚酯加工絲
+    edge: e995a52c07a74
+    evidence_level: primary
+    id: tw.4420
+    name: 光明
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  transactions:
+  - amount: 人民幣35,000仟元
+    as_of: 2024-07
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 直接增資九江德裕
+    details:
+    - 直接增資九江德裕
+    edge: ed26801066d2c
+    event_date: '2024-01-16'
+    events:
+    - amount: 人民幣35,000仟元
+      detail: 直接增資九江德裕
+      event_date: '2024-01-16'
+    evidence_level: primary
+    id: org.jiujiang-deyu-textile
+    name: 九江德裕紡織科技有限公司
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: 人民幣17,500仟元
+    as_of: 2024-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 浙江子公司執行九江弘治投資
+    details:
+    - 浙江子公司執行九江弘治投資
+    edge: e1d8e34324aa3
+    event_date: '2023-11-08'
+    events:
+    - amount: 人民幣17,500仟元
+      detail: 浙江子公司執行九江弘治投資
+      event_date: '2023-11-08'
+    evidence_level: primary
+    id: org.jiujiang-hongzhi-textile
+    name: 九江弘治紡織科技有限公司
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: 新台幣30,000,000元
+    as_of: '2025-11-12'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 認購裕展新創現金增資
+    details:
+    - 認購裕展新創現金增資
+    edge: eaaf806f484bd
+    event_date: '2025-11-12'
+    events:
+    - amount: 新台幣30,000,000元
+      detail: 認購裕展新創現金增資
+      event_date: '2025-11-12'
+    evidence_level: primary
+    id: org.utex-innovation
+    name: 裕展新創股份有限公司
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: 每月新台幣700,000元（含稅）
+    as_of: '2025-01-15'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 伸港營運用地出租
+    details:
+    - 伸港營運用地出租
+    edge: ed9b08f3a4b5c
+    event_date: '2025-01-15'
+    events:
+    - amount: 每月新台幣700,000元（含稅）
+      detail: 伸港營運用地出租
+      event_date: '2025-01-15'
+    evidence_level: primary
+    id: org.utex-innovation
+    name: 裕展新創股份有限公司
+    ranking_basis: unranked
+    role: seller
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: null
+    as_of: 2026-03
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 浙江子公司投資水環境污染防治業者
+    details:
+    - 浙江子公司投資水環境污染防治業者
+    edge: e1aa7a294106f
+    event_date: null
+    events:
+    - amount: null
+      detail: 浙江子公司投資水環境污染防治業者
+      event_date: null
+    evidence_level: primary
+    id: org.zhejiang-ruihang-environmental-technology
+    name: 浙江銳航環境科技有限公司
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: 每月新台幣23,300元
+    as_of: '2024-12-26'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 和美營運用地續租
+    details:
+    - 和美營運用地續租
+    edge: e8bb7f67c1be8
+    event_date: '2024-12-26'
+    events:
+    - amount: 每月新台幣23,300元
+      detail: 和美營運用地續租
+      event_date: '2024-12-26'
+    evidence_level: primary
+    id: org.zhenghong-investment
+    name: 政弘投資股份有限公司
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: 新台幣20,185仟元
+    as_of: 2024-09
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 浙江子公司終止道路使用及拆除附屬設施
+    details:
+    - 浙江子公司終止道路使用及拆除附屬設施
+    edge: e42d887508e96
+    event_date: '2024-01-25'
+    events:
+    - amount: 新台幣20,185仟元
+      detail: 浙江子公司終止道路使用及拆除附屬設施
+      event_date: '2024-01-25'
+    evidence_level: primary
+    id: org.嘉興高新技術產業開發區管理委員會
+    name: 嘉興高新技術產業開發區管理委員會
+    ranking_basis: unranked
+    role: seller
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: null
+    as_of: 2026-01
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 越南紡織廠少數股權投資
+    details:
+    - 越南紡織廠少數股權投資
+    edge: eadd1c37f78c9
+    event_date: null
+    events:
+    - amount: null
+      detail: 越南紡織廠少數股權投資
+      event_date: null
+    evidence_level: primary
+    id: org.大豪紡織公司
+    name: 大豪紡織公司
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+unresolved_mentions:
+- 2024年度年報以ZH0001標示的供應商
+- 2026年1月具名記者報導所稱美國戶外簾布前三大品牌客戶之一
+- 2024年年報所稱直接供應的國內簾布製造工廠
+- 弘裕紡織（浙江）原染整廠房的光電承租業者
+- 2025年女媧企業股權交易的買方
 website: http://www.textile-hy.com.tw
 tax_id: '58003997'
 incorporated: '1970-09-04'
 listed: '2000-10-31'
-as_of: '2026-10-24'
+as_of: '2026-12-29'
 confidence: ai_cross_checked
 has_research: true
 evidence:
+  tw.1474#e03:
+    locator: 第68頁，營業比重表
+    published_date: '2026-05-15'
+    publisher: 弘裕企業股份有限公司
+    quote_check: found
+    title: 114年度年報
+    url: https://www.textile-hy.com.tw/pdf/700137/114%E5%B9%B4%E5%BA%A6%E5%B9%B4%E5%A0%B1(%E4%B8%AD).pdf#page=72
+  tw.1474#e04:
+    locator: 第70頁，產業上、中、下游之關聯性
+    published_date: '2026-05-15'
+    publisher: 弘裕企業股份有限公司
+    quote_check: found
+    title: 114年度年報
+    url: https://www.textile-hy.com.tw/pdf/700137/114%E5%B9%B4%E5%BA%A6%E5%B9%B4%E5%A0%B1(%E4%B8%AD).pdf#page=74
+  tw.1474#e05:
+    locator: 第68頁，營業比重表
+    published_date: '2026-05-15'
+    publisher: 弘裕企業股份有限公司
+    quote_check: found
+    title: 114年度年報
+    url: https://www.textile-hy.com.tw/pdf/700137/114%E5%B9%B4%E5%BA%A6%E5%B9%B4%E5%A0%B1(%E4%B8%AD).pdf#page=72
+  tw.1474#e06:
+    locator: 第68頁，營業比重表
+    published_date: '2026-05-15'
+    publisher: 弘裕企業股份有限公司
+    quote_check: found
+    title: 114年度年報
+    url: https://www.textile-hy.com.tw/pdf/700137/114%E5%B9%B4%E5%BA%A6%E5%B9%B4%E5%A0%B1(%E4%B8%AD).pdf#page=72
+  tw.1474#e07:
+    locator: 第68頁，營業比重表
+    published_date: '2026-05-15'
+    publisher: 弘裕企業股份有限公司
+    quote_check: found
+    title: 114年度年報
+    url: https://www.textile-hy.com.tw/pdf/700137/114%E5%B9%B4%E5%BA%A6%E5%B9%B4%E5%A0%B1(%E4%B8%AD).pdf#page=72
+  tw.1474#e08:
+    locator: 第68頁，營業比重表
+    published_date: '2026-05-15'
+    publisher: 弘裕企業股份有限公司
+    quote_check: found
+    title: 114年度年報
+    url: https://www.textile-hy.com.tw/pdf/700137/114%E5%B9%B4%E5%BA%A6%E5%B9%B4%E5%A0%B1(%E4%B8%AD).pdf#page=72
+  tw.1474#e09:
+    locator: 第68頁，營業比重表
+    published_date: '2026-05-15'
+    publisher: 弘裕企業股份有限公司
+    quote_check: found
+    title: 114年度年報
+    url: https://www.textile-hy.com.tw/pdf/700137/114%E5%B9%B4%E5%BA%A6%E5%B9%B4%E5%A0%B1(%E4%B8%AD).pdf#page=72
   tw.1474#e10:
-    locator: 第20頁，列入合併財務報告之子公司
-    published_date: '2025-03-10'
+    locator: 袋材與戶外裝備用布
+    published_date: null
     publisher: 弘裕企業股份有限公司
     quote_check: found
-    title: 弘裕企業股份有限公司及子公司113年度合併財務報告
-    url: https://www.textile-hy.com.tw/pdf/520112/113q4_all.pdf
+    title: 產品應用
+    url: https://www.textile-hy.com.tw/textile
   tw.1474#e11:
-    locator: 第20頁，列入合併財務報告之子公司
-    published_date: '2025-03-10'
+    locator: 第68頁，長纖織物衣料用布
+    published_date: '2026-05-15'
     publisher: 弘裕企業股份有限公司
     quote_check: found
-    title: 弘裕企業股份有限公司及子公司113年度合併財務報告
-    url: https://www.textile-hy.com.tw/pdf/520112/113q4_all.pdf
-  tw.1474#e2:
-    locator: 第64頁，營業比重
+    title: 114年度年報
+    url: https://www.textile-hy.com.tw/pdf/700137/114%E5%B9%B4%E5%BA%A6%E5%B9%B4%E5%A0%B1(%E4%B8%AD).pdf#page=72
+  tw.1474#e12:
+    locator: 第68頁，長纖織物傢飾用布
+    published_date: '2026-05-15'
+    publisher: 弘裕企業股份有限公司
+    quote_check: found
+    title: 114年度年報
+    url: https://www.textile-hy.com.tw/pdf/700137/114%E5%B9%B4%E5%BA%A6%E5%B9%B4%E5%A0%B1(%E4%B8%AD).pdf#page=72
+  tw.1474#e13:
+    locator: 第68頁，醫療用布
+    published_date: '2026-05-15'
+    publisher: 弘裕企業股份有限公司
+    quote_check: found
+    title: 114年度年報
+    url: https://www.textile-hy.com.tw/pdf/700137/114%E5%B9%B4%E5%BA%A6%E5%B9%B4%E5%A0%B1(%E4%B8%AD).pdf#page=72
+  tw.1474#e14:
+    locator: 第2頁，2025年度代表性開發成果
+    published_date: '2026-05-15'
+    publisher: 弘裕企業股份有限公司
+    quote_check: found
+    title: 114年度年報
+    url: https://www.textile-hy.com.tw/pdf/700137/114%E5%B9%B4%E5%BA%A6%E5%B9%B4%E5%A0%B1(%E4%B8%AD).pdf#page=6
+  tw.1474#e15:
+    locator: 生產基地分佈，和美廠
+    published_date: null
+    publisher: 弘裕企業股份有限公司
+    quote_check: found
+    title: 常見問題
+    url: https://www.textile-hy.com.tw/qa
+  tw.1474#e16:
+    locator: 第75頁，產製過程與核心技術
+    published_date: '2026-05-15'
+    publisher: 弘裕企業股份有限公司
+    quote_check: found
+    title: 114年度年報
+    url: https://www.textile-hy.com.tw/pdf/700137/114%E5%B9%B4%E5%BA%A6%E5%B9%B4%E5%A0%B1(%E4%B8%AD).pdf#page=79
+  tw.1474#e17:
+    locator: 第6頁，集團據點
+    published_date: '2025-11-04'
+    publisher: 弘裕企業股份有限公司
+    quote_check: unreachable
+    title: 2025年11月4日法人說明會簡報
+    url: https://www.textile-hy.com.tw/upload_files/%E6%B3%95%E8%AA%AA%E6%9C%83%E8%B3%87%E6%96%99/%E5%BC%98%E8%A3%9520251104%E6%B3%95%E8%AA%AA%E6%9C%83%E7%B0%A1%E5%A0%B1%20%28%E4%B8%AD%E6%96%87%2920251104.pdf#page=6
+  tw.1474#e18:
+    locator: 第15頁，車用紡織品
+    published_date: '2025-03-18'
+    publisher: 弘裕企業股份有限公司
+    quote_check: found
+    title: 2025年3月18日法人說明會簡報
+    url: https://www.textile-hy.com.tw/pdf/520668/%E5%BC%98%E8%A3%9520250318%E6%B3%95%E8%AA%AA%E6%9C%83%E7%B0%A1%E5%A0%B1%20%28%E4%B8%AD%E6%96%87%29.pdf#page=15
+  tw.1474#e19:
+    locator: 第75頁，車用紡織品
+    published_date: '2026-05-15'
+    publisher: 弘裕企業股份有限公司
+    quote_check: found
+    title: 114年度年報
+    url: https://www.textile-hy.com.tw/pdf/700137/114%E5%B9%B4%E5%BA%A6%E5%B9%B4%E5%A0%B1(%E4%B8%AD).pdf#page=79
+  tw.1474#e20:
+    locator: 第72頁，主要原料之供應狀況，聚酯加工絲列
     published_date: '2025-05-20'
     publisher: 弘裕企業股份有限公司
+    quote_check: unreachable
+    title: 113年度年報
+    url: https://www.textile-hy.com.tw/upload_files/finance/year-paper/113.pdf#page=76
+  tw.1474#e21:
+    locator: 第76頁，主要原料之供應狀況，尼龍絲列
+    published_date: '2026-05-15'
+    publisher: 弘裕企業股份有限公司
     quote_check: found
-    title: 弘裕企業股份有限公司113年度年報
-    url: https://www.textile-hy.com.tw/pdf/520050/113.pdf
-  tw.1474#e3:
-    locator: 第8頁，價值鏈
+    title: 114年度年報
+    url: https://www.textile-hy.com.tw/pdf/700137/114%E5%B9%B4%E5%BA%A6%E5%B9%B4%E5%A0%B1(%E4%B8%AD).pdf#page=80
+  tw.1474#e22:
+    locator: 第76頁，主要原料之供應狀況，尼龍絲列
+    published_date: '2026-05-15'
+    publisher: 弘裕企業股份有限公司
+    quote_check: found
+    title: 114年度年報
+    url: https://www.textile-hy.com.tw/pdf/700137/114%E5%B9%B4%E5%BA%A6%E5%B9%B4%E5%A0%B1(%E4%B8%AD).pdf#page=80
+  tw.1474#e23:
+    locator: 第76頁，主要原料之供應狀況，尼龍絲列
+    published_date: '2026-05-15'
+    publisher: 弘裕企業股份有限公司
+    quote_check: found
+    title: 114年度年報
+    url: https://www.textile-hy.com.tw/pdf/700137/114%E5%B9%B4%E5%BA%A6%E5%B9%B4%E5%A0%B1(%E4%B8%AD).pdf#page=80
+  tw.1474#e24:
+    locator: 第76頁，主要原料之供應狀況，尼龍絲列
+    published_date: '2026-05-15'
+    publisher: 弘裕企業股份有限公司
+    quote_check: found
+    title: 114年度年報
+    url: https://www.textile-hy.com.tw/pdf/700137/114%E5%B9%B4%E5%BA%A6%E5%B9%B4%E5%A0%B1(%E4%B8%AD).pdf#page=80
+  tw.1474#e25:
+    locator: 第76頁，主要原料之供應狀況，尼龍絲列
+    published_date: '2026-05-15'
+    publisher: 弘裕企業股份有限公司
+    quote_check: found
+    title: 114年度年報
+    url: https://www.textile-hy.com.tw/pdf/700137/114%E5%B9%B4%E5%BA%A6%E5%B9%B4%E5%A0%B1(%E4%B8%AD).pdf#page=80
+  tw.1474#e26:
+    locator: 第76頁，主要原料之供應狀況，聚酯加工絲列
+    published_date: '2026-05-15'
+    publisher: 弘裕企業股份有限公司
+    quote_check: found
+    title: 114年度年報
+    url: https://www.textile-hy.com.tw/pdf/700137/114%E5%B9%B4%E5%BA%A6%E5%B9%B4%E5%A0%B1(%E4%B8%AD).pdf#page=80
+  tw.1474#e27:
+    locator: 第76頁，主要原料之供應狀況，聚酯加工絲列
+    published_date: '2026-05-15'
+    publisher: 弘裕企業股份有限公司
+    quote_check: found
+    title: 114年度年報
+    url: https://www.textile-hy.com.tw/pdf/700137/114%E5%B9%B4%E5%BA%A6%E5%B9%B4%E5%A0%B1(%E4%B8%AD).pdf#page=80
+  tw.1474#e28:
+    locator: 第76頁，主要原料之供應狀況，聚酯加工絲列
+    published_date: '2026-05-15'
+    publisher: 弘裕企業股份有限公司
+    quote_check: found
+    title: 114年度年報
+    url: https://www.textile-hy.com.tw/pdf/700137/114%E5%B9%B4%E5%BA%A6%E5%B9%B4%E5%A0%B1(%E4%B8%AD).pdf#page=80
+  tw.1474#e29:
+    locator: 第76頁，主要原料之供應狀況，其他原料列
+    published_date: '2026-05-15'
+    publisher: 弘裕企業股份有限公司
+    quote_check: found
+    title: 114年度年報
+    url: https://www.textile-hy.com.tw/pdf/700137/114%E5%B9%B4%E5%BA%A6%E5%B9%B4%E5%A0%B1(%E4%B8%AD).pdf#page=80
+  tw.1474#e30:
+    locator: 正文，弘裕成品布客戶
+    published_date: '2011-08-22'
+    publisher: Tnet全球紡織資訊網
+    quote_check: found
+    title: 紡織所輔導 引入新技術 拿下大廠成品布訂單 力拚高值化 弘裕 搶進噴墨印花加工
+    url: https://www.tnet.org.tw/Article/Detail/7231
+  tw.1474#e31:
+    locator: 正文，弘裕布料應用及供應品牌
+    published_date: '2013-10-25'
+    publisher: South China Morning Post
+    quote_check: found
+    title: Honmyue weaves beauty and durability into lifestyle products
+    url: https://www.scmp.com/article/1339535/honmyue-weaves-beauty-and-durability-lifestyle-products?pgtype=topic
+  tw.1474#e32:
+    locator: 正文第2段，弘裕董事長說明供應品牌
+    published_date: '2016-10-17'
+    publisher: 工商時報，Tnet全球紡織資訊網刊載
+    quote_check: found
+    title: 弘裕 機能紡織品 國際大廠青睞
+    url: https://www.tnet.org.tw/Article/Detail/19833
+  tw.1474#e33:
+    locator: 第14頁，附註四（三），裕展新創列
+    published_date: '2026-11-12'
+    publisher: 弘裕企業股份有限公司，FinancialFilings轉載
+    quote_check: unreachable
+    title: 115年及114年第三季合併財務報告
+    url: https://financialfilings.com/filings/honmyue-1474/interim-quarterly-report/2026/76163648/
+  tw.1474#e34:
+    locator: 第14頁，附註四（三），穩發綜合開發列
+    published_date: '2026-11-12'
+    publisher: 弘裕企業股份有限公司，FinancialFilings轉載
+    quote_check: unreachable
+    title: 115年及114年第三季合併財務報告
+    url: https://financialfilings.com/filings/honmyue-1474/interim-quarterly-report/2026/76163648/
+  tw.1474#e35:
+    locator: 第14頁，附註四（三），HONGYU HOLDINGS列
+    published_date: '2026-11-12'
+    publisher: 弘裕企業股份有限公司，FinancialFilings轉載
+    quote_check: unreachable
+    title: 115年及114年第三季合併財務報告
+    url: https://financialfilings.com/filings/honmyue-1474/interim-quarterly-report/2026/76163648/
+  tw.1474#e36:
+    locator: 第14頁，附註四（三），HONGYU HOLDINGS持有之子公司列
+    published_date: '2026-11-12'
+    publisher: 弘裕企業股份有限公司，FinancialFilings轉載
+    quote_check: unreachable
+    title: 115年及114年第三季合併財務報告
+    url: https://financialfilings.com/filings/honmyue-1474/interim-quarterly-report/2026/76163648/
+  tw.1474#e37:
+    locator: 大陸投資資訊表，九江德裕列
+    published_date: '2026-11-13'
+    publisher: 公開資訊觀測站，FinancialReports轉載
+    quote_check: found
+    title: 115年第3季大陸投資資訊
+    url: https://cdn.financialreports.eu/financialreports/media/filings/51831/2026/RNS/51831_rns_2026-11-13_45a0e0b4-b3e5-42e5-ab96-2b2f3fb1b5ad.html
+  tw.1474#e38:
+    locator: 第2至4項，投資方式、交易金額及被投資公司
+    published_date: '2024-01-16'
+    publisher: 公開資訊觀測站，鉅亨網轉載
+    quote_check: found
+    title: 弘裕公告經濟部投資審議司核准直接投資大陸地區
+    url: https://news.cnyes.com/news/id/5432117
+  tw.1474#e39:
+    locator: 第14頁，附註四（三），九江弘治列
+    published_date: '2026-11-12'
+    publisher: 弘裕企業股份有限公司，FinancialFilings轉載
+    quote_check: unreachable
+    title: 115年及114年第三季合併財務報告
+    url: https://financialfilings.com/filings/honmyue-1474/interim-quarterly-report/2026/76163648/
+  tw.1474#e40:
+    locator: 附表四，弘裕與裕展新創加工費及付款條件列
+    published_date: '2026-11-12'
+    publisher: 弘裕企業股份有限公司，FinancialFilings轉載
+    quote_check: unreachable
+    title: 115年及114年第三季合併財務報告
+    url: https://financialfilings.com/filings/honmyue-1474/interim-quarterly-report/2026/76163648/
+  tw.1474#e41:
+    locator: 第15頁，附註四（三），投資裕展新創
+    published_date: '2026-11-12'
+    publisher: 弘裕企業股份有限公司，FinancialFilings轉載
+    quote_check: unreachable
+    title: 115年及114年第三季合併財務報告
+    url: https://financialfilings.com/filings/honmyue-1474/interim-quarterly-report/2026/76163648/
+  tw.1474#e42:
+    locator: 第15頁，附註四（三），九江德裕投資
+    published_date: '2025-11-13'
+    publisher: 弘裕企業股份有限公司
+    quote_check: found
+    title: 114年及113年第三季合併財務報告
+    url: https://www.textile-hy.com.tw/pdf/593663/114q3.pdf#page=15
+  tw.1474#e43:
+    locator: 重大訊息，投資方式及事實發生日
+    published_date: '2023-11-09'
+    publisher: 公開資訊觀測站，MoneyDJ理財網轉載
+    quote_check: found
+    title: 弘裕：弘裕紡織(浙江)轉投資九江弘治紡織科技，計1750萬人民幣
+    url: https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=d34b0242-cadf-493c-9538-c212306c6870
+  tw.1474#e44:
+    locator: 第15頁，附註四（三），九江弘治投資
+    published_date: '2025-11-13'
+    publisher: 弘裕企業股份有限公司
+    quote_check: found
+    title: 114年及113年第三季合併財務報告
+    url: https://www.textile-hy.com.tw/pdf/593663/114q3.pdf#page=15
+  tw.1474#e45:
+    locator: 第34頁，其他收入，道路使用終止協議
+    published_date: '2025-11-13'
+    publisher: 弘裕企業股份有限公司
+    quote_check: not_found
+    title: 114年及113年第三季合併財務報告
+    url: https://www.textile-hy.com.tw/pdf/593663/114q3.pdf#page=34
+  tw.1474#e46:
+    locator: 第34頁，其他收入，道路使用終止協議之補償收入，單位為新台幣仟元
+    published_date: '2025-11-13'
+    publisher: 弘裕企業股份有限公司
+    quote_check: found
+    title: 114年及113年第三季合併財務報告
+    url: https://www.textile-hy.com.tw/pdf/593663/114q3.pdf#page=34
+  tw.1474#e47:
+    locator: 第1、4及5項，第三筆標的與相對人
+    published_date: '2024-12-26'
+    publisher: 公開資訊觀測站，Win投資轉載
+    quote_check: found
+    title: 弘裕公告本公司向關係人取得使用權資產
+    url: https://winvest.tw/News/Detail/48677
+  tw.1474#e48:
+    locator: 第3項，第三筆租金
+    published_date: '2024-12-26'
+    publisher: 公開資訊觀測站，Win投資轉載
+    quote_check: found
+    title: 弘裕公告本公司向關係人取得使用權資產
+    url: https://winvest.tw/News/Detail/48677
+  tw.1474#e49:
+    locator: 第1、4及5項，伸港土地與出租方
+    published_date: '2025-01-15'
+    publisher: 公開資訊觀測站，鉅亨網轉載
+    quote_check: found
+    title: 弘裕代子公司裕展新創取得關係人使用權資產
+    url: https://news.cnyes.com/news/id/5838291
+  tw.1474#e50:
+    locator: 第3項，每月含稅租金
+    published_date: '2025-01-15'
+    publisher: 公開資訊觀測站，鉅亨網轉載
+    quote_check: found
+    title: 弘裕代子公司裕展新創取得關係人使用權資產
+    url: https://news.cnyes.com/news/id/5838291
+  tw.1474#e51:
+    locator: 第15頁，附註四（三），處分女媧企業
+    published_date: '2025-11-13'
+    publisher: 弘裕企業股份有限公司
+    quote_check: found
+    title: 114年及113年第三季合併財務報告
+    url: https://www.textile-hy.com.tw/pdf/593663/114q3.pdf#page=15
+  tw.1474#e52:
+    locator: 第39頁，出售子公司現金流量附註
+    published_date: '2026-11-12'
+    publisher: 弘裕企業股份有限公司，FinancialFilings轉載
+    quote_check: unreachable
+    title: 115年及114年第三季合併財務報告
+    url: https://financialfilings.com/filings/honmyue-1474/interim-quarterly-report/2026/76163648/
+  tw.1474#e53:
+    locator: 重大訊息第5項，交易金額
+    published_date: '2025-11-13'
+    publisher: 公開資訊觀測站，MoneyDJ理財網轉載
+    quote_check: found
+    title: 弘裕董事會通過對裕展新創辦理現增案，計3000萬元
+    url: https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=9897436a-5133-432b-a002-f9023d05a37b
+  tw.1474#e54:
+    locator: 重大訊息第5項，發生緣由
+    published_date: '2026-01-27'
+    publisher: 公開資訊觀測站，鉅亨網轉載
+    quote_check: found
+    title: 弘裕公告本公司擬赴印尼投資
+    url: https://news.cnyes.com/news/id/6323624
+  tw.1474#e55:
+    locator: 生產基地分佈表，印尼萬隆列
     published_date: null
     publisher: 弘裕企業股份有限公司
     quote_check: found
-    title: 弘裕企業2025年永續報告書
-    url: https://www.textile-hy.com.tw/pdf/737911/%E5%BC%98%E8%A3%95%202025%E5%B9%B4%E6%B0%B8%E7%BA%8C%E5%A0%B1%E5%91%8A%E6%9B%B8(%E4%B8%AD).pdf
-  tw.1474#e4:
-    locator: 第8頁，主要產品種類與重要用途
-    published_date: null
-    publisher: 弘裕企業股份有限公司
+    title: 常見問題
+    url: https://www.textile-hy.com.tw/qa
+  tw.1474#e56:
+    locator: 第20頁，採用權益法之投資，註1
+    published_date: '2026-11-12'
+    publisher: 弘裕企業股份有限公司，FinancialFilings轉載
+    quote_check: unreachable
+    title: 115年及114年第三季合併財務報告
+    url: https://financialfilings.com/filings/honmyue-1474/interim-quarterly-report/2026/76163648/
+  tw.1474#e57:
+    locator: 大陸投資資訊表，浙江銳航列
+    published_date: '2026-11-13'
+    publisher: 公開資訊觀測站，FinancialReports轉載
     quote_check: found
-    title: 弘裕企業2025年永續報告書
-    url: https://www.textile-hy.com.tw/pdf/737911/%E5%BC%98%E8%A3%95%202025%E5%B9%B4%E6%B0%B8%E7%BA%8C%E5%A0%B1%E5%91%8A%E6%9B%B8(%E4%B8%AD).pdf
-  tw.1474#e5:
-    locator: 第8頁，傢飾用布
-    published_date: null
+    title: 115年第3季大陸投資資訊
+    url: https://cdn.financialreports.eu/financialreports/media/filings/51831/2026/RNS/51831_rns_2026-11-13_45a0e0b4-b3e5-42e5-ab96-2b2f3fb1b5ad.html
+  tw.1474#e58:
+    locator: 第6頁，集團據點，越南
+    published_date: '2025-11-04'
     publisher: 弘裕企業股份有限公司
+    quote_check: unreachable
+    title: 2025年11月4日法人說明會簡報
+    url: https://www.textile-hy.com.tw/upload_files/%E6%B3%95%E8%AA%AA%E6%9C%83%E8%B3%87%E6%96%99/%E5%BC%98%E8%A3%9520251104%E6%B3%95%E8%AA%AA%E6%9C%83%E7%B0%A1%E5%A0%B1%20%28%E4%B8%AD%E6%96%87%2920251104.pdf#page=6
+  tw.1474#e59:
+    locator: 正文，印尼投資與越南持股
+    published_date: '2026-01-29'
+    publisher: 經濟日報
     quote_check: found
-    title: 弘裕企業2025年永續報告書
-    url: https://www.textile-hy.com.tw/pdf/737911/%E5%BC%98%E8%A3%95%202025%E5%B9%B4%E6%B0%B8%E7%BA%8C%E5%A0%B1%E5%91%8A%E6%9B%B8(%E4%B8%AD).pdf
-  tw.1474#e6:
-    locator: 第8頁，成衣用布
-    published_date: null
-    publisher: 弘裕企業股份有限公司
-    quote_check: found
-    title: 弘裕企業2025年永續報告書
-    url: https://www.textile-hy.com.tw/pdf/737911/%E5%BC%98%E8%A3%95%202025%E5%B9%B4%E6%B0%B8%E7%BA%8C%E5%A0%B1%E5%91%8A%E6%9B%B8(%E4%B8%AD).pdf
-  tw.1474#e7:
-    locator: 第8頁，醫療紡織品
-    published_date: null
-    publisher: 弘裕企業股份有限公司
-    quote_check: found
-    title: 弘裕企業2025年永續報告書
-    url: https://www.textile-hy.com.tw/pdf/737911/%E5%BC%98%E8%A3%95%202025%E5%B9%B4%E6%B0%B8%E7%BA%8C%E5%A0%B1%E5%91%8A%E6%9B%B8(%E4%B8%AD).pdf
-  tw.1474#e8:
-    locator: 第20頁，列入合併財務報告之子公司
-    published_date: '2025-03-10'
-    publisher: 弘裕企業股份有限公司
-    quote_check: found
-    title: 弘裕企業股份有限公司及子公司113年度合併財務報告
-    url: https://www.textile-hy.com.tw/pdf/520112/113q4_all.pdf
-  tw.1474#e9:
-    locator: 第20頁，列入合併財務報告之子公司
-    published_date: '2025-03-10'
-    publisher: 弘裕企業股份有限公司
-    quote_check: found
-    title: 弘裕企業股份有限公司及子公司113年度合併財務報告
-    url: https://www.textile-hy.com.tw/pdf/520112/113q4_all.pdf
+    title: 弘裕南進 評估印尼拓點
+    url: https://udn.com/news/story/7252/9294848

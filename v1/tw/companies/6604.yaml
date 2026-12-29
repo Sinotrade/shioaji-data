@@ -26,63 +26,283 @@ chain_stage:
   stage_name: 汽車零組件與模組
   tier: midstream
 primary_chain_position: midstream
-summary_short: 製造銷售汽機車燈具、開關鎖、電子模組與模具，以車燈為主要營收來源。
-summary_long: 儒億從事汽機車原廠委託製造市場的車燈、電子開關鎖類及光源啟動模組業務，並提供車燈模具的設計、開發、生產與銷售，另有電路板模組產品。2025年營收以汽機車燈具為最大來源，占54%；模具占19%、車內開關占13%、電路板模組占6%，其他業務占8%。依上述營收組成，主要業務位於汽車產業鏈的零組件與模組製造階段。儒億為堤維西旗下轉投資子公司，產品涵蓋車用照明、開關鎖及電子模組。
+summary_short: 以汽機車原廠委託設計及製造車燈為主要收入，並銷售開關鎖、模具及LED電路板。
+summary_long: 儒億為汽機車原廠設計及製造車燈與電裝零組件。2025年車燈占營收53.56%，其次為模具19.39%、開關鎖類13.30%及LED電路板6.42%。車燈涵蓋汽機車頭尾燈，並具備主動轉向式頭燈及自適應式遠光頭燈製造能力。堤維西同時是母公司和銷貨客戶，2026年前三季占儒億銷貨24.96%。儒億與日本Stanley Electric進行設計開發及顧問合作，並與PT Astra Otoparts Tbk各持股50%，透過印尼合資公司生產及銷售車燈。
 segments:
 - evidence_ids:
-  - e2
+  - e02
   id: lighting
-  name: 汽機車燈具
+  name: 車燈
   period: '2025'
-  revenue_share_pct: 54
+  revenue_share_pct: 53.56
 - evidence_ids:
-  - e2
+  - e02
+  - e05
   id: molds
   name: 模具
   period: '2025'
-  revenue_share_pct: 19
+  revenue_share_pct: 19.39
 - evidence_ids:
-  - e2
-  id: switches
-  name: 車內開關
+  - e02
+  - e06
+  id: switches_locks
+  name: 開關鎖類
   period: '2025'
-  revenue_share_pct: 13
+  revenue_share_pct: 13.3
 - evidence_ids:
-  - e2
-  id: circuit_modules
-  name: 電路板模組
+  - e02
+  - e07
+  id: led_boards
+  name: LED電路板
   period: '2025'
-  revenue_share_pct: 6
+  revenue_share_pct: 6.42
 - evidence_ids:
-  - e2
+  - e02
   id: other
   name: 其他
   period: '2025'
-  revenue_share_pct: 8
+  revenue_share_pct: 7.33
+main_theme: theme.ev
+themes:
+- also: []
+  stage: parts
+  theme: theme.ev
+  tier: midstream
 relations:
   customers:
-  - as_of: '2024-09-30'
+  - as_of: '2026-09-30'
     confidence: ai_cross_checked
     counterparty_shares: []
     detail: 模具設備
     details:
     - 模具設備
+    - 關係人銷貨
     edge: e0307354ec93b
     evidence_level: primary
     id: tw.1522
     name: 堤維西
+    ranking_basis: disclosed
+    share_basis: revenue
+    share_pct: 24.96
+    weight: 2
+  - as_of: 2026-09
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 車燈
+    details:
+    - 車燈
+    edge: ed7cef2b1412f
+    evidence_level: primary
+    id: jp.6923
+    name: Stanley Electric Co.
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-09-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 合資公司銷貨
+    details:
+    - 合資公司銷貨
+    edge: e94189fa69b22
+    evidence_level: primary
+    id: org.astra-juoku-indonesia
+    name: PT ASTRA JUOKU INDONESIA
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2026-09
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 電動機車燈具
+    details:
+    - 電動機車燈具
+    edge: ecbede4e50ea0
+    evidence_level: primary
+    id: org.gogoro-taiwan
+    name: 睿能創意股份有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2026-10
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 汽車燈具
+    details:
+    - 汽車燈具
+    edge: e9c0c3799d2b6
+    evidence_level: media
+    id: org.honda-taiwan
+    name: 台灣本田汽車股份有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2026-09
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 汽車燈具
+    details:
+    - 汽車燈具
+    edge: eadf12cd30c43
+    evidence_level: primary
+    id: org.kuozui-motors
+    name: 國瑞汽車股份有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2026-09
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 機車燈具
+    details:
+    - 機車燈具
+    edge: e71582200fa4b
+    evidence_level: primary
+    id: org.kymco
+    name: 光陽
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2026-09
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 車燈與QV-E頭燈模具
+    details:
+    - 車燈與QV-E頭燈模具
+    edge: ee4fc43a4a5fe
+    evidence_level: primary
+    id: org.perodua
+    name: Perodua
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2026-09
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 汽車燈具
+    details:
+    - 汽車燈具
+    edge: ea1b4b9c01163
+    evidence_level: primary
+    id: org.proton
+    name: PROTON
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2026-09
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 模具
+    details:
+    - 模具
+    edge: e6721680fb502
+    evidence_level: primary
+    id: org.thai-stanley-electric-public-company-limited
+    name: Thai Stanley Electric Public Company Limited
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2026-09
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 燈具、車鎖與開關
+    details:
+    - 燈具、車鎖與開關
+    edge: e1b1c31e476ad
+    evidence_level: primary
+    id: org.tokai-rika-create
+    name: Tokai Rika Create Corporation
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2026-09
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 車燈、車鎖與開關
+    details:
+    - 車燈、車鎖與開關
+    edge: ebe2a4989af81
+    evidence_level: primary
+    id: tw.2204
+    name: 中華
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2026-09
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 機車燈具
+    details:
+    - 機車燈具
+    edge: eaafcffec36f4
+    evidence_level: primary
+    id: tw.2206
+    name: 三陽工業
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2026-09
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 汽車燈具
+    details:
+    - 汽車燈具
+    edge: ef1256d430dec
+    evidence_level: primary
+    id: tw.2227
+    name: 裕日車
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2026-10
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 車燈
+    details:
+    - 車燈
+    edge: eaf16125ccfb2
+    evidence_level: media
+    id: tw.2237
+    name: 華德動能-創
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2026-10
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 車燈、車鎖與開關
+    details:
+    - 車燈、車鎖與開關
+    edge: e5027d0a425f3
+    evidence_level: primary
+    id: tw.2258
+    name: 鴻華先進-創
     ranking_basis: unranked
     share_basis: null
     share_pct: null
     weight: 1
   parents:
-  - as_of: '2026-09-09'
+  - as_of: '2026-09-30'
     confidence: ai_cross_checked
     counterparty_shares: []
     detail: 精密模具與原廠燈具子公司
     details:
     - 精密模具與原廠燈具子公司
-    - 母公司
+    - 控制股東
     edge: eb7c8a7d81a29
     evidence_level: primary
     id: tw.1522
@@ -91,39 +311,504 @@ relations:
     share_basis: null
     share_pct: null
     weight: 2
+  partners:
+  - as_of: 2026-06
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 設計開發及技術顧問
+    details:
+    - 設計開發及技術顧問
+    edge: e2e4465590c6f
+    evidence_level: primary
+    id: jp.6923
+    name: Stanley Electric Co.
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-09-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 車燈設計開發與技術報酬
+    details:
+    - 車燈設計開發與技術報酬
+    edge: e0836f9c31f47
+    evidence_level: primary
+    id: org.astra-juoku-indonesia
+    name: PT ASTRA JUOKU INDONESIA
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-09-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 印尼車燈事業合資
+    details:
+    - 印尼車燈事業合資
+    edge: ebb420177fa9a
+    evidence_level: primary
+    id: org.pt-astra-otoparts-tbk
+    name: PT Astra Otoparts Tbk
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  subsidiaries:
+  - as_of: '2026-09-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 轉投資控股
+    details:
+    - 轉投資控股
+    edge: e7e9c3d2d60a1
+    evidence_level: primary
+    id: org.tsm-tech
+    name: TSM TECH CO., LTD.
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  suppliers:
+  - as_of: 2025-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 進貨供應
+    details:
+    - 進貨供應
+    edge: e65e954859dc8
+    evidence_level: primary
+    id: org.thai-stanley-electric-public-company-limited
+    name: Thai Stanley Electric Public Company Limited
+    ranking_basis: disclosed
+    share_basis: purchases
+    share_pct: 11.5
+    weight: 1
+  - as_of: '2026-09-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 關係人進貨
+    details:
+    - 關係人進貨
+    edge: e49acdaa9a8d7
+    evidence_level: primary
+    id: org.damao-tyc
+    name: 大茂堤維西汽車部件有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-09-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 關係人進貨
+    details:
+    - 關係人進貨
+    edge: e82517fd3ae12
+    evidence_level: primary
+    id: org.shian-liang-kunshan
+    name: 顯亮(昆山)汽車配件有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-09-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 關係人進貨
+    details:
+    - 關係人進貨
+    edge: e50af509a9bca
+    evidence_level: primary
+    id: org.yih-hua-international-trade
+    name: 翊驊國際貿易股份有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  transactions:
+  - amount: 新台幣620,172,485元
+    as_of: 2025-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 承購台南產業園區科工段80地號土地
+    details:
+    - 承購台南產業園區科工段80地號土地
+    edge: e577abd10d38a
+    event_date: '2025-01-03'
+    events:
+    - amount: 新台幣620,172,485元
+      detail: 承購台南產業園區科工段80地號土地
+      event_date: '2025-01-03'
+    evidence_level: primary
+    id: org.bureau-of-industrial-parks
+    name: 經濟部產業園區管理局
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+unresolved_mentions:
+- 114年度年報以B客戶及C客戶代稱的銷貨對象。
+- 114年度年報重要契約所列A公司與B公司，均為設計開發合作對象。
+- 114年度年報致股東報告書所述日本大型綜合商社及馬來西亞當地合作夥伴。
+- 上櫃前財務業務報導所述北美新創電動車廠。
+- 上櫃前簡報以鈴木機車概稱日本及台灣燈具客戶，採購法人的歸屬待確認。
 website: www.juoku.com.tw
 tax_id: '86928788'
 incorporated: '1993-01-19'
 listed: '2026-10-06'
-as_of: '2026-10-24'
+as_of: '2026-12-29'
 confidence: ai_cross_checked
 has_research: true
 evidence:
-  tw.6604#e2:
-    locator: 正文：2025年產品營收比重段落
-    published_date: '2026-09-09'
-    publisher: 中央社／經濟日報
+  tw.6604#e02:
+    locator: 印刷第41頁，主要產（商）品之營業比重，表頭比重欄單位為百分比
+    published_date: '2026-06-10'
+    publisher: 儒億科技股份有限公司
     quote_check: found
-    title: 儒億擬10月上旬上櫃　轉投資印尼合資廠出貨助獲利
-    url: https://money.udn.com/money/story/5612/9744362
-  tw.6604#e3:
-    locator: 正文第二段：主要業務
-    published_date: '2026-09-09'
-    publisher: 經濟日報
+    title: 儒億科技114年度年報
+    url: https://www.juoku.com.tw/Upload/202612/investor_2026120210223007.pdf#page=45
+  tw.6604#e03:
+    locator: 深耕汽機車OEM市場
+    published_date: '2026-09-14'
+    publisher: 儒億科技股份有限公司
     quote_check: found
-    title: 車用照明大廠儒億瞄準汽車智能商機 預計10月上櫃掛牌
-    url: https://money.udn.com/money/story/5612/9744346
-  tw.6604#e4:
-    locator: 正文第二段：模具業務
-    published_date: '2026-09-09'
-    publisher: 經濟日報
+    title: 儒億科技舉辦上櫃前業績發表會
+    url: https://www.juoku.com.tw/news-detail13.htm
+  tw.6604#e04:
+    locator: 第16頁，車燈產品系列
+    published_date: '2026-09-10'
+    publisher: 儒億科技股份有限公司
     quote_check: found
-    title: 車用照明大廠儒億瞄準汽車智能商機 預計10月上櫃掛牌
-    url: https://money.udn.com/money/story/5612/9744346
-  tw.6604#e5:
-    locator: 正文第二段：母子公司關係
-    published_date: '2026-09-09'
-    publisher: TVBS
+    title: 儒億科技上櫃前業績發表會簡報
+    url: https://mopsov.twse.com.tw/nas/STR/660420260901M001.pdf#page=16
+  tw.6604#e05:
+    locator: 印刷第42頁，公司目前之商品項目，模具
+    published_date: '2026-06-10'
+    publisher: 儒億科技股份有限公司
     quote_check: found
-    title: 堤維西小金雞！儒億科技聚焦智慧車燈　擬10月上旬掛牌上櫃
-    url: https://tech.tvbs.com.tw/money/4019821
+    title: 儒億科技114年度年報
+    url: https://www.juoku.com.tw/Upload/202612/investor_2026120210223007.pdf#page=46
+  tw.6604#e06:
+    locator: 印刷第42頁，公司目前之商品項目，開關鎖類
+    published_date: '2026-06-10'
+    publisher: 儒億科技股份有限公司
+    quote_check: found
+    title: 儒億科技114年度年報
+    url: https://www.juoku.com.tw/Upload/202612/investor_2026120210223007.pdf#page=46
+  tw.6604#e07:
+    locator: 印刷第42頁，公司目前之商品項目，LED電路板
+    published_date: '2026-06-10'
+    publisher: 儒億科技股份有限公司
+    quote_check: found
+    title: 儒億科技114年度年報
+    url: https://www.juoku.com.tw/Upload/202612/investor_2026120210223007.pdf#page=46
+  tw.6604#e08:
+    locator: 智慧照明產品
+    published_date: '2026-09-14'
+    publisher: 儒億科技股份有限公司
+    quote_check: found
+    title: 儒億科技舉辦上櫃前業績發表會
+    url: https://www.juoku.com.tw/news-detail13.htm
+  tw.6604#e09:
+    locator: 第16頁，車燈產品系列
+    published_date: '2026-09-10'
+    publisher: 儒億科技股份有限公司
+    quote_check: found
+    title: 儒億科技上櫃前業績發表會簡報
+    url: https://mopsov.twse.com.tw/nas/STR/660420260901M001.pdf#page=16
+  tw.6604#e10:
+    locator: 印刷第2頁，致股東報告書，未來公司發展策略
+    published_date: '2026-06-10'
+    publisher: 儒億科技股份有限公司
+    quote_check: found
+    title: 儒億科技114年度年報
+    url: https://www.juoku.com.tw/Upload/202612/investor_2026120210223007.pdf#page=6
+  tw.6604#e11:
+    locator: 第33頁，附註七，關係人名稱及關係
+    published_date: '2026-11-12'
+    publisher: 儒億科技股份有限公司
+    quote_check: found
+    title: 儒億科技115年第三季合併財務報告
+    url: https://www.juoku.com.tw/Upload/202611/investor_2026111311431007.pdf#page=33
+  tw.6604#e12:
+    locator: 合併財報編製主體，持股表，115年9月30日欄
+    published_date: '2026-11-05'
+    publisher: 堤維西交通工業股份有限公司
+    quote_check: unreachable
+    title: 堤維西交通工業115年第三季合併財務報告
+    url: https://financialfilings.com/filings/tyc-1522/interim-quarterly-report/2026/76133160/
+  tw.6604#e13:
+    locator: 第44頁，附表一，儒億對母公司銷貨
+    published_date: '2026-11-12'
+    publisher: 儒億科技股份有限公司
+    quote_check: found
+    title: 儒億科技115年第三季合併財務報告
+    url: https://www.juoku.com.tw/Upload/202611/investor_2026111311431007.pdf#page=44
+  tw.6604#e14:
+    locator: 第14頁，合併財務報表編製主體
+    published_date: '2026-11-12'
+    publisher: 儒億科技股份有限公司
+    quote_check: found
+    title: 儒億科技115年第三季合併財務報告
+    url: https://www.juoku.com.tw/Upload/202611/investor_2026111311431007.pdf#page=14
+  tw.6604#e15:
+    locator: 第46頁，附表三，TSM所在地區及業務
+    published_date: '2026-11-12'
+    publisher: 儒億科技股份有限公司
+    quote_check: found
+    title: 儒億科技115年第三季合併財務報告
+    url: https://www.juoku.com.tw/Upload/202611/investor_2026111311431007.pdf#page=46
+  tw.6604#e16:
+    locator: 全球生產據點，印尼合資公司段落
+    published_date: null
+    publisher: 儒億科技股份有限公司
+    quote_check: found
+    title: 全球佈局
+    url: https://www.juoku.com.tw/about3.htm
+  tw.6604#e17:
+    locator: 第33頁，附註七，關係人名稱及關係
+    published_date: '2026-11-12'
+    publisher: 儒億科技股份有限公司
+    quote_check: found
+    title: 儒億科技115年第三季合併財務報告
+    url: https://www.juoku.com.tw/Upload/202611/investor_2026111311431007.pdf#page=33
+  tw.6604#e18:
+    locator: 第46頁，附表三，印尼合資公司
+    published_date: '2026-11-12'
+    publisher: 儒億科技股份有限公司
+    quote_check: found
+    title: 儒億科技115年第三季合併財務報告
+    url: https://www.juoku.com.tw/Upload/202611/investor_2026111311431007.pdf#page=46
+  tw.6604#e19:
+    locator: 印刷第59頁，重要契約，PT ASTRA JUOKU INDONESIA設計開發合約
+    published_date: '2026-06-10'
+    publisher: 儒億科技股份有限公司
+    quote_check: found
+    title: 儒億科技114年度年報
+    url: https://www.juoku.com.tw/Upload/202612/investor_2026120210223007.pdf#page=63
+  tw.6604#e20:
+    locator: 第35頁，附註七，技術報酬金收入
+    published_date: '2026-11-12'
+    publisher: 儒億科技股份有限公司
+    quote_check: found
+    title: 儒億科技115年第三季合併財務報告
+    url: https://www.juoku.com.tw/Upload/202611/investor_2026111311431007.pdf#page=35
+  tw.6604#e21:
+    locator: 第34頁，附註七，關係人銷貨
+    published_date: '2026-11-12'
+    publisher: 儒億科技股份有限公司
+    quote_check: found
+    title: 儒億科技115年第三季合併財務報告
+    url: https://www.juoku.com.tw/Upload/202611/investor_2026111311431007.pdf#page=34
+  tw.6604#e22:
+    locator: 第19頁，主要客戶群，汽車產業燈具，印尼
+    published_date: '2026-09-10'
+    publisher: 儒億科技股份有限公司
+    quote_check: unreachable
+    title: 儒億科技上櫃前業績發表會簡報
+    url: https://mopsov.twse.com.tw/nas/STR/660420260901M001.pdf#page=19
+  tw.6604#e23:
+    locator: 印刷第59頁，重要契約，Stanley Electric的設計開發及顧問合約
+    published_date: '2026-06-10'
+    publisher: 儒億科技股份有限公司
+    quote_check: found
+    title: 儒億科技114年度年報
+    url: https://www.juoku.com.tw/Upload/202612/investor_2026120210223007.pdf#page=63
+  tw.6604#e24:
+    locator: 全球生產據點，儒億與日本Stanley的技術合作
+    published_date: null
+    publisher: 儒億科技股份有限公司
+    quote_check: found
+    title: 全球佈局
+    url: https://www.juoku.com.tw/about3.htm
+  tw.6604#e25:
+    locator: 第19頁，主要客戶群，汽車產業燈具，日本
+    published_date: '2026-09-10'
+    publisher: 儒億科技股份有限公司
+    quote_check: found
+    title: 儒億科技上櫃前業績發表會簡報
+    url: https://mopsov.twse.com.tw/nas/STR/660420260901M001.pdf#page=19
+  tw.6604#e26:
+    locator: 印刷第55頁，主要進貨客戶名單，114年度欄
+    published_date: '2026-06-10'
+    publisher: 儒億科技股份有限公司
+    quote_check: found
+    title: 儒億科技114年度年報
+    url: https://www.juoku.com.tw/Upload/202612/investor_2026120210223007.pdf#page=59
+  tw.6604#e27:
+    locator: 公司沿革首段及上市紀錄
+    published_date: null
+    publisher: Thai Stanley Electric Public Company Limited
+    quote_check: found
+    title: Company History
+    url: https://www.thaistanley.com/en/about/company-history/
+  tw.6604#e28:
+    locator: 第21頁，主要客戶群，模具，泰國
+    published_date: '2026-09-10'
+    publisher: 儒億科技股份有限公司
+    quote_check: found
+    title: 儒億科技上櫃前業績發表會簡報
+    url: https://mopsov.twse.com.tw/nas/STR/660420260901M001.pdf#page=21
+  tw.6604#e29:
+    locator: 第34頁，附註七，進貨，翊驊國際貿易
+    published_date: '2026-11-12'
+    publisher: 儒億科技股份有限公司
+    quote_check: found
+    title: 儒億科技115年第三季合併財務報告
+    url: https://www.juoku.com.tw/Upload/202611/investor_2026111311431007.pdf#page=34
+  tw.6604#e30:
+    locator: 第34頁，附註七，進貨，大茂堤維西
+    published_date: '2026-11-12'
+    publisher: 儒億科技股份有限公司
+    quote_check: found
+    title: 儒億科技115年第三季合併財務報告
+    url: https://www.juoku.com.tw/Upload/202611/investor_2026111311431007.pdf#page=34
+  tw.6604#e31:
+    locator: 第34頁，附註七，進貨，顯亮昆山
+    published_date: '2026-11-12'
+    publisher: 儒億科技股份有限公司
+    quote_check: found
+    title: 儒億科技115年第三季合併財務報告
+    url: https://www.juoku.com.tw/Upload/202611/investor_2026111311431007.pdf#page=34
+  tw.6604#e32:
+    locator: 第19頁，主要客戶群，汽車產業燈具，台灣
+    published_date: '2026-09-10'
+    publisher: 儒億科技股份有限公司
+    quote_check: found
+    title: 儒億科技上櫃前業績發表會簡報
+    url: https://mopsov.twse.com.tw/nas/STR/660420260901M001.pdf#page=19
+  tw.6604#e33:
+    locator: 第20頁，主要客戶群，車鎖與開關，台灣
+    published_date: '2026-09-10'
+    publisher: 儒億科技股份有限公司
+    quote_check: found
+    title: 儒億科技上櫃前業績發表會簡報
+    url: https://mopsov.twse.com.tw/nas/STR/660420260901M001.pdf#page=20
+  tw.6604#e34:
+    locator: 車燈主要客戶段落
+    published_date: '2026-10-06'
+    publisher: 中央社
+    quote_check: found
+    title: 儒億每股24元上櫃交易　早盤走堅震盪
+    url: https://www.cna.com.tw/news/afe/202610060039.aspx
+  tw.6604#e35:
+    locator: 第20頁，主要客戶群，車鎖與開關，台灣
+    published_date: '2026-09-10'
+    publisher: 儒億科技股份有限公司
+    quote_check: found
+    title: 儒億科技上櫃前業績發表會簡報
+    url: https://mopsov.twse.com.tw/nas/STR/660420260901M001.pdf#page=20
+  tw.6604#e36:
+    locator: 第19頁，主要客戶群，汽車產業燈具，台灣
+    published_date: '2026-09-10'
+    publisher: 儒億科技股份有限公司
+    quote_check: found
+    title: 儒億科技上櫃前業績發表會簡報
+    url: https://mopsov.twse.com.tw/nas/STR/660420260901M001.pdf#page=19
+  tw.6604#e37:
+    locator: 第19頁，主要客戶群，汽車產業燈具，台灣
+    published_date: '2026-09-10'
+    publisher: 儒億科技股份有限公司
+    quote_check: found
+    title: 儒億科技上櫃前業績發表會簡報
+    url: https://mopsov.twse.com.tw/nas/STR/660420260901M001.pdf#page=19
+  tw.6604#e38:
+    locator: 儒億車燈產品主要客戶段落
+    published_date: '2026-10-06'
+    publisher: 中央社
+    quote_check: found
+    title: 儒億每股24元上櫃交易　早盤走堅震盪
+    url: https://www.cna.com.tw/news/afe/202610060039.aspx
+  tw.6604#e39:
+    locator: 第19頁，主要客戶群，燈具，二輪
+    published_date: '2026-09-10'
+    publisher: 儒億科技股份有限公司
+    quote_check: found
+    title: 儒億科技上櫃前業績發表會簡報
+    url: https://mopsov.twse.com.tw/nas/STR/660420260901M001.pdf#page=19
+  tw.6604#e40:
+    locator: 智慧車燈產品段落，總經理林俊桂說明
+    published_date: '2026-09-09'
+    publisher: MoneyDJ理財網
+    quote_check: found
+    title: 車用零組件廠儒億看好東協市場，今年審慎樂觀
+    url: https://5850web.moneydj.com/z/zf/zufzVIP_B2C9979F-4B5E-40F5-A859-C8290576D4BD_E_.djhtm
+  tw.6604#e41:
+    locator: 公司名稱
+    published_date: null
+    publisher: 經濟部商業發展署
+    quote_check: unreachable
+    title: 睿能創意股份有限公司商工登記
+    url: https://findbiz.nat.gov.tw/fts/company/53433060
+  tw.6604#e42:
+    locator: 第19頁，主要客戶群，燈具，二輪
+    published_date: '2026-09-10'
+    publisher: 儒億科技股份有限公司
+    quote_check: found
+    title: 儒億科技上櫃前業績發表會簡報
+    url: https://mopsov.twse.com.tw/nas/STR/660420260901M001.pdf#page=19
+  tw.6604#e43:
+    locator: 第19頁，主要客戶群，燈具，二輪
+    published_date: '2026-09-10'
+    publisher: 儒億科技股份有限公司
+    quote_check: found
+    title: 儒億科技上櫃前業績發表會簡報
+    url: https://mopsov.twse.com.tw/nas/STR/660420260901M001.pdf#page=19
+  tw.6604#e44:
+    locator: 第19頁，主要客戶群，汽車產業燈具，馬來西亞
+    published_date: '2026-09-10'
+    publisher: 儒億科技股份有限公司
+    quote_check: found
+    title: 儒億科技上櫃前業績發表會簡報
+    url: https://mopsov.twse.com.tw/nas/STR/660420260901M001.pdf#page=19
+  tw.6604#e45:
+    locator: 公司說明上半年模具業務的段落
+    published_date: '2026-09-09'
+    publisher: 財訊快報
+    quote_check: not_found
+    title: 儒億擬10月上旬上櫃，訂單能見度到2028年
+    url: https://ww2.money-link.com.tw/RealtimeNews/NewsContent.aspx?PU=R009&SN=2419043002
+  tw.6604#e46:
+    locator: 第19頁，主要客戶群，汽車產業燈具，馬來西亞
+    published_date: '2026-09-10'
+    publisher: 儒億科技股份有限公司
+    quote_check: found
+    title: 儒億科技上櫃前業績發表會簡報
+    url: https://mopsov.twse.com.tw/nas/STR/660420260901M001.pdf#page=19
+  tw.6604#e47:
+    locator: 第19頁，主要客戶群，汽車產業燈具，日本
+    published_date: '2026-09-10'
+    publisher: 儒億科技股份有限公司
+    quote_check: found
+    title: 儒億科技上櫃前業績發表會簡報
+    url: https://mopsov.twse.com.tw/nas/STR/660420260901M001.pdf#page=19
+  tw.6604#e48:
+    locator: 第20頁，主要客戶群，車鎖與開關，日本
+    published_date: '2026-09-10'
+    publisher: 儒億科技股份有限公司
+    quote_check: found
+    title: 儒億科技上櫃前業績發表會簡報
+    url: https://mopsov.twse.com.tw/nas/STR/660420260901M001.pdf#page=20
+  tw.6604#e49:
+    locator: 公司英文名稱及簡稱
+    published_date: null
+    publisher: Tokai Rika Create Corporation
+    quote_check: found
+    title: Network
+    url: https://www.torica.co.jp/eng/network/
+  tw.6604#e51:
+    locator: 重大訊息第1至4項，土地地號、承購價款及交易相對人
+    published_date: '2025-01-03'
+    publisher: 堤維西交通工業股份有限公司，非凡新聞轉載重大訊息
+    quote_check: found
+    title: 堤維西代子公司儒億科技公告董事會決議購買承租土地
+    url: https://news.ustv.com.tw/companynews/98674
+  tw.6604#e52:
+    locator: 印刷第62頁，現金流量變動情形分析
+    published_date: '2026-06-10'
+    publisher: 儒億科技股份有限公司
+    quote_check: found
+    title: 儒億科技114年度年報
+    url: https://www.juoku.com.tw/Upload/202612/investor_2026120210223007.pdf#page=66

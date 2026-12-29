@@ -26,47 +26,57 @@ chain_stage:
   stage_name: 板卡、電源、散熱、機構件
   tier: midstream
 primary_chain_position: upstream
-summary_short: 以精密沖壓、壓鑄及CNC加工製造散熱模組零件與金屬機構件。
-summary_long: 安力-KY製造散熱模組零件與金屬機構件，製程涵蓋精密沖壓、壓鑄及CNC加工，產品應用包括筆電、家用遊戲機、伺服器與汽車。2025年前三季營收以電腦零組件72%為主，車用配件占10%、伺服器占4%、半導體與無人機各占1%，其他占12%。產品另包含車用壓鑄零件、探針卡治具及無人機組件。公司已切入AI伺服器供應鏈，2025年前三季AI伺服器相關產品約占整體營收2%。
+summary_short: 製造散熱模組用精密金屬零件，營收以電腦零組件為主。
+summary_long: 安力-KY的主要業務是製造與銷售散熱模組關鍵零件，包括散熱背蓋、風扇蓋、鰭片蓋及熱板，製程涵蓋模具開發、精密沖壓、壓鑄及CNC加工。2026年前三季，電腦零組件占營收68%，伺服器產品占7%，無人機產品約占4%。公司揭露台達電、雙鴻、建準及尼得科超眾為客戶，並將Apple列為終端品牌。AI伺服器產品涵蓋水冷板與散熱結構件，其他應用包括車燈散熱零件及探針卡補強板。
 segments:
 - evidence_ids:
-  - e3
-  id: seg_computer
+  - e_pc
+  id: pc
   name: 電腦零組件
-  period: 2025年前三季
-  revenue_share_pct: 72
+  period: 2026年前三季
+  revenue_share_pct: 68
 - evidence_ids:
-  - e3
-  id: seg_auto
-  name: 車用配件
-  period: 2025年前三季
-  revenue_share_pct: 10
+  - e_server
+  id: server
+  name: 伺服器零組件
+  period: 2026年前三季
+  revenue_share_pct: 7
 - evidence_ids:
-  - e3
-  id: seg_server
-  name: 伺服器
-  period: 2025年前三季
+  - e_drone_share
+  id: drone
+  name: 無人機精密零組件
+  period: 2026年前三季
   revenue_share_pct: 4
 - evidence_ids:
-  - e3
-  id: seg_semiconductor
-  name: 半導體
-  period: 2025年前三季
-  revenue_share_pct: 1
+  - e_auto_share
+  id: auto
+  name: 車用配件
+  period: 2025年度
+  revenue_share_pct: 10.65
 - evidence_ids:
-  - e3
-  id: seg_drone
-  name: 無人機
-  period: 2025年前三季
-  revenue_share_pct: 1
+  - e_consumer_share
+  id: consumer
+  name: 消費性電子零組件
+  period: 2025年度
+  revenue_share_pct: 4.52
 - evidence_ids:
-  - e3
-  id: seg_other
-  name: 其他
-  period: 2025年前三季
-  revenue_share_pct: 12
-main_theme: theme.ai_server
+  - e_handheld_share
+  id: handheld
+  name: 手持裝置零組件
+  period: 2025年度
+  revenue_share_pct: 1.13
+- evidence_ids:
+  - e_probe
+  id: semiconductor
+  name: 半導體探針卡零組件
+  period: null
+  revenue_share_pct: null
+main_theme: theme.ev
 themes:
+- also: []
+  stage: parts
+  theme: theme.ev
+  tier: midstream
 - also: []
   stage: components
   theme: theme.ai_server
@@ -74,6 +84,14 @@ themes:
 - also: []
   stage: components
   theme: theme.drone
+  tier: upstream
+- also: []
+  stage: components
+  theme: theme.apple
+  tier: upstream
+- also: []
+  stage: parts
+  theme: theme.liquid_cooling
   tier: upstream
 relations:
   customers:
@@ -83,6 +101,7 @@ relations:
     detail: 散熱模組零件；安力集團層級
     details:
     - 散熱模組零件；安力集團層級
+    - 散熱模組零件
     edge: ec9794fa625b1
     evidence_level: primary
     id: tw.2421
@@ -90,7 +109,7 @@ relations:
     ranking_basis: unranked
     share_basis: null
     share_pct: null
-    weight: 1
+    weight: 2
   - as_of: '2025-12-03'
     confidence: ai_cross_checked
     counterparty_shares: []
@@ -104,7 +123,7 @@ relations:
     ranking_basis: unranked
     share_basis: null
     share_pct: null
-    weight: 1
+    weight: 2
   - as_of: '2025-12-03'
     confidence: ai_cross_checked
     counterparty_shares: []
@@ -118,196 +137,569 @@ relations:
     ranking_basis: unranked
     share_basis: null
     share_pct: null
-    weight: 1
-  subsidiaries:
-  - as_of: '2026-06-30'
+    weight: 2
+  - as_of: '2025-12-03'
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 直接子公司
+    detail: 散熱模組與風扇相關零件
     details:
-    - 直接子公司
-    edge: e95d48af79fc8
+    - 散熱模組與風扇相關零件
+    edge: e9edec9e3639a
     evidence_level: primary
-    id: org.anli-international-holdings-limited
+    id: jp.6594
+    name: 日本電產株式會社
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2025-12-03'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 散熱零組件業務客戶
+    details:
+    - 散熱零組件業務客戶
+    edge: e8481c5d862c3
+    evidence_level: primary
+    id: tw.2308
+    name: 台達電
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2025-12-03'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 系統廠客戶
+    details:
+    - 系統廠客戶
+    edge: e972de1ed9af8
+    evidence_level: primary
+    id: tw.2324
+    name: 仁寶
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2025-12-03'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 系統廠客戶
+    details:
+    - 系統廠客戶
+    edge: e956c4234f61f
+    evidence_level: primary
+    id: tw.2382
+    name: 廣達
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2025-12-03'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 散熱模組零件
+    details:
+    - 散熱模組零件
+    edge: ef6a5065d10c8
+    evidence_level: primary
+    id: tw.3017
+    name: 奇鋐
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2025-12-03'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 零組件業務客戶
+    details:
+    - 零組件業務客戶
+    edge: e90358021f175
+    evidence_level: primary
+    id: tw.3231
+    name: 緯創
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2025-12-03'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 散熱模組零件
+    details:
+    - 散熱模組零件
+    edge: ec3150da1ea00
+    evidence_level: primary
+    id: tw.3324
+    name: 雙鴻
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  subsidiaries:
+  - as_of: '2026-09-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 香港投資與銷售子公司
+    details:
+    - 香港投資與銷售子公司
+    edge: ea80c7e609612
+    evidence_level: primary
+    id: org.anli-international-holdings
     name: Anli International Holdings Limited
     ranking_basis: unranked
     share_basis: null
     share_pct: null
     weight: 1
-  - as_of: '2026-06-30'
+  - as_of: '2026-09-30'
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 直接子公司
+    detail: 電子元件與金屬表面處理
     details:
-    - 直接子公司
-    edge: e1b86a6cf1c76
+    - 電子元件與金屬表面處理
+    edge: e2eaf2d140193
     evidence_level: primary
-    id: org.kuanghe-co-limited
-    name: Kuanghe Co., Limited
-    ranking_basis: unranked
-    share_basis: null
-    share_pct: null
-    weight: 1
-  - as_of: '2026-06-30'
-    confidence: ai_cross_checked
-    counterparty_shares: []
-    detail: 間接子公司
-    details:
-    - 間接子公司
-    edge: e38eb60f46fdd
-    evidence_level: primary
-    id: org.巨昊-重慶-科技有限公司
+    id: org.chongqing-juhao
     name: 巨昊（重慶）科技有限公司
     ranking_basis: unranked
     share_basis: null
     share_pct: null
     weight: 1
-  - as_of: '2026-06-30'
+  - as_of: '2026-09-30'
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 間接子公司
+    detail: 電子元件與汽車配件製造
     details:
-    - 間接子公司
-    edge: e29a4c4e6d7ef
+    - 電子元件與汽車配件製造
+    edge: ea3768cf7cf17
     evidence_level: primary
-    id: org.昆山廣禾電子科技有限公司
-    name: 昆山廣禾電子科技有限公司
-    ranking_basis: unranked
-    share_basis: null
-    share_pct: null
-    weight: 1
-  - as_of: '2026-06-30'
-    confidence: ai_cross_checked
-    counterparty_shares: []
-    detail: 間接子公司
-    details:
-    - 間接子公司
-    edge: ef54cd98efc4b
-    evidence_level: primary
-    id: org.昆山新力精密五金有限公司
-    name: 昆山新力精密五金有限公司
-    ranking_basis: unranked
-    share_basis: null
-    share_pct: null
-    weight: 1
-  - as_of: '2026-08-11'
-    confidence: ai_cross_checked
-    counterparty_shares: []
-    detail: 子公司
-    details:
-    - 子公司
-    edge: e2305c91e8b65
-    evidence_level: primary
-    id: org.湖州安力科技有限公司
+    id: org.huzhou-anli
     name: 湖州安力科技有限公司
     ranking_basis: unranked
     share_basis: null
     share_pct: null
     weight: 1
+  - as_of: '2026-09-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 香港投資與銷售子公司
+    details:
+    - 香港投資與銷售子公司
+    edge: ebe124b087a6b
+    evidence_level: primary
+    id: org.kuanghe-hong-kong
+    name: Kuanghe Co., Limited
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-09-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 電感等電子元件
+    details:
+    - 電感等電子元件
+    edge: e430dd5270a12
+    evidence_level: primary
+    id: org.kunshan-kuanghe
+    name: 昆山廣禾電子科技有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-09-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 精密金屬沖壓及壓鑄
+    details:
+    - 精密金屬沖壓及壓鑄
+    edge: e69a0c590be1b
+    evidence_level: primary
+    id: org.kunshan-xinli
+    name: 昆山新力精密五金有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  transactions:
+  - amount: 人民幣45,750仟元（董事會公告擬投資額）
+    as_of: '2026-11-12'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 湖州安力現金增資
+    details:
+    - 湖州安力現金增資
+    edge: ece260655f9a4
+    event_date: '2025-03-10'
+    events:
+    - amount: 人民幣8,500仟元
+      detail: 湖州安力現金增資
+      event_date: '2026-11-12'
+    - amount: 人民幣45,750仟元（董事會公告擬投資額）
+      detail: 湖州安力現金增資
+      event_date: '2025-03-10'
+    evidence_level: primary
+    id: org.huzhou-anli
+    name: 湖州安力科技有限公司
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: 每年租金人民幣650萬元
+    as_of: '2026-08-11'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 湖州安力取得營業用機器設備使用權
+    details:
+    - 湖州安力取得營業用機器設備使用權
+    edge: edfb158633c90
+    event_date: '2024-08-20'
+    events:
+    - amount: 每年租金人民幣450萬元
+      detail: 湖州安力取得營業用機器設備使用權
+      event_date: '2026-08-11'
+    - amount: 每年租金人民幣600萬元
+      detail: 湖州安力取得營業用機器設備使用權
+      event_date: '2025-08-19'
+    - amount: 每年租金人民幣650萬元
+      detail: 湖州安力取得營業用機器設備使用權
+      event_date: '2024-08-20'
+    evidence_level: primary
+    id: org.kunshan-kuanghe
+    name: 昆山廣禾電子科技有限公司
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+unresolved_mentions:
+- 2025年度年報以代號揭露的主要供應商A公司
+- 2025年度年報以甲、乙、丙、丁揭露的主要銷貨客戶
+- 供應銅、鋁、鐵、不鏽鋼及沖壓與壓鑄半成品的未具名廠商
+- 2026年第四季AI伺服器產品的既有出貨客戶
+- 景美普通股第一季處分的交易對象
 website: www.anli-group.com
 tax_id: '53000726'
 incorporated: '2010-06-23'
 listed: '2018-07-02'
 foreign_registration: KY 開曼群島
-as_of: '2026-10-24'
+as_of: '2026-12-29'
 confidence: ai_cross_checked
 has_research: true
 evidence:
-  tw.5223#e1:
-    locator: 公司簡介首段
+  tw.5223#e_ai:
+    locator: 第1頁，第2題
+    published_date: '2025-12-03'
+    publisher: 安力國際股份有限公司
+    quote_check: found
+    title: 2025年12月3日法說會Q&A
+    url: https://www.anli-group.com/sites/default/files/attachments/%E5%AE%89%E5%8A%9B-KY%20251203%E6%B3%95%E8%AA%AA%E6%9C%83QA.pdf#page=1
+  tw.5223#e_apple_end:
+    locator: 第9頁，終端客戶區左上方品牌標誌
+    published_date: '2025-12-03'
+    publisher: 安力國際股份有限公司
+    quote_check: not_found
+    title: 2025年12月3日法說會簡報
+    url: https://www.anli-group.com/sites/default/files/attachments/%E5%AE%89%E5%8A%9B-KY%20%E6%B3%95%E8%AA%AA%E6%9C%83%E7%B0%A1%E5%A0%B1-%E4%B8%AD%E6%96%87%E7%89%88v2_1.pdf#page=10
+  tw.5223#e_apple_parts:
+    locator: 正文首段
+    published_date: '2021-02-25'
+    publisher: 中央通訊社
+    quote_check: found
+    title: 安力-KY客戶開模數大增 法人看好上半年業績
+    url: https://www.cna.com.tw/news/afe/202102250052.aspx
+  tw.5223#e_auto_product:
+    locator: 第8頁，主要產品，車用
+    published_date: '2025-12-03'
+    publisher: 安力國際股份有限公司
+    quote_check: not_found
+    title: 2025年12月3日法說會簡報
+    url: https://www.anli-group.com/sites/default/files/attachments/%E5%AE%89%E5%8A%9B-KY%20%E6%B3%95%E8%AA%AA%E6%9C%83%E7%B0%A1%E5%A0%B1-%E4%B8%AD%E6%96%87%E7%89%88v2_1.pdf#page=9
+  tw.5223#e_auto_share:
+    locator: 第79頁，主要產品之營業比重，車用配件列
+    published_date: '2026-05-15'
+    publisher: 安力國際股份有限公司
+    quote_check: found
+    title: 2025年度年報
+    url: https://www.anli-group.com/sites/default/files/attachments/2025%E5%B9%B4%E5%BA%A6%E5%B9%B4%E5%A0%B1_%E4%B8%AD%E6%96%87%E7%89%8820260424.pdf#page=80
+  tw.5223#e_avc:
+    locator: 第9頁，直接客戶區
+    published_date: '2025-12-03'
+    publisher: 安力國際股份有限公司
+    quote_check: not_found
+    title: 2025年12月3日法說會簡報
+    url: https://www.anli-group.com/sites/default/files/attachments/%E5%AE%89%E5%8A%9B-KY%20%E6%B3%95%E8%AA%AA%E6%9C%83%E7%B0%A1%E5%A0%B1-%E4%B8%AD%E6%96%87%E7%89%88v2_1.pdf#page=10
+  tw.5223#e_cap25:
+    locator: 重大訊息第2至4項，投資方式及金額
+    published_date: '2025-03-10'
+    publisher: 安力國際股份有限公司
+    quote_check: found
+    title: 公告本公司董事會決議參與子公司湖州安力科技有限公司現金增資案
+    url: https://www.anli-group.com/news/breaking-news/577
+  tw.5223#e_cap25_paid:
+    locator: PDF第19頁，合併子公司表附註
     published_date: null
     publisher: 安力國際股份有限公司
     quote_check: found
-    title: 公司簡介
-    url: https://www.anli-group.com/about/57
-  tw.5223#e10:
-    locator: 第17頁，附註四（三）2子公司表；投資公司欄同上為本公司
-    published_date: '2026-08-11'
+    title: 2025年第二季合併財務報告
+    url: https://www.anli-group.com/sites/default/files/attachments/1031%E4%BF%AE%E6%AD%A3-%E3%80%90%E4%B8%8A%E5%82%B3%E6%AA%94%E3%80%91%E9%96%8B%E6%9B%BC%E5%AE%89%E5%8A%9B.2025%E5%90%88%E4%BD%B5%E7%AC%AC%E4%BA%8C%E5%AD%A3.FS_.AllReport%28%E5%90%AB%E9%99%84%E8%A8%BB%E9%99%84%E8%A1%A8%29..pdf#page=19
+  tw.5223#e_cap26:
+    locator: 重大訊息，新增投資方式、金額與受投資公司
+    published_date: '2026-11-12'
     publisher: 安力國際股份有限公司
     quote_check: found
-    title: 2026年第二季合併財務報告
-    url: https://www.anli-group.com/sites/default/files/attachments/%28%E5%A5%97%E5%8D%B0%29%E9%96%8B%E6%9B%BC%E5%AE%89%E5%8A%9B.2026%E5%90%88%E4%BD%B5%E7%AC%AC%E4%BA%8C%E5%AD%A3.20260630.FS_.AllReport.CHT%20%281%29.pdf
-  tw.5223#e11:
-    locator: 第17頁，附註四（三）2子公司表：投資公司及子公司兩欄
-    published_date: '2026-08-11'
+    title: 公告本公司董事會決議參與子公司湖州安力科技有限公司現金增資案
+    url: https://www.anli-group.com/news/breaking-news/681
+  tw.5223#e_coldplate:
+    locator: 正文第2段，公司說明AI伺服器業務
+    published_date: '2026-12-24'
+    publisher: MoneyDJ理財網
+    quote_check: found
+    title: AI伺服器放量，安力-KY明年拚毛利率回20%
+    url: https://m.moneydj.com/news/twStock/c35c0330-0508-4f78-8a7b-f48484ab2234
+  tw.5223#e_compal:
+    locator: 第9頁，直接客戶區
+    published_date: '2025-12-03'
+    publisher: 安力國際股份有限公司
+    quote_check: not_found
+    title: 2025年12月3日法說會簡報
+    url: https://www.anli-group.com/sites/default/files/attachments/%E5%AE%89%E5%8A%9B-KY%20%E6%B3%95%E8%AA%AA%E6%9C%83%E7%B0%A1%E5%A0%B1-%E4%B8%AD%E6%96%87%E7%89%88v2_1.pdf#page=10
+  tw.5223#e_consumer_share:
+    locator: 第79頁，主要產品之營業比重，消費性電子零組件列
+    published_date: '2026-05-15'
     publisher: 安力國際股份有限公司
     quote_check: found
-    title: 2026年第二季合併財務報告
-    url: https://www.anli-group.com/sites/default/files/attachments/%28%E5%A5%97%E5%8D%B0%29%E9%96%8B%E6%9B%BC%E5%AE%89%E5%8A%9B.2026%E5%90%88%E4%BD%B5%E7%AC%AC%E4%BA%8C%E5%AD%A3.20260630.FS_.AllReport.CHT%20%281%29.pdf
-  tw.5223#e12:
-    locator: 第18頁，附註四（三）2子公司表；另見第62頁附表七註1 B
-    published_date: '2026-08-11'
+    title: 2025年度年報
+    url: https://www.anli-group.com/sites/default/files/attachments/2025%E5%B9%B4%E5%BA%A6%E5%B9%B4%E5%A0%B1_%E4%B8%AD%E6%96%87%E7%89%8820260424.pdf#page=80
+  tw.5223#e_customers:
+    locator: 第3頁，公司簡介，客戶群欄
+    published_date: '2025-12-03'
     publisher: 安力國際股份有限公司
     quote_check: found
-    title: 2026年第二季合併財務報告
-    url: https://www.anli-group.com/sites/default/files/attachments/%28%E5%A5%97%E5%8D%B0%29%E9%96%8B%E6%9B%BC%E5%AE%89%E5%8A%9B.2026%E5%90%88%E4%BD%B5%E7%AC%AC%E4%BA%8C%E5%AD%A3.20260630.FS_.AllReport.CHT%20%281%29.pdf
-  tw.5223#e13:
-    locator: 第18頁，附註四（三）2子公司表；另見第62頁附表七註1 C
-    published_date: '2026-08-11'
+    title: 2025年12月3日法說會簡報
+    url: https://www.anli-group.com/sites/default/files/attachments/%E5%AE%89%E5%8A%9B-KY%20%E6%B3%95%E8%AA%AA%E6%9C%83%E7%B0%A1%E5%A0%B1-%E4%B8%AD%E6%96%87%E7%89%88v2_1.pdf#page=4
+  tw.5223#e_drone:
+    locator: 第1頁，第3題
+    published_date: '2026-12-23'
     publisher: 安力國際股份有限公司
     quote_check: found
-    title: 2026年第二季合併財務報告
-    url: https://www.anli-group.com/sites/default/files/attachments/%28%E5%A5%97%E5%8D%B0%29%E9%96%8B%E6%9B%BC%E5%AE%89%E5%8A%9B.2026%E5%90%88%E4%BD%B5%E7%AC%AC%E4%BA%8C%E5%AD%A3.20260630.FS_.AllReport.CHT%20%281%29.pdf
-  tw.5223#e14:
-    locator: 公告標題
+    title: 2026年12月23日線上法人說明會Q&A
+    url: https://www.anli-group.com/sites/default/files/attachments/2026Q%26A-%E4%B8%8A%E5%82%B3%E6%AA%94.pdf
+  tw.5223#e_drone_share:
+    locator: 第1頁，第3題
+    published_date: '2026-12-23'
+    publisher: 安力國際股份有限公司
+    quote_check: found
+    title: 2026年12月23日線上法人說明會Q&A
+    url: https://www.anli-group.com/sites/default/files/attachments/2026Q%26A-%E4%B8%8A%E5%82%B3%E6%AA%94.pdf
+  tw.5223#e_ev:
+    locator: 正文，公司說明車用業務
+    published_date: '2026-05-15'
+    publisher: MoneyDJ理財網
+    quote_check: found
+    title: 安力-KY Q1每股虧0.44元；持續布局新應用領域
+    url: https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=01113e11-f1d3-4795-bf45-b355462e489f
+  tw.5223#e_fcn:
+    locator: 第9頁，直接客戶區
+    published_date: '2025-12-03'
+    publisher: 安力國際股份有限公司
+    quote_check: not_found
+    title: 2025年12月3日法說會簡報
+    url: https://www.anli-group.com/sites/default/files/attachments/%E5%AE%89%E5%8A%9B-KY%20%E6%B3%95%E8%AA%AA%E6%9C%83%E7%B0%A1%E5%A0%B1-%E4%B8%AD%E6%96%87%E7%89%88v2_1.pdf#page=10
+  tw.5223#e_handheld_share:
+    locator: 第79頁，主要產品之營業比重，手持裝置零組件列
+    published_date: '2026-05-15'
+    publisher: 安力國際股份有限公司
+    quote_check: found
+    title: 2025年度年報
+    url: https://www.anli-group.com/sites/default/files/attachments/2025%E5%B9%B4%E5%BA%A6%E5%B9%B4%E5%A0%B1_%E4%B8%AD%E6%96%87%E7%89%8820260424.pdf#page=80
+  tw.5223#e_jingmei_approval:
+    locator: 重大訊息第1至5項，標的、決議日及授權股數
+    published_date: '2026-05-15'
+    publisher: 安力國際股份有限公司
+    quote_check: found
+    title: 更正公告本公司董事會決議處分景美科技(股)公司 普通股
+    url: https://www.anli-group.com/news/breaking-news/662
+  tw.5223#e_jingmei_holding:
+    locator: 附表三，景美科技普通股期末持有股數
+    published_date: '2026-11-13'
+    publisher: 安力國際股份有限公司
+    quote_check: found
+    title: 2026年第三季合併財務報告
+    url: https://www.anli-group.com/sites/default/files/attachments/%28%E5%A5%97%E7%AB%A0%29%E9%96%8B%E6%9B%BC%E5%AE%89%E5%8A%9B.2026%E5%90%88%E4%BD%B5%E7%AC%AC%E4%B8%89%E5%AD%A3.20260930.FS_.AllReport.CHT_.pdf#page=56
+  tw.5223#e_jingmei_range:
+    locator: 重大訊息第5及13項，價格區間及交易方式
+    published_date: '2026-05-15'
+    publisher: 安力國際股份有限公司
+    quote_check: found
+    title: 更正公告本公司董事會決議處分景美科技(股)公司 普通股
+    url: https://www.anli-group.com/news/breaking-news/662
+  tw.5223#e_jingmei_sold:
+    locator: PDF第16頁，附註六（二）第2項，金額單位為新台幣仟元
+    published_date: '2026-05-14'
+    publisher: 安力國際股份有限公司
+    quote_check: found
+    title: 2026年第一季合併財務報告
+    url: https://www.anli-group.com/sites/default/files/attachments/2026%E5%B9%B4%E7%AC%AC%E4%B8%80%E5%AD%A3%E8%B2%A1%E5%8B%99%E5%A0%B1%E8%A1%A8_0.pdf#page=16
+  tw.5223#e_lease24:
+    locator: 重大訊息第1至4項，標的、交易期間與租金
+    published_date: '2024-08-20'
+    publisher: 安力國際股份有限公司
+    quote_check: found
+    title: 本公司董事會決議本公司之子公司湖州安力科技有限公司取得關係人之使用權資產
+    url: https://www.anli-group.com/jp/node/556
+  tw.5223#e_lease24_parties:
+    locator: 2024年8月20日第五屆第十六次會議
+    published_date: null
+    publisher: 安力國際股份有限公司
+    quote_check: found
+    title: 審計委員會
+    url: https://www.anli-group.com/audit_committee
+  tw.5223#e_lease25:
+    locator: 重大訊息，交易單位、價格及金額
+    published_date: '2025-08-19'
+    publisher: 安力國際股份有限公司
+    quote_check: found
+    title: 本公司董事會決議本公司之子公司湖州安力科技有限公司取得關係人之使用權資產
+    url: https://www.anli-group.com/news/breaking-news/618
+  tw.5223#e_lease25_party:
+    locator: 重大訊息，交易相對人
+    published_date: '2025-08-19'
+    publisher: 安力國際股份有限公司
+    quote_check: found
+    title: 本公司董事會決議本公司之子公司湖州安力科技有限公司取得關係人之使用權資產
+    url: https://www.anli-group.com/news/breaking-news/618
+  tw.5223#e_lease26:
+    locator: 重大訊息，租期及付款條件
     published_date: '2026-08-11'
     publisher: 安力國際股份有限公司
     quote_check: found
     title: 本公司董事會決議本公司之子公司湖州安力科技有限公司取得關係人之使用權資產
     url: https://www.anli-group.com/news/breaking-news/675
-  tw.5223#e2:
-    locator: 第1頁，公司簡介：核心製程及產品應用
-    published_date: '2025-12-03'
-    publisher: 安力國際股份有限公司
-    quote_check: found
-    title: 安力國際股份有限公司法人說明會重點記錄
-    url: https://www.anli-group.com/sites/default/files/attachments/%E5%AE%89%E5%8A%9B-KY%2020251203%E6%B3%95%E8%AA%AA%E6%9C%83%E7%B0%A1%E5%A0%B1%E9%87%8D%E9%BB%9E%E7%B4%80%E9%8C%84_0.pdf
-  tw.5223#e3:
-    locator: 第35頁，2025年Q1-Q3營收組成圓餅圖
-    published_date: '2025-12-03'
-    publisher: 安力國際股份有限公司
-    quote_check: found
-    title: 安力-KY 2025年12月3日法說會簡報
-    url: https://www.anli-group.com/sites/default/files/attachments/%E5%AE%89%E5%8A%9B-KY%20%E6%B3%95%E8%AA%AA%E6%9C%83%E7%B0%A1%E5%A0%B1-%E4%B8%AD%E6%96%87%E7%89%88v2_2.pdf
-  tw.5223#e4:
-    locator: 第1頁，Q2回答
-    published_date: '2025-12-03'
-    publisher: 安力國際股份有限公司
-    quote_check: found
-    title: 安力國際股份有限公司線上法人說明會Q&A
-    url: https://www.anli-group.com/sites/default/files/attachments/%E5%AE%89%E5%8A%9B-KY%20251203%E6%B3%95%E8%AA%AA%E6%9C%83QA.pdf
-  tw.5223#e5:
-    locator: 產品AP21025，分類汽車零件、製程壓鑄
-    published_date: null
-    publisher: 安力國際股份有限公司
-    quote_check: not_found
-    title: 汽車零件
-    url: https://www.anli-group.com/product/car
-  tw.5223#e6:
-    locator: 產品AP21009，分類汽車零件、製程壓鑄
-    published_date: null
-    publisher: 安力國際股份有限公司
-    quote_check: not_found
-    title: 汽車零件
-    url: https://www.anli-group.com/product/car
-  tw.5223#e7:
-    locator: 產品AD；分類半導體，次分類CNC
-    published_date: null
-    publisher: 安力國際股份有限公司
-    quote_check: not_found
-    title: 探針卡治具
-    url: https://www.anli-group.com/product/bandaoti-cnc/600
-  tw.5223#e8:
-    locator: 產品HS22113、HS22112、HS22114，製程分類CNC
-    published_date: null
-    publisher: 安力國際股份有限公司
-    quote_check: not_found
-    title: 無人機
-    url: https://www.anli-group.com/product/wrj
-  tw.5223#e9:
-    locator: 第17頁，附註四（三）2子公司表；投資公司欄為本公司
+  tw.5223#e_lease26_party:
+    locator: 重大訊息第5至6項，金額及交易相對人
     published_date: '2026-08-11'
+    publisher: 公開資訊觀測站，MoneyDJ理財網刊載
+    quote_check: found
+    title: 安力-KY 本公司董事會決議本公司之子公司湖州安力科技有限公司取得關係人之使用權資產
+    url: https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=3ab31e21-2690-4036-a6c6-6aeca9af3ff4
+  tw.5223#e_modules:
+    locator: 第8頁，模組與組裝廠欄
+    published_date: '2024-12-20'
     publisher: 安力國際股份有限公司
     quote_check: found
-    title: 2026年第二季合併財務報告
-    url: https://www.anli-group.com/sites/default/files/attachments/%28%E5%A5%97%E5%8D%B0%29%E9%96%8B%E6%9B%BC%E5%AE%89%E5%8A%9B.2026%E5%90%88%E4%BD%B5%E7%AC%AC%E4%BA%8C%E5%AD%A3.20260630.FS_.AllReport.CHT%20%281%29.pdf
+    title: 2024年12月20日法說會簡報
+    url: https://www.anli-group.com/sites/default/files/attachments/%E5%AE%89%E5%8A%9B-KY%2020241220%E6%B3%95%E8%AA%AA%E6%9C%83%E7%B0%A1%E5%A0%B1%E4%B8%AD%E6%96%87%E7%89%88%20.pdf#page=9
+  tw.5223#e_ncci_name:
+    locator: 2021年公司簡稱變更
+    published_date: null
+    publisher: 尼得科超眾科技股份有限公司
+    quote_check: found
+    title: 發展沿革
+    url: https://www.ccic.com.tw/about/2
+  tw.5223#e_pc:
+    locator: PDF第13頁，營收組合
+    published_date: '2026-12-23'
+    publisher: 安力國際股份有限公司
+    quote_check: found
+    title: 2026年12月23日法人說明會簡報
+    url: https://www.anli-group.com/sites/default/files/attachments/%E5%AE%89%E5%8A%9B-KY%20%E6%B3%95%E8%AA%AA%E6%9C%83%E7%B0%A1%E5%A0%B1-2026V3.pdf#page=13
+  tw.5223#e_position:
+    locator: 第5頁，筆電供應鏈圖
+    published_date: '2025-12-03'
+    publisher: 安力國際股份有限公司
+    quote_check: found
+    title: 2025年12月3日法說會簡報
+    url: https://www.anli-group.com/sites/default/files/attachments/%E5%AE%89%E5%8A%9B-KY%20%E6%B3%95%E8%AA%AA%E6%9C%83%E7%B0%A1%E5%A0%B1-%E4%B8%AD%E6%96%87%E7%89%88v2_1.pdf#page=6
+  tw.5223#e_probe:
+    locator: 產品名稱
+    published_date: null
+    publisher: 安力國際股份有限公司
+    quote_check: found
+    title: 探針卡補強板
+    url: https://www.anli-group.com/product/bandaoti-cnc/599
+  tw.5223#e_process:
+    locator: PDF第73頁，產品創新
+    published_date: null
+    publisher: 安力國際股份有限公司
+    quote_check: found
+    title: 2025年度永續報告書
+    url: https://www.anli-group.com/sites/default/files/attachments/%E5%AE%89%E5%8A%9B-KY%202025%E5%B9%B4%E5%BA%A6%E6%B0%B8%E7%BA%8C%E5%A0%B1%E5%91%8A%E6%9B%B8.pdf#page=73
+  tw.5223#e_product_use:
+    locator: PDF第73頁，產品應用
+    published_date: null
+    publisher: 安力國際股份有限公司
+    quote_check: found
+    title: 2025年度永續報告書
+    url: https://www.anli-group.com/sites/default/files/attachments/%E5%AE%89%E5%8A%9B-KY%202025%E5%B9%B4%E5%BA%A6%E6%B0%B8%E7%BA%8C%E5%A0%B1%E5%91%8A%E6%9B%B8.pdf#page=73
+  tw.5223#e_server:
+    locator: 第1頁，第2題
+    published_date: '2026-12-23'
+    publisher: 安力國際股份有限公司
+    quote_check: found
+    title: 2026年12月23日線上法人說明會Q&A
+    url: https://www.anli-group.com/sites/default/files/attachments/2026Q%26A-%E4%B8%8A%E5%82%B3%E6%AA%94.pdf
+  tw.5223#e_server_product:
+    locator: 第1頁，第2題
+    published_date: '2026-12-23'
+    publisher: 安力國際股份有限公司
+    quote_check: found
+    title: 2026年12月23日線上法人說明會Q&A
+    url: https://www.anli-group.com/sites/default/files/attachments/2026Q%26A-%E4%B8%8A%E5%82%B3%E6%AA%94.pdf
+  tw.5223#e_sub_chongqing:
+    locator: 第15頁，合併子公司表，巨昊（重慶）兩列
+    published_date: '2026-11-13'
+    publisher: 安力國際股份有限公司
+    quote_check: found
+    title: 2026年第三季合併財務報告
+    url: https://www.anli-group.com/sites/default/files/attachments/%28%E5%A5%97%E7%AB%A0%29%E9%96%8B%E6%9B%BC%E5%AE%89%E5%8A%9B.2026%E5%90%88%E4%BD%B5%E7%AC%AC%E4%B8%89%E5%AD%A3.20260930.FS_.AllReport.CHT_.pdf#page=15
+  tw.5223#e_sub_hk_anli:
+    locator: 第14頁，合併子公司表，Anli International Holdings Limited列
+    published_date: '2026-11-13'
+    publisher: 安力國際股份有限公司
+    quote_check: found
+    title: 2026年第三季合併財務報告
+    url: https://www.anli-group.com/sites/default/files/attachments/%28%E5%A5%97%E7%AB%A0%29%E9%96%8B%E6%9B%BC%E5%AE%89%E5%8A%9B.2026%E5%90%88%E4%BD%B5%E7%AC%AC%E4%B8%89%E5%AD%A3.20260930.FS_.AllReport.CHT_.pdf#page=14
+  tw.5223#e_sub_hk_kuanghe:
+    locator: 第14頁，合併子公司表，Kuanghe Co., Limited列
+    published_date: '2026-11-13'
+    publisher: 安力國際股份有限公司
+    quote_check: found
+    title: 2026年第三季合併財務報告
+    url: https://www.anli-group.com/sites/default/files/attachments/%28%E5%A5%97%E7%AB%A0%29%E9%96%8B%E6%9B%BC%E5%AE%89%E5%8A%9B.2026%E5%90%88%E4%BD%B5%E7%AC%AC%E4%B8%89%E5%AD%A3.20260930.FS_.AllReport.CHT_.pdf#page=14
+  tw.5223#e_sub_huzhou:
+    locator: 第14至15頁，合併子公司表，湖州安力兩列
+    published_date: '2026-11-13'
+    publisher: 安力國際股份有限公司
+    quote_check: found
+    title: 2026年第三季合併財務報告
+    url: https://www.anli-group.com/sites/default/files/attachments/%28%E5%A5%97%E7%AB%A0%29%E9%96%8B%E6%9B%BC%E5%AE%89%E5%8A%9B.2026%E5%90%88%E4%BD%B5%E7%AC%AC%E4%B8%89%E5%AD%A3.20260930.FS_.AllReport.CHT_.pdf#page=15
+  tw.5223#e_sub_kunshan_kuanghe:
+    locator: 第15頁，合併子公司表，昆山廣禾兩列
+    published_date: '2026-11-13'
+    publisher: 安力國際股份有限公司
+    quote_check: found
+    title: 2026年第三季合併財務報告
+    url: https://www.anli-group.com/sites/default/files/attachments/%28%E5%A5%97%E7%AB%A0%29%E9%96%8B%E6%9B%BC%E5%AE%89%E5%8A%9B.2026%E5%90%88%E4%BD%B5%E7%AC%AC%E4%B8%89%E5%AD%A3.20260930.FS_.AllReport.CHT_.pdf#page=15
+  tw.5223#e_sub_xinli:
+    locator: 第14頁，合併子公司表，昆山新力精密五金有限公司列
+    published_date: '2026-11-13'
+    publisher: 安力國際股份有限公司
+    quote_check: found
+    title: 2026年第三季合併財務報告
+    url: https://www.anli-group.com/sites/default/files/attachments/%28%E5%A5%97%E7%AB%A0%29%E9%96%8B%E6%9B%BC%E5%AE%89%E5%8A%9B.2026%E5%90%88%E4%BD%B5%E7%AC%AC%E4%B8%89%E5%AD%A3.20260930.FS_.AllReport.CHT_.pdf#page=14
+  tw.5223#e_systems:
+    locator: 第8頁，系統廠欄
+    published_date: '2024-12-20'
+    publisher: 安力國際股份有限公司
+    quote_check: found
+    title: 2024年12月20日法說會簡報
+    url: https://www.anli-group.com/sites/default/files/attachments/%E5%AE%89%E5%8A%9B-KY%2020241220%E6%B3%95%E8%AA%AA%E6%9C%83%E7%B0%A1%E5%A0%B1%E4%B8%AD%E6%96%87%E7%89%88%20.pdf#page=9
+  tw.5223#e_thermal:
+    locator: 第80頁，產業概況
+    published_date: '2026-05-15'
+    publisher: 安力國際股份有限公司
+    quote_check: found
+    title: 2025年度年報
+    url: https://www.anli-group.com/sites/default/files/attachments/2025%E5%B9%B4%E5%BA%A6%E5%B9%B4%E5%A0%B1_%E4%B8%AD%E6%96%87%E7%89%8820260424.pdf#page=81

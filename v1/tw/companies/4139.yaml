@@ -26,41 +26,122 @@ chain_stage:
   stage_name: 通路與醫療服務
   tier: downstream
 primary_chain_position: downstream
-summary_short: 透過集團經營連鎖中醫、社區醫療及醫管教育，另銷售中藥材與保健品。
-summary_long: 馬光-KY透過集團經營中醫及社區醫療服務，主要收入來自新加坡連鎖中醫，服務涵蓋中醫診療、骨傷推拿與婦幼照護。2025年新加坡連鎖中醫占營收65.86%，天津連鎖社區醫療占23.38%，新加坡醫管培訓及教育占7.52%，其他業務占3.24%。天津業務提供中西醫診療、牙科及慢病管理；集團另銷售中藥材與保健品，並提供醫管培訓及教育服務。天津馬光醫療管理有限公司為其子公司。
+summary_short: 主要靠新加坡連鎖中醫診療取得營收，另經營天津社區醫療、馬來西亞中醫診所及醫管培訓。
+summary_long: 馬光保健控股的主要營收來自新加坡連鎖中醫，2025年度占合併營收65.86%。新加坡診所提供一般中醫、婦幼及骨傷專科服務，並販售中藥材與保健品。天津馬光經營社區門診，提供中西醫家醫、口腔診療及糖尿病慢病管理。集團也在馬來西亞新山經營中醫診所，2026年12月法說揭露當地已有三處據點。其他業務包括新加坡醫管培訓與教育，以及在台灣銷售科學中藥給台灣馬光醫療網。
 segments:
 - evidence_ids:
-  - e2
-  id: sg_tcm
+  - e01
+  - e06
+  id: singapore_tcm
   name: 新加坡連鎖中醫
   period: '2025'
   revenue_share_pct: 65.86
 - evidence_ids:
-  - e3
+  - e02
+  - e07
   id: tianjin_healthcare
   name: 天津連鎖社區醫療
   period: '2025'
   revenue_share_pct: 23.38
 - evidence_ids:
-  - e4
-  id: sg_education
+  - e03
+  - e19
+  id: singapore_education
   name: 新加坡醫管培訓及教育
   period: '2025'
   revenue_share_pct: 7.52
 - evidence_ids:
-  - e5
+  - e04
   id: other
   name: 其他
   period: '2025'
   revenue_share_pct: 3.24
+- evidence_ids:
+  - e08
+  id: malaysia_tcm
+  name: 馬來西亞連鎖中醫
+  period: 2026-Q3
+  revenue_share_pct: null
 relations:
-  subsidiaries:
-  - as_of: '2025-12-31'
+  customers:
+  - as_of: '2025-04-30'
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 新加坡子公司
+    detail: 科學中藥採購
     details:
-    - 新加坡子公司
+    - 科學中藥採購
+    edge: e3db7f2f672ae
+    evidence_level: primary
+    id: org.taiwan-ma-kuang-medical-network
+    name: 台灣馬光醫療網
+    ranking_basis: disclosed
+    share_basis: revenue
+    share_pct: 5
+    weight: 1
+  partners:
+  - as_of: '2025-01-07'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 中醫繼續教育與遠距會診
+    details:
+    - 中醫繼續教育與遠距會診
+    edge: ede2146353ba6
+    evidence_level: primary
+    id: org.china-medical-university-hospital
+    name: 中國醫藥大學附設醫院
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-09-01'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 企業員工醫療福利網絡
+    details:
+    - 企業員工醫療福利網絡
+    edge: e94f482722d18
+    evidence_level: primary
+    id: org.mednefits
+    name: Mednefits
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2025-02-24'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 馬來西亞中醫中心專業培訓與營運支援
+    details:
+    - 馬來西亞中醫中心專業培訓與營運支援
+    edge: ef8a3536c374b
+    evidence_level: primary
+    id: org.wong-yiu-nam-malaysia
+    name: Wong Yiu Nam (Malaysia) Sdn Bhd
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  subsidiaries:
+  - as_of: '2026-11-06'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 全資控股子公司及清算決議
+    details:
+    - 全資控股子公司及清算決議
+    edge: e94ded89fa718
+    evidence_level: primary
+    id: org.hua-kuang-medical-holding
+    name: HUA KUANG MEDICAL HOLDING LIMITED
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2025-04-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 新加坡連鎖中醫營運子公司
+    details:
+    - 新加坡連鎖中醫營運子公司
     edge: ef1934fd5693e
     evidence_level: primary
     id: org.ma-kuang-chinese-medicine-research-centre
@@ -69,12 +150,68 @@ relations:
     share_basis: null
     share_pct: null
     weight: 1
-  - as_of: '2025-12-31'
+  - as_of: '2026-11-06'
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 天津子公司
+    detail: 新加坡控股及顧問管理子公司
     details:
-    - 天津子公司
+    - 新加坡控股及顧問管理子公司
+    edge: e2fdbf705da1e
+    evidence_level: primary
+    id: org.ma-kuang-healthcare-group
+    name: MA KUANG HEALTHCARE GROUP PTE. LTD.
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2024-04-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 新加坡直接投資控股子公司
+    details:
+    - 新加坡直接投資控股子公司
+    edge: ee4a13fd52520
+    evidence_level: primary
+    id: org.ma-kuang-healthcare-management
+    name: MA KUANG HEALTHCARE MANAGEMENT PTE. LTD.
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-03-12'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 台灣藥品買賣孫公司
+    details:
+    - 台灣藥品買賣孫公司
+    edge: e3542f49bc8a7
+    evidence_level: primary
+    id: org.ma-kuang-international-development
+    name: 馬光國際開發股份有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2024-04-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 新加坡醫管培訓子公司
+    details:
+    - 新加坡醫管培訓子公司
+    edge: eb763d2df5d35
+    evidence_level: primary
+    id: org.sgp-international-management-academy
+    name: SGP INTERNATIONAL MANAGEMENT ACADEMY PTE. LTD.
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-12-11'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 天津連鎖社區醫療子公司
+    details:
+    - 天津連鎖社區醫療子公司
     edge: ecfb00c4a0772
     evidence_level: primary
     id: org.tianjin-ma-kuang-medical-management
@@ -83,89 +220,334 @@ relations:
     share_basis: null
     share_pct: null
     weight: 1
+  - as_of: '2024-04-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 新加坡中藥材銷售子公司
+    details:
+    - 新加坡中藥材銷售子公司
+    edge: e91d6df668336
+    evidence_level: primary
+    id: org.wong-yiu-nam-singapore
+    name: 黃耀南藥行私人有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  suppliers:
+  - as_of: '2025-04-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 科學中藥採購合約
+    details:
+    - 科學中藥採購合約
+    edge: ed530202b9306
+    evidence_level: primary
+    id: org.chuang-song-zong-pharmaceutical
+    name: 莊松榮製藥廠有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  transactions:
+  - amount: null
+    as_of: '2024-12-14'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 天津馬光及新加坡MKS股權轉讓意向書
+    details:
+    - 天津馬光及新加坡MKS股權轉讓意向書
+    edge: e955e7c23189e
+    event_date: '2024-12-14'
+    events:
+    - amount: null
+      detail: 天津馬光及新加坡MKS股權轉讓意向書
+      event_date: '2024-12-14'
+    evidence_level: primary
+    id: org.guangdong-gushengtang-health-technology
+    name: 廣東固生堂中醫養生健康科技股份有限公司
+    ranking_basis: unranked
+    role: seller
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: null
+    as_of: '2026-03-16'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 擬出售華光股權，洽談未成
+    details:
+    - 擬出售華光股權，洽談未成
+    edge: ec2a0cccbe9f9
+    event_date: '2025-12-11'
+    events:
+    - amount: null
+      detail: 擬出售華光股權，洽談未成
+      event_date: '2025-12-11'
+    evidence_level: primary
+    id: org.wang-long-investment
+    name: 旺隆投資企業股份有限公司
+    ranking_basis: unranked
+    role: seller
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: 新台幣104,811仟元
+    as_of: '2026-07-10'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 孫公司處分展望亞洲科技持股
+    details:
+    - 孫公司處分展望亞洲科技持股
+    edge: e4f669e91b231
+    event_date: '2026-06-16'
+    events:
+    - amount: 新台幣104,811仟元
+      detail: 孫公司處分展望亞洲科技持股
+      event_date: '2026-06-16'
+    evidence_level: primary
+    id: tw.3716
+    name: 中化控股
+    ranking_basis: unranked
+    role: seller
+    share_basis: null
+    share_pct: null
+    weight: 1
+unresolved_mentions:
+- 2024年度年報以A、B、C、D代稱的進貨廠商
+- 連鎖診所的一般就診民眾
+- 2024年12月股權轉讓意向書所稱廣東固生堂的關聯企業
+- Mednefits特約服務所涵蓋的企業客戶
 website: https://mk-healthcare.com/
 tax_id: '28993894'
 incorporated: '2009-07-14'
 listed: '2011-04-29'
 foreign_registration: KY 開曼群島
-as_of: '2026-10-23'
+as_of: '2026-12-29'
 confidence: ai_cross_checked
 has_research: true
 evidence:
-  tw.4139#e10:
-    locator: 印刷第40頁，114年12月31日綜合持股比例表，本公司投資欄
-    published_date: '2026-04-30'
-    publisher: 馬光保健控股股份有限公司
-    quote_check: found
-    title: 2025年度年報
-    url: https://mk-healthcare.com/storage/ShareHolder/20260806/lvKgRjSipcVNN60zPWvEo7RciDq1zqNKU3JfvF6x.pdf
-  tw.4139#e11:
-    locator: 印刷第40頁，114年12月31日綜合持股比例表，本公司投資欄；公司名稱原文誤植為管裡
-    published_date: '2026-04-30'
-    publisher: 馬光保健控股股份有限公司
-    quote_check: found
-    title: 2025年度年報
-    url: https://mk-healthcare.com/storage/ShareHolder/20260806/lvKgRjSipcVNN60zPWvEo7RciDq1zqNKU3JfvF6x.pdf
-  tw.4139#e12:
-    locator: 印刷第71頁，各關係企業基本資料，公司名稱欄
-    published_date: '2026-04-30'
-    publisher: 馬光保健控股股份有限公司
-    quote_check: found
-    title: 2025年度年報
-    url: https://mk-healthcare.com/storage/ShareHolder/20260806/lvKgRjSipcVNN60zPWvEo7RciDq1zqNKU3JfvF6x.pdf
-  tw.4139#e2:
-    locator: 印刷第47頁，營業比重表，新加坡連鎖中醫列，114年度金額（新臺幣仟元）及占比
-    published_date: '2026-04-30'
-    publisher: 馬光保健控股股份有限公司
-    quote_check: found
-    title: 2025年度年報
-    url: https://mk-healthcare.com/storage/ShareHolder/20260806/lvKgRjSipcVNN60zPWvEo7RciDq1zqNKU3JfvF6x.pdf
-  tw.4139#e3:
-    locator: 印刷第47頁，營業比重表，天津連鎖社區醫療列，114年度金額（新臺幣仟元）及占比
-    published_date: '2026-04-30'
-    publisher: 馬光保健控股股份有限公司
-    quote_check: found
-    title: 2025年度年報
-    url: https://mk-healthcare.com/storage/ShareHolder/20260806/lvKgRjSipcVNN60zPWvEo7RciDq1zqNKU3JfvF6x.pdf
-  tw.4139#e4:
-    locator: 印刷第47頁，營業比重表，新加坡醫管培訓及教育列，114年度金額（新臺幣仟元）及占比
-    published_date: '2026-04-30'
-    publisher: 馬光保健控股股份有限公司
-    quote_check: found
-    title: 2025年度年報
-    url: https://mk-healthcare.com/storage/ShareHolder/20260806/lvKgRjSipcVNN60zPWvEo7RciDq1zqNKU3JfvF6x.pdf
-  tw.4139#e5:
-    locator: 印刷第47頁，營業比重表，其他列，114年度金額（新臺幣仟元）及占比
-    published_date: '2026-04-30'
-    publisher: 馬光保健控股股份有限公司
-    quote_check: found
-    title: 2025年度年報
-    url: https://mk-healthcare.com/storage/ShareHolder/20260806/lvKgRjSipcVNN60zPWvEo7RciDq1zqNKU3JfvF6x.pdf
-  tw.4139#e6:
-    locator: 新加坡馬光介紹
+  tw.4139#e01:
+    locator: 營收分布－產品組合－114年度，新加坡連鎖中醫列
+    published_date: null
+    publisher: Treelazy
+    quote_check: not_found
+    title: 4139 馬光-KY 年報查詢
+    url: https://stock.treelazy.com/stock/4139
+  tw.4139#e02:
+    locator: 營收分布－產品組合－114年度，天津連鎖社區醫療列
+    published_date: null
+    publisher: Treelazy
+    quote_check: not_found
+    title: 4139 馬光-KY 年報查詢
+    url: https://stock.treelazy.com/stock/4139
+  tw.4139#e03:
+    locator: 營收分布－產品組合－114年度，新加坡醫管培訓及教育列
+    published_date: null
+    publisher: Treelazy
+    quote_check: not_found
+    title: 4139 馬光-KY 年報查詢
+    url: https://stock.treelazy.com/stock/4139
+  tw.4139#e04:
+    locator: 營收分布－產品組合－114年度，其他列
+    published_date: null
+    publisher: Treelazy
+    quote_check: not_found
+    title: 4139 馬光-KY 年報查詢
+    url: https://stock.treelazy.com/stock/4139
+  tw.4139#e05:
+    locator: 首頁公司簡介
     published_date: null
     publisher: 馬光保健控股股份有限公司
     quote_check: found
-    title: 業務項目－新加坡馬光
-    url: https://mk-healthcare.com/projectshow/1?hl=zh_TW
-  tw.4139#e7:
-    locator: 天津馬光服務項目條列
-    published_date: null
-    publisher: 馬光保健控股股份有限公司
-    quote_check: found
-    title: 業務項目－天津馬光
-    url: https://mk-healthcare.com/projectshow/2?hl=zh_TW
-  tw.4139#e8:
-    locator: 印刷第47頁，本公司及子公司所營業務之主要內容，新加坡地區
-    published_date: '2026-04-30'
-    publisher: 馬光保健控股股份有限公司
-    quote_check: found
-    title: 2025年度年報
-    url: https://mk-healthcare.com/storage/ShareHolder/20260806/lvKgRjSipcVNN60zPWvEo7RciDq1zqNKU3JfvF6x.pdf
-  tw.4139#e9:
-    locator: 關於我們，主要營運項目
-    published_date: null
-    publisher: 馬光保健控股股份有限公司
-    quote_check: found
-    title: 馬光保健集團官網
+    title: 馬光保健集團
     url: https://mk-healthcare.com/?hl=zh_TW
+  tw.4139#e06:
+    locator: 第10頁，新加坡業務介紹
+    published_date: '2026-12-11'
+    publisher: 馬光保健控股股份有限公司
+    quote_check: found
+    title: 馬光2026年第三季法人說明會簡報
+    url: https://mopsov.twse.com.tw/server-java/FileDownLoad?fileName=413920261211M001.pdf&filePath=%2Fhome%2Fhtml%2Fnas%2FSTR%2F&functionName=t100sb02_1&step=9
+  tw.4139#e07:
+    locator: 第18頁，天津業務介紹
+    published_date: '2026-12-11'
+    publisher: 馬光保健控股股份有限公司
+    quote_check: found
+    title: 馬光2026年第三季法人說明會簡報
+    url: https://mopsov.twse.com.tw/server-java/FileDownLoad?fileName=413920261211M001.pdf&filePath=%2Fhome%2Fhtml%2Fnas%2FSTR%2F&functionName=t100sb02_1&step=9
+  tw.4139#e08:
+    locator: 第14頁，馬來西亞業務介紹
+    published_date: '2026-12-11'
+    publisher: 馬光保健控股股份有限公司
+    quote_check: found
+    title: 馬光2026年第三季法人說明會簡報
+    url: https://mopsov.twse.com.tw/server-java/FileDownLoad?fileName=413920261211M001.pdf&filePath=%2Fhome%2Fhtml%2Fnas%2FSTR%2F&functionName=t100sb02_1&step=9
+  tw.4139#e09:
+    locator: 印刷頁51，市場及產銷概況，第2項客戶揭露
+    published_date: '2025-04-30'
+    publisher: 馬光保健控股股份有限公司
+    quote_check: found
+    title: 馬光保健控股113年度年報
+    url: https://mk-healthcare.com/storage/ShareHolder/20250709/m9H6ILAQZxEs65vHWZxUKyWg78AGbQsBR8PkaOY7.pdf#page=55
+  tw.4139#e10:
+    locator: 印刷頁55，重要契約，兩筆莊松榮製藥廠合約
+    published_date: '2025-04-30'
+    publisher: 馬光保健控股股份有限公司
+    quote_check: found
+    title: 馬光保健控股113年度年報
+    url: https://mk-healthcare.com/storage/ShareHolder/20250709/m9H6ILAQZxEs65vHWZxUKyWg78AGbQsBR8PkaOY7.pdf#page=59
+  tw.4139#e13:
+    locator: 11月6日21時45分公告，第2至5點
+    published_date: '2026-11-06'
+    publisher: 公開資訊觀測站（ToAlpha轉載）
+    quote_check: found
+    title: 馬光-KY重大訊息：董事會通過華光清算及集團組織重組架構案
+    url: https://toalpha.tw/stock/4139
+  tw.4139#e14:
+    locator: 第2點及第5點第1款
+    published_date: '2025-12-11'
+    publisher: 公開資訊觀測站（第一銀行轉載）
+    quote_check: found
+    title: 馬光-KY代子公司華光公告董事會授權簽訂股權轉讓意向書
+    url: https://wealth.firstbank.com.tw/investment-tips/trend-insight/news/news-detail?id=%7BD763BD1A-63A8-47CD-8173-BD684140C307%7D
+  tw.4139#e15:
+    locator: 合併財務報告附註，編製主體表，MKH投資天津馬光列
+    published_date: '2024-04-30'
+    publisher: 馬光保健控股股份有限公司
+    quote_check: found
+    title: 馬光保健控股112年度年報
+    url: https://mk-healthcare.com/storage/ShareHolder/20240628/w6CKoMOGaId0qC1VXaj2rjItopw9huatihcczbEQ.pdf#page=81
+  tw.4139#e16:
+    locator: 合併財務報告附註，編製主體表，本公司投資MKHM列
+    published_date: '2024-04-30'
+    publisher: 馬光保健控股股份有限公司
+    quote_check: found
+    title: 馬光保健控股112年度年報
+    url: https://mk-healthcare.com/storage/ShareHolder/20240628/w6CKoMOGaId0qC1VXaj2rjItopw9huatihcczbEQ.pdf#page=81
+  tw.4139#e17:
+    locator: 合併財務報告附註，編製主體表，MKHM投資MKS列
+    published_date: '2024-04-30'
+    publisher: 馬光保健控股股份有限公司
+    quote_check: found
+    title: 馬光保健控股112年度年報
+    url: https://mk-healthcare.com/storage/ShareHolder/20240628/w6CKoMOGaId0qC1VXaj2rjItopw9huatihcczbEQ.pdf#page=81
+  tw.4139#e18:
+    locator: 合併財務報告附註，編製主體表，MKHM投資黃耀南藥行列
+    published_date: '2024-04-30'
+    publisher: 馬光保健控股股份有限公司
+    quote_check: found
+    title: 馬光保健控股112年度年報
+    url: https://mk-healthcare.com/storage/ShareHolder/20240628/w6CKoMOGaId0qC1VXaj2rjItopw9huatihcczbEQ.pdf#page=81
+  tw.4139#e19:
+    locator: 合併財務報告附註，編製主體表，MKHM投資SIMA列
+    published_date: '2024-04-30'
+    publisher: 馬光保健控股股份有限公司
+    quote_check: found
+    title: 馬光保健控股112年度年報
+    url: https://mk-healthcare.com/storage/ShareHolder/20240628/w6CKoMOGaId0qC1VXaj2rjItopw9huatihcczbEQ.pdf#page=82
+  tw.4139#e20:
+    locator: 合併財務報告附註，編製主體表，MKHM投資馬光國際列
+    published_date: '2024-04-30'
+    publisher: 馬光保健控股股份有限公司
+    quote_check: found
+    title: 馬光保健控股112年度年報
+    url: https://mk-healthcare.com/storage/ShareHolder/20240628/w6CKoMOGaId0qC1VXaj2rjItopw9huatihcczbEQ.pdf#page=81
+  tw.4139#e21:
+    locator: 合作公告內文及合作項目
+    published_date: '2025-01-07'
+    publisher: 新加坡馬光中醫
+    quote_check: found
+    title: 中國醫藥大學附設醫院與馬光保健集團強強聯手，共創中醫新未來！
+    url: https://makuang.com.sg/en/cmuh-and-ma-kuang-tcm-2/
+  tw.4139#e22:
+    locator: 第1頁，公告摘要
+    published_date: '2025-02-24'
+    publisher: SEG International Bhd
+    quote_check: found
+    title: Launch of Traditional Chinese Medicine Centre under SEGi Healthcare Division
+    url: https://segi.investor.net.my/wp-content/uploads/2025/08/23.pdf#page=1
+  tw.4139#e23:
+    locator: 第1頁，第3節 WYN TCM Medical Centre
+    published_date: '2025-02-24'
+    publisher: SEG International Bhd
+    quote_check: found
+    title: Launch of Traditional Chinese Medicine Centre under SEGi Healthcare Division：公告附件
+    url: https://newsfile.futunn.com/public/NN-PersistNoticeAttachment/7781/20250224/MYX/MYX_3526248_155569.pdf#page=1
+  tw.4139#e24:
+    locator: 公告首段及適用診所
+    published_date: '2026-08-28'
+    publisher: 馬來西亞馬光中醫
+    quote_check: found
+    title: Ma Kuang TCM Malaysia Is Now a Mednefits TCM Panel Clinic
+    url: https://makuang.com.my/en/ma-kuang-tcm-malaysia-is-now-a-mednefits-tcm-panel-clinic/
+  tw.4139#e25:
+    locator: 2026年3月12日公告，第2點接受資金貸與之馬光國際
+    published_date: '2026-03-12'
+    publisher: 公開資訊觀測站（StockGo轉載MoneyDJ）
+    quote_check: found
+    title: 馬光-KY依公開發行公司資金貸與及背書保證處理準則公告
+    url: https://stockgo.tw/stock/4139/
+  tw.4139#e26:
+    locator: 第5點第2款，MKHM所簽意向書
+    published_date: '2024-12-16'
+    publisher: 公開資訊觀測站（MoneyDJ轉載）
+    quote_check: found
+    title: 馬光-KY：MKH及MKHM簽訂股權轉讓意向書
+    url: https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=742982be-0a1e-4309-9cd8-f2c90268d9bf
+  tw.4139#e27:
+    locator: 4139於16時31分公告，第1至5點
+    published_date: '2026-06-16'
+    publisher: 公開資訊觀測站（藥聞社轉載）
+    quote_check: found
+    title: 馬光-KY代孫公司馬光國際開發公告處分有價證券
+    url: https://drugnews.com.tw/filings/daily/2026-06-16.html
+  tw.4139#e28:
+    locator: 交易補充公告，第5至6點
+    published_date: '2026-07-10'
+    publisher: 公開資訊觀測站（環球生技月刊轉載）
+    quote_check: found
+    title: 馬光國際開發處分展望亞洲科技436,712股（補充）
+    url: https://news.gbimonthly.com/tw/invest/show.php?kind=21&num=88166
+  tw.4139#e29:
+    locator: 第6點，交易相對人
+    published_date: '2026-07-10'
+    publisher: 公開資訊觀測站（鉅亨網轉載）
+    quote_check: found
+    title: 馬光-KY代孫公司馬光國際開發公告處分有價證券（補充）
+    url: https://news.cnyes.com/news/id/6530707
+  tw.4139#e30:
+    locator: 第2點，契約或承諾相對人
+    published_date: '2024-12-14'
+    publisher: 公開資訊觀測站（銀行證券資料庫轉載）
+    quote_check: unreachable
+    title: 馬光-KY代子公司MKH及MKHM公告簽訂股權轉讓意向書
+    url: https://www.1458.com.tw/newsD421305.html
+  tw.4139#e31:
+    locator: 第5點第2款，旺隆洽談進度
+    published_date: '2026-03-16'
+    publisher: 公開資訊觀測站（環球生技月刊轉載）
+    quote_check: found
+    title: 馬光-KY董事會改授權董事長簽訂華光股權轉讓意向書（補充）
+    url: https://news.gbimonthly.com/tw/invest/show.php?num=84612
+  tw.4139#e32:
+    locator: 公告第3至4點及定價說明
+    published_date: '2025-06-27'
+    publisher: 公開資訊觀測站（第一銀行轉載）
+    quote_check: found
+    title: 馬光-KY董事會決議114年第一次私募126萬股案
+    url: https://wealth.firstbank.com.tw/investment-tips/trend-insight/news/news-detail?id=%7B76CEFDCC-5C3D-4DF7-AA77-115FF5C4A177%7D
+  tw.4139#e33:
+    locator: 公告第3至4點及第12點
+    published_date: '2025-11-06'
+    publisher: 公開資訊觀測站（環球生技月刊轉載）
+    quote_check: found
+    title: 馬光-KY董事會決議114年第二次私募120萬股案
+    url: https://news.gbimonthly.com/tw/invest/show.php?num=81399
+  tw.4139#e34:
+    locator: 第4點第2款，實際發行股數與募資總額
+    published_date: '2026-05-07'
+    publisher: 公開資訊觀測站（MoneyDJ轉載）
+    quote_check: found
+    title: 馬光-KY董事會決議不繼續辦理私募普通股剩餘股數案
+    url: https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=5d5231aa-7e0a-4c77-9633-d32b326460c4

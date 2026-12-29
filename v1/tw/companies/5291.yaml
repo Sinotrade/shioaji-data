@@ -29,26 +29,143 @@ chain_stage:
   stage_name: 電路板與載板製造
   tier: midstream
 primary_chain_position: midstream
-summary_short: 以印刷電路板製造為主，另經營DOSUN自行車燈與電動輔助自行車。
-summary_long: 邑昇從事印刷電路板開發與製造，產品包括雙層、多層、HDI及厚銅板，應用於工業電腦、網通、車載、電腦週邊與消費性電子等領域。公司提供量產及小量多樣化生產，並發展符合航太衛星規格的高階PCB，展示應用涵蓋無人機、地面站及用戶終端設備。光電業務生產自行車燈與電動輔助自行車，並經營自有DOSUN品牌。另有子公司邑城建設，從事危老及都市更新重建案開發。
-main_theme: theme.drone
+summary_short: 以小量多樣的印刷電路板製造為主，另銷售自行車燈與 DOSUN 電動輔助自行車。
+summary_long: 邑昇以印刷電路板製造為主，2026 年前三季印刷電路板及光電產品分別約占合併營收 84.62% 與 15.24%。電路板採小量多樣生產，提供多層板、厚銅板及高密度互連板，應用涵蓋工業電腦、網通、車載電子及電源設備，並出貨低軌衛星地面設備用板、無人機用板及 AI 伺服器背板。光電業務提供自行車燈代工設計與製造，並以 DOSUN 品牌銷售電動輔助自行車。桃園龜山二期新廠於 2026 年 8 月啟用。邑昇另參與合資設立德鑫貳半導體控股，並於 2026 年透過認購現金增資取得赤兔鐵馬的控制權。
+segments:
+- evidence_ids:
+  - e02
+  - e05
+  id: pcb
+  name: 印刷電路板
+  period: 2026 年 1 至 9 月
+  revenue_share_pct: 84.62
+- evidence_ids:
+  - e03
+  - e05
+  - e06
+  - e07
+  id: opto
+  name: 光電
+  period: 2026 年 1 至 9 月
+  revenue_share_pct: 15.24
+- evidence_ids:
+  - e04
+  - e05
+  id: other
+  name: 其他商品銷貨收入
+  period: 2026 年 1 至 9 月
+  revenue_share_pct: 0.14
+main_theme: theme.ai_server
 themes:
 - also: []
+  stage: board_materials
+  theme: theme.ai_server
+  tier: upstream
+- also: []
   stage: components
-  theme: theme.drone
+  theme: theme.5g
   tier: upstream
 - also: []
   stage: components
   theme: theme.leo_satellite
   tier: upstream
+- also: []
+  stage: components
+  theme: theme.drone
+  tier: upstream
 relations:
-  subsidiaries:
-  - as_of: '2025-11-05'
+  partners:
+  - as_of: 2023-01
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 危老與都市更新開發子公司
+    detail: DOSUN CG135 品牌授權與組裝
     details:
-    - 危老與都市更新開發子公司
+    - DOSUN CG135 品牌授權與組裝
+    edge: e0f1a15bdbf0f
+    evidence_level: primary
+    id: org.hengfeng-bicycle
+    name: 恆豐車業有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  subsidiaries:
+  - as_of: '2026-09-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 零件配備零售
+    details:
+    - 零件配備零售
+    edge: e1773afe5b1ed
+    evidence_level: primary
+    id: org.chitu-bike
+    name: 赤兔鐵馬國際行銷股份有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-09-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 電子零件銷售
+    details:
+    - 電子零件銷售
+    edge: eaeac837fb1f8
+    evidence_level: primary
+    id: org.dosun-gen
+    name: DOSUN GEN Co., Ltd.
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-09-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 印刷電路板銷售
+    details:
+    - 印刷電路板銷售
+    edge: e5a91d74f2be1
+    evidence_level: primary
+    id: org.eisun-enterprise
+    name: EISUN Enterprise Co., Ltd.
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-06-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 電子零件銷售
+    details:
+    - 電子零件銷售
+    edge: eb6a4c7148c30
+    evidence_level: primary
+    id: org.eisun-suzhou-electronics
+    name: 邑昇順（蘇州）電子有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2025-09-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 歷史子公司
+    details:
+    - 歷史子公司
+    edge: e21e6c76685f8
+    evidence_level: primary
+    id: org.porclean-nano-biochem
+    name: 寶可齡奈米生化技術股份有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-09-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 不動產開發及銷售
+    details:
+    - 不動產開發及銷售
     edge: e86007f767ae1
     evidence_level: primary
     id: org.yicheng-construction
@@ -57,69 +174,401 @@ relations:
     share_basis: null
     share_pct: null
     weight: 1
+  - as_of: '2026-06-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 電子零件銷售
+    details:
+    - 電子零件銷售
+    edge: e29c99eea81b9
+    evidence_level: primary
+    id: org.yijia-anli-shenzhen-electronics
+    name: 邑佳安麗電子（深圳）有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  suppliers:
+  - as_of: '2026-09-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 集團內供貨
+    details:
+    - 集團內供貨
+    edge: e98f483a319f8
+    evidence_level: primary
+    id: org.yijia-anli-shenzhen-electronics
+    name: 邑佳安麗電子（深圳）有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2024-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 印刷電路板用銅箔基板
+    details:
+    - 印刷電路板用銅箔基板
+    edge: ef4e59acb69f1
+    evidence_level: primary
+    id: tw.1303
+    name: 南亞
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  transactions:
+  - amount: 新臺幣3,000仟元
+    as_of: 2026-07
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 認購現金增資並取得控制權
+    details:
+    - 認購現金增資並取得控制權
+    - 再次認購子公司現金增資
+    edge: eb02a22aba4d4
+    event_date: null
+    events:
+    - amount: 新臺幣3,000仟元
+      detail: 認購現金增資並取得控制權
+      event_date: null
+    - amount: null
+      detail: 再次認購子公司現金增資
+      event_date: null
+    evidence_level: primary
+    id: org.chitu-bike
+    name: 赤兔鐵馬國際行銷股份有限公司
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: 新臺幣14,000仟元
+    as_of: 2025-03
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 合資設立及認購普通股
+    details:
+    - 合資設立及認購普通股
+    edge: e46a89bdd8b9d
+    event_date: '2025-02-26'
+    events:
+    - amount: 新臺幣14,000仟元
+      detail: 合資設立及認購普通股
+      event_date: '2025-02-26'
+    evidence_level: primary
+    id: org.tss2-semiconductor-holding
+    name: 德鑫貳半導體控股股份有限公司
+    ranking_basis: unranked
+    role: party
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: 新臺幣24,000仟元
+    as_of: 2026-02
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 認購子公司現金增資
+    details:
+    - 認購子公司現金增資
+    edge: e23ab5491241b
+    event_date: null
+    events:
+    - amount: 新臺幣24,000仟元
+      detail: 認購子公司現金增資
+      event_date: null
+    evidence_level: primary
+    id: org.yicheng-construction
+    name: 邑城建設股份有限公司
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: 新台幣5,400,000元
+    as_of: '2026-07-31'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 認購私募普通股
+    details:
+    - 認購私募普通股
+    edge: ece5b468e5eb4
+    event_date: '2026-07-31'
+    events:
+    - amount: 新台幣5,400,000元
+      detail: 認購私募普通股
+      event_date: '2026-07-31'
+    evidence_level: primary
+    id: tw.6823
+    name: 濾能
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
 unresolved_mentions:
-- 既有多家歐美知名大廠客戶
+- 未具名的低軌衛星地面設備客戶
+- 未具名的網通應用客戶
+- 未具名的電子製造服務廠及品牌系統商
+- 未具名的國際自行車燈代工品牌客戶
+- 參與高階板材測試的三家未具名日本供應商
 website: http://www.eiso.com.tw
 tax_id: '84808400'
 incorporated: '1994-03-22'
 listed: '2014-12-23'
-as_of: '2026-10-23'
+as_of: '2026-12-29'
 confidence: ai_cross_checked
 has_research: true
 evidence:
-  tw.5291#e1:
+  tw.5291#e01:
     locator: 公司簡介首段
     published_date: null
     publisher: 邑昇實業股份有限公司
     quote_check: found
     title: 公司簡介
-    url: https://eiso.com.tw/公司簡介/
-  tw.5291#e2:
-    locator: PDF第6頁，公司簡介
+    url: https://eiso.com.tw/%E5%85%AC%E5%8F%B8%E7%B0%A1%E4%BB%8B/
+  tw.5291#e02:
+    locator: 附註二四（一），115 年 1 至 9 月印刷電路板銷貨收入，單位為新臺幣仟元
+    published_date: '2026-11-06'
+    publisher: 邑昇實業股份有限公司
+    quote_check: unreachable
+    title: 民國115及114年第3季合併財務報告暨會計師核閱報告
+    url: https://financialfilings.com/filings/eiso-enterprise-co-ltd/interim-quarterly-report/2026/75813239/
+  tw.5291#e03:
+    locator: 附註二四（一），115 年 1 至 9 月光電銷貨收入，單位為新臺幣仟元
+    published_date: '2026-11-06'
+    publisher: 邑昇實業股份有限公司
+    quote_check: unreachable
+    title: 民國115及114年第3季合併財務報告暨會計師核閱報告
+    url: https://financialfilings.com/filings/eiso-enterprise-co-ltd/interim-quarterly-report/2026/75813239/
+  tw.5291#e04:
+    locator: 附註二四（一），115 年 1 至 9 月其他商品銷貨收入，單位為新臺幣仟元
+    published_date: '2026-11-06'
+    publisher: 邑昇實業股份有限公司
+    quote_check: unreachable
+    title: 民國115及114年第3季合併財務報告暨會計師核閱報告
+    url: https://financialfilings.com/filings/eiso-enterprise-co-ltd/interim-quarterly-report/2026/75813239/
+  tw.5291#e05:
+    locator: 附註二四（一），115 年 1 至 9 月商品銷貨收入合計，單位為新臺幣仟元
+    published_date: '2026-11-06'
+    publisher: 邑昇實業股份有限公司
+    quote_check: unreachable
+    title: 民國115及114年第3季合併財務報告暨會計師核閱報告
+    url: https://financialfilings.com/filings/eiso-enterprise-co-ltd/interim-quarterly-report/2026/75813239/
+  tw.5291#e06:
+    locator: 高品質生產服務
+    published_date: null
+    publisher: 邑昇實業股份有限公司 DOSUN
+    quote_check: found
+    title: DOSUN 服務項目
+    url: https://www.dosunbikes.com/tw/manufacturer/oem-odm/
+  tw.5291#e07:
+    locator: 邑昇實業股份有限公司介紹
+    published_date: null
+    publisher: 邑昇實業股份有限公司 DOSUN
+    quote_check: found
+    title: DOSUN 工廠介紹
+    url: https://www.dosunbikes.com/tw/factory/factory-introduction/
+  tw.5291#e08:
+    locator: Highlight of the show
+    published_date: '2025-06-04'
+    publisher: 邑昇實業股份有限公司 DOSUN
+    quote_check: found
+    title: DOSUN is live at Eurobike Festival 2025！
+    url: https://www.dosunbikes.com/news-detail/EurobikeFestival2025/
+  tw.5291#e09:
+    locator: Satellite 2024 展示主軸
+    published_date: '2024-03-14'
+    publisher: 邑昇實業股份有限公司
+    quote_check: found
+    title: 邑昇首次參加2024美國衛星大展
+    url: https://eiso.com.tw/%E7%AB%99%E5%85%A7%E8%B3%87%E8%A8%8A/%E9%82%91%E6%98%87%E9%A6%96%E6%AC%A1%E5%8F%83%E5%8A%A02024%E7%BE%8E%E5%9C%8B%E8%A1%9B%E6%98%9F%E5%A4%A7%E5%B1%95/
+  tw.5291#e10:
+    locator: 正文產品組合及低軌衛星段落
+    published_date: '2026-08-17'
+    publisher: 鉅亨網
+    quote_check: found
+    title: 邑昇簡榮坤：LEO板已占PCB業務10%比重 還要跨半導體散熱材
+    url: https://news.cnyes.com/news/id/6579574
+  tw.5291#e11:
+    locator: 正文首段
+    published_date: '2026-08-18'
+    publisher: MoneyDJ 理財網
+    quote_check: found
+    title: 邑昇H2營收增、毛利率拚新高 衛星/無人機板放量
+    url: https://m.moneydj.com/f1a.aspx?a=5bdf423d-5d19-4fe1-932c-182a5e3e9476&c=MB070100
+  tw.5291#e12:
+    locator: 法說會報導首段
+    published_date: '2026-08-26'
+    publisher: 經濟日報
+    quote_check: found
+    title: 邑昇法說會／營運動能延續至第3季 陸續將部分成本轉嫁予客戶
+    url: https://money.udn.com/money/story/5612/9715591?from=edn_next_story
+  tw.5291#e13:
+    locator: 高利基產品類型，高頻 PCB 的應用
+    published_date: '2025-08-29'
+    publisher: 邑昇實業股份有限公司
+    quote_check: unreachable
+    title: 邑昇實業2025年8月29日法人說明會簡報
+    url: https://www.nstock.tw/api/v2/stock-financial-report/report?type=0&url=https%3A%2F%2Fmopsov.twse.com.tw%2Fnas%2FSTR%2F529120250829M001.pdf
+  tw.5291#e14:
+    locator: 第 45 頁，4.09 供應商管理，PCB 事業部上游供應商
     published_date: null
     publisher: 邑昇實業股份有限公司
     quote_check: found
-    title: 2023邑昇實業永續報告書
-    url: https://eiso.com.tw/wp-content/uploads/2024/08/FINAL2023%E9%82%91%E6%98%87%E5%AF%A6%E6%A5%AD%E6%B0%B8%E7%BA%8C%E5%A0%B1%E5%91%8A%E6%9B%B8.pdf
-  tw.5291#e3:
-    locator: 光電事業部段落
-    published_date: '2024-03-29'
+    title: 邑昇實業2024年永續報告書
+    url: https://eiso.com.tw/wp-content/uploads/2025/08/%E6%B0%B8%E7%BA%8C%E5%A0%B1%E5%91%8A%E6%9B%B88-11.pdf#page=45
+  tw.5291#e15:
+    locator: 第 45 頁，4.09 供應商管理，供應鏈流程圖的環氧樹脂基板欄
+    published_date: null
+    publisher: 邑昇實業股份有限公司
+    quote_check: not_found
+    title: 邑昇實業2024年永續報告書
+    url: https://eiso.com.tw/wp-content/uploads/2025/08/%E6%B0%B8%E7%BA%8C%E5%A0%B1%E5%91%8A%E6%9B%B88-11.pdf#page=45
+  tw.5291#e16:
+    locator: 公司名稱及股票代號
+    published_date: null
+    publisher: 臺灣證券交易所
+    quote_check: found
+    title: 南亞個股資訊
+    url: https://www.twse.com.tw/pdf/ch/1303_ch.pdf#page=1
+  tw.5291#e17:
+    locator: 龜山二期新廠段落
+    published_date: '2026-08-17'
+    publisher: 壹蘋新聞網
+    quote_check: found
+    title: 邑昇迎轉型收割期！高階PCB產能拚翻倍　下半年毛利率挑戰新高
+    url: https://news.nextapple.com/finance/20260817/9E657B1CBE777E55FCEAB31A1D9EB07B
+  tw.5291#e18:
+    locator: 附表四，邑昇直接投資的模里西斯印刷電路板銷售公司，持股 100.00%
+    published_date: '2026-11-06'
+    publisher: 邑昇實業股份有限公司
+    quote_check: unreachable
+    title: 民國115及114年第3季合併財務報告暨會計師核閱報告
+    url: https://financialfilings.com/filings/eiso-enterprise-co-ltd/interim-quarterly-report/2026/75813239/
+  tw.5291#e19:
+    locator: 附表四，邑昇直接投資的柬埔寨電子零件銷售公司，持股 100.00%
+    published_date: '2026-11-06'
+    publisher: 邑昇實業股份有限公司
+    quote_check: unreachable
+    title: 民國115及114年第3季合併財務報告暨會計師核閱報告
+    url: https://financialfilings.com/filings/eiso-enterprise-co-ltd/interim-quarterly-report/2026/75813239/
+  tw.5291#e20:
+    locator: 附註十二，EISUN Enterprise Co., Ltd. 全資子公司欄
+    published_date: '2026-08-07'
+    publisher: 邑昇實業股份有限公司
+    quote_check: unreachable
+    title: 民國115及114年第2季合併財務報告暨會計師核閱報告
+    url: https://financialfilings.com/filings/eiso-enterprise-co-ltd/interim-quarterly-report/2026/60579133/
+  tw.5291#e21:
+    locator: 附註十二，EISUN Enterprise Co., Ltd. 全資子公司欄
+    published_date: '2026-08-07'
+    publisher: 邑昇實業股份有限公司
+    quote_check: unreachable
+    title: 民國115及114年第2季合併財務報告暨會計師核閱報告
+    url: https://financialfilings.com/filings/eiso-enterprise-co-ltd/interim-quarterly-report/2026/60579133/
+  tw.5291#e22:
+    locator: 母子公司間業務關係及重要交易往來，邑佳安麗對邑昇銷貨收入列及表末沖銷註記
+    published_date: '2026-11-06'
+    publisher: 邑昇實業股份有限公司
+    quote_check: unreachable
+    title: 民國115及114年第3季合併財務報告暨會計師核閱報告
+    url: https://financialfilings.com/filings/eiso-enterprise-co-ltd/interim-quarterly-report/2026/75813239/
+  tw.5291#e23:
+    locator: 附表四，邑城建設股份有限公司列，期末持股 80.00%
+    published_date: '2026-11-06'
+    publisher: 邑昇實業股份有限公司
+    quote_check: unreachable
+    title: 民國115及114年第3季合併財務報告暨會計師核閱報告
+    url: https://financialfilings.com/filings/eiso-enterprise-co-ltd/interim-quarterly-report/2026/75813239/
+  tw.5291#e24:
+    locator: 被投資公司資訊，邑城建設持股變動註一
+    published_date: null
+    publisher: 邑昇實業股份有限公司
+    quote_check: unreachable
+    title: 民國113年度合併財務報告暨會計師查核報告
+    url: https://financialfilings.com/filings/eiso-enterprise-co-ltd/annual-report/2025/60553728/
+  tw.5291#e25:
+    locator: 附註十二，列入合併財務報表之子公司備註
+    published_date: '2026-08-07'
+    publisher: 邑昇實業股份有限公司
+    quote_check: unreachable
+    title: 民國115及114年第2季合併財務報告暨會計師核閱報告
+    url: https://financialfilings.com/filings/eiso-enterprise-co-ltd/interim-quarterly-report/2026/60579133/
+  tw.5291#e26:
+    locator: 附註十二，赤兔鐵馬策略投資及合併備註
+    published_date: '2026-08-07'
+    publisher: 邑昇實業股份有限公司
+    quote_check: unreachable
+    title: 民國115及114年第2季合併財務報告暨會計師核閱報告
+    url: https://financialfilings.com/filings/eiso-enterprise-co-ltd/interim-quarterly-report/2026/60579133/
+  tw.5291#e27:
+    locator: 附註二九，與非控制權益之權益交易
+    published_date: '2026-11-06'
+    publisher: 邑昇實業股份有限公司
+    quote_check: unreachable
+    title: 民國115及114年第3季合併財務報告暨會計師核閱報告
+    url: https://financialfilings.com/filings/eiso-enterprise-co-ltd/interim-quarterly-report/2026/75813239/
+  tw.5291#e28:
+    locator: 附註二八，赤兔鐵馬收購比例 57.60% 及主要營運活動
+    published_date: '2026-11-06'
+    publisher: 邑昇實業股份有限公司
+    quote_check: unreachable
+    title: 民國115及114年第3季合併財務報告暨會計師核閱報告
+    url: https://financialfilings.com/filings/eiso-enterprise-co-ltd/interim-quarterly-report/2026/75813239/
+  tw.5291#e29:
+    locator: 被投資公司資訊，寶可齡持股及控制力變動註一
+    published_date: null
+    publisher: 邑昇實業股份有限公司
+    quote_check: unreachable
+    title: 民國114年度合併財務報告暨會計師查核報告
+    url: https://financialfilings.com/filings/eiso-enterprise-co-ltd/annual-report/2026/60568989/
+  tw.5291#e30:
+    locator: 首段合資案宣布日期及第四段出資成員名單
+    published_date: null
+    publisher: 新應材股份有限公司
+    quote_check: found
+    title: 德鑫貳半導體控股宣佈成立
+    url: https://www.aemc.com.tw/news-detail/169/
+  tw.5291#e31:
+    locator: 聯策及邑昇簽訂投資意向書段落
+    published_date: '2025-03-04'
+    publisher: 鉅亨網
+    quote_check: found
+    title: 聯策、邑昇加入半導體國家隊大聯盟 要打群架搶占市場先機
+    url: https://news.cnyes.com/news/id/5882232
+  tw.5291#e32:
+    locator: 附註八，透過其他綜合損益按公允價值衡量之金融資產
+    published_date: null
+    publisher: 邑昇實業股份有限公司
+    quote_check: unreachable
+    title: 民國115及114年第1季合併財務報告暨會計師核閱報告
+    url: https://financialfilings.com/filings/eiso-enterprise-co-ltd/interim-quarterly-report/2026/51215509/
+  tw.5291#e33:
+    locator: 公開資訊觀測站重大訊息轉載，第 1 至 3 項
+    published_date: '2026-07-31'
     publisher: 邑昇實業股份有限公司
     quote_check: found
-    title: 邑昇三十 再創盛世
-    url: https://eiso.com.tw/站內資訊/邑昇三十-再創盛世/
-  tw.5291#e4:
-    locator: 正文首句
-    published_date: '2024-03-07'
+    title: 邑昇公告本公司取得私募有價證券
+    url: https://5850web.moneydj.com/z/zf/zufzVIP_25FAC672-ED69-4022-9A95-A6DFDEDC291E_E_.djhtm
+  tw.5291#e34:
+    locator: 公開資訊觀測站重大訊息轉載，第 3 項交易單位數量及交易總金額
+    published_date: '2026-07-31'
     publisher: 邑昇實業股份有限公司
     quote_check: found
-    title: 邑昇實業 Eiso Dosun打造移動式照明產品的領導品牌
-    url: https://eiso.com.tw/站內資訊/邑昇實業-eiso-dosun打造移動式照明產品的領導品牌/
-  tw.5291#e5:
-    locator: 正文第一段
-    published_date: '2024-03-14'
-    publisher: 邑昇實業股份有限公司
+    title: 邑昇公告本公司取得私募有價證券
+    url: https://5850web.moneydj.com/z/zf/zufzVIP_25FAC672-ED69-4022-9A95-A6DFDEDC291E_E_.djhtm
+  tw.5291#e37:
+    locator: 第 6 頁，1.2 手冊用法
+    published_date: null
+    publisher: 邑昇實業股份有限公司 DOSUN
+    quote_check: not_found
+    title: DOSUN CG135 電輔自行車使用手冊
+    url: https://www.dosunbikes.com/download/0/TW/#page=6
+  tw.5291#e38:
+    locator: 第 130 頁，序號 755，CG135 車型的公司名稱
+    published_date: null
+    publisher: 財團法人車輛安全審驗中心
     quote_check: found
-    title: 邑昇首次參加2024美國衛星大展
-    url: https://eiso.com.tw/站內資訊/邑昇首次參加2024美國衛星大展/
-  tw.5291#e6:
-    locator: 正文第三段
-    published_date: '2024-03-14'
-    publisher: 邑昇實業股份有限公司
-    quote_check: found
-    title: 邑昇首次參加2024美國衛星大展
-    url: https://eiso.com.tw/站內資訊/邑昇首次參加2024美國衛星大展/
-  tw.5291#e7:
-    locator: 發生緣由第10項
-    published_date: '2025-11-05'
-    publisher: 公開資訊觀測站（MoneyDJ轉載）
-    quote_check: found
-    title: 邑昇 公告本公司董事會重要決議事項
-    url: https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=ff831312-96f9-481e-a83d-8015a71f5aba
-  tw.5291#e8:
-    locator: 記者萬惠雯報導，首段
-    published_date: '2025-01-17'
-    publisher: MoneyDJ理財網
-    quote_check: found
-    title: PCB廠邑昇切入危老都更，首座建案2027年完工
-    url: https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=08ed0570-d870-4964-848e-3bf704787971
+    title: 已取得電動輔助自行車合格證清單
+    url: https://www.car-safety.org.tw/Files/Uploads/2023/01/06/20230106091543107_38415_.pdf#page=130

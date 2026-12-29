@@ -17,33 +17,46 @@ industry:
   l3: comp.battery
   l3_name: 電池與電池模組
   l3_name_en: Batteries & Battery Modules
-primary_chain_position: not_applicable
-summary_short: 製造與銷售鋰鐵電池模組及系統，應用於UPS備援、儲能與車用。
-summary_long: 長園科主要經營鋰鐵電池模組與系統，產品涵蓋大功率UPS備援電源、錶後儲能及輕型電動車用電池。2025年前三季營收分類以半導體應用為最大項，其餘包括車用及其他綠能系統與電池租賃。公司法說將AI算力中心UPS／BESS及BBU列入產品布局，其中BBU以規劃定位呈現。集團子公司包括從事電池批發的寰聖國際實業，以及從事專利授權業務的CAEC Patent Licensing L.L.C.。
+chain: chain.semiconductor
+chain_stage:
+  agreement: both
+  also: []
+  reason: 半導體應用為最大業務，主要供應晶圓廠不斷電系統用電池模組與管理系統，屬廠務備援供電設備。
+  stage: tools
+  stage_name: 設備與廠務
+  tier: upstream
+primary_chain_position: upstream
+summary_short: 以鋰鐵電池模組與系統為主要收入，主力供應晶圓廠不斷電系統。
+summary_long: 長園科生產及銷售鋰鐵電池模組與系統，也經營鋰鐵正極材料及電池技術授權。2025年合併營收約新臺幣5.97億元，鋰電池產品占98.64%，租賃收入占1.36%。2026年前三季，半導體應用營收約3.81億元，為最大業務，主力產品包括大功率不斷電系統用鋰鐵電池與電池管理系統。公司具台積電合格供應商資格，曾經由伊頓供應晶圓廠備援電池，並與天宇工業簽訂電池備援電力模組合作協議。子公司寰聖國際實業另從事動力電池模組及系統整合。
 segments:
 - evidence_ids:
-  - e6
-  id: seg_semiconductor
-  name: 半導體應用
-  period: 2025年前三季
-  revenue_share_pct: null
+  - e02
+  id: lithium_battery
+  name: 鋰電池產品
+  period: 2025年度合併
+  revenue_share_pct: 98.64
 - evidence_ids:
-  - e6
-  id: seg_vehicle_green
-  name: 車用及其他綠能系統
-  period: 2025年前三季
-  revenue_share_pct: null
+  - e02
+  id: lease
+  name: 租賃收入
+  period: 2025年度合併
+  revenue_share_pct: 1.36
 - evidence_ids:
-  - e6
-  id: seg_leasing
-  name: 電池租賃
-  period: 2025年前三季
+  - e02
+  - e07
+  id: licensing
+  name: 技術授權及服務收入
+  period: 2025年度合併
   revenue_share_pct: null
 main_theme: theme.ev
 themes:
 - also: []
   stage: parts
   theme: theme.ev
+  tier: midstream
+- also: []
+  stage: components
+  theme: theme.ai_server
   tier: midstream
 - also: []
   stage: equipment
@@ -65,96 +78,609 @@ relations:
     share_basis: null
     share_pct: null
     weight: 1
+  customers:
+  - as_of: '2026-12-22'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 晶圓廠UPS鋰鐵電池的終端客戶
+    details:
+    - 晶圓廠UPS鋰鐵電池的終端客戶
+    edge: ee18537132dec
+    evidence_level: primary
+    id: tw.2330
+    name: 台積電
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-12-22'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 半導體廠UPS用鋰鐵電池
+    details:
+    - 半導體廠UPS用鋰鐵電池
+    edge: e236aab889bbe
+    evidence_level: primary
+    id: us.ETN
+    name: Eaton
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  partners:
+  - as_of: '2026-12-22'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 備援電池技術支援與UPS搭配
+    details:
+    - 備援電池技術支援與UPS搭配
+    edge: e0d6a492ecc8f
+    evidence_level: primary
+    id: eu.SU
+    name: Schneider Electric
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-12-22'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 備援電池技術支援與UPS搭配
+    details:
+    - 備援電池技術支援與UPS搭配
+    edge: ea2fa444dece8
+    evidence_level: primary
+    id: tw.2308
+    name: 台達電
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2024-11-20'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: BBU雙邊合作協議
+    details:
+    - BBU雙邊合作協議
+    edge: e9e7a64057840
+    evidence_level: media
+    id: tw.8171
+    name: 天宇
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-12-22'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 備援電池技術支援與UPS搭配
+    details:
+    - 備援電池技術支援與UPS搭配
+    edge: e732ee14a97a6
+    evidence_level: primary
+    id: us.VRT
+    name: Vertiv Holdings Co
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
   subsidiaries:
-  - as_of: '2025-09-30'
+  - as_of: '2026-09-30'
     confidence: ai_cross_checked
     counterparty_shares: []
     detail: 美國專利授權子公司
     details:
     - 美國專利授權子公司
-    edge: e20da4908ac78
+    edge: e245d4e709edc
     evidence_level: primary
-    id: org.caec-patent-licensing-l-l-c
+    id: org.caec-patent-licensing
     name: CAEC Patent Licensing L.L.C.
     ranking_basis: unranked
     share_basis: null
     share_pct: null
     weight: 1
-  - as_of: '2025-09-30'
+  - as_of: '2026-09-30'
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 電池批發子公司
+    detail: 日本電池批發孫公司
     details:
-    - 電池批發子公司
-    edge: ea7d03d75ede2
+    - 日本電池批發孫公司
+    edge: e5fc61ef57100
     evidence_level: primary
-    id: org.寰聖國際實業股份有限公司
+    id: org.chono-giken
+    name: 兆能技研株式會社
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-12-22'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 鋰鐵電池模組與系統整合
+    details:
+    - 鋰鐵電池模組與系統整合
+    edge: e36a67b597756
+    evidence_level: primary
+    id: tw.7936
     name: 寰聖國際實業股份有限公司
     ranking_basis: unranked
     share_basis: null
     share_pct: null
     weight: 1
+  suppliers:
+  - as_of: 2025-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 電路板
+    details:
+    - 電路板
+    edge: e8f2c31de8d98
+    evidence_level: primary
+    id: org.rhymebus
+    name: 寧茂企業股份有限公司
+    ranking_basis: disclosed
+    share_basis: purchases
+    share_pct: 27.33
+    weight: 1
+  - as_of: 2025-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 電池芯
+    details:
+    - 電池芯
+    edge: e7aba2542dca3
+    evidence_level: primary
+    id: org.海四達
+    name: 海四達
+    ranking_basis: disclosed
+    share_basis: purchases
+    share_pct: 26.43
+    weight: 1
+  - as_of: 2024-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 電池芯
+    details:
+    - 電池芯
+    edge: ea638b324898b
+    evidence_level: primary
+    id: org.new-bridge
+    name: NEW BRIDGE
+    ranking_basis: disclosed
+    share_basis: purchases
+    share_pct: 25.48
+    weight: 1
+  - as_of: 2026-03
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 電池芯
+    details:
+    - 電池芯
+    edge: e3adfa7a2edc4
+    evidence_level: primary
+    id: org.guangzhou-tradeyi
+    name: GUANGZHOU TRADEYI
+    ranking_basis: disclosed
+    share_basis: purchases
+    share_pct: 18.97
+    weight: 1
+  - as_of: 2026-03
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 2026年第一季進貨
+    details:
+    - 2026年第一季進貨
+    edge: ea023817b5cb5
+    evidence_level: primary
+    id: org.巨雍
+    name: 巨雍
+    ranking_basis: disclosed
+    share_basis: purchases
+    share_pct: 11.14
+    weight: 1
+  - as_of: '2026-09-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 母子公司間進貨
+    details:
+    - 母子公司間進貨
+    edge: eb7a666ab8107
+    evidence_level: primary
+    id: tw.7936
+    name: 寰聖國際實業股份有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2024-11-21'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 晶圓廠UPS電池模組生產供應
+    details:
+    - 晶圓廠UPS電池模組生產供應
+    edge: e2aec6da1281b
+    evidence_level: media
+    id: tw.8171
+    name: 天宇
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  transactions:
+  - amount: 新臺幣5,000仟元
+    as_of: '2026-09-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 子公司投資恆達智能股權
+    details:
+    - 子公司投資恆達智能股權
+    edge: e892f933e3af3
+    event_date: null
+    events:
+    - amount: 新臺幣5,000仟元
+      detail: 子公司投資恆達智能股權
+      event_date: null
+    evidence_level: primary
+    id: org.hengda-intelligent-technology
+    name: 恆達智能科技股份有限公司
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: 新臺幣15,392仟元
+    as_of: '2026-09-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 子公司取得富威電力股票
+    details:
+    - 子公司取得富威電力股票
+    edge: e0d5982f9c0b1
+    event_date: null
+    events:
+    - amount: 新臺幣15,392仟元
+      detail: 子公司取得富威電力股票
+      event_date: null
+    evidence_level: primary
+    id: tw.6994
+    name: 富威電力
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: 新臺幣50,000仟元（整體增資）
+    as_of: '2024-06-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 認購子公司現金增資
+    details:
+    - 認購子公司現金增資
+    edge: e7f0f80816a1c
+    event_date: '2024-03-12'
+    events:
+    - amount: 新臺幣50,000仟元（整體增資）
+      detail: 認購子公司現金增資
+      event_date: '2024-03-12'
+    evidence_level: primary
+    id: tw.7936
+    name: 寰聖國際實業股份有限公司
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+unresolved_mentions:
+- 2025年年報銷貨表的N公司及T公司，分別占2025年銷貨淨額46.09%及3…
+- 2026年第一季年報銷貨表的H公司，占該期銷貨淨額26.46%，法人身分未具名。
+- BBU合作及認證所涉尚未具名的電源供應器廠與伺服器客戶。
+- 寰聖國際實業於2026年上半年處分凱勝綠能股票的買方。
 website: www.caec.com.tw
 tax_id: '16207745'
 incorporated: '1997-08-28'
 listed: '2013-11-21'
-as_of: '2026-10-23'
+as_of: '2026-12-29'
 confidence: ai_cross_checked
 has_research: true
 evidence:
-  tw.8038#e1:
-    locator: 第6頁，主要產品
+  tw.8038#e02:
+    locator: 印刷頁35（PDF第37頁），主要產（商）品之營業比重
+    published_date: '2026-05-29'
+    publisher: 長園科技實業股份有限公司
+    quote_check: not_found
+    title: 長園科技實業股份有限公司一一四年度年報
+    url: https://doc.twse.com.tw/server-java/t57sb01?co_id=8038&filename=2025_8038_20260626F04.pdf&kind=F&step=9
+  tw.8038#e03:
+    locator: 印刷頁35（PDF第37頁），主要業務內容
+    published_date: '2026-05-29'
+    publisher: 長園科技實業股份有限公司
+    quote_check: not_found
+    title: 長園科技實業股份有限公司一一四年度年報
+    url: https://doc.twse.com.tw/server-java/t57sb01?co_id=8038&filename=2025_8038_20260626F04.pdf&kind=F&step=9
+  tw.8038#e04:
+    locator: 簡報第12頁（PDF第11頁），營收分類比較
+    published_date: '2026-12-22'
+    publisher: 長園科技實業股份有限公司
+    quote_check: found
+    title: 長園科技2026年12月22日公司營運簡報
+    url: https://mopsov.twse.com.tw/nas/STR/803820261221M001.pdf
+  tw.8038#e05:
+    locator: PDF第25頁，半導體大廠廠房內的長園產品
+    published_date: '2026-12-22'
+    publisher: 長園科技實業股份有限公司
+    quote_check: found
+    title: 長園科技2026年12月22日公司營運簡報
+    url: https://mopsov.twse.com.tw/nas/STR/803820261221M001.pdf
+  tw.8038#e06:
+    locator: 簡報第24頁（PDF第20頁），業務板塊
+    published_date: '2026-12-22'
+    publisher: 長園科技實業股份有限公司
+    quote_check: found
+    title: 長園科技2026年12月22日公司營運簡報
+    url: https://mopsov.twse.com.tw/nas/STR/803820261221M001.pdf
+  tw.8038#e07:
+    locator: 印刷頁35（PDF第37頁），主要業務內容
+    published_date: '2026-05-29'
+    publisher: 長園科技實業股份有限公司
+    quote_check: not_found
+    title: 長園科技實業股份有限公司一一四年度年報
+    url: https://doc.twse.com.tw/server-java/t57sb01?co_id=8038&filename=2025_8038_20260626F04.pdf&kind=F&step=9
+  tw.8038#e08:
+    locator: 第1頁，產品特色
+    published_date: null
+    publisher: 長園科技實業股份有限公司
+    quote_check: found
+    title: 長園科技FTL2425T氧化鋰鐵電池模組型錄
+    url: https://www.caec.com.tw/_i/assets/file/productdownload/42ada949914dedda26d1e0d1e5cb561e.pdf
+  tw.8038#e09:
+    locator: 公司簡介首段
+    published_date: null
+    publisher: 長園科技實業股份有限公司
+    quote_check: found
+    title: 長園科技公司簡介
+    url: https://www.caec.com.tw/about_tw_1.php
+  tw.8038#e10:
+    locator: PDF第18頁，產業戰略及定位
     published_date: '2025-11-19'
     publisher: 長園科技實業股份有限公司
     quote_check: found
     title: 長園科技2025年11月19日法人說明會
     url: https://www.caec.com.tw/_i/assets/file/shareholder/50941ff887c34ab87a1c46bbfb2178a2.pdf
-  tw.8038#e2:
-    locator: 第23頁，主力產品（一）
+  tw.8038#e11:
+    locator: 內文首段
+    published_date: '2024-11-20'
+    publisher: 自由財經
+    quote_check: found
+    title: 進攻AI BBU市場 天宇VS長園科簽訂合作案雙邊協議
+    url: https://ec.ltn.com.tw/article/breakingnews/4869765
+  tw.8038#e12:
+    locator: 印刷頁5（PDF第7頁），營運活動、產業價值鏈和主要產品
+    published_date: null
+    publisher: 長園科技實業股份有限公司
+    quote_check: found
+    title: 長園科技2024年永續報告書
+    url: https://www.caec.com.tw/_i/assets/file/shareholder/6f4d8ff6807627bb70f1790c0526bc0f.pdf
+  tw.8038#e13:
+    locator: 內文首段
+    published_date: '2026-09-21'
+    publisher: 中央社
+    quote_check: found
+    title: 長園科延伸UPS技術應用　瞄準AI算力中心
+    url: https://www.cna.com.tw/news/afe/202609210274.aspx
+  tw.8038#e14:
+    locator: PDF第7頁，歷史沿革
+    published_date: '2026-12-22'
+    publisher: 長園科技實業股份有限公司
+    quote_check: found
+    title: 長園科技2026年12月22日公司營運簡報
+    url: https://mopsov.twse.com.tw/nas/STR/803820261221M001.pdf
+  tw.8038#e15:
+    locator: PDF第18頁，車用綠能應用產品
     published_date: '2025-11-19'
     publisher: 長園科技實業股份有限公司
     quote_check: found
     title: 長園科技2025年11月19日法人說明會
     url: https://www.caec.com.tw/_i/assets/file/shareholder/50941ff887c34ab87a1c46bbfb2178a2.pdf
-  tw.8038#e3:
-    locator: 第24頁，錶後儲能電池系統
+  tw.8038#e16:
+    locator: PDF第7頁，歷史沿革
+    published_date: '2026-12-22'
+    publisher: 長園科技實業股份有限公司
+    quote_check: found
+    title: 長園科技2026年12月22日公司營運簡報
+    url: https://mopsov.twse.com.tw/nas/STR/803820261221M001.pdf
+  tw.8038#e17:
+    locator: 簡報第42頁（PDF第31頁），主力客戶圖中台積電標誌
+    published_date: '2026-12-22'
+    publisher: 長園科技實業股份有限公司
+    quote_check: not_found
+    title: 長園科技2026年12月22日公司營運簡報
+    url: https://mopsov.twse.com.tw/nas/STR/803820261221M001.pdf
+  tw.8038#e18:
+    locator: 內文伊頓供貨段落
+    published_date: '2023-04-18'
+    publisher: 自由財經
+    quote_check: found
+    title: 長園科鋰鐵電池 出貨台積電
+    url: https://ec.ltn.com.tw/article/breakingnews/4274087
+  tw.8038#e19:
+    locator: 天宇說明以往UPS電池模組合作的段落
+    published_date: '2024-11-21'
+    publisher: 自由財經
+    quote_check: found
+    title: 焦點股》天宇：表態切入BBU 股價再度亮燈
+    url: https://ec.ltn.com.tw/article/breakingnews/4870364
+  tw.8038#e20:
+    locator: 印刷頁45（PDF第47頁），進貨增減變動說明
+    published_date: '2026-05-29'
+    publisher: 長園科技實業股份有限公司
+    quote_check: not_found
+    title: 長園科技實業股份有限公司一一四年度年報
+    url: https://doc.twse.com.tw/server-java/t57sb01?co_id=8038&filename=2025_8038_20260626F04.pdf&kind=F&step=9
+  tw.8038#e21:
+    locator: 公司簡介首段
+    published_date: null
+    publisher: 寧茂企業股份有限公司
+    quote_check: found
+    title: 寧茂企業公司簡介
+    url: https://www.rhymebus.com.tw/companyprofile/about_rhymebus/
+  tw.8038#e22:
+    locator: 印刷頁45（PDF第47頁），主要進貨廠商表
+    published_date: '2026-05-29'
+    publisher: 長園科技實業股份有限公司
+    quote_check: not_found
+    title: 長園科技實業股份有限公司一一四年度年報
+    url: https://doc.twse.com.tw/server-java/t57sb01?co_id=8038&filename=2025_8038_20260626F04.pdf&kind=F&step=9
+  tw.8038#e23:
+    locator: 印刷頁45（PDF第47頁），進貨增減變動說明
+    published_date: '2026-05-29'
+    publisher: 長園科技實業股份有限公司
+    quote_check: not_found
+    title: 長園科技實業股份有限公司一一四年度年報
+    url: https://doc.twse.com.tw/server-java/t57sb01?co_id=8038&filename=2025_8038_20260626F04.pdf&kind=F&step=9
+  tw.8038#e24:
+    locator: 印刷頁45（PDF第47頁），2024年度進貨表第2列
+    published_date: '2026-05-29'
+    publisher: 長園科技實業股份有限公司
+    quote_check: not_found
+    title: 長園科技實業股份有限公司一一四年度年報
+    url: https://doc.twse.com.tw/server-java/t57sb01?co_id=8038&filename=2025_8038_20260626F04.pdf&kind=F&step=9
+  tw.8038#e25:
+    locator: 印刷頁45（PDF第47頁），進貨增減變動說明
+    published_date: '2026-05-29'
+    publisher: 長園科技實業股份有限公司
+    quote_check: not_found
+    title: 長園科技實業股份有限公司一一四年度年報
+    url: https://doc.twse.com.tw/server-java/t57sb01?co_id=8038&filename=2025_8038_20260626F04.pdf&kind=F&step=9
+  tw.8038#e26:
+    locator: 印刷頁45（PDF第47頁），截至2026年3月31日進貨表第4列
+    published_date: '2026-05-29'
+    publisher: 長園科技實業股份有限公司
+    quote_check: not_found
+    title: 長園科技實業股份有限公司一一四年度年報
+    url: https://doc.twse.com.tw/server-java/t57sb01?co_id=8038&filename=2025_8038_20260626F04.pdf&kind=F&step=9
+  tw.8038#e27:
+    locator: 簡報第23頁（PDF第19頁），集團概況
+    published_date: '2026-12-22'
+    publisher: 長園科技實業股份有限公司
+    quote_check: found
+    title: 長園科技2026年12月22日公司營運簡報
+    url: https://mopsov.twse.com.tw/nas/STR/803820261221M001.pdf
+  tw.8038#e28:
+    locator: 第14頁，列入合併財務報告之子公司
+    published_date: '2026-11-10'
+    publisher: 長園科技實業股份有限公司
+    quote_check: found
+    title: 長園科技2026年第三季合併財務報告
+    url: https://www.caec.com.tw/_i/assets/file/financial/21801add04c12c1096c4613aa3c9b95f.pdf
+  tw.8038#e29:
+    locator: 第15頁，附註四（三）投資寰聖A項
+    published_date: '2026-11-10'
+    publisher: 長園科技實業股份有限公司
+    quote_check: found
+    title: 長園科技2026年第三季合併財務報告
+    url: https://www.caec.com.tw/_i/assets/file/financial/21801add04c12c1096c4613aa3c9b95f.pdf
+  tw.8038#e30:
+    locator: 第15頁，附註四（三）投資寰聖A、B項
+    published_date: '2026-11-10'
+    publisher: 長園科技實業股份有限公司
+    quote_check: found
+    title: 長園科技2026年第三季合併財務報告
+    url: https://www.caec.com.tw/_i/assets/file/financial/21801add04c12c1096c4613aa3c9b95f.pdf
+  tw.8038#e31:
+    locator: 2026年8月電子報，新興櫃公司第8列
+    published_date: '2026-08-15'
+    publisher: 證券櫃檯買賣中心
+    quote_check: found
+    title: 櫃買新星：新興櫃公司介紹
+    url: https://www.tpex.org.tw/epaper/monthly/202608/zh/newstar_2.html
+  tw.8038#e32:
+    locator: 第50頁，附表三，美國子公司列
+    published_date: '2026-11-10'
+    publisher: 長園科技實業股份有限公司
+    quote_check: found
+    title: 長園科技2026年第三季合併財務報告
+    url: https://www.caec.com.tw/_i/assets/file/financial/21801add04c12c1096c4613aa3c9b95f.pdf
+  tw.8038#e33:
+    locator: 第15頁，附註四（三）日本子公司設立
+    published_date: '2026-11-10'
+    publisher: 長園科技實業股份有限公司
+    quote_check: found
+    title: 長園科技2026年第三季合併財務報告
+    url: https://www.caec.com.tw/_i/assets/file/financial/21801add04c12c1096c4613aa3c9b95f.pdf
+  tw.8038#e34:
+    locator: 第50頁，附表三，日本孫公司列
+    published_date: '2026-11-10'
+    publisher: 長園科技實業股份有限公司
+    quote_check: found
+    title: 長園科技2026年第三季合併財務報告
+    url: https://www.caec.com.tw/_i/assets/file/financial/21801add04c12c1096c4613aa3c9b95f.pdf
+  tw.8038#e35:
+    locator: 第14頁，附註四（三）投資寰聖
+    published_date: null
+    publisher: 長園科技實業股份有限公司
+    quote_check: found
+    title: 長園科技2024年第二季合併財務報告
+    url: https://www.caec.com.tw/_i/assets/file/financial/b44ca6f646292038f1c8866a557e9473.pdf
+  tw.8038#e36:
+    locator: 第49頁，附表二，母子公司間交易及註5
+    published_date: '2026-11-10'
+    publisher: 長園科技實業股份有限公司
+    quote_check: found
+    title: 長園科技2026年第三季合併財務報告
+    url: https://www.caec.com.tw/_i/assets/file/financial/21801add04c12c1096c4613aa3c9b95f.pdf
+  tw.8038#e37:
+    locator: 第48頁，附表一，恆達智能科技股票列
+    published_date: '2026-11-10'
+    publisher: 長園科技實業股份有限公司
+    quote_check: found
+    title: 長園科技2026年第三季合併財務報告
+    url: https://www.caec.com.tw/_i/assets/file/financial/21801add04c12c1096c4613aa3c9b95f.pdf
+  tw.8038#e38:
+    locator: 第11頁，投資活動現金流量
+    published_date: '2026-11-10'
+    publisher: 長園科技實業股份有限公司
+    quote_check: found
+    title: 長園科技2026年第三季合併財務報告
+    url: https://www.caec.com.tw/_i/assets/file/financial/21801add04c12c1096c4613aa3c9b95f.pdf
+  tw.8038#e39:
+    locator: 第11頁，投資活動現金流量
+    published_date: null
+    publisher: 長園科技實業股份有限公司
+    quote_check: found
+    title: 長園科技2026年第二季合併財務報告
+    url: https://www.caec.com.tw/_i/assets/file/financial/a5e4330b3e2cf1e68f8d0683e90bedac.pdf
+  tw.8038#e40:
+    locator: 第48頁，附表一，富威電力股票列
+    published_date: '2026-11-10'
+    publisher: 長園科技實業股份有限公司
+    quote_check: found
+    title: 長園科技2026年第三季合併財務報告
+    url: https://www.caec.com.tw/_i/assets/file/financial/21801add04c12c1096c4613aa3c9b95f.pdf
+  tw.8038#e41:
+    locator: PDF第57頁，附表一，凱勝綠能持有公司
+    published_date: null
+    publisher: 長園科技實業股份有限公司
+    quote_check: found
+    title: 長園科技2024年合併財務報告
+    url: https://www.caec.com.tw/_i/assets/file/financial/2a12626e9c5c2e862ddc44972663b260.pdf
+  tw.8038#e42:
+    locator: 第16頁，附註六（三），凱勝綠能股票處分
+    published_date: null
+    publisher: 長園科技實業股份有限公司
+    quote_check: found
+    title: 長園科技2026年第二季合併財務報告
+    url: https://www.caec.com.tw/_i/assets/file/financial/a5e4330b3e2cf1e68f8d0683e90bedac.pdf
+  tw.8038#e43:
+    locator: 第11頁，投資活動現金流量
+    published_date: null
+    publisher: 長園科技實業股份有限公司
+    quote_check: found
+    title: 長園科技2026年第二季合併財務報告
+    url: https://www.caec.com.tw/_i/assets/file/financial/a5e4330b3e2cf1e68f8d0683e90bedac.pdf
+  tw.8038#e44:
+    locator: PDF第22頁，成功的BESS夥伴
     published_date: '2025-11-19'
     publisher: 長園科技實業股份有限公司
     quote_check: found
     title: 長園科技2025年11月19日法人說明會
     url: https://www.caec.com.tw/_i/assets/file/shareholder/50941ff887c34ab87a1c46bbfb2178a2.pdf
-  tw.8038#e4:
-    locator: 第18頁，車用綠能應用產品
-    published_date: '2025-11-19'
-    publisher: 長園科技實業股份有限公司
-    quote_check: found
-    title: 長園科技2025年11月19日法人說明會
-    url: https://www.caec.com.tw/_i/assets/file/shareholder/50941ff887c34ab87a1c46bbfb2178a2.pdf
-  tw.8038#e5:
-    locator: 第18頁，產品戰略及定位
-    published_date: '2025-11-19'
-    publisher: 長園科技實業股份有限公司
-    quote_check: found
-    title: 長園科技2025年11月19日法人說明會
-    url: https://www.caec.com.tw/_i/assets/file/shareholder/50941ff887c34ab87a1c46bbfb2178a2.pdf
-  tw.8038#e6:
-    locator: 第12頁，2024Q3與2025Q3營收分類比較
-    published_date: '2025-11-19'
-    publisher: 長園科技實業股份有限公司
-    quote_check: found
-    title: 長園科技2025年11月19日法人說明會
-    url: https://www.caec.com.tw/_i/assets/file/shareholder/50941ff887c34ab87a1c46bbfb2178a2.pdf
-  tw.8038#e7:
-    locator: 第14頁合併基礎及附表三
-    published_date: '2025-11-13'
-    publisher: 長園科技實業股份有限公司
-    quote_check: found
-    title: 民國114年及113年第三季合併財務報告
-    url: https://www.caec.com.tw/_i/assets/file/financial/31b781c2c45cb17abefb52608407bcb7.pdf
-  tw.8038#e8:
-    locator: 第14頁合併基礎及附表三
-    published_date: '2025-11-13'
-    publisher: 長園科技實業股份有限公司
-    quote_check: found
-    title: 民國114年及113年第三季合併財務報告
-    url: https://www.caec.com.tw/_i/assets/file/financial/31b781c2c45cb17abefb52608407bcb7.pdf

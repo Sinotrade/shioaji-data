@@ -17,33 +17,87 @@ industry:
   l3: disp.optics
   l3_name: 光學與影像感測應用
   l3_name_en: Optics & Imaging Applications
-primary_chain_position: not_applicable
-summary_short: 研發、製造及銷售安全監控設備，以網路攝影機為主要營收來源。
-summary_long: 杭特電子從事安全監控產品的研發、製造與銷售，主要營收來源為網路攝影機。2025年網路攝影機營收占74.16%，其他產品占25.84%，產品另包括網路影像錄放影機與影像伺服器。官網展示的AI智慧攝影機具人形與車型偵測、人臉偵測及辨識、車牌辨識、人流計數及客製AI功能。2025年度研發成果包含符合NDAA的16CH POE網路錄影機。公司截至2025年底持有佑得科技股份有限公司100%股權。
+primary_chain_position: downstream
+summary_short: 研發、製造及銷售安控設備，以網路攝影機為主要營收來源，另有錄影機及監控軟體。
+summary_long: 杭特電子研發、製造及銷售安全監控產品，2025年網路攝影機占營收74.16%，是最大收入來源。公司也提供網路影像錄放影機、錄影軟體及中央管理系統，主要透過經銷商與系統整合商銷售，並承接OEM與ODM業務。攝影機產品包括具人臉辨識、車牌辨識與人流計數功能的AI機種，以及取得ATEX與IECEx認證的防爆機種。杭特曾與艾訊共同推出邊緣AI影像應用系統，整合攝影機與錄影管理系統。公司持有佑得科技全部股權。
 segments:
 - evidence_ids:
   - e2
-  id: seg_ip_camera
+  id: ip_camera
   name: 網路攝影機
   period: '2025'
   revenue_share_pct: 74.16
 - evidence_ids:
   - e3
-  id: seg_other
-  name: 其他
+  id: other
+  name: 其他產品
   period: '2025'
   revenue_share_pct: 25.84
+main_theme: theme.ev
+themes:
+- also: []
+  stage: vehicle
+  theme: theme.ev
+  tier: downstream
+- also: []
+  stage: devices
+  theme: theme.5g
+  tier: downstream
 relations:
-  subsidiaries:
-  - as_of: '2025-12-31'
+  competitors:
+  - as_of: 2026-10
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 持股100%的子公司
+    detail: 後端錄影及影像監控管理
     details:
-    - 持股100%的子公司
-    edge: eace24165d0cb
+    - 後端錄影及影像監控管理
+    edge: eea04229aa935
     evidence_level: primary
-    id: org.佑得科技股份有限公司
+    id: tw.6419
+    name: 京晨科
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  partners:
+  - as_of: 2026-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 網路攝影機影像整合
+    details:
+    - 網路攝影機影像整合
+    edge: ef67480b397fb
+    evidence_level: primary
+    id: org.lensec
+    name: LENSEC, LLC.
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2024-11-21'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 共同推出邊緣AI影像應用系統
+    details:
+    - 共同推出邊緣AI影像應用系統
+    edge: eff48813de02c
+    evidence_level: primary
+    id: tw.3088
+    name: 艾訊
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  subsidiaries:
+  - as_of: 2026-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 全資子公司
+    details:
+    - 全資子公司
+    edge: ed7534f77e6c6
+    evidence_level: other
+    id: org.yudor-technology-29139714
     name: 佑得科技股份有限公司
     ranking_basis: unranked
     share_basis: null
@@ -64,60 +118,185 @@ relations:
     share_basis: null
     share_pct: null
     weight: 1
+unresolved_mentions:
+- 未具名的安控產品經銷商
+- 未具名的安控系統整合廠商
+- 未具名的OEM與ODM客戶
+- 歐洲火車應用訂單的採購方
+- 台灣製多媒體晶片的供應商
 website: www.hunt.com.tw
 tax_id: '23133690'
 incorporated: '1988-11-28'
 listed: '2005-06-07'
-as_of: '2026-10-24'
+as_of: '2026-12-29'
 confidence: ai_cross_checked
 has_research: true
 evidence:
   tw.3297#e1:
-    locator: 公司簡介首段；下方股票代碼欄
+    locator: 公司簡介
     published_date: null
     publisher: 杭特電子股份有限公司
-    quote_check: unreachable
-    title: 公司簡介
+    quote_check: found
+    title: 投資人專區：公司簡介
     url: https://www.hunt.com.tw/edcontent.php?cid=193&id=607&lang=tw&tb=6
-  tw.3297#e2:
-    locator: 印刷頁56（PDF第58頁），營業比重表：114年度網路攝影機銷售值149,448仟元、營業比重74.16%
-    published_date: '2026-04-18'
-    publisher: 杭特電子股份有限公司
-    quote_check: not_found
-    title: 杭特電子股份有限公司114年度年報
-    url: https://doc.twse.com.tw/pdf/2025_3297_20260525F04_20261024_204348.pdf
-  tw.3297#e3:
-    locator: 印刷頁56（PDF第58頁），營業比重表：114年度其他產品銷售值52,072仟元、營業比重25.84%
-    published_date: '2026-04-18'
-    publisher: 杭特電子股份有限公司
-    quote_check: not_found
-    title: 杭特電子股份有限公司114年度年報
-    url: https://doc.twse.com.tw/pdf/2025_3297_20260525F04_20261024_204348.pdf
-  tw.3297#e4:
-    locator: 首頁AI智慧攝影機介紹
+  tw.3297#e10:
+    locator: 產品規格，AI功能
     published_date: null
     publisher: 杭特電子股份有限公司
-    quote_check: unreachable
+    quote_check: found
+    title: HLC-2PKQ
+    url: https://www.hunt.com.tw/product_d.php?id=3392&lang=tw&tb=1
+  tw.3297#e11:
+    locator: 產品列表，防爆炸自動對焦子彈型網路攝影機
+    published_date: null
+    publisher: 杭特電子股份有限公司
+    quote_check: found
+    title: 防爆炸網路型攝影機系列
+    url: https://www.hunt.com.tw/product.php?cid=707&lang=tw&tb=1
+  tw.3297#e12:
+    locator: Features
+    published_date: null
+    publisher: Hunt Electronic Co., Ltd.
+    quote_check: found
+    title: HLT-S10K-D30
+    url: https://www.hunt.com.tw/product_d.php?id=3747&lang=en&tb=1
+  tw.3297#e13:
+    locator: 產品規格，影像感測元件
+    published_date: null
+    publisher: 杭特電子股份有限公司
+    quote_check: not_found
+    title: HLT-S8KQ
+    url: https://www.hunt.com.tw/product_d.php?id=3651&lang=tw&tb=1
+  tw.3297#e14:
+    locator: 新聞標題及首段
+    published_date: '2024-11-21'
+    publisher: 艾訊股份有限公司
+    quote_check: not_found
+    title: 艾訊攜手杭特電子推出Edge AI應用系統於英國IFSEC展會盛大登場
+    url: https://www.axiomtek.com.tw/Default.aspx?FunctionId=NewsView&ItemId=16374&MenuId=News
+  tw.3297#e15:
+    locator: 首段，系統整合內容
+    published_date: '2024-11-21'
+    publisher: 艾訊股份有限公司
+    quote_check: not_found
+    title: 艾訊攜手杭特電子推出Edge AI應用系統於英國IFSEC展會盛大登場
+    url: https://www.axiomtek.com.tw/Default.aspx?FunctionId=NewsView&ItemId=16374&MenuId=News
+  tw.3297#e16:
+    locator: 3297 杭特轉投資，佑得科技列
+    published_date: null
+    publisher: 科技新報公司登記查詢
+    quote_check: found
+    title: 杭特電子股份有限公司（統編 23133690）
+    url: https://info.technews.tw/company/23133690-%E6%9D%AD%E7%89%B9%E9%9B%BB%E5%AD%90%E8%82%A1%E4%BB%BD%E6%9C%89%E9%99%90%E5%85%AC%E5%8F%B8
+  tw.3297#e17:
+    locator: 基本資料，已發行普通股股數
+    published_date: null
+    publisher: 公司資訊網
+    quote_check: found
+    title: 佑得科技股份有限公司
+    url: https://tw-company.info/company/29139714
+  tw.3297#e18:
+    locator: 關係企業，佑得科技股份有限公司列
+    published_date: null
+    publisher: 公司登記查詢中心
+    quote_check: not_found
     title: 杭特電子股份有限公司
-    url: https://www.hunt.com.tw/index.php?lang=tw
+    url: https://www.findcompany.com.tw/%E6%9D%AD%E7%89%B9%E9%9B%BB%E5%AD%90%E8%82%A1%E4%BB%BD%E6%9C%89%E9%99%90%E5%85%AC%E5%8F%B8
+  tw.3297#e19:
+    locator: Hunt Electronic 項目
+    published_date: null
+    publisher: LENSEC, LLC.
+    quote_check: found
+    title: Technology Partners
+    url: https://lensec.com/partners/technology-partners/
+  tw.3297#e2:
+    locator: 營收分布-產品組合 - 114年度，網路攝影機列
+    published_date: null
+    publisher: Treelazy 樹懶生活
+    quote_check: found
+    title: 3297 杭特 年報查詢
+    url: https://stock.treelazy.com/stock/3297
+  tw.3297#e20:
+    locator: 國內外競爭廠商
+    published_date: null
+    publisher: MoneyDJ理財網
+    quote_check: found
+    title: 京晨科技股份有限公司
+    url: https://www.moneydj.com/KMDJ/Wiki/WikiViewer.aspx?KeyID=a2527292-567e-4cd1-ac50-93e7a5ce73c8
+  tw.3297#e21:
+    locator: 營業項目與產品結構
+    published_date: null
+    publisher: MoneyDJ理財網
+    quote_check: found
+    title: 京晨科技股份有限公司
+    url: https://www.moneydj.com/KMDJ/Wiki/WikiViewer.aspx?KeyID=a2527292-567e-4cd1-ac50-93e7a5ce73c8
+  tw.3297#e22:
+    locator: PDF第6頁，主要產品
+    published_date: '2025-11-21'
+    publisher: 杭特電子股份有限公司
+    quote_check: found
+    title: 2025 Q4 法人說明會
+    url: https://mopsov.twse.com.tw/nas/STR/329720251121M001.pdf
+  tw.3297#e23:
+    locator: PDF第11頁，專利與認證
+    published_date: '2026-11-24'
+    publisher: 杭特電子股份有限公司
+    quote_check: found
+    title: 2026 Q4 法人說明會
+    url: https://mopsov.twse.com.tw/nas/STR/329720261124M001.pdf
+  tw.3297#e24:
+    locator: 說明書，先前技術
+    published_date: '2025-08-16'
+    publisher: Google Patents
+    quote_check: found
+    title: TW202532260A 車輛溫度異常警報系統
+    url: https://patents.google.com/patent/TW202532260A/en
+  tw.3297#e3:
+    locator: 營收分布-產品組合 - 114年度，其他列
+    published_date: null
+    publisher: Treelazy 樹懶生活
+    quote_check: found
+    title: 3297 杭特 年報查詢
+    url: https://stock.treelazy.com/stock/3297
+  tw.3297#e4:
+    locator: PDF第6頁，主要產品
+    published_date: '2026-11-24'
+    publisher: 杭特電子股份有限公司
+    quote_check: found
+    title: 2026 Q4 法人說明會
+    url: https://mopsov.twse.com.tw/nas/STR/329720261124M001.pdf
   tw.3297#e5:
-    locator: 印刷頁4（PDF第6頁），研究發展狀況，研發成果第4項
-    published_date: '2026-04-18'
+    locator: PDF第6頁，主要產品
+    published_date: '2026-11-24'
     publisher: 杭特電子股份有限公司
     quote_check: found
-    title: 杭特電子股份有限公司114年度年報
-    url: https://doc.twse.com.tw/pdf/2025_3297_20260525F04_20261024_204348.pdf
+    title: 2026 Q4 法人說明會
+    url: https://mopsov.twse.com.tw/nas/STR/329720261124M001.pdf
   tw.3297#e6:
-    locator: 印刷頁56（PDF第58頁），公司目前之商品（服務）項目第2項
-    published_date: '2026-04-18'
+    locator: 產品規格，產品名稱
+    published_date: null
     publisher: 杭特電子股份有限公司
     quote_check: found
-    title: 杭特電子股份有限公司114年度年報
-    url: https://doc.twse.com.tw/pdf/2025_3297_20260525F04_20261024_204348.pdf
+    title: NHCMS軟體
+    url: https://www.hunt.com.tw/product_d.php?id=3581&lang=tw&tb=1
   tw.3297#e7:
-    locator: 印刷頁78（PDF第80頁），關係企業圖及基本資料；圖示杭特持股100,000股、持股比率100%，資料基準日114年12月31日
-    published_date: '2026-04-18'
+    locator: PDF第6頁，主要客戶
+    published_date: '2026-11-24'
     publisher: 杭特電子股份有限公司
     quote_check: found
-    title: 杭特電子股份有限公司114年度年報
-    url: https://doc.twse.com.tw/pdf/2025_3297_20260525F04_20261024_204348.pdf
+    title: 2026 Q4 法人說明會
+    url: https://mopsov.twse.com.tw/nas/STR/329720261124M001.pdf
+  tw.3297#e8:
+    locator: PDF第6頁主要客戶及第22頁營運策略
+    published_date: '2026-11-24'
+    publisher: 杭特電子股份有限公司
+    quote_check: found
+    title: 2026 Q4 法人說明會
+    url: https://mopsov.twse.com.tw/nas/STR/329720261124M001.pdf
+  tw.3297#e9:
+    locator: 首頁，AI智慧攝影機
+    published_date: null
+    publisher: 杭特電子股份有限公司
+    quote_check: found
+    title: 杭特電子股份有限公司首頁
+    url: https://www.hunt.com.tw/index.php?lang=tw

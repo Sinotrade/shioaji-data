@@ -64,12 +64,12 @@ themes:
   theme: theme.5g
   tier: downstream
 - also: []
-  stage: it
-  theme: theme.data_center
-  tier: midstream
-- also: []
   stage: equipment
   theme: theme.leo_satellite
+  tier: midstream
+- also: []
+  stage: it
+  theme: theme.data_center
   tier: midstream
 relations:
   competitors:
@@ -88,6 +88,20 @@ relations:
     share_pct: null
     weight: 1
   customers:
+  - as_of: 2025-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 關係人進貨
+    details:
+    - 關係人進貨
+    edge: e88dd41b053f0
+    evidence_level: primary
+    id: tw.5202
+    name: 力新
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
   - as_of: '2026-09-30'
     confidence: ai_cross_checked
     counterparty_shares: []
@@ -226,6 +240,20 @@ relations:
     evidence_level: primary
     id: tw.2454
     name: 聯發科
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-12-16'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 高速光通訊產品整合與通路
+    details:
+    - 高速光通訊產品整合與通路
+    edge: e774ef0c4e4cf
+    evidence_level: primary
+    id: tw.6241
+    name: 鑫永洋
     ranking_basis: unranked
     share_basis: null
     share_pct: null
@@ -408,10 +436,15 @@ relations:
     weight: 2
   - as_of: 2026-09
     confidence: ai_cross_checked
-    counterparty_shares: []
+    counterparty_shares:
+    - as_of: 2025-12
+      basis: revenue
+      of: tw.6241
+      pct: 76.31
     detail: 網通設備供應
     details:
     - 網通設備供應
+    - 網通設備銷貨
     edge: e7d5f21beb079
     evidence_level: primary
     id: tw.6241
@@ -419,7 +452,7 @@ relations:
     ranking_basis: disclosed
     share_basis: purchases
     share_pct: 14
-    weight: 1
+    weight: 2
   - as_of: 2026-09
     confidence: ai_cross_checked
     counterparty_shares: []
@@ -472,6 +505,20 @@ relations:
     evidence_level: media
     id: tw.3380
     name: 明泰
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-05-18'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 年報列名客戶
+    details:
+    - 年報列名客戶
+    edge: e6756493d36ff
+    evidence_level: primary
+    id: tw.3419
+    name: 譁裕
     ranking_basis: unranked
     share_basis: null
     share_pct: null
@@ -537,6 +584,64 @@ relations:
     evidence_level: primary
     id: tw.6142
     name: 友勁
+    ranking_basis: unranked
+    role: seller
+    share_basis: null
+    share_pct: null
+    weight: 2
+  - amount: 新台幣170,000,000元
+    as_of: '2026-09-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 認購私募普通股
+    details:
+    - 認購私募普通股
+    - 友訊認購私募普通股
+    edge: e36b90cf489c1
+    event_date: '2026-07-09'
+    events:
+    - amount: 新台幣170,000,000元
+      detail: 認購私募普通股
+      event_date: '2026-07-09'
+    - amount: 新臺幣170,000,000元
+      detail: 友訊認購私募普通股
+      event_date: '2026-07-09'
+    evidence_level: primary
+    id: tw.6241
+    name: 鑫永洋
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 2
+  - amount: 新台幣2,890,109元（承租方未稅使用權資產）
+    as_of: '2026-10-02'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 出租台北內湖辦公室予當時的易通展
+    details:
+    - 出租台北內湖辦公室予當時的易通展
+    - 2024 年內湖使用權資產續租
+    - 2025 年取得內湖新湖三路 289 號使用權
+    - 2026 年取得內湖新湖三路 283、285、287 號使用權
+    edge: e3d7b5c41cb7d
+    event_date: '2024-08-09'
+    events:
+    - amount: 新臺幣3,115,750元（未稅）
+      detail: 2026 年取得內湖新湖三路 283、285、287 號使用權
+      event_date: '2026-08-07'
+    - amount: 新臺幣2,888,167元（未稅）
+      detail: 2025 年取得內湖新湖三路 289 號使用權
+      event_date: '2025-08-08'
+    - amount: 新台幣2,890,109元（承租方未稅使用權資產）
+      detail: 出租台北內湖辦公室予當時的易通展
+      event_date: '2024-08-09'
+    - amount: null
+      detail: 2024 年內湖使用權資產續租
+      event_date: '2024-08-09'
+    evidence_level: primary
+    id: tw.6241
+    name: 鑫永洋
     ranking_basis: unranked
     role: seller
     share_basis: null
@@ -688,48 +793,6 @@ relations:
     name: 榮剛
     ranking_basis: unranked
     role: buyer
-    share_basis: null
-    share_pct: null
-    weight: 1
-  - amount: 新台幣170,000,000元
-    as_of: '2026-09-30'
-    confidence: ai_cross_checked
-    counterparty_shares: []
-    detail: 認購私募普通股
-    details:
-    - 認購私募普通股
-    edge: e36b90cf489c1
-    event_date: '2026-07-09'
-    events:
-    - amount: 新台幣170,000,000元
-      detail: 認購私募普通股
-      event_date: '2026-07-09'
-    evidence_level: primary
-    id: tw.6241
-    name: 鑫永洋
-    ranking_basis: unranked
-    role: buyer
-    share_basis: null
-    share_pct: null
-    weight: 1
-  - amount: 新台幣2,890,109元（承租方未稅使用權資產）
-    as_of: '2024-08-09'
-    confidence: ai_cross_checked
-    counterparty_shares: []
-    detail: 出租台北內湖辦公室予當時的易通展
-    details:
-    - 出租台北內湖辦公室予當時的易通展
-    edge: e3d7b5c41cb7d
-    event_date: '2024-08-09'
-    events:
-    - amount: 新台幣2,890,109元（承租方未稅使用權資產）
-      detail: 出租台北內湖辦公室予當時的易通展
-      event_date: '2024-08-09'
-    evidence_level: primary
-    id: tw.6241
-    name: 鑫永洋
-    ranking_basis: unranked
-    role: seller
     share_basis: null
     share_pct: null
     weight: 1

@@ -26,24 +26,42 @@ chain_stage:
   stage_name: 通路與醫療服務
   tier: downstream
 primary_chain_position: downstream
-summary_short: 經營連鎖藥妝藥局，銷售藥品、保健食品、醫材及婦嬰用品。
-summary_long: 佑全經營佑全保健藥妝、健康人生藥局與札幌藥粧三大通路，透過連鎖藥妝藥局銷售藥品，並提供收受健保處方箋相關服務。主要商品另包括保健食品、醫療器材及婦嬰用品，零售品項涵蓋醫美、日用品、奶粉與尿布，營業項目亦包含樂齡長照服務。公司以醫療保健用品通路及藥事服務為主要業務，二〇二五年第三季財報採單一營運部門揭露，並明載其最終母公司為優盛醫學科技股份有限公司。
+summary_short: 經營連鎖藥局與藥妝門市，收入以健保處方及西藥為最大宗，並銷售保健食品、婦嬰用品與醫材。
+summary_long: 佑全在台灣經營佑全保健藥妝、健康人生藥局及札幌藥粧，截至2026年第三季底合計168家門市。依公司法說會資料，2026年前三季以健保處方及西藥為最大銷售品類，占38.6%，其餘品類包括保健食品、婦嬰及生活用品、醫療用品與勞務。健康人生藥局提供慢性病處方調劑與社區長照服務，札幌藥粧透過品牌授權引進日本美妝及生活用品。佑全已啟用彰濱藥品優良運銷規範自動化物流中心，母公司優盛醫學也向佑全供應居家醫療器材。
 segments:
 - evidence_ids:
-  - e_segment
-  - e_products
-  id: s_pharmacy
-  name: 連鎖藥妝藥局通路（單一營運部門）
-  period: 2025年前三季
-  revenue_share_pct: null
+  - e05
+  id: pharmacy
+  name: 健保處方及西藥
+  period: 2026年前三季
+  revenue_share_pct: 38.6
+- evidence_ids:
+  - e06
+  id: supplements
+  name: 保健食品
+  period: 2026年前三季
+  revenue_share_pct: 18.1
+- evidence_ids:
+  - e07
+  id: consumer_goods
+  name: 婦嬰及生活用品
+  period: 2026年前三季
+  revenue_share_pct: 30.0
+- evidence_ids:
+  - e08
+  id: medical_services
+  name: 醫療用品與勞務
+  period: 2026年前三季
+  revenue_share_pct: 14.2
 relations:
   competitors:
-  - as_of: '2025-12-31'
+  - as_of: '2026-12-04'
     confidence: ai_cross_checked
     counterparty_shares: []
     detail: 臺灣連鎖藥局零售
     details:
     - 臺灣連鎖藥局零售
+    - 台灣連鎖藥局
     edge: e29023e1d7bf4
     evidence_level: primary
     id: tw.6469
@@ -51,15 +69,57 @@ relations:
     ranking_basis: unranked
     share_basis: null
     share_pct: null
-    weight: 1
-  parents:
-  - as_of: '2025-09-30'
+    weight: 2
+  - as_of: '2026-12-04'
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 最終母公司
+    detail: 躍獅連鎖藥局通路
     details:
-    - 最終母公司
-    edge: ef93a67eeb1e2
+    - 躍獅連鎖藥局通路
+    edge: e3e557e8d8d58
+    evidence_level: primary
+    id: org.yesnet
+    name: 躍獅健康股份有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-12-04'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 醫療用品與藥局通路
+    details:
+    - 醫療用品與藥局通路
+    edge: e7c214e81da85
+    evidence_level: primary
+    id: tw.4175
+    name: 杏一
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-12-04'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 丁丁藥局連鎖通路
+    details:
+    - 丁丁藥局連鎖通路
+    edge: e92d36382a1f7
+    evidence_level: primary
+    id: tw.6844
+    name: 諾貝兒
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  customers:
+  - as_of: '2026-09-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 關係人銷貨
+    details:
+    - 關係人銷貨
+    edge: eec86794b13e7
     evidence_level: primary
     id: tw.4121
     name: 優盛
@@ -67,60 +127,504 @@ relations:
     share_basis: null
     share_pct: null
     weight: 1
+  parents:
+  - as_of: '2026-09-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 連鎖藥局及藥妝零售子公司
+    details:
+    - 連鎖藥局及藥妝零售子公司
+    - 母公司與最終控制者
+    edge: ef93a67eeb1e2
+    evidence_level: primary
+    id: tw.4121
+    name: 優盛
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 2
+  partners:
+  - as_of: '2024-04-26'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 保戶門市健康量測
+    details:
+    - 保戶門市健康量測
+    edge: e799eac37a03b
+    evidence_level: media
+    id: org.nanshan-life
+    name: 南山人壽保險股份有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-11-14'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 札幌藥粧品牌授權及台灣門市代理經營
+    details:
+    - 札幌藥粧品牌授權及台灣門市代理經營
+    edge: ed0983d48eeff
+    evidence_level: primary
+    id: org.sapporo-drug-store
+    name: 株式会社サッポロドラッグストアー
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-09-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 門市健康量測與智慧藥局服務
+    details:
+    - 門市健康量測與智慧藥局服務
+    edge: e7361bb04de2a
+    evidence_level: primary
+    id: org.viwave-ulife
+    name: 如影優活股份有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-11-26'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 電商平台與物流合作
+    details:
+    - 電商平台與物流合作
+    edge: eaabdbdba4d1d
+    evidence_level: primary
+    id: tw.8454
+    name: 富邦媒
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  subsidiaries:
+  - as_of: '2026-11-10'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 控制奇異果盒子
+    details:
+    - 控制奇異果盒子
+    edge: e4232c577fcaa
+    evidence_level: primary
+    id: org.kiwibox-ai
+    name: 奇異果盒子人工智慧股份有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  suppliers:
+  - as_of: '2026-09-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 集團內銷貨與血壓計門市通路
+    details:
+    - 集團內銷貨與血壓計門市通路
+    - 居家醫療器材
+    edge: e5d59474ce833
+    evidence_level: primary
+    id: tw.4121
+    name: 優盛
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 2
+  - as_of: '2025-12-31'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 商品供應
+    details:
+    - 商品供應
+    edge: e9093d7ac4fe6
+    evidence_level: primary
+    id: org.chia-sheng-international
+    name: 佳生國際股份有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2025-12-31'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 商品供應
+    details:
+    - 商品供應
+    edge: ea683ba7df1b8
+    evidence_level: primary
+    id: org.duan-qiang
+    name: 端強實業股份有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2024-03
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 札幌藥粧台灣門市商品供應
+    details:
+    - 札幌藥粧台灣門市商品供應
+    edge: e697caf6588e4
+    evidence_level: primary
+    id: org.sapporo-drug-store-taiwan
+    name: 台灣札幌藥粧有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2025-12-31'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 西藥製劑
+    details:
+    - 西藥製劑
+    edge: e42d9917c811f
+    evidence_level: primary
+    id: tw.1720
+    name: 生達
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2025-12-31'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 自有品牌保健食品代工
+    details:
+    - 自有品牌保健食品代工
+    edge: e7c9e03974127
+    evidence_level: primary
+    id: tw.8279
+    name: 生展
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  transactions:
+  - amount: 新臺幣50,025千元
+    as_of: '2026-09-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 子公司購入優盛股份
+    details:
+    - 子公司購入優盛股份
+    - 取得母公司普通股
+    edge: e2fdd5d176f5c
+    event_date: '2026-10-30'
+    events:
+    - amount: 新台幣50,025千元
+      detail: 取得母公司普通股
+      event_date: '2026-10-30'
+    - amount: 新臺幣50,025千元
+      detail: 子公司購入優盛股份
+      event_date: null
+    evidence_level: primary
+    id: tw.4121
+    name: 優盛
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 2
+  - amount: null
+    as_of: '2026-11-10'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 轉投資設立奇異果盒子
+    details:
+    - 轉投資設立奇異果盒子
+    edge: efba3a2307d9e
+    event_date: '2026-11-10'
+    events:
+    - amount: null
+      detail: 轉投資設立奇異果盒子
+      event_date: '2026-11-10'
+    evidence_level: primary
+    id: org.kiwibox-ai
+    name: 奇異果盒子人工智慧股份有限公司
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: 新臺幣37,877千元
+    as_of: 2024-09
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 購入佑全既有股份
+    details:
+    - 購入佑全既有股份
+    edge: e3d45fc268715
+    event_date: null
+    events:
+    - amount: 新臺幣37,877千元
+      detail: 購入佑全既有股份
+      event_date: null
+    evidence_level: primary
+    id: tw.4121
+    name: 優盛
+    ranking_basis: unranked
+    role: seller
+    share_basis: null
+    share_pct: null
+    weight: 1
+unresolved_mentions:
+- 應收帳款明細中的未具名藥局與賣場
+- 應付帳款明細中的非關係人供應商V00004
+- 2026年前三季關係人交易表合列的其他關係人
+- 2026年前三季取得優盛醫學股票的實際賣方
+- 財報固定資產增添及處分的個別交易對象
 website: http://www.yourchance.com.tw/
 tax_id: '70741647'
 incorporated: '2000-04-13'
 listed: '2024-03-28'
-as_of: '2026-10-24'
+as_of: '2026-12-29'
 confidence: ai_cross_checked
 has_research: true
 evidence:
-  tw.6929#e_brands:
-    locator: 第12頁／門市分佈
-    published_date: '2025-11-27'
-    publisher: 佑全藥品股份有限公司
-    quote_check: found
-    title: 佑全法說會簡報
-    url: https://www.yourchance.com.tw/userfiles/%E4%BD%91%E5%85%A8%E6%B3%95%E8%AA%AA%E6%9C%83%E7%B0%A1%E5%A0%B1_1141127.pdf
-  tw.6929#e_elderly:
-    locator: 第4頁／公司基本資料／營業項目
-    published_date: '2025-11-27'
-    publisher: 佑全藥品股份有限公司
-    quote_check: found
-    title: 佑全法說會簡報
-    url: https://www.yourchance.com.tw/userfiles/%E4%BD%91%E5%85%A8%E6%B3%95%E8%AA%AA%E6%9C%83%E7%B0%A1%E5%A0%B1_1141127.pdf
-  tw.6929#e_parent:
-    locator: 第8頁／附註一、公司沿革
+  tw.6929#e02:
+    locator: 公司概況，主力產品
     published_date: null
     publisher: 佑全藥品股份有限公司
     quote_check: found
-    title: 佑全藥品股份有限公司民國114年及113年第三季財務報告
-    url: https://www.yourchance.com.tw/userfiles/202503_6929_AI2_20251125_100252.pdf
-  tw.6929#e_products:
-    locator: 主力產品
+    title: 公司概況
+    url: https://www.yourchance.com.tw/index.php?lang=cht&temp=investors
+  tw.6929#e03:
+    locator: 佑全藥品股份有限公司
+    published_date: null
+    publisher: 證券櫃檯買賣中心
+    quote_check: unreachable
+    title: 櫃買中心電子報第225期，新上櫃公司介紹
+    url: https://nweb.tpex.org.tw/TPEX225/newstar_1.html
+  tw.6929#e04:
+    locator: PDF第6頁，三大門市品牌與區域通路陣容
+    published_date: '2026-11-26'
+    publisher: 佑全藥品股份有限公司
+    quote_check: found
+    title: 佑全藥品115年法人說明會簡報
+    url: https://www.yourchance.com.tw/userfiles/%E4%BD%91%E5%85%A8%E8%97%A5%E5%93%81115%E5%B9%B4%E6%B3%95%E4%BA%BA%E8%AA%AA%E6%98%8E%E6%9C%83%E7%B0%A1%E5%A0%B1_v2.pdf#page=6
+  tw.6929#e05:
+    locator: PDF第10頁，產品銷售結構，健保處方及西藥
+    published_date: '2026-11-26'
+    publisher: 佑全藥品股份有限公司
+    quote_check: found
+    title: 佑全藥品115年法人說明會簡報
+    url: https://www.yourchance.com.tw/userfiles/%E4%BD%91%E5%85%A8%E8%97%A5%E5%93%81115%E5%B9%B4%E6%B3%95%E4%BA%BA%E8%AA%AA%E6%98%8E%E6%9C%83%E7%B0%A1%E5%A0%B1_v2.pdf#page=10
+  tw.6929#e06:
+    locator: PDF第10頁，產品銷售結構，保健食品
+    published_date: '2026-11-26'
+    publisher: 佑全藥品股份有限公司
+    quote_check: found
+    title: 佑全藥品115年法人說明會簡報
+    url: https://www.yourchance.com.tw/userfiles/%E4%BD%91%E5%85%A8%E8%97%A5%E5%93%81115%E5%B9%B4%E6%B3%95%E4%BA%BA%E8%AA%AA%E6%98%8E%E6%9C%83%E7%B0%A1%E5%A0%B1_v2.pdf#page=10
+  tw.6929#e07:
+    locator: PDF第10頁，產品銷售結構，婦嬰及生活用品
+    published_date: '2026-11-26'
+    publisher: 佑全藥品股份有限公司
+    quote_check: found
+    title: 佑全藥品115年法人說明會簡報
+    url: https://www.yourchance.com.tw/userfiles/%E4%BD%91%E5%85%A8%E8%97%A5%E5%93%81115%E5%B9%B4%E6%B3%95%E4%BA%BA%E8%AA%AA%E6%98%8E%E6%9C%83%E7%B0%A1%E5%A0%B1_v2.pdf#page=10
+  tw.6929#e08:
+    locator: PDF第10頁，產品銷售結構，醫療用品與勞務
+    published_date: '2026-11-26'
+    publisher: 佑全藥品股份有限公司
+    quote_check: found
+    title: 佑全藥品115年法人說明會簡報
+    url: https://www.yourchance.com.tw/userfiles/%E4%BD%91%E5%85%A8%E8%97%A5%E5%93%81115%E5%B9%B4%E6%B3%95%E4%BA%BA%E8%AA%AA%E6%98%8E%E6%9C%83%E7%B0%A1%E5%A0%B1_v2.pdf#page=10
+  tw.6929#e09:
+    locator: PDF第6頁，健康人生藥局
+    published_date: '2026-11-26'
+    publisher: 佑全藥品股份有限公司
+    quote_check: found
+    title: 佑全藥品115年法人說明會簡報
+    url: https://www.yourchance.com.tw/userfiles/%E4%BD%91%E5%85%A8%E8%97%A5%E5%93%81115%E5%B9%B4%E6%B3%95%E4%BA%BA%E8%AA%AA%E6%98%8E%E6%9C%83%E7%B0%A1%E5%A0%B1_v2.pdf#page=6
+  tw.6929#e10:
+    locator: PDF第6頁，札幌藥粧
+    published_date: '2026-11-26'
+    publisher: 佑全藥品股份有限公司
+    quote_check: found
+    title: 佑全藥品115年法人說明會簡報
+    url: https://www.yourchance.com.tw/userfiles/%E4%BD%91%E5%85%A8%E8%97%A5%E5%93%81115%E5%B9%B4%E6%B3%95%E4%BA%BA%E8%AA%AA%E6%98%8E%E6%9C%83%E7%B0%A1%E5%A0%B1_v2.pdf#page=6
+  tw.6929#e11:
+    locator: PDF第15頁，產業趨勢與營運措施
+    published_date: '2026-11-26'
+    publisher: 佑全藥品股份有限公司
+    quote_check: found
+    title: 佑全藥品115年法人說明會簡報
+    url: https://www.yourchance.com.tw/userfiles/%E4%BD%91%E5%85%A8%E8%97%A5%E5%93%81115%E5%B9%B4%E6%B3%95%E4%BA%BA%E8%AA%AA%E6%98%8E%E6%9C%83%E7%B0%A1%E5%A0%B1_v2.pdf#page=15
+  tw.6929#e12:
+    locator: 財報第29頁，附註七（一）母公司與最終控制者
+    published_date: '2026-10-30'
+    publisher: 佑全藥品股份有限公司
+    quote_check: found
+    title: 佑全藥品民國115年第三季財務報告
+    url: https://www.yourchance.com.tw/userfiles/115Q3%E8%B2%A1%E5%A0%B1.pdf#page=30
+  tw.6929#e13:
+    locator: 財報第29頁，附註七（三）2，進貨
+    published_date: '2026-10-30'
+    publisher: 佑全藥品股份有限公司
+    quote_check: found
+    title: 佑全藥品民國115年第三季財務報告
+    url: https://www.yourchance.com.tw/userfiles/115Q3%E8%B2%A1%E5%A0%B1.pdf#page=30
+  tw.6929#e14:
+    locator: 財報第29頁，附註七（三）1，關係人銷售
+    published_date: '2026-10-30'
+    publisher: 佑全藥品股份有限公司
+    quote_check: not_found
+    title: 佑全藥品民國115年第三季財務報告
+    url: https://www.yourchance.com.tw/userfiles/115Q3%E8%B2%A1%E5%A0%B1.pdf#page=30
+  tw.6929#e15:
+    locator: 資源垂直整合
+    published_date: '2024-03-13'
+    publisher: 今周刊
+    quote_check: found
+    title: 賣藥也做長照 老牌藥局佑全強攻銀經濟
+    url: https://www.businesstoday.com.tw/article/category/183016/post/202403130033/
+  tw.6929#e16:
+    locator: PDF第4頁，生達化學製藥
+    published_date: '2026-11-26'
+    publisher: 佑全藥品股份有限公司
+    quote_check: found
+    title: 佑全藥品115年法人說明會簡報
+    url: https://www.yourchance.com.tw/userfiles/%E4%BD%91%E5%85%A8%E8%97%A5%E5%93%81115%E5%B9%B4%E6%B3%95%E4%BA%BA%E8%AA%AA%E6%98%8E%E6%9C%83%E7%B0%A1%E5%A0%B1_v2.pdf#page=4
+  tw.6929#e17:
+    locator: 財報第49頁，應付帳款明細表，關係人貨款
+    published_date: '2026-02-23'
+    publisher: 佑全藥品股份有限公司
+    quote_check: found
+    title: 佑全藥品民國114年度個別財務報告
+    url: https://www.yourchance.com.tw/userfiles/114Q4%E8%B2%A1%E5%A0%B1.pdf#page=52
+  tw.6929#e18:
+    locator: 資源垂直整合，生達與生展
+    published_date: '2024-03-13'
+    publisher: 今周刊
+    quote_check: found
+    title: 賣藥也做長照 老牌藥局佑全強攻銀經濟
+    url: https://www.businesstoday.com.tw/article/category/183016/post/202403130033/
+  tw.6929#e19:
+    locator: 公開說明書第89頁，主要經營型態，札幌藥粧
     published_date: null
     publisher: 佑全藥品股份有限公司
+    quote_check: unreachable
+    title: 佑全藥品初次上櫃公開說明書
+    url: https://www.entrust.com.tw/upload/entrust/otherInfo/202403_6929_B04_20240315_150703.pdf#page=111
+  tw.6929#e20:
+    locator: 集團公司及在台子公司
+    published_date: null
+    publisher: サツドラホールディングス株式会社
     quote_check: found
-    title: 公司概況－佑全藥品股份有限公司
-    url: https://www.yourchance.com.tw/index.php?id=917&lang=cht&option=module&task=showlist
-  tw.6929#e_retail:
-    locator: 第4頁／公司基本資料／營業項目
-    published_date: '2025-11-27'
+    title: 株式会社 サッポロドラッグストアー
+    url: https://satudora-hd.co.jp/company/group/satudora/
+  tw.6929#e21:
+    locator: 佑全總經理文德蘭訪談
+    published_date: '2026-11-14'
+    publisher: 中央社
+    quote_check: found
+    title: 營收成長獲利沒跟上？藥局陷入削價競爭加快整併潮
+    url: https://www.cna.com.tw/news/afe/202611140027.aspx
+  tw.6929#e22:
+    locator: PDF第5頁，公司沿革
+    published_date: '2026-11-26'
     publisher: 佑全藥品股份有限公司
     quote_check: found
-    title: 佑全法說會簡報
-    url: https://www.yourchance.com.tw/userfiles/%E4%BD%91%E5%85%A8%E6%B3%95%E8%AA%AA%E6%9C%83%E7%B0%A1%E5%A0%B1_1141127.pdf
-  tw.6929#e_segment:
-    locator: 第30頁／附註十四、部門資訊
+    title: 佑全藥品115年法人說明會簡報
+    url: https://www.yourchance.com.tw/userfiles/%E4%BD%91%E5%85%A8%E8%97%A5%E5%93%81115%E5%B9%B4%E6%B3%95%E4%BA%BA%E8%AA%AA%E6%98%8E%E6%9C%83%E7%B0%A1%E5%A0%B1_v2.pdf#page=5
+  tw.6929#e23:
+    locator: 資源垂直整合，富邦媒體
+    published_date: '2024-03-13'
+    publisher: 今周刊
+    quote_check: found
+    title: 賣藥也做長照 老牌藥局佑全強攻銀經濟
+    url: https://www.businesstoday.com.tw/article/category/183016/post/202403130033/
+  tw.6929#e24:
+    locator: 文德蘭談藥局跨界合作
+    published_date: '2024-04-26'
+    publisher: Ankecare 創新照顧
+    quote_check: found
+    title: 線上微論壇「藥局經營管理進擊力」 跨域整合運營 打造社區藥局品牌
+    url: https://www.ankecare.com/article/3103-2024-04-26-06-00-22
+  tw.6929#e25:
+    locator: 集團合作與藥局服務
+    published_date: null
+    publisher: 如影優活股份有限公司
+    quote_check: found
+    title: 關於如影優活
+    url: https://www.viwaveulife.com/aboutus
+  tw.6929#e26:
+    locator: 財報第29頁，附註七（二）關係人名稱及關係
+    published_date: '2026-10-30'
+    publisher: 佑全藥品股份有限公司
+    quote_check: found
+    title: 佑全藥品民國115年第三季財務報告
+    url: https://www.yourchance.com.tw/userfiles/115Q3%E8%B2%A1%E5%A0%B1.pdf#page=30
+  tw.6929#e27:
+    locator: 台灣連鎖藥局市場
+    published_date: '2026-12-04'
+    publisher: 經濟日報
+    quote_check: found
+    title: 藥局生存戰1／藥局為何從展店大戰走向倒店潮？
+    url: https://money.udn.com/money/story/124921/9920157
+  tw.6929#e28:
+    locator: PDF第12頁，承銷商產業與同業比較
     published_date: null
     publisher: 佑全藥品股份有限公司
+    quote_check: unreachable
+    title: 佑全藥品初次上櫃公開說明書
+    url: https://www.entrust.com.tw/upload/entrust/otherInfo/202403_6929_B04_20240315_150703.pdf#page=12
+  tw.6929#e29:
+    locator: 公司簡介，本公司業務及產品介紹
+    published_date: null
+    publisher: 諾貝兒寶貝股份有限公司
     quote_check: found
-    title: 佑全藥品股份有限公司民國114年及113年第三季財務報告
-    url: https://www.yourchance.com.tw/userfiles/202503_6929_AI2_20251125_100252.pdf
-  tw.6929#e_services:
-    locator: 第4頁／公司基本資料／營業項目
-    published_date: '2025-11-27'
+    title: 丁丁藥局公司簡介
+    url: https://www.norbelbaby.com.tw/InvestorZone/company.jsp
+  tw.6929#e30:
+    locator: 公司資訊
+    published_date: null
+    publisher: 躍獅健康股份有限公司
+    quote_check: found
+    title: 關於躍獅
+    url: https://www.yesnet.com.tw/pages/about-us
+  tw.6929#e31:
+    locator: 財報第7頁，現金流量表續頁，投資活動
+    published_date: '2026-10-30'
     publisher: 佑全藥品股份有限公司
     quote_check: found
-    title: 佑全法說會簡報
-    url: https://www.yourchance.com.tw/userfiles/%E4%BD%91%E5%85%A8%E6%B3%95%E8%AA%AA%E6%9C%83%E7%B0%A1%E5%A0%B1_1141127.pdf
+    title: 佑全藥品民國115年第三季財務報告
+    url: https://www.yourchance.com.tw/userfiles/115Q3%E8%B2%A1%E5%A0%B1.pdf#page=8
+  tw.6929#e32:
+    locator: 財報第33頁，附註十三（一）3，期末重大有價證券，優盛醫學列
+    published_date: '2026-10-30'
+    publisher: 佑全藥品股份有限公司
+    quote_check: found
+    title: 佑全藥品民國115年第三季財務報告
+    url: https://www.yourchance.com.tw/userfiles/115Q3%E8%B2%A1%E5%A0%B1.pdf#page=34
+  tw.6929#e33:
+    locator: 財報第11頁，附註六（三）1，權益工具投資
+    published_date: '2026-10-30'
+    publisher: 佑全藥品股份有限公司
+    quote_check: found
+    title: 佑全藥品民國115年第三季財務報告
+    url: https://www.yourchance.com.tw/userfiles/115Q3%E8%B2%A1%E5%A0%B1.pdf#page=12
+  tw.6929#e34:
+    locator: 第9頁，序號201，核准設立日期115/11/10
+    published_date: '2026-12-05'
+    publisher: 經濟部商業發展署
+    quote_check: found
+    title: 115年11月公司設立登記清冊
+    url: https://serv.gcis.nat.gov.tw/pub/cmpy/reportAction.do?fileName=11511DOS.pdf&method=report&reportClass=cmpy&subPath=11511#page=9
+  tw.6929#e35:
+    locator: 董監事資料，佑全法人代表
+    published_date: null
+    publisher: Find Company 公司登記查詢中心
+    quote_check: not_found
+    title: 奇異果盒子人工智慧股份有限公司公司登記資料
+    url: https://www.findcompany.com.tw/%E5%A5%87%E7%95%B0%E6%9E%9C%E7%9B%92%E5%AD%90%E4%BA%BA%E5%B7%A5%E6%99%BA%E6%85%A7%E8%82%A1%E4%BB%BD%E6%9C%89%E9%99%90%E5%85%AC%E5%8F%B8
+  tw.6929#e36:
+    locator: 基本資料，已發行普通股股數
+    published_date: null
+    publisher: 公司資訊網
+    quote_check: found
+    title: 奇異果盒子人工智慧股份有限公司公司資料
+    url: https://tw-company.info/company/62030438

@@ -25,28 +25,28 @@ chain_stage:
   stage: system
   stage_name: 系統與電廠
   tier: downstream
-primary_chain_position: downstream
-summary_short: 以太陽能光電統包工程為核心，提供儲能、微電網與電廠維運服務。
-summary_long: 進能服以太陽能光電系統的工程、採購及施工統包為核心，並提供儲能系統與智慧微電網建置服務。2026年上半年合併收入以工程合約為最大來源，另有勞務及商品銷貨收入。電廠維運服務結合自有雲端監控系統，涵蓋異常診斷、修復及設備更新評估。公司亦執行電網韌性工程，整合儲能、柴油發電機與電能管理系統。最終母公司為進金生實業，直接子公司包括宇登能源、宇達能源及宇建能源；地熱發電相關業務由間接子公司東達電力經營。
+primary_chain_position: midstream
+summary_short: 主要承攬太陽能電廠統包工程，另提供儲能、微電網建置及電廠維運。
+summary_long: 進能服主要靠太陽能電廠統包工程取得收入，承接屋頂、地面、水面漂浮及漁電共生等案場，服務涵蓋設計、設備採購、施工與併網申請。2025年工程收入占合併營收93.54%，勞務及商品銷貨收入分別占5.32%及1.14%。公司也提供電廠維運、雲端監控、儲能系統與微電網建置。台灣電力曾向公司採購笨港二次變電所的區域電網儲能系統。地熱業務方面，公司投資東達電力，於2026年完成股權重組後，改由全資子公司宇達能源持有東達股權。
 segments:
 - evidence_ids:
-  - e5
-  id: seg_engineering
-  name: 工程合約收入
-  period: 2026-01-01至2026-06-30
-  revenue_share_pct: null
+  - e06
+  id: engineering
+  name: 工程收入
+  period: '2025'
+  revenue_share_pct: 93.54
 - evidence_ids:
-  - e5
-  id: seg_services
+  - e07
+  id: services
   name: 勞務收入
-  period: 2026-01-01至2026-06-30
-  revenue_share_pct: null
+  period: '2025'
+  revenue_share_pct: 5.32
 - evidence_ids:
-  - e5
-  id: seg_goods
+  - e08
+  id: goods
   name: 商品銷貨收入
-  period: 2026-01-01至2026-06-30
-  revenue_share_pct: null
+  period: '2025'
+  revenue_share_pct: 1.14
 main_theme: theme.power_grid
 themes:
 - also: []
@@ -54,56 +54,129 @@ themes:
   theme: theme.power_grid
   tier: downstream
 relations:
+  competitors:
+  - as_of: '2026-11-19'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 校園微電網統包標案競標
+    details:
+    - 校園微電網統包標案競標
+    edge: efb4206b86f48
+    evidence_level: primary
+    id: tw.3576
+    name: 聯合再生
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  customers:
+  - as_of: '2026-11-19'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 校園微電網建置統包
+    details:
+    - 校園微電網建置統包
+    edge: e9411e3fa3047
+    evidence_level: primary
+    id: org.nsysu
+    name: 國立中山大學
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2025-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 區域電網儲能系統採購
+    details:
+    - 區域電網儲能系統採購
+    edge: e8d3692d0151a
+    evidence_level: primary
+    id: org.taipower
+    name: 台灣電力公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2024-08
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 太陽能發電設備工程
+    details:
+    - 太陽能發電設備工程
+    edge: e01ce311c4d9d
+    evidence_level: primary
+    id: tw.3073
+    name: 天方能源
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
   parents:
-  - as_of: '2026-06-30'
+  - as_of: '2026-09-30'
     confidence: ai_cross_checked
     counterparty_shares: []
     detail: 最終母公司
     details:
     - 最終母公司
-    edge: eff05417bebbb
+    edge: e31db917a9ef7
     evidence_level: primary
-    id: org.acmepoint-technology
+    id: org.acmepoint
     name: 進金生實業股份有限公司
     ranking_basis: unranked
     share_basis: null
     share_pct: null
     weight: 1
-  subsidiaries:
-  - as_of: '2026-06-30'
+  partners:
+  - as_of: 2025-12
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 透過宇達能源持有的地熱發電間接子公司
+    detail: 智慧電網與儲能產學合作
     details:
-    - 透過宇達能源持有的地熱發電間接子公司
-    edge: e5b292a3fe5ea
+    - 智慧電網與儲能產學合作
+    edge: e5616633328b3
     evidence_level: primary
-    id: org.dongda-power
+    id: org.ncku
+    name: 國立成功大學
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  subsidiaries:
+  - as_of: '2026-09-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 地熱發電孫公司
+    details:
+    - 地熱發電孫公司
+    edge: eaf3e387e403e
+    evidence_level: primary
+    id: org.a-power
     name: 東達電力股份有限公司
     ranking_basis: unranked
     share_basis: null
     share_pct: null
     weight: 1
-  - as_of: '2026-06-30'
+  - as_of: '2026-09-30'
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 直接子公司
+    detail: 全資子公司
     details:
-    - 直接子公司
-    edge: efe7afcff17a3
+    - 全資子公司
+    edge: e19e7bbd2736e
     evidence_level: primary
-    id: org.yuda-energy
+    id: org.yu-ta-energy
     name: 宇達能源股份有限公司
     ranking_basis: unranked
     share_basis: null
     share_pct: null
     weight: 1
-  - as_of: '2026-06-30'
+  - as_of: '2026-09-30'
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 直接子公司
+    detail: 全資太陽能子公司
     details:
-    - 直接子公司
+    - 全資太陽能子公司
     edge: e1b5fef14a5c1
     evidence_level: primary
     id: org.yudeng-energy
@@ -112,12 +185,12 @@ relations:
     share_basis: null
     share_pct: null
     weight: 1
-  - as_of: '2026-06-30'
+  - as_of: '2026-09-30'
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 直接子公司
+    detail: 全資太陽能子公司
     details:
-    - 直接子公司
+    - 全資太陽能子公司
     edge: eea94c0bce8af
     evidence_level: primary
     id: org.yujian-energy
@@ -126,81 +199,591 @@ relations:
     share_basis: null
     share_pct: null
     weight: 1
+  suppliers:
+  - as_of: 2025-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 太陽能模組
+    details:
+    - 太陽能模組
+    edge: e42d2f7d8983d
+    evidence_level: primary
+    id: org.canadian-solar-manufacturing-taiwan
+    name: 加國陽光能源科技股份有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2025-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 逆變器
+    details:
+    - 逆變器
+    edge: ee2e6398cae75
+    evidence_level: primary
+    id: org.ryotai
+    name: 菱台股份有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2025-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 太陽能模組
+    details:
+    - 太陽能模組
+    edge: e8ddbfc6fa01d
+    evidence_level: primary
+    id: org.yiyun-international
+    name: 億運國際股份有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2025-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 逆變器
+    details:
+    - 逆變器
+    edge: ef689fcb609a5
+    evidence_level: primary
+    id: tw.2308
+    name: 台達電
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2025-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 太陽能模組
+    details:
+    - 太陽能模組
+    edge: e4c43ca783117
+    evidence_level: primary
+    id: tw.2409
+    name: 友達
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  transactions:
+  - amount: 1,850萬美金(未稅) 至1,950萬美金(未稅)
+    as_of: '2026-12-24'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 地熱電廠機電設備供應
+    details:
+    - 地熱電廠機電設備供應
+    - 地熱能發電系統建置
+    edge: e43f22fc9ca1a
+    event_date: '2025-11-25'
+    events:
+    - amount: 新台幣209,000,000未稅
+      detail: 地熱能發電系統建置
+      event_date: '2026-12-24'
+    - amount: 1,850萬美金(未稅) 至1,950萬美金(未稅)
+      detail: 地熱電廠機電設備供應
+      event_date: '2025-11-25'
+    evidence_level: primary
+    id: org.a-power
+    name: 東達電力股份有限公司
+    ranking_basis: unranked
+    role: seller
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: 新台幣2億元
+    as_of: '2025-12-31'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 地熱開發認股權利金
+    details:
+    - 地熱開發認股權利金
+    - 地熱開發增資入股
+    edge: eb6f22d897395
+    event_date: '2024-07-12'
+    events:
+    - amount: 新台幣450,000仟元
+      detail: 地熱開發增資入股
+      event_date: '2025-05-08'
+    - amount: 新台幣2億元
+      detail: 地熱開發認股權利金
+      event_date: '2024-07-12'
+    evidence_level: primary
+    id: org.a-power
+    name: 東達電力股份有限公司
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: 新台幣11,751仟元
+    as_of: '2025-11-13'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 取得台北辦公室使用權資產
+    details:
+    - 取得台北辦公室使用權資產
+    edge: e8cf9012566af
+    event_date: '2025-11-13'
+    events:
+    - amount: 新台幣11,751仟元
+      detail: 取得台北辦公室使用權資產
+      event_date: '2025-11-13'
+    evidence_level: primary
+    id: org.acmepoint-international
+    name: 進金生國際股份有限公司
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: null
+    as_of: '2025-11-03'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 參與前子公司增資及持股稀釋
+    details:
+    - 參與前子公司增資及持股稀釋
+    edge: e3b228eb86e80
+    event_date: null
+    events:
+    - amount: null
+      detail: 參與前子公司增資及持股稀釋
+      event_date: null
+    evidence_level: primary
+    id: org.jiankun-energy
+    name: 建坤能源股份有限公司
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: 新台幣52,433仟元
+    as_of: '2024-11-11'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 大蓄能源51%股權處分
+    details:
+    - 大蓄能源51%股權處分
+    edge: e23910441c807
+    event_date: '2024-11-11'
+    events:
+    - amount: 新台幣52,433仟元
+      detail: 大蓄能源51%股權處分
+      event_date: '2024-11-11'
+    evidence_level: primary
+    id: org.taya-energy-storage
+    name: 大亞儲能科技股份有限公司
+    ranking_basis: unranked
+    role: seller
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: 新台幣450,209,600元
+    as_of: '2026-08-13'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 以東達股權作價認購宇達新股
+    details:
+    - 以東達股權作價認購宇達新股
+    - 通過全資子公司現金增資案
+    edge: ebf5445d6ca49
+    event_date: '2025-12-24'
+    events:
+    - amount: 新台幣210,450,000元
+      detail: 通過全資子公司現金增資案
+      event_date: '2026-08-13'
+    - amount: 新台幣450,209,600元
+      detail: 以東達股權作價認購宇達新股
+      event_date: '2025-12-24'
+    evidence_level: primary
+    id: org.yu-ta-energy
+    name: 宇達能源股份有限公司
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: 1850萬美元
+    as_of: '2026-02-09'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 金山地熱電廠設備採購
+    details:
+    - 金山地熱電廠設備採購
+    edge: e65acb11de959
+    event_date: '2026-02-09'
+    events:
+    - amount: 1850萬美元
+      detail: 金山地熱電廠設備採購
+      event_date: '2026-02-09'
+    evidence_level: primary
+    id: us.ORA
+    name: Ormat Technologies Inc.
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+unresolved_mentions:
+- 2025年年報以A、B及C股份有限公司代稱的主要客戶
+- 2025年年報以甲、乙及丙代稱的設備供應商、工程發包廠商及模組供應商
+- 台南市26 MW戶外型漁電共生太陽能統包案的國內某公司
+- 雲林縣100 MW儲能系統建置案的國內某公司
+- 2025年1月大蓄能源39%股份交割的買方
 website: http://www.acmepointes.com
 tax_id: '24758118'
 incorporated: '2014-10-16'
 listed: '2024-02-02'
-as_of: '2026-10-24'
+as_of: '2026-12-29'
 confidence: ai_cross_checked
 has_research: true
 evidence:
-  tw.6692#e1:
-    locator: 公司介紹
+  tw.6692#e01:
+    locator: PDF第22頁，太陽能光電系統
     published_date: null
     publisher: 進金生能源服務股份有限公司
+    quote_check: not_found
+    title: 2024年進能服永續報告書
+    url: https://accountforfactories.blob.core.windows.net/acme-official/esg-report/b4c8011a-25ad-45e5-a710-842410c4aa91/2024%E5%B9%B4%E9%80%B2%E9%87%91%E7%94%9FESG%E5%A0%B1%E5%91%8A%E6%9B%B8.pdf#page=22
+  tw.6692#e02:
+    locator: 1.1.2 組織活動、價值鏈
+    published_date: null
+    publisher: 進金生能源服務股份有限公司
+    quote_check: unreachable
+    title: 2025年進能服永續報告書
+    url: https://financialfilings.com/filings/acmepoint-energy-services-co-ltd/environmental-social-information/2026/73487230/
+  tw.6692#e03:
+    locator: 第93頁，公司目前之商品（服務）項目
+    published_date: '2026-06-03'
+    publisher: 進金生能源服務股份有限公司
+    quote_check: unreachable
+    title: 進能服114年度年報
+    url: https://financialfilings.com/filings/acmepoint-energy-services-co-ltd/annual-report/2026/47950631/
+  tw.6692#e04:
+    locator: PDF第22頁，太陽能發電系統建置
+    published_date: null
+    publisher: 進金生能源服務股份有限公司
+    quote_check: not_found
+    title: 2024年進能服永續報告書
+    url: https://accountforfactories.blob.core.windows.net/acme-official/esg-report/b4c8011a-25ad-45e5-a710-842410c4aa91/2024%E5%B9%B4%E9%80%B2%E9%87%91%E7%94%9FESG%E5%A0%B1%E5%91%8A%E6%9B%B8.pdf#page=22
+  tw.6692#e05:
+    locator: 附註十四，部門資訊
+    published_date: '2026-11-12'
+    publisher: 進金生能源服務股份有限公司
+    quote_check: unreachable
+    title: 進能服115年第三季合併財務報告
+    url: https://financialfilings.com/filings/acmepoint-energy-services-co-ltd/interim-quarterly-report/2026/76259472/
+  tw.6692#e06:
+    locator: 第93頁，營業比重，工程收入列
+    published_date: '2026-06-03'
+    publisher: 進金生能源服務股份有限公司
     quote_check: found
-    title: 公司介紹
-    url: https://www.acmepointes.com/zh-tw/about
+    title: 進能服114年度年報
+    url: https://cdn.financialreports.eu/financialreports/media/filings/72813/2026/RNS/72813_rns_2026-06-03_0ce6a0c8-784f-4e58-975e-dc86c69cf869.pdf#page=97
+  tw.6692#e07:
+    locator: 第93頁，營業比重，勞務收入列
+    published_date: '2026-06-03'
+    publisher: 進金生能源服務股份有限公司
+    quote_check: found
+    title: 進能服114年度年報
+    url: https://cdn.financialreports.eu/financialreports/media/filings/72813/2026/RNS/72813_rns_2026-06-03_0ce6a0c8-784f-4e58-975e-dc86c69cf869.pdf#page=97
+  tw.6692#e08:
+    locator: 第93頁，營業比重，銷貨收入列
+    published_date: '2026-06-03'
+    publisher: 進金生能源服務股份有限公司
+    quote_check: found
+    title: 進能服114年度年報
+    url: https://cdn.financialreports.eu/financialreports/media/filings/72813/2026/RNS/72813_rns_2026-06-03_0ce6a0c8-784f-4e58-975e-dc86c69cf869.pdf#page=97
+  tw.6692#e09:
+    locator: PDF第22頁，儲能系統
+    published_date: null
+    publisher: 進金生能源服務股份有限公司
+    quote_check: not_found
+    title: 2024年進能服永續報告書
+    url: https://accountforfactories.blob.core.windows.net/acme-official/esg-report/b4c8011a-25ad-45e5-a710-842410c4aa91/2024%E5%B9%B4%E9%80%B2%E9%87%91%E7%94%9FESG%E5%A0%B1%E5%91%8A%E6%9B%B8.pdf#page=22
   tw.6692#e10:
-    locator: 第16頁，列入合併財務報告之子公司表末列
-    published_date: '2026-08-13'
+    locator: 第93頁，公司目前之商品（服務）項目
+    published_date: '2026-06-03'
     publisher: 進金生能源服務股份有限公司
-    quote_check: found
-    title: 民國115年及114年第二季合併財務報告暨會計師核閱報告
-    url: https://accountforfactories.blob.core.windows.net/acme-official/quarterly-report/f14adbe1-0927-43f1-b93e-6d0dd62fab51/2026Q2%E9%80%B2%E8%83%BD%E6%9C%8D-%E4%B8%AD%E6%96%87%E5%A0%B1%E9%9B%BB%E5%AD%90%E6%9B%B8.pdf
-  tw.6692#e2:
-    locator: 公司介紹
-    published_date: null
-    publisher: 進金生能源服務股份有限公司
-    quote_check: found
-    title: 公司介紹
-    url: https://www.acmepointes.com/zh-tw/about
-  tw.6692#e3:
-    locator: 電廠維運監控
+    quote_check: unreachable
+    title: 進能服114年度年報
+    url: https://financialfilings.com/filings/acmepoint-energy-services-co-ltd/annual-report/2026/47950631/
+  tw.6692#e11:
+    locator: 電廠維運服務
     published_date: null
     publisher: 進金生能源服務股份有限公司
     quote_check: found
     title: 電廠維運與服務
     url: https://acmepointes.com/zh-tw/services/plant-services
-  tw.6692#e4:
-    locator: 內文第4段
-    published_date: '2025-03-31'
-    publisher: 時報資訊／進金生能源官網轉載
+  tw.6692#e12:
+    locator: 公司介紹，營業項目
+    published_date: null
+    publisher: 進金生能源服務股份有限公司
     quote_check: found
-    title: 《綠能環》台電網升級首座案場情境測試過關 進能服接案助力UP
-    url: https://acmepointes.com/zh-tw/news/taipower-grid-resilience-pilot-test
-  tw.6692#e5:
-    locator: 第39頁，附註六（二十一），115年1月1日至6月30日收入細分；單位為新台幣仟元
+    title: 公司介紹
+    url: https://www.acmepointes.com/zh-tw/about
+  tw.6692#e13:
+    locator: 第105頁，台電區域電網
+    published_date: '2026-06-03'
+    publisher: 進金生能源服務股份有限公司
+    quote_check: unreachable
+    title: 進能服114年度年報
+    url: https://financialfilings.com/filings/acmepoint-energy-services-co-ltd/annual-report/2026/47950631/
+  tw.6692#e14:
+    locator: 案號1031300003，決標結果
+    published_date: '2024-04-19'
+    publisher: 台灣電力股份有限公司桃園區營業處，EZBid轉載
+    quote_check: not_found
+    title: 笨港二次變電所區域電網儲能系統採購案
+    url: https://ezbid.tw/detail/3.13.31.7/1031300003
+  tw.6692#e16:
+    locator: 案號115YL006，決標結果及決標品項
+    published_date: '2026-11-23'
+    publisher: 國立中山大學，有間標局轉載
+    quote_check: found
+    title: 中山大學微電網建置統包工程決標公告
+    url: https://tender.twtools.cc/t/3.9.28/115YL006/
+  tw.6692#e17:
+    locator: 案號115YL006，未得標廠商資訊
+    published_date: '2026-11-23'
+    publisher: 國立中山大學，台灣採購公報網轉載
+    quote_check: found
+    title: 中山大學微電網建置統包工程決標公告
+    url: https://www.taiwanbuying.com.tw/ShowCCDetailOri.ASP?RecNo=5383701
+  tw.6692#e18:
+    locator: 重大訊息，發生原委
+    published_date: '2024-08-21'
+    publisher: 天方能源科技股份有限公司，MoneyDJ轉載
+    quote_check: found
+    title: 天方能源公告接獲工程款訴訟文書
+    url: https://www.moneydj.com/KMDJ/news/newsviewer.aspx?a=dace821f-7c66-49cd-80f6-6ad52fd5a940
+  tw.6692#e19:
+    locator: 第109頁，主要原料之供應狀況，太陽能模組列
+    published_date: '2026-06-03'
+    publisher: 進金生能源服務股份有限公司
+    quote_check: found
+    title: 進能服114年度年報
+    url: https://cdn.financialreports.eu/financialreports/media/filings/72813/2026/RNS/72813_rns_2026-06-03_0ce6a0c8-784f-4e58-975e-dc86c69cf869.pdf#page=113
+  tw.6692#e20:
+    locator: 第109頁，主要原料之供應狀況，逆變器列
+    published_date: '2026-06-03'
+    publisher: 進金生能源服務股份有限公司
+    quote_check: not_found
+    title: 進能服114年度年報
+    url: https://cdn.financialreports.eu/financialreports/media/filings/72813/2026/RNS/72813_rns_2026-06-03_0ce6a0c8-784f-4e58-975e-dc86c69cf869.pdf#page=113
+  tw.6692#e21:
+    locator: 太陽光電模組登錄申請人，VSUN455N-96BMHR列
+    published_date: null
+    publisher: 經濟部能源署
+    quote_check: unreachable
+    title: TCPV模組產品查詢
+    url: https://ea03.moeaea.gov.tw/s0307/zh-TW/Product/?ctl00%24ContentPlaceHolder1%24Datagrid1=69%2C6%2C1%2C50
+  tw.6692#e22:
+    locator: 附表，太陽能模組製造廠商及廠牌
+    published_date: '2026-10-22'
+    publisher: 臺灣臺中地方法院，LawPlayer轉載
+    quote_check: found
+    title: 臺灣臺中地方法院115年度司拍字第540號民事裁定
+    url: https://lawplayer.com/judgment/TCDV%2C115%2C%E5%8F%B8%E6%8B%8D%2C540%2C20261022%2C1_471443b3ac675c35e17f8c1e783fc103f7fed37a
+  tw.6692#e23:
+    locator: 公司名稱
+    published_date: null
+    publisher: 菱台股份有限公司
+    quote_check: found
+    title: RYOTAI CORPORATION
+    url: https://www.ryotai.com/
+  tw.6692#e24:
+    locator: 第103頁，產業概況
+    published_date: '2026-06-03'
+    publisher: 進金生能源服務股份有限公司
+    quote_check: unreachable
+    title: 進能服114年度年報
+    url: https://financialfilings.com/filings/acmepoint-energy-services-co-ltd/annual-report/2026/47950631/
+  tw.6692#e25:
+    locator: 致股東報告書，研究發展狀況
+    published_date: '2026-06-03'
+    publisher: 進金生能源服務股份有限公司
+    quote_check: unreachable
+    title: 進能服114年度年報
+    url: https://financialfilings.com/filings/acmepoint-energy-services-co-ltd/annual-report/2026/47950631/
+  tw.6692#e26:
+    locator: 附註一，公司沿革
+    published_date: '2026-11-12'
+    publisher: 進金生能源服務股份有限公司
+    quote_check: unreachable
+    title: 進能服115年第三季合併財務報告
+    url: https://financialfilings.com/filings/acmepoint-energy-services-co-ltd/interim-quarterly-report/2026/76259472/
+  tw.6692#e27:
+    locator: 附註四（三）合併基礎，宇達能源列，持股100%
+    published_date: '2026-11-12'
+    publisher: 進金生能源服務股份有限公司
+    quote_check: unreachable
+    title: 進能服115年第三季合併財務報告
+    url: https://financialfilings.com/filings/acmepoint-energy-services-co-ltd/interim-quarterly-report/2026/76259472/
+  tw.6692#e28:
+    locator: 附註四（三）合併基礎，宇登能源列，持股100%
+    published_date: '2026-11-12'
+    publisher: 進金生能源服務股份有限公司
+    quote_check: unreachable
+    title: 進能服115年第三季合併財務報告
+    url: https://financialfilings.com/filings/acmepoint-energy-services-co-ltd/interim-quarterly-report/2026/76259472/
+  tw.6692#e29:
+    locator: 附註四（三）合併基礎，宇建能源列，持股100%
+    published_date: '2026-11-12'
+    publisher: 進金生能源服務股份有限公司
+    quote_check: unreachable
+    title: 進能服115年第三季合併財務報告
+    url: https://financialfilings.com/filings/acmepoint-energy-services-co-ltd/interim-quarterly-report/2026/76259472/
+  tw.6692#e30:
+    locator: 附註四（三）合併基礎，東達電力列及註3
+    published_date: '2026-11-12'
+    publisher: 進金生能源服務股份有限公司
+    quote_check: unreachable
+    title: 進能服115年第三季合併財務報告
+    url: https://financialfilings.com/filings/acmepoint-energy-services-co-ltd/interim-quarterly-report/2026/76259472/
+  tw.6692#e31:
+    locator: 重大訊息，第5項主要內容
+    published_date: '2024-07-12'
+    publisher: 進金生能源服務股份有限公司，MoneyDJ轉載
+    quote_check: found
+    title: 進能服董事會決議簽訂地熱開發投資協議書
+    url: https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=dff57a94-409e-482a-8d32-ca0550151db1
+  tw.6692#e32:
+    locator: 附註六（三十），共同控制下組織重組
+    published_date: '2026-11-12'
+    publisher: 進金生能源服務股份有限公司
+    quote_check: unreachable
+    title: 進能服115年第三季合併財務報告
+    url: https://financialfilings.com/filings/acmepoint-energy-services-co-ltd/interim-quarterly-report/2026/76259472/
+  tw.6692#e33:
+    locator: 重大訊息，第1至4項，交易金額
+    published_date: '2025-05-08'
+    publisher: 進金生能源服務股份有限公司，MoneyDJ轉載
+    quote_check: found
+    title: 進能服董事會決議通過轉投資東達電力
+    url: https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=43a5c21c-d027-48ca-a45e-b2d19d8e4eb8
+  tw.6692#e34:
+    locator: 財務狀況及經營結果之檢討分析，重大資本支出
+    published_date: '2026-06-03'
+    publisher: 進金生能源服務股份有限公司
+    quote_check: unreachable
+    title: 進能服114年度年報
+    url: https://financialfilings.com/filings/acmepoint-energy-services-co-ltd/annual-report/2026/47950631/
+  tw.6692#e35:
+    locator: 附表二，註2及註4
     published_date: '2026-08-13'
     publisher: 進金生能源服務股份有限公司
     quote_check: found
-    title: 民國115年及114年第二季合併財務報告暨會計師核閱報告
-    url: https://accountforfactories.blob.core.windows.net/acme-official/quarterly-report/f14adbe1-0927-43f1-b93e-6d0dd62fab51/2026Q2%E9%80%B2%E8%83%BD%E6%9C%8D-%E4%B8%AD%E6%96%87%E5%A0%B1%E9%9B%BB%E5%AD%90%E6%9B%B8.pdf
-  tw.6692#e6:
-    locator: 第45頁，附註七（二）關係人之名稱及關係
+    title: 進能服115年第二季合併財務報告
+    url: https://accountforfactories.blob.core.windows.net/acme-official/quarterly-report/f14adbe1-0927-43f1-b93e-6d0dd62fab51/2026Q2%E9%80%B2%E8%83%BD%E6%9C%8D-%E4%B8%AD%E6%96%87%E5%A0%B1%E9%9B%BB%E5%AD%90%E6%9B%B8.pdf#page=62
+  tw.6692#e36:
+    locator: 重大訊息，董事會決議日及發行總額
+    published_date: '2025-12-24'
+    publisher: 進金生能源服務股份有限公司，MoneyDJ轉載
+    quote_check: found
+    title: 進能服代宇達能源公告董事會決議發行新股
+    url: https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=a7fc12f1-d2bf-4767-8643-c2439080fcca
+  tw.6692#e37:
+    locator: 重大訊息，第1至6項
     published_date: '2026-08-13'
+    publisher: 進金生能源服務股份有限公司，MoneyDJ轉載
+    quote_check: found
+    title: 進能服董事會決議通過現金增資宇達能源
+    url: https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=4d8ca434-fe3d-4a2d-acca-78b2c7939499
+  tw.6692#e38:
+    locator: 重大訊息，第5項
+    published_date: '2026-08-13'
+    publisher: 進金生能源服務股份有限公司，MoneyDJ轉載
+    quote_check: found
+    title: 進能服代宇達能源公告董事會通過現金增資東達電力
+    url: https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=6938a45c-1ace-402c-bfe2-46dab068ac34
+  tw.6692#e39:
+    locator: 重大訊息，第1至6項
+    published_date: '2025-11-25'
+    publisher: 進金生能源服務股份有限公司，MoneyDJ轉載
+    quote_check: found
+    title: 進能服代東達電力公告向關係人取得地熱電廠機電設備
+    url: https://www.moneydj.com/KMDJ/news/newsviewer.aspx?a=1e122e18-eba1-4ef5-9de1-79b63cba41d5
+  tw.6692#e40:
+    locator: 重大訊息，第31項
+    published_date: '2025-11-26'
+    publisher: 進金生能源服務股份有限公司，MoneyDJ轉載
+    quote_check: found
+    title: 進能服代東達電力補充地熱電廠機電設備採購公告
+    url: https://www.moneydj.com/KMDJ/news/newsviewer.aspx?a=3681aeae-626c-40bb-be64-efeee73bf354
+  tw.6692#e41:
+    locator: 首段，公司新聞稿所述採購合約
+    published_date: '2026-02-09'
+    publisher: 中央通訊社，聯合新聞網轉載
+    quote_check: found
+    title: 進能服斥資5.86億元 攜ORMAT新北金山建地熱電廠
+    url: https://udn.com/news/story/7240/9317738
+  tw.6692#e42:
+    locator: PDF第31頁，地熱發電
+    published_date: null
+    publisher: 經濟部投資臺灣入口網
+    quote_check: unreachable
+    title: 綠能科技產業手冊
+    url: https://investtaiwan.nat.gov.tw/getFileWithCount?Fun=ArticleAction&file=853b9e8c-79d8-4cc1-97f2-302cd5b41c24.pdf&lang=cht#page=31
+  tw.6692#e43:
+    locator: 重大訊息，第1至6項
+    published_date: '2026-12-24'
+    publisher: 進金生能源服務股份有限公司，玉山證券轉載
+    quote_check: found
+    title: 進能服代孫公司東達電力公告向關係人取得不動產
+    url: https://m.esunsec.com.tw/news/instant-detail.aspx?id=%7BCCE970F3-B6F5-4E6E-848F-A9157AA5D9F2%7D
+  tw.6692#e44:
+    locator: PDF第42頁，現金流量資訊，處分大蓄能源及現金對價52,433仟元
+    published_date: null
     publisher: 進金生能源服務股份有限公司
     quote_check: found
-    title: 民國115年及114年第二季合併財務報告暨會計師核閱報告
-    url: https://accountforfactories.blob.core.windows.net/acme-official/quarterly-report/f14adbe1-0927-43f1-b93e-6d0dd62fab51/2026Q2%E9%80%B2%E8%83%BD%E6%9C%8D-%E4%B8%AD%E6%96%87%E5%A0%B1%E9%9B%BB%E5%AD%90%E6%9B%B8.pdf
-  tw.6692#e7:
-    locator: 第16頁，列入合併財務報告之子公司表，投資公司及子公司名稱欄
-    published_date: '2026-08-13'
+    title: 進能服113年度個體財務報告
+    url: https://acmepointes.com/wp-content/uploads/2025/09/2024Q4%E5%80%8B%E9%AB%94%E8%B2%A1%E5%8B%99%E5%A0%B1%E5%91%8A.pdf#page=42
+  tw.6692#e45:
+    locator: 轉投資事業，大亞儲能科技持有大蓄能源3,949,950股，期末持股51.00%
+    published_date: '2025-03-14'
+    publisher: 大亞電線電纜股份有限公司
+    quote_check: unreachable
+    title: 大亞電線電纜113年度合併財務報告
+    url: https://financialfilings.com/filings/ta-ya-1609/annual-report/2025/60554337/
+  tw.6692#e46:
+    locator: PDF第23頁，透過損益按公允價值衡量之金融資產
+    published_date: '2025-08-12'
     publisher: 進金生能源服務股份有限公司
-    quote_check: found
-    title: 民國115年及114年第二季合併財務報告暨會計師核閱報告
-    url: https://accountforfactories.blob.core.windows.net/acme-official/quarterly-report/f14adbe1-0927-43f1-b93e-6d0dd62fab51/2026Q2%E9%80%B2%E8%83%BD%E6%9C%8D-%E4%B8%AD%E6%96%87%E5%A0%B1%E9%9B%BB%E5%AD%90%E6%9B%B8.pdf
-  tw.6692#e8:
-    locator: 第16頁，列入合併財務報告之子公司表，投資公司及子公司名稱欄
-    published_date: '2026-08-13'
+    quote_check: unreachable
+    title: 進能服114年第二季合併財務報告
+    url: https://acmepointes.com/wp-content/uploads/2025/09/2025Q2%E8%B2%A1%E5%A0%B1%E5%91%8ACN.pdf#page=23
+  tw.6692#e47:
+    locator: 附註四（三）合併基礎，建坤能源註1
+    published_date: '2026-11-12'
     publisher: 進金生能源服務股份有限公司
-    quote_check: found
-    title: 民國115年及114年第二季合併財務報告暨會計師核閱報告
-    url: https://accountforfactories.blob.core.windows.net/acme-official/quarterly-report/f14adbe1-0927-43f1-b93e-6d0dd62fab51/2026Q2%E9%80%B2%E8%83%BD%E6%9C%8D-%E4%B8%AD%E6%96%87%E5%A0%B1%E9%9B%BB%E5%AD%90%E6%9B%B8.pdf
-  tw.6692#e9:
-    locator: 第16頁，列入合併財務報告之子公司表，投資公司及子公司名稱欄
-    published_date: '2026-08-13'
+    quote_check: unreachable
+    title: 進能服115年第三季合併財務報告
+    url: https://financialfilings.com/filings/acmepoint-energy-services-co-ltd/interim-quarterly-report/2026/76259472/
+  tw.6692#e48:
+    locator: 附註四（三）合併基礎，建坤能源註1
+    published_date: '2026-11-12'
     publisher: 進金生能源服務股份有限公司
-    quote_check: found
-    title: 民國115年及114年第二季合併財務報告暨會計師核閱報告
-    url: https://accountforfactories.blob.core.windows.net/acme-official/quarterly-report/f14adbe1-0927-43f1-b93e-6d0dd62fab51/2026Q2%E9%80%B2%E8%83%BD%E6%9C%8D-%E4%B8%AD%E6%96%87%E5%A0%B1%E9%9B%BB%E5%AD%90%E6%9B%B8.pdf
+    quote_check: unreachable
+    title: 進能服115年第三季合併財務報告
+    url: https://financialfilings.com/filings/acmepoint-energy-services-co-ltd/interim-quarterly-report/2026/76259472/
+  tw.6692#e49:
+    locator: 關係人交易，租賃交易－承租人
+    published_date: null
+    publisher: 進金生能源服務股份有限公司
+    quote_check: unreachable
+    title: 進能服115年第一季合併財務報告
+    url: https://financialfilings.com/filings/acmepoint-energy-services-co-ltd/interim-quarterly-report/2026/49300856/
+  tw.6692#e50:
+    locator: 關係人交易，取得使用權資產
+    published_date: null
+    publisher: 進金生能源服務股份有限公司
+    quote_check: unreachable
+    title: 進能服115年第一季合併財務報告
+    url: https://financialfilings.com/filings/acmepoint-energy-services-co-ltd/interim-quarterly-report/2026/49300856/

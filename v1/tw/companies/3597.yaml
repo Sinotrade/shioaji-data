@@ -18,51 +18,49 @@ industry:
   l3_name: 連接器與線材
   l3_name_en: Connectors & Cables
 primary_chain_position: midstream
-summary_short: 以防水連接器與線束模組設計製造為主，兼營保護及感測元件代理銷售。
-summary_long: 映興電子以防水連接器與線束模組的設計、製造及銷售為主要業務，另經營保護與感測元件代理銷售。2025年線束模組占營收67.86%，保護／感測元件占15.06%，連接元件占7.63%。產品涵蓋AVIN防水連接器及客製化線束，應用於電動自行車、電動機車、無人機與5G基地台。AI伺服器與資料中心相關方案包括UPS、BBU及機櫃配電的電力連接與線束整合。營運子公司分布於中國、泰國與美國。
+summary_short: 以連接線束模組設計製造為主，另銷售防水連接器、代理電子元件及提供機電整合服務。
+summary_long: 映興電子以線束模組的設計、加工與組裝為主。依2026年12月法說簡報，2026年前三季線束模組占合併營收71.40％，另列子公司線束6.54％。公司提供代工及客製設計，並以AVIN品牌銷售防水連接器，產品用於電動載具、工業設備、5G基地台及AI伺服器。伺服器產品包括不斷電系統與電池備援單元所用線束。公司另經銷Sensata保護與感測元件，並以AVINsys提供機電整合服務。2025年，映興以新臺幣5.7億元向三一東林科技購入臺中南屯的土地、廠房及附屬設備。
 segments:
 - evidence_ids:
-  - e1
-  id: seg_wire
+  - e01
+  id: harness
   name: 線束模組
-  period: '2025'
-  revenue_share_pct: 67.86
+  period: 2026年前三季
+  revenue_share_pct: 71.4
 - evidence_ids:
-  - e4
-  id: seg_sensor
+  - e01
+  id: subsidiary_harness
+  name: 子公司線束（其他）
+  period: 2026年前三季
+  revenue_share_pct: 6.54
+- evidence_ids:
+  - e02
+  id: protection_sensing
   name: 保護／感測元件
-  period: '2025'
-  revenue_share_pct: 15.06
+  period: 2026年前三季
+  revenue_share_pct: 13.13
 - evidence_ids:
-  - e5
-  id: seg_connection
-  name: 連接元件
-  period: '2025'
-  revenue_share_pct: 7.63
+  - e02
+  id: connection_components
+  name: 連接元件（連接器）
+  period: 2026年前三季
+  revenue_share_pct: 8.9
 - evidence_ids:
-  - e6
-  id: seg_lighting
-  name: 照明元件及系統
-  period: '2025'
-  revenue_share_pct: 0.36
-- evidence_ids:
-  - e7
-  id: seg_engineering
-  name: 工程服務
-  period: '2025'
+  - e02
+  id: lighting
+  name: 照明系統
+  period: 2026年前三季
   revenue_share_pct: 0.03
-- evidence_ids:
-  - e8
-  id: seg_other
-  name: 其他
-  period: '2025'
-  revenue_share_pct: 9.07
 main_theme: theme.ev
 themes:
 - also: []
   stage: parts
   theme: theme.ev
   tier: midstream
+- also: []
+  stage: components
+  theme: theme.robotics
+  tier: upstream
 - also: []
   stage: components
   theme: theme.ai_server
@@ -81,6 +79,20 @@ themes:
   tier: upstream
 relations:
   competitors:
+  - as_of: 2020-02
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 台灣Sensata保護及感測元件經銷
+    details:
+    - 台灣Sensata保護及感測元件經銷
+    edge: e424ad1e32240
+    evidence_level: primary
+    id: org.chong-tai
+    name: 充泰有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
   - as_of: 2026-03
     confidence: ai_cross_checked
     counterparty_shares: []
@@ -95,69 +107,169 @@ relations:
     share_basis: null
     share_pct: null
     weight: 1
-  subsidiaries:
-  - as_of: '2026-03-31'
+  customers:
+  - as_of: 2021-12
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 間接持有之營運子公司
+    detail: 不斷電系統、儲能及車用線束模組
     details:
-    - 間接持有之營運子公司
+    - 不斷電系統、儲能及車用線束模組
+    edge: e75c9ad3cd6e1
+    evidence_level: primary
+    id: tw.2308
+    name: 台達電
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2019-06
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 電動助力車防水連接器及線束模組
+    details:
+    - 電動助力車防水連接器及線束模組
+    edge: ec14a7cffb3b5
+    evidence_level: primary
+    id: tw.9914
+    name: 美利達
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2020-08
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 電動自行車防水連接器
+    details:
+    - 電動自行車防水連接器
+    edge: e876bbe641085
+    evidence_level: media
+    id: tw.9921
+    name: 巨大
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  partners:
+  - as_of: 2026-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 台灣大電流連接器代理經銷
+    details:
+    - 台灣大電流連接器代理經銷
+    edge: e22af5be0343b
+    evidence_level: primary
+    id: org.anderson-power-products
+    name: ANDERSON POWER PRODUCTS INC.
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2026-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 高低壓線材與套管代理經銷
+    details:
+    - 高低壓線材與套管代理經銷
+    edge: e119b27aa26e4
+    evidence_level: primary
+    id: org.kurabe-industrial
+    name: KURABE INDUSTRIAL CO., LTD.
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2024-03
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 防水連接器線束供應鏈合作
+    details:
+    - 防水連接器線束供應鏈合作
+    edge: ede29787dfdf9
+    evidence_level: media
+    id: tw.7642
+    name: 昶瑞機電
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  subsidiaries:
+  - as_of: '2025-02-21'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 原香港孫公司完成清算
+    details:
+    - 原香港孫公司完成清算
+    edge: e17dab23d3052
+    evidence_level: primary
+    id: org.avertronics-hong-kong
+    name: 映興電子（香港）股份有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2026-09
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 深圳電子零組件製造與銷售
+    details:
+    - 深圳電子零組件製造與銷售
     edge: e568c83be7f22
     evidence_level: primary
     id: org.avertronics-shenzhen
-    name: 映興電子科技(深圳)有限公司
+    name: 映興電子科技（深圳）有限公司
     ranking_basis: unranked
     share_basis: null
     share_pct: null
     weight: 1
-  - as_of: '2026-03-31'
+  - as_of: 2026-09
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 泰國營運子公司
+    detail: 泰國電子零組件製造與銷售
     details:
-    - 泰國營運子公司
+    - 泰國電子零組件製造與銷售
     edge: e266a756f198e
     evidence_level: primary
     id: org.avertronics-thailand
-    name: AVERTRONICS (THAILAND) CO.,LTD
+    name: AVERTRONICS (THAILAND) CO., LTD.
     ranking_basis: unranked
     share_basis: null
     share_pct: null
     weight: 1
-  - as_of: '2026-03-31'
+  - as_of: 2026-09
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 美國營運子公司
+    detail: 美國電子零組件銷售及貿易
     details:
-    - 美國營運子公司
+    - 美國電子零組件銷售及貿易
     edge: e2010965e8fe9
     evidence_level: primary
     id: org.avertronics-usa
-    name: AVERTRONICS (USA) INC
+    name: AVERTRONICS (USA) INC.
     ranking_basis: unranked
     share_basis: null
     share_pct: null
     weight: 1
-  - as_of: '2026-03-31'
+  - as_of: 2026-09
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 間接持有之營運子公司
+    detail: 投資控股及香港孫公司清算後減資
     details:
-    - 間接持有之營運子公司
-    edge: e46efe720d2ff
+    - 投資控股及香港孫公司清算後減資
+    edge: ee45ce6ac0e3a
     evidence_level: primary
-    id: org.inland-international-trading-shanghai
-    name: 映達國際貿易(上海)有限公司
+    id: org.goldtrade-enterprise
+    name: GOLDTRADE ENTERPRISE LTD.
     ranking_basis: unranked
     share_basis: null
     share_pct: null
     weight: 1
-  - as_of: '2026-03-31'
+  - as_of: 2026-09
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 間接持有之營運子公司
+    detail: 昆山電子零組件製造與銷售
     details:
-    - 間接持有之營運子公司
+    - 昆山電子零組件製造與銷售
     edge: e111da2ad600f
     evidence_level: primary
     id: org.kunshan-avertronics
@@ -166,165 +278,350 @@ relations:
     share_basis: null
     share_pct: null
     weight: 1
-  - as_of: '2026-03-31'
+  - as_of: 2026-09
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 間接持有之營運子公司
+    detail: 全資孫公司解散清算決議
     details:
-    - 間接持有之營運子公司
-    edge: e511376bc4de1
+    - 全資孫公司解散清算決議
+    edge: e048eee6b97f9
     evidence_level: primary
-    id: org.kunshan-cleanmatz
+    id: org.kunshan-avertronics-new-materials
     name: 昆山映興新型材料有限公司
     ranking_basis: unranked
     share_basis: null
     share_pct: null
     weight: 1
+  suppliers:
+  - as_of: 2025-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 溫度保護與感測元件經銷代理
+    details:
+    - 溫度保護與感測元件經銷代理
+    edge: e26e0399dc7a2
+    evidence_level: primary
+    id: us.ST
+    name: Sensata Technologies, Inc.
+    ranking_basis: disclosed
+    share_basis: purchases
+    share_pct: 24.47
+    weight: 1
+  - as_of: 2024-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 進貨品項未揭露
+    details:
+    - 進貨品項未揭露
+    edge: e7f06dbb3322f
+    evidence_level: primary
+    id: org.浙江三科線纜
+    name: 浙江三科線纜
+    ranking_basis: disclosed
+    share_basis: purchases
+    share_pct: 6.28
+    weight: 1
+  - as_of: 2025-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 進貨品項未揭露
+    details:
+    - 進貨品項未揭露
+    edge: e9c12022ffddf
+    evidence_level: primary
+    id: org.蘇州惠科銘盛
+    name: 蘇州惠科銘盛
+    ranking_basis: disclosed
+    share_basis: purchases
+    share_pct: 6.0
+    weight: 1
+  transactions:
+  - amount: 新臺幣5.7億元
+    as_of: '2026-09-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 購入臺中南屯精科七路20號土地、廠房及附屬設備
+    details:
+    - 購入臺中南屯精科七路20號土地、廠房及附屬設備
+    - 出售台中南屯原總部大樓及土地
+    edge: e6cdf7d080a75
+    event_date: '2025-02-16'
+    events:
+    - amount: 新臺幣5.7億元
+      detail: 購入臺中南屯精科七路20號土地、廠房及附屬設備
+      event_date: '2025-02-16'
+    - amount: 新臺幣5億7,000萬元（含稅）
+      detail: 出售台中南屯原總部大樓及土地
+      event_date: '2025-02-16'
+    evidence_level: primary
+    id: tw.3609
+    name: 三一東林
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 2
+  - amount: 美金1,000仟元
+    as_of: '2024-12-19'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 泰國子公司現金增資
+    details:
+    - 泰國子公司現金增資
+    edge: eb7939b106fba
+    event_date: '2024-08-09'
+    events:
+    - amount: 美金1,000仟元
+      detail: 泰國子公司現金增資
+      event_date: '2024-08-09'
+    evidence_level: primary
+    id: org.avertronics-thailand
+    name: AVERTRONICS (THAILAND) CO., LTD.
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+unresolved_mentions:
+- 2025年年報以A公司及B公司代稱前兩大銷貨客戶，分別占銷貨淨額41.53％及…
+- 2026年12月法說簡報所稱已導入加工產品的四大雲端服務供應商。
+- 2026年第三季財報租賃附註所列集團不動產及機器設備承租方。
 website: http://www.avertronics.com
 tax_id: '22306125'
 incorporated: '1986-11-29'
 listed: '2020-03-09'
-as_of: '2026-10-23'
+as_of: '2026-12-29'
 confidence: ai_cross_checked
 has_research: true
 evidence:
-  tw.3597#e1:
-    locator: 第88頁，營業比重表，114年度線束模組欄
+  tw.3597#e01:
+    locator: PDF第14頁，產品營收佔比表
+    published_date: '2026-12-29'
+    publisher: 映興電子股份有限公司
+    quote_check: found
+    title: 映興電子2026年第一次法人說明會
+    url: https://mopsov.twse.com.tw/nas/STR/359720261228E001.pdf#page=14
+  tw.3597#e02:
+    locator: PDF第14頁，產品營收佔比表
+    published_date: '2026-12-29'
+    publisher: 映興電子股份有限公司
+    quote_check: found
+    title: 映興電子2026年第一次法人說明會
+    url: https://mopsov.twse.com.tw/nas/STR/359720261228E001.pdf#page=14
+  tw.3597#e03:
+    locator: PDF第12頁，產業上下游關聯性
+    published_date: '2020-02-06'
+    publisher: 映興電子股份有限公司
+    quote_check: found
+    title: 映興電子上櫃前業績發表會
+    url: https://www.avertronics.com/upload-files/Investor/Important-Message/2020-02-06_Performance_press_conference_before_listing_on_the_OTC_market.pdf#page=12
+  tw.3597#e04:
+    locator: 第89頁，目前產品，OBM／ODM線束模組
     published_date: '2026-04-15'
     publisher: 映興電子股份有限公司
     quote_check: found
-    title: 映興電子股份有限公司2025年年報
-    url: https://www.avertronics.com/upload-files/Investor/Stock-Information/2026/2025-annual-report.pdf
+    title: 映興電子民國114年度年報
+    url: https://www.avertronics.com/upload-files/Investor/Stock-Information/2026/2025-annual-report.pdf#page=93
+  tw.3597#e05:
+    locator: 第89頁，目前產品，OEM線束模組
+    published_date: '2026-04-15'
+    publisher: 映興電子股份有限公司
+    quote_check: found
+    title: 映興電子民國114年度年報
+    url: https://www.avertronics.com/upload-files/Investor/Stock-Information/2026/2025-annual-report.pdf#page=93
+  tw.3597#e06:
+    locator: PDF第5頁，產品沿革
+    published_date: '2026-12-29'
+    publisher: 映興電子股份有限公司
+    quote_check: found
+    title: 映興電子2026年第一次法人說明會
+    url: https://mopsov.twse.com.tw/nas/STR/359720261228E001.pdf#page=5
+  tw.3597#e07:
+    locator: 結語，從連接技術邁向智慧電氣整合
+    published_date: '2026-12-08'
+    publisher: 映興電子股份有限公司
+    quote_check: found
+    title: AI ServerConnectivity：新世代 AI 資料中心整合解決方案
+    url: https://www.avertronics.com/zh-TW/news/Blog/ai-server-connectivity-ai-data-centers
+  tw.3597#e08:
+    locator: 第90頁，目前產品，移動式太陽能智慧儲能多功能系統
+    published_date: '2026-04-15'
+    publisher: 映興電子股份有限公司
+    quote_check: found
+    title: 映興電子民國114年度年報
+    url: https://www.avertronics.com/upload-files/Investor/Stock-Information/2026/2025-annual-report.pdf#page=94
+  tw.3597#e09:
+    locator: 正文第一段
+    published_date: '2024-07-25'
+    publisher: 映興電子股份有限公司
+    quote_check: found
+    title: 映興電子提供AI Server Connectivity Solutions
+    url: https://www.avertronics.com/zh-TW/news/data/ai-server-connectivity-solutions
   tw.3597#e10:
-    locator: AI伺服器連線解決方案，BBU段落
-    published_date: null
+    locator: PDF第7頁，重點產品核心價值
+    published_date: '2026-12-29'
     publisher: 映興電子股份有限公司
     quote_check: found
-    title: AI伺服器
-    url: https://www.avertronics.com/zh-TW/application/server
+    title: 映興電子2026年第一次法人說明會
+    url: https://mopsov.twse.com.tw/nas/STR/359720261228E001.pdf#page=7
   tw.3597#e11:
-    locator: 高壓直流連接系統：Avertronics的核心價值
-    published_date: null
+    locator: 第89頁，目前產品，OEM線束模組
+    published_date: '2026-04-15'
     publisher: 映興電子股份有限公司
     quote_check: found
-    title: AI伺服器
-    url: https://www.avertronics.com/zh-TW/application/server
+    title: 映興電子民國114年度年報
+    url: https://www.avertronics.com/upload-files/Investor/Stock-Information/2026/2025-annual-report.pdf#page=93
   tw.3597#e12:
-    locator: 電動自行車解決方案
-    published_date: null
+    locator: PDF第144頁，營收變動說明
+    published_date: '2020-02-21'
     publisher: 映興電子股份有限公司
-    quote_check: found
-    title: AVIN為電動自行車提供終極線束解決方案
-    url: https://www.avertronics.com/zh-TW/wire-harness/e-bike-solution
+    quote_check: unreachable
+    title: 映興電子股票公開發行說明書
+    url: https://www.entrust.com.tw/upload/entrust/otherInfo/202002_3597_B04_20200224_102651.pdf#page=144
   tw.3597#e13:
-    locator: Avertronics的解決方案如何運作
-    published_date: null
+    locator: PDF第5頁，產品沿革
+    published_date: '2026-12-29'
     publisher: 映興電子股份有限公司
     quote_check: found
-    title: 無人機線束模組
-    url: https://www.avertronics.com/zh-TW/wire-harness/drone-solution
+    title: 映興電子2026年第一次法人說明會
+    url: https://mopsov.twse.com.tw/nas/STR/359720261228E001.pdf#page=5
   tw.3597#e14:
-    locator: 5G Base Station產品說明
-    published_date: null
+    locator: 跨場景應用
+    published_date: '2025-12-30'
     publisher: 映興電子股份有限公司
     quote_check: found
-    title: 5G Base Station
-    url: https://www.avertronics.com/wire-harness/5g-base-station
+    title: 驅動陸・海・空 移動載具的關鍵連接器與線束解決方案
+    url: https://www.avertronics.com/zh-TW/news/data/connectors-and-wire-harness-solutions-for-land-sea-air
   tw.3597#e15:
-    locator: 第82頁，綜合投資持股表，昆山映興電子列；第126頁關係企業組織圖
+    locator: 第89頁，OBM／ODM線束模組，客製化產品
     published_date: '2026-04-15'
     publisher: 映興電子股份有限公司
     quote_check: found
-    title: 映興電子股份有限公司2025年年報
-    url: https://www.avertronics.com/upload-files/Investor/Stock-Information/2026/2025-annual-report.pdf
+    title: 映興電子民國114年度年報
+    url: https://www.avertronics.com/upload-files/Investor/Stock-Information/2026/2025-annual-report.pdf#page=93
   tw.3597#e16:
-    locator: 第82頁，綜合投資持股表，深圳映興列；第126頁關係企業組織圖
-    published_date: '2026-04-15'
+    locator: PDF第130頁，主要銷貨客戶，台達電集團
+    published_date: '2020-02-21'
     publisher: 映興電子股份有限公司
-    quote_check: found
-    title: 映興電子股份有限公司2025年年報
-    url: https://www.avertronics.com/upload-files/Investor/Stock-Information/2026/2025-annual-report.pdf
+    quote_check: unreachable
+    title: 映興電子股票公開發行說明書
+    url: https://www.entrust.com.tw/upload/entrust/otherInfo/202002_3597_B04_20200224_102651.pdf#page=130
   tw.3597#e17:
-    locator: 第82頁，綜合投資持股表，昆山映興新型材料列；第126頁關係企業組織圖
-    published_date: '2026-04-15'
-    publisher: 映興電子股份有限公司
+    locator: 董事長訪談，台達電訂單
+    published_date: '2020-03-17'
+    publisher: 鏡週刊
     quote_check: found
-    title: 映興電子股份有限公司2025年年報
-    url: https://www.avertronics.com/upload-files/Investor/Stock-Information/2026/2025-annual-report.pdf
+    title: 〖頭家開講〗斜槓接力衝　映興電子董事長賴柄源
+    url: https://www.mirrormedia.mg/story/20200302bus001
   tw.3597#e18:
-    locator: 第82頁，綜合投資持股表，上海映達列；第126頁關係企業組織圖
-    published_date: '2026-04-15'
-    publisher: 映興電子股份有限公司
+    locator: 映興報導，台達電供應品項
+    published_date: '2021-12-16'
+    publisher: 台灣電子連接產業協會
     quote_check: found
-    title: 映興電子股份有限公司2025年年報
-    url: https://www.avertronics.com/upload-files/Investor/Stock-Information/2026/2025-annual-report.pdf
+    title: 電子連接產業20211216新聞
+    url: https://www.e-teca.org.tw/contentcategoriesnews-page896
   tw.3597#e19:
-    locator: 第82頁，綜合投資持股表，泰國映興列；第126頁關係企業組織圖
-    published_date: '2026-04-15'
+    locator: PDF第132頁，主要銷貨客戶，美利達
+    published_date: '2020-02-21'
     publisher: 映興電子股份有限公司
-    quote_check: found
-    title: 映興電子股份有限公司2025年年報
-    url: https://www.avertronics.com/upload-files/Investor/Stock-Information/2026/2025-annual-report.pdf
-  tw.3597#e2:
-    locator: About Avertronics AVIN
-    published_date: null
-    publisher: 映興電子股份有限公司
-    quote_check: found
-    title: 各式連接器、防水連接器及線束整合專業製造商
-    url: https://www.avertronics.com/zh-TW/
+    quote_check: unreachable
+    title: 映興電子股票公開發行說明書
+    url: https://www.entrust.com.tw/upload/entrust/otherInfo/202002_3597_B04_20200224_102651.pdf#page=132
   tw.3597#e20:
-    locator: 第82頁，綜合投資持股表，美國映興列；第126頁關係企業組織圖
+    locator: 彭昱文報導，電動自行車連接器段
+    published_date: '2020-08-27'
+    publisher: 鉅亨網
+    quote_check: found
+    title: 映興啖二輪商機 打入日系品牌供應鏈吞大單
+    url: https://news.cnyes.com/news/id/4517479
+  tw.3597#e22:
+    locator: 第110頁，主要進貨廠商表，第1及第2列
     published_date: '2026-04-15'
     publisher: 映興電子股份有限公司
     quote_check: found
-    title: 映興電子股份有限公司2025年年報
-    url: https://www.avertronics.com/upload-files/Investor/Stock-Information/2026/2025-annual-report.pdf
-  tw.3597#e3:
-    locator: 第88頁，業務範圍B
+    title: 映興電子民國114年度年報
+    url: https://www.avertronics.com/upload-files/Investor/Stock-Information/2026/2025-annual-report.pdf#page=114
+  tw.3597#e23:
+    locator: PDF第7頁，重點產品核心價值，代理元件產品
+    published_date: '2026-12-29'
+    publisher: 映興電子股份有限公司
+    quote_check: found
+    title: 映興電子2026年第一次法人說明會
+    url: https://mopsov.twse.com.tw/nas/STR/359720261228E001.pdf#page=7
+  tw.3597#e24:
+    locator: 第116頁，重要契約，Kurabe代理權利書
     published_date: '2026-04-15'
     publisher: 映興電子股份有限公司
     quote_check: found
-    title: 映興電子股份有限公司2025年年報
-    url: https://www.avertronics.com/upload-files/Investor/Stock-Information/2026/2025-annual-report.pdf
-  tw.3597#e4:
-    locator: 第88頁，營業比重表，114年度保護／感測元件欄
-    published_date: '2026-04-15'
+    title: 映興電子民國114年度年報
+    url: https://www.avertronics.com/upload-files/Investor/Stock-Information/2026/2025-annual-report.pdf#page=120
+  tw.3597#e25:
+    locator: PDF第6頁，進貨集中風險及因應措施
+    published_date: '2020-02-21'
     publisher: 映興電子股份有限公司
+    quote_check: unreachable
+    title: 映興電子股票公開發行說明書
+    url: https://www.entrust.com.tw/upload/entrust/otherInfo/202002_3597_B04_20200224_102651.pdf#page=6
+  tw.3597#e26:
+    locator: 正式簽約重大訊息，第1至第2項
+    published_date: '2025-02-17'
+    publisher: 映興電子股份有限公司，MoneyDJ轉載公開資訊觀測站重大訊息
     quote_check: found
-    title: 映興電子股份有限公司2025年年報
-    url: https://www.avertronics.com/upload-files/Investor/Stock-Information/2026/2025-annual-report.pdf
-  tw.3597#e5:
-    locator: 第88頁，營業比重表，114年度連接元件欄
-    published_date: '2026-04-15'
-    publisher: 映興電子股份有限公司
-    quote_check: found
-    title: 映興電子股份有限公司2025年年報
-    url: https://www.avertronics.com/upload-files/Investor/Stock-Information/2026/2025-annual-report.pdf
-  tw.3597#e6:
-    locator: 第88頁，營業比重表，114年度照明元件及系統欄
-    published_date: '2026-04-15'
-    publisher: 映興電子股份有限公司
-    quote_check: found
-    title: 映興電子股份有限公司2025年年報
-    url: https://www.avertronics.com/upload-files/Investor/Stock-Information/2026/2025-annual-report.pdf
-  tw.3597#e7:
-    locator: 第88頁，營業比重表，114年度工程服務欄
-    published_date: '2026-04-15'
-    publisher: 映興電子股份有限公司
-    quote_check: found
-    title: 映興電子股份有限公司2025年年報
-    url: https://www.avertronics.com/upload-files/Investor/Stock-Information/2026/2025-annual-report.pdf
-  tw.3597#e8:
-    locator: 第88頁，營業比重表，114年度其他欄
-    published_date: '2026-04-15'
-    publisher: 映興電子股份有限公司
-    quote_check: found
-    title: 映興電子股份有限公司2025年年報
-    url: https://www.avertronics.com/upload-files/Investor/Stock-Information/2026/2025-annual-report.pdf
-  tw.3597#e9:
-    locator: A1系列產品
+    title: 映興取得台中市南屯區不動產，計5.7億元
+    url: https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=e7a6f948-84e2-4d03-aae1-fd85f264c186
+  tw.3597#e27:
+    locator: PDF第18頁，合併財務報告附註，不動產、廠房及設備
     published_date: null
+    publisher: 三一東林科技股份有限公司
+    quote_check: not_found
+    title: 三一東林科技及子公司民國114年第二季合併財務報告
+    url: https://www.31hep.com/archive/investors/2025/114Q2_%E5%90%88%E4%BD%B5%E8%B2%A1%E5%A0%B1.pdf#page=18
+  tw.3597#e28:
+    locator: 合併基礎，列入合併財務報告之子公司，註2
+    published_date: '2025-05-13'
     publisher: 映興電子股份有限公司
     quote_check: found
-    title: 防水連接器組
-    url: https://www.avertronics.com/zh-TW/waterproof-connectors
+    title: 映興電子及子公司民國114年第一季合併財務報告
+    url: https://www.avertronics.com/upload-files/Investor/Financial-Information/2025/2025-Q1-financial-report.pdf#page=14
+  tw.3597#e29:
+    locator: 列入合併財務報告之子公司，泰國映興及美國映興兩列
+    published_date: '2026-11-10'
+    publisher: 映興電子股份有限公司
+    quote_check: found
+    title: 映興電子及子公司民國115年第三季合併財務報告
+    url: https://www.avertronics.com/upload-files/Investor/Financial-Information/2026/2026-Q3-financial-report.pdf#page=14
+  tw.3597#e30:
+    locator: 列入合併財務報告之子公司，GOLDTRADE列
+    published_date: '2026-11-10'
+    publisher: 映興電子股份有限公司
+    quote_check: found
+    title: 映興電子及子公司民國115年第三季合併財務報告
+    url: https://www.avertronics.com/upload-files/Investor/Financial-Information/2026/2026-Q3-financial-report.pdf#page=14
+  tw.3597#e31:
+    locator: 合併基礎，列入合併財務報告之子公司，註4
+    published_date: '2025-05-13'
+    publisher: 映興電子股份有限公司
+    quote_check: found
+    title: 映興電子及子公司民國114年第一季合併財務報告
+    url: https://www.avertronics.com/upload-files/Investor/Financial-Information/2025/2025-Q1-financial-report.pdf#page=14
+  tw.3597#e32:
+    locator: 列入合併財務報告之子公司，EVERTRONICS及中國大陸孫公司
+    published_date: '2026-11-10'
+    publisher: 映興電子股份有限公司
+    quote_check: found
+    title: 映興電子及子公司民國115年第三季合併財務報告
+    url: https://www.avertronics.com/upload-files/Investor/Financial-Information/2026/2026-Q3-financial-report.pdf#page=14
+  tw.3597#e33:
+    locator: 重大訊息第5項，發生緣由
+    published_date: '2026-05-12'
+    publisher: 映興電子股份有限公司，鉅亨網轉載重大訊息
+    quote_check: found
+    title: 映興董事會決議通過將昆山映興新型材料有限公司辦理解散清算
+    url: https://news.cnyes.com/news/id/6454837
+  tw.3597#e34:
+    locator: 合併基礎，列入合併財務報告之子公司，註3
+    published_date: '2025-05-13'
+    publisher: 映興電子股份有限公司
+    quote_check: found
+    title: 映興電子及子公司民國114年第一季合併財務報告
+    url: https://www.avertronics.com/upload-files/Investor/Financial-Information/2025/2025-Q1-financial-report.pdf#page=14

@@ -14,9 +14,9 @@ industry:
   l2: health.devices
   l2_name: 醫療器材與服務
   l2_name_en: Medical Devices & Services
-  l3: med.devices
-  l3_name: 醫療器材
-  l3_name_en: Medical Devices
+  l3: med.consumables
+  l3_name: 醫療耗材
+  l3_name_en: Medical Consumables
 chain: chain.biotech
 chain_stage:
   agreement: both
@@ -26,67 +26,181 @@ chain_stage:
   stage_name: 製造與代工
   tier: midstream
 primary_chain_position: midstream
-summary_short: 以單株抗體、配對抗體、蛋白質等研究與檢測試劑銷售為主。
-summary_long: 亞諾法主要銷售單株抗體、多株抗體、配對抗體、蛋白質與醫療檢測儀器，產品涵蓋研究用重組蛋白。2025年單株抗體為最大營收類別，占33.25%；配對抗體占19.80%、蛋白質占12.98%、多株抗體占6.51%、檢測儀器占1.59%，其他產品占25.87%。公司在蛋白質與抗體產業鏈屬中游生產環節。已揭露的全資子公司包括核心生醫投資股份有限公司及德國Abnova GmbH，其中德國子公司仍在清算註銷中。
+summary_short: 主要銷售研究用抗體與蛋白質，並提供檢測試劑、儀器及客製化服務。
+summary_long: 亞諾法研發、製造並銷售抗體、蛋白質及檢驗試劑，供學術及研究機構與藥廠使用。2026年前三季，單株、配對及多株抗體合計約占合併營收65.75%，其中單株抗體為最大產品線，蛋白質約占13.01%。試劑銷售以全球經銷網為主，公司也透過官網接單。產品涵蓋循環腫瘤細胞富集系統、RNA研究試劑及臨床前研究試劑，並提供RNAutomation™自動化服務。公司與杭州華得森合作，在中國銷售及經銷循環腫瘤細胞產品與檢測服務。
 segments:
 - evidence_ids:
-  - e1
-  id: monoclonal_antibodies
-  name: 單株抗體
-  period: '2025'
-  revenue_share_pct: 33.25
+  - E03
+  - E04
+  id: antibodies
+  name: 抗體試劑（單株、配對及多株抗體）
+  period: 2026-01至2026-09
+  revenue_share_pct: 65.75
 - evidence_ids:
-  - e2
-  id: antibody_pairs
-  name: 配對抗體
-  period: '2025'
-  revenue_share_pct: 19.8
-- evidence_ids:
-  - e3
+  - E03
+  - E04
   id: proteins
   name: 蛋白質
-  period: '2025'
-  revenue_share_pct: 12.98
+  period: 2026-01至2026-09
+  revenue_share_pct: 13.01
 - evidence_ids:
-  - e4
-  id: polyclonal_antibodies
-  name: 多株抗體
-  period: '2025'
-  revenue_share_pct: 6.51
-- evidence_ids:
-  - e5
-  id: detection_instruments
-  name: 檢測儀器
-  period: '2025'
-  revenue_share_pct: 1.59
-- evidence_ids:
-  - e6
-  id: other
-  name: 其他
-  period: '2025'
-  revenue_share_pct: 25.87
+  - E03
+  - E04
+  - E05
+  id: other_products
+  name: 其他產品與服務（含檢測儀器）
+  period: 2026-01至2026-09
+  revenue_share_pct: 21.24
 relations:
-  subsidiaries:
-  - as_of: '2026-08-13'
+  customers:
+  - as_of: '2025-12-31'
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 德國全資子公司，清算註銷中
+    detail: 其他關係人銷貨
     details:
-    - 德國全資子公司，清算註銷中
-    edge: e3f756662d950
+    - 其他關係人銷貨
+    edge: eb8b4aaf84334
     evidence_level: primary
-    id: org.abnova-gmbh
-    name: Abnova GmbH
+    id: org.abnova-usa
+    name: Abnova USA Inc.
     ranking_basis: unranked
     share_basis: null
     share_pct: null
     weight: 1
-  - as_of: '2026-08-13'
+  - as_of: '2026-09-30'
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 台灣全資子公司
+    detail: 關聯企業銷貨
     details:
-    - 台灣全資子公司
+    - 關聯企業銷貨
+    edge: e6da05ffb201d
+    evidence_level: primary
+    id: org.citil-pharma
+    name: Citil Pharma Incorporated
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  partners:
+  - as_of: 2026-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 英國及愛爾蘭產品經銷與技術支援
+    details:
+    - 英國及愛爾蘭產品經銷與技術支援
+    edge: ec82cdc5a8012
+    evidence_level: primary
+    id: org.caltag-medsystems
+    name: Caltag Medsystems Ltd.
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2026-04
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 官網產品學術文獻引用功能
+    details:
+    - 官網產品學術文獻引用功能
+    edge: e5fed5969b88e
+    evidence_level: primary
+    id: org.citeab
+    name: CiteAb
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2026-04
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 中國循環腫瘤細胞產品及檢測服務經銷
+    details:
+    - 中國循環腫瘤細胞產品及檢測服務經銷
+    edge: e66e2852aa4ec
+    evidence_level: primary
+    id: org.hangzhou-watson-biotech
+    name: 杭州華得森生物技術有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2026-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 義大利授權經銷
+    details:
+    - 義大利授權經銷
+    edge: e212e855d7beb
+    evidence_level: primary
+    id: org.prodotti-gianni
+    name: Prodotti Gianni S.r.l.
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  subsidiaries:
+  - as_of: 2026-04
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 原間接全資子公司清算
+    details:
+    - 原間接全資子公司清算
+    edge: e8fb5fad4318c
+    evidence_level: primary
+    id: org.abnova-cayman
+    name: Abnova (Cayman) Corporation
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2025-12-04'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 原日本間接全資子公司清算
+    details:
+    - 原日本間接全資子公司清算
+    edge: e40048fed144a
+    evidence_level: primary
+    id: org.abnova-diagnostics-japan
+    name: 上元株式會社
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-09-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 德國全資子公司清算進度
+    details:
+    - 德國全資子公司清算進度
+    edge: e3f756662d950
+    evidence_level: primary
+    id: org.abnova-gmbh
+    name: Abnova-GmbH
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2026-04
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 原全資子公司減資及清算
+    details:
+    - 原全資子公司減資及清算
+    edge: e497e4644c3ec
+    evidence_level: primary
+    id: org.abnova-holding
+    name: Abnova Holding Corporation
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-09-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 台灣全資投資子公司
+    details:
+    - 台灣全資投資子公司
     edge: e05c955c5a839
     evidence_level: primary
     id: org.axlebio-ventures
@@ -95,95 +209,239 @@ relations:
     share_basis: null
     share_pct: null
     weight: 1
+unresolved_mentions:
+- 2025年度A客戶，年報僅列代號，揭露占全年銷貨淨額10.56%（E35）。
+- 年報以C、LT、LB、U及Q代稱主要原料與試劑供應商（E36）。
+- 美國、歐洲及日本有意參與循環腫瘤細胞儀器與試劑套組OEM合作的對象，年報未具名…
 website: http://www.abnova.com
 tax_id: '12974421'
 incorporated: '2002-01-04'
 listed: '2009-12-28'
-as_of: '2026-10-24'
+as_of: '2026-12-29'
 confidence: ai_cross_checked
 has_research: true
 evidence:
-  tw.4133#e0:
-    locator: 第1頁，公司名稱、公司網址與主要經營業務
-    published_date: '2026-10-23'
-    publisher: 臺灣證券交易所
-    quote_check: found
-    title: 亞諾法生技股份有限公司個股資訊
-    url: https://wwwc.twse.com.tw/pdf/ch/4133_ch.pdf
-  tw.4133#e1:
-    locator: 1.1營運概況／營收依主要產品類別分析，單株抗體列，2025年度銷售金額及比重
-    published_date: '2026-08-13'
-    publisher: 亞諾法生技股份有限公司
-    quote_check: unreachable
-    title: 亞諾法2025永續報告書
-    url: https://financialfilings.com/filings/abnova-4133/environmental-social-information/2026/73436877/
-  tw.4133#e10:
-    locator: 1.1營運概況／轉投資關係企業
-    published_date: '2026-08-13'
-    publisher: 亞諾法生技股份有限公司
-    quote_check: unreachable
-    title: 亞諾法2025永續報告書
-    url: https://financialfilings.com/filings/abnova-4133/environmental-social-information/2026/73436877/
-  tw.4133#e11:
-    locator: 1.1營運概況／轉投資關係企業
-    published_date: '2026-08-13'
-    publisher: 亞諾法生技股份有限公司
-    quote_check: unreachable
-    title: 亞諾法2025永續報告書
-    url: https://financialfilings.com/filings/abnova-4133/environmental-social-information/2026/73436877/
-  tw.4133#e2:
-    locator: 1.1營運概況／營收依主要產品類別分析，配對抗體列，2025年度銷售金額及比重
-    published_date: '2026-08-13'
-    publisher: 亞諾法生技股份有限公司
-    quote_check: unreachable
-    title: 亞諾法2025永續報告書
-    url: https://financialfilings.com/filings/abnova-4133/environmental-social-information/2026/73436877/
-  tw.4133#e3:
-    locator: 1.1營運概況／營收依主要產品類別分析，蛋白質列，2025年度銷售金額及比重
-    published_date: '2026-08-13'
-    publisher: 亞諾法生技股份有限公司
-    quote_check: unreachable
-    title: 亞諾法2025永續報告書
-    url: https://financialfilings.com/filings/abnova-4133/environmental-social-information/2026/73436877/
-  tw.4133#e4:
-    locator: 1.1營運概況／營收依主要產品類別分析，多株抗體列，2025年度銷售金額及比重
-    published_date: '2026-08-13'
-    publisher: 亞諾法生技股份有限公司
-    quote_check: unreachable
-    title: 亞諾法2025永續報告書
-    url: https://financialfilings.com/filings/abnova-4133/environmental-social-information/2026/73436877/
-  tw.4133#e5:
-    locator: 1.1營運概況／營收依主要產品類別分析，檢測儀器列，2025年度銷售金額及比重
-    published_date: '2026-08-13'
-    publisher: 亞諾法生技股份有限公司
-    quote_check: unreachable
-    title: 亞諾法2025永續報告書
-    url: https://financialfilings.com/filings/abnova-4133/environmental-social-information/2026/73436877/
-  tw.4133#e6:
-    locator: 1.1營運概況／營收依主要產品類別分析，其他列，2025年度銷售金額及比重
-    published_date: '2026-08-13'
-    publisher: 亞諾法生技股份有限公司
-    quote_check: unreachable
-    title: 亞諾法2025永續報告書
-    url: https://financialfilings.com/filings/abnova-4133/environmental-social-information/2026/73436877/
-  tw.4133#e7:
-    locator: 第115頁，產業上下游關係
-    published_date: '2026-08-05'
+  tw.4133#E03:
+    locator: 第19頁，附註六（十四）收入之細分
+    published_date: '2026-11-11'
     publisher: 亞諾法生技股份有限公司
     quote_check: found
-    title: Abnova (Taiwan) Corporation 2025 Annual Report
-    url: https://cdn.financialreports.eu/financialreports/media/filings/52384/2026/RNS/52384_rns_2026-08-05_3a1f3288-d606-4928-85a6-8ec0106933ca.pdf
-  tw.4133#e8:
-    locator: 第106頁，4.1.1營業範圍，第4項
-    published_date: '2026-08-05'
+    title: 115年第3季合併財務報告
+    url: https://www.abnova.com/upload/media/ir/financial_information/2026Q3.pdf#page=19
+  tw.4133#E04:
+    locator: 第12頁，合併損益表
+    published_date: '2026-12-10'
     publisher: 亞諾法生技股份有限公司
     quote_check: found
-    title: Abnova (Taiwan) Corporation 2025 Annual Report
-    url: https://cdn.financialreports.eu/financialreports/media/filings/52384/2026/RNS/52384_rns_2026-08-05_3a1f3288-d606-4928-85a6-8ec0106933ca.pdf
-  tw.4133#e9:
-    locator: 第106頁，4.1.1營業範圍，第1項
-    published_date: '2026-08-05'
+    title: 2026年12月10日法人說明會簡報
+    url: https://mopsov.twse.com.tw/server-java/FileDownLoad?fileName=413320261208M001.pdf&filePath=%2Fhome%2Fhtml%2Fnas%2FSTR%2F&functionName=t100sb02_1&step=9
+  tw.4133#E05:
+    locator: 第8頁，附註一公司沿革
+    published_date: '2026-11-11'
     publisher: 亞諾法生技股份有限公司
     quote_check: found
-    title: Abnova (Taiwan) Corporation 2025 Annual Report
-    url: https://cdn.financialreports.eu/financialreports/media/filings/52384/2026/RNS/52384_rns_2026-08-05_3a1f3288-d606-4928-85a6-8ec0106933ca.pdf
+    title: 115年第3季合併財務報告
+    url: https://www.abnova.com/upload/media/ir/financial_information/2026Q3.pdf#page=8
+  tw.4133#E06:
+    locator: 印刷頁88，抗體試劑產業上下游
+    published_date: null
+    publisher: 亞諾法生技股份有限公司
+    quote_check: found
+    title: 114年度年報
+    url: https://www.abnova.com/upload/media/ir/shareholders-meeting/meeting_report_2026-Chinese.pdf#page=93
+  tw.4133#E07:
+    locator: 印刷頁94，短期業務發展計畫
+    published_date: null
+    publisher: 亞諾法生技股份有限公司
+    quote_check: found
+    title: 114年度年報
+    url: https://www.abnova.com/upload/media/ir/shareholders-meeting/meeting_report_2026-Chinese.pdf#page=99
+  tw.4133#E08:
+    locator: 印刷頁94，循環腫瘤細胞產品和醫學檢驗服務
+    published_date: null
+    publisher: 亞諾法生技股份有限公司
+    quote_check: found
+    title: 114年度年報
+    url: https://www.abnova.com/upload/media/ir/shareholders-meeting/meeting_report_2026-Chinese.pdf#page=99
+  tw.4133#E09:
+    locator: 印刷頁94，循環腫瘤細胞產品和醫學檢驗服務
+    published_date: null
+    publisher: 亞諾法生技股份有限公司
+    quote_check: found
+    title: 114年度年報
+    url: https://www.abnova.com/upload/media/ir/shareholders-meeting/meeting_report_2026-Chinese.pdf#page=99
+  tw.4133#E10:
+    locator: 第31頁，CytoSorter商標申請編號306975613
+    published_date: '2025-11-07'
+    publisher: 香港知識產權署
+    quote_check: found
+    title: 香港知識產權公報商標註冊公告摘要
+    url: https://www.ipd.gov.hk/hkipjournal/07112025/PUBLICATION_TYPE_ACCEPTANCE_FOR_REGISTRATION_SUMMARY.pdf#page=31
+  tw.4133#E11:
+    locator: 民國114年，12月
+    published_date: null
+    publisher: 亞諾法生技股份有限公司
+    quote_check: found
+    title: 公司沿革
+    url: https://www.abnova.com.tw/zh-tw/html/milestone
+  tw.4133#E12:
+    locator: 民國114年，7月
+    published_date: null
+    publisher: 亞諾法生技股份有限公司
+    quote_check: found
+    title: 公司沿革
+    url: https://www.abnova.com.tw/zh-tw/html/milestone
+  tw.4133#E13:
+    locator: M0028，Description
+    published_date: null
+    publisher: 亞諾法生技股份有限公司
+    quote_check: found
+    title: RNAutomation™ Discovery
+    url: https://www.abnova.com/en-global/systems-automations/detail/m0028
+  tw.4133#E14:
+    locator: RNAutomation™ Discovery，Launch
+    published_date: null
+    publisher: 亞諾法生技股份有限公司
+    quote_check: found
+    title: Systems & Automations
+    url: https://www.abnova.com/en-global/systems-automations
+  tw.4133#E15:
+    locator: 民國115年，10月
+    published_date: null
+    publisher: 亞諾法生技股份有限公司
+    quote_check: found
+    title: 公司沿革
+    url: https://www.abnova.com.tw/zh-tw/html/milestone
+  tw.4133#E16:
+    locator: 第19頁，生物製藥分析檢測試劑產品表
+    published_date: '2026-12-10'
+    publisher: 亞諾法生技股份有限公司
+    quote_check: found
+    title: 2026年12月10日法人說明會簡報
+    url: https://mopsov.twse.com.tw/server-java/FileDownLoad?fileName=413320261208M001.pdf&filePath=%2Fhome%2Fhtml%2Fnas%2FSTR%2F&functionName=t100sb02_1&step=9
+  tw.4133#E17:
+    locator: 印刷頁94，官網學術引用功能
+    published_date: null
+    publisher: 亞諾法生技股份有限公司
+    quote_check: found
+    title: 114年度年報
+    url: https://www.abnova.com/upload/media/ir/shareholders-meeting/meeting_report_2026-Chinese.pdf#page=99
+  tw.4133#E18:
+    locator: Abnova Production Technologies下方經銷說明
+    published_date: null
+    publisher: Caltag Medsystems Ltd.
+    quote_check: found
+    title: Abnova Corporation UK and European Distributor
+    url: https://www.caltagmedsystems.co.uk/abnova/
+  tw.4133#E19:
+    locator: 頁首授權經銷說明
+    published_date: null
+    publisher: Prodotti Gianni S.r.l.
+    quote_check: found
+    title: ABNOVA
+    url: https://www.prodottigianni.com/en/servizi-life-science/anticorpi/fornitori/abnova/
+  tw.4133#E20:
+    locator: 第26頁，附註七（一）關係人名稱及關係
+    published_date: '2026-11-11'
+    publisher: 亞諾法生技股份有限公司
+    quote_check: found
+    title: 115年第3季合併財務報告
+    url: https://www.abnova.com/upload/media/ir/financial_information/2026Q3.pdf#page=26
+  tw.4133#E21:
+    locator: 第26頁，附註七（二）營業收入，115年1月至9月欄
+    published_date: '2026-11-11'
+    publisher: 亞諾法生技股份有限公司
+    quote_check: found
+    title: 115年第3季合併財務報告
+    url: https://www.abnova.com/upload/media/ir/financial_information/2026Q3.pdf#page=26
+  tw.4133#E22:
+    locator: 印刷頁152，合併財務報告附註七（一）關係人名單
+    published_date: null
+    publisher: 亞諾法生技股份有限公司
+    quote_check: found
+    title: 114年度年報
+    url: https://www.abnova.com/upload/media/ir/shareholders-meeting/meeting_report_2026-Chinese.pdf#page=157
+  tw.4133#E23:
+    locator: 印刷頁152，合併財務報告附註七（二）關係人銷售
+    published_date: null
+    publisher: 亞諾法生技股份有限公司
+    quote_check: found
+    title: 114年度年報
+    url: https://www.abnova.com/upload/media/ir/shareholders-meeting/meeting_report_2026-Chinese.pdf#page=157
+  tw.4133#E24:
+    locator: 第10頁，附註四（二）合併子公司
+    published_date: '2026-11-11'
+    publisher: 亞諾法生技股份有限公司
+    quote_check: found
+    title: 115年第3季合併財務報告
+    url: https://www.abnova.com/upload/media/ir/financial_information/2026Q3.pdf#page=10
+  tw.4133#E25:
+    locator: 第28頁，核心生醫投資股份有限公司對Citil Pharma Incorporated的持股列
+    published_date: '2026-11-11'
+    publisher: 亞諾法生技股份有限公司
+    quote_check: found
+    title: 115年第3季合併財務報告
+    url: https://www.abnova.com/upload/media/ir/financial_information/2026Q3.pdf#page=28
+  tw.4133#E26:
+    locator: 第10頁，未列入合併財務報告之子公司
+    published_date: '2026-11-11'
+    publisher: 亞諾法生技股份有限公司
+    quote_check: found
+    title: 115年第3季合併財務報告
+    url: https://www.abnova.com/upload/media/ir/financial_information/2026Q3.pdf#page=10
+  tw.4133#E27:
+    locator: 第10頁，Abnova-GmbH解散清算附註
+    published_date: '2026-11-11'
+    publisher: 亞諾法生技股份有限公司
+    quote_check: found
+    title: 115年第3季合併財務報告
+    url: https://www.abnova.com/upload/media/ir/financial_information/2026Q3.pdf#page=10
+  tw.4133#E28:
+    locator: 第29頁，轉投資事業相關資訊註6
+    published_date: '2026-11-11'
+    publisher: 亞諾法生技股份有限公司
+    quote_check: found
+    title: 115年第3季合併財務報告
+    url: https://www.abnova.com/upload/media/ir/financial_information/2026Q3.pdf#page=29
+  tw.4133#E29:
+    locator: 印刷頁122，合併財務報告附註四合併基礎註1
+    published_date: null
+    publisher: 亞諾法生技股份有限公司
+    quote_check: found
+    title: 114年度年報
+    url: https://www.abnova.com/upload/media/ir/shareholders-meeting/meeting_report_2026-Chinese.pdf#page=127
+  tw.4133#E30:
+    locator: 印刷頁122，合併子公司持股資料
+    published_date: null
+    publisher: 亞諾法生技股份有限公司
+    quote_check: found
+    title: 114年度年報
+    url: https://www.abnova.com/upload/media/ir/shareholders-meeting/meeting_report_2026-Chinese.pdf#page=127
+  tw.4133#E31:
+    locator: 印刷頁122，合併子公司持股資料
+    published_date: null
+    publisher: 亞諾法生技股份有限公司
+    quote_check: found
+    title: 114年度年報
+    url: https://www.abnova.com/upload/media/ir/shareholders-meeting/meeting_report_2026-Chinese.pdf#page=127
+  tw.4133#E32:
+    locator: 第10頁，合併子公司表，Abnova (Cayman) Corporation投資上元株式會社
+    published_date: '2026-11-11'
+    publisher: 亞諾法生技股份有限公司
+    quote_check: found
+    title: 115年第3季合併財務報告
+    url: https://www.abnova.com/upload/media/ir/financial_information/2026Q3.pdf#page=10
+  tw.4133#E33:
+    locator: 第10頁，上元株式會社持股欄及註2
+    published_date: '2026-11-11'
+    publisher: 亞諾法生技股份有限公司
+    quote_check: found
+    title: 115年第3季合併財務報告
+    url: https://www.abnova.com/upload/media/ir/financial_information/2026Q3.pdf#page=10
+  tw.4133#E34:
+    locator: 印刷頁36，永續發展風險評估涵蓋範圍
+    published_date: null
+    publisher: 亞諾法生技股份有限公司
+    quote_check: found
+    title: 114年度年報
+    url: https://www.abnova.com/upload/media/ir/shareholders-meeting/meeting_report_2026-Chinese.pdf#page=41

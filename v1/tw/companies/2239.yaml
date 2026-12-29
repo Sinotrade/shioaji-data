@@ -26,41 +26,215 @@ chain_stage:
   stage_name: 汽車零組件與模組
   tier: midstream
 primary_chain_position: midstream
-summary_short: 透過長春英利等子公司製造汽車金屬與非金屬零組件。
-summary_long: 英利-KY透過子公司長春英利經營汽車零組件業務，產品包括儀表板橫梁、保險桿骨架等金屬件，以及前端框架、車底護板、備胎倉等非金屬件，另提供車身焊接總成與模具設計製造服務。2026年上半年營收以金屬件為主，占71.1%，非金屬件占22.4%，模具及其他占6.5%。長春英利旗下寧波英利從事新能源及輕量化汽車鋁合金零件製造，集團業務涵蓋電動車零組件。
+summary_short: 主要靠銷售汽車金屬結構件及非金屬零件取得營收，另有模具業務。
+summary_long: 英利-KY集團以車身零組件為主要業務。2025年合併營收中，金屬件占67.71%、非金屬件占23.02%、模具及其他占9.27%。金屬件包括車身沖壓件、儀錶板骨架及安全件，非金屬件包括底護板、前端框架與輪罩。集團也生產電動車電池殼體等零件，2026年上半年新能源車相關營收約占34%。同期法說揭露，一汽大眾與北京奔馳分別占銷售28.67%及21.05%。截至2026年9月底，英利-KY持有主要營運子公司長春英利75.90%股權。
 segments:
 - evidence_ids:
-  - e3
-  id: seg_metal
+  - e01
+  id: metal
   name: 金屬件
-  period: 2026年上半年
-  revenue_share_pct: 71.1
+  period: '2025'
+  revenue_share_pct: 67.71
 - evidence_ids:
-  - e4
-  id: seg_nonmetal
+  - e01
+  id: nonmetal
   name: 非金屬件
-  period: 2026年上半年
-  revenue_share_pct: 22.4
+  period: '2025'
+  revenue_share_pct: 23.02
 - evidence_ids:
-  - e5
-  id: seg_tooling
+  - e01
+  id: tooling_other
   name: 模具及其他
-  period: 2026年上半年
-  revenue_share_pct: 6.5
+  period: '2025'
+  revenue_share_pct: 9.27
 main_theme: theme.ev
 themes:
 - also: []
   stage: parts
   theme: theme.ev
   tier: midstream
+- also: []
+  stage: system
+  theme: theme.robotics
+  tier: downstream
 relations:
-  subsidiaries:
+  customers:
+  - as_of: 2026-06
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 車身結構零組件
+    details:
+    - 車身結構零組件
+    edge: e36956a530096
+    evidence_level: primary
+    id: org.faw-volkswagen
+    name: 一汽大眾
+    ranking_basis: disclosed
+    share_basis: revenue
+    share_pct: 28.67
+    weight: 1
+  - as_of: 2026-06
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 汽車零組件
+    details:
+    - 汽車零組件
+    edge: e0b9a39e4c15d
+    evidence_level: primary
+    id: org.beijing-benz
+    name: 北京奔馳汽車有限公司
+    ranking_basis: disclosed
+    share_basis: revenue
+    share_pct: 21.05
+    weight: 1
+  - as_of: 2026-06
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 汽車零組件及新能源車用鋁製零件
+    details:
+    - 汽車零組件及新能源車用鋁製零件
+    edge: efe3428eb4236
+    evidence_level: primary
+    id: org.沃爾沃汽車集團
+    name: 沃爾沃汽車集團
+    ranking_basis: disclosed
+    share_basis: revenue
+    share_pct: 9.26
+    weight: 1
+  - as_of: 2025-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 汽車零組件
+    details:
+    - 汽車零組件
+    edge: eb0f177c33396
+    evidence_level: primary
+    id: org.bmw-brilliance
+    name: 華晨寶馬汽車有限公司
+    ranking_basis: disclosed
+    share_basis: revenue
+    share_pct: 3.1
+    weight: 1
   - as_of: 2026-09
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 汽車零組件營運子公司
+    detail: 車身零組件
     details:
-    - 汽車零組件營運子公司
+    - 車身零組件
+    edge: edf289a10ea64
+    evidence_level: primary
+    id: cn.600104
+    name: 上海汽車集團股份有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2026-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 佛山英利供應汽車零組件
+    details:
+    - 佛山英利供應汽車零組件
+    edge: ed92bf6b73224
+    evidence_level: primary
+    id: cn.601238
+    name: 廣汽集團
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2026-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 天津英利模具製造業務客戶
+    details:
+    - 天津英利模具製造業務客戶
+    edge: e3416aecc2edb
+    evidence_level: primary
+    id: cn.601633
+    name: 長城汽車
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2026-06
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 汽車零組件
+    details:
+    - 汽車零組件
+    edge: e613c68e0bf7e
+    evidence_level: primary
+    id: org.audi-faw-nev
+    name: 奧迪一汽新能源汽車有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2026-06
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 汽車零組件
+    details:
+    - 汽車零組件
+    edge: e9df8859f1ce3
+    evidence_level: primary
+    id: org.saic-gm
+    name: 上汽通用汽車有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2026-06
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 汽車零組件
+    details:
+    - 汽車零組件
+    edge: e83dbab09b53e
+    evidence_level: primary
+    id: org.saic-volkswagen
+    name: 上汽大眾
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2026-06
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 汽車零組件
+    details:
+    - 汽車零組件
+    edge: e475a0bb990cd
+    evidence_level: primary
+    id: org.吉利汽車
+    name: 吉利汽車
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  partners:
+  - as_of: 2021-04
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: SymaLITE製造專利與技術授權
+    details:
+    - SymaLITE製造專利與技術授權
+    edge: e9a97fd68fa24
+    evidence_level: primary
+    id: org.quadrant-plastic-composites-ag
+    name: Quadrant Plastic Composites AG
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  subsidiaries:
+  - as_of: '2026-09-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 主要營運子公司
+    details:
+    - 主要營運子公司
     edge: e0e3c87576b9e
     evidence_level: primary
     id: cn.601279
@@ -69,96 +243,565 @@ relations:
     share_basis: null
     share_pct: null
     weight: 1
-  - as_of: 2026-10
+  - as_of: 2026-12
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 透過長春英利持有的間接子公司
+    detail: 玻纖熱塑及射出成型零件
     details:
-    - 透過長春英利持有的間接子公司
-    edge: e05242a7568d0
+    - 玻纖熱塑及射出成型零件
+    edge: e7d07209cbbc2
     evidence_level: primary
-    id: org.ningbo-engley-automobile-industry
-    name: 寧波英利汽車工業有限公司
+    id: org.changchun-engley-auto-parts
+    name: 長春英利汽車部件有限公司
     ranking_basis: unranked
     share_basis: null
     share_pct: null
     weight: 1
+  - as_of: '2026-09-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 德國汽車零組件研發子公司
+    details:
+    - 德國汽車零組件研發子公司
+    edge: eaea75524a6b4
+    evidence_level: primary
+    id: org.changchun-engley-automotive-rd
+    name: Changchun Engley Automotive R&D GmbH
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2025-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 輕質熱塑材料及不織布
+    details:
+    - 輕質熱塑材料及不織布
+    edge: e1d80f4964757
+    evidence_level: primary
+    id: org.changchun-laitewei
+    name: 長春萊特維科技有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-09-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 荷蘭機器人軟硬體子公司
+    details:
+    - 荷蘭機器人軟硬體子公司
+    edge: e48acae1c9447
+    evidence_level: primary
+    id: org.kranendonk-beheersmaatschappij
+    name: Kranendonk Beheersmaatschappij B.V.
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  suppliers:
+  - as_of: 2025-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 鋼板
+    details:
+    - 鋼板
+    edge: e81fe19b45d12
+    evidence_level: primary
+    id: org.jiangxi-baic-hainachuan-xinghui
+    name: 江西北汽海納川星徽汽車部件有限公司
+    ranking_basis: disclosed
+    share_basis: purchases
+    share_pct: 4.83
+    weight: 1
+  - as_of: 2025-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 鋼板
+    details:
+    - 鋼板
+    edge: e9a60fb5a536d
+    evidence_level: primary
+    id: cn.605050
+    name: 福然德股份有限公司
+    ranking_basis: disclosed
+    share_basis: purchases
+    share_pct: 2.88
+    weight: 1
+  - as_of: 2025-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 鋼板
+    details:
+    - 鋼板
+    edge: ea073568ae965
+    evidence_level: primary
+    id: org.jilin-sanheyuan
+    name: 吉林省三合源進出口貿易有限公司
+    ranking_basis: disclosed
+    share_basis: purchases
+    share_pct: 2.68
+    weight: 1
+  - as_of: 2025-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 玻纖氈增強熱塑性複合材料GMT
+    details:
+    - 玻纖氈增強熱塑性複合材料GMT
+    edge: e3102ee415e97
+    evidence_level: primary
+    id: org.dalian-jintian-logistics
+    name: 大連金添物流有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2025-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 塑膠原料
+    details:
+    - 塑膠原料
+    edge: e91879e3a546c
+    evidence_level: primary
+    id: org.naxin-plastics-shanghai
+    name: 納新塑化（上海）有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2025-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 塑膠原料
+    details:
+    - 塑膠原料
+    edge: e9f3aebff9cc4
+    evidence_level: primary
+    id: org.shanghai-kingfa
+    name: 上海金發科技發展有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  transactions:
+  - amount: 人民幣20,000萬元
+    as_of: '2024-02-28'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 長春英利對鋁業子公司增資
+    details:
+    - 長春英利對鋁業子公司增資
+    edge: e00b0662cd124
+    event_date: '2024-02-28'
+    events:
+    - amount: 人民幣20,000萬元
+      detail: 長春英利對鋁業子公司增資
+      event_date: '2024-02-28'
+    evidence_level: primary
+    id: org.changchun-honghan-engley-aluminum
+    name: 長春鴻漢英利鋁業有限公司
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: 人民幣4,300萬元
+    as_of: '2024-02-28'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 長春英利對合肥子公司增資
+    details:
+    - 長春英利對合肥子公司增資
+    edge: e9ba519fe6ab0
+    event_date: '2024-02-28'
+    events:
+    - amount: 人民幣4,300萬元
+      detail: 長春英利對合肥子公司增資
+      event_date: '2024-02-28'
+    evidence_level: primary
+    id: org.hefei-engley-automotive-industry
+    name: 合肥英利汽車工業有限公司
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: 人民幣6,139.6萬元（未稅）
+    as_of: '2026-11-12'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 台州茂齊出售土地使用權、建物及設備
+    details:
+    - 台州茂齊出售土地使用權、建物及設備
+    edge: e3bba91d7af23
+    event_date: '2026-10-29'
+    events:
+    - amount: 人民幣6,139.6萬元（未稅）
+      detail: 台州茂齊出售土地使用權、建物及設備
+      event_date: '2026-10-29'
+    evidence_level: primary
+    id: org.taizhou-shuangying-intelligent-technology
+    name: 台州雙營智能科技有限公司
+    ranking_basis: unranked
+    role: seller
+    share_basis: null
+    share_pct: null
+    weight: 1
+unresolved_mentions:
+- 美系電動車客戶，2026年法說圖表以類別揭露。
+- 某北美知名新能源品牌主機廠，上海鴻漢英利取得其儀錶板橫樑配套專案。
+- 某頭部品牌主機廠，合肥英利汽車零部件有限公司取得其沖焊件及車門防撞零件配套專案。
+- 2025及2026年透過集中競價及大宗交易買入長春英利A股的交易相對人。
 website: www.engley.com.tw
 tax_id: '47423487'
 incorporated: '2015-01-16'
 listed: '2016-01-27'
 foreign_registration: KY 開曼群島
-as_of: '2026-10-23'
+as_of: '2026-12-29'
 confidence: ai_cross_checked
 has_research: true
 evidence:
+  tw.2239#e01:
+    locator: 印刷第56頁，PDF第64頁，商品及營業比重
+    published_date: '2026-05-12'
+    publisher: 開曼英利工業股份有限公司
+    quote_check: found
+    title: 開曼英利工業股份有限公司114年度年報
+    url: https://doc.twse.com.tw/pdf/2025_2239_20260617F04_20261229_094346.pdf#page=64
+  tw.2239#e02:
+    locator: 第40頁，4.1.1 產品及市場布局
+    published_date: null
+    publisher: 開曼英利工業股份有限公司
+    quote_check: found
+    title: 開曼英利工業股份有限公司2024年永續報告書
+    url: https://www.engley.com.tw/uploads/20250828/1ac23f1191c1b2767a95e58d6a50df95.pdf#page=40
+  tw.2239#e03:
+    locator: 第29頁，材料別銷售佔比
+    published_date: '2026-09-17'
+    publisher: 開曼英利工業股份有限公司
+    quote_check: found
+    title: 英利-KY 2026年9月法人說明會簡報
+    url: https://mopsov.twse.com.tw/nas/STR/223920260917M001.pdf#page=29
+  tw.2239#e04:
+    locator: 第29頁，材料別銷售佔比
+    published_date: '2026-09-17'
+    publisher: 開曼英利工業股份有限公司
+    quote_check: found
+    title: 英利-KY 2026年9月法人說明會簡報
+    url: https://mopsov.twse.com.tw/nas/STR/223920260917M001.pdf#page=29
+  tw.2239#e05:
+    locator: 第29頁，材料別銷售佔比
+    published_date: '2026-09-17'
+    publisher: 開曼英利工業股份有限公司
+    quote_check: found
+    title: 英利-KY 2026年9月法人說明會簡報
+    url: https://mopsov.twse.com.tw/nas/STR/223920260917M001.pdf#page=29
+  tw.2239#e06:
+    locator: 第16頁，鋁合金應用
+    published_date: '2026-09-17'
+    publisher: 開曼英利工業股份有限公司
+    quote_check: found
+    title: 英利-KY 2026年9月法人說明會簡報
+    url: https://mopsov.twse.com.tw/nas/STR/223920260917M001.pdf#page=16
+  tw.2239#e07:
+    locator: 第16頁，非金屬產品-LWRT
+    published_date: '2020-11-20'
+    publisher: 開曼英利工業股份有限公司
+    quote_check: not_found
+    title: 開曼英利2020年第三季法人說明會簡報
+    url: https://www.engley.com.tw/uploads/20230214/26c9e85fb720f56f0dfd841baa4e486e.pdf#page=16
+  tw.2239#e08:
+    locator: 第16頁，車型及應用
+    published_date: '2020-11-20'
+    publisher: 開曼英利工業股份有限公司
+    quote_check: found
+    title: 開曼英利2020年第三季法人說明會簡報
+    url: https://www.engley.com.tw/uploads/20230214/26c9e85fb720f56f0dfd841baa4e486e.pdf#page=16
+  tw.2239#e09:
+    locator: 與經營活動相關的資質和許可，第1項奎德蘭特與英利汽車的權利許可
+    published_date: '2021-04-01'
+    publisher: 長春英利汽車工業股份有限公司
+    quote_check: found
+    title: 英利汽車首次公開發行A股股票招股說明書摘要
+    url: https://vip.stock.finance.sina.com.cn/corp/view/vISSUE_RaiseExplanationDetail.php?id=7008826&stockid=601279
   tw.2239#e10:
-    locator: 公司布局，寧波英利
+    locator: 第40頁，4.1.1 產品及市場布局
     published_date: null
-    publisher: 長春英利汽車工業股份有限公司
+    publisher: 開曼英利工業股份有限公司
     quote_check: found
-    title: 公司簡介與公司布局
-    url: https://zhtw.engley.com/about
+    title: 開曼英利工業股份有限公司2024年永續報告書
+    url: https://www.engley.com.tw/uploads/20250828/1ac23f1191c1b2767a95e58d6a50df95.pdf#page=40
   tw.2239#e11:
-    locator: 公司布局，寧波英利，主營業務
+    locator: 第27頁，公司新能源車營收占比，2026Q2欄
+    published_date: '2026-09-17'
+    publisher: 開曼英利工業股份有限公司
+    quote_check: not_found
+    title: 英利-KY 2026年9月法人說明會簡報
+    url: https://mopsov.twse.com.tw/nas/STR/223920260917M001.pdf#page=27
+  tw.2239#e12:
+    locator: 第73頁，附表七，被投資公司、業務與持股比例
+    published_date: '2026-11-12'
+    publisher: 開曼英利工業股份有限公司
+    quote_check: found
+    title: 開曼英利工業股份有限公司及子公司115年第三季合併財務報告
+    url: https://doc.twse.com.tw/pdf/202603_2239_AI1_20261229_094617.pdf#page=73
+  tw.2239#e13:
+    locator: 首頁，機器人自動化業務介紹
+    published_date: null
+    publisher: KRANENDONK
+    quote_check: found
+    title: Robotic Automation for Cutting & Welding
+    url: https://kranendonk.com/
+  tw.2239#e14:
+    locator: 第22頁，2026Q1-Q2圓餅圖，依圖例依序為一汽大眾、北京奔馳、沃爾沃
+    published_date: '2026-09-17'
+    publisher: 開曼英利工業股份有限公司
+    quote_check: found
+    title: 英利-KY 2026年9月法人說明會簡報
+    url: https://mopsov.twse.com.tw/nas/STR/223920260917M001.pdf#page=22
+  tw.2239#e15:
+    locator: 印刷第67頁，PDF第75頁，市場占有率
+    published_date: '2026-05-12'
+    publisher: 開曼英利工業股份有限公司
+    quote_check: found
+    title: 開曼英利工業股份有限公司114年度年報
+    url: https://doc.twse.com.tw/pdf/2025_2239_20260617F04_20261229_094346.pdf#page=75
+  tw.2239#e16:
+    locator: 第24頁，主要銷售客戶表
+    published_date: '2026-03-31'
+    publisher: 長春英利汽車工業股份有限公司
+    quote_check: found
+    title: 長春英利汽車工業股份有限公司2025年年度報告
+    url: https://static.cninfo.com.cn/finalpage/2026-03-31/1225063506.PDF#page=24
+  tw.2239#e17:
+    locator: 首段，英利宣布收到採購合約
+    published_date: '2019-12-30'
+    publisher: 鉅亨網
+    quote_check: found
+    title: 英利-KY布局新能源車有成 獲沃爾沃汽車17億元採購合約
+    url: https://gfemobile.cnyes.com/news/id/4428413
+  tw.2239#e18:
+    locator: 第13頁，管理層討論與分析，重要整車廠客戶
+    published_date: '2026-08-31'
+    publisher: 長春英利汽車工業股份有限公司
+    quote_check: found
+    title: 長春英利汽車工業股份有限公司2026年半年度報告
+    url: https://static.cninfo.com.cn/finalpage/2026-08-31/1225534707.PDF#page=13
+  tw.2239#e19:
+    locator: 公司分布，長沙英利
     published_date: null
     publisher: 長春英利汽車工業股份有限公司
     quote_check: found
-    title: 公司簡介與公司布局
+    title: 長春英利汽車工業股份有限公司公司簡介
     url: https://zhtw.engley.com/about
-  tw.2239#e2:
-    locator: 第5頁，重大訊息，2026-09-15
-    published_date: '2026-09-29'
-    publisher: 臺灣證券交易所
-    quote_check: found
-    title: 英利-KY個股資訊
-    url: https://wwwc.twse.com.tw/pdf/ch/2239_ch.pdf
-  tw.2239#e3:
-    locator: 第29頁，材料別銷售佔比，H1/26金屬件欄
-    published_date: '2026-09-17'
-    publisher: 開曼英利工業股份有限公司
-    quote_check: found
-    title: 20260917法人說明會簡報
-    url: https://www.engley.com.tw/uploads/20260917/bf7e12d783017b30669f18a3b794a6c9.pdf
-  tw.2239#e4:
-    locator: 第29頁，材料別銷售佔比，H1/26非金屬件欄
-    published_date: '2026-09-17'
-    publisher: 開曼英利工業股份有限公司
-    quote_check: found
-    title: 20260917法人說明會簡報
-    url: https://www.engley.com.tw/uploads/20260917/bf7e12d783017b30669f18a3b794a6c9.pdf
-  tw.2239#e5:
-    locator: 第29頁，材料別銷售佔比，H1/26模具及其他欄
-    published_date: '2026-09-17'
-    publisher: 開曼英利工業股份有限公司
-    quote_check: found
-    title: 20260917法人說明會簡報
-    url: https://www.engley.com.tw/uploads/20260917/bf7e12d783017b30669f18a3b794a6c9.pdf
-  tw.2239#e6:
-    locator: 核心業務，金屬產品
+  tw.2239#e20:
+    locator: 公司分布，成都英利
     published_date: null
     publisher: 長春英利汽車工業股份有限公司
     quote_check: found
-    title: 核心業務－金屬產品
-    url: https://www.engley.com/jobs
-  tw.2239#e7:
-    locator: 核心業務，非金屬產品
+    title: 長春英利汽車工業股份有限公司公司簡介
+    url: https://zhtw.engley.com/about
+  tw.2239#e21:
+    locator: 公司分布，天津英利
     published_date: null
     publisher: 長春英利汽車工業股份有限公司
     quote_check: found
-    title: 核心業務－非金屬產品
-    url: https://www.engley.com/jobs
-  tw.2239#e8:
-    locator: 核心業務，大型焊接總成產品
-    published_date: null
-    publisher: 長春英利汽車工業股份有限公司
-    quote_check: found
-    title: 核心業務－大型焊接總成產品
-    url: https://www.engley.com/jobs
-  tw.2239#e9:
-    locator: 第29頁，材料分類說明
+    title: 長春英利汽車工業股份有限公司公司簡介
+    url: https://zhtw.engley.com/about
+  tw.2239#e22:
+    locator: 第22頁，客戶別銷售佔比圖例
     published_date: '2026-09-17'
     publisher: 開曼英利工業股份有限公司
     quote_check: found
-    title: 20260917法人說明會簡報
-    url: https://www.engley.com.tw/uploads/20260917/bf7e12d783017b30669f18a3b794a6c9.pdf
+    title: 英利-KY 2026年9月法人說明會簡報
+    url: https://mopsov.twse.com.tw/nas/STR/223920260917M001.pdf#page=22
+  tw.2239#e23:
+    locator: 公司分布，儀征英利
+    published_date: null
+    publisher: 長春英利汽車工業股份有限公司
+    quote_check: found
+    title: 長春英利汽車工業股份有限公司公司簡介
+    url: https://zhtw.engley.com/about
+  tw.2239#e24:
+    locator: 公司分布，佛山英利
+    published_date: null
+    publisher: 長春英利汽車工業股份有限公司
+    quote_check: not_found
+    title: 長春英利汽車工業股份有限公司公司簡介
+    url: https://zhtw.engley.com/about
+  tw.2239#e25:
+    locator: 第21頁，主要客戶，第二排第四個標誌
+    published_date: '2026-09-17'
+    publisher: 開曼英利工業股份有限公司
+    quote_check: not_found
+    title: 英利-KY 2026年9月法人說明會簡報
+    url: https://mopsov.twse.com.tw/nas/STR/223920260917M001.pdf#page=21
+  tw.2239#e26:
+    locator: 第15頁，核心競爭力分析，客戶資源
+    published_date: '2026-08-31'
+    publisher: 長春英利汽車工業股份有限公司
+    quote_check: not_found
+    title: 長春英利汽車工業股份有限公司2026年半年度報告
+    url: https://static.cninfo.com.cn/finalpage/2026-08-31/1225534707.PDF#page=15
+  tw.2239#e27:
+    locator: 印刷第70頁，PDF第78頁，主要銷貨客戶表
+    published_date: '2026-05-12'
+    publisher: 開曼英利工業股份有限公司
+    quote_check: found
+    title: 開曼英利工業股份有限公司114年度年報
+    url: https://doc.twse.com.tw/pdf/2025_2239_20260617F04_20261229_094346.pdf#page=78
+  tw.2239#e28:
+    locator: 印刷第70頁，PDF第78頁，2025年度主要進貨表
+    published_date: '2026-05-12'
+    publisher: 開曼英利工業股份有限公司
+    quote_check: found
+    title: 開曼英利工業股份有限公司114年度年報
+    url: https://doc.twse.com.tw/pdf/2025_2239_20260617F04_20261229_094346.pdf#page=78
+  tw.2239#e29:
+    locator: 印刷第70頁，PDF第78頁，主要原料供應表
+    published_date: '2026-05-12'
+    publisher: 開曼英利工業股份有限公司
+    quote_check: found
+    title: 開曼英利工業股份有限公司114年度年報
+    url: https://doc.twse.com.tw/pdf/2025_2239_20260617F04_20261229_094346.pdf#page=78
+  tw.2239#e30:
+    locator: 第24頁，主要供應商表
+    published_date: '2026-03-31'
+    publisher: 長春英利汽車工業股份有限公司
+    quote_check: found
+    title: 長春英利汽車工業股份有限公司2025年年度報告
+    url: https://static.cninfo.com.cn/finalpage/2026-03-31/1225063506.PDF#page=24
+  tw.2239#e31:
+    locator: 第24頁，主要供應商表
+    published_date: '2026-03-31'
+    publisher: 長春英利汽車工業股份有限公司
+    quote_check: found
+    title: 長春英利汽車工業股份有限公司2025年年度報告
+    url: https://static.cninfo.com.cn/finalpage/2026-03-31/1225063506.PDF#page=24
+  tw.2239#e32:
+    locator: 印刷第70頁，PDF第78頁，主要原料供應表
+    published_date: '2026-05-12'
+    publisher: 開曼英利工業股份有限公司
+    quote_check: found
+    title: 開曼英利工業股份有限公司114年度年報
+    url: https://doc.twse.com.tw/pdf/2025_2239_20260617F04_20261229_094346.pdf#page=78
+  tw.2239#e33:
+    locator: PDF第178頁，大連金添列，採購模式
+    published_date: '2021-03-25'
+    publisher: 長春英利汽車工業股份有限公司
+    quote_check: found
+    title: 長春英利汽車工業股份有限公司首次公開發行股票招股意向書
+    url: https://pdf.dfcfw.com/pdf/H2_AN202103251475942178_1.pdf#page=178
+  tw.2239#e34:
+    locator: 印刷第70頁，PDF第78頁，主要原料供應表
+    published_date: '2026-05-12'
+    publisher: 開曼英利工業股份有限公司
+    quote_check: found
+    title: 開曼英利工業股份有限公司114年度年報
+    url: https://doc.twse.com.tw/pdf/2025_2239_20260617F04_20261229_094346.pdf#page=78
+  tw.2239#e35:
+    locator: PDF第177頁，主要供應商採購模式
+    published_date: '2021-03-25'
+    publisher: 長春英利汽車工業股份有限公司
+    quote_check: found
+    title: 長春英利汽車工業股份有限公司首次公開發行股票招股意向書
+    url: https://qccdata.qichacha.com/ReportData/PDF/8ea12a31d4dbd9dea9ebb55c749ef048.pdf#page=177
+  tw.2239#e36:
+    locator: 上海子公司官網介紹，正式名稱
+    published_date: null
+    publisher: 金發科技股份有限公司
+    quote_check: found
+    title: 上海金發科技發展有限公司
+    url: https://www.kingfa.com/portal/branch_detail/index/bid/15.html
+  tw.2239#e37:
+    locator: 第14頁，公司沿革及長春英利持股變動
+    published_date: '2026-11-12'
+    publisher: 開曼英利工業股份有限公司
+    quote_check: unreachable
+    title: 開曼英利工業股份有限公司及子公司115年第三季合併財務報告
+    url: https://doc.twse.com.tw/pdf/202603_2239_AI1_20261229_094617.pdf#page=14
+  tw.2239#e38:
+    locator: 第1頁，證券代碼及控股股東
+    published_date: '2026-07-08'
+    publisher: 長春英利汽車工業股份有限公司
+    quote_check: found
+    title: 長春英利汽車工業股份有限公司控股股東減持股份結果公告
+    url: https://static.cninfo.com.cn/finalpage/2026-07-08/1225412870.PDF#page=1
+  tw.2239#e40:
+    locator: 公司分布，長春英利汽車部件
+    published_date: null
+    publisher: 長春英利汽車工業股份有限公司
+    quote_check: found
+    title: 長春英利汽車工業股份有限公司公司簡介
+    url: https://zhtw.engley.com/about
+  tw.2239#e41:
+    locator: 印刷第51頁，PDF第59頁，轉投資事業持股
+    published_date: '2026-05-12'
+    publisher: 開曼英利工業股份有限公司
+    quote_check: unreachable
+    title: 開曼英利工業股份有限公司114年度年報
+    url: https://doc.twse.com.tw/pdf/2025_2239_20260617F04_20261229_094346.pdf#page=59
+  tw.2239#e42:
+    locator: 印刷第88頁，PDF第96頁，關係企業基本資料
+    published_date: '2026-05-12'
+    publisher: 開曼英利工業股份有限公司
+    quote_check: unreachable
+    title: 開曼英利工業股份有限公司114年度年報
+    url: https://doc.twse.com.tw/pdf/2025_2239_20260617F04_20261229_094346.pdf#page=96
+  tw.2239#e43:
+    locator: 第73頁，附表七，德國子公司及持股
+    published_date: '2026-11-12'
+    publisher: 開曼英利工業股份有限公司
+    quote_check: found
+    title: 開曼英利工業股份有限公司及子公司115年第三季合併財務報告
+    url: https://doc.twse.com.tw/pdf/202603_2239_AI1_20261229_094617.pdf#page=73
+  tw.2239#e44:
+    locator: 第1頁，標的公司、董事會日期及增資金額
+    published_date: '2024-02-29'
+    publisher: 長春英利汽車工業股份有限公司
+    quote_check: found
+    title: 長春英利關於使用募集資金向子公司增資實施募投項目的公告
+    url: https://qxb-pdf-osscache.qixin.com/AnBaseinfo/436faeb3b84c4aec0c32757d76424bf7.pdf#page=1
+  tw.2239#e45:
+    locator: 使用募集資金向子公司增資公告，募投項目實施主體
+    published_date: '2024-02-29'
+    publisher: 長春英利汽車工業股份有限公司
+    quote_check: found
+    title: 長春英利汽車工業股份有限公司2024年2月29日公告
+    url: https://epaper.oss.zqrb.cn/html/2024-02/29/content_1025176.htm?div=-1
+  tw.2239#e46:
+    locator: 第3頁，減持結果表
+    published_date: '2025-10-14'
+    publisher: 長春英利汽車工業股份有限公司
+    quote_check: found
+    title: 長春英利汽車工業股份有限公司控股股東2025年減持股份結果公告
+    url: https://static.cninfo.com.cn/finalpage/2025-10-14/1224707619.PDF#page=3
+  tw.2239#e47:
+    locator: 第3頁，減持結果表
+    published_date: '2026-07-08'
+    publisher: 長春英利汽車工業股份有限公司
+    quote_check: found
+    title: 長春英利汽車工業股份有限公司控股股東2026年減持股份結果公告
+    url: https://static.cninfo.com.cn/finalpage/2026-07-08/1225412870.PDF#page=3
+  tw.2239#e51:
+    locator: 重大訊息第5至6項，未稅金額與交易相對人
+    published_date: '2026-10-29'
+    publisher: 開曼英利工業股份有限公司
+    quote_check: found
+    title: 英利-KY代子公司台州茂齊金屬有限公司公告處分土地使用權、建物及設備
+    url: https://5850web.moneydj.com/z/zf/zufzVIP_F2C79DFC-15E8-447F-A8DE-013418B406CF_E_.djhtm
+  tw.2239#e52:
+    locator: 第5頁，其他提醒事項第2項
+    published_date: '2026-10-30'
+    publisher: 長春英利汽車工業股份有限公司
+    quote_check: found
+    title: 長春英利汽車工業股份有限公司2026年第三季度報告
+    url: https://stockmc.xueqiu.com/202610/601279_20261030_M3NF.pdf#page=5
+  tw.2239#e53:
+    locator: 第52頁，重大之期後事項
+    published_date: '2026-11-12'
+    publisher: 開曼英利工業股份有限公司
+    quote_check: unreachable
+    title: 開曼英利工業股份有限公司及子公司115年第三季合併財務報告
+    url: https://doc.twse.com.tw/pdf/202603_2239_AI1_20261229_094617.pdf#page=52

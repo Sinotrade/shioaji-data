@@ -26,199 +26,412 @@ chain_stage:
   stage_name: IP 與 IC 設計
   tier: upstream
 primary_chain_position: upstream
-summary_short: 以LED顯示屏、背光及車用照明驅動IC設計與銷售為主要業務。
-summary_long: 聚積科技以LED驅動積體電路為主要收入來源，2025年占營收99.76%，其他業務占0.24%。公司從事混合訊號晶片設計，顯示屏驅動產品應用於戶外顯示屏、室內小間距及Mini／Micro LED顯示器。產品亦涵蓋全矩陣區域調光背光與車用照明驅動晶片，另提供VantaMini Mini LED模組。2026年法說會揭露Micro LED玻璃基板方案，整合TCON、Source Driver與Gate Driver。集團透過MBI Group持有深圳聚信光電與聚欣電子。
+summary_short: 設計與銷售LED驅動IC，應用涵蓋顯示屏、背光與車用照明。
+summary_long: 聚積以LED驅動積體電路設計與銷售為核心。2025年積體電路約占合併營收99.76%，產品應用涵蓋LED顯示屏、照明、車用顯示及背光，晶圓製造與封裝測試委外。顯示產品包括支援小間距、高掃描的MBI5359、MBI5754，以及VantaMini Mini LED模組。洲明科技曾將聚積的驅動晶片用於LED電影屏，極氪7X中控螢幕則採用MBI6353Q。聚積也投入用於共封裝光學的Micro LED光收發技術。
 segments:
 - evidence_ids:
-  - e3
-  id: seg_led_driver
-  name: LED驅動積體電路
+  - e02
+  - e03
+  id: integrated_circuits
+  name: 積體電路
   period: '2025'
   revenue_share_pct: 99.76
 - evidence_ids:
-  - e3
-  id: seg_other
-  name: 其他
+  - e02
+  - e03
+  id: controllers_drivers_other
+  name: 控制器、驅動器及其他
   period: '2025'
   revenue_share_pct: 0.24
-main_theme: theme.mini_led
+main_theme: theme.ev
 themes:
+- also: []
+  stage: parts
+  theme: theme.ev
+  tier: midstream
 - also: []
   stage: display
   theme: theme.mini_led
   tier: downstream
 - also: []
-  stage: null
+  stage: components
   theme: theme.cpo
-  tier: null
+  tier: upstream
+- also: []
+  stage: devices
+  theme: theme.silicon_photonics
+  tier: midstream
 relations:
+  competitors:
+  - as_of: 2020-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: LED顯示驅動晶片
+    details:
+    - LED顯示驅動晶片
+    edge: ee391b491ec3c
+    evidence_level: primary
+    id: cn.688699
+    name: 深圳市明微電子股份有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  customers:
+  - as_of: '2025-12-31'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 集團內部銷貨
+    details:
+    - 集團內部銷貨
+    edge: e71d1ef647a69
+    evidence_level: primary
+    id: org.juxin-optoelectronics-shenzhen
+    name: 聚信光電（深圳）有限公司
+    ranking_basis: disclosed
+    share_basis: revenue
+    share_pct: 56
+    weight: 1
+  - as_of: 2025-02
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: LED電影屏驅動IC
+    details:
+    - LED電影屏驅動IC
+    edge: e7e821f61e3de
+    evidence_level: primary
+    id: cn.300232
+    name: 深圳市洲明科技股份有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2007-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 北京首都機場商用LED顯示屏驅動IC MBI5030
+    details:
+    - 北京首都機場商用LED顯示屏驅動IC MBI5030
+    edge: e9809094c0607
+    evidence_level: primary
+    id: cn.300296
+    name: 北京利亞德電子科技有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2017-10-05'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: CR1.5小間距顯示屏驅動IC MBI5353
+    details:
+    - CR1.5小間距顯示屏驅動IC MBI5353
+    edge: e337c7f42eb97
+    evidence_level: primary
+    id: cn.300389
+    name: 深圳市艾比森光電股份有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
   subsidiaries:
-  - as_of: '2026-06-30'
+  - as_of: '2025-12-31'
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 直接持有的新加坡子公司
+    detail: 投資子公司
     details:
-    - 直接持有的新加坡子公司
-    edge: e91dc712233b8
+    - 投資子公司
+    edge: ee979d6395a66
     evidence_level: primary
-    id: org.macroblock-singapore-pte-ltd
-    name: MACROBLOCK (SINGAPORE) PTE. LTD.
-    ranking_basis: unranked
-    share_basis: null
-    share_pct: null
-    weight: 1
-  - as_of: '2026-06-30'
-    confidence: ai_cross_checked
-    counterparty_shares: []
-    detail: 直接持有的投資子公司
-    details:
-    - 直接持有的投資子公司
-    edge: e18f2e085a177
-    evidence_level: primary
-    id: org.mbi-group-inc
-    name: MBI Group Inc.
-    ranking_basis: unranked
-    share_basis: null
-    share_pct: null
-    weight: 1
-  - as_of: '2026-06-30'
-    confidence: ai_cross_checked
-    counterparty_shares: []
-    detail: 直接持有的投資子公司
-    details:
-    - 直接持有的投資子公司
-    edge: eb667fc440391
-    evidence_level: primary
-    id: org.繁星投資股份有限公司
+    id: org.fanxing-investment
     name: 繁星投資股份有限公司
     ranking_basis: unranked
     share_basis: null
     share_pct: null
     weight: 1
-  - as_of: '2026-06-30'
+  - as_of: '2025-12-31'
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 透過MBI Group持有的間接子公司
+    detail: 深圳積體電路銷售子公司
     details:
-    - 透過MBI Group持有的間接子公司
-    edge: ed6b8f3fd51fd
+    - 深圳積體電路銷售子公司
+    edge: e4093c31683b9
     evidence_level: primary
-    id: org.聚信光電-深圳-有限公司
-    name: 聚信光電（深圳）有限公司
-    ranking_basis: unranked
-    share_basis: null
-    share_pct: null
-    weight: 1
-  - as_of: '2026-06-30'
-    confidence: ai_cross_checked
-    counterparty_shares: []
-    detail: 透過MBI Group持有的間接子公司
-    details:
-    - 透過MBI Group持有的間接子公司
-    edge: ecc0a7dda9bf4
-    evidence_level: primary
-    id: org.聚欣電子-深圳-有限公司
+    id: org.juxin-electronics-shenzhen
     name: 聚欣電子（深圳）有限公司
     ranking_basis: unranked
     share_basis: null
     share_pct: null
     weight: 1
+  - as_of: '2025-12-31'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 深圳積體電路設計與銷售子公司
+    details:
+    - 深圳積體電路設計與銷售子公司
+    edge: e912fe179064c
+    evidence_level: primary
+    id: org.juxin-optoelectronics-shenzhen
+    name: 聚信光電（深圳）有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2025-12-31'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 新加坡LED顯示模組與照明子公司
+    details:
+    - 新加坡LED顯示模組與照明子公司
+    edge: e0131ce47868b
+    evidence_level: primary
+    id: org.macroblock-singapore
+    name: MACROBLOCK (SINGAPORE) PTE. LTD.
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2025-12-31'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 薩摩亞投資子公司
+    details:
+    - 薩摩亞投資子公司
+    edge: eaac97bf3b3d2
+    evidence_level: primary
+    id: org.mbi-group
+    name: MBI Group Inc.
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  transactions:
+  - amount: 新台幣2,756仟元（處分淨現金流入）
+    as_of: '2025-04-23'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 關聯企業清算與投資款項收回
+    details:
+    - 關聯企業清算與投資款項收回
+    edge: e83dd480f4b91
+    event_date: '2024-11-05'
+    events:
+    - amount: 新台幣2,756仟元（處分淨現金流入）
+      detail: 關聯企業清算與投資款項收回
+      event_date: '2024-11-05'
+    evidence_level: primary
+    id: org.hongrui-investment
+    name: 宏銳投資股份有限公司
+    ranking_basis: unranked
+    role: seller
+    share_basis: null
+    share_pct: null
+    weight: 1
+unresolved_mentions:
+- 2025年合併財報以客戶甲、乙、丙列示的主要外部客戶
+- 聚積委託的晶圓代工廠
+- 聚積委託的封裝與測試廠
 website: https://www.mblock.com.tw/zh-tw
 tax_id: '16948543'
 incorporated: '1999-06-25'
 listed: '2007-10-29'
-as_of: '2026-10-23'
+as_of: '2026-12-29'
 confidence: ai_cross_checked
 has_research: true
 evidence:
+  tw.3527#e02:
+    locator: 第64頁，附註三十，主要產品之收入
+    published_date: '2026-03-05'
+    publisher: 聚積科技
+    quote_check: found
+    title: 聚積科技股份有限公司及子公司114年度合併財務報告
+    url: https://www.mblock.com.tw/upload/Investor/report/2025/114Q4%20consolidation_C%20.pdf#page=64
+  tw.3527#e03:
+    locator: 第13頁，附註一，公司沿革
+    published_date: '2026-03-05'
+    publisher: 聚積科技
+    quote_check: found
+    title: 聚積科技股份有限公司及子公司114年度合併財務報告
+    url: https://www.mblock.com.tw/upload/Investor/report/2025/114Q4%20consolidation_C%20.pdf#page=13
+  tw.3527#e04:
+    locator: PDF第64頁，產業供應鏈
+    published_date: null
+    publisher: 聚積科技
+    quote_check: found
+    title: 2024年聚積科技永續報告書
+    url: https://www.mblock.com.tw/upload/CSR/ESG%20report/2024%E5%B9%B4%E8%81%9A%E7%A9%8D%E7%A7%91%E6%8A%80%E6%B0%B8%E7%BA%8C%E5%A0%B1%E5%91%8A%E6%9B%B8.pdf#page=64
+  tw.3527#e05:
+    locator: PDF第64頁，產業供應鏈
+    published_date: null
+    publisher: 聚積科技
+    quote_check: found
+    title: 2024年聚積科技永續報告書
+    url: https://www.mblock.com.tw/upload/CSR/ESG%20report/2024%E5%B9%B4%E8%81%9A%E7%A9%8D%E7%A7%91%E6%8A%80%E6%B0%B8%E7%BA%8C%E5%A0%B1%E5%91%8A%E6%9B%B8.pdf#page=64
+  tw.3527#e06:
+    locator: 鷹眼300與MBI5359展示段落
+    published_date: '2018-04-12'
+    publisher: 聚積科技
+    quote_check: found
+    title: 聚積科技首次參加 Infocomm China 2018，全方位展現LED驅動IC前瞻技術
+    url: https://www.mblock.com.tw/zh-tw/news/detail/233
+  tw.3527#e07:
+    locator: 產品介紹
+    published_date: null
+    publisher: 聚積科技
+    quote_check: found
+    title: MBI5754 ∣ 支援64掃LED 驅動晶片 ∣ 共陰LED ∣ 聚積科技
+    url: https://www.mblock.com.tw/zh-tw/Driver_ICs/LED_Driver_ICs/detail/94
+  tw.3527#e08:
+    locator: 摩爾紋段落
+    published_date: '2020-12-23'
+    publisher: 聚積科技
+    quote_check: found
+    title: 虛擬製片的核心驅動力 - LED顯示屏
+    url: https://www.mblock.com.tw/zh-tw/news/detail/283
+  tw.3527#e09:
+    locator: 精準行銷系統方案，顧客特徵辨識
+    published_date: null
+    publisher: 聚積科技
+    quote_check: found
+    title: IoT｜精準行銷 ∣聚積科技
+    url: https://www.mblock.com.tw/zh-tw/iot?sub=5
   tw.3527#e10:
-    locator: 第20頁，附註十一：列入合併財務報告之子公司
-    published_date: null
-    publisher: 聚積科技股份有限公司
+    locator: 內文首段
+    published_date: '2008-02-18'
+    publisher: 電子產品世界
     quote_check: found
-    title: 聚積科技股份有限公司及子公司115年第2季合併財務報告
-    url: https://www.mblock.com.tw/upload/Investor/report/2026/%E8%81%9A%E7%A9%8D115Q2%E8%B2%A1%E5%A0%B1_Final%20(%E5%A5%97%E7%AB%A0).pdf
+    title: 利亞德采用聚積科技LED驅動芯片成功架設商業LED顯示屏于北京首都國際機場三號航站樓
+    url: https://www.eepw.com.cn/article/78888.htm
   tw.3527#e11:
-    locator: 第20頁，附註十一：投資公司為聚積公司之列
-    published_date: null
-    publisher: 聚積科技股份有限公司
+    locator: PDF第42頁，發行人設立沿革
+    published_date: '2012-03-03'
+    publisher: 利亞德光電股份有限公司
     quote_check: found
-    title: 聚積科技股份有限公司及子公司115年第2季合併財務報告
-    url: https://www.mblock.com.tw/upload/Investor/report/2026/%E8%81%9A%E7%A9%8D115Q2%E8%B2%A1%E5%A0%B1_Final%20(%E5%A5%97%E7%AB%A0).pdf
+    title: 利亞德光電股份有限公司首次公開發行股票並在創業板上市招股說明書
+    url: https://pdf.dfcfw.com/pdf/H2_AN201203030005005539_1.pdf#page=42
   tw.3527#e12:
-    locator: 第20頁，附註十一：投資公司為聚積公司之列
-    published_date: null
-    publisher: 聚積科技股份有限公司
+    locator: 內文首段
+    published_date: '2022-03-01'
+    publisher: 鉅亨網
     quote_check: found
-    title: 聚積科技股份有限公司及子公司115年第2季合併財務報告
-    url: https://www.mblock.com.tw/upload/Investor/report/2026/%E8%81%9A%E7%A9%8D115Q2%E8%B2%A1%E5%A0%B1_Final%20(%E5%A5%97%E7%AB%A0).pdf
+    title: 聚積攜手洲明 搶進LED電影屏市場
+    url: https://news.cnyes.com/news/id/4821959
   tw.3527#e13:
-    locator: 第20頁，附註十一：投資公司為MBI公司之列
-    published_date: null
-    publisher: 聚積科技股份有限公司
+    locator: 內文首段
+    published_date: '2025-02-05'
+    publisher: 聚積科技
     quote_check: found
-    title: 聚積科技股份有限公司及子公司115年第2季合併財務報告
-    url: https://www.mblock.com.tw/upload/Investor/report/2026/%E8%81%9A%E7%A9%8D115Q2%E8%B2%A1%E5%A0%B1_Final%20(%E5%A5%97%E7%AB%A0).pdf
+    title: 聚積科技驅動前進 | DaVinci系列旗艦LED驅動晶片縱橫ISE 2025
+    url: https://www.mblock.com.tw/zh-tw/news/detail/JVBD76FAHW
   tw.3527#e14:
-    locator: 第20頁，附註十一：投資公司為MBI公司之列
-    published_date: null
-    publisher: 聚積科技股份有限公司
-    quote_check: found
-    title: 聚積科技股份有限公司及子公司115年第2季合併財務報告
-    url: https://www.mblock.com.tw/upload/Investor/report/2026/%E8%81%9A%E7%A9%8D115Q2%E8%B2%A1%E5%A0%B1_Final%20(%E5%A5%97%E7%AB%A0).pdf
-  tw.3527#e2:
-    locator: 掌握前瞻，實現未來
-    published_date: null
+    locator: 控制室應用，艾比森CR1.5與MBI5353展示
+    published_date: '2017-10-05'
     publisher: 聚積科技
     quote_check: found
-    title: 關於聚積科技
-    url: https://www.mblock.com.tw/zh-tw/about_mbi
-  tw.3527#e3:
-    locator: 第44頁，主要產品之營業比重
-    published_date: '2026-05-10'
-    publisher: 聚積科技股份有限公司
-    quote_check: found
-    title: 聚積科技股份有限公司一百一十四年度年報
-    url: https://www.mblock.com.tw/upload/Investor/shareholders/114%E5%B9%B4%E5%A0%B1%E4%B8%AD.pdf
-  tw.3527#e4:
-    locator: 第44頁，主要產品及服務項目
-    published_date: '2026-05-10'
-    publisher: 聚積科技股份有限公司
-    quote_check: found
-    title: 聚積科技股份有限公司一百一十四年度年報
-    url: https://www.mblock.com.tw/upload/Investor/shareholders/114%E5%B9%B4%E5%A0%B1%E4%B8%AD.pdf
-  tw.3527#e5:
-    locator: 第44頁，主要產品及服務項目
-    published_date: '2026-05-10'
-    publisher: 聚積科技股份有限公司
-    quote_check: found
-    title: 聚積科技股份有限公司一百一十四年度年報
-    url: https://www.mblock.com.tw/upload/Investor/shareholders/114%E5%B9%B4%E5%A0%B1%E4%B8%AD.pdf
-  tw.3527#e6:
-    locator: 第44頁，主要產品及服務項目
-    published_date: '2026-05-10'
-    publisher: 聚積科技股份有限公司
-    quote_check: found
-    title: 聚積科技股份有限公司一百一十四年度年報
-    url: https://www.mblock.com.tw/upload/Investor/shareholders/114%E5%B9%B4%E5%A0%B1%E4%B8%AD.pdf
-  tw.3527#e7:
-    locator: 顯示模組／VantaMini
-    published_date: null
+    title: 聚積科技攜手艾比森光電南京洛普展出「智慧節電」多重應用面向
+    url: https://www.tw.mblock.com.cn/cn/news/detail/222
+  tw.3527#e15:
+    locator: 展會報導末段，聚積技術市場部總監發言
+    published_date: '2017-10-05'
     publisher: 聚積科技
     quote_check: found
-    title: 聚積科技官網
-    url: https://www.mblock.com.tw/zh-tw
-  tw.3527#e8:
-    locator: 第11張，由PM到AM的新產品
-    published_date: '2026-08-27'
-    publisher: 聚積科技股份有限公司
+    title: Macroblock Collaborates with ABSEN and LOPU to Demonstrate Diverse Applications of
+    url: https://www.mblock.com.tw/en/news/detail/222
+  tw.3527#e16:
+    locator: 第1-1-106至1-1-107頁，行業內主要企業情況
+    published_date: '2020-12-14'
+    publisher: 深圳市明微電子股份有限公司
     quote_check: found
-    title: 聚積科技2026 Q3第一金證券法人說明會
-    url: https://www.mblock.com.tw/upload/Investor/events/2026/20260827%E8%81%9A%E7%A9%8DQ3%E6%B3%95%E8%AA%AA%E6%9C%83.pdf
-  tw.3527#e9:
-    locator: 第2頁，致股東報告書
-    published_date: '2026-05-10'
-    publisher: 聚積科技股份有限公司
+    title: 深圳市明微電子股份有限公司招股說明書
+    url: https://static.cninfo.com.cn/finalpage/2020-12-14/1208896828.PDF#page=107
+  tw.3527#e17:
+    locator: 概念應用，MBI5780Q與Micro LED顯示
+    published_date: '2026-05-07'
+    publisher: 聚積科技
     quote_check: found
-    title: 聚積科技股份有限公司一百一十四年度年報
-    url: https://www.mblock.com.tw/upload/Investor/shareholders/114%E5%B9%B4%E5%A0%B1%E4%B8%AD.pdf
+    title: 聚積首度參與Display Week 展現背光成功案例與解決方案
+    url: https://www.mblock.com.tw/zh-tw/news/detail/SID_Display_Week_2026
+  tw.3527#e18:
+    locator: 成功案例，懸浮式中控屏
+    published_date: '2026-05-07'
+    publisher: 聚積科技
+    quote_check: found
+    title: 聚積首度參與Display Week 展現背光成功案例與解決方案
+    url: https://www.mblock.com.tw/zh-tw/news/detail/SID_Display_Week_2026
+  tw.3527#e19:
+    locator: PDF第3頁，全球LED應用市場發展趨勢
+    published_date: '2026-12-10'
+    publisher: 聚積科技
+    quote_check: found
+    title: 聚積科技股份有限公司2026年12月10日法人說明會
+    url: https://mopsov.twse.com.tw/nas/STR/352720261210M001.pdf#page=3
+  tw.3527#e20:
+    locator: 光通訊技術布局段落
+    published_date: '2026-12-15'
+    publisher: MoneyDJ理財網
+    quote_check: found
+    title: 聚積跨足光通訊，看好NPO最快明年底貢獻營收
+    url: https://5850web.moneydj.com/z/zf/zufzVIP_B949ABE0-0830-4D07-9C38-F41A9140EEB8_E_.djhtm
+  tw.3527#e21:
+    locator: 第34頁，附註十一，合併編製主體
+    published_date: '2026-03-05'
+    publisher: 聚積科技
+    quote_check: found
+    title: 聚積科技股份有限公司及子公司114年度合併財務報告
+    url: https://www.mblock.com.tw/upload/Investor/report/2025/114Q4%20consolidation_C%20.pdf#page=34
+  tw.3527#e22:
+    locator: 第34至35頁，附註十一，繁星公司
+    published_date: '2026-03-05'
+    publisher: 聚積科技
+    quote_check: found
+    title: 聚積科技股份有限公司及子公司114年度合併財務報告
+    url: https://www.mblock.com.tw/upload/Investor/report/2025/114Q4%20consolidation_C%20.pdf#page=35
+  tw.3527#e23:
+    locator: 第34頁，附註十一，MBI SG公司及所持股權欄
+    published_date: '2026-03-05'
+    publisher: 聚積科技
+    quote_check: found
+    title: 聚積科技股份有限公司及子公司114年度合併財務報告
+    url: https://www.mblock.com.tw/upload/Investor/report/2025/114Q4%20consolidation_C%20.pdf#page=34
+  tw.3527#e24:
+    locator: 第34頁，附註十一，MBI公司持股欄
+    published_date: '2026-03-05'
+    publisher: 聚積科技
+    quote_check: found
+    title: 聚積科技股份有限公司及子公司114年度合併財務報告
+    url: https://www.mblock.com.tw/upload/Investor/report/2025/114Q4%20consolidation_C%20.pdf#page=34
+  tw.3527#e25:
+    locator: 第34至35頁，附註十一，聚欣公司
+    published_date: '2026-03-05'
+    publisher: 聚積科技
+    quote_check: found
+    title: 聚積科技股份有限公司及子公司114年度合併財務報告
+    url: https://www.mblock.com.tw/upload/Investor/report/2025/114Q4%20consolidation_C%20.pdf#page=35
+  tw.3527#e26:
+    locator: 第62頁，附註二九，與關係人進銷貨及其比率
+    published_date: '2026-03-05'
+    publisher: 聚積科技
+    quote_check: found
+    title: 聚積科技股份有限公司及子公司114年度合併財務報告
+    url: https://www.mblock.com.tw/upload/Investor/report/2025/114Q4%20consolidation_C%20.pdf#page=62
+  tw.3527#e27:
+    locator: 第35頁，附註十二，宏銳投資清算
+    published_date: '2026-03-05'
+    publisher: 聚積科技
+    quote_check: found
+    title: 聚積科技股份有限公司及子公司114年度合併財務報告
+    url: https://www.mblock.com.tw/upload/Investor/report/2025/114Q4%20consolidation_C%20.pdf#page=35
+  tw.3527#e28:
+    locator: 第13頁，合併現金流量表，投資活動
+    published_date: '2026-03-05'
+    publisher: 聚積科技
+    quote_check: found
+    title: 聚積科技股份有限公司及子公司114年度合併財務報告
+    url: https://www.mblock.com.tw/upload/Investor/report/2025/114Q4%20consolidation_C%20.pdf#page=13
+  tw.3527#e29:
+    locator: 第62頁，轉投資事業相關資訊
+    published_date: '2025-03-06'
+    publisher: 聚積科技
+    quote_check: found
+    title: 聚積科技股份有限公司113年度個體財務報告
+    url: https://www.mblock.com.tw/upload/Investor/report/2024/113Q4MBI_C.pdf#page=62
