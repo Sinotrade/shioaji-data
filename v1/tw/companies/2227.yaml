@@ -8,15 +8,15 @@ industry:
   l0_code: '12'
   l0_name: 汽車工業
   l0_name_en: Automobile
-  l1: auto
-  l1_name: 汽車與運具
-  l1_name_en: Automotive & Mobility
-  l2: auto.vehicles
-  l2_name: 汽機車
-  l2_name_en: Autos & Motorcycles
-  l3: auto.oem
-  l3_name: 整車與機車
-  l3_name_en: Vehicles & Motorcycles
+  l1: consumer
+  l1_name: 消費
+  l1_name_en: Consumer
+  l2: cons.discretionary
+  l2_name: 非必需消費
+  l2_name_en: Consumer Discretionary
+  l3: retail.auto_dealer
+  l3_name: 汽車經銷
+  l3_name_en: Auto Dealerships
 chain: chain.auto
 chain_stage:
   agreement: both
@@ -25,24 +25,24 @@ chain_stage:
   stage: oem
   stage_name: 整車與售後
   tier: downstream
-primary_chain_position: midstream
-summary_short: 以NISSAN、INFINITI整車及汽車零件銷售為主要收入來源。
-summary_long: 裕隆日產以整車與零件銷售為主要營收來源，2025年整車占77.40%、零件占21.39%，其他業務占1.21%。主要產品包括NISSAN KICKS、SENTRA、X-TRAIL e-POWER、ARIYA純電車及INFINITI QX50；其中ARIYA屬電動車整車題材。2026年10月推出KICKS與SENTRA MOMIJI車型。旗下另有全資投資子公司Yi-Jan，並透過該公司間接全資持有Jetford。
+primary_chain_position: downstream
+summary_short: 銷售NISSAN、INFINITI汽車與零件，並提供車型設計研發服務。
+summary_long: 裕隆日產經營NISSAN品牌在台除製造外的價值鏈活動，包括設計、研發、採購及行銷，並銷售INFINITI品牌汽車及提供售後服務。2025年營收以成車77.40%為主，零件占21.39%，其他占1.21%；裕隆汽車提供車輛與零件組裝，並占當年度進貨99%。產品包括KICKS、X-TRAIL及純電車ARIYA，其中X-TRAIL e-POWER採引擎發電、電力驅動。日產汽車同時是技術服務供應商與車型設計研發服務客戶。公司直接持有義展海外投資全部股權，並透過義展間接持有Jetford Inc.全部股權。
 segments:
 - evidence_ids:
   - e2
   id: seg_vehicle
-  name: 整車
+  name: 成車
   period: '2025'
   revenue_share_pct: 77.4
 - evidence_ids:
-  - e3
+  - e2
   id: seg_parts
   name: 零件
   period: '2025'
   revenue_share_pct: 21.39
 - evidence_ids:
-  - e4
+  - e2
   id: seg_other
   name: 其他
   period: '2025'
@@ -55,6 +55,20 @@ themes:
   tier: downstream
 relations:
   customers:
+  - as_of: '2025-09-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 車型設計與研發服務
+    details:
+    - 車型設計與研發服務
+    edge: e7f12912912bd
+    evidence_level: primary
+    id: jp.7201
+    name: 日本日產
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
   - as_of: 2025-12
     confidence: ai_cross_checked
     counterparty_shares:
@@ -73,13 +87,28 @@ relations:
     share_basis: null
     share_pct: null
     weight: 1
+  partners:
+  - as_of: '2025-09-01'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 台北地區NISSAN經銷與保修服務
+    details:
+    - 台北地區NISSAN經銷與保修服務
+    edge: ef9c198807a9c
+    evidence_level: primary
+    id: org.yushin-motor
+    name: 裕信汽車股份有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
   subsidiaries:
   - as_of: '2026-06-30'
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 透過Yi-Jan間接持有100%的投資子公司
+    detail: 透過義展間接持有之全資子公司
     details:
-    - 透過Yi-Jan間接持有100%的投資子公司
+    - 透過義展間接持有之全資子公司
     edge: e3b47cf5d7408
     evidence_level: primary
     id: org.jetford
@@ -91,9 +120,9 @@ relations:
   - as_of: '2026-06-30'
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 直接持有100%的投資子公司
+    detail: 義展海外投資全資子公司
     details:
-    - 直接持有100%的投資子公司
+    - 義展海外投資全資子公司
     edge: e11b313045fbb
     evidence_level: primary
     id: org.yi-jan-overseas-investment
@@ -103,16 +132,31 @@ relations:
     share_pct: null
     weight: 1
   suppliers:
-  - as_of: '2025-03-31'
+  - as_of: '2025-12-31'
     confidence: ai_cross_checked
     counterparty_shares: []
     detail: 日產品牌車輛與零組件委託製造
     details:
     - 日產品牌車輛與零組件委託製造
+    - 車輛及零件組裝與供應
     edge: e50fac3cf31c9
     evidence_level: primary
     id: tw.2201
     name: 裕隆
+    ranking_basis: disclosed
+    share_basis: purchases
+    share_pct: 99
+    weight: 2
+  - as_of: '2025-09-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 車款技術合作服務
+    details:
+    - 車款技術合作服務
+    edge: ee9c76a6ef20e
+    evidence_level: primary
+    id: jp.7201
+    name: 日本日產
     ranking_basis: unranked
     share_basis: null
     share_pct: null
@@ -131,6 +175,20 @@ relations:
     share_basis: null
     share_pct: null
     weight: 1
+  - as_of: 2017-08
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 日產車款胎壓監測選配件
+    details:
+    - 日產車款胎壓監測選配件
+    edge: ecb22ab285e5f
+    evidence_level: primary
+    id: tw.4554
+    name: 橙的
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
   - as_of: 2026-09
     confidence: ai_cross_checked
     counterparty_shares: []
@@ -145,88 +203,141 @@ relations:
     share_basis: null
     share_pct: null
     weight: 1
+  transactions:
+  - amount: 19,148仟元（調整後使用權資產總額）
+    as_of: '2025-08-20'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 三義既有租賃契約租期修改
+    details:
+    - 三義既有租賃契約租期修改
+    edge: eecb74a8b7f65
+    event_date: '2025-08-20'
+    events:
+    - amount: 19,148仟元（調整後使用權資產總額）
+      detail: 三義既有租賃契約租期修改
+      event_date: '2025-08-20'
+    evidence_level: primary
+    id: tw.2201
+    name: 裕隆
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+unresolved_mentions:
+- 主要供應商表中未具名的其他供應商
+- 主要客戶表中未具名的其他客戶
 website: www.nissan.com.tw
 tax_id: '80032530'
 incorporated: '2003-10-22'
 listed: '2004-12-21'
-as_of: '2026-10-18'
+as_of: '2026-11-26'
 confidence: ai_cross_checked
 has_research: true
 evidence:
-  tw.2227#e10:
-    locator: 第7頁，2026年第一季合併綜合損益表說明
-    published_date: '2026-05-20'
+  tw.2227#e1:
+    locator: 投資人關係／營運範疇
+    published_date: null
     publisher: 裕隆日產汽車股份有限公司
     quote_check: found
-    title: 裕隆日產2026年5月20日法人說明會簡報
-    url: https://new.nissan.com.tw/nissan/home/download?f=YNM-260520-zh.pdf&pp=financial
+    title: 投資情報
+    url: https://new.nissan.com.tw/nissan/brand/investors
+  tw.2227#e10:
+    locator: 新聞稿首段及ARIYA純電生活圈
+    published_date: '2024-07-25'
+    publisher: 裕隆日產汽車股份有限公司
+    quote_check: found
+    title: NISSAN ARIYA全新世代「純電精品」正式上市
+    url: https://new.nissan.com.tw/nissan/news/press/1135
+  tw.2227#e11:
+    locator: 重大訊息第1、5、6、26項；交易相對人為裕隆汽車
+    published_date: '2025-08-20'
+    publisher: 公開資訊觀測站（MoneyDJ轉載）
+    quote_check: found
+    title: 裕日車 公告本公司使用權資產調整
+    url: https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=9ec82ea1-80ed-4502-a458-e85fcf5c0b49
   tw.2227#e12:
-    locator: 第23頁，附註11：納入合併財務報表之子公司
+    locator: 印刷頁23，PDF第24頁，子公司及持股比例表
     published_date: '2026-08-04'
     publisher: 裕隆日產汽車股份有限公司
     quote_check: found
-    title: 2026年第二季合併財務報告
+    title: 2026 Q2 Consolidated Financial Reports
     url: https://www.nissan.com.tw/en/download/Financial_Reports/2026/2026%20Q2%20Consolidated%20Financial%20Reports.pdf
   tw.2227#e13:
-    locator: 第23頁，附註11：納入合併財務報表之子公司
+    locator: 印刷頁23，PDF第24頁，子公司及持股比例表
     published_date: '2026-08-04'
     publisher: 裕隆日產汽車股份有限公司
     quote_check: found
-    title: 2026年第二季合併財務報告
+    title: 2026 Q2 Consolidated Financial Reports
     url: https://www.nissan.com.tw/en/download/Financial_Reports/2026/2026%20Q2%20Consolidated%20Financial%20Reports.pdf
+  tw.2227#e14:
+    locator: 聲明第2、3項
+    published_date: '2025-08-19'
+    publisher: 裕隆日產汽車股份有限公司
+    quote_check: found
+    title: NISSAN品牌台北地區經銷公司調整聲明
+    url: https://new.nissan.com.tw/nissan/news/press/2254
+  tw.2227#e15:
+    locator: 印刷頁43，附註29，Service revenue及其說明
+    published_date: '2025-11-11'
+    publisher: 裕隆日產汽車股份有限公司
+    quote_check: found
+    title: 2025 Q3 Consolidated Financial Reports
+    url: https://www.nissan.com.tw/en/download/Financial_Reports/2025/2025%20Q3%20Consolidated%20Financial%20Reports.pdf
   tw.2227#e2:
-    locator: 年報第81頁，Operating weight；2024與2025年度金額及占比
+    locator: 印刷頁81，PDF第89頁，Operating weight；右側為2025年度
     published_date: null
     publisher: 裕隆日產汽車股份有限公司
     quote_check: found
-    title: 2025 Yulon Nissan Annual Report
+    title: 2025 Annual Report
     url: https://www.nissan.com.tw/en/download/Annual_Reports/2025%20Yulon%20Nissan%20Annual%20Report.pdf
   tw.2227#e3:
-    locator: 年報第81頁，Operating weight；2024與2025年度金額及占比
+    locator: 印刷頁90，PDF第98頁，主要供應商表，2025年度欄
     published_date: null
     publisher: 裕隆日產汽車股份有限公司
     quote_check: found
-    title: 2025 Yulon Nissan Annual Report
+    title: 2025 Annual Report
     url: https://www.nissan.com.tw/en/download/Annual_Reports/2025%20Yulon%20Nissan%20Annual%20Report.pdf
   tw.2227#e4:
-    locator: 年報第81頁，Operating weight；2024與2025年度金額及占比
-    published_date: null
+    locator: 印刷頁44，附註29，Operating costs - TCA及技術服務報酬說明
+    published_date: '2025-11-11'
     publisher: 裕隆日產汽車股份有限公司
     quote_check: found
-    title: 2025 Yulon Nissan Annual Report
-    url: https://www.nissan.com.tw/en/download/Annual_Reports/2025%20Yulon%20Nissan%20Annual%20Report.pdf
+    title: 2025 Q3 Consolidated Financial Reports
+    url: https://www.nissan.com.tw/en/download/Financial_Reports/2025/2025%20Q3%20Consolidated%20Financial%20Reports.pdf
   tw.2227#e5:
-    locator: 投資人關係，營運範疇說明
-    published_date: null
+    locator: 印刷頁79，PDF第86頁，Current main products
+    published_date: '2025-05-07'
     publisher: 裕隆日產汽車股份有限公司
     quote_check: found
-    title: NISSAN投資情報
-    url: https://new.nissan.com.tw/nissan/brand/investors
+    title: 2024 Annual Report
+    url: https://www.nissan.com.tw/en/download/Annual_Reports/2024%20Yulon%20Nissan%20Annual%20Report.pdf
   tw.2227#e6:
-    locator: 新聞稿首段
-    published_date: '2026-10-13'
+    locator: 活動註1及文末公關室署名
+    published_date: '2025-12-29'
     publisher: 裕隆日產汽車股份有限公司
     quote_check: found
-    title: NISSAN KICKS & SENTRA MOMIJI 為下一刻 燦爛
-    url: https://new.nissan.com.tw/nissan/news/press/2333
+    title: INFINITI推出「匠心守護 安心啟程」2026春節健檢活動
+    url: https://www.infiniti.com.tw/About/news/fef538da-ab8d-4a5f-cb3f-08de46baa424
   tw.2227#e7:
-    locator: 新聞稿首段
-    published_date: '2026-09-16'
+    locator: 印刷頁95，PDF第102頁，Prominent Contracts，OEM契約列
+    published_date: '2025-05-07'
     publisher: 裕隆日產汽車股份有限公司
     quote_check: found
-    title: NISSAN e-POWER X-TRAIL「曜日」149.9萬元全新上市 新聞稿
-    url: https://new.nissan.com.tw/nissan/news/press/2328
+    title: 2024 Annual Report
+    url: https://www.nissan.com.tw/en/download/Annual_Reports/2024%20Yulon%20Nissan%20Annual%20Report.pdf
   tw.2227#e8:
-    locator: ARIYA產品頁，內裝：寬逸貫通空間
-    published_date: null
+    locator: 新聞稿首段
+    published_date: '2026-03-11'
     publisher: 裕隆日產汽車股份有限公司
     quote_check: found
-    title: ARIYA｜新能源電動車
-    url: https://new.nissan.com.tw/nissan/cars/ariya
+    title: NISSAN KICKS & SENTRA SAKURA 春日誠意盛放
+    url: https://new.nissan.com.tw/nissan/news/press/2290
   tw.2227#e9:
-    locator: 年報第81頁，Current main products
+    locator: 性能／e-POWER智能發電系統
     published_date: null
     publisher: 裕隆日產汽車股份有限公司
     quote_check: found
-    title: 2025 Yulon Nissan Annual Report
-    url: https://www.nissan.com.tw/en/download/Annual_Reports/2025%20Yulon%20Nissan%20Annual%20Report.pdf
+    title: e-POWER X-TRAIL 休旅車
+    url: https://new.nissan.com.tw/nissan/cars/x-trail%20e-power

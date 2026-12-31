@@ -18,23 +18,35 @@ industry:
   l3_name: 電源供應器與電源管理模組
   l3_name_en: Power Supplies & Power Modules
 primary_chain_position: midstream
-summary_short: 設計與製造DC/DC轉換器、AC/DC電源供應器及客製化電源。
-summary_long: 博大主要從事電源轉換產品的設計與製造，提供DC/DC轉換器、AC/DC電源供應器及客製化電源方案。2025年電源供應器占合併營收98.34%，其他產品占1.66%。鐵道用DC/DC轉換器涵蓋3W至300W，具EN 50155認證；醫療電源產品符合IEC/EN/ES 60601-1第三版標準。公司亦揭露DC/DC轉換器用於無人機酬載供電。
+summary_short: 設計、製造與銷售 DC/DC 電源轉換器、AC/DC 電源供應器及客製電源。
+summary_long: 博大以 P-DUKE 品牌銷售自製的 DC/DC 電源轉換器與 AC/DC 電源供應器，也提供客製電源與相關系統的設計代工。2025 年，電源供應器占合併營收 98.34%。產品應用涵蓋工業、鐵道與醫療設備，其中鐵道轉換器符合 EN 50155，醫療電源符合 IEC 60601-1。公司與 DigiKey、Chip One Stop 合作銷售電源產品，無錫及越南子公司負責交直流電源供應器與轉換器的製造。
 segments:
 - evidence_ids:
-  - e2
+  - e_revenue
   id: seg_power
   name: 電源供應器
   period: '2025'
   revenue_share_pct: 98.34
 - evidence_ids:
-  - e2
+  - e_revenue
   id: seg_other
   name: 其他
   period: '2025'
   revenue_share_pct: 1.66
-main_theme: theme.drone
+main_theme: theme.ev
 themes:
+- also: []
+  stage: vehicle
+  theme: theme.ev
+  tier: downstream
+- also: []
+  stage: components
+  theme: theme.robotics
+  tier: upstream
+- also: []
+  stage: components
+  theme: theme.5g
+  tier: upstream
 - also: []
   stage: components
   theme: theme.drone
@@ -47,6 +59,7 @@ relations:
     detail: 工業、鐵道及醫療用電源產品
     details:
     - 工業、鐵道及醫療用電源產品
+    - 工業、鐵道及醫療電源模組
     edge: eb26a06ee9ce8
     evidence_level: primary
     id: tw.3332
@@ -54,28 +67,86 @@ relations:
     ranking_basis: unranked
     share_basis: null
     share_pct: null
-    weight: 1
-  subsidiaries:
-  - as_of: '2025-12-31'
+    weight: 2
+  customers:
+  - as_of: '2026-06-30'
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 直接子公司
+    detail: 集團內銷貨
     details:
-    - 直接子公司
-    edge: e40fe6c77ed44
+    - 集團內銷貨
+    edge: eaf4cbb23c430
     evidence_level: primary
-    id: org.p-duke-technology-inc
+    id: org.p-duke-technology-usa
     name: P-Duke Technology Inc.
     ranking_basis: unranked
     share_basis: null
     share_pct: null
     weight: 1
-  - as_of: '2025-12-31'
+  partners:
+  - as_of: 2026-05
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 直接子公司
+    detail: 電子零件電商通路
     details:
-    - 直接子公司
+    - 電子零件電商通路
+    edge: eaeff5db416c0
+    evidence_level: primary
+    id: org.chip-one-stop
+    name: Chip One Stop, Inc.
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2026-05
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 電子零件電商通路
+    details:
+    - 電子零件電商通路
+    edge: e9442587ede16
+    evidence_level: primary
+    id: org.digi-key
+    name: Digi-Key Corporation
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2026-11
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 北美授權經銷
+    details:
+    - 北美授權經銷
+    edge: e8a530072afa8
+    evidence_level: primary
+    id: org.south-electronics
+    name: South Electronics
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  subsidiaries:
+  - as_of: '2026-06-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 美國銷售子公司
+    details:
+    - 美國銷售子公司
+    edge: e7e149f349452
+    evidence_level: primary
+    id: org.p-duke-technology-usa
+    name: P-Duke Technology Inc.
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-06-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 越南製造子公司
+    details:
+    - 越南製造子公司
     edge: eb153d56563a5
     evidence_level: primary
     id: org.p-duke-technology-vietnam
@@ -84,90 +155,944 @@ relations:
     share_basis: null
     share_pct: null
     weight: 1
-  - as_of: '2025-12-31'
+  - as_of: '2026-06-30'
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 透過控股架構持有的間接子公司
+    detail: 無錫製造孫公司
     details:
-    - 透過控股架構持有的間接子公司
-    edge: ed0ccdcb8235c
+    - 無錫製造孫公司
+    edge: ee6045093a251
     evidence_level: primary
-    id: org.p-duke-technology-wuxi
+    id: org.p-duke-wuxi
     name: 博大科技(無錫)有限公司
     ranking_basis: unranked
     share_basis: null
     share_pct: null
     weight: 1
+  - as_of: '2026-06-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 英屬維京群島投資控股子公司
+    details:
+    - 英屬維京群島投資控股子公司
+    edge: eb144c2585c7b
+    evidence_level: primary
+    id: org.power-mate-bvi
+    name: Power Mate (B.V.I) Company Ltd.
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-06-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 薩摩亞投資控股子公司
+    details:
+    - 薩摩亞投資控股子公司
+    edge: e13e85d89ad9b
+    evidence_level: primary
+    id: org.power-mate-samoa-holding
+    name: Power Mate (Samoa) Holding Ltd.
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  suppliers:
+  - as_of: '2026-06-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 集團內採購加工成品
+    details:
+    - 集團內採購加工成品
+    edge: ecf046a40d6da
+    evidence_level: primary
+    id: org.p-duke-wuxi
+    name: 博大科技(無錫)有限公司
+    ranking_basis: disclosed
+    share_basis: purchases
+    share_pct: 25.18
+    weight: 1
+  - as_of: 2025-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 積體電路
+    details:
+    - 積體電路
+    edge: ebf8defcbb54f
+    evidence_level: primary
+    id: org.arrow-electronics-taiwan
+    name: 艾睿電子股份有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2025-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 關係人進貨
+    details:
+    - 關係人進貨
+    edge: e2650ea5995fa
+    evidence_level: primary
+    id: org.bai-na-technology
+    name: 百納科技股份有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2025-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 電容器
+    details:
+    - 電容器
+    edge: e368ff278e500
+    evidence_level: primary
+    id: org.fuh-bang-enterprise
+    name: 富邦企業有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2025-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 電感、變壓器
+    details:
+    - 電感、變壓器
+    edge: ec3645e7b5856
+    evidence_level: primary
+    id: org.g-chen-enterprise
+    name: 紀丞企業有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2025-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 關係人進貨
+    details:
+    - 關係人進貨
+    edge: ecf2667b92a6f
+    evidence_level: primary
+    id: org.guang-rong-technology
+    name: 廣容科技股份有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2025-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 電容器
+    details:
+    - 電容器
+    edge: ea65d2f438326
+    evidence_level: primary
+    id: org.highland-electronics
+    name: 臺鑫股份有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2025-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 印刷電路板
+    details:
+    - 印刷電路板
+    edge: e2e478000d8e2
+    evidence_level: primary
+    id: org.insight-electronic-group
+    name: 照敏企業股份有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2025-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 二極體
+    details:
+    - 二極體
+    edge: e7a29b3f42a2d
+    evidence_level: primary
+    id: org.krom-electronics
+    name: 光倫電子股份有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2025-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 印刷電路板
+    details:
+    - 印刷電路板
+    edge: e5b08d6927844
+    evidence_level: primary
+    id: org.li-ger-electronics
+    name: 力格電子股份有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2025-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 電感
+    details:
+    - 電感
+    edge: eb2ad42bd154b
+    evidence_level: primary
+    id: org.star-electronics-taiwan
+    name: 精業電子股份有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2025-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 電容器
+    details:
+    - 電容器
+    edge: ed65a61af4257
+    evidence_level: primary
+    id: org.superrtrade-electronic
+    name: 佳普股份有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2025-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 積體電路
+    details:
+    - 積體電路
+    edge: e5c52a7091612
+    evidence_level: primary
+    id: org.wfe
+    name: 華豫寧股份有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2025-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 二極體
+    details:
+    - 二極體
+    edge: e027114cd9847
+    evidence_level: primary
+    id: tw.2436
+    name: 偉詮電
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2025-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 電阻
+    details:
+    - 電阻
+    edge: eb3aec45f456a
+    evidence_level: primary
+    id: tw.2478
+    name: 大毅
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2025-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 關係人進貨
+    details:
+    - 關係人進貨
+    edge: edff51146525b
+    evidence_level: primary
+    id: tw.2483
+    name: 百容
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2025-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 電晶體
+    details:
+    - 電晶體
+    edge: e003ecef0cf3f
+    evidence_level: primary
+    id: tw.3033
+    name: 威健
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2025-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 積體電路、電晶體
+    details:
+    - 積體電路、電晶體
+    edge: e3a938b685727
+    evidence_level: primary
+    id: tw.3036
+    name: 文曄
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2025-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 電阻
+    details:
+    - 電阻
+    edge: ef7e9b0f58275
+    evidence_level: primary
+    id: tw.3624
+    name: 光頡
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2025-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 電容器
+    details:
+    - 電容器
+    edge: eef8a4c4a10b5
+    evidence_level: primary
+    id: tw.6173
+    name: 信昌電
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2025-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 二極體
+    details:
+    - 二極體
+    edge: e635ad8e8ff0b
+    evidence_level: primary
+    id: tw.6189
+    name: 豐藝
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  transactions:
+  - amount: 新台幣4,749萬元
+    as_of: 2024-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 策略性股票投資
+    details:
+    - 策略性股票投資
+    edge: ecb3f11c50382
+    event_date: null
+    events:
+    - amount: 新台幣4,749萬元
+      detail: 策略性股票投資
+      event_date: null
+    evidence_level: primary
+    id: org.ark-semiconductor
+    name: ARK SEMICONDUCTOR INC.
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: null
+    as_of: '2024-12-12'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 新舊廠儲冰系統工程
+    details:
+    - 新舊廠儲冰系統工程
+    edge: e8e001141b891
+    event_date: null
+    events:
+    - amount: null
+      detail: 新舊廠儲冰系統工程
+      event_date: null
+    evidence_level: primary
+    id: org.dah-yea-electrical-engineering
+    name: 大雅電氣工程股份有限公司
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: null
+    as_of: '2024-12-20'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 越南子公司新廠興建工程
+    details:
+    - 越南子公司新廠興建工程
+    edge: e480a4e732229
+    event_date: null
+    events:
+    - amount: null
+      detail: 越南子公司新廠興建工程
+      event_date: null
+    evidence_level: primary
+    id: org.ho-team-construction
+    name: 和鼎隆建築責任有限公司
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: null
+    as_of: '2024-11-06'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 舊廠地下室回填工程
+    details:
+    - 舊廠地下室回填工程
+    edge: e10c33d769bbe
+    event_date: null
+    events:
+    - amount: null
+      detail: 舊廠地下室回填工程
+      event_date: null
+    evidence_level: primary
+    id: org.ming-kun-construction
+    name: 明坤營造有限公司
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: 新台幣1,602.5萬元
+    as_of: 2024-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 2024 年美國子公司增資
+    details:
+    - 2024 年美國子公司增資
+    edge: efe534649046f
+    event_date: null
+    events:
+    - amount: 新台幣1,602.5萬元
+      detail: 2024 年美國子公司增資
+      event_date: null
+    evidence_level: primary
+    id: org.p-duke-technology-usa
+    name: P-Duke Technology Inc.
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: 新台幣3,060.9萬元
+    as_of: '2026-03-09'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 2025 年越南子公司增資
+    details:
+    - 2025 年越南子公司增資
+    - 調高越南生產據點投資總額度
+    - 授權越南子公司再增資
+    edge: ef53dec290ac1
+    event_date: '2026-03-09'
+    events:
+    - amount: 1,500萬美元（調整後總額度）
+      detail: 調高越南生產據點投資總額度
+      event_date: '2026-03-09'
+    - amount: 600萬美元（再增資授權上限）
+      detail: 授權越南子公司再增資
+      event_date: '2026-03-09'
+    - amount: 新台幣3,060.9萬元
+      detail: 2025 年越南子公司增資
+      event_date: null
+    evidence_level: primary
+    id: org.p-duke-technology-vietnam
+    name: P-Duke Technology (Vietnam) Company Ltd.
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: null
+    as_of: '2025-08-26'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 新廠導電地磚工程
+    details:
+    - 新廠導電地磚工程
+    edge: e5f7b7f586a39
+    event_date: null
+    events:
+    - amount: null
+      detail: 新廠導電地磚工程
+      event_date: null
+    evidence_level: primary
+    id: org.sheng-chuan-engineering
+    name: 聖詮實業有限公司
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: null
+    as_of: '2025-07-29'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 新廠儲冰空調電源工程
+    details:
+    - 新廠儲冰空調電源工程
+    edge: e64f52fcb543d
+    event_date: null
+    events:
+    - amount: null
+      detail: 新廠儲冰空調電源工程
+      event_date: null
+    evidence_level: primary
+    id: org.shiji-hydropower-engineering
+    name: 世技水電工程實業(股)公司
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: 新台幣1,600萬元
+    as_of: 2024-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 策略性股票投資
+    details:
+    - 策略性股票投資
+    edge: eb893b28eed1f
+    event_date: null
+    events:
+    - amount: 新台幣1,600萬元
+      detail: 策略性股票投資
+      event_date: null
+    evidence_level: primary
+    id: org.yu-sheng-electronics
+    name: 昱盛電子股份有限公司
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: null
+    as_of: '2024-08-26'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 新廠地坪工程
+    details:
+    - 新廠地坪工程
+    edge: e7d12e016af5a
+    event_date: null
+    events:
+    - amount: null
+      detail: 新廠地坪工程
+      event_date: null
+    evidence_level: primary
+    id: org.柏林股份有限公司
+    name: 柏林股份有限公司
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
 unresolved_mentions:
-- 未具名的國防用途無人機客戶
+- 2025 年報以 A 代稱的主要銷貨客戶
+- 2025 年報以 B 代稱的主要銷貨客戶
+- 年報列示與博大進行 ODM 或 OBM 合作的國際電源通路商及 OEM 廠商，…
+- 博大鐵道電源案例所述的客戶，官網未揭露名稱
+- 年報以澤普稱呼的變壓器供應商，法人全名未核實
 website: www.pduke.com
 tax_id: '86757291'
 incorporated: '1992-06-16'
 listed: '2005-03-22'
-as_of: '2026-10-18'
+as_of: '2026-11-26'
 confidence: ai_cross_checked
 has_research: true
 evidence:
-  tw.8109#e10:
-    locator: 無人機電源架構介紹後、Gimbal cameras段落前
+  tw.8109#e_2024_equity:
+    locator: 第 61 頁，透過其他綜合損益按公允價值衡量之金融資產非流動變動明細表，本期增加
+    published_date: '2025-03-11'
+    publisher: 博大科技股份有限公司
+    quote_check: found
+    title: 113 年及 112 年度個體財務報告
+    url: https://pduke.com/Upload/download/finance/finance_report/finance_113q4_ind.pdf
+  tw.8109#e_2024_us:
+    locator: 第 62 頁，採用權益法之投資變動明細表，美國子公司列
+    published_date: '2025-03-11'
+    publisher: 博大科技股份有限公司
+    quote_check: found
+    title: 113 年及 112 年度個體財務報告
+    url: https://pduke.com/Upload/download/finance/finance_report/finance_113q4_ind.pdf
+  tw.8109#e_2025_equity:
+    locator: 第 22 頁，金融資產，權益工具投資說明
+    published_date: '2026-03-10'
+    publisher: 博大科技股份有限公司
+    quote_check: found
+    title: 114 年及 113 年度個體財務報告
+    url: https://www.pduke.com/Upload/download/finance/finance_report/finance_114q4_ind.pdf
+  tw.8109#e_2025_vn:
+    locator: 第 61 頁，採用權益法之投資變動明細表，越南子公司列
+    published_date: '2026-03-10'
+    publisher: 博大科技股份有限公司
+    quote_check: found
+    title: 114 年及 113 年度個體財務報告
+    url: https://www.pduke.com/Upload/download/finance/finance_report/finance_114q4_ind.pdf
+  tw.8109#e_5g:
+    locator: P-DUKE 電源供應器（PSUs）的典型市場與應用
+    published_date: '2025-01-06'
+    publisher: 博大科技股份有限公司
+    quote_check: found
+    title: 適用於通訊、工業和國防應用的高可靠性電源供應器
+    url: https://www.pduke.com/tc/news_detail5_176.htm
+  tw.8109#e_about:
+    locator: 公司簡介
+    published_date: null
+    publisher: 博大科技股份有限公司
+    quote_check: found
+    title: 關於博大
+    url: https://www.pduke.com/tc/about.htm
+  tw.8109#e_amr:
+    locator: 第 2-166 頁，自主移動載具相關廠商，博大科技列
+    published_date: null
+    publisher: 經濟部產業發展署
+    quote_check: found
+    title: 經濟部產業發展署計畫期末執行成果報告
+    url: https://www.ida.gov.tw/ctlr?PRO=filepath.DownloadFile&f=executive&id=19667&t=f
+  tw.8109#e_ap_main:
+    locator: 第 63 頁，應付帳款明細表，非關係人
+    published_date: '2026-03-10'
+    publisher: 博大科技股份有限公司
+    quote_check: found
+    title: 114 年及 113 年度個體財務報告
+    url: https://www.pduke.com/Upload/download/finance/finance_report/finance_114q4_ind.pdf
+  tw.8109#e_ap_related:
+    locator: 第 63 頁，應付帳款明細表，關係人
+    published_date: '2026-03-10'
+    publisher: 博大科技股份有限公司
+    quote_check: found
+    title: 114 年及 113 年度個體財務報告
+    url: https://www.pduke.com/Upload/download/finance/finance_report/finance_114q4_ind.pdf
+  tw.8109#e_build_berlin:
+    locator: 第 106 頁，重要契約，柏林列
+    published_date: '2026-05-07'
+    publisher: 博大科技股份有限公司
+    quote_check: found
+    title: 114 年度股東會年報
+    url: https://www.pduke.com/Upload/download/shareholder/shareholder_meeting_report/shareholder_meeting_114_.pdf
+  tw.8109#e_build_dahyea:
+    locator: 第 106 頁，重要契約，大雅電氣工程列
+    published_date: '2026-05-07'
+    publisher: 博大科技股份有限公司
+    quote_check: found
+    title: 114 年度股東會年報
+    url: https://www.pduke.com/Upload/download/shareholder/shareholder_meeting_report/shareholder_meeting_114_.pdf
+  tw.8109#e_build_ming:
+    locator: PDF 第 184 頁，Important contracts，Ming Kun Construction 列
+    published_date: '2025-05-02'
+    publisher: 博大科技股份有限公司
+    quote_check: found
+    title: 2024 Annual Report
+    url: https://www.pduke.com/Upload/download/shareholder/shareholder_meeting_report/shareholder_meeting_113_en.pdf
+  tw.8109#e_build_sheng:
+    locator: 第 106 頁，重要契約，聖詮列
+    published_date: '2026-05-07'
+    publisher: 博大科技股份有限公司
+    quote_check: found
+    title: 114 年度股東會年報
+    url: https://www.pduke.com/Upload/download/shareholder/shareholder_meeting_report/shareholder_meeting_114_.pdf
+  tw.8109#e_build_shiji:
+    locator: 第 106 頁，重要契約，世技水電儲冰系統工程列
+    published_date: '2026-05-07'
+    publisher: 博大科技股份有限公司
+    quote_check: found
+    title: 114 年度股東會年報
+    url: https://www.pduke.com/Upload/download/shareholder/shareholder_meeting_report/shareholder_meeting_114_.pdf
+  tw.8109#e_build_vn:
+    locator: 第 106 頁，重要契約，越南新廠工程
+    published_date: '2026-05-07'
+    publisher: 博大科技股份有限公司
+    quote_check: found
+    title: 114 年度股東會年報
+    url: https://www.pduke.com/Upload/download/shareholder/shareholder_meeting_report/shareholder_meeting_114_.pdf
+  tw.8109#e_business:
+    locator: 第 85 頁，目前之商品（服務）項目
+    published_date: '2026-05-07'
+    publisher: 博大科技股份有限公司
+    quote_check: found
+    title: 114 年度股東會年報
+    url: https://www.pduke.com/Upload/download/shareholder/shareholder_meeting_report/shareholder_meeting_114_.pdf
+  tw.8109#e_cap:
+    locator: 第 100 頁，主要原料之供應狀況，電容器列
+    published_date: '2026-05-07'
+    publisher: 博大科技股份有限公司
+    quote_check: found
+    title: 114 年度股東會年報
+    url: https://www.pduke.com/Upload/download/shareholder/shareholder_meeting_report/shareholder_meeting_114_.pdf
+  tw.8109#e_chip1stop:
+    locator: 第 3 頁，行銷策略第 7 項
+    published_date: '2026-05-07'
+    publisher: 博大科技股份有限公司
+    quote_check: found
+    title: 114 年度股東會年報
+    url: https://www.pduke.com/Upload/download/shareholder/shareholder_meeting_report/shareholder_meeting_114_.pdf
+  tw.8109#e_chip_identity:
+    locator: Case 9，Chip One Stop
+    published_date: '2023-04-19'
+    publisher: 日本經濟產業省
+    quote_check: unreachable
+    title: 日本經濟產業省外資投資案例
+    url: https://www.meti.go.jp/english/press/2023/pdf/0419_002a.pdf
+  tw.8109#e_cincon:
+    locator: DC-DC 電源轉換器產品總覽，應用領域
+    published_date: null
+    publisher: 幸康電子股份有限公司
+    quote_check: found
+    title: 產品介紹
+    url: https://www.cincon.com/product.php
+  tw.8109#e_competition:
+    locator: 正文，具名訪談的電源模組競爭說明
+    published_date: '2026-10-30'
+    publisher: 民視新聞網
+    quote_check: found
+    title: 幸康 DC-DC 打入 AI 電源供應鏈
+    url: https://www.ftvnews.com.tw/news/detail/2026a30w0726
+  tw.8109#e_custom:
+    locator: 客製電源解決方案
+    published_date: null
+    publisher: 博大科技股份有限公司
+    quote_check: found
+    title: 訂製電源產品
+    url: https://www.pduke.com/tc/custom-solutions5.htm
+  tw.8109#e_dc:
+    locator: 產品線介紹
+    published_date: null
+    publisher: 博大科技股份有限公司
+    quote_check: found
+    title: DC/DC 電源轉換器
+    url: https://www.pduke.com/tc/product_sort2.htm
+  tw.8109#e_digikey:
+    locator: 新聞正文，產品上架說明
+    published_date: '2023-10-12'
+    publisher: 博大科技股份有限公司
+    quote_check: found
+    title: 博大科技 P-DUKE 與全球電子元件電商平台 Digikey 攜手合作
+    url: https://www.pduke.com/tc/news_detail4_134.htm
+  tw.8109#e_digikey_identity:
+    locator: Terms of Use 開頭
+    published_date: '2026-11-05'
+    publisher: Digi-Key Corporation
+    quote_check: unreachable
+    title: DigiKey Terms of Use and Conditions of Order
+    url: https://www.digikey.com/en/terms-and-conditions
+  tw.8109#e_diode:
+    locator: 第 148 頁，Supply status of major raw materials
+    published_date: '2026-05-08'
+    publisher: 博大科技股份有限公司
+    quote_check: found
+    title: 2025 Annual Report
+    url: https://www.pduke.com/Upload/download/shareholder/shareholder_meeting_report/shareholder_meeting_114_en.pdf
+  tw.8109#e_drone:
+    locator: 無人機應用示例導言
     published_date: '2026-02-18'
     publisher: 博大科技股份有限公司
     quote_check: found
-    title: Auxiliary Power Supply in UAV
-    url: https://www.pduke.com/news_detail5_212.htm
-  tw.8109#e2:
-    locator: 印刷頁124，PDF第128頁，Ratio of operating revenue
+    title: 無人機輔助電源供應
+    url: https://www.pduke.com/tc/news_detail5_212.htm
+  tw.8109#e_ev:
+    locator: 產品應用說明
+    published_date: '2022-01-14'
+    publisher: 博大科技股份有限公司
+    quote_check: found
+    title: TAD180 系列工業 AC/DC 電源供應器
+    url: https://www.pduke.com/tc/news_detail28_54.htm
+  tw.8109#e_gchen:
+    locator: 公司基本資料，名稱及出進口廠商英文名稱
+    published_date: null
+    publisher: 經濟部商業發展署
+    quote_check: unreachable
+    title: 紀丞企業有限公司商工登記
+    url: https://findbiz.nat.gov.tw/fts/company/86172261
+  tw.8109#e_ic:
+    locator: 第 100 頁，主要原料之供應狀況，IC 類列
+    published_date: '2026-05-07'
+    publisher: 博大科技股份有限公司
+    quote_check: found
+    title: 114 年度股東會年報
+    url: https://www.pduke.com/Upload/download/shareholder/shareholder_meeting_report/shareholder_meeting_114_.pdf
+  tw.8109#e_inductor:
+    locator: 第 148 頁，Supply status of major raw materials
+    published_date: '2026-05-08'
+    publisher: 博大科技股份有限公司
+    quote_check: found
+    title: 2025 Annual Report
+    url: https://www.pduke.com/Upload/download/shareholder/shareholder_meeting_report/shareholder_meeting_114_en.pdf
+  tw.8109#e_liger:
+    locator: 首頁，About LI GER
+    published_date: null
+    publisher: 力格電子股份有限公司
+    quote_check: not_found
+    title: 力格電子公司簡介
+    url: https://www.ligertw.com/
+  tw.8109#e_med:
+    locator: 醫療電源產品介紹
     published_date: null
     publisher: 博大科技股份有限公司
     quote_check: found
-    title: 博大科技114年度年報（英文）
-    url: https://pduke.com/Upload/download/shareholder/shareholder_meeting_report/shareholder_meeting_114_en.pdf
-  tw.8109#e3:
-    locator: 擴大您的視野／引領您的未來
-    published_date: null
+    title: 醫療
+    url: https://www.pduke.com/tc/application1.htm
+  tw.8109#e_pcb:
+    locator: 第 100 頁，主要原料之供應狀況，PCB 板列
+    published_date: '2026-05-07'
     publisher: 博大科技股份有限公司
     quote_check: found
-    title: 關於博大
-    url: https://www.pduke.com/tc/about.htm
-  tw.8109#e4:
-    locator: 驅動世界／電源解決方案的創新者
-    published_date: null
-    publisher: 博大科技股份有限公司
+    title: 114 年度股東會年報
+    url: https://www.pduke.com/Upload/download/shareholder/shareholder_meeting_report/shareholder_meeting_114_.pdf
+  tw.8109#e_pdc:
+    locator: 公告事項第二點
+    published_date: '2026-07-16'
+    publisher: 證券櫃檯買賣中心
     quote_check: found
-    title: 關於博大
-    url: https://www.pduke.com/tc/about.htm
-  tw.8109#e5:
-    locator: 鐵道應用介紹首段
+    title: 信昌電股票處置公告
+    url: https://www.tpex.org.tw/storage/eb_data/11507/1151203734.html
+  tw.8109#e_rail:
+    locator: 鐵道電源產品介紹
     published_date: null
     publisher: 博大科技股份有限公司
     quote_check: found
     title: 鐵道
     url: https://www.pduke.com/tc/application2.htm
-  tw.8109#e6:
-    locator: 醫療應用介紹：醫療電源認證
-    published_date: null
+  tw.8109#e_related_purchases:
+    locator: 第 48 頁，關係人交易，進貨
+    published_date: '2026-03-10'
     publisher: 博大科技股份有限公司
     quote_check: found
-    title: 醫療級電源供應器：符合ISO 13485與IEC 60601-1規範
-    url: https://www.pduke.com/tc/application1.htm
-  tw.8109#e7:
-    locator: 印刷頁12，PDF第14頁，附註四（三）2列入合併財務報告之子公司
-    published_date: null
+    title: 114 年及 113 年度個體財務報告
+    url: https://www.pduke.com/Upload/download/finance/finance_report/finance_114q4_ind.pdf
+  tw.8109#e_resistor:
+    locator: 第 148 頁，Supply status of major raw materials
+    published_date: '2026-05-08'
     publisher: 博大科技股份有限公司
     quote_check: found
-    title: 博大科技股份有限公司及子公司114年度合併財務報告
-    url: https://pduke.com/Upload/download/finance/finance_report/finance_114q4_com.pdf
-  tw.8109#e8:
-    locator: 印刷頁12，PDF第14頁，附註四（三）2列入合併財務報告之子公司
-    published_date: null
+    title: 2025 Annual Report
+    url: https://www.pduke.com/Upload/download/shareholder/shareholder_meeting_report/shareholder_meeting_114_en.pdf
+  tw.8109#e_revenue:
+    locator: 第 85 頁，主要產品營業比重表
+    published_date: '2026-05-07'
     publisher: 博大科技股份有限公司
     quote_check: found
-    title: 博大科技股份有限公司及子公司114年度合併財務報告
-    url: https://pduke.com/Upload/download/finance/finance_report/finance_114q4_com.pdf
-  tw.8109#e9:
-    locator: 印刷頁12，PDF第14頁，附註四（三）2投資公司及子公司架構表
+    title: 114 年度股東會年報
+    url: https://www.pduke.com/Upload/download/shareholder/shareholder_meeting_report/shareholder_meeting_114_.pdf
+  tw.8109#e_south:
+    locator: Manufacturer Line，P-DUKE
     published_date: null
+    publisher: South Electronics
+    quote_check: found
+    title: P-Duke Product Line
+    url: https://www.southelectronics.com/p-duke/product-line/
+  tw.8109#e_sps_chain:
+    locator: 第 88 頁，SPS 產業結構圖
+    published_date: '2026-05-07'
     publisher: 博大科技股份有限公司
     quote_check: found
-    title: 博大科技股份有限公司及子公司114年度合併財務報告
-    url: https://pduke.com/Upload/download/finance/finance_report/finance_114q4_com.pdf
+    title: 114 年度股東會年報
+    url: https://www.pduke.com/Upload/download/shareholder/shareholder_meeting_report/shareholder_meeting_114_.pdf
+  tw.8109#e_star:
+    locator: 公司基本資料，名稱及出進口廠商英文名稱
+    published_date: null
+    publisher: 經濟部商業發展署
+    quote_check: unreachable
+    title: 精業電子股份有限公司商工登記
+    url: https://findbiz.nat.gov.tw/fts/company/45915937
+  tw.8109#e_subs_holding:
+    locator: 第 10 頁，列入合併財務報告之子公司，控股架構
+    published_date: '2026-08-07'
+    publisher: 博大科技股份有限公司
+    quote_check: found
+    title: 115 年第二季合併財務報告
+    url: https://www.pduke.com/Upload/download/finance/finance_report/finance_115q2_com.pdf
+  tw.8109#e_subs_operating:
+    locator: 第 10 頁，列入合併財務報告之子公司，美國與越南列
+    published_date: '2026-08-07'
+    publisher: 博大科技股份有限公司
+    quote_check: found
+    title: 115 年第二季合併財務報告
+    url: https://www.pduke.com/Upload/download/finance/finance_report/finance_115q2_com.pdf
+  tw.8109#e_supertrade:
+    locator: 關於我們，公司簡介第一段
+    published_date: null
+    publisher: 佳普股份有限公司
+    quote_check: found
+    title: 公司簡介
+    url: https://www.supertrade.com.tw/about.php
+  tw.8109#e_transformer:
+    locator: 第 148 頁，Supply status of major raw materials
+    published_date: '2026-05-08'
+    publisher: 博大科技股份有限公司
+    quote_check: found
+    title: 2025 Annual Report
+    url: https://www.pduke.com/Upload/download/shareholder/shareholder_meeting_report/shareholder_meeting_114_en.pdf
+  tw.8109#e_transistor:
+    locator: 第 148 頁，Supply status of major raw materials
+    published_date: '2026-05-08'
+    publisher: 博大科技股份有限公司
+    quote_check: found
+    title: 2025 Annual Report
+    url: https://www.pduke.com/Upload/download/shareholder/shareholder_meeting_report/shareholder_meeting_114_en.pdf
+  tw.8109#e_us_sale:
+    locator: 第 35 頁，母子公司間業務關係及重大交易往來情形
+    published_date: '2026-08-07'
+    publisher: 博大科技股份有限公司
+    quote_check: found
+    title: 115 年第二季合併財務報告
+    url: https://www.pduke.com/Upload/download/finance/finance_report/finance_115q2_com.pdf
+  tw.8109#e_vn_authorization:
+    locator: 第 5 至 6 項，金額及交易相對人
+    published_date: '2026-03-09'
+    publisher: 博大科技股份有限公司（公開資訊觀測站公告，鉅亨網轉載）
+    quote_check: found
+    title: 博大董事會授權董事長處理越南子公司再增資
+    url: https://news.cnyes.com/news/id/6372819
+  tw.8109#e_vn_budget:
+    locator: 第 3 至 4 項，原公告內容及變動緣由
+    published_date: '2026-03-09'
+    publisher: 博大科技股份有限公司（公開資訊觀測站公告，鉅亨網轉載）
+    quote_check: found
+    title: 博大董事會決議調增對越南子公司投資總額度
+    url: https://anuenews.cnyes.com/news/id/6372818
+  tw.8109#e_vn_owner:
+    locator: 第 1 條，專案業主
+    published_date: '2024-08-08'
+    publisher: 越南南定省人民委員會
+    quote_check: unreachable
+    title: 越南南定省 P-Duke 電源廠環境許可 1695/GPMT-UBND
+    url: https://sotnmt.namdinh.gov.vn/uploads/Laws/638588094451481947.pdf
+  tw.8109#e_wfe:
+    locator: 1.4 公司簡介，基本資料
+    published_date: null
+    publisher: 華豫寧股份有限公司
+    quote_check: found
+    title: 華豫寧公司簡介
+    url: https://www.wfe.com.tw/Upload/20250630173507_87018.pdf
+  tw.8109#e_wuxi_purchase:
+    locator: 第 34 頁，與關係人進銷貨達門檻之交易
+    published_date: '2026-08-07'
+    publisher: 博大科技股份有限公司
+    quote_check: found
+    title: 115 年第二季合併財務報告
+    url: https://www.pduke.com/Upload/download/finance/finance_report/finance_115q2_com.pdf

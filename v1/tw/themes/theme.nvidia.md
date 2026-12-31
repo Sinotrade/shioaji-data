@@ -4,7 +4,7 @@
 
 - 英文：NVIDIA Supply Chain
 - 別名：NVIDIA、輝達
-- 成員：85 家
+- 成員：87 家
 - 完整成員與證據見同目錄同名 YAML，或 themes.json
 
 ## 晶圓與封測（上游，3 家）
@@ -15,7 +15,7 @@
 | [2449](../companies/2449.md) | 京元電子 | NVIDIA晶片測試供應鏈 |
 | [3711](../companies/3711.md) | 日月光投控 | 子公司矽品為NVIDIA提供封測支援 |
 
-## 零組件與板材（中游，47 家）
+## 零組件與板材（中游，48 家）
 
 | 代號 | 名稱 | 說明 |
 | --- | --- | --- |
@@ -60,6 +60,7 @@
 | [6805](../companies/6805.md) | 富世達 | GB300平台NV QD快接頭 |
 | [6862](../companies/6862.md) | 三集瑞-KY | NVIDIA平台供電用電感 |
 | [6913](../companies/6913.md) | 鴻呈 | NVIDIA GB200平台用高速線組 |
+| [7861](../companies/7861.md) | 貝爾威勒 | GB200平台連接零組件 |
 | [7872](../companies/7872.md) | 登豐 | 輝達顯示卡與DGX Spark電源管理IC |
 | [8042](../companies/8042.md) | 金山電 | 透過ODM及電池廠切入GB300電容供應鏈 |
 | [8103](../companies/8103.md) | 瀚荃 | NVIDIA GPU架構電源櫃板端連接器 |
@@ -67,7 +68,7 @@
 | [8210](../companies/8210.md) | 勤誠 | NVIDIA MGX平台機構方案 |
 | [8996](../companies/8996.md) | 高力 | 子公司高力熱能科技之Vera Rubin NVL72參考設計相容Manifold |
 
-## 系統與機櫃（下游，37 家）
+## 系統與機櫃（下游，38 家）
 
 | 代號 | 名稱 | 說明 |
 | --- | --- | --- |
@@ -98,6 +99,7 @@
 | [5474](../companies/5474.md) | 聰泰 | NVIDIA Jetson Thor邊緣運算系統 |
 | [5484](../companies/5484.md) | 慧友 | NVIDIA Jetson邊緣AI系統 |
 | [6117](../companies/6117.md) | 迎廣 | NVIDIA平台機架與系統組裝 |
+| [6227](../companies/6227.md) | 茂綸 | NVIDIA DGX及Networking系統通路與整合 |
 | [6245](../companies/6245.md) | 立端 | 採用NVIDIA GPU的認證系統平台 |
 | [6465](../companies/6465.md) | 威潤 | 採用 NVIDIA 平台的邊緣運算系統 |
 | [6569](../companies/6569.md) | 醫揚 | 整合 NVIDIA 平台的醫療 AI 系統 |
@@ -107,5 +109,5 @@
 | [7711](../companies/7711.md) | 永擎 | NVIDIA平台伺服器與機櫃 |
 | [7747](../companies/7747.md) | 昕奇雲端 | NVIDIA H100 GPU 系統的亞洲業務通路 |
 | [8099](../companies/8099.md) | 大世科 | NVIDIA DGX 與 GPU 運算系統導入 |
-| [8234](../companies/8234.md) | 新漢 | 採用NVIDIA Jetson Thor的機器人控制系統 |
+| [8234](../companies/8234.md) | 新漢 | NVIDIA Jetson邊緣運算系統 |
 

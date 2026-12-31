@@ -4,10 +4,10 @@
 
 - 英文：Apple Supply Chain
 - 別名：Apple、蘋果
-- 成員：46 家
+- 成員：50 家
 - 完整成員與證據見同目錄同名 YAML，或 themes.json
 
-## 零組件（上游，39 家）
+## 零組件（上游，42 家）
 
 | 代號 | 名稱 | 說明 |
 | --- | --- | --- |
@@ -31,9 +31,11 @@
 | [3501](../companies/3501.md) | 維熹 | Apple旅行轉接套件零組件 |
 | [3548](../companies/3548.md) | 兆利 | MacBook筆電機構零組件 |
 | [3645](../companies/3645.md) | 達邁 | iPhone 軟板上游 PI 膜 |
+| [3679](../companies/3679.md) | 新至陞 | Apple供應鏈塑膠機構件 |
 | [4935](../companies/4935.md) | 茂林-KY | Apple發光鍵盤導光零組件 |
 | [4939](../companies/4939.md) | 亞電 | 經嘉聯益間接供應黑色覆蓋膜 |
 | [4942](../companies/4942.md) | 嘉彰 | Apple平板電腦金屬沖壓件 |
+| [4943](../companies/4943.md) | 康控-KY | 歷史Apple零組件供應 |
 | [4958](../companies/4958.md) | 臻鼎-KY | Apple供應鏈零組件 |
 | [5215](../companies/5215.md) | 科嘉-KY | Apple筆電鍵盤薄膜觸控開關 |
 | [5223](../companies/5223.md) | 安力-KY | Apple筆電散熱零件供應鏈 |
@@ -45,16 +47,18 @@
 | [6217](../companies/6217.md) | 中探針 | Apple Pencil相關零組件 |
 | [6269](../companies/6269.md) | 台郡 | Apple供應鏈零組件 |
 | [6290](../companies/6290.md) | 良維 | Apple TV及Mac mini電源線 |
+| [6585](../companies/6585.md) | 鼎基 | iPhone 內部隔絕材料 |
 | [7610](../companies/7610.md) | 聯友金屬-創 | Apple鎢材料供應鏈冶煉端 |
 | [8213](../companies/8213.md) | 志超 | Apple相關HDI及觸控產品 |
 | [8431](../companies/8431.md) | 匯鑽科 | Apple用Type-C接頭珍珠鍍鎳 |
-| [8499](../companies/8499.md) | 鼎炫-KY | 消費電子材料供應鏈 |
+| [8499](../companies/8499.md) | 鼎炫-KY | Apple 終端產品用電子材料 |
 | [9136](../companies/9136.md) | 巨騰-DR | Apple機殼零組件供應紀錄 |
 
-## 模組（中游，4 家）
+## 模組（中游，5 家）
 
 | 代號 | 名稱 | 說明 |
 | --- | --- | --- |
+| [3057](../companies/3057.md) | 喬鼎 | Mac Pro 專用 Pegasus R4i MPX 模組 |
 | [3211](../companies/3211.md) | 順達 | Apple電池模組供應鏈 |
 | [3673](../companies/3673.md) | TPK-KY | Apple供應鏈之觸控模組 |
 | [6121](../companies/6121.md) | 新普 | Apple供應鏈電池模組 |

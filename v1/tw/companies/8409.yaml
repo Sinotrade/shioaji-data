@@ -8,143 +8,484 @@ industry:
   l0_code: '22'
   l0_name: 生技醫療業
   l0_name_en: Biotechnology and Medical Care
-  l1: tech
-  l1_name: 科技
-  l1_name_en: Technology
-  l2: tech.software
-  l2_name: 軟體與資訊服務
-  l2_name_en: Software & IT Services
-  l3: sw.it_services
-  l3_name: 系統整合與資訊服務
-  l3_name_en: System Integration & IT Services
-primary_chain_position: not_applicable
-summary_short: 提供醫療影像PACS系統整合、行動醫療軟體及AI影像平台。
-summary_long: 商之器以醫療影像儲存與傳輸系統（PACS）的系統整合工程為主要業務，2024年智慧醫療相關產品占合併營收99.87%。SoliPACS為公司研發的PACS系列，提供醫學影像接收、傳送、顯示與數位歸檔。行動醫療產品包含UDE應用程式，支援行動裝置查閱醫療影像。EPS Pi微型影像系統結合影像管理、雲端資料備份與應用程式，適用於診所或資訊系統需求較輕的場域。EBM AI平台提供資料探勘、標註、模型開發驗證與部署應用功能。
+  l1: health
+  l1_name: 醫療保健
+  l1_name_en: Healthcare
+  l2: health.devices
+  l2_name: 醫療器材與服務
+  l2_name_en: Medical Devices & Services
+  l3: med.devices
+  l3_name: 醫療器材
+  l3_name_en: Medical Devices
+chain: chain.biotech
+chain_stage:
+  agreement: tiebreak
+  also: []
+  reason: 以自行研發的醫療影像軟體為核心，專案收入占66.86%，主要來自自有系統銷售與建置。
+  stage: rnd
+  stage_name: 研發與原料
+  tier: upstream
+primary_chain_position: upstream
+summary_short: 自行研發與銷售醫療影像軟體，收入以PACS等系統建置專案及維護服務為主。
+summary_long: 商之器自行研發及銷售醫療影像軟體，並承接醫院系統建置與後續維護。2025年合併營收中，專案收入占66.86%，服務收入占30.08%。核心產品SoliPACS提供影像儲存與檢視，EBM AI Platform將院內及第三方AI模型接入既有影像與放射資訊系統。臺大醫院雲林分院採購Main-PACS汰換，臺大醫院總院另採購PACS AI管理平台。公司也提供行動影像工具UDE及家庭健康紀錄FHR，並與花蓮慈濟醫院合作導入線上病歷申請。
 segments:
 - evidence_ids:
-  - e2
-  id: smart_medical
-  name: 智慧醫療相關產品
-  period: '2024'
-  revenue_share_pct: 99.87
+  - e02
+  id: projects
+  name: 專案收入
+  period: '2025'
+  revenue_share_pct: 66.86
 - evidence_ids:
-  - e2
+  - e02
+  id: services
+  name: 服務收入
+  period: '2025'
+  revenue_share_pct: 30.08
+- evidence_ids:
+  - e02
   id: other
-  name: 其他
-  period: '2024'
-  revenue_share_pct: 0.13
+  name: 其他客戶合約收入
+  period: '2025'
+  revenue_share_pct: 3.06
 relations:
+  customers:
+  - as_of: '2024-12-31'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: PACS系統汰換
+    details:
+    - PACS系統汰換
+    edge: ec1d277f726b0
+    evidence_level: primary
+    id: org.ntuh-hsinchu
+    name: 國立臺灣大學醫學院附設醫院新竹臺大分院
+    ranking_basis: disclosed
+    share_basis: revenue
+    share_pct: 23
+    weight: 1
+  - as_of: '2024-12-31'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: PACS系統汰換
+    details:
+    - PACS系統汰換
+    edge: e1be4b0fa5b1b
+    evidence_level: primary
+    id: org.ntuh-cancer-center
+    name: 國立臺灣大學醫學院附設醫院癌醫中心分院
+    ranking_basis: disclosed
+    share_basis: revenue
+    share_pct: 13
+    weight: 1
+  - as_of: '2025-03-31'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 泰國醫療影像產品經銷
+    details:
+    - 泰國醫療影像產品經銷
+    edge: ef5b602801348
+    evidence_level: primary
+    id: org.md-healthcare-th
+    name: MD Healthcare Co., Ltd.
+    ranking_basis: disclosed
+    share_basis: revenue
+    share_pct: 10
+    weight: 1
+  - as_of: '2026-04-10'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 民眾線上申辦電子病歷系統
+    details:
+    - 民眾線上申辦電子病歷系統
+    edge: ec1db810e44ac
+    evidence_level: other
+    id: org.nckuh
+    name: 國立成功大學醫學院附設醫院
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-05-15'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: PACS AI管理平台
+    details:
+    - PACS AI管理平台
+    edge: e4a8886152c70
+    evidence_level: other
+    id: org.ntuh
+    name: 國立臺灣大學醫學院附設醫院
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2025-12-11'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: Main-PACS系統汰換
+    details:
+    - Main-PACS系統汰換
+    edge: eeda26b4c9219
+    evidence_level: primary
+    id: org.ntuh-yunlin
+    name: 國立臺灣大學醫學院附設醫院雲林分院
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  partners:
+  - as_of: 2024-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 慈濟智能健康管家線上病歷申請
+    details:
+    - 慈濟智能健康管家線上病歷申請
+    edge: e042e06dc708e
+    evidence_level: primary
+    id: org.hualien-tzu-chi-hospital
+    name: 花蓮慈濟醫院
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2026-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 醫療AI模型整合
+    details:
+    - 醫療AI模型整合
+    edge: e076917c1f2a1
+    evidence_level: primary
+    id: tw.6857
+    name: Acer Medical
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
   subsidiaries:
-  - as_of: '2025-05-10'
+  - as_of: '2025-11-17'
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 間接持有100%股權的子公司
+    detail: 醫療管理顧問子公司解散清算
     details:
-    - 間接持有100%股權的子公司
-    edge: e5c4df654297a
+    - 醫療管理顧問子公司解散清算
+    edge: e8f576a2227f4
     evidence_level: primary
-    id: org.beijing-ebm-technology
-    name: 北京億彼恩科技有限公司
+    id: org.ebm-hospital-management-consulting
+    name: 億彼恩醫院管理顧問股份有限公司
     ranking_basis: unranked
     share_basis: null
     share_pct: null
     weight: 1
-  - as_of: '2025-05-10'
+  - as_of: '2026-09-30'
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 直接持有100%股權的子公司
+    detail: 美國醫療影像軟硬體銷售子公司
     details:
-    - 直接持有100%股權的子公司
-    edge: e3beba2436838
-    evidence_level: primary
-    id: org.ebm-holding-samoa
-    name: 商之器控股(薩摩亞)有限公司
-    ranking_basis: unranked
-    share_basis: null
-    share_pct: null
-    weight: 1
-  - as_of: '2025-05-10'
-    confidence: ai_cross_checked
-    counterparty_shares: []
-    detail: 直接持有100%股權的子公司
-    details:
-    - 直接持有100%股權的子公司
+    - 美國醫療影像軟硬體銷售子公司
     edge: e1c7ee1a89b2c
     evidence_level: primary
     id: org.ebm-technologies-usa
-    name: EBM Technologies USA, LLC.
+    name: EBM TECHNOLOGIES USA LLC.
     ranking_basis: unranked
     share_basis: null
     share_pct: null
     weight: 1
+  suppliers:
+  - as_of: '2025-03-31'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 超融合伺服器及儲存設備
+    details:
+    - 超融合伺服器及儲存設備
+    - 設備維護
+    edge: ee11c49addab0
+    evidence_level: primary
+    id: tw.2480
+    name: 敦陽科
+    ranking_basis: disclosed
+    share_basis: purchases
+    share_pct: 64
+    weight: 1
+  - as_of: '2025-03-31'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 光碟燒錄機
+    details:
+    - 光碟燒錄機
+    edge: ebc52c7ce11a5
+    evidence_level: primary
+    id: org.min-sheng-enterprise
+    name: 民陞企業有限公司
+    ranking_basis: disclosed
+    share_basis: purchases
+    share_pct: 17
+    weight: 1
+  - as_of: '2025-03-31'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 密碼鎖
+    details:
+    - 密碼鎖
+    edge: ed6958942de4a
+    evidence_level: primary
+    id: org.pronew-technology
+    name: 正新電腦有限公司
+    ranking_basis: disclosed
+    share_basis: purchases
+    share_pct: 10
+    weight: 1
+  transactions:
+  - amount: 新臺幣5,027仟元
+    as_of: '2025-12-31'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 2024年參與薩摩亞子公司現金增資
+    details:
+    - 2024年參與薩摩亞子公司現金增資
+    - 2025年參與薩摩亞子公司現金增資
+    edge: e78ddd91fbed8
+    event_date: null
+    events:
+    - amount: 新臺幣5,027仟元
+      detail: 2024年參與薩摩亞子公司現金增資
+      event_date: null
+    - amount: 新臺幣8,287仟元
+      detail: 2025年參與薩摩亞子公司現金增資
+      event_date: null
+    evidence_level: primary
+    id: org.ebm-holding-samoa
+    name: EBM HOLDING (SAMOA) CO., LTD.
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: null
+    as_of: '2025-12-31'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 共同設立日本醫療影像合資公司
+    details:
+    - 共同設立日本醫療影像合資公司
+    edge: eba6ac3d6169a
+    event_date: null
+    events:
+    - amount: null
+      detail: 共同設立日本醫療影像合資公司
+      event_date: null
+    evidence_level: primary
+    id: org.ebm-japan
+    name: 株式会社イービーエム・ジャパン
+    ranking_basis: unranked
+    role: party
+    share_basis: null
+    share_pct: null
+    weight: 1
+unresolved_mentions:
+- 2025年合併財報主要客戶資訊中以代號列示的客戶A
+- 2026年12月法說會報導所述AI平台導入的8家醫學中心與4家區域醫院之完整名單
 website: https://www.ebmtech.com/tw
 tax_id: '22743619'
 incorporated: '1988-01-19'
 listed: '2013-11-25'
-as_of: '2026-10-25'
+as_of: '2026-12-31'
 confidence: ai_cross_checked
 has_research: true
 evidence:
-  tw.8409#e1:
-    locator: 第91至92頁，進貨或銷貨集中風險
+  tw.8409#e01:
+    locator: 第82頁，主要銷貨客戶資料下方說明
     published_date: '2025-05-10'
     publisher: 商之器科技股份有限公司
     quote_check: found
-    title: 商之器科技股份有限公司113年度年報
-    url: https://www.ebmtech.com/download/股東會資訊/114年年報手冊.pdf
-  tw.8409#e2:
-    locator: 第54頁，主要商品之營業比重
-    published_date: '2025-05-10'
+    title: 商之器科技股份有限公司一一三年度年報
+    url: https://www.ebmtech.com/download/%E8%82%A1%E6%9D%B1%E6%9C%83%E8%B3%87%E8%A8%8A/114%E5%B9%B4%E5%B9%B4%E5%A0%B1%E6%89%8B%E5%86%8A.pdf#page=86
+  tw.8409#e02:
+    locator: 第40頁，附註二十，客戶合約收入表，單位為新臺幣仟元
+    published_date: '2026-03-12'
     publisher: 商之器科技股份有限公司
     quote_check: found
-    title: 商之器科技股份有限公司113年度年報
-    url: https://www.ebmtech.com/download/股東會資訊/114年年報手冊.pdf
-  tw.8409#e3:
-    locator: 第54頁，公司目前之商品（服務）項目
-    published_date: '2025-05-10'
-    publisher: 商之器科技股份有限公司
-    quote_check: found
-    title: 商之器科技股份有限公司113年度年報
-    url: https://www.ebmtech.com/download/股東會資訊/114年年報手冊.pdf
-  tw.8409#e4:
-    locator: 第3題；頁面標示最後更新2026-06-09
+    title: 民國114及113年度合併財務報表暨會計師查核報告
+    url: https://www.ebmtech.com/download/114Q4%E5%95%86%E4%B9%8B%E5%99%A8.pdf#page=40
+  tw.8409#e03:
+    locator: SoliPACS®產品介紹
     published_date: null
     publisher: 商之器科技股份有限公司
     quote_check: found
-    title: EBM Technologies 商之器科技股份有限公司 常見問題（FAQ）
-    url: https://www.ebmtech.com/faq.html
-  tw.8409#e5:
-    locator: 第56頁，行動醫療服務
+    title: SoliPACS® 企業級醫療影像管理系統
+    url: https://www.ebmtech.com/tw/enterprise/solipacs
+  tw.8409#e04:
+    locator: AI醫療影像整合
+    published_date: null
+    publisher: 商之器科技股份有限公司
+    quote_check: found
+    title: 常見問題 FAQ
+    url: https://www.ebmtech.com/tw/faq
+  tw.8409#e05:
+    locator: 第1頁，器材名稱與分類
+    published_date: '2020-10-05'
+    publisher: 美國食品藥物管理局
+    quote_check: found
+    title: UDE 510(k) K202292
+    url: https://www.accessdata.fda.gov/cdrh_docs/pdf20/K202292.pdf
+  tw.8409#e06:
+    locator: 系統整合，專案管理與維護
+    published_date: null
+    publisher: 商之器科技股份有限公司
+    quote_check: found
+    title: 常見問題 FAQ
+    url: https://www.ebmtech.com/tw/faq
+  tw.8409#e07:
+    locator: 國內醫療體系及AI平台段落
+    published_date: '2026-12-10'
+    publisher: 經濟日報
+    quote_check: found
+    title: 純軟體營收帶動獲利結構優化 商之器前三季毛利率衝上78% 前11月營收年增13.73%
+    url: https://money.udn.com/money/story/5636/9931361?from=edn_hotestlist_storybottom
+  tw.8409#e08:
+    locator: UDE App產品功能
+    published_date: '2024-11-13'
+    publisher: 商之器科技股份有限公司
+    quote_check: not_found
+    title: UDE App Enhances 2D/3D Mammography Diagnostics and Improves Accuracy
+    url: https://www.ebmtech.com/en/news/254576
+  tw.8409#e09:
+    locator: FHR產品介紹
+    published_date: null
+    publisher: 商之器科技股份有限公司
+    quote_check: found
+    title: FHR® App | Family Health Record Application
+    url: https://www.ebmtech.com/en/product/fhr-app
+  tw.8409#e11:
+    locator: PA2300645，採購機關及決標結果
+    published_date: '2024-06-24'
+    publisher: 標案軍師
+    quote_check: found
+    title: Main-PACS系統汰換案一式決標公告
+    url: https://qbid.bluesign.com.tw/tenders/BDM-1-70609640
+  tw.8409#e12:
+    locator: 第41頁，附註二十，客戶合約之說明
+    published_date: '2026-03-12'
+    publisher: 商之器科技股份有限公司
+    quote_check: found
+    title: 民國114及113年度合併財務報表暨會計師查核報告
+    url: https://www.ebmtech.com/download/114Q4%E5%95%86%E4%B9%8B%E5%99%A8.pdf#page=41
+  tw.8409#e13:
+    locator: PA2600372，機關名稱、標案名稱及投標廠商
+    published_date: '2026-05-15'
+    publisher: 標案輕鬆查
+    quote_check: found
+    title: PACS AI管理平台一式決標公告資訊
+    url: https://twtendercase.com/awardbid/biddetail?bid=3514549
+  tw.8409#e14:
+    locator: 第82頁，主要銷貨客戶表及表下說明，113年度欄
     published_date: '2025-05-10'
     publisher: 商之器科技股份有限公司
     quote_check: found
-    title: 商之器科技股份有限公司113年度年報
-    url: https://www.ebmtech.com/download/股東會資訊/114年年報手冊.pdf
-  tw.8409#e6:
-    locator: 第56頁，AI平台及應用
+    title: 商之器科技股份有限公司一一三年度年報
+    url: https://www.ebmtech.com/download/%E8%82%A1%E6%9D%B1%E6%9C%83%E8%B3%87%E8%A8%8A/114%E5%B9%B4%E5%B9%B4%E5%A0%B1%E6%89%8B%E5%86%8A.pdf#page=86
+  tw.8409#e15:
+    locator: 第7頁，113年度營業報告書
+    published_date: '2025-05-14'
+    publisher: 商之器科技股份有限公司
+    quote_check: found
+    title: 一一四年股東常會議事手冊
+    url: https://www.ebmtech.com/download/%E8%82%A1%E6%9D%B1%E6%9C%83%E8%B3%87%E8%A8%8A/114%E5%B9%B4%E8%82%A1%E6%9D%B1%E5%B8%B8%E6%9C%83%E8%AD%B0%E4%BA%8B%E6%89%8B%E5%86%8A.pdf#page=9
+  tw.8409#e16:
+    locator: 第82頁，主要銷貨客戶表及表下說明，114年第一季欄
     published_date: '2025-05-10'
     publisher: 商之器科技股份有限公司
     quote_check: found
-    title: 商之器科技股份有限公司113年度年報
-    url: https://www.ebmtech.com/download/股東會資訊/114年年報手冊.pdf
-  tw.8409#e7:
-    locator: 第51頁，轉投資事業持股表；本公司投資欄
+    title: 商之器科技股份有限公司一一三年度年報
+    url: https://www.ebmtech.com/download/%E8%82%A1%E6%9D%B1%E6%9C%83%E8%B3%87%E8%A8%8A/114%E5%B9%B4%E5%B9%B4%E5%A0%B1%E6%89%8B%E5%86%8A.pdf#page=86
+  tw.8409#e17:
+    locator: 泰國經銷夥伴
+    published_date: null
+    publisher: 商之器科技股份有限公司
+    quote_check: found
+    title: Distribution Partner
+    url: https://www.ebmtech.com/en/about/distribution-partner
+  tw.8409#e18:
+    locator: Y11509，機關資料、決標品項及決標資料
+    published_date: '2026-04-10'
+    publisher: 台灣標案網
+    quote_check: found
+    title: 民眾線上申辦電子病歷系統決標公告
+    url: https://bid.twincn.com/item.aspx?sn=16948176928
+  tw.8409#e19:
+    locator: 第81頁，主要供應商表及表下說明，113年度欄
     published_date: '2025-05-10'
     publisher: 商之器科技股份有限公司
     quote_check: found
-    title: 商之器科技股份有限公司113年度年報
-    url: https://www.ebmtech.com/download/股東會資訊/114年年報手冊.pdf
-  tw.8409#e8:
-    locator: 第51頁，轉投資事業持股表；本公司投資欄
+    title: 商之器科技股份有限公司一一三年度年報
+    url: https://www.ebmtech.com/download/%E8%82%A1%E6%9D%B1%E6%9C%83%E8%B3%87%E8%A8%8A/114%E5%B9%B4%E5%B9%B4%E5%A0%B1%E6%89%8B%E5%86%8A.pdf#page=85
+  tw.8409#e20:
+    locator: 第81頁，主要供應商表及表下說明，114年第一季欄
     published_date: '2025-05-10'
     publisher: 商之器科技股份有限公司
     quote_check: found
-    title: 商之器科技股份有限公司113年度年報
-    url: https://www.ebmtech.com/download/股東會資訊/114年年報手冊.pdf
-  tw.8409#e9:
-    locator: 第51頁，轉投資事業持股表；本公司、控制事業及綜合投資欄
-    published_date: '2025-05-10'
+    title: 商之器科技股份有限公司一一三年度年報
+    url: https://www.ebmtech.com/download/%E8%82%A1%E6%9D%B1%E6%9C%83%E8%B3%87%E8%A8%8A/114%E5%B9%B4%E5%B9%B4%E5%A0%B1%E6%89%8B%E5%86%8A.pdf#page=85
+  tw.8409#e21:
+    locator: PDF第55頁，智能健康管家APP
+    published_date: null
+    publisher: 花蓮慈濟醫院
+    quote_check: not_found
+    title: 花蓮慈濟醫院永續報告書
+    url: https://hlm.tzuchi.com.tw/home/images/00UnitWeb/02_esg/114-HualienESG.pdf#page=55
+  tw.8409#e22:
+    locator: EBM AI Platform x Acer Medical，四大智慧醫療AI方案
+    published_date: null
     publisher: 商之器科技股份有限公司
     quote_check: found
-    title: 商之器科技股份有限公司113年度年報
-    url: https://www.ebmtech.com/download/股東會資訊/114年年報手冊.pdf
+    title: 健康台灣深耕計畫
+    url: https://www.ebmtech.com/tw/healthy-taiwan-cultivation-plan/
+  tw.8409#e23:
+    locator: 附註九，列入合併財務報表之子公司表，投資公司及持股欄
+    published_date: '2026-11-09'
+    publisher: 商之器科技股份有限公司，FinancialFilings轉載申報原件
+    quote_check: unreachable
+    title: 商之器科技股份有限公司及子公司民國115年第三季合併財務報表
+    url: https://financialfilings.com/filings/ebm-technologies-incorporated/interim-quarterly-report/2026/76045113/
+  tw.8409#e24:
+    locator: 第60頁，附表二，美國子公司列
+    published_date: '2026-03-12'
+    publisher: 商之器科技股份有限公司
+    quote_check: found
+    title: 民國114及113年度合併財務報表暨會計師查核報告
+    url: https://www.ebmtech.com/download/114Q4%E5%95%86%E4%B9%8B%E5%99%A8.pdf#page=60
+  tw.8409#e25:
+    locator: 第17頁，附註九，註2
+    published_date: '2025-11-05'
+    publisher: 商之器科技股份有限公司
+    quote_check: found
+    title: 民國114年第三季合併財務報表暨會計師核閱報告
+    url: https://www.ebmtech.com/download/114Q3%E5%95%86%E4%B9%8B%E5%99%A8.pdf#page=17
+  tw.8409#e26:
+    locator: 第60頁，附表二，註5
+    published_date: '2026-03-12'
+    publisher: 商之器科技股份有限公司
+    quote_check: found
+    title: 民國114及113年度合併財務報表暨會計師查核報告
+    url: https://www.ebmtech.com/download/114Q4%E5%95%86%E4%B9%8B%E5%99%A8.pdf#page=60
+  tw.8409#e27:
+    locator: 第31頁，附註九，註2
+    published_date: '2026-03-12'
+    publisher: 商之器科技股份有限公司
+    quote_check: found
+    title: 民國114及113年度合併財務報表暨會計師查核報告
+    url: https://www.ebmtech.com/download/114Q4%E5%95%86%E4%B9%8B%E5%99%A8.pdf#page=31
+  tw.8409#e29:
+    locator: 日本合資公司成立沿革
+    published_date: null
+    publisher: 株式会社イービーエム・ヘルスケア
+    quote_check: found
+    title: トップメッセージ
+    url: https://ebmhealthcare.co.jp/?page_id=153
+  tw.8409#e30:
+    locator: 第31頁，附註十，關聯企業及股權比例表
+    published_date: '2026-03-12'
+    publisher: 商之器科技股份有限公司
+    quote_check: found
+    title: 民國114及113年度合併財務報表暨會計師查核報告
+    url: https://www.ebmtech.com/download/114Q4%E5%95%86%E4%B9%8B%E5%99%A8.pdf#page=31

@@ -26,29 +26,157 @@ chain_stage:
   stage_name: 系統與電廠
   tier: downstream
 primary_chain_position: downstream
-summary_short: 以太陽光電電廠開發建置、儲能及電廠資產管理服務取得收入。
-summary_long: 麗升能源以再生能源電廠開發與建置為主要業務，提供太陽光電案場評估規劃、建置及維運管理服務。太陽光電服務涵蓋漁電共生、農電共生、工業廠房等屋頂型及地面型案場，並提供電廠投資與財務資本規劃。儲能業務包含系統服務、案場建置管理及電力交易平台調頻備轉服務；資產管理服務涵蓋電廠營運、維運與發電效能追蹤。2025年度個體財報揭露工程合約與勞務服務收入，主要子公司包括麗崴新能源、香印永續及廣靖科技。
+summary_short: 麗升能源以太陽光電案場開發及統包工程為主要收入，另經營電廠維運、發電售電及儲能服務。
+summary_long: 麗升能源開發及建置太陽光電案場，涵蓋漁電共生、農電共生、屋頂型及地面型，並提供電廠維運與資產管理。2026年前三季，工程合約收入為新台幣3億5,608.5萬元，是合併財報中金額最大的收入項目。麗升五福與光宜科技能源是具名工程客戶。公司年報將台電列為電力躉購去向，子公司香印永續另與台灣大哥大簽訂綠電購售合約。子公司廣靖科技提供儲能調頻服務。2026年12月，集團公告由孫公司麗升六福向日商Restar收購維特克能源80%出資額。
 segments:
 - evidence_ids:
-  - e6
-  id: seg_engineering
-  name: 再生能源工程合約收入（個體）
-  period: 2025年度（個體財報）
+  - e01
+  - e02
+  - e03
+  id: engineering
+  name: 太陽光電案場開發與工程統包
+  period: 2026-01至2026-09
   revenue_share_pct: null
 - evidence_ids:
-  - e6
-  id: seg_services
-  name: 再生能源勞務服務收入（個體）
-  period: 2025年度（個體財報）
+  - e01
+  - e04
+  - e05
+  id: services
+  name: 電廠維運與資產管理等勞務服務
+  period: 2026-01至2026-09
   revenue_share_pct: null
+- evidence_ids:
+  - e01
+  - e06
+  - e07
+  id: power_sales
+  name: 發電及售電
+  period: 2026-01至2026-09
+  revenue_share_pct: null
+- evidence_ids:
+  - e01
+  - e08
+  - e09
+  id: storage
+  name: 儲能與調頻備轉服務
+  period: 2026-01至2026-09
+  revenue_share_pct: null
+- evidence_ids:
+  - e01
+  id: power_materials
+  name: 發電材料銷售
+  period: 2026-01至2026-09
+  revenue_share_pct: null
+- evidence_ids:
+  - e10
+  id: ev_charging
+  name: 電動車快充站營運
+  period: null
+  revenue_share_pct: null
+main_theme: theme.ev
+themes:
+- also: []
+  stage: vehicle
+  theme: theme.ev
+  tier: downstream
+- also: []
+  stage: engineering
+  theme: theme.power_grid
+  tier: downstream
 relations:
-  subsidiaries:
-  - as_of: '2025-12-31'
+  customers:
+  - as_of: 2026-09
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 子公司
+    detail: 七股漁電共生案場統包及維運
     details:
-    - 子公司
+    - 七股漁電共生案場統包及維運
+    edge: e39eb8d837299
+    evidence_level: primary
+    id: org.leadsun-wufu
+    name: 麗升五福股份有限公司
+    ranking_basis: disclosed
+    share_basis: revenue
+    share_pct: 36.13
+    weight: 1
+  - as_of: 2026-09
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 太陽光電統包工程與相關勞務
+    details:
+    - 太陽光電統包工程與相關勞務
+    edge: e589e81d2431c
+    evidence_level: primary
+    id: org.guangyi-technology-energy
+    name: 光宜科技能源股份有限公司
+    ranking_basis: disclosed
+    share_basis: revenue
+    share_pct: 33.96
+    weight: 1
+  - as_of: 2025-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 再生能源電力躉購
+    details:
+    - 再生能源電力躉購
+    edge: ebb9c2cbf8d7e
+    evidence_level: primary
+    id: org.taipower
+    name: 台灣電力公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2024-11
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 基地台用再生能源購售合約
+    details:
+    - 基地台用再生能源購售合約
+    edge: e0fe90f6995a3
+    evidence_level: primary
+    id: tw.3045
+    name: 台灣大
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  partners:
+  - as_of: 2024-11
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 綠電交易信託專戶
+    details:
+    - 綠電交易信託專戶
+    edge: e8d9863ba3c1e
+    evidence_level: primary
+    id: org.esun-bank
+    name: 玉山商業銀行股份有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2024-09-20'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 共同開發漁電共生案場
+    details:
+    - 共同開發漁電共生案場
+    edge: e6a9ceaeae5e6
+    evidence_level: media
+    id: org.台灣和暄綠能集團-hexa-renewables
+    name: 台灣和暄綠能集團（HEXA Renewables）
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  subsidiaries:
+  - as_of: 2026-09
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 儲能及能源技術服務子公司
+    details:
+    - 儲能及能源技術服務子公司
     edge: ef1631f836eef
     evidence_level: primary
     id: org.guangjing-technology
@@ -57,26 +185,68 @@ relations:
     share_basis: null
     share_pct: null
     weight: 1
-  - as_of: '2025-12-31'
+  - as_of: '2026-12-02'
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 子公司
+    detail: 再生能源發電孫公司
     details:
-    - 子公司
-    edge: e8b5a268b2f68
+    - 再生能源發電孫公司
+    edge: e3f01022968d9
     evidence_level: primary
-    id: org.liwei-new-energy
+    id: org.leadsun-liufu
+    name: 麗升六福股份有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2026-09
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 美國全資子公司
+    details:
+    - 美國全資子公司
+    edge: ef5eca2ad5bfc
+    evidence_level: primary
+    id: org.leadsun-renewable-usa
+    name: Leadsun Renewable USA Inc.
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2026-09
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 電廠開發及資產管理子公司
+    details:
+    - 電廠開發及資產管理子公司
+    edge: e5defc601f86b
+    evidence_level: primary
+    id: org.liwei-renewable-energy
     name: 麗崴新能源股份有限公司
     ranking_basis: unranked
     share_basis: null
     share_pct: null
     weight: 1
-  - as_of: '2025-12-31'
+  - as_of: 2026-09
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 子公司
+    detail: 地面型太陽光電專案孫公司
     details:
-    - 子公司
+    - 地面型太陽光電專案孫公司
+    edge: ec1a2fb1fa07e
+    evidence_level: primary
+    id: org.ridun-green-energy
+    name: 日敦綠能股份有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2026-09
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 再生能源售電子公司
+    details:
+    - 再生能源售電子公司
     edge: e8a11192b2b08
     evidence_level: primary
     id: org.xiangyin-sustainability
@@ -85,67 +255,565 @@ relations:
     share_basis: null
     share_pct: null
     weight: 1
+  suppliers:
+  - as_of: 2026-09
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 再生能源及憑證採購
+    details:
+    - 再生能源及憑證採購
+    edge: e623ee7d40671
+    evidence_level: primary
+    id: org.chenshi-green-energy
+    name: 晨時綠能股份有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2026-09
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 再生能源及憑證採購
+    details:
+    - 再生能源及憑證採購
+    edge: e45225b35f786
+    evidence_level: primary
+    id: org.leadsun-wufu
+    name: 麗升五福股份有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2026-09
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 再生能源及憑證採購
+    details:
+    - 再生能源及憑證採購
+    edge: e07d50f92ce65
+    evidence_level: primary
+    id: org.lidian-energy
+    name: 麗電能源股份有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2026-09
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 再生能源及憑證採購
+    details:
+    - 再生能源及憑證採購
+    edge: eef184f3ad6a5
+    evidence_level: primary
+    id: org.weike-semiconductor
+    name: 威克半導體股份有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  transactions:
+  - amount: 新台幣603,609仟元
+    as_of: '2026-12-01'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 收購維特克能源80%出資額
+    details:
+    - 收購維特克能源80%出資額
+    edge: efba97c755bc0
+    event_date: '2026-12-01'
+    events:
+    - amount: 新台幣603,609仟元
+      detail: 收購維特克能源80%出資額
+      event_date: '2026-12-01'
+    evidence_level: primary
+    id: jp.3156
+    name: 株式会社レスター（Restar Corporation）
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: null
+    as_of: '2025-01-03'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 屏東佳冬漁電共生案合資
+    details:
+    - 屏東佳冬漁電共生案合資
+    edge: e848a49f9d57e
+    event_date: '2025-01-03'
+    events:
+    - amount: null
+      detail: 屏東佳冬漁電共生案合資
+      event_date: '2025-01-03'
+    evidence_level: media
+    id: org.kaihong-energy
+    name: 開鴻能源股份有限公司
+    ranking_basis: unranked
+    role: party
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: 新台幣400,000,000元
+    as_of: '2026-12-02'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 董事會決議辦理現金增資
+    details:
+    - 董事會決議辦理現金增資
+    edge: eb502e9d11e22
+    event_date: '2026-12-01'
+    events:
+    - amount: 新台幣400,000,000元
+      detail: 董事會決議辦理現金增資
+      event_date: '2026-12-01'
+    evidence_level: primary
+    id: org.leadsun-liufu
+    name: 麗升六福股份有限公司
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: 2,600,000美元
+    as_of: '2026-07-08'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 美國全資子公司首期現金增資
+    details:
+    - 美國全資子公司首期現金增資
+    edge: ed091c189a4d4
+    event_date: '2026-07-08'
+    events:
+    - amount: 2,600,000美元
+      detail: 美國全資子公司首期現金增資
+      event_date: '2026-07-08'
+    evidence_level: primary
+    id: org.leadsun-renewable-usa
+    name: Leadsun Renewable USA Inc.
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: 新台幣6,500仟元
+    as_of: 2024-05
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 出售四家電廠專案公司股權
+    details:
+    - 出售四家電廠專案公司股權
+    edge: e035da95463b0
+    event_date: null
+    events:
+    - amount: 新台幣6,500仟元
+      detail: 出售四家電廠專案公司股權
+      event_date: null
+    evidence_level: primary
+    id: org.liwei-wind-solar-energy
+    name: 麗崴風光能源股份有限公司
+    ranking_basis: unranked
+    role: seller
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: 新台幣6,500仟元
+    as_of: 2026-03
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 買回四家電廠專案公司股權
+    details:
+    - 買回四家電廠專案公司股權
+    edge: e74743c58a623
+    event_date: null
+    events:
+    - amount: 新台幣6,500仟元
+      detail: 買回四家電廠專案公司股權
+      event_date: null
+    evidence_level: primary
+    id: org.liwei-wind-solar-energy
+    name: 麗崴風光能源股份有限公司
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: 2,500,000美元
+    as_of: '2026-07-14'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 分階段認購特別股
+    details:
+    - 分階段認購特別股
+    edge: e450d4c2a672a
+    event_date: '2026-07-14'
+    events:
+    - amount: 2,500,000美元
+      detail: 分階段認購特別股
+      event_date: '2026-07-14'
+    evidence_level: primary
+    id: org.sunrock-asset-management
+    name: Sunrock Asset Management LLC
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: 新台幣24,051仟元
+    as_of: 2026-06
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 取得鐵牛能源工程科技100%股權
+    details:
+    - 取得鐵牛能源工程科技100%股權
+    edge: ecf1d0c5555d4
+    event_date: null
+    events:
+    - amount: 新台幣24,051仟元
+      detail: 取得鐵牛能源工程科技100%股權
+      event_date: null
+    evidence_level: primary
+    id: org.tieniu-energy-engineering
+    name: 鐵牛能源工程科技股份有限公司
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: 新台幣149,000,000元
+    as_of: 2025-11
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 綠電平台投資案及後續持股稀釋
+    details:
+    - 綠電平台投資案及後續持股稀釋
+    edge: e01b1a0b8c00f
+    event_date: '2024-12-12'
+    events:
+    - amount: 新台幣149,000,000元
+      detail: 綠電平台投資案及後續持股稀釋
+      event_date: '2024-12-12'
+    evidence_level: primary
+    id: org.xinxin-sustainable-energy
+    name: 鑫鑫永續能源股份有限公司
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: 新台幣147,690仟元
+    as_of: '2026-11-11'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 集中市場取得普通股
+    details:
+    - 集中市場取得普通股
+    edge: e3217277d20df
+    event_date: '2026-11-11'
+    events:
+    - amount: 新台幣147,690仟元
+      detail: 集中市場取得普通股
+      event_date: '2026-11-11'
+    evidence_level: primary
+    id: tw.6994
+    name: 富威電力
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+unresolved_mentions:
+- 114年度年報以L、C、T代稱的客戶。
+- 114年度年報以J、C、H代稱的供應商。
+- 114年度年報提及已簽購售電契約的未具名半導體業用電戶。
+- 香印永續於2026年12月23日公告簽訂20年綠電購售契約的國內非關係人客戶。
+- 三座快充站設備的賣方。
 website: www.leadsun-green.com
 tax_id: '16203494'
 incorporated: '1997-08-22'
 listed: '2004-02-25'
-as_of: '2026-10-24'
+as_of: '2026-12-31'
 confidence: ai_cross_checked
 has_research: true
 evidence:
-  tw.8087#e2:
-    locator: 01 太陽能光電
+  tw.8087#e01:
+    locator: 第33頁，附註六（二十四），115年1至9月主要商品與服務線，單位新台幣仟元
+    published_date: '2026-11-11'
+    publisher: 麗升能源科技股份有限公司
+    quote_check: found
+    title: 115年第三季合併財務報告
+    url: https://www.leadsun-green.com/_files/ugd/e8ef57_489f01ace06f4b4bb0520cd838d2d6ef.pdf#page=35
+  tw.8087#e02:
+    locator: 太陽能光電
     published_date: null
     publisher: 麗升能源科技股份有限公司
     quote_check: found
     title: 新能源事業
     url: https://www.leadsun-green.com/新能源事業
-  tw.8087#e3:
-    locator: 04 服務項目
-    published_date: null
-    publisher: 麗升能源科技股份有限公司
+  tw.8087#e03:
+    locator: 太陽光電工程業務
+    published_date: '2026-04-11'
+    publisher: 壹蘋新聞網
     quote_check: found
-    title: 新能源事業
-    url: https://www.leadsun-green.com/新能源事業
-  tw.8087#e4:
-    locator: 03 儲能
-    published_date: null
-    publisher: 麗升能源科技股份有限公司
-    quote_check: found
-    title: 新能源事業
-    url: https://www.leadsun-green.com/新能源事業
-  tw.8087#e5:
-    locator: 02 資產管理
+    title: 麗升Q1營收年增197%創7季新高　綠電與EPC成動能
+    url: https://news.nextapple.com/finance/20260411/9A645CD03917EB599C86130B914F25F7
+  tw.8087#e04:
+    locator: 資產管理
     published_date: null
     publisher: 麗升能源科技股份有限公司
     quote_check: found
     title: 資產管理事業
     url: https://www.leadsun-green.com/資本市場投資事業
-  tw.8087#e6:
-    locator: 第33頁，附註六（十四）客戶合約收入；114年度與113年度比較欄，單位為新台幣千元
-    published_date: null
-    publisher: 麗升能源科技股份有限公司（FinancialFilings轉載）
+  tw.8087#e05:
+    locator: 第41頁，附註七（三），關係人營業收入
+    published_date: '2026-11-11'
+    publisher: 麗升能源科技股份有限公司
+    quote_check: found
+    title: 115年第三季合併財務報告
+    url: https://www.leadsun-green.com/_files/ugd/e8ef57_489f01ace06f4b4bb0520cd838d2d6ef.pdf#page=43
+  tw.8087#e06:
+    locator: 第97頁，主要產品之重要用途及產製過程，發電及售電
+    published_date: '2026-05-21'
+    publisher: 麗升能源科技股份有限公司
     quote_check: unreachable
-    title: 麗升能源2025年度個體財務報告暨會計師查核報告
-    url: https://financialfilings.com/filings/leadsun-greentech-corporation/annual-report/2026/47002653/
-  tw.8087#e7:
-    locator: 第41頁，附註七（一）關係人名稱及關係
+    title: 麗升能源科技股份有限公司114年度年報
+    url: https://financialfilings.com/filings/leadsun-greentech-corporation/annual-report/2026/48514273/
+  tw.8087#e07:
+    locator: 第37頁，儲能及能源服務，實績3
     published_date: null
-    publisher: 麗升能源科技股份有限公司（FinancialFilings轉載）
-    quote_check: unreachable
-    title: 麗升能源2025年度個體財務報告暨會計師查核報告
-    url: https://financialfilings.com/filings/leadsun-greentech-corporation/annual-report/2026/47002653/
-  tw.8087#e8:
-    locator: 第41頁，附註七（一）關係人名稱及關係
+    publisher: 麗升能源科技股份有限公司
+    quote_check: found
+    title: 2024永續報告書
+    url: https://www.leadsun-green.com/_files/ugd/e8ef57_f63dad29ab264a359c7a09eaaca55d48.pdf#page=38
+  tw.8087#e08:
+    locator: 第37頁，儲能及能源服務，實績2
     published_date: null
-    publisher: 麗升能源科技股份有限公司（FinancialFilings轉載）
-    quote_check: unreachable
-    title: 麗升能源2025年度個體財務報告暨會計師查核報告
-    url: https://financialfilings.com/filings/leadsun-greentech-corporation/annual-report/2026/47002653/
-  tw.8087#e9:
-    locator: 第41頁，附註七（一）關係人名稱及關係
+    publisher: 麗升能源科技股份有限公司
+    quote_check: found
+    title: 2024永續報告書
+    url: https://www.leadsun-green.com/_files/ugd/e8ef57_f63dad29ab264a359c7a09eaaca55d48.pdf#page=38
+  tw.8087#e09:
+    locator: 廣靖科技營運綜合報告分析
     published_date: null
-    publisher: 麗升能源科技股份有限公司（FinancialFilings轉載）
+    publisher: 麗升能源科技股份有限公司
+    quote_check: found
+    title: 廣靖科技簡明月報
+    url: https://www.leadsun-green.com/廣靖科技-簡明月報
+  tw.8087#e10:
+    locator: 首段，收購標的及營運狀態
+    published_date: '2026-10-12'
+    publisher: 中央社
+    quote_check: found
+    title: 麗升能源跨足電動車充電營運　已完成收購3座超充站
+    url: https://www.cna.com.tw/news/afe/202610120037.aspx
+  tw.8087#e11:
+    locator: 第13頁，附註四（三），母公司直接持有的合併子公司表
+    published_date: '2026-11-11'
+    publisher: 麗升能源科技股份有限公司
+    quote_check: found
+    title: 115年第三季合併財務報告
+    url: https://www.leadsun-green.com/_files/ugd/e8ef57_489f01ace06f4b4bb0520cd838d2d6ef.pdf#page=15
+  tw.8087#e12:
+    locator: 關於本報告書
+    published_date: null
+    publisher: 台灣電力股份有限公司
+    quote_check: found
+    title: 台灣電力公司2024永續報告書
+    url: https://service.taipower.com.tw/csr/download/sustainables/5B/2024Taipower%20Sustainability%20Report.pdf#page=4
+  tw.8087#e13:
+    locator: 台灣大哥大採購及基地台用電
+    published_date: '2024-11-12'
+    publisher: 台灣再生能源推動聯盟
+    quote_check: found
+    title: 麗升能源搶攻綠電商機 宣布成立綠電交易加速器
+    url: https://trearoc.org.tw/xmdoc/cont?sid=0O318422430129523300&xsmsid=0O275348431030392863
+  tw.8087#e14:
+    locator: 第58頁，附表四，麗升能源對麗升五福及光宜科技能源銷貨
+    published_date: '2026-11-11'
+    publisher: 麗升能源科技股份有限公司
+    quote_check: found
+    title: 115年第三季合併財務報告
+    url: https://www.leadsun-green.com/_files/ugd/e8ef57_489f01ace06f4b4bb0520cd838d2d6ef.pdf#page=60
+  tw.8087#e15:
+    locator: 財務狀況及經營結果的檢討分析與風險事項，銷貨集中
+    published_date: '2026-05-21'
+    publisher: 麗升能源科技股份有限公司
     quote_check: unreachable
-    title: 麗升能源2025年度個體財務報告暨會計師查核報告
-    url: https://financialfilings.com/filings/leadsun-greentech-corporation/annual-report/2026/47002653/
+    title: 麗升能源科技股份有限公司114年度年報
+    url: https://financialfilings.com/filings/leadsun-greentech-corporation/annual-report/2026/48514273/
+  tw.8087#e16:
+    locator: 重要契約，光宜科技能源工程契約列
+    published_date: '2026-05-21'
+    publisher: 麗升能源科技股份有限公司
+    quote_check: unreachable
+    title: 麗升能源科技股份有限公司114年度年報
+    url: https://financialfilings.com/filings/leadsun-greentech-corporation/annual-report/2026/48514273/
+  tw.8087#e17:
+    locator: 第42頁，附註七（三），向其他關係人取得再生能源及憑證，前三季售電成本
+    published_date: '2026-11-11'
+    publisher: 麗升能源科技股份有限公司
+    quote_check: found
+    title: 115年第三季合併財務報告
+    url: https://www.leadsun-green.com/_files/ugd/e8ef57_489f01ace06f4b4bb0520cd838d2d6ef.pdf#page=44
+  tw.8087#e18:
+    locator: 第40頁，附註七（二），關係人名稱及關係
+    published_date: '2026-11-11'
+    publisher: 麗升能源科技股份有限公司
+    quote_check: found
+    title: 115年第三季合併財務報告
+    url: https://www.leadsun-green.com/_files/ugd/e8ef57_489f01ace06f4b4bb0520cd838d2d6ef.pdf#page=42
+  tw.8087#e19:
+    locator: 第37頁，儲能及能源服務，實績4
+    published_date: null
+    publisher: 麗升能源科技股份有限公司
+    quote_check: found
+    title: 2024永續報告書
+    url: https://www.leadsun-green.com/_files/ugd/e8ef57_f63dad29ab264a359c7a09eaaca55d48.pdf#page=38
+  tw.8087#e20:
+    locator: 首段，合作對象與工程範圍
+    published_date: '2024-09-20'
+    publisher: 中央社
+    quote_check: found
+    title: 麗升能源攜手台灣和暄綠能集團 開發漁電共生案場
+    url: https://www.cna.com.tw/news/afe/202409200047.aspx
+  tw.8087#e21:
+    locator: 首段至第二段，合資及工程承攬
+    published_date: '2025-01-03'
+    publisher: 中央社
+    quote_check: found
+    title: 麗升能源攜手開鴻能源 佳冬開發漁電共生案場
+    url: https://www.cna.com.tw/news/afe/202501030156.aspx
+  tw.8087#e22:
+    locator: 首段，合資方全名
+    published_date: '2025-01-03'
+    publisher: 鉅亨網
+    quote_check: found
+    title: 麗升能源簽訂漁電共生新案 預計帶來12.7億元營收
+    url: https://news.cnyes.com/news/id/5825491
+  tw.8087#e23:
+    locator: 第13頁，附註四（三），投資公司與直接及間接持股
+    published_date: '2026-11-11'
+    publisher: 麗升能源科技股份有限公司
+    quote_check: found
+    title: 115年第三季合併財務報告
+    url: https://www.leadsun-green.com/_files/ugd/e8ef57_489f01ace06f4b4bb0520cd838d2d6ef.pdf#page=15
+  tw.8087#e24:
+    locator: 重大訊息第5、6及29項
+    published_date: '2026-12-02'
+    publisher: 麗升能源科技股份有限公司
+    quote_check: found
+    title: 董事會決議擬現金增資麗升六福股份有限公司更正公告
+    url: https://www.tenmz.com/stocks/8087/announcements/1151202-1
+  tw.8087#e25:
+    locator: 公開資訊觀測站重大訊息第5至7項
+    published_date: '2026-07-08'
+    publisher: 麗升能源科技股份有限公司
+    quote_check: not_found
+    title: 公告麗升能源投資Leadsun Renewable USA Inc.
+    url: https://pchome.megatime.com.tw/m/news/cat1/20260708/9700008087202607081.html
+  tw.8087#e26:
+    locator: 公開資訊觀測站重大訊息第5項
+    published_date: '2026-03-26'
+    publisher: 麗升能源科技股份有限公司
+    quote_check: found
+    title: 說明114年10月15日公告股權出售合約之終止
+    url: https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=6850c6af-4cca-4c54-aa48-344b60d89bec
+  tw.8087#e27:
+    locator: 第60頁，附表六，麗崴新能源轉投資事業
+    published_date: '2026-11-11'
+    publisher: 麗升能源科技股份有限公司
+    quote_check: found
+    title: 115年第三季合併財務報告
+    url: https://www.leadsun-green.com/_files/ugd/e8ef57_489f01ace06f4b4bb0520cd838d2d6ef.pdf#page=62
+  tw.8087#e28:
+    locator: 公開資訊觀測站重大訊息第1、5、6項
+    published_date: '2026-12-01'
+    publisher: 麗升能源科技股份有限公司
+    quote_check: found
+    title: 代孫公司麗升六福股份有限公司公告投資維特克能源有限公司
+    url: https://tcfhcsec.moneydj.com/z/zf/zfz/zfz_3DB15677-ED14-4C3F-A8B2-429B5555349B.djhtm
+  tw.8087#e29:
+    locator: 第5節，交易時程
+    published_date: '2026-12-01'
+    publisher: Restar Corporation
+    quote_check: found
+    title: Notice Concerning the Partial Transfer of Equity Interests Involving a Change in a Consolidated Subsidiary
+    url: https://fs2.magicalir.net/tdnet/2026/3156/20261201589964.pdf
+  tw.8087#e30:
+    locator: 首段，賣方及擬收購比例
+    published_date: '2026-12-01'
+    publisher: 中央社
+    quote_check: found
+    title: 麗升擬收購維特克能源80%股權　擴大自持光電案場規模
+    url: https://www.cna.com.tw/news/afe/202612010274.aspx
+  tw.8087#e31:
+    locator: 公開資訊觀測站重大訊息第8項，累計投資及持股
+    published_date: '2026-11-11'
+    publisher: 麗升能源科技股份有限公司
+    quote_check: found
+    title: 補充說明麗升能源實際投資富威電力股份有限公司普通股
+    url: https://www.tenmz.com/stocks/8087/announcements/1151111-4
+  tw.8087#e32:
+    locator: 公開資訊觀測站重大訊息第3項
+    published_date: '2026-06-12'
+    publisher: 麗升能源科技股份有限公司
+    quote_check: found
+    title: 說明投資Sunrock Asset Management LLC特別股之投資架構變更
+    url: https://m.moneydj.com/f1a.aspx?a=511c6fd4-9188-4c9f-afdd-7200e94692a2&c=MB06
+  tw.8087#e33:
+    locator: 公開資訊觀測站重大訊息第2、5、6項
+    published_date: '2026-07-14'
+    publisher: 麗升能源科技股份有限公司
+    quote_check: found
+    title: 麗升能源子公司投資Sunrock Asset Management LLC特別股，計250萬美元
+    url: https://wealth.firstbank.com.tw/investment-tips/trend-insight/news/news-detail?id=%7B193C6FFC-4D85-4723-B13E-229F3A4FAC48%7D
+  tw.8087#e34:
+    locator: 第14頁，附註四（三），註3
+    published_date: '2026-11-11'
+    publisher: 麗升能源科技股份有限公司
+    quote_check: found
+    title: 115年第三季合併財務報告
+    url: https://www.leadsun-green.com/_files/ugd/e8ef57_489f01ace06f4b4bb0520cd838d2d6ef.pdf#page=16
+  tw.8087#e35:
+    locator: 第61頁，附表六，麗崴新能源轉投資事業，四家電廠專案公司及鐵牛能源
+    published_date: '2026-11-11'
+    publisher: 麗升能源科技股份有限公司
+    quote_check: found
+    title: 115年第三季合併財務報告
+    url: https://www.leadsun-green.com/_files/ugd/e8ef57_489f01ace06f4b4bb0520cd838d2d6ef.pdf#page=63
+  tw.8087#e36:
+    locator: 第14頁，附註四（三），註2及四家專案公司表
+    published_date: '2026-11-11'
+    publisher: 麗升能源科技股份有限公司
+    quote_check: found
+    title: 115年第三季合併財務報告
+    url: https://www.leadsun-green.com/_files/ugd/e8ef57_489f01ace06f4b4bb0520cd838d2d6ef.pdf#page=16
+  tw.8087#e37:
+    locator: 附註六（六），2024年5月出售開發中案場
+    published_date: '2026-03-13'
+    publisher: 麗升能源科技股份有限公司
+    quote_check: unreachable
+    title: 114年度合併財務報告
+    url: https://financialfilings.com/filings/leadsun-greentech-corporation/annual-report/2026/47002652/
+  tw.8087#e38:
+    locator: 重大訊息第1至4項，鑫鑫永續能源普通股
+    published_date: '2024-12-12'
+    publisher: 麗升能源科技股份有限公司
+    quote_check: found
+    title: 代重要子公司麗崴新能源股份有限公司公告董事會決議投資綠電平台合資公司案
+    url: https://winvest.tw/News/Detail/47751
+  tw.8087#e39:
+    locator: 第14頁，附註四（三），註1
+    published_date: '2026-11-11'
+    publisher: 麗升能源科技股份有限公司
+    quote_check: found
+    title: 115年第三季合併財務報告
+    url: https://www.leadsun-green.com/_files/ugd/e8ef57_489f01ace06f4b4bb0520cd838d2d6ef.pdf#page=16
+  tw.8087#e44:
+    locator: 公開資訊觀測站重大訊息第5項
+    published_date: '2025-10-15'
+    publisher: 麗升能源科技股份有限公司
+    quote_check: found
+    title: 補充公告地面型太陽能案場工程承攬及部分物料採購合約
+    url: https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=77deea64-6962-4cdc-937f-db372d0c803c

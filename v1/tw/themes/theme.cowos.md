@@ -4,10 +4,10 @@
 
 - 英文：CoWoS Advanced Packaging
 - 別名：CoWoS、先進封裝、2.5D 封裝
-- 成員：80 家
+- 成員：84 家
 - 完整成員與證據見同目錄同名 YAML，或 themes.json
 
-## 設備（上游，47 家）
+## 設備（上游，50 家）
 
 | 代號 | 名稱 | 說明 |
 | --- | --- | --- |
@@ -22,6 +22,7 @@
 | [3167](../companies/3167.md) | 大量 | CoWoS製程檢測設備 |
 | [3402](../companies/3402.md) | 漢科 | CoWoS對應濕製程與化學系統設備開發 |
 | [3455](../companies/3455.md) | 由田 | CoWoS黃光製程AOI檢測設備 |
+| [3551](../companies/3551.md) | 世禾 | CoWoS先進封裝設備潔淨 |
 | [3563](../companies/3563.md) | 牧德 | 支援CoWoS應用的IC外觀檢測設備 |
 | [3580](../companies/3580.md) | 友威科 | CoWoS載板端製程設備 |
 | [3583](../companies/3583.md) | 辛耘 | CoWoS量產用濕製程設備 |
@@ -42,10 +43,12 @@
 | [6658](../companies/6658.md) | 聯策 | CoWoS 製程缺陷檢測設備 |
 | [6664](../companies/6664.md) | 群翊 | CoWoS相關製程設備 |
 | [6706](../companies/6706.md) | 惠特 | CoWoS／SoIC先進封裝雷射加工設備布局 |
+| [6725](../companies/6725.md) | 矽科宏晟 | CoWoS先進封裝廠務供液設備 |
 | [6739](../companies/6739.md) | 竹陞科技 | CoWoS產線的MSD感測數據採集 |
 | [6788](../companies/6788.md) | 華景電 | 先進封裝載具微污染防治設備開發 |
 | [6861](../companies/6861.md) | 睿生光電 | DPX先進封裝X光檢測 |
 | [6877](../companies/6877.md) | 鏵友益 | 先進封裝RDL檢測與凸塊三維量測設備 |
+| [6894](../companies/6894.md) | 衛司特 | CoWoS 與高階封裝廠的廢液回收設備 |
 | [6909](../companies/6909.md) | 創控 | CoWoS先進封裝環境與設備的AMC監測 |
 | [6937](../companies/6937.md) | 天虹 | 類CoWoS先進封裝製程設備 |
 | [6983](../companies/6983.md) | 華洋精機 | CoWoS製程用光罩檢查設備 |
@@ -59,7 +62,7 @@
 | [7856](../companies/7856.md) | 漢測 | CoWoS相關回焊設備 |
 | [8070](../companies/8070.md) | 長華* | CoWoS製程相關日本封裝設備代理引進 |
 
-## 材料與載板（上游，20 家）
+## 材料與載板（上游，21 家）
 
 | 代號 | 名稱 | 說明 |
 | --- | --- | --- |
@@ -80,6 +83,7 @@
 | [6667](../companies/6667.md) | 信紘科 | CoWoS 用 UV 解黏膠帶開發 |
 | [6742](../companies/6742.md) | 澤米 | CoWoS應用的先進封裝玻璃載板 |
 | [6947](../companies/6947.md) | 台鎔科技 | CoWoS製程廢溶劑處理與回收 |
+| [7556](../companies/7556.md) | 意德士科技 | CoWoS先進封裝密封材料 |
 | [7768](../companies/7768.md) | 頌勝科技 | CoWoS封裝製程研磨墊 |
 | [8046](../companies/8046.md) | 南電 | CoWoS載板 |
 | [8070](../companies/8070.md) | 長華* | CoWoS製程相關關鍵材料引進 |

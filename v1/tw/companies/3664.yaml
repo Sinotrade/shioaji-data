@@ -25,49 +25,51 @@ chain_stage:
   stage: equipment
   stage_name: 網通設備與系統
   tier: downstream
-primary_chain_position: midstream
-summary_short: 透過集團子公司銷售網路安全與應用交付產品，並提供相關服務。
-summary_long: 安瑞-KY透過集團子公司研發、製造及銷售網路安全與應用交付設備，產品涵蓋SSL VPN、ADC、網路功能平台及網頁應用防火牆。2025年以SSL VPN為最大產品項目，占營收36.71%；服務收入占28.31%，N-HCI／NFP占17.99%，ADC占11.70%。應用交付及安全產品同時提供專用硬體與雲端、虛擬環境版本。集團旗下包括美國、開曼、日本、印度及台灣子公司，最終實質控制公司為光聚晶電聯合，原名大宇資訊。
+primary_chain_position: downstream
+summary_short: 銷售企業遠端存取、應用交付與網路資安設備及服務。
+summary_long: 安瑞-KY 集團銷售企業遠端存取、應用交付及網路資安產品，提供專用硬體與虛擬化版本。2025 年以 SSL VPN 為最大單項收入，占 36.71%，其次為服務收入 28.31%、網路超融合與功能平台 17.99%，以及應用交付控制器 11.70%。印度是當年最大銷售地區，占 57.56%，日本占 15.18%。集團與樺漢合作整合資安軟體與邊緣設備，並與揚智及瑞祺電通共同開發資安平台。2025 年瑞祺電通美國子公司 CASwell Americas Inc. 占集團全年進貨淨額 26.11%。光聚晶電聯合為安瑞的最終實質控制公司，揚智則將安瑞納入合併財報。
 segments:
 - evidence_ids:
-  - e1
+  - e_ssl_share
   id: ssl_vpn
-  name: SSL VPN
+  name: SSL VPN 安全遠端存取
   period: '2025'
   revenue_share_pct: 36.71
 - evidence_ids:
-  - e1
+  - e_services_share
   id: services
   name: 服務收入
   period: '2025'
   revenue_share_pct: 28.31
 - evidence_ids:
-  - e1
-  id: nfp
-  name: 網路超融合架構／網路功能平台（N-HCI／NFP）
+  - e_nfp_share
+  - e_platform
+  id: nhci_nfp
+  name: 網路超融合架構及網路功能平台（N-HCI／NFP）
   period: '2025'
   revenue_share_pct: 17.99
 - evidence_ids:
-  - e1
+  - e_adc_share
   id: adc
   name: 應用交付控制器（ADC）
   period: '2025'
   revenue_share_pct: 11.7
 - evidence_ids:
-  - e2
+  - e_asf_share
+  - e_asf
   id: asf
-  name: ASF產品
+  name: ASF 網頁應用防火牆
   period: '2025'
   revenue_share_pct: 2.75
 - evidence_ids:
-  - e2
+  - e_ise_share
   id: ise
-  name: ISE產品
+  name: ISE
   period: '2025'
   revenue_share_pct: 1.79
 - evidence_ids:
-  - e2
-  - e5
+  - e_ntb_share
+  - e_ntb
   id: ntb
   name: 網路封包中介（NTB）
   period: '2025'
@@ -79,13 +81,100 @@ themes:
   theme: theme.data_center
   tier: midstream
 relations:
-  parents:
-  - as_of: '2026-06-30'
+  competitors:
+  - as_of: 2026-05
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 最終實質控制公司，原名大宇資訊股份有限公司
+    detail: 應用交付控制器
     details:
-    - 最終實質控制公司，原名大宇資訊股份有限公司
+    - 應用交付控制器
+    edge: eaafeb8931e68
+    evidence_level: primary
+    id: us.ATEN
+    name: A10 Networks, Inc.
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2026-05
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 應用交付控制器
+    details:
+    - 應用交付控制器
+    edge: ecb0f9602e7a8
+    evidence_level: primary
+    id: us.FFIV
+    name: F5, Inc.
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2026-05
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 應用交付控制器
+    details:
+    - 應用交付控制器
+    edge: e67b529d11ba0
+    evidence_level: primary
+    id: us.RDWR
+    name: Radware Ltd.
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  customers:
+  - as_of: 2017-01
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: APV2600 負載平衡設備
+    details:
+    - APV2600 負載平衡設備
+    edge: eb36a55de4b67
+    evidence_level: primary
+    id: org.cash-depot
+    name: Cash Depot, Ltd.
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2019-01
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: SSL VPN 與 DesktopDirect
+    details:
+    - SSL VPN 與 DesktopDirect
+    edge: e9ac842330dc3
+    evidence_level: primary
+    id: org.central-ohio-primary-care-physicians
+    name: Central Ohio Primary Care Physicians
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  parents:
+  - as_of: '2026-09-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 網路資安與流量加速業務
+    details:
+    - 網路資安與流量加速業務
+    - 間接控制及合併報表
+    edge: e8dd1bcfe1543
+    evidence_level: primary
+    id: tw.3041
+    name: 揚智
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 2
+  - as_of: '2026-09-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 最終實質控制公司
+    details:
+    - 最終實質控制公司
     - 網路資安合併子公司
     edge: eb328b11ec29a
     evidence_level: primary
@@ -95,20 +184,6 @@ relations:
     share_basis: null
     share_pct: null
     weight: 2
-  - as_of: '2025-12-31'
-    confidence: ai_cross_checked
-    counterparty_shares: []
-    detail: 網路資安與流量加速業務
-    details:
-    - 網路資安與流量加速業務
-    edge: e8dd1bcfe1543
-    evidence_level: primary
-    id: tw.3041
-    name: 揚智
-    ranking_basis: unranked
-    share_basis: null
-    share_pct: null
-    weight: 1
   partners:
   - as_of: '2025-07-29'
     confidence: ai_cross_checked
@@ -116,6 +191,7 @@ relations:
     detail: 企業資安硬體平台共同開發
     details:
     - 企業資安硬體平台共同開發
+    - 共同開發資安硬體平台
     edge: eec1318a1ee83
     evidence_level: primary
     id: tw.3041
@@ -123,14 +199,56 @@ relations:
     ranking_basis: unranked
     share_basis: null
     share_pct: null
-    weight: 1
-  subsidiaries:
-  - as_of: '2025-12-31'
+    weight: 2
+  - as_of: 2025-02
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 開曼子公司（Array Cayman）
+    detail: 資安軟硬體整合及通路合作
     details:
-    - 開曼子公司（Array Cayman）
+    - 資安軟硬體整合及通路合作
+    edge: edd648aeff3e8
+    evidence_level: media
+    id: tw.6414
+    name: 樺漢
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2025-07-24'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 網通及邊緣運算平台共同開發
+    details:
+    - 網通及邊緣運算平台共同開發
+    edge: ee4055e6f12d3
+    evidence_level: primary
+    id: tw.6416
+    name: 瑞祺電通
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2025-02-19'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: AI 資安技術合作
+    details:
+    - AI 資安技術合作
+    edge: eb8bbdbb9ed9f
+    evidence_level: media
+    id: us.GOOGL
+    name: Alphabet
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  subsidiaries:
+  - as_of: '2026-09-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 開曼直接子公司 Array Cayman
+    details:
+    - 開曼直接子公司 Array Cayman
     edge: e6c6a9ad11d7e
     evidence_level: primary
     id: org.array-networks-cayman
@@ -139,12 +257,12 @@ relations:
     share_basis: null
     share_pct: null
     weight: 1
-  - as_of: '2025-12-31'
+  - as_of: '2026-09-30'
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 印度子公司（Array India）
+    detail: 印度間接子公司
     details:
-    - 印度子公司（Array India）
+    - 印度間接子公司
     edge: ed281d3f58750
     evidence_level: primary
     id: org.array-networks-india
@@ -153,12 +271,12 @@ relations:
     share_basis: null
     share_pct: null
     weight: 1
-  - as_of: '2025-12-31'
+  - as_of: '2026-09-30'
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 日本子公司（Array Japan）
+    detail: 日本間接子公司
     details:
-    - 日本子公司（Array Japan）
+    - 日本間接子公司
     edge: e482616b6c60b
     evidence_level: primary
     id: org.array-networks-japan
@@ -167,26 +285,26 @@ relations:
     share_basis: null
     share_pct: null
     weight: 1
-  - as_of: '2025-12-31'
+  - as_of: '2026-09-30'
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 美國子公司與營運總部（Array US）
+    detail: 美國間接子公司 Array US
     details:
-    - 美國子公司與營運總部（Array US）
+    - 美國間接子公司 Array US
     edge: e69278eefd22e
     evidence_level: primary
     id: org.array-networks-us
-    name: Array Networks Inc.
+    name: Array Networks, Inc.
     ranking_basis: unranked
     share_basis: null
     share_pct: null
     weight: 1
-  - as_of: '2025-12-31'
+  - as_of: '2026-09-30'
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 台灣子公司（Array Taiwan）
+    detail: 台灣直接子公司及研發中心
     details:
-    - 台灣子公司（Array Taiwan）
+    - 台灣直接子公司及研發中心
     edge: ee23853f86def
     evidence_level: primary
     id: org.array-taiwan
@@ -195,7 +313,165 @@ relations:
     share_basis: null
     share_pct: null
     weight: 1
+  - as_of: 2025-06
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 原間接子公司，已完成清算
+    details:
+    - 原間接子公司，已完成清算
+    edge: e0ac84fa7c146
+    evidence_level: primary
+    id: org.zentry-security
+    name: Zentry Security Inc.
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  suppliers:
+  - as_of: 2025-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 關係人進貨
+    details:
+    - 關係人進貨
+    edge: ef215c407d19b
+    evidence_level: primary
+    id: org.caswell-americas
+    name: CASwell Americas Inc.
+    ranking_basis: disclosed
+    share_basis: purchases
+    share_pct: 26.11
+    weight: 1
   transactions:
+  - amount: 新台幣51,600,000元
+    as_of: '2026-06-29'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 2025 年第一次私募普通股
+    details:
+    - 2025 年第一次私募普通股
+    - 母公司直接認購安瑞私募普通股
+    - 九合益科技認購安瑞私募普通股
+    edge: efd0adb29fe20
+    event_date: '2025-02-19'
+    events:
+    - amount: 新臺幣40,000,000元
+      detail: 九合益科技認購安瑞私募普通股
+      event_date: '2026-06-29'
+    - amount: 新台幣51,600,000元
+      detail: 2025 年第一次私募普通股
+      event_date: '2025-02-19'
+    - amount: 新臺幣51,600,000元
+      detail: 母公司直接認購安瑞私募普通股
+      event_date: '2025-02-19'
+    evidence_level: primary
+    id: tw.6111
+    name: 光聚晶電
+    ranking_basis: unranked
+    role: seller
+    share_basis: null
+    share_pct: null
+    weight: 2
+  - amount: 新台幣90,000,000元
+    as_of: '2025-12-24'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 2025 年第二及第三次私募普通股
+    details:
+    - 2025 年第二及第三次私募普通股
+    edge: e6165ce5d9414
+    event_date: '2025-12-23'
+    events:
+    - amount: 新台幣90,000,000元
+      detail: 2025 年第二及第三次私募普通股
+      event_date: '2025-12-23'
+    evidence_level: primary
+    id: org.array-holdings-for-apgfiii-fund-lps
+    name: ARRAY HOLDINGS FOR APGFIII FUND LPS
+    ranking_basis: unranked
+    role: seller
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: 美金150千元
+    as_of: '2026-11-12'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 董事會決議增資 Array US
+    details:
+    - 董事會決議增資 Array US
+    - 董事會決議經 Array Cayman 增資 Array US
+    edge: e06fb1592be8e
+    event_date: '2024-05-13'
+    events:
+    - amount: 美金85萬元
+      detail: 董事會決議經 Array Cayman 增資 Array US
+      event_date: '2026-11-12'
+    - amount: 美金150千元
+      detail: 董事會決議增資 Array US
+      event_date: '2024-05-13'
+    evidence_level: primary
+    id: org.array-networks-us
+    name: Array Networks, Inc.
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: 新台幣20,000千元
+    as_of: '2026-11-12'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 調整安曜現金增資金額
+    details:
+    - 調整安曜現金增資金額
+    - 對安曜追加增資
+    - 董事會決議增資安曜
+    edge: eb3e97980aba1
+    event_date: '2025-02-19'
+    events:
+    - amount: 新臺幣3,000萬元
+      detail: 董事會決議增資安曜
+      event_date: '2026-11-12'
+    - amount: 新台幣20,000千元
+      detail: 對安曜追加增資
+      event_date: '2025-08-13'
+    - amount: 新台幣20,000千元
+      detail: 調整安曜現金增資金額
+      event_date: '2025-02-19'
+    evidence_level: primary
+    id: org.array-taiwan
+    name: 安曜科技股份有限公司
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: 新台幣86,710,000元
+    as_of: '2026-06-29'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 2026 年第一及第二次私募普通股
+    details:
+    - 2026 年第一及第二次私募普通股
+    - 2026 年第三次私募普通股
+    edge: ea9e306928e18
+    event_date: '2026-03-31'
+    events:
+    - amount: 新台幣40,000,000元
+      detail: 2026 年第三次私募普通股
+      event_date: '2026-06-29'
+    - amount: 新台幣86,710,000元
+      detail: 2026 年第一及第二次私募普通股
+      event_date: '2026-03-31'
+    evidence_level: primary
+    id: org.jiuheyi-technology
+    name: 九合益科技股份有限公司
+    ranking_basis: unranked
+    role: seller
+    share_basis: null
+    share_pct: null
+    weight: 1
   - amount: 新台幣90,000,000元
     as_of: '2026-01-14'
     confidence: ai_cross_checked
@@ -217,121 +493,417 @@ relations:
     share_basis: null
     share_pct: null
     weight: 1
-  - amount: 新臺幣51,600,000元
-    as_of: '2026-06-29'
-    confidence: ai_cross_checked
-    counterparty_shares: []
-    detail: 母公司直接認購安瑞私募普通股
-    details:
-    - 母公司直接認購安瑞私募普通股
-    - 九合益科技認購安瑞私募普通股
-    edge: efd0adb29fe20
-    event_date: '2025-02-19'
-    events:
-    - amount: 新臺幣40,000,000元
-      detail: 九合益科技認購安瑞私募普通股
-      event_date: '2026-06-29'
-    - amount: 新臺幣51,600,000元
-      detail: 母公司直接認購安瑞私募普通股
-      event_date: '2025-02-19'
-    evidence_level: primary
-    id: tw.6111
-    name: 光聚晶電
-    ranking_basis: unranked
-    role: seller
-    share_basis: null
-    share_pct: null
-    weight: 1
+unresolved_mentions:
+- 2025 年報以代號揭露的客戶 RDT、NIP、HA、IV
+- 2024 年報比較欄所列客戶代號 FS
+- 2025 年報以代號揭露的供應商 BA、AV、XC、SC，以及 2024 年比…
+- 2025 年印度政府及大型金融機構標案客戶
+- 2024 年董事長受訪提及的全球前三大雲端業者
 website: www.arraynetworks.com.tw
 tax_id: '28984305'
 incorporated: '2008-12-19'
 listed: '2010-06-24'
 foreign_registration: KY 開曼群島
-as_of: '2026-10-25'
+as_of: '2026-12-31'
 confidence: ai_cross_checked
 has_research: true
 evidence:
-  tw.3664#e1:
-    locator: 第52頁，主要產品之營業比重；欄序為2024年金額、比率及2025年金額、比率
-    published_date: null
+  tw.3664#e_adc_competition:
+    locator: 第 62 頁，主力產品 ADC 市場占有率
+    published_date: '2026-05-22'
     publisher: 安瑞科技股份有限公司
     quote_check: found
-    title: 安瑞科技股份有限公司114年度年報
-    url: https://www.arraynetworks.com.tw/pdf/114%E5%B9%B4%E8%82%A1%E6%9D%B1%E6%9C%83%E5%B9%B4%E5%A0%B1-%E4%B8%AD%E6%96%87%E7%89%88.pdf
-  tw.3664#e10:
-    locator: 第1頁，台灣子公司
+    title: 114 年度年報
+    url: https://www.arraynetworks.com.tw/pdf/114%E5%B9%B4%E8%82%A1%E6%9D%B1%E6%9C%83%E5%B9%B4%E5%A0%B1-%E4%B8%AD%E6%96%87%E7%89%88.pdf#page=63
+  tw.3664#e_adc_market:
+    locator: Application Delivery Controllers (ADC) Market Companies Covered in this Report
     published_date: null
+    publisher: Mordor Intelligence
+    quote_check: found
+    title: Application Delivery Controllers Market Size, Trends & Forecast 2026–2031
+    url: https://www.mordorintelligence.com/industry-reports/application-delivery-controllers-market
+  tw.3664#e_adc_share:
+    locator: 第 52 頁，主要產品之營業比重，ADC 列
+    published_date: '2026-05-22'
     publisher: 安瑞科技股份有限公司
     quote_check: found
-    title: 安瑞科技股份有限公司114年度年報
-    url: https://www.arraynetworks.com.tw/pdf/114%E5%B9%B4%E8%82%A1%E6%9D%B1%E6%9C%83%E5%B9%B4%E5%A0%B1-%E4%B8%AD%E6%96%87%E7%89%88.pdf
-  tw.3664#e11:
-    locator: 第63頁，競爭利基
-    published_date: null
+    title: 114 年度年報
+    url: https://www.arraynetworks.com.tw/pdf/114%E5%B9%B4%E8%82%A1%E6%9D%B1%E6%9C%83%E5%B9%B4%E5%A0%B1-%E4%B8%AD%E6%96%87%E7%89%88.pdf#page=53
+  tw.3664#e_ag:
+    locator: 第 7 頁，獲得榮譽與獎項
+    published_date: '2026-05-22'
     publisher: 安瑞科技股份有限公司
     quote_check: found
-    title: 安瑞科技股份有限公司114年度年報
-    url: https://www.arraynetworks.com.tw/pdf/114%E5%B9%B4%E8%82%A1%E6%9D%B1%E6%9C%83%E5%B9%B4%E5%A0%B1-%E4%B8%AD%E6%96%87%E7%89%88.pdf
-  tw.3664#e12:
-    locator: 第3頁，Summary及Production Data Center部署圖；版本標記JAN-2017-REV-A
+    title: 114 年度年報
+    url: https://www.arraynetworks.com.tw/pdf/114%E5%B9%B4%E8%82%A1%E6%9D%B1%E6%9C%83%E5%B9%B4%E5%A0%B1-%E4%B8%AD%E6%96%87%E7%89%88.pdf#page=8
+  tw.3664#e_ali_acquisition:
+    locator: 附註七，關係人交易，註 4
+    published_date: null
+    publisher: 揚智科技股份有限公司
+    quote_check: not_found
+    title: 114 年第三季合併財務報表
+    url: https://www.ali.com.tw/index.php/files/215/%E8%B2%A1%E5%A0%B12025-tw/680/%E7%AC%AC%E4%B8%89%E5%AD%A3%E5%90%88%E4%BD%B5%E8%B2%A1%E5%A0%B1.pdf#page=72
+  tw.3664#e_ali_holding:
+    locator: 第 116 頁，轉投資事業相關資訊，Array Inc. 列
+    published_date: '2026-11-16'
+    publisher: 揚智科技股份有限公司
+    quote_check: unreachable
+    title: 115 年第三季合併財務報告
+    url: https://financialfilings.com/filings/ali-3041/interim-quarterly-report/2026/76314963/
+  tw.3664#e_ali_parent:
+    locator: 第 15 頁，附註四，註 2
+    published_date: '2026-11-16'
+    publisher: 揚智科技股份有限公司
+    quote_check: unreachable
+    title: 115 年第三季合併財務報告
+    url: https://financialfilings.com/filings/ali-3041/interim-quarterly-report/2026/76314963/
+  tw.3664#e_ali_soc:
+    locator: 新聞稿第二段，揚智分工
+    published_date: '2025-07-24'
+    publisher: 安瑞科技（iThome 刊載廠商新聞稿）
+    quote_check: found
+    title: 安瑞科技、揚智科技、瑞祺電通三方攜手結盟打造AI驅動資安平台
+    url: https://www.ithome.com.tw/pr/170203
+  tw.3664#e_alliance:
+    locator: 新聞稿首段
+    published_date: '2025-07-24'
+    publisher: 安瑞科技（iThome 刊載廠商新聞稿）
+    quote_check: found
+    title: 安瑞科技、揚智科技、瑞祺電通三方攜手結盟打造AI驅動資安平台
+    url: https://www.ithome.com.tw/pr/170203
+  tw.3664#e_apv:
+    locator: 第 60 頁，開發成功之技術或產品
+    published_date: '2026-05-22'
+    publisher: 安瑞科技股份有限公司
+    quote_check: found
+    title: 114 年度年報
+    url: https://www.arraynetworks.com.tw/pdf/114%E5%B9%B4%E8%82%A1%E6%9D%B1%E6%9C%83%E5%B9%B4%E5%A0%B1-%E4%B8%AD%E6%96%87%E7%89%88.pdf#page=61
+  tw.3664#e_asf:
+    locator: 第 7 頁，獲得榮譽與獎項
+    published_date: '2026-05-22'
+    publisher: 安瑞科技股份有限公司
+    quote_check: found
+    title: 114 年度年報
+    url: https://www.arraynetworks.com.tw/pdf/114%E5%B9%B4%E8%82%A1%E6%9D%B1%E6%9C%83%E5%B9%B4%E5%A0%B1-%E4%B8%AD%E6%96%87%E7%89%88.pdf#page=8
+  tw.3664#e_asf_share:
+    locator: 第 52 頁，主要產品之營業比重，ASF 列
+    published_date: '2026-05-22'
+    publisher: 安瑞科技股份有限公司
+    quote_check: found
+    title: 114 年度年報
+    url: https://www.arraynetworks.com.tw/pdf/114%E5%B9%B4%E8%82%A1%E6%9D%B1%E6%9C%83%E5%B9%B4%E5%A0%B1-%E4%B8%AD%E6%96%87%E7%89%88.pdf#page=53
+  tw.3664#e_ca_share:
+    locator: 第 68 頁，主要進貨廠商，2025 年 CA 列
+    published_date: '2026-05-22'
+    publisher: 安瑞科技股份有限公司
+    quote_check: found
+    title: 114 年度年報
+    url: https://www.arraynetworks.com.tw/pdf/114%E5%B9%B4%E8%82%A1%E6%9D%B1%E6%9C%83%E5%B9%B4%E5%A0%B1-%E4%B8%AD%E6%96%87%E7%89%88.pdf#page=69
+  tw.3664#e_cash_dc:
+    locator: 第 2 頁，Solutions
     published_date: null
     publisher: Array Networks
     quote_check: found
-    title: APV Series Case Study — Los Angeles Community College District
-    url: https://arraynetworks.com/wp-content/uploads/2021/06/CS-APV-LACCD.pdf
-  tw.3664#e2:
-    locator: 第52頁，主要產品之營業比重；欄序為2024年金額、比率及2025年金額、比率
+    title: APV Series Case Study — Cash Depot
+    url: https://array-networks.co.in/ufiles/resources/CS-APV-Cash-Depot.pdf#page=2
+  tw.3664#e_cash_purchase:
+    locator: 第 2 頁，Solutions；版本標記 JAN-2017-REV-A
+    published_date: null
+    publisher: Array Networks
+    quote_check: found
+    title: APV Series Case Study — Cash Depot
+    url: https://array-networks.co.in/ufiles/resources/CS-APV-Cash-Depot.pdf#page=2
+  tw.3664#e_caswell_amount:
+    locator: 第 8 項，114 年第 4 季中文財報附註七，第 54 頁，進貨
+    published_date: '2026-09-16'
+    publisher: 安瑞科技股份有限公司（公開資訊觀測站公告，MoneyDJ 刊載）
+    quote_check: found
+    title: 安瑞-KY 更補正合併財務報告關係人交易及 iXBRL 申報
+    url: https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=7eb82d25-336b-4e3b-9aea-9de241536e54&c=MB00
+  tw.3664#e_caswell_named:
+    locator: 第 8 項，114 年第 4 季中文財報附註七，第 54 頁
+    published_date: '2026-09-16'
+    publisher: 安瑞科技股份有限公司（公開資訊觀測站公告，MoneyDJ 刊載）
+    quote_check: found
+    title: 安瑞-KY 更補正合併財務報告關係人交易及 iXBRL 申報
+    url: https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=7eb82d25-336b-4e3b-9aea-9de241536e54&c=MB00
+  tw.3664#e_caswell_ownership:
+    locator: 第 10 頁，合併財務報告編製原則，列入合併財務報告之子公司
+    published_date: null
+    publisher: 瑞祺電通股份有限公司
+    quote_check: found
+    title: 114 年及 113 年第三季合併財務報告
+    url: https://www.cas-well.com/wp-content/uploads/FR_202503_6416.pdf#page=10
+  tw.3664#e_caswell_platform:
+    locator: 新聞稿第二段，瑞祺電通分工
+    published_date: '2025-07-24'
+    publisher: 安瑞科技（iThome 刊載廠商新聞稿）
+    quote_check: found
+    title: 安瑞科技、揚智科技、瑞祺電通三方攜手結盟打造AI驅動資安平台
+    url: https://www.ithome.com.tw/pr/170203
+  tw.3664#e_copcp:
+    locator: 第 2 頁，Solution and Results；版本標記 JAN-2019-REV-A
+    published_date: null
+    publisher: Array Networks
+    quote_check: found
+    title: SSL VPN Case Study — COPCP
+    url: https://arraynetworks.com.tw/wp-content/uploads/2021/06/CS-SSL-VPN-COPCP.pdf#page=2
+  tw.3664#e_dc:
+    locator: 公司介紹，應用優化交換機及負載平衡
+    published_date: null
+    publisher: 安瑞科技股份有限公司
+    quote_check: not_found
+    title: 公司介紹
+    url: https://arraynetworks.com.tw/company-introduction
+  tw.3664#e_dec_placement_notice:
+    locator: 重大訊息第 3 項
+    published_date: '2025-12-23'
+    publisher: 揚智科技股份有限公司（公開資訊觀測站公告，MoneyDJ 刊載）
+    quote_check: found
+    title: 揚智代孫公司公告參與安瑞科技私募現金增資
+    url: https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=9b5c5c09-c600-4368-8f33-1a01ff3e2d11
+  tw.3664#e_dec_placement_paid:
+    locator: 第 50 頁，2025 年第二次及第三次私募現金增資
+    published_date: '2026-05-22'
+    publisher: 安瑞科技股份有限公司
+    quote_check: found
+    title: 114 年度年報
+    url: https://www.arraynetworks.com.tw/pdf/114%E5%B9%B4%E8%82%A1%E6%9D%B1%E6%9C%83%E5%B9%B4%E5%A0%B1-%E4%B8%AD%E6%96%87%E7%89%88.pdf#page=51
+  tw.3664#e_ennoconn_channel:
+    locator: 安瑞說明雙方策略合作方式
+    published_date: null
+    publisher: MoneyDJ 理財網
+    quote_check: found
+    title: 大宇資旗下安瑞-KY攻資安 引進樺漢策略投資
+    url: https://m.moneydj.com/f1a.aspx?a=fe2387d1-508e-4c77-8e82-5dc4881b0e93
+  tw.3664#e_ennoconn_integration:
+    locator: 內文，技術合作與戰略聯盟
+    published_date: null
+    publisher: CIO Taiwan
+    quote_check: found
+    title: 安瑞、Google、樺漢攜手打造全方位 AI 智能防禦平台服務
+    url: https://www.cio.com.tw/85967/
+  tw.3664#e_first_placement_notice:
+    locator: 重大訊息第 3 項
+    published_date: '2025-02-19'
+    publisher: 大宇資訊股份有限公司（公開資訊觀測站公告，MoneyDJ 刊載）
+    quote_check: found
+    title: 大宇資擬認購子公司安瑞-KY私募股240萬股，計5160萬元
+    url: https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=a042bb0b-1838-4ea3-97ce-3fda00560d7e
+  tw.3664#e_first_placement_paid:
+    locator: 第 72 頁，安瑞科技股份有限公司增資
+    published_date: null
+    publisher: 大宇資訊股份有限公司
+    quote_check: found
+    title: 114 年第二季合併財務報告
+    url: https://starfusion.com.tw/tw/uploads/investors/1769515179_2025%E5%B9%B4Q2%E5%90%88%E4%BD%B5%E8%B2%A1%E5%A0%B1.pdf#page=72
+  tw.3664#e_google:
+    locator: 內文首段
+    published_date: '2025-02-19'
+    publisher: MoneyDJ 理財網
+    quote_check: found
+    title: 安瑞-KY/Google/樺漢攜手 打造AI智能防禦平台
+    url: https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=4a33e223-0e4c-489d-8a8d-3bfb1116bb24
+  tw.3664#e_india_role:
+    locator: 第 10 頁，集團定位及業務政策，Array India 列
+    published_date: '2026-05-22'
+    publisher: 安瑞科技股份有限公司
+    quote_check: found
+    title: 114 年度年報
+    url: https://www.arraynetworks.com.tw/pdf/114%E5%B9%B4%E8%82%A1%E6%9D%B1%E6%9C%83%E5%B9%B4%E5%A0%B1-%E4%B8%AD%E6%96%87%E7%89%88.pdf#page=11
+  tw.3664#e_india_sales:
+    locator: 市場及產銷概況，主要商品（服務）銷售地區，印度列
+    published_date: '2026-05-22'
+    publisher: 安瑞科技股份有限公司
+    quote_check: found
+    title: 114 年度年報
+    url: https://www.arraynetworks.com.tw/pdf/114%E5%B9%B4%E8%82%A1%E6%9D%B1%E6%9C%83%E5%B9%B4%E5%A0%B1-%E4%B8%AD%E6%96%87%E7%89%88.pdf#page=62
+  tw.3664#e_ise_share:
+    locator: 第 52 頁，主要產品之營業比重，ISE 列
+    published_date: '2026-05-22'
+    publisher: 安瑞科技股份有限公司
+    quote_check: found
+    title: 114 年度年報
+    url: https://www.arraynetworks.com.tw/pdf/114%E5%B9%B4%E8%82%A1%E6%9D%B1%E6%9C%83%E5%B9%B4%E5%A0%B1-%E4%B8%AD%E6%96%87%E7%89%88.pdf#page=53
+  tw.3664#e_japan_role:
+    locator: 第 10 頁，集團定位及業務政策，Array Japan 列
+    published_date: '2026-05-22'
+    publisher: 安瑞科技股份有限公司
+    quote_check: found
+    title: 114 年度年報
+    url: https://www.arraynetworks.com.tw/pdf/114%E5%B9%B4%E8%82%A1%E6%9D%B1%E6%9C%83%E5%B9%B4%E5%A0%B1-%E4%B8%AD%E6%96%87%E7%89%88.pdf#page=11
+  tw.3664#e_japan_sales:
+    locator: 市場及產銷概況，主要商品（服務）銷售地區，日本列
+    published_date: '2026-05-22'
+    publisher: 安瑞科技股份有限公司
+    quote_check: found
+    title: 114 年度年報
+    url: https://www.arraynetworks.com.tw/pdf/114%E5%B9%B4%E8%82%A1%E6%9D%B1%E6%9C%83%E5%B9%B4%E5%A0%B1-%E4%B8%AD%E6%96%87%E7%89%88.pdf#page=62
+  tw.3664#e_june_placement:
+    locator: 重大訊息第 3 項
+    published_date: '2026-06-29'
+    publisher: 光聚晶電聯合股份有限公司（公開資訊觀測站公告，MoneyDJ 刊載）
+    quote_check: found
+    title: 光聚晶電子公司認購安瑞-KY私募股400萬股，計4千萬元
+    url: https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=a1dbb71b-2808-446a-8a21-0846f0951ba3
+  tw.3664#e_load_balance:
+    locator: 第 5 頁，負載平衡功能
+    published_date: null
+    publisher: Array Networks
+    quote_check: found
+    title: APV x900 Series Datasheet
+    url: https://arraynetworks.com.tw/wp-content/uploads/2023/07/DS-APV-x900-Series.pdf#page=5
+  tw.3664#e_march_placement:
+    locator: 重大訊息第 2、3 項，事實發生日為 2026 年 3 月 31 日
+    published_date: '2026-04-01'
+    publisher: 光聚晶電聯合股份有限公司（公開資訊觀測站公告，MoneyDJ 刊載）
+    quote_check: found
+    title: 光聚晶電：九合益科技取得安瑞-KY私募現增股667萬股，計8671萬元
+    url: https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=c3f49e0c-6cdf-4a30-9ea0-3463686ee6e1
+  tw.3664#e_nfp_share:
+    locator: 第 52 頁，主要產品之營業比重，N-HCI／NFP 列
+    published_date: '2026-05-22'
+    publisher: 安瑞科技股份有限公司
+    quote_check: found
+    title: 114 年度年報
+    url: https://www.arraynetworks.com.tw/pdf/114%E5%B9%B4%E8%82%A1%E6%9D%B1%E6%9C%83%E5%B9%B4%E5%A0%B1-%E4%B8%AD%E6%96%87%E7%89%88.pdf#page=53
+  tw.3664#e_november_capital:
+    locator: 重大訊息第 6 項第 2 款
+    published_date: '2026-11-12'
+    publisher: 安瑞科技股份有限公司（公開資訊觀測站公告，MoneyDJ 刊載）
+    quote_check: found
+    title: 安瑞-KY公告資金貸與超限改善計畫第三季執行情形及預計改善時程展延事宜
+    url: https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=b0d9786b-a8ca-4f9f-94a1-ca0d6b604a6d
+  tw.3664#e_ntb:
+    locator: 第 53 頁，計畫開發之新產品（服務）
+    published_date: '2026-05-22'
+    publisher: 安瑞科技股份有限公司
+    quote_check: found
+    title: 114 年度年報
+    url: https://www.arraynetworks.com.tw/pdf/114%E5%B9%B4%E8%82%A1%E6%9D%B1%E6%9C%83%E5%B9%B4%E5%A0%B1-%E4%B8%AD%E6%96%87%E7%89%88.pdf#page=54
+  tw.3664#e_ntb_share:
+    locator: 第 52 頁，主要產品之營業比重，NTB 列
+    published_date: '2026-05-22'
+    publisher: 安瑞科技股份有限公司
+    quote_check: found
+    title: 114 年度年報
+    url: https://www.arraynetworks.com.tw/pdf/114%E5%B9%B4%E8%82%A1%E6%9D%B1%E6%9C%83%E5%B9%B4%E5%A0%B1-%E4%B8%AD%E6%96%87%E7%89%88.pdf#page=53
+  tw.3664#e_platform:
+    locator: 第 52 頁，公司目前之商品（服務）項目
+    published_date: '2026-05-22'
+    publisher: 安瑞科技股份有限公司
+    quote_check: found
+    title: 114 年度年報
+    url: https://www.arraynetworks.com.tw/pdf/114%E5%B9%B4%E8%82%A1%E6%9D%B1%E6%9C%83%E5%B9%B4%E5%A0%B1-%E4%B8%AD%E6%96%87%E7%89%88.pdf#page=53
+  tw.3664#e_product_format:
+    locator: 第 52 頁，公司目前之商品（服務）項目
+    published_date: '2026-05-22'
+    publisher: 安瑞科技股份有限公司
+    quote_check: not_found
+    title: 114 年度年報
+    url: https://www.arraynetworks.com.tw/pdf/114%E5%B9%B4%E8%82%A1%E6%9D%B1%E6%9C%83%E5%B9%B4%E5%A0%B1-%E4%B8%AD%E6%96%87%E7%89%88.pdf#page=53
+  tw.3664#e_services_share:
+    locator: 第 52 頁，主要產品之營業比重，服務收入列
+    published_date: '2026-05-22'
+    publisher: 安瑞科技股份有限公司
+    quote_check: found
+    title: 114 年度年報
+    url: https://www.arraynetworks.com.tw/pdf/114%E5%B9%B4%E8%82%A1%E6%9D%B1%E6%9C%83%E5%B9%B4%E5%A0%B1-%E4%B8%AD%E6%96%87%E7%89%88.pdf#page=53
+  tw.3664#e_software_value:
+    locator: 公司介紹，產品與製造說明
+    published_date: null
+    publisher: 安瑞科技股份有限公司
+    quote_check: not_found
+    title: 公司介紹
+    url: https://arraynetworks.com.tw/company-introduction
+  tw.3664#e_ssl_share:
+    locator: 第 52 頁，主要產品之營業比重，SSL VPN 列
+    published_date: '2026-05-22'
+    publisher: 安瑞科技股份有限公司
+    quote_check: found
+    title: 114 年度年報
+    url: https://www.arraynetworks.com.tw/pdf/114%E5%B9%B4%E8%82%A1%E6%9D%B1%E6%9C%83%E5%B9%B4%E5%A0%B1-%E4%B8%AD%E6%96%87%E7%89%88.pdf#page=53
+  tw.3664#e_sub_cayman:
+    locator: 第 15 頁，合併主體，Array Cayman 列
+    published_date: '2026-11-16'
+    publisher: 揚智科技股份有限公司
+    quote_check: unreachable
+    title: 115 年第三季合併財務報告
+    url: https://financialfilings.com/filings/ali-3041/interim-quarterly-report/2026/76314963/
+  tw.3664#e_sub_india:
+    locator: 第 15 頁，合併主體，Array US 投資 Array India 列
+    published_date: '2026-11-16'
+    publisher: 揚智科技股份有限公司
+    quote_check: unreachable
+    title: 115 年第三季合併財務報告
+    url: https://financialfilings.com/filings/ali-3041/interim-quarterly-report/2026/76314963/
+  tw.3664#e_sub_japan:
+    locator: 第 15 頁，合併主體，Array US 投資 Array Japan 列
+    published_date: '2026-11-16'
+    publisher: 揚智科技股份有限公司
+    quote_check: unreachable
+    title: 115 年第三季合併財務報告
+    url: https://financialfilings.com/filings/ali-3041/interim-quarterly-report/2026/76314963/
+  tw.3664#e_sub_taiwan:
+    locator: 第 15 頁，合併主體，安曜科技列
+    published_date: '2026-11-16'
+    publisher: 揚智科技股份有限公司
+    quote_check: unreachable
+    title: 115 年第三季合併財務報告
+    url: https://financialfilings.com/filings/ali-3041/interim-quarterly-report/2026/76314963/
+  tw.3664#e_sub_us:
+    locator: 第 15 頁，合併主體，Array Cayman 投資 Array US 列
+    published_date: '2026-11-16'
+    publisher: 揚智科技股份有限公司
+    quote_check: unreachable
+    title: 115 年第三季合併財務報告
+    url: https://financialfilings.com/filings/ali-3041/interim-quarterly-report/2026/76314963/
+  tw.3664#e_taiwan_capital_completed:
+    locator: 第 16 頁，附註四，註 7
+    published_date: '2026-11-16'
+    publisher: 揚智科技股份有限公司
+    quote_check: unreachable
+    title: 115 年第三季合併財務報告
+    url: https://financialfilings.com/filings/ali-3041/interim-quarterly-report/2026/76314963/
+  tw.3664#e_taiwan_capital_revised:
+    locator: 第 15 頁，列入合併財務報告之子公司，註 1
     published_date: null
     publisher: 安瑞科技股份有限公司
     quote_check: found
-    title: 安瑞科技股份有限公司114年度年報
-    url: https://www.arraynetworks.com.tw/pdf/114%E5%B9%B4%E8%82%A1%E6%9D%B1%E6%9C%83%E5%B9%B4%E5%A0%B1-%E4%B8%AD%E6%96%87%E7%89%88.pdf
-  tw.3664#e3:
-    locator: 第52頁，所營業務之主要內容
+    title: 114 年及 113 年第三季合併財務報告
+    url: https://www.arraynetworks.com.tw/pdf/%E5%90%88%E4%BD%B5%E8%B2%A1%E5%8B%99%E5%A0%B1%E5%91%8A%E6%9A%A8%E6%9C%83%E8%A8%88%E5%B8%AB%E6%A0%B8%E9%96%B1%E5%A0%B1%E5%91%8A-%E6%B0%91%E5%9C%8B114%E5%B9%B4%E5%8F%8A113%E5%B9%B4%E7%AC%AC3%E5%AD%A3.pdf#page=15
+  tw.3664#e_taiwan_rd:
+    locator: 第 10 頁，集團定位及業務政策，安曜科技列
+    published_date: '2026-05-22'
+    publisher: 安瑞科技股份有限公司
+    quote_check: found
+    title: 114 年度年報
+    url: https://www.arraynetworks.com.tw/pdf/114%E5%B9%B4%E8%82%A1%E6%9D%B1%E6%9C%83%E5%B9%B4%E5%A0%B1-%E4%B8%AD%E6%96%87%E7%89%88.pdf#page=11
+  tw.3664#e_ultimate_parent:
+    locator: 第 92 頁，從屬公司與控制公司之關係概況
+    published_date: '2026-05-22'
+    publisher: 安瑞科技股份有限公司
+    quote_check: found
+    title: 114 年度年報
+    url: https://www.arraynetworks.com.tw/pdf/114%E5%B9%B4%E8%82%A1%E6%9D%B1%E6%9C%83%E5%B9%B4%E5%A0%B1-%E4%B8%AD%E6%96%87%E7%89%88.pdf#page=93
+  tw.3664#e_us_capital_2024:
+    locator: 第 15 頁，列入合併財務報告之子公司，註 2
     published_date: null
     publisher: 安瑞科技股份有限公司
     quote_check: found
-    title: 安瑞科技股份有限公司114年度年報
-    url: https://www.arraynetworks.com.tw/pdf/114%E5%B9%B4%E8%82%A1%E6%9D%B1%E6%9C%83%E5%B9%B4%E5%A0%B1-%E4%B8%AD%E6%96%87%E7%89%88.pdf
-  tw.3664#e4:
-    locator: 第52頁，公司目前之商品（服務）項目
-    published_date: null
+    title: 114 年及 113 年第三季合併財務報告
+    url: https://www.arraynetworks.com.tw/pdf/%E5%90%88%E4%BD%B5%E8%B2%A1%E5%8B%99%E5%A0%B1%E5%91%8A%E6%9A%A8%E6%9C%83%E8%A8%88%E5%B8%AB%E6%A0%B8%E9%96%B1%E5%A0%B1%E5%91%8A-%E6%B0%91%E5%9C%8B114%E5%B9%B4%E5%8F%8A113%E5%B9%B4%E7%AC%AC3%E5%AD%A3.pdf#page=15
+  tw.3664#e_us_hq:
+    locator: 封面內頁，總公司、分公司、工廠之地址及電話
+    published_date: '2026-05-22'
     publisher: 安瑞科技股份有限公司
     quote_check: found
-    title: 安瑞科技股份有限公司114年度年報
-    url: https://www.arraynetworks.com.tw/pdf/114%E5%B9%B4%E8%82%A1%E6%9D%B1%E6%9C%83%E5%B9%B4%E5%A0%B1-%E4%B8%AD%E6%96%87%E7%89%88.pdf
-  tw.3664#e5:
-    locator: 第53頁，計畫開發之新商品（服務）；營收表另揭露NTB已有收入
-    published_date: null
+    title: 114 年度年報
+    url: https://www.arraynetworks.com.tw/pdf/114%E5%B9%B4%E8%82%A1%E6%9D%B1%E6%9C%83%E5%B9%B4%E5%A0%B1-%E4%B8%AD%E6%96%87%E7%89%88.pdf#page=2
+  tw.3664#e_zentry:
+    locator: 第 10 頁，集團架構及風險事項，表後附註
+    published_date: '2026-05-22'
     publisher: 安瑞科技股份有限公司
     quote_check: found
-    title: 安瑞科技股份有限公司114年度年報
-    url: https://www.arraynetworks.com.tw/pdf/114%E5%B9%B4%E8%82%A1%E6%9D%B1%E6%9C%83%E5%B9%B4%E5%A0%B1-%E4%B8%AD%E6%96%87%E7%89%88.pdf
-  tw.3664#e6:
-    locator: 第92頁，2025年度關係報告書，從屬公司與控制公司之關係概況
-    published_date: null
-    publisher: 安瑞科技股份有限公司
-    quote_check: found
-    title: 安瑞科技股份有限公司114年度年報
-    url: https://www.arraynetworks.com.tw/pdf/114%E5%B9%B4%E8%82%A1%E6%9D%B1%E6%9C%83%E5%B9%B4%E5%A0%B1-%E4%B8%AD%E6%96%87%E7%89%88.pdf
-  tw.3664#e7:
-    locator: 第1頁，美國子公司及開曼子公司；第9、84頁集團架構圖
-    published_date: null
-    publisher: 安瑞科技股份有限公司
-    quote_check: found
-    title: 安瑞科技股份有限公司114年度年報
-    url: https://www.arraynetworks.com.tw/pdf/114%E5%B9%B4%E8%82%A1%E6%9D%B1%E6%9C%83%E5%B9%B4%E5%A0%B1-%E4%B8%AD%E6%96%87%E7%89%88.pdf
-  tw.3664#e8:
-    locator: 第1頁，日本子公司；第9、84頁集團架構圖
-    published_date: null
-    publisher: 安瑞科技股份有限公司
-    quote_check: found
-    title: 安瑞科技股份有限公司114年度年報
-    url: https://www.arraynetworks.com.tw/pdf/114%E5%B9%B4%E8%82%A1%E6%9D%B1%E6%9C%83%E5%B9%B4%E5%A0%B1-%E4%B8%AD%E6%96%87%E7%89%88.pdf
-  tw.3664#e9:
-    locator: 第1頁，印度子公司；第9、84頁集團架構圖
-    published_date: null
-    publisher: 安瑞科技股份有限公司
-    quote_check: found
-    title: 安瑞科技股份有限公司114年度年報
-    url: https://www.arraynetworks.com.tw/pdf/114%E5%B9%B4%E8%82%A1%E6%9D%B1%E6%9C%83%E5%B9%B4%E5%A0%B1-%E4%B8%AD%E6%96%87%E7%89%88.pdf
+    title: 114 年度年報
+    url: https://www.arraynetworks.com.tw/pdf/114%E5%B9%B4%E8%82%A1%E6%9D%B1%E6%9C%83%E5%B9%B4%E5%A0%B1-%E4%B8%AD%E6%96%87%E7%89%88.pdf#page=11

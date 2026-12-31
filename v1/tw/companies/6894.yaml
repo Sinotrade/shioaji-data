@@ -14,254 +14,685 @@ industry:
   l2: ind.environment
   l2_name: 環保服務
   l2_name_en: Environmental Services
-  l3: env.water
-  l3_name: 水處理
-  l3_name_en: Water Treatment
-primary_chain_position: not_applicable
-summary_short: 銷售含金屬廢水電解設備與耗材，並提供再生金屬回收及營運服務。
-summary_long: 衛司特銷售含金屬廢水電解設備與耗材，並提供再生金屬回收服務。2025年電解設備與耗材占營收53.24%，再生金屬服務占46.10%。RecoCell系統可將電子製造業含銅廢水回收為純度逾99%的金屬銅，並透過BOO模式提供設備營運服務。其他產品包括PCB電鍍不溶性陽極、萃取前處理及酸性與鹼性蝕刻液循環再生系統；不溶性陽極的應用涵蓋ABF載板。2026年第二季合併子公司包括城鋒科技，其業務為鉛酸電池回收及再生鉛資源化。
+  l3: env.waste
+  l3_name: 廢棄物處理與資源回收
+  l3_name_en: Waste Management & Recycling
+chain: chain.pcb
+chain_stage:
+  agreement: both
+  also: []
+  reason: 電解設備與耗材占營收53.24%為最大業務，提供PCB製程廢液回收設備、前處理系統及維護。
+  stage: tools
+  stage_name: 設備與廠務
+  tier: upstream
+primary_chain_position: upstream
+summary_short: 銷售金屬廢液電解設備與PCB電鍍耗材，並提供駐廠回收及再生銅服務。
+summary_long: 衛司特以自研RecoCell系統處理PCB、半導體及光電面板製程的含金屬廢液，將銅回收為再生銅管。公司在部分客戶廠內投資、持有並操作設備，依約分享回收收益，也銷售整廠電解設備、提供維護服務及經銷PCB電鍍用不溶性陽極。2025年電解設備與耗材占合併營收53.24%，再生金屬服務占46.10%，依客戶產業別計算，PCB及載板約占72%。2026年衛司特將經營廢鉛酸電池回收的城鋒科技納入合併報表，並於10月完成取得天瑛20.83%股權。
 segments:
 - evidence_ids:
-  - e1
-  id: seg_equipment
+  - e02
+  id: equipment_consumables
   name: 電解設備與耗材
   period: '2025'
   revenue_share_pct: 53.24
 - evidence_ids:
-  - e1
-  id: seg_recovery
-  name: 再生金屬服務收入
+  - e02
+  - e03
+  id: metal_recovery
+  name: 再生金屬服務
   period: '2025'
   revenue_share_pct: 46.1
 - evidence_ids:
-  - e1
-  id: seg_other
+  - e02
+  id: other
   name: 其他
   period: '2025'
   revenue_share_pct: 0.66
-main_theme: theme.abf
+- evidence_ids:
+  - e09
+  - e18
+  id: lead_recycling
+  name: 廢鉛酸電池回收
+  period: 2026-H1
+  revenue_share_pct: null
+main_theme: theme.cowos
 themes:
+- also: []
+  stage: equipment
+  theme: theme.cowos
+  tier: upstream
 - also: []
   stage: materials
   theme: theme.abf
   tier: upstream
 relations:
+  competitors:
+  - as_of: 2026-11
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 電子製程含銅廢液資源化
+    details:
+    - 電子製程含銅廢液資源化
+    edge: e18db209a7fc3
+    evidence_level: primary
+    id: tw.8438
+    name: 昶昕
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  customers:
+  - as_of: '2020-06-16'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: PCB 廠含銅廢液回收
+    details:
+    - PCB 廠含銅廢液回收
+    edge: e68fadceda5b3
+    evidence_level: media
+    id: tw.2313
+    name: 華通
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2020-06-16'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 含銅廢液電解回收設備
+    details:
+    - 含銅廢液電解回收設備
+    edge: e759560450481
+    evidence_level: media
+    id: tw.2330
+    name: 台積電
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2016-09-28'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: PCB 廠含銅廢液回收
+    details:
+    - PCB 廠含銅廢液回收
+    edge: ef315dc792ebf
+    evidence_level: media
+    id: tw.2368
+    name: 金像電
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2020-06-16'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 面板廠含銅廢液回收設備
+    details:
+    - 面板廠含銅廢液回收設備
+    edge: e4e24c5ecec48
+    evidence_level: media
+    id: tw.2409
+    name: 友達
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2020-06-16'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: PCB 廠含銅廢液回收服務
+    details:
+    - PCB 廠含銅廢液回收服務
+    edge: e7787a7e11c97
+    evidence_level: media
+    id: tw.3037
+    name: 欣興
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2016-09-28'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: PCB 廠含銅廢液回收
+    details:
+    - PCB 廠含銅廢液回收
+    edge: e101c1e3b0620
+    evidence_level: media
+    id: tw.3044
+    name: 健鼎
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2016-09-28'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: PCB 廠含銅廢液回收
+    details:
+    - PCB 廠含銅廢液回收
+    edge: e0dc8aaa7e6af
+    evidence_level: media
+    id: tw.3189
+    name: 景碩
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  partners:
+  - as_of: '2026-09-09'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 再生銅料與廢酸接入高純度硫酸銅精煉
+    details:
+    - 再生銅料與廢酸接入高純度硫酸銅精煉
+    edge: e1f7b61512391
+    evidence_level: primary
+    id: org.tian-ying
+    name: 天瑛股份有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
   subsidiaries:
-  - as_of: '2026-06-30'
+  - as_of: '2026-09-30'
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 直接持有的合併子公司
+    detail: 直接控制的廢鉛酸電池回收子公司
     details:
-    - 直接持有的合併子公司
-    edge: edb2759e2f8b3
+    - 直接控制的廢鉛酸電池回收子公司
+    edge: e8513f5cd88eb
     evidence_level: primary
-    id: org.waste-recovery-technology-sea-pte-ltd
-    name: Waste Recovery Technology (SEA) PTE. Ltd.
-    ranking_basis: unranked
-    share_basis: null
-    share_pct: null
-    weight: 1
-  - as_of: '2026-06-30'
-    confidence: ai_cross_checked
-    counterparty_shares: []
-    detail: 直接持有的合併子公司
-    details:
-    - 直接持有的合併子公司
-    edge: ecb0563ed2e84
-    evidence_level: primary
-    id: org.waste-recovery-technology-thailand-co-ltd
-    name: Waste Recovery Technology (Thailand) Co., Ltd.
-    ranking_basis: unranked
-    share_basis: null
-    share_pct: null
-    weight: 1
-  - as_of: '2026-06-30'
-    confidence: ai_cross_checked
-    counterparty_shares: []
-    detail: 直接持有的合併子公司
-    details:
-    - 直接持有的合併子公司
-    edge: e5f56faf1e566
-    evidence_level: primary
-    id: org.waste-recovery-technology-vietnam-co-ltd
-    name: Waste Recovery Technology Vietnam Co., Ltd.
-    ranking_basis: unranked
-    share_basis: null
-    share_pct: null
-    weight: 1
-  - as_of: '2026-06-30'
-    confidence: ai_cross_checked
-    counterparty_shares: []
-    detail: 透過昆山衛司特持有的間接合併子公司
-    details:
-    - 透過昆山衛司特持有的間接合併子公司
-    edge: e2633ae49fc6f
-    evidence_level: primary
-    id: org.上海衛司特環保設備有限公司
-    name: 上海衛司特環保設備有限公司
-    ranking_basis: unranked
-    share_basis: null
-    share_pct: null
-    weight: 1
-  - as_of: '2026-08-11'
-    confidence: ai_cross_checked
-    counterparty_shares: []
-    detail: 鉛酸電池回收子公司
-    details:
-    - 鉛酸電池回收子公司
-    edge: ef6642dc7a26c
-    evidence_level: primary
-    id: org.城鋒科技股份有限公司
+    id: org.cheng-feng-technology
     name: 城鋒科技股份有限公司
     ranking_basis: unranked
     share_basis: null
     share_pct: null
     weight: 1
-  - as_of: '2026-06-30'
+  - as_of: '2026-09-30'
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 直接持有的合併子公司
+    detail: 全資污水處理設備及服務子公司
     details:
-    - 直接持有的合併子公司
-    edge: ecfcbe94b4028
+    - 全資污水處理設備及服務子公司
+    edge: ec44f7b040c72
     evidence_level: primary
-    id: org.昆山衛司特環保設備有限公司
+    id: org.kunshan-waste-recovery-technology
     name: 昆山衛司特環保設備有限公司
     ranking_basis: unranked
     share_basis: null
     share_pct: null
     weight: 1
-  - as_of: '2026-06-30'
+  - as_of: '2026-09-30'
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 直接持有的合併子公司
+    detail: 由昆山衛司特設立的上海子公司
     details:
-    - 直接持有的合併子公司
-    edge: eff352770a943
+    - 由昆山衛司特設立的上海子公司
+    edge: eb9567776ed21
     evidence_level: primary
-    id: org.衛司特環保科技-東莞-有限公司
+    id: org.shanghai-waste-recovery-technology
+    name: 上海衛司特環保設備有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-09-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 環保專用設備子公司
+    details:
+    - 環保專用設備子公司
+    edge: e30217f508ad6
+    evidence_level: primary
+    id: org.waste-recovery-technology-dongguan
     name: 衛司特環保科技(東莞)有限公司
     ranking_basis: unranked
     share_basis: null
     share_pct: null
     weight: 1
+  - as_of: '2026-09-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 新加坡廢棄物處理子公司
+    details:
+    - 新加坡廢棄物處理子公司
+    edge: ebec958e3425f
+    evidence_level: primary
+    id: org.waste-recovery-technology-sea
+    name: Waste Recovery Technology (SEA) PTE. Ltd.
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-09-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 泰國廢水處理技術及設備租賃子公司
+    details:
+    - 泰國廢水處理技術及設備租賃子公司
+    edge: e948b1915bbcf
+    evidence_level: primary
+    id: org.waste-recovery-technology-thailand
+    name: WASTE RECOVERY TECHNOLOGY (THAILAND) CO., LTD.
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-09-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 越南廢水處理技術及設備租賃子公司
+    details:
+    - 越南廢水處理技術及設備租賃子公司
+    edge: e291e3b59f78e
+    evidence_level: primary
+    id: org.waste-recovery-technology-vietnam
+    name: Waste Recovery Technology Vietnam Co., Ltd.
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  suppliers:
+  - as_of: 2026-08
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: DT 系列不溶性陽極原廠供應及經銷
+    details:
+    - DT 系列不溶性陽極原廠供應及經銷
+    edge: e5641d2875424
+    evidence_level: primary
+    id: eu.DNR
+    name: Industrie De Nora S.p.A.
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  transactions:
+  - amount: 新臺幣1億9,339.2萬元
+    as_of: '2026-06-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 分兩階段收購 51% 股權
+    details:
+    - 分兩階段收購 51% 股權
+    - 認購城鋒現金增資新股
+    edge: e999af28e7863
+    event_date: '2025-10-03'
+    events:
+    - amount: null
+      detail: 認購城鋒現金增資新股
+      event_date: '2026-05-25'
+    - amount: 新臺幣1億9,339.2萬元
+      detail: 分兩階段收購 51% 股權
+      event_date: '2025-10-03'
+    evidence_level: primary
+    id: org.cheng-feng-technology
+    name: 城鋒科技股份有限公司
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: 新臺幣3,282萬元
+    as_of: '2026-09-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 2024 年第四季現金增資認購
+    details:
+    - 2024 年第四季現金增資認購
+    - 2026 年第三季現金增資認購
+    edge: e7e42fad652a7
+    event_date: null
+    events:
+    - amount: 新臺幣3,282萬元
+      detail: 2024 年第四季現金增資認購
+      event_date: null
+    - amount: 新臺幣1,000萬元
+      detail: 2026 年第三季現金增資認購
+      event_date: null
+    evidence_level: primary
+    id: org.ching-ling-recycling
+    name: 競零再生科技股份有限公司
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: 新台幣49,000,000元
+    as_of: '2026-08-28'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 子公司城鋒向品賦取得官田工業區土地及建物
+    details:
+    - 子公司城鋒向品賦取得官田工業區土地及建物
+    edge: ed3040355ca2e
+    event_date: '2026-08-28'
+    events:
+    - amount: 新台幣49,000,000元
+      detail: 子公司城鋒向品賦取得官田工業區土地及建物
+      event_date: '2026-08-28'
+    evidence_level: primary
+    id: org.pin-fu-industrial
+    name: 品賦實業股份有限公司
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: 新台幣6億元
+    as_of: '2026-10-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 參與天瑛現金增資並取得 20.83% 股權
+    details:
+    - 參與天瑛現金增資並取得 20.83% 股權
+    edge: e34848e723a52
+    event_date: '2026-09-09'
+    events:
+    - amount: 新台幣6億元
+      detail: 參與天瑛現金增資並取得 20.83% 股權
+      event_date: '2026-09-09'
+    evidence_level: primary
+    id: org.tian-ying
+    name: 天瑛股份有限公司
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: 泰銖6,500萬元（董事會決議擬增加）
+    as_of: '2026-03-31'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 泰國全資子公司追加投資決議
+    details:
+    - 泰國全資子公司追加投資決議
+    edge: ee62cc6db878a
+    event_date: '2024-05-09'
+    events:
+    - amount: 泰銖6,500萬元（董事會決議擬增加）
+      detail: 泰國全資子公司追加投資決議
+      event_date: '2024-05-09'
+    evidence_level: primary
+    id: org.waste-recovery-technology-thailand
+    name: WASTE RECOVERY TECHNOLOGY (THAILAND) CO., LTD.
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+unresolved_mentions:
+- 其他未具名的PCB及載板廠客戶（e38）
+- 其他未具名的半導體及光電面板廠客戶（e06）
+- 114年度重要客戶甲客戶（e39）
+- 承購再生銅的相關產業業者（e01）
+- 2024年衛司特個體新增投資性不動產的交易相對人（e32）
 website: http://www.recotech.com.tw
 tax_id: '12739475'
 incorporated: '2001-01-19'
 listed: '2023-11-29'
-as_of: '2026-10-18'
+as_of: '2026-12-02'
 confidence: ai_cross_checked
 has_research: true
 evidence:
-  tw.6894#e1:
-    locator: 第54頁（PDF第58頁），主要產品及營業比重，114年度
+  tw.6894#e01:
+    locator: 股票代號6894條目
+    published_date: null
+    publisher: 證券櫃檯買賣中心
+    quote_check: unreachable
+    title: 櫃買中心電子報第205期
+    url: https://nweb.tpex.org.tw/TPEX205/newstar_2.html
+  tw.6894#e02:
+    locator: 第54頁，主要產品及營業比重
     published_date: '2026-04-30'
     publisher: 衛司特科技股份有限公司
     quote_check: found
-    title: 衛司特科技股份有限公司114年度年報
-    url: https://www.recotech.com.tw/uploads/finance/waste-114-annual_reports.pdf
-  tw.6894#e10:
-    locator: 第13頁，附註四、3，合併財務報表編製主體／投資公司名稱與子公司名稱欄
-    published_date: '2026-08-07'
+    title: 衛司特114年度年報
+    url: https://www.recotech.com.tw/uploads/finance/waste-114-annual_reports.pdf#page=58
+  tw.6894#e03:
+    locator: 第55頁，產業之現況與發展
+    published_date: '2026-04-30'
     publisher: 衛司特科技股份有限公司
     quote_check: found
-    title: 衛司特科技股份有限公司及子公司115年第二季合併財務報告
-    url: https://www.recotech.com.tw/uploads/finance/115-q2.pdf
-  tw.6894#e11:
-    locator: 第13頁，附註四、3，合併財務報表編製主體／投資公司名稱與子公司名稱欄
-    published_date: '2026-08-07'
-    publisher: 衛司特科技股份有限公司
-    quote_check: found
-    title: 衛司特科技股份有限公司及子公司115年第二季合併財務報告
-    url: https://www.recotech.com.tw/uploads/finance/115-q2.pdf
-  tw.6894#e12:
-    locator: 第13頁，附註四、3，合併財務報表編製主體／投資公司名稱與子公司名稱欄
-    published_date: '2026-08-07'
-    publisher: 衛司特科技股份有限公司
-    quote_check: found
-    title: 衛司特科技股份有限公司及子公司115年第二季合併財務報告
-    url: https://www.recotech.com.tw/uploads/finance/115-q2.pdf
-  tw.6894#e13:
-    locator: 第13頁，附註四、3，合併財務報表編製主體／投資公司名稱與子公司名稱欄
-    published_date: '2026-08-07'
-    publisher: 衛司特科技股份有限公司
-    quote_check: found
-    title: 衛司特科技股份有限公司及子公司115年第二季合併財務報告
-    url: https://www.recotech.com.tw/uploads/finance/115-q2.pdf
-  tw.6894#e14:
-    locator: 第13頁，附註四、3，合併財務報表編製主體／投資公司名稱與子公司名稱欄
-    published_date: '2026-08-07'
-    publisher: 衛司特科技股份有限公司
-    quote_check: found
-    title: 衛司特科技股份有限公司及子公司115年第二季合併財務報告
-    url: https://www.recotech.com.tw/uploads/finance/115-q2.pdf
-  tw.6894#e15:
-    locator: 第13頁，附註四、3，合併財務報表編製主體／投資公司名稱與子公司名稱欄
-    published_date: '2026-08-07'
-    publisher: 衛司特科技股份有限公司
-    quote_check: found
-    title: 衛司特科技股份有限公司及子公司115年第二季合併財務報告
-    url: https://www.recotech.com.tw/uploads/finance/115-q2.pdf
-  tw.6894#e16:
-    locator: 第11頁，公司主力產品與服務／子公司城鋒科技
-    published_date: '2026-08-11'
-    publisher: 衛司特科技股份有限公司
-    quote_check: found
-    title: 衛司特2026年8月11日法人說明會簡報
-    url: https://mopsov.twse.com.tw/nas/STR/689420260811M001.pdf
-  tw.6894#e2:
+    title: 衛司特114年度年報
+    url: https://www.recotech.com.tw/uploads/finance/waste-114-annual_reports.pdf#page=59
+  tw.6894#e04:
     locator: 產品介紹
     published_date: null
     publisher: 衛司特科技股份有限公司
     quote_check: found
-    title: RecoCell電解回收系統
+    title: RecoCell 電解回收系統
     url: https://www.recotech.com.tw/zh-tw/products/recocell
-  tw.6894#e3:
-    locator: 第54頁（PDF第58頁），目前主要產品及服務項目／再生金屬服務收入
+  tw.6894#e05:
+    locator: 第11頁，公司主力產品與服務
+    published_date: '2026-03-17'
+    publisher: 衛司特科技股份有限公司
+    quote_check: found
+    title: 衛司特2025法人說明會
+    url: https://www.recotech.com.tw/uploads/finance/3.1.3-waste-earning_results_conference_20260317.pdf#page=11
+  tw.6894#e06:
+    locator: 第9頁，RecoCell金屬廢水回收服務與設備
+    published_date: '2026-08-11'
+    publisher: 衛司特科技股份有限公司
+    quote_check: found
+    title: 衛司特法人說明會
+    url: https://www.recotech.com.tw/uploads/finance/3.1.3-waste-earning_results_conference_20260811.pdf#page=9
+  tw.6894#e07:
+    locator: 第65頁，銅金屬價格波動之因應對策
     published_date: '2026-04-30'
     publisher: 衛司特科技股份有限公司
     quote_check: found
-    title: 衛司特科技股份有限公司114年度年報
-    url: https://www.recotech.com.tw/uploads/finance/waste-114-annual_reports.pdf
-  tw.6894#e4:
+    title: 衛司特114年度年報
+    url: https://www.recotech.com.tw/uploads/finance/waste-114-annual_reports.pdf#page=69
+  tw.6894#e08:
     locator: 產品介紹，DeNora DT系列陽極
     published_date: null
     publisher: 衛司特科技股份有限公司
     quote_check: found
     title: 不溶性陽極產品介紹
     url: https://www.recotech.com.tw/zh-tw/products/denora
-  tw.6894#e5:
+  tw.6894#e09:
+    locator: 第11頁，子公司城鋒科技
+    published_date: '2026-08-11'
+    publisher: 衛司特科技股份有限公司
+    quote_check: found
+    title: 衛司特法人說明會
+    url: https://www.recotech.com.tw/uploads/finance/3.1.3-waste-earning_results_conference_20260811.pdf#page=11
+  tw.6894#e10:
+    locator: 第10頁，PCB電鍍不溶性陽極耗材
+    published_date: '2026-08-11'
+    publisher: 衛司特科技股份有限公司
+    quote_check: found
+    title: 衛司特法人說明會
+    url: https://www.recotech.com.tw/uploads/finance/3.1.3-waste-earning_results_conference_20260811.pdf#page=10
+  tw.6894#e11:
     locator: 產品介紹
     published_date: null
     publisher: 衛司特科技股份有限公司
     quote_check: found
     title: 萃取系統
     url: https://www.recotech.com.tw/zh-tw/products/extraction
-  tw.6894#e6:
-    locator: 產品介紹
+  tw.6894#e12:
+    locator: 正文，廠內設備實例
+    published_date: '2020-06-16'
+    publisher: 天下雜誌
+    quote_check: found
+    title: 高科技廢棄物有解！衛司特神奇「液中求銅」術，台積電愛到拍片宣傳
+    url: https://www.cw.com.tw/article/5100726
+  tw.6894#e13:
+    locator: 讓台灣擺脫追隨者的宿命，衛司特個案
+    published_date: '2016-09-28'
+    publisher: 天下雜誌
+    quote_check: found
+    title: 荷蘭奇蹟　循環經濟
+    url: https://www.cw.com.tw/article/5078544
+  tw.6894#e14:
+    locator: Ticker
+    published_date: null
+    publisher: Industrie De Nora S.p.A.
+    quote_check: not_found
+    title: Investors’ kit & highlights
+    url: https://www.denora.com/en/investors/investors-kit-highlights
+  tw.6894#e15:
+    locator: 資源再生服務項目
+    published_date: null
+    publisher: 昶昕實業股份有限公司
+    quote_check: found
+    title: 資源再生服務
+    url: https://www.persee.com.tw/%E8%B3%87%E6%BA%90%E5%86%8D%E7%94%9F%E6%9C%8D%E5%8B%99/
+  tw.6894#e16:
+    locator: 林世民說明CoWoS與半導體高階封裝客戶採購模式
+    published_date: '2026-05-28'
+    publisher: 科技新報
+    quote_check: found
+    title: AI 時代的煉金術師！衛司特切進 CoWoS、HDI 板金屬回收市場
+    url: https://technews.tw/2026/05/28/ai-metal-recycle-industry/
+  tw.6894#e17:
+    locator: 公告報導首段
+    published_date: '2025-10-03'
+    publisher: 時報資訊
+    quote_check: found
+    title: 《綠能環》衛司特取得城鋒816萬股 持股比例51%
+    url: https://ww2.money-link.com.tw/RealtimeNews/NewsContent.aspx?pu=News_0046&sn=5958307001
+  tw.6894#e18:
+    locator: 第13頁，附註四.3，城鋒科技列
+    published_date: '2026-11-06'
+    publisher: 衛司特科技股份有限公司
+    quote_check: found
+    title: 衛司特115年第三季合併財務報告
+    url: https://www.recotech.com.tw/uploads/finance/115-q3.pdf#page=13
+  tw.6894#e19:
+    locator: 第13頁，附註四.3，註1
+    published_date: '2026-11-06'
+    publisher: 衛司特科技股份有限公司
+    quote_check: found
+    title: 衛司特115年第三季合併財務報告
+    url: https://www.recotech.com.tw/uploads/finance/115-q3.pdf#page=13
+  tw.6894#e20:
+    locator: 第65頁，轉投資事業相關資訊，城鋒科技列
     published_date: null
     publisher: 衛司特科技股份有限公司
     quote_check: found
-    title: 酸性蝕刻液循環再生系統
-    url: https://www.recotech.com.tw/zh-tw/products/pcb-acidity
-  tw.6894#e7:
-    locator: 產品介紹
+    title: 衛司特115年第一季合併財務報告
+    url: https://www.recotech.com.tw/uploads/finance/115-q1.pdf#page=65
+  tw.6894#e21:
+    locator: 公告標題
+    published_date: '2026-05-25'
+    publisher: 衛司特科技股份有限公司（公開資訊觀測站重大訊息，PChome轉載）
+    quote_check: not_found
+    title: 衛司特董事會決議通過取得城鋒科技股份有限公司現金增資發行新股
+    url: https://pchome.megatime.com.tw/news/cat1/20260525/9700006894202605252.html
+  tw.6894#e22:
+    locator: 第64頁，轉投資事業相關資訊，城鋒科技列
     published_date: null
     publisher: 衛司特科技股份有限公司
     quote_check: found
-    title: 鹼性蝕刻液循環再生系統
-    url: https://www.recotech.com.tw/zh-tw/products/pcb-alkaline
-  tw.6894#e8:
-    locator: 第10頁，公司主力產品與服務／PCB電鍍不溶性陽極耗材
-    published_date: '2026-08-11'
+    title: 衛司特115年第二季合併財務報告
+    url: https://www.recotech.com.tw/uploads/finance/115-q2.pdf#page=64
+  tw.6894#e23:
+    locator: 第1、3、5項，標的與金額
+    published_date: '2026-08-28'
+    publisher: 衛司特科技股份有限公司（公開資訊觀測站重大訊息，PChome轉載）
+    quote_check: not_found
+    title: 衛司特代重要子公司城鋒科技公告取得土地及建物
+    url: https://pchome.megatime.com.tw/m/news/cat2/20260828/9700006894202608281.html
+  tw.6894#e24:
+    locator: 第6項，交易相對人
+    published_date: '2026-08-28'
+    publisher: 衛司特科技股份有限公司（公開資訊觀測站重大訊息，PChome轉載）
+    quote_check: not_found
+    title: 衛司特代重要子公司城鋒科技公告取得土地及建物
+    url: https://pchome.megatime.com.tw/m/news/cat2/20260828/9700006894202608281.html
+  tw.6894#e25:
+    locator: 交易條件
+    published_date: '2026-09-09'
     publisher: 衛司特科技股份有限公司
     quote_check: found
-    title: 衛司特2026年8月11日法人說明會簡報
-    url: https://mopsov.twse.com.tw/nas/STR/689420260811M001.pdf
-  tw.6894#e9:
-    locator: 第13頁，附註四、3，合併財務報表編製主體／投資公司名稱與子公司名稱欄
-    published_date: '2026-08-07'
+    title: 衛司特投資新台幣 6 億元整參與天瑛現金增資
+    url: https://www.recotech.com.tw/zh-tw/about/news/12-about/news/106-2026-09-10-10-30
+  tw.6894#e26:
+    locator: 第57頁，附註十一，重大之期後事項
+    published_date: '2026-11-06'
     publisher: 衛司特科技股份有限公司
     quote_check: found
-    title: 衛司特科技股份有限公司及子公司115年第二季合併財務報告
-    url: https://www.recotech.com.tw/uploads/finance/115-q2.pdf
+    title: 衛司特115年第三季合併財務報告
+    url: https://www.recotech.com.tw/uploads/finance/115-q3.pdf#page=57
+  tw.6894#e27:
+    locator: 雙方合作範圍
+    published_date: '2026-09-09'
+    publisher: 衛司特科技股份有限公司
+    quote_check: found
+    title: 衛司特投資新台幣 6 億元整參與天瑛現金增資
+    url: https://www.recotech.com.tw/zh-tw/about/news/12-about/news/106-2026-09-10-10-30
+  tw.6894#e28:
+    locator: 第39頁，附註六.5，競零再生增資
+    published_date: null
+    publisher: 衛司特科技股份有限公司
+    quote_check: found
+    title: 衛司特113年度合併財務報告
+    url: https://www.recotech.com.tw/uploads/finance/waste-113-consolidated_financial_statement.pdf#page=39
+  tw.6894#e29:
+    locator: 第35頁，附註六.7，採用權益法之投資
+    published_date: '2026-11-06'
+    publisher: 衛司特科技股份有限公司
+    quote_check: found
+    title: 衛司特115年第三季合併財務報告
+    url: https://www.recotech.com.tw/uploads/finance/115-q3.pdf#page=35
+  tw.6894#e30:
+    locator: 第26項，過去一年及未來一年交易情形
+    published_date: '2024-05-09'
+    publisher: 衛司特科技股份有限公司（公開資訊觀測站重大訊息，鉅亨網轉載）
+    quote_check: found
+    title: 衛司特董事會決議增加對100%泰國子公司之投資金額
+    url: https://news.cnyes.com/news/id/5554499
+  tw.6894#e31:
+    locator: 第65頁，轉投資事業相關資訊，泰國子公司列
+    published_date: null
+    publisher: 衛司特科技股份有限公司
+    quote_check: found
+    title: 衛司特115年第一季合併財務報告
+    url: https://www.recotech.com.tw/uploads/finance/115-q1.pdf#page=65
+  tw.6894#e32:
+    locator: 第40頁，附註六.7，投資性不動產成本變動表
+    published_date: null
+    publisher: 衛司特科技股份有限公司
+    quote_check: found
+    title: 衛司特113年度個體財務報告
+    url: https://www.recotech.com.tw/uploads/finance/waste-113-parent_company_only_financial_statements.pdf#page=40
+  tw.6894#e33:
+    locator: 第57頁，附註九.1，在建工程或提供勞務之重要合約，金額單位千元
+    published_date: '2026-11-06'
+    publisher: 衛司特科技股份有限公司
+    quote_check: found
+    title: 衛司特115年第三季合併財務報告
+    url: https://www.recotech.com.tw/uploads/finance/115-q3.pdf#page=57
+  tw.6894#e34:
+    locator: 第13頁，附註四.3，昆山子公司列
+    published_date: '2026-11-06'
+    publisher: 衛司特科技股份有限公司
+    quote_check: found
+    title: 衛司特115年第三季合併財務報告
+    url: https://www.recotech.com.tw/uploads/finance/115-q3.pdf#page=13
+  tw.6894#e35:
+    locator: 第13頁，附註四.3，註2
+    published_date: '2026-11-06'
+    publisher: 衛司特科技股份有限公司
+    quote_check: found
+    title: 衛司特115年第三季合併財務報告
+    url: https://www.recotech.com.tw/uploads/finance/115-q3.pdf#page=13
+  tw.6894#e36:
+    locator: 第37頁，採用權益法之投資，東莞子公司列
+    published_date: null
+    publisher: 衛司特科技股份有限公司
+    quote_check: found
+    title: 衛司特114年度個體財務報告
+    url: https://www.recotech.com.tw/uploads/finance/waste-114-parent_company_only_financial_statements.pdf
+  tw.6894#e37:
+    locator: 第67頁，附註十三.2，越南、泰國、新加坡子公司列
+    published_date: '2026-11-06'
+    publisher: 衛司特科技股份有限公司
+    quote_check: found
+    title: 衛司特115年第三季合併財務報告
+    url: https://www.recotech.com.tw/uploads/finance/115-q3.pdf#page=67

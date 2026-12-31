@@ -29,39 +29,53 @@ chain_stage:
   stage_name: 研發與原料
   tier: upstream
 primary_chain_position: upstream
-summary_short: 以製造銷售原料藥與賦形劑為主，另提供特用化學品及代工量產服務。
-summary_long: 永日以原料藥與賦形劑的製造銷售為主要業務，2025年度原料藥占營收42%、賦形劑占39%，其他業務占19%。原料藥產品包括Acyclovir與Diclofenac Sodium，賦形劑包括Sodium Starch Glycolate。公司另供應特用化學品，並承接原料藥代工與量產，提供藥品原料及相關製造服務。其直接子公司包括YZP OVERSEA INVESTMENT CO., LTD.及台灣味群工業股份有限公司。
+summary_short: 永日主要銷售原料藥與賦形劑，並提供受託開發及代工服務。
+summary_long: 永日以化學合成方式製造原料藥，並銷售賦形劑。2025年原料藥與賦形劑分別占合併營收42%及39%，台灣味群的食品代工約占18%。永日也供應醫藥中間體與特用化學品，提供受託開發及代工服務。個體財報揭露，永日向永信藥品及Carlsbad Technology銷貨，並向永信天德進貨。2026年永日董事會通過收購一龍化學貿易全數股權，子公司台灣味群另公告擬收購龍杏生技製藥67%股權。
 segments:
 - evidence_ids:
-  - e2
-  id: seg_api
+  - e01
+  - e02
+  id: api
   name: 原料藥
   period: '2025'
   revenue_share_pct: 42
 - evidence_ids:
-  - e3
-  id: seg_excipients
+  - e01
+  id: excipients
   name: 賦形劑
   period: '2025'
   revenue_share_pct: 39
 - evidence_ids:
-  - e4
-  id: seg_other
-  name: 其他
+  - e04
+  id: contract_manufacturing
+  name: 受託開發與製造及代工
   period: '2025'
-  revenue_share_pct: 19
+  revenue_share_pct: null
+- evidence_ids:
+  - e05
+  id: specialty_chemicals
+  name: 特用化學品
+  period: '2025'
+  revenue_share_pct: null
+- evidence_ids:
+  - e07
+  - e08
+  id: food_oem
+  name: 台灣味群食品代工
+  period: '2025'
+  revenue_share_pct: 18
 relations:
-  subsidiaries:
+  customers:
   - as_of: '2025-12-31'
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 直接子公司
+    detail: 原料藥供應
     details:
-    - 直接子公司
-    edge: e017807d90d0f
+    - 原料藥供應
+    edge: e796db0bc92a5
     evidence_level: primary
-    id: org.yzp-oversea-investment-co-ltd
-    name: YZP OVERSEA INVESTMENT CO., LTD.
+    id: org.carlsbad-technology
+    name: CARLSBAD TECHNOLOGY, INC.
     ranking_basis: unranked
     share_basis: null
     share_pct: null
@@ -69,85 +83,412 @@ relations:
   - as_of: '2025-12-31'
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 直接子公司
+    detail: 原料藥供應
     details:
-    - 直接子公司
-    edge: ef4b14e1c12a9
+    - 原料藥供應
+    edge: e18b425e0bdab
     evidence_level: primary
-    id: org.台灣味群工業股份有限公司
+    id: org.yung-shin-pharmaceutical
+    name: 永信藥品工業股份有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  parents:
+  - as_of: '2024-12-31'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 歷史控制關係
+    details:
+    - 歷史控制關係
+    edge: e1175b6be6a6d
+    evidence_level: primary
+    id: tw.3705
+    name: 永信
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  partners:
+  - as_of: 2025-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 產品、原料及生產技術研發合作
+    details:
+    - 產品、原料及生產技術研發合作
+    edge: e460ec71dc41f
+    evidence_level: primary
+    id: org.itri
+    name: 工業技術研究院
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  subsidiaries:
+  - as_of: '2026-11-09'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 食品製造及代工子公司
+    details:
+    - 食品製造及代工子公司
+    - 放棄子公司現金增資認購
+    edge: ec5add5c2a2ab
+    evidence_level: primary
+    id: org.taiwan-weichun
     name: 台灣味群工業股份有限公司
     ranking_basis: unranked
     share_basis: null
     share_pct: null
     weight: 1
+  - as_of: '2026-09-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 海外轉投資控股子公司
+    details:
+    - 海外轉投資控股子公司
+    edge: e8e2efcc6a746
+    evidence_level: primary
+    id: org.yzp-oversea-investment
+    name: YZP OVERSEA INVESTMENT CO., LTD.
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  suppliers:
+  - as_of: '2025-12-31'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 商品供應
+    details:
+    - 商品供應
+    edge: e9acd29486147
+    evidence_level: primary
+    id: org.yung-shin-tiande-shanghai
+    name: 永信天德(上海)藥品貿易有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  transactions:
+  - amount: 新台幣4億元（上限）
+    as_of: '2026-11-26'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 子公司擬以現金收購龍杏股權
+    details:
+    - 子公司擬以現金收購龍杏股權
+    edge: ead075c646b04
+    event_date: '2026-08-06'
+    events:
+    - amount: 新台幣4億元（上限）
+      detail: 子公司擬以現金收購龍杏股權
+      event_date: '2026-08-06'
+    evidence_level: primary
+    id: org.longxing-biotech-pharmaceutical
+    name: 龍杏生技製藥股份有限公司
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: null
+    as_of: '2026-09-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 持有的敏盛資產股份參與股份轉換
+    details:
+    - 持有的敏盛資產股份參與股份轉換
+    edge: e4372e6f7c669
+    event_date: null
+    events:
+    - amount: null
+      detail: 持有的敏盛資產股份參與股份轉換
+      event_date: null
+    evidence_level: primary
+    id: org.min-sheng-healthcare-holdings
+    name: 敏盛醫控股份有限公司
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: 新台幣1,200萬元
+    as_of: '2026-11-09'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 董事會通過收購一龍化學貿易全數股權
+    details:
+    - 董事會通過收購一龍化學貿易全數股權
+    edge: e761fd2ef58c3
+    event_date: '2026-11-09'
+    events:
+    - amount: 新台幣1,200萬元
+      detail: 董事會通過收購一龍化學貿易全數股權
+      event_date: '2026-11-09'
+    evidence_level: primary
+    id: org.yilong-chemical-trading
+    name: 一龍化學貿易股份有限公司
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: 新台幣1,485,399元（使用權資產）
+    as_of: '2025-03-10'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 租賃取得不動產使用權資產
+    details:
+    - 租賃取得不動產使用權資產
+    edge: e65b4e80ffba5
+    event_date: '2025-03-10'
+    events:
+    - amount: 新台幣1,485,399元（使用權資產）
+      detail: 租賃取得不動產使用權資產
+      event_date: '2025-03-10'
+    evidence_level: primary
+    id: org.yung-shin-pharmaceutical
+    name: 永信藥品工業股份有限公司
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+unresolved_mentions:
+- 2025年年報主要銷貨客戶代稱SP、GC、SN，分別占銷貨淨額10.24%、8…
+- 2025年年報主要原料供應商代稱YUNUO、LE CHOU，分別占進貨淨額16…
+- 2024年年報比較表所列供應商WD、NOURYON、YST及客戶AL、CP，交…
+- 受託開發及代工業務的新藥公司與製劑廠，公開資料未揭露名稱。
+- 與永日合作開發特用化學品的國內業者，公開資料未揭露名稱。
 website: http://www.yungzip.com
 tax_id: '56620559'
 incorporated: '1978-06-08'
 listed: '2001-03-20'
-as_of: '2026-10-25'
+as_of: '2026-12-31'
 confidence: ai_cross_checked
 has_research: true
 evidence:
-  tw.4102#e10:
-    locator: 第24頁，附註六（五）採用權益法之投資；直接持股關係另見第66頁附表二
-    published_date: '2026-03-09'
-    publisher: 永日化學工業股份有限公司
-    quote_check: found
-    title: 永日化學工業股份有限公司114年度及113年度個體財務報告
-    url: https://www.yungzip.com/archive/investors/item/財務報告書/202504_個體.pdf
-  tw.4102#e2:
-    locator: 印刷頁69／PDF第72頁，營業比重；末兩欄為114年度金額及百分比
+  tw.4102#e01:
+    locator: 第69頁，營業比重表，114年度金額及百分比
     published_date: null
     publisher: 永日化學工業股份有限公司
     quote_check: found
-    title: 永日化學工業股份有限公司114年度年報
-    url: https://www.yungzip.com/archive/download/item/115年報/股東會年報(尚未適用永續揭露準則).pdf
-  tw.4102#e3:
-    locator: 印刷頁69／PDF第72頁，營業比重；末兩欄為114年度金額及百分比
+    title: 永日化學114年度年報
+    url: https://www.yungzip.com/archive/download/item/115%E5%B9%B4%E5%A0%B1/%E8%82%A1%E6%9D%B1%E6%9C%83%E5%B9%B4%E5%A0%B1%28%E5%B0%9A%E6%9C%AA%E9%81%A9%E7%94%A8%E6%B0%B8%E7%BA%8C%E6%8F%AD%E9%9C%B2%E6%BA%96%E5%89%87%29.pdf
+  tw.4102#e02:
+    locator: 第78頁，產製過程
+    published_date: null
+    publisher: 永日化學工業股份有限公司
+    quote_check: unreachable
+    title: 永日化學114年度年報
+    url: https://doc.twse.com.tw/pdf/2025_4102_20260528F04_20260807_114906.pdf
+  tw.4102#e03:
+    locator: 第26頁，附註六（十四），115年前三季收入細分
+    published_date: '2026-11-09'
+    publisher: 永日化學工業股份有限公司
+    quote_check: found
+    title: 永日化學115年第三季合併財務報告
+    url: https://www.yungzip.com/archive/investors/item/%E8%B2%A1%E5%8B%99%E5%A0%B1%E5%91%8A%E6%9B%B8/202603.pdf
+  tw.4102#e04:
+    locator: 客製化服務主標
     published_date: null
     publisher: 永日化學工業股份有限公司
     quote_check: found
-    title: 永日化學工業股份有限公司114年度年報
-    url: https://www.yungzip.com/archive/download/item/115年報/股東會年報(尚未適用永續揭露準則).pdf
-  tw.4102#e4:
-    locator: 印刷頁69／PDF第72頁，營業比重「其他」列，114年度金額及百分比
-    published_date: null
-    publisher: 永日化學工業股份有限公司
-    quote_check: found
-    title: 永日化學工業股份有限公司114年度年報
-    url: https://www.yungzip.com/archive/download/item/115年報/股東會年報(尚未適用永續揭露準則).pdf
-  tw.4102#e5:
-    locator: 原料藥、賦形劑產品頁
-    published_date: null
-    publisher: 永日化學工業股份有限公司
-    quote_check: found
-    title: Acyclovir
-    url: https://www.yungzip.com/tw/product/81/47
-  tw.4102#e6:
-    locator: 原料藥、賦形劑產品頁
-    published_date: null
-    publisher: 永日化學工業股份有限公司
-    quote_check: found
-    title: Diclofenac Sodium
-    url: https://www.yungzip.com/tw/product/81/56
-  tw.4102#e7:
-    locator: 產品名稱
-    published_date: null
-    publisher: 永日化學工業股份有限公司
-    quote_check: found
-    title: Sodium Starch Glycolate
-    url: https://www.yungzip.com/tw/product/81/89
-  tw.4102#e8:
-    locator: 業務與服務說明
+    title: 客製化服務
+    url: https://www.yungzip.com/tw/product/85/49
+  tw.4102#e05:
+    locator: 關於永日，產品及服務
     published_date: null
     publisher: 永日化學工業股份有限公司
     quote_check: found
     title: 公司簡介
-    url: https://www.yungzip.com/tw/about/14
-  tw.4102#e9:
-    locator: 特用化學品產品表，第一項
+    url: https://www.yungzip.com/tw/about
+  tw.4102#e06:
+    locator: 關於永日，產品及服務
     published_date: null
     publisher: 永日化學工業股份有限公司
     quote_check: found
-    title: 特用化學品
-    url: https://www.yungzip.com/tw/product/82
+    title: 公司簡介
+    url: https://www.yungzip.com/tw/about
+  tw.4102#e07:
+    locator: 第1頁，致股東報告書
+    published_date: null
+    publisher: 永日化學工業股份有限公司
+    quote_check: unreachable
+    title: 永日化學114年度年報
+    url: https://doc.twse.com.tw/pdf/2025_4102_20260528F04_20260807_114906.pdf
+  tw.4102#e08:
+    locator: 第34頁，附註六（十四），114年度味群欄為食品代工，外部收入85,236仟元
+    published_date: '2026-03-09'
+    publisher: 永日化學工業股份有限公司
+    quote_check: not_found
+    title: 永日化學114年度合併財務報告
+    url: https://www.yungzip.com/archive/investors/item/%E8%B2%A1%E5%8B%99%E5%A0%B1%E5%91%8A%E6%9B%B8/202504_%E5%90%88%E4%BD%B5.pdf
+  tw.4102#e09:
+    locator: 產品清單第14項
+    published_date: null
+    publisher: 永日化學工業股份有限公司
+    quote_check: found
+    title: 原料藥、賦形劑
+    url: https://www.yungzip.com/tw/product/81
+  tw.4102#e10:
+    locator: 第78頁，主要產品之重要用途
+    published_date: null
+    publisher: 永日化學工業股份有限公司
+    quote_check: unreachable
+    title: 永日化學114年度年報
+    url: https://doc.twse.com.tw/pdf/2025_4102_20260528F04_20260807_114906.pdf
+  tw.4102#e11:
+    locator: 第1頁，致股東報告書
+    published_date: null
+    publisher: 永日化學工業股份有限公司
+    quote_check: unreachable
+    title: 永日化學114年度年報
+    url: https://doc.twse.com.tw/pdf/2025_4102_20260528F04_20260807_114906.pdf
+  tw.4102#e12:
+    locator: 第39頁，附註七（二）1，商品銷售表永信藥品一列
+    published_date: '2026-03-09'
+    publisher: 永日化學工業股份有限公司
+    quote_check: not_found
+    title: 永日化學114年度個體財務報告
+    url: https://www.yungzip.com/archive/investors/item/%E8%B2%A1%E5%8B%99%E5%A0%B1%E5%91%8A%E6%9B%B8/202504_%E5%80%8B%E9%AB%94.pdf
+  tw.4102#e13:
+    locator: 第39頁，附註七（二）1，商品銷售表C. T. I.一列
+    published_date: '2026-03-09'
+    publisher: 永日化學工業股份有限公司
+    quote_check: not_found
+    title: 永日化學114年度個體財務報告
+    url: https://www.yungzip.com/archive/investors/item/%E8%B2%A1%E5%8B%99%E5%A0%B1%E5%91%8A%E6%9B%B8/202504_%E5%80%8B%E9%AB%94.pdf
+  tw.4102#e14:
+    locator: 問四，永信出貨與合作
+    published_date: '2024-09-30'
+    publisher: Genet觀點
+    quote_check: found
+    title: 永日化學法說會問答紀錄
+    url: https://www.genetinfo.com/investment/featured/item/82648.html
+  tw.4102#e15:
+    locator: 問五，Carlsbad採購
+    published_date: '2024-09-30'
+    publisher: Genet觀點
+    quote_check: found
+    title: 永日化學法說會問答紀錄
+    url: https://www.genetinfo.com/investment/featured/item/82648.html
+  tw.4102#e16:
+    locator: 第39頁，附註七（一），關係人之名稱及關係
+    published_date: '2026-03-09'
+    publisher: 永日化學工業股份有限公司
+    quote_check: found
+    title: 永日化學114年度個體財務報告
+    url: https://www.yungzip.com/archive/investors/item/%E8%B2%A1%E5%8B%99%E5%A0%B1%E5%91%8A%E6%9B%B8/202504_%E5%80%8B%E9%AB%94.pdf
+  tw.4102#e17:
+    locator: 第40頁，附註七（二）2，商品購買表上海天德一列
+    published_date: '2026-03-09'
+    publisher: 永日化學工業股份有限公司
+    quote_check: not_found
+    title: 永日化學114年度個體財務報告
+    url: https://www.yungzip.com/archive/investors/item/%E8%B2%A1%E5%8B%99%E5%A0%B1%E5%91%8A%E6%9B%B8/202504_%E5%80%8B%E9%AB%94.pdf
+  tw.4102#e18:
+    locator: 第77頁，對研發風險的因應對策
+    published_date: null
+    publisher: 永日化學工業股份有限公司
+    quote_check: found
+    title: 永日化學114年度年報
+    url: https://www.yungzip.com/archive/download/item/115%E5%B9%B4%E5%A0%B1/%E8%82%A1%E6%9D%B1%E6%9C%83%E5%B9%B4%E5%A0%B1%28%E5%B0%9A%E6%9C%AA%E9%81%A9%E7%94%A8%E6%B0%B8%E7%BA%8C%E6%8F%AD%E9%9C%B2%E6%BA%96%E5%89%87%29.pdf
+  tw.4102#e19:
+    locator: 附表二，台灣味群期末持股
+    published_date: '2026-11-09'
+    publisher: 永日化學工業股份有限公司
+    quote_check: found
+    title: 永日化學115年第三季合併財務報告
+    url: https://www.yungzip.com/archive/investors/item/%E8%B2%A1%E5%8B%99%E5%A0%B1%E5%91%8A%E6%9B%B8/202603.pdf
+  tw.4102#e20:
+    locator: 附表二，YZP OVERSEA營業項目及期末持股
+    published_date: '2026-11-09'
+    publisher: 永日化學工業股份有限公司
+    quote_check: found
+    title: 永日化學115年第三季合併財務報告
+    url: https://www.yungzip.com/archive/investors/item/%E8%B2%A1%E5%8B%99%E5%A0%B1%E5%91%8A%E6%9B%B8/202603.pdf
+  tw.4102#e21:
+    locator: 第20頁，附註六（九）企業合併
+    published_date: null
+    publisher: 永信國際投資控股股份有限公司
+    quote_check: found
+    title: 永信國際投控113年第二季合併財務報告
+    url: https://www.yungshingroup.com/uploads/images/ir/financial/2024q2.pdf#page=21
+  tw.4102#e22:
+    locator: 第39頁，附註七（一）註1
+    published_date: '2026-03-09'
+    publisher: 永日化學工業股份有限公司
+    quote_check: found
+    title: 永日化學114年度個體財務報告
+    url: https://www.yungzip.com/archive/investors/item/%E8%B2%A1%E5%8B%99%E5%A0%B1%E5%91%8A%E6%9B%B8/202504_%E5%80%8B%E9%AB%94.pdf
+  tw.4102#e23:
+    locator: 公開資訊觀測站重大訊息轉載，第3至4項
+    published_date: '2025-03-11'
+    publisher: 永日化學工業股份有限公司，第一銀行轉載
+    quote_check: found
+    title: 永日董事會通過向關係人租賃取得不動產使用權資產
+    url: https://wealth.firstbank.com.tw/investment-tips/trend-insight/news/news-detail?id=%7B953656FB-6D58-4936-B71C-CC6F6E651FF5%7D
+  tw.4102#e24:
+    locator: 重大訊息第7項第2款
+    published_date: '2026-08-04'
+    publisher: 永日化學工業股份有限公司，鉅亨網轉載
+    quote_check: found
+    title: 永日董事會決議通過放棄認購台灣味群現金增資案
+    url: https://news.cnyes.com/news/id/6558910
+  tw.4102#e25:
+    locator: 重大訊息第7項第6款
+    published_date: '2026-08-04'
+    publisher: 永日化學工業股份有限公司，鉅亨網轉載
+    quote_check: found
+    title: 永日董事會決議通過放棄認購台灣味群現金增資案
+    url: https://news.cnyes.com/news/id/6558910
+  tw.4102#e26:
+    locator: 重大訊息第16項第1款f
+    published_date: '2026-11-09'
+    publisher: 永日化學工業股份有限公司，開放資料查詢整合轉載
+    quote_check: found
+    title: 台灣味群115年第一次現金增資發行新股相關事宜修正公告
+    url: https://www.opendata.vip//stocks/listedCompanyNewsInfo/39234
+  tw.4102#e27:
+    locator: 重大訊息第7項
+    published_date: '2026-08-06'
+    publisher: 永日化學工業股份有限公司，鉅亨網轉載
+    quote_check: found
+    title: 永日代子公司台灣味群公告收購龍杏生技製藥股權
+    url: https://news.cnyes.com/news/print/6562481
+  tw.4102#e28:
+    locator: 重大訊息第3至4項，收購主體、標的與賣方
+    published_date: '2026-11-26'
+    publisher: 永日化學工業股份有限公司，鉅亨網轉載
+    quote_check: found
+    title: 永日代子公司台灣味群公告收購龍杏生技製藥股權修正說明
+    url: https://news.cnyes.com/news/id/6672959
+  tw.4102#e29:
+    locator: 重大訊息第7項，付款條件
+    published_date: '2026-11-26'
+    publisher: 永日化學工業股份有限公司，鉅亨網轉載
+    quote_check: found
+    title: 永日代子公司台灣味群公告收購龍杏生技製藥股權修正說明
+    url: https://news.cnyes.com/news/id/6672959
+  tw.4102#e30:
+    locator: 第35頁，附註十一，重大之期後事項
+    published_date: '2026-11-09'
+    publisher: 永日化學工業股份有限公司
+    quote_check: found
+    title: 永日化學115年第三季合併財務報告
+    url: https://www.yungzip.com/archive/investors/item/%E8%B2%A1%E5%8B%99%E5%A0%B1%E5%91%8A%E6%9B%B8/202603.pdf
+  tw.4102#e31:
+    locator: 附表一，股票期末持有明細及註1
+    published_date: '2026-11-09'
+    publisher: 永日化學工業股份有限公司
+    quote_check: found
+    title: 永日化學115年第三季合併財務報告
+    url: https://www.yungzip.com/archive/investors/item/%E8%B2%A1%E5%8B%99%E5%A0%B1%E5%91%8A%E6%9B%B8/202603.pdf
+  tw.4102#e32:
+    locator: 附表一，敏盛醫控期末持有明細
+    published_date: '2026-11-09'
+    publisher: 永日化學工業股份有限公司
+    quote_check: found
+    title: 永日化學115年第三季合併財務報告
+    url: https://www.yungzip.com/archive/investors/item/%E8%B2%A1%E5%8B%99%E5%A0%B1%E5%91%8A%E6%9B%B8/202603.pdf

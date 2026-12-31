@@ -26,23 +26,53 @@ chain_stage:
   stage_name: 面板與模組
   tier: midstream
 primary_chain_position: midstream
-summary_short: 設計、製造及銷售觸控面板，並提供觸控顯示貼合與客製服務。
-summary_long: 富晶通以電阻式及電容式觸控面板的設計、製造與銷售為主要業務，2025年觸控面板占營收99.84%，其他業務占0.16%。產品涵蓋薄膜式與純玻璃式投射電容觸控面板，另提供觸控面板與LCM貼合及整合方案，也可依需求訂製觸控面板。中環股份有限公司為其最終母公司。翊光電子為其持股66.67%的子公司，自2026年8月起納入合併財務報表。
+summary_short: 設計製造客製化觸控面板與全貼合模組，並透過子公司翊光電子經營儲存裝置業務。
+summary_long: 富晶通設計、製造及銷售觸控面板，2025年觸控面板占營收99.84%。主要產品為投射式電容觸控面板與全貼合模組，並提供液晶模組貼合與客製化服務，應用於工業控制、醫療、車用、船舶及航空設備。公司於2025年關閉部分電阻式觸控面板產線。2026年8月，富晶通以新台幣2,000萬元參與翊光電子現金增資，取得66.67%股權及控制權，合併業務納入隨身碟、記憶卡及固態硬碟。中環為最終母公司，也是富晶通的商品供應商與華亞廠房出租方。
 segments:
 - evidence_ids:
-  - e2
-  id: seg_touch
-  name: 觸控面板
+  - e01
+  - e04
+  id: touch
+  name: 觸控面板與貼合模組
   period: '2025'
   revenue_share_pct: 99.84
 - evidence_ids:
-  - e2
-  id: seg_other
+  - e02
+  id: other
   name: 其他
   period: '2025'
   revenue_share_pct: 0.16
+- evidence_ids:
+  - e12
+  - e14
+  - e15
+  - e16
+  id: storage
+  name: 記憶體與儲存裝置（翊光電子）
+  period: 2026年前三季
+  revenue_share_pct: 26
+main_theme: theme.ev
+themes:
+- also: []
+  stage: parts
+  theme: theme.ev
+  tier: midstream
 relations:
   competitors:
+  - as_of: 2026-04
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 觸控面板市場競爭
+    details:
+    - 觸控面板市場競爭
+    edge: ea279fd17d0c8
+    evidence_level: primary
+    id: cn.002456
+    name: 歐菲光OFILM
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
   - as_of: 2026-05
     confidence: ai_cross_checked
     counterparty_shares: []
@@ -53,6 +83,20 @@ relations:
     evidence_level: primary
     id: tw.4729
     name: 熒茂
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2018-04
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 工控用觸控面板
+    details:
+    - 工控用觸控面板
+    edge: e7663ef959913
+    evidence_level: primary
+    id: tw.5220
+    name: 萬達光電
     ranking_basis: unranked
     share_basis: null
     share_pct: null
@@ -72,6 +116,20 @@ relations:
     share_pct: null
     weight: 1
   customers:
+  - as_of: '2010-01-04'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 四線電阻式觸控面板代工
+    details:
+    - 四線電阻式觸控面板代工
+    edge: eccdc78dc8116
+    evidence_level: primary
+    id: org.fcl-components
+    name: FCL COMPONENTS LIMITED
+    ranking_basis: disclosed
+    share_basis: revenue
+    share_pct: 40
+    weight: 1
   - as_of: '2025-12-31'
     confidence: ai_cross_checked
     counterparty_shares: []
@@ -102,89 +160,347 @@ relations:
     share_basis: null
     share_pct: null
     weight: 2
-  subsidiaries:
-  - as_of: 2026-09
+  partners:
+  - as_of: 2000-11
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 持股66.67%的子公司
+    detail: 創立合資與觸控面板技術移轉
     details:
-    - 持股66.67%的子公司
-    edge: eb7ecafd4c59f
+    - 創立合資與觸控面板技術移轉
+    edge: ed6a3fc164a5b
     evidence_level: primary
-    id: org.翊光電子股份有限公司
+    id: org.fcl-components
+    name: FCL COMPONENTS LIMITED
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  subsidiaries:
+  - as_of: '2026-09-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 記憶體與儲存裝置子公司
+    details:
+    - 記憶體與儲存裝置子公司
+    edge: ec2683e2363f9
+    evidence_level: primary
+    id: org.yiguang-electronics
     name: 翊光電子股份有限公司
     ranking_basis: unranked
     share_basis: null
     share_pct: null
     weight: 1
+  suppliers:
+  - as_of: '2025-12-31'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 關係人商品供應
+    details:
+    - 關係人商品供應
+    edge: e87ce5b288799
+    evidence_level: primary
+    id: tw.2323
+    name: 中環
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  transactions:
+  - amount: 新台幣20,000,000元
+    as_of: '2026-08-10'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 參與翊光電子現金增資
+    details:
+    - 參與翊光電子現金增資
+    edge: e1290b4e2bca7
+    event_date: '2026-08-06'
+    events:
+    - amount: 新台幣20,000,000元
+      detail: 參與翊光電子現金增資
+      event_date: '2026-08-06'
+    evidence_level: primary
+    id: org.yiguang-electronics
+    name: 翊光電子股份有限公司
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: 新台幣3,128,747元
+    as_of: '2025-08-07'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 取得員工停車場使用權
+    details:
+    - 取得員工停車場使用權
+    - 變更華亞廠房租約並縮減承租面積
+    edge: e9a9cca9b656d
+    event_date: '2024-11-07'
+    events:
+    - amount: 新台幣27,425,714元
+      detail: 變更華亞廠房租約並縮減承租面積
+      event_date: '2025-08-07'
+    - amount: 新台幣3,128,747元
+      detail: 取得員工停車場使用權
+      event_date: '2024-11-07'
+    evidence_level: primary
+    id: tw.2323
+    name: 中環
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+unresolved_mentions:
+- 2025年度年報匿名列示的觸控面板客戶A、B、C、D、E
+- 2025年度年報匿名列示的覆蓋玻璃供應商A、液晶顯示模組供應商B及軟性印刷電路…
+- 日本ITO導電薄膜供應商
+- 日本停車場設備客戶
+- 歐洲醫療設備客戶
 website: https://www.transtouch.com.tw/
 tax_id: '70791435'
 incorporated: '2000-11-27'
 listed: '2010-04-28'
-as_of: '2026-10-24'
+as_of: '2026-12-31'
 confidence: ai_cross_checked
 has_research: true
 evidence:
-  tw.3623#e10:
-    locator: 富晶通3623之9月營收資料，備註
-    published_date: '2026-10-12'
-    publisher: MoneyDJ理財網
-    quote_check: found
-    title: 富晶通115年9月營收7494萬、年增210.79%
-    url: https://www.moneydj.com/KMDJ/news/newsviewer.aspx?a=6bf12140-3b12-464c-b0f2-804d89db421a
-  tw.3623#e2:
-    locator: 印刷頁74，肆、營運概況／營業比重；114年度欄
+  tw.3623#e01:
+    locator: 第73頁，營業比重
     published_date: '2026-04-30'
     publisher: 富晶通科技股份有限公司
     quote_check: found
-    title: 富晶通114年度年報
-    url: https://www.transtouch.com.tw/doc/%E5%B9%B4%E5%A0%B1_2026.pdf
-  tw.3623#e3:
-    locator: 印刷頁74，公司目前之商品（服務）項目
+    title: 富晶通科技股份有限公司114年度年報
+    url: https://www.transtouch.com.tw/doc/%E5%B9%B4%E5%A0%B1_2026.pdf#page=78
+  tw.3623#e02:
+    locator: 第73頁，營業比重
     published_date: '2026-04-30'
     publisher: 富晶通科技股份有限公司
     quote_check: found
-    title: 富晶通114年度年報
-    url: https://www.transtouch.com.tw/doc/%E5%B9%B4%E5%A0%B1_2026.pdf
-  tw.3623#e4:
-    locator: Product，薄膜式產品標題
-    published_date: null
-    publisher: 富晶通科技股份有限公司
+    title: 富晶通科技股份有限公司114年度年報
+    url: https://www.transtouch.com.tw/doc/%E5%B9%B4%E5%A0%B1_2026.pdf#page=78
+  tw.3623#e03:
+    locator: 股東會報導，投射式電容觸控面板
+    published_date: '2026-06-18'
+    publisher: 工商時報，富聯網刊載
     quote_check: found
-    title: Transtouch Technology Inc. — Product
-    url: https://www.transtouch.com.tw/?lang=en
-  tw.3623#e5:
-    locator: Product，玻璃式產品標題
-    published_date: null
-    publisher: 富晶通科技股份有限公司
-    quote_check: found
-    title: Transtouch Technology Inc. — Product
-    url: https://www.transtouch.com.tw/?lang=en
-  tw.3623#e6:
-    locator: 印刷頁74，公司目前之商品（服務）項目
+    title: 《光電股》富晶通 下半年拉貨動能向上
+    url: https://ww2.money-link.com.tw/realtimenews/NewsContent.aspx?PU=1002&SN=6211472001
+  tw.3623#e04:
+    locator: 第73頁，公司目前之商品（服務）項目
     published_date: '2026-04-30'
     publisher: 富晶通科技股份有限公司
     quote_check: found
-    title: 富晶通114年度年報
-    url: https://www.transtouch.com.tw/doc/%E5%B9%B4%E5%A0%B1_2026.pdf
-  tw.3623#e7:
-    locator: 產品解決方案／客製化服務
+    title: 富晶通科技股份有限公司114年度年報
+    url: https://www.transtouch.com.tw/doc/%E5%B9%B4%E5%A0%B1_2026.pdf#page=78
+  tw.3623#e05:
+    locator: 第13頁，公司沿革
+    published_date: '2026-03-05'
+    publisher: 富晶通科技股份有限公司
+    quote_check: found
+    title: 富晶通科技股份有限公司民國114年度及113年度財務報告暨會計師查核報告
+    url: https://www.transtouch.com.tw/doc/2025Q4.pdf#page=13
+  tw.3623#e06:
+    locator: 產品解決方案，客製化服務
     published_date: null
     publisher: 富晶通科技股份有限公司
     quote_check: found
     title: 富晶通科技股份有限公司官網
     url: https://www.transtouch.com.tw/
-  tw.3623#e8:
-    locator: 印刷頁28，附註七、關係人交易／關係人之名稱及關係
-    published_date: '2026-08-06'
+  tw.3623#e07:
+    locator: 既有觸控業務段
+    published_date: '2026-12-03'
+    publisher: MoneyDJ理財網
+    quote_check: found
+    title: 富晶通工控記憶體拚明年Q3放量，航太出貨續增
+    url: https://www.moneydj.com/KMDJ/News/NewsViewer.aspx?a=72325fc5-1a55-46d8-bcda-935442317ca6
+  tw.3623#e08:
+    locator: 股東會報導，電阻式產線
+    published_date: '2026-06-18'
+    publisher: 工商時報，富聯網刊載
+    quote_check: found
+    title: 《光電股》富晶通 下半年拉貨動能向上
+    url: https://ww2.money-link.com.tw/realtimenews/NewsContent.aspx?PU=1002&SN=6211472001
+  tw.3623#e09:
+    locator: 第80頁，部分關鍵原物料仰賴進口
+    published_date: '2026-04-30'
     publisher: 富晶通科技股份有限公司
     quote_check: found
-    title: 富晶通115年第二季財務報告暨會計師核閱報告
-    url: https://www.transtouch.com.tw/doc/2026Q2.pdf
-  tw.3623#e9:
-    locator: 印刷頁31，附註十一、重大之期後事項
-    published_date: '2026-08-06'
+    title: 富晶通科技股份有限公司114年度年報
+    url: https://www.transtouch.com.tw/doc/%E5%B9%B4%E5%A0%B1_2026.pdf#page=85
+  tw.3623#e10:
+    locator: 產品解決方案，薄膜式電容式觸控
+    published_date: null
     publisher: 富晶通科技股份有限公司
     quote_check: found
-    title: 富晶通115年第二季財務報告暨會計師核閱報告
-    url: https://www.transtouch.com.tw/doc/2026Q2.pdf
+    title: 富晶通科技股份有限公司官網
+    url: https://www.transtouch.com.tw/?lang=cht
+  tw.3623#e11:
+    locator: 第37頁，關係人交易，母公司與最終控制者
+    published_date: '2026-03-05'
+    publisher: 富晶通科技股份有限公司
+    quote_check: found
+    title: 富晶通科技股份有限公司民國114年度及113年度財務報告暨會計師查核報告
+    url: https://www.transtouch.com.tw/doc/2025Q4.pdf#page=37
+  tw.3623#e12:
+    locator: 第48頁，附註六（三十三）企業合併
+    published_date: '2026-11-16'
+    publisher: 中環股份有限公司，FinancialFilings申報文件轉載
+    quote_check: unreachable
+    title: 中環股份有限公司及子公司115年第3季合併財務報告
+    url: https://financialfilings.com/filings/cmc-2323/interim-quarterly-report/2026/76307564/
+  tw.3623#e13:
+    locator: 第15至16頁，合併財務報告編製個體及說明註3
+    published_date: '2026-11-16'
+    publisher: 中環股份有限公司
+    quote_check: found
+    title: 中環股份有限公司及子公司115年第3季合併財務報告
+    url: https://www.cmcnet.com.tw/files/20261208173840551.pdf#page=15
+  tw.3623#e14:
+    locator: 首段，新增記憶體業務收入
+    published_date: '2026-11-26'
+    publisher: 時報資訊，元大證券刊載
+    quote_check: not_found
+    title: 《光電股》富晶通跨足記憶體效益發酵 明年營收拚增雙位數
+    url: https://www.yuanta.com.tw/eYuanta/securiti/News/GetAPItem?Type=StockTodayNews&id=202611260102101
+  tw.3623#e15:
+    locator: 第18頁，富晶通115年前三季綜合損益表
+    published_date: '2026-11-16'
+    publisher: 中環股份有限公司
+    quote_check: found
+    title: 中環股份有限公司及子公司115年第3季合併財務報告
+    url: https://www.cmcnet.com.tw/files/20261208173840551.pdf#page=18
+  tw.3623#e16:
+    locator: 翊光電子產品段
+    published_date: '2026-11-25'
+    publisher: MoneyDJ理財網
+    quote_check: found
+    title: 富晶通增記憶體業務驅動成長，2027營運看旺
+    url: https://5850web.moneydj.com/z/zf/zufzVIP_94BFB8B5-DF0F-4C37-9CD4-85B33ECF90EB_E_.djhtm
+  tw.3623#e17:
+    locator: 第38頁，與關係人間之重大交易事項，進貨說明
+    published_date: '2026-03-05'
+    publisher: 富晶通科技股份有限公司
+    quote_check: found
+    title: 富晶通科技股份有限公司民國114年度及113年度財務報告暨會計師查核報告
+    url: https://www.transtouch.com.tw/doc/2025Q4.pdf#page=38
+  tw.3623#e18:
+    locator: 第38頁，商品購買表，114年度及113年度
+    published_date: '2026-03-05'
+    publisher: 富晶通科技股份有限公司
+    quote_check: found
+    title: 富晶通科技股份有限公司民國114年度及113年度財務報告暨會計師查核報告
+    url: https://www.transtouch.com.tw/doc/2025Q4.pdf#page=38
+  tw.3623#e19:
+    locator: 第5頁，公司簡介
+    published_date: null
+    publisher: 富晶通科技股份有限公司
+    quote_check: found
+    title: 富晶通科技永續報告書
+    url: https://www.transtouch.com.tw/doc/CSR2024.pdf#page=5
+  tw.3623#e20:
+    locator: 富晶通資本額5億，年營業額20億
+    published_date: '2000-08-21'
+    publisher: iThome
+    quote_check: found
+    title: 中環、富士通高見澤合資成立富晶通，進軍觸控式面版
+    url: https://www.ithome.com.tw/news/4704
+  tw.3623#e21:
+    locator: 代工關係與營收比重段
+    published_date: '2010-01-04'
+    publisher: 鉅亨網
+    quote_check: found
+    title: 中環轉投資富晶科技通過上櫃審議 預計最快3月掛牌交易
+    url: https://news.cnyes.com/news/id/2842395
+  tw.3623#e22:
+    locator: 第4頁，Equity Method Affiliate
+    published_date: null
+    publisher: FUJITSU COMPONENT LIMITED
+    quote_check: found
+    title: Fujitsu Component Environmental Report 2010
+    url: https://www.fcl-components.com/downloads/MICRO/fcl/environment/eco-report2010-en.pdf#page=4
+  tw.3623#e23:
+    locator: 重大訊息第3項，使用權資產金額
+    published_date: '2024-11-07'
+    publisher: 公開資訊觀測站，MoneyDJ理財網轉載
+    quote_check: found
+    title: 富晶通董事會通過向母公司中環租賃桃園巿龜山區不動產使用權資產，計約313萬元
+    url: https://www.moneydj.com/KMDJ/news/newsviewer.aspx?a=1eec658a-6328-4d8d-9922-852e85aaef83
+  tw.3623#e24:
+    locator: 重大訊息第1項，交易標的
+    published_date: '2024-11-07'
+    publisher: 公開資訊觀測站，MoneyDJ理財網轉載
+    quote_check: found
+    title: 富晶通董事會通過向母公司中環租賃桃園巿龜山區不動產使用權資產，計約313萬元
+    url: https://www.moneydj.com/KMDJ/news/newsviewer.aspx?a=1eec658a-6328-4d8d-9922-852e85aaef83
+  tw.3623#e25:
+    locator: 重大訊息第5項，變更後的使用權資產金額
+    published_date: '2025-08-07'
+    publisher: 公開資訊觀測站，MoneyDJ理財網轉載
+    quote_check: found
+    title: 富晶通 公告本公司董事會通過向關係人租賃取得不動產使用權資產(變更租賃契約)
+    url: https://www.moneydj.com/KMDJ/news/newsviewer.aspx?a=f37b7bbc-4d70-4210-96cb-45d7736fad42
+  tw.3623#e26:
+    locator: 第39頁，關係人交易，租賃交易
+    published_date: '2026-03-05'
+    publisher: 富晶通科技股份有限公司
+    quote_check: found
+    title: 富晶通科技股份有限公司民國114年度及113年度財務報告暨會計師查核報告
+    url: https://www.transtouch.com.tw/doc/2025Q4.pdf#page=39
+  tw.3623#e27:
+    locator: 重大訊息，交易單位數量，變更後
+    published_date: '2025-08-07'
+    publisher: 公開資訊觀測站，nStock轉載
+    quote_check: not_found
+    title: 富晶通公告董事會通過變更租賃契約
+    url: https://www.nstock.tw/news/article_m?id=343721
+  tw.3623#e28:
+    locator: 重大訊息第5項，交易數量及總金額
+    published_date: '2026-01-22'
+    publisher: 公開資訊觀測站，MoneyDJ理財網轉載
+    quote_check: found
+    title: 富晶通114/8/5~115/1/22處分中華電554張，交易總額約6887萬元
+    url: https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=b167ed02-9358-41dd-8931-419027d506d1
+  tw.3623#e29:
+    locator: 重大訊息第1至2項，證券名稱及交易日期
+    published_date: '2026-01-22'
+    publisher: 公開資訊觀測站，第一銀行轉載
+    quote_check: found
+    title: 富晶通 公告本公司一年內累積處分同一有價證券達實收資本額20%
+    url: https://wealth.firstbank.com.tw/investment-tips/trend-insight/news/news-detail?id=%7B4A532532-BE22-4510-A7BF-E22AB6FAC420%7D
+  tw.3623#e30:
+    locator: 重大訊息第5項，交易數量、每單位價格及交易總金額
+    published_date: '2026-08-06'
+    publisher: 公開資訊觀測站，MoneyDJ理財網轉載
+    quote_check: found
+    title: 富晶通取得翊光普通股200萬股，計2000萬元
+    url: https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=413c1574-6441-45e6-b0c9-a3984386498d
+  tw.3623#e31:
+    locator: 既有觸控面板業務段
+    published_date: '2026-11-26'
+    publisher: 時報資訊，nStock刊載
+    quote_check: found
+    title: 《光電股》富晶通跨足記憶體效益發酵 明年營收拚增雙位數
+    url: https://www.nstock.tw/news/article_c?id=20261126-055205520000
+  tw.3623#e32:
+    locator: 股東會報導，電動車與船舶應用
+    published_date: '2026-06-18'
+    publisher: 工商時報，富聯網刊載
+    quote_check: found
+    title: 《光電股》富晶通 下半年拉貨動能向上
+    url: https://ww2.money-link.com.tw/realtimenews/NewsContent.aspx?PU=1002&SN=6211472001
+  tw.3623#e33:
+    locator: 第81頁，觸控面板市場競爭
+    published_date: '2026-04-30'
+    publisher: 富晶通科技股份有限公司
+    quote_check: found
+    title: 富晶通科技股份有限公司114年度年報
+    url: https://www.transtouch.com.tw/doc/%E5%B9%B4%E5%A0%B1_2026.pdf#page=86
+  tw.3623#e34:
+    locator: 年報封面，公司全名
+    published_date: '2026-04-02'
+    publisher: 深圳證券交易所
+    quote_check: found
+    title: 歐菲光集團股份有限公司2025年年度報告
+    url: https://disc.static.szse.cn/download/disc/disk03/finalpage/2026-04-02/d09dc213-50fd-4b43-98f0-9f07a3efc7be.PDF

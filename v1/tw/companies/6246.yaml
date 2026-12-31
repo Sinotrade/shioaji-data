@@ -29,26 +29,38 @@ chain_stage:
   stage_name: 玻璃、光學膜、驅動 IC
   tier: upstream
 primary_chain_position: upstream
-summary_short: 主要製造銷售LED光源條、背光與LCD模組，另提供車用主板、AI系統服務及建材。
-summary_long: 臺龍以顯示器零部件為主要業務，產品包括LED光源條、背光與LCD模組，並提供全貼合加工。光源條應用涵蓋消費電子、工控、醫療及車載等領域，顯示模組則涵蓋車用與工控顯示。公司亦供應汽車開關、車門鎖及充電指示相關主板，並引進販售ASA科技塑鋼浪板與屋瓦。另提供AI虛擬客服、數字人互動應用及專業智慧助理等系統服務。主要製造子公司包括台龍電子(昆山)有限公司及東莞華龍電子有限公司，分別從事光源組與背光模組等產品產銷。
+summary_short: 主要製售顯示器用LED光源條、背光及液晶模組，提供光學全貼合加工。
+summary_long: 臺龍的主要收入來自顯示器零組件。依公司法說會揭露的金額，2025年前三季LED光源條約占合併營收六成，背光及液晶模組約占四成。台龍電子（昆山）生產LED光源條及從事表面黏著組裝，供應京東方體系筆電與平板電腦的背光模組。東莞華龍負責背光模組、液晶模組及觸控貼合，產品涵蓋工業控制與車載顯示。集團另研發具區域調光功能的Mini LED燈源板，在臺灣發展AI應用系統服務，並販售ASA科技塑鋼浪板及屋瓦。
 segments:
 - evidence_ids:
-  - e7
-  id: seg_lightbar
-  name: 光源條
-  period: 2025-01至2025-09
+  - e03
+  id: lightbar
+  name: LED光源條
+  period: 2025年前三季
+  revenue_share_pct: 59.7
+- evidence_ids:
+  - e03
+  id: display_modules
+  name: 背光及液晶模組
+  period: 2025年前三季
+  revenue_share_pct: 40.19
+- evidence_ids:
+  - e03
+  id: other
+  name: 其他產品及服務
+  period: 2025年前三季
+  revenue_share_pct: 0.11
+- evidence_ids:
+  - e10
+  id: ai_services
+  name: AI應用系統服務
+  period: null
   revenue_share_pct: null
 - evidence_ids:
-  - e7
-  id: seg_display_modules
-  name: 背光及LCD模組
-  period: 2025-01至2025-09
-  revenue_share_pct: null
-- evidence_ids:
-  - e7
-  id: seg_other
-  name: 其他
-  period: 2025-01至2025-09
+  - e11
+  id: building_materials
+  name: ASA科技塑鋼浪板及屋瓦
+  period: null
   revenue_share_pct: null
 main_theme: theme.ev
 themes:
@@ -56,14 +68,133 @@ themes:
   stage: parts
   theme: theme.ev
   tier: midstream
+- also: []
+  stage: display
+  theme: theme.mini_led
+  tier: downstream
 relations:
+  competitors:
+  - as_of: '2024-05-27'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 中小尺寸背光模組
+    details:
+    - 中小尺寸背光模組
+    edge: e104cb90d84a5
+    evidence_level: primary
+    id: tw.5371
+    name: 中強光電股份有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2024-05-27'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 中小尺寸背光模組
+    details:
+    - 中小尺寸背光模組
+    edge: e1cf398522db4
+    evidence_level: primary
+    id: tw.6176
+    name: 瑞儀
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  customers:
+  - as_of: '2024-05-27'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 筆電及平板背光用LED光源條
+    details:
+    - 筆電及平板背光用LED光源條
+    edge: e9c0d64eb0492
+    evidence_level: primary
+    id: cn.000725
+    name: BOE
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2014-12-31'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 歷史銷貨往來
+    details:
+    - 歷史銷貨往來
+    edge: e187a60d86d3a
+    evidence_level: primary
+    id: tw.2409
+    name: 友達
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2014-12-31'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 歷史銷貨往來
+    details:
+    - 歷史銷貨往來
+    edge: ee8f17e83c079
+    evidence_level: primary
+    id: tw.3481
+    name: 群創
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2024-05-27'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 東莞華龍顯示模組產品
+    details:
+    - 東莞華龍顯示模組產品
+    edge: e80fa283d5b4e
+    evidence_level: primary
+    id: tw.6116
+    name: 彩晶
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  partners:
+  - as_of: '2026-06-24'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: LED光源條業務合作
+    details:
+    - LED光源條業務合作
+    edge: ef1ac7fa5ab40
+    evidence_level: primary
+    id: org.nichia
+    name: 日亞化學
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2024-05-27'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 車載前裝顯示模組對接
+    details:
+    - 車載前裝顯示模組對接
+    edge: e3283b25213b8
+    evidence_level: primary
+    id: tw.3481
+    name: 群創
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
   subsidiaries:
   - as_of: '2025-12-31'
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 間接製造子公司
+    detail: 東莞背光及顯示模組子公司
     details:
-    - 間接製造子公司
+    - 東莞背光及顯示模組子公司
     edge: e7c23cec6695f
     evidence_level: primary
     id: org.dongguan-hualong-electronics
@@ -75,12 +206,12 @@ relations:
   - as_of: '2025-12-31'
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 直接投資子公司
+    detail: 薩摩亞投資子公司
     details:
-    - 直接投資子公司
-    edge: e280fcebc25dc
+    - 薩摩亞投資子公司
+    edge: e5c493dc3eefe
     evidence_level: primary
-    id: org.gold-record-investments-samoa
+    id: org.gold-record-investments
     name: Gold Record Investments Limited (Samoa)
     ranking_basis: unranked
     share_basis: null
@@ -89,9 +220,9 @@ relations:
   - as_of: '2025-12-31'
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 直接子公司
+    detail: 香港電子零件買賣子公司
     details:
-    - 直接子公司
+    - 香港電子零件買賣子公司
     edge: ee40c4cecd07d
     evidence_level: primary
     id: org.hexel-electronic
@@ -103,12 +234,12 @@ relations:
   - as_of: '2025-12-31'
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 間接投資子公司
+    detail: 薩摩亞間接投資子公司
     details:
-    - 間接投資子公司
-    edge: e67b1eb8b5872
+    - 薩摩亞間接投資子公司
+    edge: e48842abd80f3
     evidence_level: primary
-    id: org.sunrise-explorer-samoa
+    id: org.sunrise-explorer
     name: Sunrise Explorer Ltd. (Samoa)
     ranking_basis: unranked
     share_basis: null
@@ -117,12 +248,12 @@ relations:
   - as_of: '2025-12-31'
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 間接製造子公司
+    detail: 昆山光源條及表面黏著組裝子公司
     details:
-    - 間接製造子公司
-    edge: ef38c5fd5aba9
+    - 昆山光源條及表面黏著組裝子公司
+    edge: e5034263f9aef
     evidence_level: primary
-    id: org.tai-lon-electronics-kunshan
+    id: org.tai-lon-kunshan
     name: 台龍電子(昆山)有限公司
     ranking_basis: unranked
     share_basis: null
@@ -131,106 +262,356 @@ relations:
   - as_of: '2025-12-31'
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 間接製造子公司
+    detail: 蘇州光源組產銷子公司
     details:
-    - 間接製造子公司
-    edge: e06a00bd2b8b9
+    - 蘇州光源組產銷子公司
+    edge: ee48efbf05e39
     evidence_level: primary
-    id: org.tai-lon-electronics-suzhou
+    id: org.tai-lon-suzhou
     name: 台龍電子(蘇州)有限公司
     ranking_basis: unranked
     share_basis: null
     share_pct: null
     weight: 1
+  suppliers:
+  - as_of: '2024-05-27'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: LED光源條原料
+    details:
+    - LED光源條原料
+    edge: ec9aef500b5cd
+    evidence_level: primary
+    id: tw.2393
+    name: 億光
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2024-05-27'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 液晶模組用LCD面板
+    details:
+    - 液晶模組用LCD面板
+    edge: e61679140ac6b
+    evidence_level: primary
+    id: tw.2409
+    name: 友達
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2012-12-31'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 歷史進貨往來
+    details:
+    - 歷史進貨往來
+    edge: ee7527c2d9d0d
+    evidence_level: primary
+    id: tw.2499
+    name: 東貝光電科技股份有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2024-05-27'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 液晶模組用LCD面板
+    details:
+    - 液晶模組用LCD面板
+    edge: edae210169dcf
+    evidence_level: primary
+    id: tw.6116
+    name: 彩晶
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  transactions:
+  - amount: USD9,408,774.50元
+    as_of: '2026-11-11'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 全資子公司減資彌補虧損
+    details:
+    - 全資子公司減資彌補虧損
+    - 全資子公司決議擬辦現金減資
+    edge: e742a22b9483b
+    event_date: '2026-05-12'
+    events:
+    - amount: USD4,700,000元
+      detail: 全資子公司決議擬辦現金減資
+      event_date: '2026-11-11'
+    - amount: USD9,408,774.50元
+      detail: 全資子公司減資彌補虧損
+      event_date: '2026-05-12'
+    evidence_level: primary
+    id: org.gold-record-investments
+    name: Gold Record Investments Limited (Samoa)
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+unresolved_mentions:
+- 2025年度合併財報以B集團、C集團、E集團及F集團列示重要客戶，未揭露對應名…
+- 車載電子產品所供應的中國終端車企，官網以中國前三大車企描述，該頁未逐一具名。
+- 2025年法說會提及的臺灣及中國大陸背光模組廠與面板廠，該頁未逐一具名。
+- 昆山子公司的光通訊類PCBA打件客戶未具名。
+- 候選線索所稱LED為零組件類別，未指明供應商。
 website: www.tai-lon.com
 tax_id: '12386388'
 incorporated: '1982-11-13'
 listed: '2003-06-18'
-as_of: '2026-10-25'
+as_of: '2026-12-31'
 confidence: ai_cross_checked
 has_research: true
 evidence:
+  tw.6246#e03:
+    locator: 第10頁，年度合併營收，2025/Q3欄
+    published_date: '2025-12-24'
+    publisher: 臺龍電子股份有限公司
+    quote_check: found
+    title: 2025年Q4法人說明會
+    url: https://www.tai-lon.com/proimages/investors/05_Director/09_EarningsCall/2025Q4_TTFIC_Investor_Conference_TC.pdf#page=10
+  tw.6246#e04:
+    locator: 第6頁，全球據點
+    published_date: '2025-12-24'
+    publisher: 臺龍電子股份有限公司
+    quote_check: found
+    title: 2025年Q4法人說明會
+    url: https://www.tai-lon.com/proimages/investors/05_Director/09_EarningsCall/2025Q4_TTFIC_Investor_Conference_TC.pdf#page=6
+  tw.6246#e05:
+    locator: 平面顯示器產業鏈
+    published_date: null
+    publisher: 證券櫃檯買賣中心
+    quote_check: found
+    title: 個體公司所屬產業鏈－6246臺龍
+    url: https://ic.tpex.org.tw/company_chain.php?stk_code=6246
+  tw.6246#e06:
+    locator: LCM組立
+    published_date: null
+    publisher: 臺龍電子股份有限公司
+    quote_check: found
+    title: 顯示器零部件事業體
+    url: https://www.tai-lon.com/DisplayComponentsBusinessUnit.html
+  tw.6246#e07:
+    locator: 第28頁，客戶合約收入之細分，114年度及113年度欄
+    published_date: '2026-03-10'
+    publisher: 臺龍電子股份有限公司
+    quote_check: found
+    title: 114及113年度合併財務報告
+    url: https://www.tai-lon.com/proimages/investors/02_Financial/05_FinancialStatement/%E8%87%BA%E9%BE%8D_114%E5%B9%B4Q4%E5%90%88%E4%BD%B5%E8%B2%A1%E5%A0%B1-FIN.pdf#page=28
+  tw.6246#e08:
+    locator: 第7頁，114年度營業報告書，背光模組
+    published_date: null
+    publisher: 臺龍電子股份有限公司
+    quote_check: found
+    title: 115年股東常會議事錄及附件
+    url: https://www.tai-lon.com/proimages/investors/04_Shareholders/03_ConferenceMinutes/6246%E8%87%BA%E9%BE%8D115%E5%B9%B4%E8%82%A1%E6%9D%B1%E5%B8%B8%E6%9C%83-%E8%AD%B0%E4%BA%8B%E9%8C%84%E5%8A%A0%E9%99%84%E4%BB%B6.pdf
+  tw.6246#e09:
+    locator: 市場及產銷概況，競爭利基
+    published_date: '2024-05-27'
+    publisher: 臺龍電子股份有限公司
+    quote_check: found
+    title: 112年度年報
+    url: https://www.tai-lon.com/proimages/investors/04_Shareholders/04_AnnualReport/1130614-%E8%87%BA%E9%BE%8D_112%E5%B9%B4%E5%A0%B1_0613.pdf
   tw.6246#e10:
-    locator: 第14頁，四(三)2，Gold Record投資子公司列
-    published_date: '2026-03-10'
+    locator: 公司介紹
+    published_date: null
     publisher: 臺龍電子股份有限公司
     quote_check: found
-    title: 臺龍電子股份有限公司及子公司民國114及113年度合併財務報告
-    url: https://www.tai-lon.com/proimages/investors/02_Financial/05_FinancialStatement/臺龍_114年Q4合併財報-FIN.pdf
+    title: 臺龍電子股份有限公司官網
+    url: https://www.tai-lon.com/
   tw.6246#e11:
-    locator: 第14頁，四(三)2，Gold Record投資子公司列
-    published_date: '2026-03-10'
+    locator: 第16頁，ASA科技塑鋼浪板
+    published_date: '2025-12-24'
     publisher: 臺龍電子股份有限公司
     quote_check: found
-    title: 臺龍電子股份有限公司及子公司民國114及113年度合併財務報告
-    url: https://www.tai-lon.com/proimages/investors/02_Financial/05_FinancialStatement/臺龍_114年Q4合併財報-FIN.pdf
+    title: 2025年Q4法人說明會
+    url: https://www.tai-lon.com/proimages/investors/05_Director/09_EarningsCall/2025Q4_TTFIC_Investor_Conference_TC.pdf#page=16
   tw.6246#e12:
-    locator: 第14頁，四(三)2，Sunrise投資子公司列
-    published_date: '2026-03-10'
+    locator: 什麼是ASA科技塑鋼浪板
+    published_date: null
     publisher: 臺龍電子股份有限公司
     quote_check: found
-    title: 臺龍電子股份有限公司及子公司民國114及113年度合併財務報告
-    url: https://www.tai-lon.com/proimages/investors/02_Financial/05_FinancialStatement/臺龍_114年Q4合併財報-FIN.pdf
+    title: ASA科技塑鋼浪板．屋瓦
+    url: https://www.tai-lon.com/ASAReinforcedPlasticCorrugatedSheets.html
   tw.6246#e13:
-    locator: 第14頁，四(三)2，台龍電子(昆山)投資子公司列
-    published_date: '2026-03-10'
-    publisher: 臺龍電子股份有限公司
-    quote_check: found
-    title: 臺龍電子股份有限公司及子公司民國114及113年度合併財務報告
-    url: https://www.tai-lon.com/proimages/investors/02_Financial/05_FinancialStatement/臺龍_114年Q4合併財報-FIN.pdf
-  tw.6246#e2:
-    locator: LED LIGHTBAR
+    locator: 第7頁，114年度營業報告書，背光燈源模組
     published_date: null
     publisher: 臺龍電子股份有限公司
     quote_check: found
-    title: 顯示器零部件事業體
-    url: https://www.tai-lon.com/DisplayComponentsBusinessUnit.html
-  tw.6246#e3:
-    locator: 事業體介紹首段
-    published_date: null
-    publisher: 臺龍電子股份有限公司
-    quote_check: found
-    title: 顯示器零部件事業體
-    url: https://www.tai-lon.com/DisplayComponentsBusinessUnit.html
-  tw.6246#e4:
+    title: 115年股東常會議事錄及附件
+    url: https://www.tai-lon.com/proimages/investors/04_Shareholders/03_ConferenceMinutes/6246%E8%87%BA%E9%BE%8D115%E5%B9%B4%E8%82%A1%E6%9D%B1%E5%B8%B8%E6%9C%83-%E8%AD%B0%E4%BA%8B%E9%8C%84%E5%8A%A0%E9%99%84%E4%BB%B6.pdf
+  tw.6246#e14:
     locator: 汽車／新能源汽車電子
     published_date: null
     publisher: 臺龍電子股份有限公司
     quote_check: found
     title: 顯示器零部件事業體
     url: https://www.tai-lon.com/DisplayComponentsBusinessUnit.html
-  tw.6246#e5:
-    locator: 服務介紹首段
+  tw.6246#e15:
+    locator: 第7頁，114年度營業報告書，液晶模組
     published_date: null
     publisher: 臺龍電子股份有限公司
     quote_check: found
-    title: AI應用系統服務
-    url: https://www.tai-lon.com/AIApplicationServices.html
-  tw.6246#e6:
-    locator: 產品介紹與適用範圍
+    title: 115年股東常會議事錄及附件
+    url: https://www.tai-lon.com/proimages/investors/04_Shareholders/03_ConferenceMinutes/6246%E8%87%BA%E9%BE%8D115%E5%B9%B4%E8%82%A1%E6%9D%B1%E5%B8%B8%E6%9C%83-%E8%AD%B0%E4%BA%8B%E9%8C%84%E5%8A%A0%E9%99%84%E4%BB%B6.pdf
+  tw.6246#e16:
+    locator: 主要客戶群，京東方
     published_date: null
     publisher: 臺龍電子股份有限公司
     quote_check: found
-    title: ASA科技塑鋼浪板．屋瓦
-    url: https://www.tai-lon.com/ASAReinforcedPlasticCorrugatedSheets.html
-  tw.6246#e7:
-    locator: 第10頁，年度合併營收；單位千元，最右欄為2025/Q3
-    published_date: '2025-12-24'
+    title: 主要客戶群
+    url: https://www.tai-lon.com/msg/Major-Clients.html
+  tw.6246#e17:
+    locator: 第77頁，主要競爭對手與市場佔有率
+    published_date: '2024-05-27'
     publisher: 臺龍電子股份有限公司
     quote_check: found
-    title: 臺龍電子股份有限公司2025年Q4法人說明會
-    url: https://www.tai-lon.com/proimages/investors/05_Director/09_EarningsCall/2025Q4_TTFIC_Investor_Conference_TC.pdf
-  tw.6246#e8:
-    locator: 第14頁，四(三)2，列入合併財務報告之子公司
+    title: 112年度年報
+    url: https://www.tai-lon.com/proimages/investors/04_Shareholders/04_AnnualReport/1130614-%E8%87%BA%E9%BE%8D_112%E5%B9%B4%E5%A0%B1_0613.pdf
+  tw.6246#e18:
+    locator: 主要客戶群，瀚宇彩晶
+    published_date: null
+    publisher: 臺龍電子股份有限公司
+    quote_check: found
+    title: 主要客戶群
+    url: https://www.tai-lon.com/msg/Major-Clients.html
+  tw.6246#e19:
+    locator: 第77頁，華龍廠主要客戶
+    published_date: '2024-05-27'
+    publisher: 臺龍電子股份有限公司
+    quote_check: found
+    title: 112年度年報
+    url: https://www.tai-lon.com/proimages/investors/04_Shareholders/04_AnnualReport/1130614-%E8%87%BA%E9%BE%8D_112%E5%B9%B4%E5%A0%B1_0613.pdf
+  tw.6246#e20:
+    locator: 印刷頁碼第79頁，主要原料之供應狀況，LCM模組列
+    published_date: '2024-05-27'
+    publisher: 臺龍電子股份有限公司
+    quote_check: found
+    title: 112年度年報
+    url: https://www.tai-lon.com/proimages/investors/04_Shareholders/04_AnnualReport/1130614-%E8%87%BA%E9%BE%8D_112%E5%B9%B4%E5%A0%B1_0613.pdf#page=84
+  tw.6246#e21:
+    locator: 印刷頁碼第79頁，主要原料之供應狀況，LED光源條列
+    published_date: '2024-05-27'
+    publisher: 臺龍電子股份有限公司
+    quote_check: found
+    title: 112年度年報
+    url: https://www.tai-lon.com/proimages/investors/04_Shareholders/04_AnnualReport/1130614-%E8%87%BA%E9%BE%8D_112%E5%B9%B4%E5%A0%B1_0613.pdf#page=84
+  tw.6246#e22:
+    locator: 第7頁，114年度營業報告書，LED光源條與日亞
+    published_date: null
+    publisher: 臺龍電子股份有限公司
+    quote_check: found
+    title: 115年股東常會議事錄及附件
+    url: https://www.tai-lon.com/proimages/investors/04_Shareholders/03_ConferenceMinutes/6246%E8%87%BA%E9%BE%8D115%E5%B9%B4%E8%82%A1%E6%9D%B1%E5%B8%B8%E6%9C%83-%E8%AD%B0%E4%BA%8B%E9%8C%84%E5%8A%A0%E9%99%84%E4%BB%B6.pdf
+  tw.6246#e23:
+    locator: 第74頁，應收票據及應收帳款淨額明細表，友達列
+    published_date: null
+    publisher: 臺龍電子股份有限公司
+    quote_check: not_found
+    title: 103及102年度個體財務報告
+    url: https://www.tai-lon.com/proimages/investors/02/05/2015914105745.pdf#page=74
+  tw.6246#e24:
+    locator: 第74頁，應收票據及應收帳款淨額明細表，群創列
+    published_date: null
+    publisher: 臺龍電子股份有限公司
+    quote_check: not_found
+    title: 103及102年度個體財務報告
+    url: https://www.tai-lon.com/proimages/investors/02/05/2015914105745.pdf#page=74
+  tw.6246#e25:
+    locator: 產品營收結構，2026年前三季
+    published_date: '2026-12-24'
+    publisher: BigGo財經
+    quote_check: found
+    title: 臺龍FY2026 Q3法說會報導
+    url: https://finance.biggo.com.tw/news/TW_6246.TW_2026-12-24
+  tw.6246#e26:
+    locator: 光通訊PCBA段落，高宏成發言
+    published_date: '2026-12-24'
+    publisher: BigGo財經
+    quote_check: found
+    title: 臺龍FY2026 Q3法說會報導
+    url: https://finance.biggo.com.tw/news/TW_6246.TW_2026-12-24
+  tw.6246#e27:
+    locator: 第2頁，113年度營運計劃，背光及液晶模組
+    published_date: '2024-05-27'
+    publisher: 臺龍電子股份有限公司
+    quote_check: found
+    title: 112年度年報
+    url: https://www.tai-lon.com/proimages/investors/04_Shareholders/04_AnnualReport/1130614-%E8%87%BA%E9%BE%8D_112%E5%B9%B4%E5%A0%B1_0613.pdf
+  tw.6246#e28:
+    locator: 第62頁，應付票據及應付帳款明細表，東貝光電應付貨款列
+    published_date: null
+    publisher: 臺龍電子股份有限公司
+    quote_check: not_found
+    title: 101及100年度財務報告
+    url: https://www.tai-lon.com/proimages/investors/02/05/201363104149.pdf#page=62
+  tw.6246#e29:
+    locator: 第1頁，公司全名及代號
+    published_date: '2020-09-30'
+    publisher: 臺灣證券交易所
+    quote_check: found
+    title: 東貝光電科技股份有限公司終止上市公告
+    url: https://www.twse.com.tw/staticFiles/news/news/tsecnews/ff8080817447bceb0174dd31d24f0415.pdf#page=1
+  tw.6246#e30:
+    locator: 第77頁，主要競爭對手與市場佔有率
+    published_date: '2024-05-27'
+    publisher: 臺龍電子股份有限公司
+    quote_check: not_found
+    title: 112年度年報
+    url: https://www.tai-lon.com/proimages/investors/04_Shareholders/04_AnnualReport/1130614-%E8%87%BA%E9%BE%8D_112%E5%B9%B4%E5%A0%B1_0613.pdf
+  tw.6246#e31:
+    locator: 第45頁，採用權益法之投資變動明細表
     published_date: '2026-03-10'
     publisher: 臺龍電子股份有限公司
     quote_check: found
-    title: 臺龍電子股份有限公司及子公司民國114及113年度合併財務報告
-    url: https://www.tai-lon.com/proimages/investors/02_Financial/05_FinancialStatement/臺龍_114年Q4合併財報-FIN.pdf
-  tw.6246#e9:
-    locator: 第14頁，四(三)2，本公司直接投資子公司列
+    title: 114及113年度個體財務報告
+    url: https://www.tai-lon.com/proimages/investors/02_Financial/05_FinancialStatement/%E8%87%BA%E9%BE%8D_114%E5%B9%B4%E5%BA%A6%E5%80%8B%E9%AB%94%E8%B2%A1%E5%A0%B1-FIN.pdf#page=45
+  tw.6246#e32:
+    locator: 第44頁，附表四，Hexel列
     published_date: '2026-03-10'
     publisher: 臺龍電子股份有限公司
     quote_check: found
-    title: 臺龍電子股份有限公司及子公司民國114及113年度合併財務報告
-    url: https://www.tai-lon.com/proimages/investors/02_Financial/05_FinancialStatement/臺龍_114年Q4合併財報-FIN.pdf
+    title: 114及113年度合併財務報告
+    url: https://www.tai-lon.com/proimages/investors/02_Financial/05_FinancialStatement/%E8%87%BA%E9%BE%8D_114%E5%B9%B4Q4%E5%90%88%E4%BD%B5%E8%B2%A1%E5%A0%B1-FIN.pdf#page=44
+  tw.6246#e33:
+    locator: 第14頁，列入合併財務報告之子公司，Gold Record投資公司欄
+    published_date: '2026-03-10'
+    publisher: 臺龍電子股份有限公司
+    quote_check: found
+    title: 114及113年度合併財務報告
+    url: https://www.tai-lon.com/proimages/investors/02_Financial/05_FinancialStatement/%E8%87%BA%E9%BE%8D_114%E5%B9%B4Q4%E5%90%88%E4%BD%B5%E8%B2%A1%E5%A0%B1-FIN.pdf#page=14
+  tw.6246#e34:
+    locator: 第14頁，列入合併財務報告之子公司，東莞華龍列
+    published_date: '2026-03-10'
+    publisher: 臺龍電子股份有限公司
+    quote_check: found
+    title: 114及113年度合併財務報告
+    url: https://www.tai-lon.com/proimages/investors/02_Financial/05_FinancialStatement/%E8%87%BA%E9%BE%8D_114%E5%B9%B4Q4%E5%90%88%E4%BD%B5%E8%B2%A1%E5%A0%B1-FIN.pdf#page=14
+  tw.6246#e35:
+    locator: 第14頁，列入合併財務報告之子公司，台龍蘇州列
+    published_date: '2026-03-10'
+    publisher: 臺龍電子股份有限公司
+    quote_check: found
+    title: 114及113年度合併財務報告
+    url: https://www.tai-lon.com/proimages/investors/02_Financial/05_FinancialStatement/%E8%87%BA%E9%BE%8D_114%E5%B9%B4Q4%E5%90%88%E4%BD%B5%E8%B2%A1%E5%A0%B1-FIN.pdf#page=14
+  tw.6246#e36:
+    locator: 第11款重大訊息，說明第1至3項
+    published_date: '2026-05-12'
+    publisher: 臺龍電子股份有限公司，鉅亨網刊載重大訊息全文
+    quote_check: found
+    title: 臺龍代子公司金錄投資公告董事會決議減資彌補虧損
+    url: https://news.cnyes.com/news/id/6455217
+  tw.6246#e37:
+    locator: 2026-11-11 17:28:10，第11款重大訊息
+    published_date: '2026-11-11'
+    publisher: 臺龍電子股份有限公司，Tenmizu刊載重大訊息全文
+    quote_check: found
+    title: 臺龍代子公司金錄投資公告董事會決議擬辦理現金減資
+    url: https://www.tenmz.com/stocks/6246/announcements

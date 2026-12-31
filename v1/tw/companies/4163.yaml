@@ -26,26 +26,26 @@ chain_stage:
   stage_name: 製造與代工
   tier: midstream
 primary_chain_position: midstream
-summary_short: 以醫療器材代工為主，另製造植入物、微波開關及精密扣件。
-summary_long: 鐿鈦從事醫療器材代工，產品涵蓋微創手術及機器人輔助手術器械，製造範圍由零組件延伸至完整組裝。植入物業務提供牙科、創傷等醫療植入產品。其他產品包括同軸微波開關、開關矩陣，以及螺絲、螺栓、螺帽等工業扣件。依2024年上半年已揭露資料，醫療器材占營收77%、精密扣件17%、微波開關6%，醫材為最大營收來源。2024年報導另指出，瑞鈦醫療器材由鐿鈦分割成立，鐿鈦當時持股57.9%。
+summary_short: 以微創手術器械與植入醫材代工為主，另銷售工業用精密扣件及微波開關。
+summary_long: 鐿鈦以精密加工與組裝承接醫療器材代工，製造微創與機器人輔助手術器械，並提供骨科及牙科植入物的設計、開發與製造。2025年合併營收中，醫療器材約占77%，工業用精密扣件約占17%，微波開關約占6%。經濟部資料記載鐿鈦為Johnson & Johnson代工手術器械。鐿鈦於2024年參與台微醫私募，並於2025年透過開曼子公司Remex Medical Corp.調整瑞鈦醫療器材的持股架構。
 segments:
 - evidence_ids:
-  - e6
+  - E02
   id: medical
   name: 醫療器材
-  period: 2024H1
+  period: '2025'
   revenue_share_pct: 77
 - evidence_ids:
-  - e6
+  - E02
   id: fasteners
-  name: 精密扣件
-  period: 2024H1
+  name: 精密扣件（工業應用）
+  period: '2025'
   revenue_share_pct: 17
 - evidence_ids:
-  - e6
+  - E02
   id: microwave
   name: 微波開關
-  period: 2024H1
+  period: '2025'
   revenue_share_pct: 6
 main_theme: theme.robotics
 themes:
@@ -53,23 +53,369 @@ themes:
   stage: components
   theme: theme.robotics
   tier: upstream
+- also: []
+  stage: components
+  theme: theme.5g
+  tier: upstream
+- also:
+  - stage: components
+    tier: upstream
+  stage: equipment
+  theme: theme.leo_satellite
+  tier: midstream
 relations:
-  subsidiaries:
-  - as_of: '2024-09-04'
+  customers:
+  - as_of: '2025-06-30'
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 持股過半之醫療器材子公司
+    detail: 集團內醫材銷貨
     details:
-    - 持股過半之醫療器材子公司
-    edge: ea47da0435dc9
-    evidence_level: media
-    id: org.瑞鈦醫療器材
-    name: 瑞鈦醫療器材
+    - 集團內醫材銷貨
+    edge: ed0c133dbbb28
+    evidence_level: primary
+    id: org.aoltec-international
+    name: Aoltec International Inc.
+    ranking_basis: disclosed
+    share_basis: revenue
+    share_pct: 45
+    weight: 1
+  - as_of: '2024-02-11'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 微創手術器械代工
+    details:
+    - 微創手術器械代工
+    edge: e3e5fe1460d1e
+    evidence_level: primary
+    id: us.JNJ
+    name: Johnson & Johnson
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  partners:
+  - as_of: 2025-06
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 骨科技術轉讓與牙科技術授權
+    details:
+    - 骨科技術轉讓與牙科技術授權
+    edge: e0ca55607faa8
+    evidence_level: primary
+    id: tw.6767
+    name: 台微醫
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  subsidiaries:
+  - as_of: '2025-06-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 美國精密五金子公司
+    details:
+    - 美國精密五金子公司
+    edge: eb0fe08d08636
+    evidence_level: primary
+    id: org.anvix-technology
+    name: Anvix Technology Inc.
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2025-06-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 美國醫材銷售子公司
+    details:
+    - 美國醫材銷售子公司
+    edge: e1197e40254e3
+    evidence_level: primary
+    id: org.aoltec-international
+    name: Aoltec International Inc.
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2025-06-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 香港醫材與精密五金銷售子公司
+    details:
+    - 香港醫材與精密五金銷售子公司
+    edge: ef306ba4197a5
+    evidence_level: primary
+    id: org.ever-golden-international
+    name: Ever Golden International Limited
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2025-06-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 日本醫材銷售子公司
+    details:
+    - 日本醫材銷售子公司
+    edge: e63cb23fdf13b
+    evidence_level: primary
+    id: org.intai-japan
+    name: INTAI Japan 株式会社
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-05-06'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 臺灣投資子公司
+    details:
+    - 臺灣投資子公司
+    edge: eb2c824ea3c5b
+    evidence_level: primary
+    id: org.qianyao-capital
+    name: 謙曜資本股份有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2025-07-04'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 開曼控股子公司
+    details:
+    - 開曼控股子公司
+    edge: e49f365c57a13
+    evidence_level: primary
+    id: org.remex-medical-ky
+    name: Remex Medical Corp.
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2025-07-04'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 間接持有的臺灣醫材子公司
+    details:
+    - 間接持有的臺灣醫材子公司
+    edge: e87b9f580f56c
+    evidence_level: primary
+    id: org.remex-medical-tw
+    name: 瑞鈦醫療器材股份有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  suppliers:
+  - as_of: '2026-11-09'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 不鏽鋼原料
+    details:
+    - 不鏽鋼原料
+    edge: e655ebc66728a
+    evidence_level: primary
+    id: org.ulbrich-stainless-steels-special-metals
+    name: Ulbrich Stainless Steels & Special Metals, Inc.
     ranking_basis: unranked
     share_basis: null
     share_pct: null
     weight: 1
   transactions:
+  - amount: 新臺幣99,999,912元
+    as_of: '2024-12-31'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 認購台微醫私募普通股
+    details:
+    - 認購台微醫私募普通股
+    edge: e7be47294a037
+    event_date: '2024-11-06'
+    events:
+    - amount: 新臺幣99,999,912元
+      detail: 認購台微醫私募普通股
+      event_date: '2024-11-06'
+    evidence_level: primary
+    id: tw.6767
+    name: 台微醫
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 2
+  - amount: 新台幣1億元
+    as_of: '2025-05-02'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 子公司投資亞美登私募基金
+    details:
+    - 子公司投資亞美登私募基金
+    edge: e0bb40b4bade4
+    event_date: '2025-05-02'
+    events:
+    - amount: 新台幣1億元
+      detail: 子公司投資亞美登私募基金
+      event_date: '2025-05-02'
+    evidence_level: primary
+    id: org.amed-ventures-taiwan-lp
+    name: 亞美登健康科技創投有限合夥
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: 美元200萬元額度內
+    as_of: '2026-06-17'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 謙曜資本投資華陽創投基金
+    details:
+    - 謙曜資本投資華陽創投基金
+    edge: e506efc272546
+    event_date: '2026-06-17'
+    events:
+    - amount: 美元200萬元額度內
+      detail: 謙曜資本投資華陽創投基金
+      event_date: '2026-06-17'
+    evidence_level: primary
+    id: org.huayang-technology-venture-capital-lp
+    name: 華陽科技創業投資有限合夥
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: 日幣70,000仟元
+    as_of: '2025-03-31'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 日本子公司現金增資
+    details:
+    - 日本子公司現金增資
+    edge: e287c0e358521
+    event_date: null
+    events:
+    - amount: 日幣70,000仟元
+      detail: 日本子公司現金增資
+      event_date: null
+    evidence_level: primary
+    id: org.intai-japan
+    name: INTAI Japan 株式会社
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: 美元635萬元
+    as_of: '2026-05-06'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 謙曜資本投資Phi Fund II LP
+    details:
+    - 謙曜資本投資Phi Fund II LP
+    edge: e61eb0ef0c5eb
+    event_date: '2026-05-06'
+    events:
+    - amount: 美元635萬元
+      detail: 謙曜資本投資Phi Fund II LP
+      event_date: '2026-05-06'
+    evidence_level: primary
+    id: org.phi-gp-ii
+    name: Phi GP II, Ltd.
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: 新台幣200,000仟元
+    as_of: '2026-05-06'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 全資設立謙曜資本
+    details:
+    - 全資設立謙曜資本
+    - 核准謙曜資本現金增資
+    edge: e3f265aaea526
+    event_date: '2025-05-02'
+    events:
+    - amount: 新台幣3億元額度內
+      detail: 核准謙曜資本現金增資
+      event_date: '2026-05-06'
+    - amount: 新台幣200,000仟元
+      detail: 全資設立謙曜資本
+      event_date: '2025-05-02'
+    evidence_level: primary
+    id: org.qianyao-capital
+    name: 謙曜資本股份有限公司
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: 新台幣119,999,996元
+    as_of: '2025-07-04'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 集團內出售瑞鈦醫療股權
+    details:
+    - 集團內出售瑞鈦醫療股權
+    edge: e74a7793b0510
+    event_date: '2025-03-05'
+    events:
+    - amount: 新台幣119,999,996元
+      detail: 集團內出售瑞鈦醫療股權
+      event_date: '2025-03-05'
+    evidence_level: primary
+    id: org.remex-medical-ky
+    name: Remex Medical Corp.
+    ranking_basis: unranked
+    role: seller
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: 新台幣119,999,996元
+    as_of: '2025-03-05'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 認購開曼子公司現金增資
+    details:
+    - 認購開曼子公司現金增資
+    edge: e9470212e4e7e
+    event_date: '2025-03-05'
+    events:
+    - amount: 新台幣119,999,996元
+      detail: 認購開曼子公司現金增資
+      event_date: '2025-03-05'
+    evidence_level: primary
+    id: org.remex-medical-ky
+    name: Remex Medical Corp.
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: 新台幣276,059,980元
+    as_of: '2025-07-04'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 開曼子公司取得瑞鈦醫療全部股權
+    details:
+    - 開曼子公司取得瑞鈦醫療全部股權
+    edge: e0496f061a72f
+    event_date: '2025-03-05'
+    events:
+    - amount: 新台幣276,059,980元
+      detail: 開曼子公司取得瑞鈦醫療全部股權
+      event_date: '2025-03-05'
+    evidence_level: primary
+    id: org.remex-medical-tw
+    name: 瑞鈦醫療器材股份有限公司
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
   - amount: null
     as_of: '2026-06-26'
     confidence: ai_cross_checked
@@ -91,74 +437,241 @@ relations:
     share_basis: null
     share_pct: null
     weight: 1
-  - amount: 新臺幣99,999,912元
-    as_of: '2024-12-31'
-    confidence: ai_cross_checked
-    counterparty_shares: []
-    detail: 認購台微醫私募普通股
-    details:
-    - 認購台微醫私募普通股
-    edge: e7be47294a037
-    event_date: '2024-11-06'
-    events:
-    - amount: 新臺幣99,999,912元
-      detail: 認購台微醫私募普通股
-      event_date: '2024-11-06'
-    evidence_level: primary
-    id: tw.6767
-    name: 台微醫
-    ranking_basis: unranked
-    role: buyer
-    share_basis: null
-    share_pct: null
-    weight: 1
+unresolved_mentions:
+- 113年度合併財報的重要客戶甲公司、乙公司、丙公司
+- 114年度致股東報告書所述的全球骨科大廠OEM客戶及國際通訊大廠客戶
+- 2026年法說會後報導所述的新一代手術平台驗證客戶
+- 2026年法說會後報導所述的高頻測試儀器廠、晶圓代工與AI晶片設計客戶
+- 2024年多軌衛星終端研發計畫所述的國際衛星驗證業者
 website: www.intai.com.tw
 tax_id: '27473348'
 incorporated: '2004-10-21'
 listed: '2012-11-15'
-as_of: '2026-10-20'
+as_of: '2026-12-02'
 confidence: ai_cross_checked
 has_research: true
 evidence:
-  tw.4163#e2:
-    locator: Medical／One-Stop Manufacturing Solution
+  tw.4163#E02:
+    locator: 致股東報告書，114年度營業計畫實施成果
+    published_date: null
+    publisher: 鐿鈦科技股份有限公司，樹懶生活轉載
+    quote_check: found
+    title: 鐿鈦114年度年報致股東報告書
+    url: https://treelazy.com/stock/4163
+  tw.4163#E03:
+    locator: Medical
     published_date: null
     publisher: 鐿鈦科技股份有限公司
     quote_check: found
     title: Medical Device Contract Manufacturing
     url: https://www.intai.com.tw/en/market-and-products/medical
-  tw.4163#e3:
+  tw.4163#E04:
+    locator: Medical
+    published_date: null
+    publisher: 鐿鈦科技股份有限公司
+    quote_check: found
+    title: Medical Device Contract Manufacturing
+    url: https://www.intai.com.tw/en/market-and-products/medical
+  tw.4163#E05:
     locator: Customized Implantable Product Development
     published_date: null
     publisher: 鐿鈦科技股份有限公司
     quote_check: found
     title: Dental & Orthopedic Implant Manufacturing
     url: https://www.intai.com.tw/en/market-and-products/implant
-  tw.4163#e4:
+  tw.4163#E06:
+    locator: Customized Implantable Product Development
+    published_date: null
+    publisher: 鐿鈦科技股份有限公司
+    quote_check: found
+    title: Dental & Orthopedic Implant Manufacturing
+    url: https://www.intai.com.tw/en/market-and-products/implant
+  tw.4163#E07:
+    locator: Industrial Application
+    published_date: null
+    publisher: 鐿鈦科技股份有限公司
+    quote_check: found
+    title: Industrial Application
+    url: https://www.intai.com.tw/en/market-and-products/industrial-application
+  tw.4163#E08:
     locator: Tailored RF Testing Solution for Every Markets
     published_date: null
     publisher: 鐿鈦科技股份有限公司
     quote_check: found
     title: High-Frequency RF & Microwave Components
     url: https://www.intai.com.tw/en/market-and-products/rf-microwave
-  tw.4163#e5:
-    locator: Industrial Application 首段
+  tw.4163#E09:
+    locator: 第二節，鐿鈦科技混合式多軌衛星研發計畫
+    published_date: '2024-09-13'
+    publisher: 經濟部產業技術司
+    quote_check: found
+    title: 全球首創通訊結合AI與定位技術 獲經濟部技術司通過計畫補助 預期將打入歐盟6G實驗網計畫
+    url: https://www.moea.gov.tw/Mns/doit/news/News.aspx?kind=1&menu_id=13419&news_id=115940
+  tw.4163#E10:
+    locator: 致股東報告書，研究發展狀況，微波開關產品
+    published_date: null
+    publisher: 鐿鈦科技股份有限公司，樹懶生活轉載
+    quote_check: found
+    title: 鐿鈦114年度年報致股東報告書
+    url: https://treelazy.com/stock/4163
+  tw.4163#E11:
+    locator: 第13頁，中部精密加工產業聚落
+    published_date: null
+    publisher: 經濟部投資促進司
+    quote_check: found
+    title: 臺灣重點產業－精準健康
+    url: https://investtaiwan.nat.gov.tw/getFileWithCount?Fun=ArticleAction&file=0c573657-580a-44e2-9503-511a852c729e.pdf&lang=cht&saveFileName=%E8%87%BA%E7%81%A3%E9%87%8D%E9%BB%9E%E7%94%A2%E6%A5%AD%EF%BC%8D%E7%B2%BE%E6%BA%96%E5%81%A5%E5%BA%B7.pdf#page=14
+  tw.4163#E12:
+    locator: 拚轉型 聚焦醫療、半導體
+    published_date: '2024-02-11'
+    publisher: 財訊雙週刊，NOWnews刊載
+    quote_check: found
+    title: 可成相中新獵物！醫材布局邦特、太醫 最新目標鎖定鐿鈦
+    url: https://www.nownews.com/news/6360980
+  tw.4163#E13:
+    locator: 第45頁，附表六被投資公司資訊
+    published_date: '2025-08-07'
+    publisher: 鐿鈦科技股份有限公司
+    quote_check: found
+    title: 鐿鈦科技股份有限公司及子公司114年第二季合併財務報告
+    url: https://ir.intai.com.tw/?act=download&cmd=upload_file&id=20250814001#page=45
+  tw.4163#E14:
+    locator: 第43頁，附表三，鐿鈦對Aoltec公司銷貨列
+    published_date: '2025-08-07'
+    publisher: 鐿鈦科技股份有限公司
+    quote_check: found
+    title: 鐿鈦科技股份有限公司及子公司114年第二季合併財務報告
+    url: https://ir.intai.com.tw/?act=download&cmd=upload_file&id=20250814001#page=43
+  tw.4163#E15:
+    locator: PDF第63頁，主要原料之供應狀況
     published_date: null
     publisher: 鐿鈦科技股份有限公司
     quote_check: found
-    title: Industrial Application
-    url: https://www.intai.com.tw/en/market-and-products/industrial-application
-  tw.4163#e6:
-    locator: 二、醫療器材營收占比穩居七成之上
-    published_date: '2024-09-04'
-    publisher: 生技投資第一站－Genet觀點
+    title: 鐿鈦科技股份有限公司公開說明書
+    url: https://ir.intai.com.tw/?act=download&cmd=upload_file&id=20150625006#page=63
+  tw.4163#E16:
+    locator: 產品與競爭條件，重要原物料，頁面標示更新日2026-11-09
+    published_date: null
+    publisher: 嘉實投顧
     quote_check: found
-    title: 《Genet法說筆記》鐿鈦科技(4163)上半年營收12.08億元年減5%，EPS3.01元較去年同期4.52元減33%
-    url: https://www.genetinfo.com/investment/featured/item/82248.html
-  tw.4163#e7:
-    locator: 一、瞄準日本龐大銀髮市場今年設立子公司
-    published_date: '2024-09-04'
-    publisher: 生技投資第一站－Genet觀點
+    title: 鐿鈦科技股份有限公司
+    url: https://www.moneydj.com/kmdj/wiki/wikiviewer.aspx?keyid=bed2e8f0-ca6b-4288-a893-bd1a8aa7cc40
+  tw.4163#E17:
+    locator: Who We Are
+    published_date: null
+    publisher: Ulbrich Stainless Steels & Special Metals, Inc.
     quote_check: found
-    title: 《Genet法說筆記》鐿鈦科技(4163)上半年營收12.08億元年減5%，EPS3.01元較去年同期4.52元減33%
-    url: https://www.genetinfo.com/investment/featured/item/82248.html
+    title: Who We Are
+    url: https://www.ulbrich.com/company/about/
+  tw.4163#E18:
+    locator: 第79頁，重要契約，技術專利及證照授權暨轉讓合約
+    published_date: null
+    publisher: 台灣微創醫療器材股份有限公司
+    quote_check: unreachable
+    title: 台灣微創醫療器材股份有限公司113年度年報
+    url: https://www.wiltrom.com.tw/big5/document/investor5_202506_04.pdf#page=79
+  tw.4163#E19:
+    locator: 第17頁，附註十一子公司，Aoltec與Ever Golden持股各100%
+    published_date: '2025-08-07'
+    publisher: 鐿鈦科技股份有限公司
+    quote_check: found
+    title: 鐿鈦科技股份有限公司及子公司114年第二季合併財務報告
+    url: https://ir.intai.com.tw/?act=download&cmd=upload_file&id=20250814001#page=17
+  tw.4163#E20:
+    locator: 第18頁，附註十一子公司，日本子公司設立及增資、開曼子公司設立
+    published_date: '2025-05-05'
+    publisher: 鐿鈦科技股份有限公司
+    quote_check: found
+    title: 鐿鈦科技股份有限公司及子公司114年第一季合併財務報告
+    url: https://ir.intai.com.tw/?act=download&cmd=upload_file&id=20250513001#page=18
+  tw.4163#E21:
+    locator: 第17頁，附註十一子公司，Remex投資架構調整
+    published_date: '2025-08-07'
+    publisher: 鐿鈦科技股份有限公司
+    quote_check: found
+    title: 鐿鈦科技股份有限公司及子公司114年第二季合併財務報告
+    url: https://ir.intai.com.tw/?act=download&cmd=upload_file&id=20250814001#page=17
+  tw.4163#E22:
+    locator: 第17至18頁，附註十一子公司，Anvix Technology Inc.
+    published_date: '2025-08-07'
+    publisher: 鐿鈦科技股份有限公司
+    quote_check: found
+    title: 鐿鈦科技股份有限公司及子公司114年第二季合併財務報告
+    url: https://ir.intai.com.tw/?act=download&cmd=upload_file&id=20250814001#page=18
+  tw.4163#E23:
+    locator: 公告主旨及說明第1至4項
+    published_date: '2025-03-06'
+    publisher: 公開資訊觀測站，MoneyDJ理財網轉載
+    quote_check: found
+    title: 代子公司Remex Medical Corp.公告因應投資架構調整取得瑞鈦醫療器材股份有限公司100%股權
+    url: https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=e50f42c9-a703-472f-bccc-ef10f0d56b87
+  tw.4163#E24:
+    locator: 公告說明第1、5、6及11項
+    published_date: '2026-05-06'
+    publisher: 公開資訊觀測站，環球生技月刊轉載
+    quote_check: found
+    title: 公告本公司董事會決議通過對子公司現金增資案
+    url: https://news.gbimonthly.com/tw/invest/show.php?num=86058
+  tw.4163#E25:
+    locator: 公告說明第1至4、13及19項
+    published_date: '2024-11-18'
+    publisher: 公開資訊觀測站，MoneyDJ理財網轉載
+    quote_check: found
+    title: 更正參與認購台灣微創醫療器材股份有限公司私募普通股公告
+    url: https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=a08220e9-9e98-4c5c-92ad-2f22a6686f8d
+  tw.4163#E26:
+    locator: 正文首段
+    published_date: '2024-11-20'
+    publisher: 鉅亨網
+    quote_check: found
+    title: 台微醫完成2.7億私募 加速布局歐美市場
+    url: https://news.cnyes.com/news/id/5785167
+  tw.4163#E27:
+    locator: 公告說明第1至4、18及28項
+    published_date: '2025-03-05'
+    publisher: 公開資訊觀測站，環球生技月刊轉載
+    quote_check: found
+    title: 公告本公司董事會決議通過因應投資架構調整出售瑞鈦醫療器材股份有限公司股權
+    url: https://news.gbimonthly.com/tw/invest/show.php?num=75108
+  tw.4163#E28:
+    locator: 公告說明第1至4項
+    published_date: '2025-03-06'
+    publisher: 公開資訊觀測站，MoneyDJ理財網轉載
+    quote_check: found
+    title: 公告本公司董事會決議通過子公司Remex Medical Corp.現金增資案
+    url: https://www.moneydj.com/KMDJ/news/newsviewer.aspx?a=ab6c2abb-13f8-4f85-8d5c-693cf5f3a8b6
+  tw.4163#E29:
+    locator: 第18頁，附註十一子公司，謙曜資本設立及匯入
+    published_date: '2025-08-07'
+    publisher: 鐿鈦科技股份有限公司
+    quote_check: found
+    title: 鐿鈦科技股份有限公司及子公司114年第二季合併財務報告
+    url: https://ir.intai.com.tw/?act=download&cmd=upload_file&id=20250814001#page=18
+  tw.4163#E30:
+    locator: 公告說明第1至4及18項
+    published_date: '2025-05-02'
+    publisher: 公開資訊觀測站，環球生技月刊轉載
+    quote_check: found
+    title: 公告本公司董事會決議通過設立美國子公司案
+    url: https://news.gbimonthly.com/tw/invest/show.php?num=76584
+  tw.4163#E31:
+    locator: 公告主旨及說明第1至4、9項
+    published_date: '2025-05-02'
+    publisher: 公開資訊觀測站，MoneyDJ理財網轉載
+    quote_check: found
+    title: 代子公司（尚未命名）公告投資私募基金案
+    url: https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=5008ba35-8ffe-4666-8349-e00f31b3b941
+  tw.4163#E32:
+    locator: 公告主旨及說明第1至4、10項
+    published_date: '2026-05-07'
+    publisher: 公開資訊觀測站，MoneyDJ理財網轉載
+    quote_check: found
+    title: 代子公司謙曜資本股份有限公司公告投資Phi Fund II LP私募基金案
+    url: https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=afa4b8eb-2569-4f87-8d26-ee46daa248cc
+  tw.4163#E33:
+    locator: 公告主旨及說明第1至4、10項
+    published_date: '2026-06-17'
+    publisher: 公開資訊觀測站，PChome股市轉載
+    quote_check: not_found
+    title: 代子公司謙曜資本股份有限公司公告投資私募基金案
+    url: https://pchome.megatime.com.tw/m/news/cat1/20260617/9700004163202606171.html

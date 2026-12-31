@@ -26,29 +26,84 @@ chain_stage:
   stage_name: 玻璃、光學膜、驅動 IC
   tier: upstream
 primary_chain_position: upstream
-summary_short: 以偏光片與機能膜為主要業務，另銷售電池隔離膜及醫療產品。
-summary_long: 明基材以偏光片及機能膜的製造與銷售為主要業務，2025年前九月機能膜營收高於醫療產品。顯示器產品包含偏光片與智慧調光膜，後者可藉通電、斷電切換透明及霧面效果。電池材料方面提供耐高溫隔離膜，應用涵蓋電動車及儲能。醫療產品以安適康品牌提供止血、負壓治療、傷口照護與疤痕護理。佳世達為其母公司，2025年年報另列衛普、碩晨與勁捷為子公司。
+summary_short: 以偏光片和光學膜等機能膜為主要營收來源，另經營醫療產品與鋰電池隔離膜。
+summary_long: 明基材料研發、製造及銷售偏光片與光學膜，應用於液晶和 OLED 顯示器。2026 年前三季，機能膜與醫療部門分別占合併營收約 69.01% 與 30.99%。友達光電是財報揭露的銷貨對象，群創光電列於永續報告的顯示器材料客戶名單。公司另有供電動車與儲能電池使用的鋰電池隔離膜。醫療產品涵蓋矽水膠隱形眼鏡與傷口照護，子公司聯和醫材經營滅菌包材。明基材料也已公開展示先進封裝用乾膜光阻及共封裝光學用紫外光固化膠。
 segments:
 - evidence_ids:
-  - e2
-  id: seg_film
-  name: 機能膜
-  period: 2025-01至2025-09
-  revenue_share_pct: null
+  - e01
+  id: films
+  name: 機能膜部門
+  period: 2026-01至2026-09
+  revenue_share_pct: 69.01
 - evidence_ids:
-  - e2
-  id: seg_medical
-  name: 醫療產品
-  period: 2025-01至2025-09
-  revenue_share_pct: null
+  - e01
+  id: medical
+  name: 醫療部門
+  period: 2026-01至2026-09
+  revenue_share_pct: 30.99
 main_theme: theme.ev
 themes:
 - also: []
   stage: materials
   theme: theme.ev
   tier: upstream
+- also: []
+  stage: display
+  theme: theme.mini_led
+  tier: downstream
+- also: []
+  stage: packaging
+  theme: theme.cpo
+  tier: midstream
+- also: []
+  stage: devices
+  theme: theme.silicon_photonics
+  tier: midstream
 relations:
+  competitors:
+  - as_of: 2025-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 偏光板市場
+    details:
+    - 偏光板市場
+    edge: e4327e9b8a0d4
+    evidence_level: primary
+    id: tw.4960
+    name: 誠美材
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
   customers:
+  - as_of: 2026-09
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 顯示器材料銷貨
+    details:
+    - 顯示器材料銷貨
+    edge: e286a00d3454b
+    evidence_level: primary
+    id: tw.2409
+    name: 友達
+    ranking_basis: disclosed
+    share_basis: revenue
+    share_pct: 25
+    weight: 1
+  - as_of: 2025-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 顯示器材料
+    details:
+    - 顯示器材料
+    edge: eefbf45e2970b
+    evidence_level: primary
+    id: tw.3481
+    name: 群創
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
   - as_of: '2025-12-31'
     confidence: ai_cross_checked
     counterparty_shares:
@@ -82,12 +137,12 @@ relations:
     share_pct: null
     weight: 1
   parents:
-  - as_of: '2025-09-30'
+  - as_of: 2025-12
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 母公司
+    detail: 母公司及最終控制者
     details:
-    - 母公司
+    - 母公司及最終控制者
     edge: ee7113dbdd9d2
     evidence_level: primary
     id: tw.2352
@@ -97,6 +152,48 @@ relations:
     share_pct: null
     weight: 1
   partners:
+  - as_of: '2026-10-01'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: e2cycle 企業制服合作
+    details:
+    - e2cycle 企業制服合作
+    edge: ec58bff169bd9
+    evidence_level: primary
+    id: org.far-eastern-apparel-chuan-jia-fu
+    name: 全家福股份有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2026-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 電池隔離膜共同研發
+    details:
+    - 電池隔離膜共同研發
+    edge: e06749e6772dc
+    evidence_level: primary
+    id: org.itri
+    name: 工業技術研究院
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-10-01'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: e2cycle 再生機能紡織材料
+    details:
+    - e2cycle 再生機能紡織材料
+    edge: e60f064336df5
+    evidence_level: primary
+    id: tw.1402
+    name: 遠東新
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
   - as_of: '2026-11-11'
     confidence: ai_cross_checked
     counterparty_shares: []
@@ -126,12 +223,26 @@ relations:
     share_pct: null
     weight: 1
   subsidiaries:
-  - as_of: '2025-12-31'
+  - as_of: 2026-09
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 醫療器材子公司
+    detail: 機能膜加工子公司
     details:
-    - 醫療器材子公司
+    - 機能膜加工子公司
+    edge: eab7464d9630b
+    evidence_level: primary
+    id: org.benq-materials-bms
+    name: 明基材料有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2026-09
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 醫療器材及晶圓清洗耗材
+    details:
+    - 醫療器材及晶圓清洗耗材
     edge: ecc26f598ebba
     evidence_level: primary
     id: org.cenefom
@@ -140,36 +251,78 @@ relations:
     share_basis: null
     share_pct: null
     weight: 1
-  - as_of: '2025-12-31'
+  - as_of: 2026-09
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 醫療衛材子公司
+    detail: 醫療器材研發、製造及銷售
     details:
-    - 醫療衛材子公司
-    edge: e77b699288e9a
+    - 醫療器材研發、製造及銷售
+    edge: e5f4431c42afa
     evidence_level: primary
-    id: org.web-pro
-    name: 衛普材料股份有限公司
-    ranking_basis: unranked
-    share_basis: null
-    share_pct: null
-    weight: 1
-  - as_of: '2025-12-31'
-    confidence: ai_cross_checked
-    counterparty_shares: []
-    detail: 醫療器材子公司
-    details:
-    - 醫療器材子公司
-    edge: e5b67da7e5e9e
-    evidence_level: primary
-    id: org.勁捷生物科技股份有限公司
+    id: org.genejet-biotech
     name: 勁捷生物科技股份有限公司
     ranking_basis: unranked
     share_basis: null
     share_pct: null
     weight: 1
+  - as_of: 2026-09
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 醫療滅菌包材
+    details:
+    - 醫療滅菌包材
+    edge: ef6b85c93dcab
+    evidence_level: primary
+    id: org.sigma-medical-supplies
+    name: 聯和醫療器材股份有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2025-07-25'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 原間接子公司清算
+    details:
+    - 原間接子公司清算
+    edge: e97804d603b88
+    evidence_level: primary
+    id: org.suzhou-sigma-medical
+    name: 蘇州聯和醫材有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2026-09
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 衛材及不織布
+    details:
+    - 衛材及不織布
+    edge: e22e70b9bb24b
+    evidence_level: primary
+    id: org.webpro-materials
+    name: 衛普材料股份有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
   suppliers:
-  - as_of: '2025-12-31'
+  - as_of: 2026-09
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 機能膜委託加工
+    details:
+    - 機能膜委託加工
+    edge: e06157410ea4c
+    evidence_level: primary
+    id: org.benq-materials-bms
+    name: 明基材料有限公司
+    ranking_basis: disclosed
+    share_basis: purchases
+    share_pct: 10
+    weight: 1
+  - as_of: 2026-09
     confidence: ai_cross_checked
     counterparty_shares:
     - as_of: '2025-12-31'
@@ -179,75 +332,409 @@ relations:
     detail: 隱形眼鏡銷售
     details:
     - 隱形眼鏡銷售
+    - 關聯企業進貨
     edge: e5f76c16b3200
     evidence_level: primary
     id: tw.6782
     name: 視陽
+    ranking_basis: disclosed
+    share_basis: purchases
+    share_pct: 4
+    weight: 2
+  - as_of: '2026-04-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 偏光片產業的機器視覺檢測方案
+    details:
+    - 偏光片產業的機器視覺檢測方案
+    edge: e07374da2e8a5
+    evidence_level: primary
+    id: org.hangzhou-leaper-technology
+    name: 杭州利珀科技股份有限公司
     ranking_basis: unranked
     share_basis: null
     share_pct: null
     weight: 1
+  transactions:
+  - amount: null
+    as_of: 2026-09
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 取得少數股權
+    details:
+    - 取得少數股權
+    edge: e51fabc33f150
+    event_date: null
+    events:
+    - amount: null
+      detail: 取得少數股權
+      event_date: null
+    evidence_level: primary
+    id: org.dunpin-innovation-5-xinglin
+    name: 敦品創新伍號杏林股份有限公司
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: 新台幣260萬元
+    as_of: 2024-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 增加取得子公司股權
+    details:
+    - 增加取得子公司股權
+    edge: e1184748c9afb
+    event_date: null
+    events:
+    - amount: 新台幣260萬元
+      detail: 增加取得子公司股權
+      event_date: null
+    evidence_level: primary
+    id: org.genejet-biotech
+    name: 勁捷生物科技股份有限公司
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: 新台幣1,983,834元
+    as_of: '2026-02-24'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 取得中科路 C 棟租賃使用權
+    details:
+    - 取得中科路 C 棟租賃使用權
+    - 龍科廠租賃使用權資產變更
+    edge: e9c5f87e5492e
+    event_date: '2024-10-31'
+    events:
+    - amount: 新台幣508,360,348元
+      detail: 龍科廠租賃使用權資產變更
+      event_date: '2026-02-24'
+    - amount: 新台幣1,983,834元
+      detail: 取得中科路 C 棟租賃使用權
+      event_date: '2024-10-31'
+    evidence_level: primary
+    id: tw.2409
+    name: 友達
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: null
+    as_of: 2026-09
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 興櫃公司少數股權投資
+    details:
+    - 興櫃公司少數股權投資
+    edge: e7f09d641c2aa
+    event_date: null
+    events:
+    - amount: null
+      detail: 興櫃公司少數股權投資
+      event_date: null
+    evidence_level: primary
+    id: tw.7669
+    name: 碩正科技股份有限公司
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+unresolved_mentions:
+- 年報以「甲」代稱的主要機能膜原料供應商
+- 年報主要銷貨客戶表以「甲」代稱的關係人
+- 電池材料事業的日本及中國一階客戶
+- 碩晨生醫的國內記憶體客戶與送樣晶圓代工廠
+- 2026 年中科廠租約變更及后里廠使用權取得案的個別交易對象與金額
 website: www.benqmaterials.com
 tax_id: '16549778'
 incorporated: '1998-07-16'
 listed: '2010-11-12'
-as_of: '2026-10-18'
+as_of: '2026-12-02'
 confidence: ai_cross_checked
 has_research: true
 evidence:
-  tw.8215#e1:
-    locator: 偏光片及機能膜產品介紹
+  tw.8215#e01:
+    locator: 第 50 頁，附註十四部門資訊，115 年 1 至 9 月欄
+    published_date: '2026-10-30'
+    publisher: 明基材料股份有限公司
+    quote_check: found
+    title: 明基材料 2026 年第三季合併財務報告
+    url: https://cdn.financialreports.eu/financialreports/media/filings/52730/2026/RNS/52730_rns_2026-10-30_77ce9cfe-f0b8-4065-9f2b-e5a24b54fd40.pdf#page=53
+  tw.8215#e02:
+    locator: 第 1 頁，致股東報告書
+    published_date: '2026-05-08'
+    publisher: 明基材料股份有限公司
+    quote_check: found
+    title: 明基材料 2025 年年報
+    url: https://www.benqmaterials.com/download/0/238/#page=3
+  tw.8215#e03:
+    locator: 第 37 頁，營運概況
+    published_date: '2026-05-08'
+    publisher: 明基材料股份有限公司
+    quote_check: found
+    title: 明基材料 2025 年年報
+    url: https://www.benqmaterials.com/download/0/238/#page=39
+  tw.8215#e04:
+    locator: 顯示器應用
+    published_date: '2026-04-08'
+    publisher: 明基材料股份有限公司
+    quote_check: found
+    title: 明基材料亮相 Touch Taiwan 2026
+    url: https://www.benqmaterials.com/tw/news-detail/601/
+  tw.8215#e05:
+    locator: 電池隔離膜產品簡介
     published_date: null
     publisher: 明基材料股份有限公司
     quote_check: found
-    title: 偏光片及機能膜
-    url: https://www.benqmaterials.com/tw/product/83/85/
-  tw.8215#e2:
-    locator: 財報第29頁，附註六（二十二）收入，114年1月至9月主要產品／服務線
-    published_date: '2025-10-29'
-    publisher: 明基材料股份有限公司
-    quote_check: found
-    title: 2025年第三季合併財務報告
-    url: https://www.benqmaterials.com/cn/investors/finance-download/2/2025/data_file_q3/
-  tw.8215#e3:
-    locator: 相關產品／智慧調光膜
+    title: 電動車應用
+    url: https://www.benqmaterials.com/tw/product-detail/77__10/
+  tw.8215#e06:
+    locator: 醫療解決方案產品簡介
     published_date: null
     publisher: 明基材料股份有限公司
     quote_check: found
-    title: 智慧調光產品系列
-    url: https://www.benqmaterials.com/tw/product/83/84/
-  tw.8215#e4:
-    locator: Armarator 產品與電動車、儲能應用
+    title: 醫療解決方案
+    url: https://www.benqmaterials.com/tw/application/16/
+  tw.8215#e07:
+    locator: 旗下品牌
     published_date: null
     publisher: 明基材料股份有限公司
     quote_check: found
-    title: 電池隔離膜
-    url: https://www.benqmaterials.com/tw/product/82/89/
-  tw.8215#e5:
-    locator: 傷口照護系列／Anscare 安適康
+    title: 公司簡介
+    url: https://www.benqmaterials.com/tw/about/about-benQ/
+  tw.8215#e08:
+    locator: 產品簡介
+    published_date: '2026-03-25'
+    publisher: 明基材料股份有限公司
+    quote_check: found
+    title: 乾膜光阻
+    url: https://www.benqmaterials.com/tw/exhibition-detail/Dry_film_PR/
+  tw.8215#e09:
+    locator: Touch Taiwan 2021 展出材料
+    published_date: '2021-04-24'
+    publisher: 明基材料股份有限公司
+    quote_check: found
+    title: 明基材料年度大展雲集精選
+    url: https://www.benqmaterials.com/tw/news-detail/295/
+  tw.8215#e10:
+    locator: 主軸二，先進封裝與 CPO
+    published_date: '2026-08-27'
+    publisher: 明基材料股份有限公司
+    quote_check: found
+    title: 明基材料打造半導體精密材料平台，首度進軍 SEMICON Taiwan
+    url: https://www.benqmaterials.com/tw/news-detail/semiconTW2026/
+  tw.8215#e11:
+    locator: 光通訊與矽光子模組
+    published_date: '2026-08-13'
+    publisher: 明基材料股份有限公司
+    quote_check: found
+    title: 微透鏡陣列
+    url: https://www.benqmaterials.com/tw/exhibition-detail/Micro_Lens_Array_MLA/
+  tw.8215#e12:
+    locator: 第 47 頁，重大關係人進銷貨表，友達列
+    published_date: '2026-10-30'
+    publisher: 明基材料股份有限公司
+    quote_check: found
+    title: 明基材料 2026 年第三季合併財務報告
+    url: https://cdn.financialreports.eu/financialreports/media/filings/52730/2026/RNS/52730_rns_2026-10-30_77ce9cfe-f0b8-4065-9f2b-e5a24b54fd40.pdf#page=50
+  tw.8215#e13:
+    locator: 重大關係人進銷貨表，友達光電向明基材料進貨列
+    published_date: null
+    publisher: 友達光電股份有限公司
+    quote_check: found
+    title: 友達光電 2026 年第二季合併財務報告
+    url: https://www.auo.com/upload/media/ir/Financial_Information/2Q2026_TC.pdf#page=75
+  tw.8215#e14:
+    locator: 第 115 頁，客戶服務，顯示器材料欄的客戶標誌
+    published_date: 2026-08
+    publisher: 明基材料股份有限公司
+    quote_check: not_found
+    title: 明基材料 2025 年永續報告書
+    url: https://esg.benqmaterials.com/message/downloads/report/akvzpz6pe2An/2025%20%E6%98%8E%E5%9F%BA%E6%9D%90%E6%96%99%20%E6%B0%B8%E7%BA%8C%E5%A0%B1%E5%91%8A%E6%9B%B8.pdf#page=116
+  tw.8215#e15:
+    locator: Articles of Incorporation of InnoLux Corporation，第一條
+    published_date: null
+    publisher: 群創光電股份有限公司
+    quote_check: found
+    title: 群創光電股東會議事手冊
+    url: https://www.innolux.com/Uploads/InvestorShareholdersMeetingsFile/2024Agenda_212326.pdf#page=51
+  tw.8215#e16:
+    locator: 第 47 頁，重大關係人進銷貨表，視陽列
+    published_date: '2026-10-30'
+    publisher: 明基材料股份有限公司
+    quote_check: found
+    title: 明基材料 2026 年第三季合併財務報告
+    url: https://cdn.financialreports.eu/financialreports/media/filings/52730/2026/RNS/52730_rns_2026-10-30_77ce9cfe-f0b8-4065-9f2b-e5a24b54fd40.pdf#page=50
+  tw.8215#e17:
+    locator: 第 48 頁，轉投資事業資訊，視陽列
+    published_date: '2026-10-30'
+    publisher: 明基材料股份有限公司
+    quote_check: found
+    title: 明基材料 2026 年第三季合併財務報告
+    url: https://cdn.financialreports.eu/financialreports/media/filings/52730/2026/RNS/52730_rns_2026-10-30_77ce9cfe-f0b8-4065-9f2b-e5a24b54fd40.pdf#page=51
+  tw.8215#e18:
+    locator: 第 47 頁，重大關係人進銷貨表，BMS 列
+    published_date: '2026-10-30'
+    publisher: 明基材料股份有限公司
+    quote_check: found
+    title: 明基材料 2026 年第三季合併財務報告
+    url: https://cdn.financialreports.eu/financialreports/media/filings/52730/2026/RNS/52730_rns_2026-10-30_77ce9cfe-f0b8-4065-9f2b-e5a24b54fd40.pdf#page=50
+  tw.8215#e19:
+    locator: 第 10 頁，列入合併財務報告之子公司
+    published_date: '2026-10-30'
+    publisher: 明基材料股份有限公司
+    quote_check: found
+    title: 明基材料 2026 年第三季合併財務報告
+    url: https://cdn.financialreports.eu/financialreports/media/filings/52730/2026/RNS/52730_rns_2026-10-30_77ce9cfe-f0b8-4065-9f2b-e5a24b54fd40.pdf#page=13
+  tw.8215#e20:
+    locator: 標的公司收入與客戶，偏光片行業機器視覺檢測及膜材客戶
+    published_date: '2026-04-30'
+    publisher: 天健會計師事務所
+    quote_check: found
+    title: 獅頭科技發展股份有限公司重組審核問詢函財務事項說明
+    url: https://static.cninfo.com.cn/finalpage/2026-04-30/1225261079.PDF
+  tw.8215#e21:
+    locator: 第 37 頁，市場占有率
+    published_date: '2026-05-08'
+    publisher: 明基材料股份有限公司
+    quote_check: found
+    title: 明基材料 2025 年年報
+    url: https://www.benqmaterials.com/download/0/238/#page=39
+  tw.8215#e22:
+    locator: 三方合作與商業化進程
+    published_date: '2026-10-01'
+    publisher: 明基材料股份有限公司
+    quote_check: found
+    title: 明基材料 Xpore 以專利 e2cycle 技術攜手遠東新、全家福
+    url: https://www.benqmaterials.com/tw/news-detail/XporeGreenCorporateUniforms/
+  tw.8215#e23:
+    locator: e2cycle 合作
+    published_date: null
+    publisher: 遠東新世紀股份有限公司
+    quote_check: found
+    title: 遠東新世紀企業永續新聞
+    url: https://2025csr.fenc.com/news/path/to/csr_news_detail.aspx?id=92659&lang=zh
+  tw.8215#e24:
+    locator: 公司名稱及董監事資料
+    published_date: null
+    publisher: 經濟部商業發展署
+    quote_check: found
+    title: 全家福股份有限公司商工登記
+    url: https://findbiz.nat.gov.tw/fts/company/33977304
+  tw.8215#e25:
+    locator: 電池隔離膜研發
     published_date: null
     publisher: 明基材料股份有限公司
     quote_check: found
-    title: 醫療／護理產品
-    url: https://www.benqmaterials.com/tw/product/81/
-  tw.8215#e6:
-    locator: 財報第39頁，附註七（一）關係人名稱及其關係
-    published_date: '2025-10-29'
+    title: 電動車應用
+    url: https://www.benqmaterials.com/tw/product-detail/77__10/
+  tw.8215#e26:
+    locator: 關係人交易，母公司與最終控制者
+    published_date: '2026-02-24'
     publisher: 明基材料股份有限公司
     quote_check: found
-    title: 2025年第三季合併財務報告
-    url: https://www.benqmaterials.com/cn/investors/finance-download/2/2025/data_file_q3/
-  tw.8215#e7:
-    locator: 年報第28頁，溫室氣體盤查範圍之2025年度子公司名單
-    published_date: '2026-03-29'
+    title: 明基材料 2025 年個體財務報告
+    url: https://www.benqmaterials.com/tw/investors/finance-download/4/2025/data_file_individual/#page=57
+  tw.8215#e27:
+    locator: 第 48 頁，轉投資事業資訊，碩晨、勁捷及衛普列
+    published_date: '2026-10-30'
     publisher: 明基材料股份有限公司
     quote_check: found
-    title: 2025年公司年報
-    url: https://www.benqmaterials.com/download/0/238/
-  tw.8215#e8:
-    locator: 財報第10頁，附註四（二）列入合併財務報告之子公司；用於核對子公司正式名稱
-    published_date: '2025-10-29'
+    title: 明基材料 2026 年第三季合併財務報告
+    url: https://cdn.financialreports.eu/financialreports/media/filings/52730/2026/RNS/52730_rns_2026-10-30_77ce9cfe-f0b8-4065-9f2b-e5a24b54fd40.pdf#page=51
+  tw.8215#e28:
+    locator: 新聞稿標題與主要應用段落
+    published_date: '2026-04-29'
     publisher: 明基材料股份有限公司
     quote_check: found
-    title: 2025年第三季合併財務報告
-    url: https://www.benqmaterials.com/cn/investors/finance-download/2/2025/data_file_q3/
+    title: 碩晨廣源新廠落成
+    url: https://www.benqmaterials.com/tw/news-detail/602/
+  tw.8215#e29:
+    locator: 對子公司所有權權益之變動
+    published_date: '2026-02-24'
+    publisher: 明基材料股份有限公司
+    quote_check: found
+    title: 明基材料 2025 年個體財務報告
+    url: https://www.benqmaterials.com/tw/investors/finance-download/4/2025/data_file_individual/#page=35
+  tw.8215#e30:
+    locator: 合併基礎，列入合併財務報告之子公司，註二
+    published_date: '2026-02-24'
+    publisher: 明基材料股份有限公司
+    quote_check: found
+    title: 明基材料 2025 年合併財務報告
+    url: https://www.benqmaterials.com/tw/investors/finance-download/3/2025/data_file_q4/#page=14
+  tw.8215#e31:
+    locator: 重大訊息第 3 項，租賃及交易金額
+    published_date: '2024-10-31'
+    publisher: 明基材料股份有限公司，銀行證券資料庫轉載
+    quote_check: unreachable
+    title: 明基材公告本公司向關係人取得使用權資產
+    url: https://www.1458.com.tw/newsD412248.html
+  tw.8215#e32:
+    locator: 重大訊息第 4 項，交易相對人
+    published_date: '2024-10-31'
+    publisher: 明基材料股份有限公司，銀行證券資料庫轉載
+    quote_check: unreachable
+    title: 明基材公告本公司向關係人取得使用權資產
+    url: https://www.1458.com.tw/newsD412248.html
+  tw.8215#e33:
+    locator: 重大訊息第 3 項，變動緣由及主要內容
+    published_date: '2026-02-24'
+    publisher: 明基材料股份有限公司，鉅亨網轉載
+    quote_check: found
+    title: 明基材公告本公司向關係人取得使用權資產（龍科廠租金調整）
+    url: https://news.cnyes.com/news/id/6351069
+  tw.8215#e34:
+    locator: 龍科廠租約原公告，交易相對人
+    published_date: '2022-11-01'
+    publisher: MoneyDJ 理財網
+    quote_check: found
+    title: 明基材向友達取得桃園市龍潭區使用權資產
+    url: https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=aea2c656-37da-4c81-ba17-7dc62d8e69f1
+  tw.8215#e35:
+    locator: 第 30 頁，2026 年 2 月 24 日董事會決議第七案
+    published_date: '2026-05-08'
+    publisher: 明基材料股份有限公司
+    quote_check: found
+    title: 明基材料 2025 年年報
+    url: https://www.benqmaterials.com/download/0/238/#page=32
+  tw.8215#e36:
+    locator: 第 30 頁，2026 年 2 月 24 日董事會決議第八案
+    published_date: '2026-05-08'
+    publisher: 明基材料股份有限公司
+    quote_check: found
+    title: 明基材料 2025 年年報
+    url: https://www.benqmaterials.com/download/0/238/#page=32
+  tw.8215#e37:
+    locator: 第 47 頁，期末持有之重大有價證券，敦品創新伍號杏林列
+    published_date: '2026-10-30'
+    publisher: 明基材料股份有限公司
+    quote_check: found
+    title: 明基材料 2026 年第三季合併財務報告
+    url: https://cdn.financialreports.eu/financialreports/media/filings/52730/2026/RNS/52730_rns_2026-10-30_77ce9cfe-f0b8-4065-9f2b-e5a24b54fd40.pdf#page=50
+  tw.8215#e38:
+    locator: 董監事資料，第 0012 筆，所代表法人與持股數
+    published_date: null
+    publisher: 經濟部商業發展署
+    quote_check: found
+    title: 敦品創新伍號杏林股份有限公司商工登記
+    url: https://findbiz.nat.gov.tw/fts/company/62242279
+  tw.8215#e39:
+    locator: 第 58 頁，期末持有之重大有價證券，碩正科技列
+    published_date: '2026-02-24'
+    publisher: 明基材料股份有限公司
+    quote_check: found
+    title: 明基材料 2025 年個體財務報告
+    url: https://www.benqmaterials.com/tw/investors/finance-download/4/2025/data_file_individual/#page=63
+  tw.8215#e40:
+    locator: 第 47 頁，期末持有之重大有價證券，碩正科技列
+    published_date: '2026-10-30'
+    publisher: 明基材料股份有限公司
+    quote_check: found
+    title: 明基材料 2026 年第三季合併財務報告
+    url: https://cdn.financialreports.eu/financialreports/media/filings/52730/2026/RNS/52730_rns_2026-10-30_77ce9cfe-f0b8-4065-9f2b-e5a24b54fd40.pdf#page=50

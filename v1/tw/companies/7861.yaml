@@ -8,7 +8,68 @@ industry:
   l0_code: '28'
   l0_name: 電子零組件業
   l0_name_en: Electronic Parts and Components
-primary_chain_position: unknown
+  l1: tech
+  l1_name: 科技
+  l1_name_en: Technology
+  l2: tech.components
+  l2_name: 電子零組件
+  l2_name_en: Electronic Components
+  l3: comp.connector
+  l3_name: 連接器與線材
+  l3_name_en: Connectors & Cables
+chain: chain.server
+chain_stage:
+  agreement: both
+  also: []
+  reason: 線束與連接器為主要營收來源，供應伺服器與機櫃的供電及高速互連零組件。
+  stage: components
+  stage_name: 板卡、電源、散熱、機構件
+  tier: midstream
+primary_chain_position: midstream
+summary_short: 設計、製造並銷售線束與電子連接器，主要應用為伺服器供電及高速互連。
+summary_long: 貝爾威勒設計、製造與銷售電子連接器和線束，產品也包括彈簧針連接器、軟性印刷電路板組件、金屬射出成型件及匯流排。2026年上半年線束與連接器分別占營收約62%與30%，同年12月報導所載的伺服器應用營收比重約70%。公司供應AI伺服器用的大電流及高速互連零組件，應用於伺服器內部連接、電源供應與機櫃配電。其12V PIC PWR電源連接器獲開放運算計畫採用。公司列名的代工客戶包括富士康、廣達與緯創。
+segments:
+- evidence_ids:
+  - e_mix
+  id: wire_harness
+  name: 線束
+  period: 2026H1
+  revenue_share_pct: 62
+- evidence_ids:
+  - e_mix
+  id: connectors
+  name: 電子連接器
+  period: 2026H1
+  revenue_share_pct: 30
+- evidence_ids:
+  - e_products
+  - e_profile
+  id: other_components
+  name: 電路板組件與其他零組件
+  period: null
+  revenue_share_pct: null
+main_theme: theme.robotics
+themes:
+- also: []
+  stage: components
+  theme: theme.robotics
+  tier: upstream
+- also: []
+  stage: components
+  theme: theme.ai_server
+  tier: midstream
+- also: []
+  stage: components
+  theme: theme.drone
+  tier: upstream
+- also: []
+  stage: it
+  theme: theme.data_center
+  tier: midstream
+- also: []
+  stage: components
+  theme: theme.nvidia
+  tier: midstream
 relations:
   competitors:
   - as_of: 2025-12
@@ -25,11 +86,630 @@ relations:
     share_basis: null
     share_pct: null
     weight: 1
+  - as_of: '2026-03-05'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 伺服器電源連接器
+    details:
+    - 伺服器電源連接器
+    edge: ed8d68388f104
+    evidence_level: primary
+    id: us.APH
+    name: 安費諾
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  customers:
+  - as_of: '2026-11-16'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: ODM客戶的電子連接方案
+    details:
+    - ODM客戶的電子連接方案
+    edge: ebe4210de561e
+    evidence_level: primary
+    id: tw.2317
+    name: 鴻海
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-11-16'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: ODM客戶的電子連接方案
+    details:
+    - ODM客戶的電子連接方案
+    edge: e125c8c0f65e9
+    evidence_level: primary
+    id: tw.2382
+    name: 廣達
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-11-16'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: ODM客戶的電子連接方案
+    details:
+    - ODM客戶的電子連接方案
+    edge: e007b6c7558f4
+    evidence_level: primary
+    id: tw.3231
+    name: 緯創
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  partners:
+  - as_of: '2026-12-01'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 連接方案的終端品牌合作
+    details:
+    - 連接方案的終端品牌合作
+    edge: e93442c1973ea
+    evidence_level: primary
+    id: hk.0992
+    name: Lenovo Group Limited
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2026-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 電子連接器銷售通路
+    details:
+    - 電子連接器銷售通路
+    edge: e671609e453fc
+    evidence_level: primary
+    id: org.digikey
+    name: DigiKey
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-11-16'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 12V PIC PWR電源連接器規格採用
+    details:
+    - 12V PIC PWR電源連接器規格採用
+    edge: e3a6b9a777c08
+    evidence_level: primary
+    id: org.open-compute-project
+    name: Open Compute Project
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-11-16'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 品牌端連接方案合作
+    details:
+    - 品牌端連接方案合作
+    edge: ead93b999cb9e
+    evidence_level: primary
+    id: tw.2357
+    name: 華碩
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-05-13'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 電子連接解決方案
+    details:
+    - 電子連接解決方案
+    edge: eb15e271e3c63
+    evidence_level: media
+    id: tw.6669
+    name: 緯穎
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-12-01'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 連接方案的終端品牌合作
+    details:
+    - 連接方案的終端品牌合作
+    edge: ead3f4916c847
+    evidence_level: primary
+    id: us.AMZN
+    name: Amazon
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-11-16'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 品牌端連接方案合作
+    details:
+    - 品牌端連接方案合作
+    edge: ef9dbb9db525d
+    evidence_level: primary
+    id: us.DELL
+    name: Dell
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-12-01'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 連接方案的終端品牌合作
+    details:
+    - 連接方案的終端品牌合作
+    edge: ee5bea70de4a1
+    evidence_level: primary
+    id: us.HPQ
+    name: HP
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-12-01'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 連接方案的終端品牌合作
+    details:
+    - 連接方案的終端品牌合作
+    edge: ea66c535f3e73
+    evidence_level: primary
+    id: us.INTC
+    name: Intel
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-12-01'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 連接方案的終端品牌合作
+    details:
+    - 連接方案的終端品牌合作
+    edge: e92f623c792de
+    evidence_level: primary
+    id: us.MSFT
+    name: Microsoft
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-12-01'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: GB200供應鏈與品牌端合作
+    details:
+    - GB200供應鏈與品牌端合作
+    edge: e5b08f74b9c11
+    evidence_level: primary
+    id: us.NVDA
+    name: NVIDIA
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  subsidiaries:
+  - as_of: '2025-12-31'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 昆山連接器製造與銷售
+    details:
+    - 昆山連接器製造與銷售
+    edge: ed5abf7e817fb
+    evidence_level: primary
+    id: org.bellwether-electronics-kunshan
+    name: 貝爾威勒電子(昆山)有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-12-24'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 越南連接器製造與銷售
+    details:
+    - 越南連接器製造與銷售
+    edge: ee0265f1bda5d
+    evidence_level: primary
+    id: org.bellwether-electronics-vietnam
+    name: Bellwether Electronics (Vietnam) Co., Ltd.
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2025-12-31'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 薩摩亞投資控股
+    details:
+    - 薩摩亞投資控股
+    edge: e2dedb99585e8
+    evidence_level: primary
+    id: org.bellwether-holding
+    name: Bellwether Holding Corp.
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2025-12-31'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 越南連接器製造與銷售
+    details:
+    - 越南連接器製造與銷售
+    edge: ec7d56f45a6be
+    evidence_level: primary
+    id: org.bellwether-technology-vietnam
+    name: Bellwether Technology (Vietnam) Co., Ltd.
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2026-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 泰國貿易據點
+    details:
+    - 泰國貿易據點
+    edge: e85a2aa8ee5d8
+    evidence_level: primary
+    id: org.bellwether-thailand
+    name: Bellwether Thailand
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  suppliers:
+  - as_of: '2025-12-31'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 集團內部進貨
+    details:
+    - 集團內部進貨
+    edge: e3f0325c1ab12
+    evidence_level: primary
+    id: org.bellwether-electronics-kunshan
+    name: 貝爾威勒電子(昆山)有限公司
+    ranking_basis: disclosed
+    share_basis: purchases
+    share_pct: 53
+    weight: 1
+  transactions:
+  - amount: 新臺幣35,000千元
+    as_of: '2025-05-02'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 貝爾威旭子公司增資
+    details:
+    - 貝爾威旭子公司增資
+    edge: e959231cf9137
+    event_date: '2025-05-02'
+    events:
+    - amount: 新臺幣35,000千元
+      detail: 貝爾威旭子公司增資
+      event_date: '2025-05-02'
+    evidence_level: primary
+    id: org.bellwether-bellwishes
+    name: 貝爾威旭股份有限公司
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: 新臺幣60,017千元（美金1,850千元）
+    as_of: '2024-08-14'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 越南電子子公司增資
+    details:
+    - 越南電子子公司增資
+    edge: e0f8624e2a76f
+    event_date: '2024-08-14'
+    events:
+    - amount: 新臺幣60,017千元（美金1,850千元）
+      detail: 越南電子子公司增資
+      event_date: '2024-08-14'
+    evidence_level: primary
+    id: org.bellwether-electronics-vietnam
+    name: Bellwether Electronics (Vietnam) Co., Ltd.
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: 新臺幣86,334千元（美金2,820千元）
+    as_of: '2025-10-29'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 薩摩亞控股子公司增資
+    details:
+    - 薩摩亞控股子公司增資
+    edge: ef705b222ed35
+    event_date: '2025-10-29'
+    events:
+    - amount: 新臺幣86,334千元（美金2,820千元）
+      detail: 薩摩亞控股子公司增資
+      event_date: '2025-10-29'
+    evidence_level: primary
+    id: org.bellwether-holding
+    name: Bellwether Holding Corp.
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: 新臺幣85,241千元（美金2,600千元）
+    as_of: '2024-12-17'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 透過控股子公司增資越南科技子公司
+    details:
+    - 透過控股子公司增資越南科技子公司
+    edge: e4ef6afc45273
+    event_date: '2024-12-17'
+    events:
+    - amount: 新臺幣85,241千元（美金2,600千元）
+      detail: 透過控股子公司增資越南科技子公司
+      event_date: '2024-12-17'
+    evidence_level: primary
+    id: org.bellwether-technology-vietnam
+    name: Bellwether Technology (Vietnam) Co., Ltd.
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+unresolved_mentions:
+- 2025年合併財報以客戶A及客戶F代稱的重要客戶
+- 簡報所述的原物料供應商
+- 獲授權並獲協助進行12V PIC PWR產品測試的7家業者
+- 2026年12月受訪時提及的兩家板對板浮動連接器專利被授權公司
 website: www.bellwether-corp.com
 tax_id: '28756169'
 incorporated: '2007-07-16'
 listed: '2026-12-18'
-confidence: official
-has_research: false
-quality_flags:
-- no_research
+as_of: '2026-12-31'
+confidence: ai_cross_checked
+has_research: true
+evidence:
+  tw.7861#e_ai_products:
+    locator: 正文，AI伺服器供電
+    published_date: '2026-11-16'
+    publisher: 自由財經
+    quote_check: found
+    title: 貝爾威勒搶攻AI升級商機 布局800V供電與光連接
+    url: https://ec.ltn.com.tw/article/breakingnews/5642668
+  tw.7861#e_amphenol:
+    locator: 驗證結果表，Amphenol，料號10167519-121211CLF，結果合格
+    published_date: '2023-12-01'
+    publisher: 貝爾威勒電子股份有限公司
+    quote_check: found
+    title: OCP M-PIC 電源連接器的驗證證書
+    url: https://www.bellwether-corp.com/tw/news/show.aspx?num=185
+  tw.7861#e_brand_scope:
+    locator: 三、客戶合作與全球布局
+    published_date: null
+    publisher: 臺灣證券交易所
+    quote_check: found
+    title: 新上市公司：貝爾威勒(7861)
+    url: https://www.twse.com.tw/market_insights/zh/detail/8a8216d6a2736a5201a2837229230076
+  tw.7861#e_brands:
+    locator: 簡報第8頁，客戶群，品牌端列名
+    published_date: '2026-11-16'
+    publisher: 貝爾威勒電子股份有限公司
+    quote_check: found
+    title: 貝爾威勒上市前業績發表會
+    url: https://www.bellwether-corp.com/upload/investor/%E8%B2%9D%E7%88%BE%E5%A8%81%E5%8B%92%E4%B8%8A%E5%B8%82%E5%89%8D%E6%A5%AD%E7%B8%BE%E7%99%BC%E8%A1%A8%E6%9C%83_1116.pdf#page=9
+  tw.7861#e_competitors:
+    locator: 打進AI市場，業績高成長
+    published_date: '2026-03-05'
+    publisher: 財訊雙週刊，經濟日報刊載
+    quote_check: found
+    title: 勇闖美國創品牌！台廠貝爾威勒挺進輝達GB200核心供應鏈　逆向授權國際大廠、年營收翻倍
+    url: https://money.udn.com/money/story/5612/9362646
+  tw.7861#e_core:
+    locator: 一、公司簡介與營運模式
+    published_date: null
+    publisher: 臺灣證券交易所
+    quote_check: found
+    title: 新上市公司：貝爾威勒(7861)
+    url: https://www.twse.com.tw/market_insights/zh/detail/8a8216d6a2736a5201a2837229230076
+  tw.7861#e_dc:
+    locator: 二、核心產品與技術發展
+    published_date: null
+    publisher: 臺灣證券交易所
+    quote_check: found
+    title: 新上市公司：貝爾威勒(7861)
+    url: https://www.twse.com.tw/market_insights/zh/detail/8a8216d6a2736a5201a2837229230076
+  tw.7861#e_digikey:
+    locator: BellWether品牌專頁，Product Categories
+    published_date: null
+    publisher: DigiKey
+    quote_check: unreachable
+    title: BellWether
+    url: https://www.digikey.com/en/supplier-centers/bellwether
+  tw.7861#e_drone:
+    locator: 無人機應用產品清單
+    published_date: null
+    publisher: 貝爾威勒電子股份有限公司
+    quote_check: found
+    title: Drone
+    url: https://www.bellwether-corp.com/tw/application/p02.aspx?kind=1116
+  tw.7861#e_end_users:
+    locator: 正文末段，終端客戶
+    published_date: '2026-12-01'
+    publisher: 經濟日報
+    quote_check: found
+    title: 貝爾威勒明年業績將成長三成以上 大電流與 EBO 雙箭齊發
+    url: https://money.udn.com/money/amp/story/5612/9913942
+  tw.7861#e_gb200:
+    locator: 創業豪賭，燒美金自創品牌
+    published_date: '2026-03-05'
+    publisher: 財訊雙週刊，經濟日報刊載
+    quote_check: found
+    title: 勇闖美國創品牌！台廠貝爾威勒挺進輝達GB200核心供應鏈　逆向授權國際大廠、年營收翻倍
+    url: https://money.udn.com/money/story/5612/9362646
+  tw.7861#e_holding:
+    locator: 財報第12頁，列入合併財務報告之子公司，本公司所持控股公司列
+    published_date: '2026-04-29'
+    publisher: 貝爾威勒電子股份有限公司
+    quote_check: found
+    title: 貝爾威勒114年度及113年度合併財務報告
+    url: https://www.bellwether-corp.com/upload/investor/279129_114Q4_%E5%90%88%E4%BD%B5_%E5%AE%8C%E7%A8%BF%E8%B2%A1%E5%A0%B1_IMSv1-%E9%9B%BB%E5%AD%90%E6%9B%B8_IMSv1.pdf#page=14
+  tw.7861#e_intercompany:
+    locator: 財報第44頁，附註十三（一）4，本公司向貝爾威勒（昆山）進貨列
+    published_date: '2026-04-29'
+    publisher: 貝爾威勒電子股份有限公司
+    quote_check: found
+    title: 貝爾威勒114年度及113年度合併財務報告
+    url: https://www.bellwether-corp.com/upload/investor/279129_114Q4_%E5%90%88%E4%BD%B5_%E5%AE%8C%E7%A8%BF%E8%B2%A1%E5%A0%B1_IMSv1-%E9%9B%BB%E5%AD%90%E6%9B%B8_IMSv1.pdf#page=46
+  tw.7861#e_invest_holding:
+    locator: 財報第12頁，子公司表註2
+    published_date: '2026-04-29'
+    publisher: 貝爾威勒電子股份有限公司
+    quote_check: found
+    title: 貝爾威勒114年度及113年度合併財務報告
+    url: https://www.bellwether-corp.com/upload/investor/279129_114Q4_%E5%90%88%E4%BD%B5_%E5%AE%8C%E7%A8%BF%E8%B2%A1%E5%A0%B1_IMSv1-%E9%9B%BB%E5%AD%90%E6%9B%B8_IMSv1.pdf#page=14
+  tw.7861#e_invest_tech:
+    locator: 財報第12頁，子公司表註4
+    published_date: '2026-04-29'
+    publisher: 貝爾威勒電子股份有限公司
+    quote_check: found
+    title: 貝爾威勒114年度及113年度合併財務報告
+    url: https://www.bellwether-corp.com/upload/investor/279129_114Q4_%E5%90%88%E4%BD%B5_%E5%AE%8C%E7%A8%BF%E8%B2%A1%E5%A0%B1_IMSv1-%E9%9B%BB%E5%AD%90%E6%9B%B8_IMSv1.pdf#page=14
+  tw.7861#e_invest_vietnam:
+    locator: 財報第12頁，子公司表註3
+    published_date: '2026-04-29'
+    publisher: 貝爾威勒電子股份有限公司
+    quote_check: found
+    title: 貝爾威勒114年度及113年度合併財務報告
+    url: https://www.bellwether-corp.com/upload/investor/279129_114Q4_%E5%90%88%E4%BD%B5_%E5%AE%8C%E7%A8%BF%E8%B2%A1%E5%A0%B1_IMSv1-%E9%9B%BB%E5%AD%90%E6%9B%B8_IMSv1.pdf#page=14
+  tw.7861#e_invest_wishes:
+    locator: 財報第12頁，子公司表及註1
+    published_date: '2026-04-29'
+    publisher: 貝爾威勒電子股份有限公司
+    quote_check: found
+    title: 貝爾威勒114年度及113年度合併財務報告
+    url: https://www.bellwether-corp.com/upload/investor/279129_114Q4_%E5%90%88%E4%BD%B5_%E5%AE%8C%E7%A8%BF%E8%B2%A1%E5%A0%B1_IMSv1-%E9%9B%BB%E5%AD%90%E6%9B%B8_IMSv1.pdf#page=14
+  tw.7861#e_kunshan:
+    locator: 財報第12頁，列入合併財務報告之子公司，BG Samoa所持昆山子公司列
+    published_date: '2026-04-29'
+    publisher: 貝爾威勒電子股份有限公司
+    quote_check: found
+    title: 貝爾威勒114年度及113年度合併財務報告
+    url: https://www.bellwether-corp.com/upload/investor/279129_114Q4_%E5%90%88%E4%BD%B5_%E5%AE%8C%E7%A8%BF%E8%B2%A1%E5%A0%B1_IMSv1-%E9%9B%BB%E5%AD%90%E6%9B%B8_IMSv1.pdf#page=14
+  tw.7861#e_magicshark:
+    locator: 簡報第10頁，MagicShark案例
+    published_date: '2026-11-16'
+    publisher: 貝爾威勒電子股份有限公司
+    quote_check: found
+    title: 貝爾威勒上市前業績發表會
+    url: https://www.bellwether-corp.com/upload/investor/%E8%B2%9D%E7%88%BE%E5%A8%81%E5%8B%92%E4%B8%8A%E5%B8%82%E5%89%8D%E6%A5%AD%E7%B8%BE%E7%99%BC%E8%A1%A8%E6%9C%83_1116.pdf#page=11
+  tw.7861#e_mix:
+    locator: 正文末段，產品別營收
+    published_date: '2026-12-01'
+    publisher: 經濟日報
+    quote_check: found
+    title: 貝爾威勒明年業績將成長三成以上 大電流與 EBO 雙箭齊發
+    url: https://money.udn.com/money/amp/story/5612/9913942
+  tw.7861#e_ocp_case:
+    locator: 正文，技術研發與產業標準
+    published_date: '2026-11-16'
+    publisher: 自由財經
+    quote_check: found
+    title: 貝爾威勒搶攻AI升級商機 布局800V供電與光連接
+    url: https://ec.ltn.com.tw/article/breakingnews/5642668
+  tw.7861#e_ocp_spec:
+    locator: 第21頁，Figure 8，12V 2x6+12SB PICPWR Vertical Header
+    published_date: '2022-04-22'
+    publisher: Open Compute Project
+    quote_check: found
+    title: M-PIC Base Specification, Version 0.70
+    url: https://146a55aca6f00848c565-a7635525d40ac1c70300198708936b4e.ssl.cf1.rackcdn.com/images/522e38defb48eed767321515e27f5492c54f4071.pdf#page=21
+  tw.7861#e_odm:
+    locator: 簡報第8頁，客戶群，合作ODM客戶
+    published_date: '2026-11-16'
+    publisher: 貝爾威勒電子股份有限公司
+    quote_check: found
+    title: 貝爾威勒上市前業績發表會
+    url: https://www.bellwether-corp.com/upload/investor/%E8%B2%9D%E7%88%BE%E5%A8%81%E5%8B%92%E4%B8%8A%E5%B8%82%E5%89%8D%E6%A5%AD%E7%B8%BE%E7%99%BC%E8%A1%A8%E6%9C%83_1116.pdf#page=9
+  tw.7861#e_products:
+    locator: 簡報第7頁，主要產品
+    published_date: '2026-11-16'
+    publisher: 貝爾威勒電子股份有限公司
+    quote_check: found
+    title: 貝爾威勒上市前業績發表會
+    url: https://www.bellwether-corp.com/upload/investor/%E8%B2%9D%E7%88%BE%E5%A8%81%E5%8B%92%E4%B8%8A%E5%B8%82%E5%89%8D%E6%A5%AD%E7%B8%BE%E7%99%BC%E8%A1%A8%E6%9C%83_1116.pdf#page=8
+  tw.7861#e_profile:
+    locator: 公司簡介
+    published_date: null
+    publisher: 貝爾威勒電子股份有限公司
+    quote_check: found
+    title: 關於貝爾威勒
+    url: https://www.bellwether-corp.com/tw/about/index.aspx?num=8
+  tw.7861#e_server_share:
+    locator: 正文末段，終端應用營收
+    published_date: '2026-12-01'
+    publisher: 經濟日報
+    quote_check: found
+    title: 貝爾威勒明年業績將成長三成以上 大電流與 EBO 雙箭齊發
+    url: https://money.udn.com/money/amp/story/5612/9913942
+  tw.7861#e_thailand_filing:
+    locator: 2026Q3海外子公司投資餘額，Bellwether Thailand列
+    published_date: null
+    publisher: ToAlpha
+    quote_check: found
+    title: 貝爾威勒申報資料與查核意見
+    url: https://toalpha.tw/stock/7861/filings
+  tw.7861#e_thailand_site:
+    locator: 泰國服務據點
+    published_date: null
+    publisher: 貝爾威勒電子股份有限公司
+    quote_check: found
+    title: Bellwether Electronic服務據點
+    url: https://www.bellwether-corp.com/en/location/index.aspx?page=1
+  tw.7861#e_thailand_trade:
+    locator: 正文，產能布局
+    published_date: '2026-12-02'
+    publisher: 鉅亨網
+    quote_check: found
+    title: 貝爾威勒預計12/18掛牌上市 明年營收估成長3成
+    url: https://anuenews.cnyes.com/news/id/6677388
+  tw.7861#e_vietnam:
+    locator: 財報第12頁，列入合併財務報告之子公司，本公司所持越南電子子公司列
+    published_date: '2026-04-29'
+    publisher: 貝爾威勒電子股份有限公司
+    quote_check: found
+    title: 貝爾威勒114年度及113年度合併財務報告
+    url: https://www.bellwether-corp.com/upload/investor/279129_114Q4_%E5%90%88%E4%BD%B5_%E5%AE%8C%E7%A8%BF%E8%B2%A1%E5%A0%B1_IMSv1-%E9%9B%BB%E5%AD%90%E6%9B%B8_IMSv1.pdf#page=14
+  tw.7861#e_vietnam_notice:
+    locator: 重大訊息第2點第2款，越南電子子公司關係
+    published_date: '2026-12-24'
+    publisher: 貝爾威勒電子股份有限公司申報，玉山證券轉載
+    quote_check: found
+    title: 貝爾威勒依資金貸與及背書保證處理準則第二十二條第一項第三款規定公告
+    url: https://m.esunsec.com.tw/news/instant-detail.aspx?id=%7BBE7736BA-CBF6-407A-90A8-BC5E5B5B933C%7D
+  tw.7861#e_vietnam_tech:
+    locator: 財報第12頁，列入合併財務報告之子公司，Bellwether Holding所持越南科技子公司列
+    published_date: '2026-04-29'
+    publisher: 貝爾威勒電子股份有限公司
+    quote_check: found
+    title: 貝爾威勒114年度及113年度合併財務報告
+    url: https://www.bellwether-corp.com/upload/investor/279129_114Q4_%E5%90%88%E4%BD%B5_%E5%AE%8C%E7%A8%BF%E8%B2%A1%E5%A0%B1_IMSv1-%E9%9B%BB%E5%AD%90%E6%9B%B8_IMSv1.pdf#page=14
+  tw.7861#e_wiwynn:
+    locator: 正文，合作企業及供應方向
+    published_date: '2026-05-13'
+    publisher: 經濟日報
+    quote_check: found
+    title: 新千金股貝爾威勒衝破千元以1,130元收盤 擠進興櫃第三千金
+    url: https://money.udn.com/money/story/5607/9500472

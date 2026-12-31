@@ -17,30 +17,75 @@ industry:
   l3: food.processing
   l3_name: 食品加工
   l3_name_en: Food Processing
-primary_chain_position: not_applicable
-summary_short: 製造銷售豆腐、豆花等黃豆加工食品，並銷售火鍋料。
-summary_long: 中華食主要從事黃豆加工食品製造與銷售，產品包括豆腐、甜點及火鍋料。豆腐系列涵蓋非基改超嫩豆腐、火鍋豆腐、家常豆腐、涼拌豆腐、雞蛋豆腐、有機豆腐與板豆腐；甜點包括花生豆花、水果豆花及愛玉。火鍋料以中華一番系列銷售，品項包括蟹味柳、蒟蒻毛肚及貢丸。2025年度豆腐、甜點與火鍋料銷售額分別為1,597,473、166,636及291,870仟元；依各類銷售額比較，豆腐為最大營收來源。
+primary_chain_position: midstream
+summary_short: 以盒裝豆腐為主要收入，另銷售豆花、愛玉及委外生產的火鍋料。
+summary_long: 中華食以非基因改造黃豆加工為主，生產超嫩豆腐、雞蛋豆腐、板豆腐等盒裝豆腐，也銷售花生豆花、水果豆花及檸檬愛玉。2025 年商品營業比重為豆腐 77%、委外代工商品 15%、甜點 8%，火鍋料主要委外生產，供應餐飲通路。公司透過區域經銷商配送至零售通路，並向全聯供應豆腐產品。2025 年主要進貨來源包括日陽包裝的食品包材、Huron 的黃豆，以及信興蛋品與吳宏記蛋品的雞蛋。
 segments:
 - evidence_ids:
-  - e5
+  - e02
   id: tofu
-  name: 豆腐
+  name: 豆腐類
   period: '2025'
-  revenue_share_pct: null
+  revenue_share_pct: 77
 - evidence_ids:
-  - e6
+  - e02
+  - e05
+  id: oem
+  name: 委外代工商品
+  period: '2025'
+  revenue_share_pct: 15
+- evidence_ids:
+  - e02
+  - e04
   id: desserts
-  name: 甜點
+  name: 甜點類
   period: '2025'
-  revenue_share_pct: null
-- evidence_ids:
-  - e7
-  id: hotpot
-  name: 火鍋料
-  period: '2025'
-  revenue_share_pct: null
+  revenue_share_pct: 8
 relations:
+  competitors:
+  - as_of: 2025-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 臺灣盒裝豆腐
+    details:
+    - 臺灣盒裝豆腐
+    edge: e0d8189d5ba25
+    evidence_level: primary
+    id: org.chuan-wu-food
+    name: 川武食品股份有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2025-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 臺灣盒裝豆腐
+    details:
+    - 臺灣盒裝豆腐
+    edge: e5e931e4a8511
+    evidence_level: primary
+    id: org.i-mei-foods
+    name: 義美食品股份有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
   customers:
+  - as_of: 2026-05
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 盒裝豆腐零售通路
+    details:
+    - 盒裝豆腐零售通路
+    edge: ee8002b47b603
+    evidence_level: primary
+    id: org.px-mart
+    name: 全聯實業股份有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
   - as_of: 2025-12
     confidence: ai_cross_checked
     counterparty_shares: []
@@ -55,60 +100,284 @@ relations:
     share_basis: null
     share_pct: null
     weight: 1
+  suppliers:
+  - as_of: 2025-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 食品包材
+    details:
+    - 食品包材
+    edge: eed5aad795031
+    evidence_level: primary
+    id: org.zu-yan-package
+    name: 日陽包裝實業股份有限公司
+    ranking_basis: disclosed
+    share_basis: purchases
+    share_pct: 14
+    weight: 1
+  - as_of: 2025-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 食品級黃豆
+    details:
+    - 食品級黃豆
+    edge: eb3c1a67899af
+    evidence_level: primary
+    id: org.huron-commodities
+    name: Huron Commodities Inc.
+    ranking_basis: disclosed
+    share_basis: purchases
+    share_pct: 13
+    weight: 1
+  - as_of: 2025-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 雞蛋
+    details:
+    - 雞蛋
+    edge: e00b65ae954b9
+    evidence_level: primary
+    id: org.xinxing-egg
+    name: 信興蛋品有限公司
+    ranking_basis: disclosed
+    share_basis: purchases
+    share_pct: 11
+    weight: 1
+  - as_of: 2025-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 雞蛋
+    details:
+    - 雞蛋
+    edge: e187e14cb4946
+    evidence_level: primary
+    id: org.wu-egg-care
+    name: 吳宏記蛋品有限公司
+    ranking_basis: disclosed
+    share_basis: purchases
+    share_pct: 7
+    weight: 1
+  - as_of: 2025-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 食品級黃豆
+    details:
+    - 食品級黃豆
+    edge: e295650d26c6f
+    evidence_level: primary
+    id: org.hensall-co-op
+    name: Hensall District Co-Operative, Incorporated
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2025-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 甜點用洋菜粉
+    details:
+    - 甜點用洋菜粉
+    edge: e05f021088d83
+    evidence_level: primary
+    id: org.kuang-cheng-agar
+    name: 侊成洋菜廠有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+unresolved_mentions:
+- 年報代稱「甲公司」的銷貨客戶，2025 年占全年銷貨淨額 32%，正式名稱未揭…
+- 各區經銷商。
+- 採購豆腐產品的各大超商鮮食廠。
+- 受託製造火鍋料的協力廠商。
+- 年報原料來源欄所列欣宏、芳源、尚冠、壬宏及金利，正式名稱或個別供應品項待確認。
 website: http://www.herngyih.com.tw/
 tax_id: '76316325'
 incorporated: '1980-05-08'
 listed: '1999-01-31'
-as_of: '2026-10-20'
+as_of: '2026-12-02'
 confidence: ai_cross_checked
 has_research: true
 evidence:
-  tw.4205#e1:
-    locator: About Us關於我們
+  tw.4205#e01:
+    locator: 公司介紹及服務項目
     published_date: null
     publisher: 中華食品實業股份有限公司
     quote_check: found
-    title: 中華食品官網
-    url: https://www.herngyih.com.tw/
-  tw.4205#e2:
-    locator: 中華豆腐產品列表
+    title: 公司經營理念
+    url: https://www.herngyih.com.tw/about/85.htm
+  tw.4205#e02:
+    locator: 印刷頁 55，114 年度商品營業比重圖
+    published_date: '2026-05-29'
+    publisher: 中華食品實業股份有限公司
+    quote_check: found
+    title: 中華食品實業股份有限公司 114 年度年報
+    url: https://cdn.financialreports.eu/financialreports/media/filings/73307/2026/RNS/73307_rns_2026-05-29_b7263aa1-9835-4ee0-8f4e-e92e9e24d924.pdf#page=59
+  tw.4205#e03:
+    locator: 第 9 頁，主要產品
+    published_date: '2026-09-29'
+    publisher: 中華食品實業股份有限公司
+    quote_check: found
+    title: 2026 年 9 月 29 日法人說明會
+    url: https://mopsov.twse.com.tw/nas/STR/420520260929M001.pdf#page=9
+  tw.4205#e04:
+    locator: 服務項目，甜點類
     published_date: null
     publisher: 中華食品實業股份有限公司
     quote_check: found
-    title: 中華豆腐產品列表
-    url: https://www.herngyih.com.tw/products/122/1.htm
-  tw.4205#e3:
-    locator: 中華甜點產品列表
+    title: 公司經營理念
+    url: https://www.herngyih.com.tw/about/85.htm
+  tw.4205#e05:
+    locator: 印刷頁 3，致股東報告書，火鍋料
+    published_date: '2026-05-29'
+    publisher: 中華食品實業股份有限公司
+    quote_check: found
+    title: 中華食品實業股份有限公司 114 年度年報
+    url: https://cdn.financialreports.eu/financialreports/media/filings/73307/2026/RNS/73307_rns_2026-05-29_b7263aa1-9835-4ee0-8f4e-e92e9e24d924.pdf#page=7
+  tw.4205#e06:
+    locator: 第 15 頁，產業上中下游之關聯圖中央
+    published_date: '2026-09-29'
+    publisher: 中華食品實業股份有限公司
+    quote_check: unreachable
+    title: 2026 年 9 月 29 日法人說明會
+    url: https://mopsov.twse.com.tw/nas/STR/420520260929M001.pdf#page=15
+  tw.4205#e07:
+    locator: 第 8 頁，業務範圍
+    published_date: '2026-09-29'
+    publisher: 中華食品實業股份有限公司
+    quote_check: found
+    title: 2026 年 9 月 29 日法人說明會
+    url: https://mopsov.twse.com.tw/nas/STR/420520260929M001.pdf#page=8
+  tw.4205#e08:
+    locator: 印刷頁 77，進貨或銷貨集中所面臨之風險及因應措施
+    published_date: '2026-05-29'
+    publisher: 中華食品實業股份有限公司
+    quote_check: found
+    title: 中華食品實業股份有限公司 114 年度年報
+    url: https://cdn.financialreports.eu/financialreports/media/filings/73307/2026/RNS/73307_rns_2026-05-29_b7263aa1-9835-4ee0-8f4e-e92e9e24d924.pdf#page=81
+  tw.4205#e09:
+    locator: 產品說明，販售通路
     published_date: null
     publisher: 中華食品實業股份有限公司
     quote_check: found
-    title: 中華甜點產品列表
-    url: https://www.herngyih.com.tw/products/69/1.htm
-  tw.4205#e4:
-    locator: 中華一番火鍋料產品列表
-    published_date: null
+    title: 中華鹽滷油豆腐
+    url: https://www.herngyih.com.tw/products_detail/365.htm
+  tw.4205#e10:
+    locator: 第 4 頁，編號 48 中華Q豆腐，抽驗廠商及來源廠商欄
+    published_date: '2025-12-17'
+    publisher: 臺北市政府衛生局
+    quote_check: found
+    title: 臺北市政府衛生局 114 年豆製品、豆漿抽驗符合規定名冊
+    url: https://www-ws.gov.taipei/Download.ashx?icon=..pdf&n=MTE0MTIxNy3mloflrZct56ym5ZCI6KaP5a6a5ZCN5YaKLeiHuuWMl%2BW4guaUv%2BW6nOihm%2BeUn%2BWxgOWFrOW4gzExNOW5tOixhuijveWTgeOAgeixhua8v%2BaKvempl%2Be1kOaenC5wZGY%3D&u=LzAwMS9VcGxvYWQvNjg0L3JlbGZpbGUvMTAxNjIvOTUxMTg5Ni81NmNjMWNhZi1iZWIxLTQ0MzItOGUwNy1iMWQ4YzYyNTYwNjUucGRm#page=4
+  tw.4205#e11:
+    locator: 印刷頁 63，主要供應商資料，114 年欄
+    published_date: '2026-05-29'
     publisher: 中華食品實業股份有限公司
     quote_check: found
-    title: 中華一番火鍋料產品列表
-    url: https://www.herngyih.com.tw/products/60/1.htm
-  tw.4205#e5:
-    locator: 第26頁，最近二年度銷售量值表，豆腐列之2025年度內銷量、值及外銷欄；金額單位為新台幣仟元
+    title: 中華食品實業股份有限公司 114 年度年報
+    url: https://cdn.financialreports.eu/financialreports/media/filings/73307/2026/RNS/73307_rns_2026-05-29_b7263aa1-9835-4ee0-8f4e-e92e9e24d924.pdf#page=67
+  tw.4205#e12:
+    locator: 第 60 頁，工廠編號 99629862，工廠名稱及主要產品欄
     published_date: null
+    publisher: 經濟部統計處
+    quote_check: not_found
+    title: 114 年工廠名錄，桃園市塑膠製品製造業
+    url: https://www.moea.gov.tw/mns/DOS/content/wHandMenuFile.ashx?file_id=39009#page=60
+  tw.4205#e13:
+    locator: 印刷頁 63，主要供應商資料，114 年欄
+    published_date: '2026-05-29'
     publisher: 中華食品實業股份有限公司
     quote_check: found
-    title: 中華食品2025永續報告書
-    url: https://www.herngyih.com.tw/upload/files/%E4%B8%AD%E8%8F%AF%E9%A3%9F%E5%93%812025%E6%B0%B8%E7%BA%8C%E5%A0%B1%E5%91%8A%E6%9B%B8.pdf
-  tw.4205#e6:
-    locator: 第26頁，最近二年度銷售量值表，甜點列之2025年度內銷量、值及外銷欄；金額單位為新台幣仟元
-    published_date: null
+    title: 中華食品實業股份有限公司 114 年度年報
+    url: https://cdn.financialreports.eu/financialreports/media/filings/73307/2026/RNS/73307_rns_2026-05-29_b7263aa1-9835-4ee0-8f4e-e92e9e24d924.pdf#page=67
+  tw.4205#e14:
+    locator: 印刷頁 62，主要原料之供應狀況，豆腐列
+    published_date: '2026-05-29'
     publisher: 中華食品實業股份有限公司
     quote_check: found
-    title: 中華食品2025永續報告書
-    url: https://www.herngyih.com.tw/upload/files/%E4%B8%AD%E8%8F%AF%E9%A3%9F%E5%93%812025%E6%B0%B8%E7%BA%8C%E5%A0%B1%E5%91%8A%E6%9B%B8.pdf
-  tw.4205#e7:
-    locator: 第26頁，最近二年度銷售量值表，火鍋料列之2025年度內銷量、值及外銷欄；金額單位為新台幣仟元
+    title: 中華食品實業股份有限公司 114 年度年報
+    url: https://cdn.financialreports.eu/financialreports/media/filings/73307/2026/RNS/73307_rns_2026-05-29_b7263aa1-9835-4ee0-8f4e-e92e9e24d924.pdf#page=66
+  tw.4205#e15:
+    locator: 食品級黃豆出口商名錄
     published_date: null
+    publisher: Soy Canada
+    quote_check: found
+    title: Connect with a Canadian Food Grade Soybean Exporter
+    url: https://soycanada.ca/food-grade-soybeans/database/suppliers/
+  tw.4205#e16:
+    locator: 印刷頁 63，主要供應商資料，114 年欄
+    published_date: '2026-05-29'
     publisher: 中華食品實業股份有限公司
     quote_check: found
-    title: 中華食品2025永續報告書
-    url: https://www.herngyih.com.tw/upload/files/%E4%B8%AD%E8%8F%AF%E9%A3%9F%E5%93%812025%E6%B0%B8%E7%BA%8C%E5%A0%B1%E5%91%8A%E6%9B%B8.pdf
+    title: 中華食品實業股份有限公司 114 年度年報
+    url: https://cdn.financialreports.eu/financialreports/media/filings/73307/2026/RNS/73307_rns_2026-05-29_b7263aa1-9835-4ee0-8f4e-e92e9e24d924.pdf#page=67
+  tw.4205#e17:
+    locator: 驗證業者名稱
+    published_date: '2025-11-05'
+    publisher: 財團法人中央畜產會
+    quote_check: found
+    title: CAS 通過名錄，信興蛋品有限公司
+    url: https://www.naif.org.tw/proofNameContent.aspx?forewordID=28284&frontMenuID=83&frontTitleMenuID=52
+  tw.4205#e18:
+    locator: 印刷頁 63，主要供應商資料，114 年欄
+    published_date: '2026-05-29'
+    publisher: 中華食品實業股份有限公司
+    quote_check: found
+    title: 中華食品實業股份有限公司 114 年度年報
+    url: https://cdn.financialreports.eu/financialreports/media/filings/73307/2026/RNS/73307_rns_2026-05-29_b7263aa1-9835-4ee0-8f4e-e92e9e24d924.pdf#page=67
+  tw.4205#e19:
+    locator: 公司名稱欄，統一編號 59257651
+    published_date: null
+    publisher: 經濟部商業發展署
+    quote_check: found
+    title: 吳宏記蛋品有限公司商工登記
+    url: https://findbiz.nat.gov.tw/fts/company/59257651
+  tw.4205#e20:
+    locator: 申請書法律聲明
+    published_date: null
+    publisher: Hensall Co-op
+    quote_check: found
+    title: Membership Application - Business
+    url: https://hensallco-op.ca/Membership-Application-Business.htm
+  tw.4205#e21:
+    locator: 第 2 頁，文件名稱及業者說明
+    published_date: '2019-08-20'
+    publisher: Hensall Co-op
+    quote_check: found
+    title: HDC Food Grade Soybeans
+    url: https://hensallco-op.ca/userContent/documents/Crops/For%20Growers/Del%20Tag%20letter%20NonGMO%20Food%20Grade%20Soybeans.pdf#page=2
+  tw.4205#e22:
+    locator: 印刷頁 62，主要原料之供應狀況，甜點列
+    published_date: '2026-05-29'
+    publisher: 中華食品實業股份有限公司
+    quote_check: found
+    title: 中華食品實業股份有限公司 114 年度年報
+    url: https://cdn.financialreports.eu/financialreports/media/filings/73307/2026/RNS/73307_rns_2026-05-29_b7263aa1-9835-4ee0-8f4e-e92e9e24d924.pdf#page=66
+  tw.4205#e23:
+    locator: 序號 836，侊成洋菜廠有限公司，營業項目
+    published_date: '2019-01-05'
+    publisher: 臺南市政府經濟發展局
+    quote_check: found
+    title: 107 年 12 月公司變更登記公司所營事業項目清冊
+    url: https://serv.gcis.nat.gov.tw/pub/cmpy/reportAction.do?fileName=376610000Achange10712.pdf&method=report&reportClass=cmpyCityItem&subPath=10712#page=170
+  tw.4205#e24:
+    locator: 印刷頁 56，產業現況、發展趨勢及競爭情形
+    published_date: '2026-05-29'
+    publisher: 中華食品實業股份有限公司
+    quote_check: found
+    title: 中華食品實業股份有限公司 114 年度年報
+    url: https://cdn.financialreports.eu/financialreports/media/filings/73307/2026/RNS/73307_rns_2026-05-29_b7263aa1-9835-4ee0-8f4e-e92e9e24d924.pdf#page=60
+  tw.4205#e25:
+    locator: 第 2 頁，編號 20 大漢傳統板豆腐，來源廠商欄
+    published_date: null
+    publisher: 屏東縣政府衛生局
+    quote_check: found
+    title: 115 年屏東縣素食食品、豆製品抽驗名冊
+    url: https://www.fda.gov.tw/tc/includes/GetFile.ashx?id=t409238#page=2
+  tw.4205#e26:
+    locator: 第 4 頁，編號 51 義美雞蛋豆腐及編號 52 義美傳統料理豆腐，來源廠商欄
+    published_date: '2025-12-17'
+    publisher: 臺北市政府衛生局
+    quote_check: found
+    title: 臺北市政府衛生局 114 年豆製品、豆漿抽驗符合規定名冊
+    url: https://www-ws.gov.taipei/Download.ashx?icon=..pdf&n=MTE0MTIxNy3mloflrZct56ym5ZCI6KaP5a6a5ZCN5YaKLeiHuuWMl%2BW4guaUv%2BW6nOihm%2BeUn%2BWxgOWFrOW4gzExNOW5tOixhuijveWTgeOAgeixhua8v%2BaKvempl%2Be1kOaenC5wZGY%3D&u=LzAwMS9VcGxvYWQvNjg0L3JlbGZpbGUvMTAxNjIvOTUxMTg5Ni81NmNjMWNhZi1iZWIxLTQ0MzItOGUwNy1iMWQ4YzYyNTYwNjUucGRm#page=4

@@ -29,55 +29,218 @@ chain_stage:
   stage_name: 製造與代工
   tier: midstream
 primary_chain_position: midstream
-summary_short: 研發、製造及銷售人工髖膝關節、脊椎植入物與手術器械。
-summary_long: 聯合以自行開發、製造與行銷骨科器材為業務核心，產品包括人工髖關節、人工膝關節、脊椎內固定器及關節置換手術器械。2025年人工關節占營收91.3%，脊椎產品占4.5%，其他產品占3.0%，代工產品占1.2%。髖關節產品包含U-Motion II髖臼系統，膝關節產品包含U2 Knee，另提供USTAR II肢體保留系統與AiO股骨量測暨截骨工具。主要直接子公司包括美國UOC USA、日本United Orthopedic Japan、歐洲UOC Europe Holding及台灣冠亞生技。
+summary_short: 自主研發、製造及銷售人工髖膝關節與骨科植入物，人工關節為主要收入來源。
+summary_long: 聯合骨科自行研發、製造及銷售骨科植入物，主要產品為人工髖關節與人工膝關節。2025年合併營收中，人工關節占91.3%、脊椎產品占4.5%、其他產品占3.0%、代工產品占1.2%。集團經由美國、日本與歐洲據點銷售醫材，2025年具名客戶包括林口長庚及日本的サージカルアライアンス株式会社，CeramTec AG供應陶瓷股骨頭與襯墊。2025年聯合以新臺幣2,000萬元收購科歐思全部業務的相關資產。2026年高雄二廠動土，歐洲子公司同年決議投資設立義大利銷售據點。
 segments:
 - evidence_ids:
-  - e2
-  id: s1
+  - E01
+  id: artificial_joints
   name: 人工關節
   period: '2025'
   revenue_share_pct: 91.3
 - evidence_ids:
-  - e2
-  id: s2
+  - E01
+  id: spine
   name: 脊椎產品
   period: '2025'
   revenue_share_pct: 4.5
 - evidence_ids:
-  - e2
-  id: s3
+  - E01
+  id: other_products
   name: 其他產品
   period: '2025'
-  revenue_share_pct: 3
+  revenue_share_pct: 3.0
 - evidence_ids:
-  - e2
-  id: s4
+  - E01
+  id: oem
   name: 代工產品
   period: '2025'
   revenue_share_pct: 1.2
+main_theme: theme.robotics
+themes:
+- also: []
+  stage: system
+  theme: theme.robotics
+  tier: downstream
 relations:
-  subsidiaries:
-  - as_of: '2026-06-30'
+  competitors:
+  - as_of: 2025-10
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 台灣直接子公司，從事銷售、投資及製造
+    detail: 人工關節植入物
     details:
-    - 台灣直接子公司，從事銷售、投資及製造
-    edge: e0db90e4a41fa
+    - 人工關節植入物
+    edge: e2b50f8ed9a20
     evidence_level: primary
-    id: org.crown-bioscience-taiwan
-    name: 冠亞生技股份有限公司
+    id: us.ZBH
+    name: Zimmer Biomet Holdings, Inc.
     ranking_basis: unranked
     share_basis: null
     share_pct: null
     weight: 1
-  - as_of: '2026-06-30'
+  customers:
+  - as_of: '2025-12-31'
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 日本直接銷售子公司
+    detail: 骨科醫材與人工關節
     details:
-    - 日本直接銷售子公司
+    - 骨科醫材與人工關節
+    edge: e2f0fb3bcd89f
+    evidence_level: primary
+    id: org.chang-gung-memorial-hospital-linkou
+    name: 長庚(林口)
+    ranking_basis: disclosed
+    share_basis: revenue
+    share_pct: 3.71
+    weight: 1
+  - as_of: '2025-12-31'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 關係企業醫材銷貨
+    details:
+    - 關係企業醫材銷貨
+    edge: e499a00f37309
+    evidence_level: primary
+    id: org.lianmao-medical-shanghai
+    name: 聯貿醫療用品技術(上海)有限公司
+    ranking_basis: disclosed
+    share_basis: revenue
+    share_pct: 2.97
+    weight: 1
+  - as_of: '2025-12-31'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 日本人工關節植入物通路
+    details:
+    - 日本人工關節植入物通路
+    edge: e1968e56349e0
+    evidence_level: primary
+    id: org.surgical-alliance-japan
+    name: サージカルアライアンス株式会社
+    ranking_basis: disclosed
+    share_basis: revenue
+    share_pct: 2.82
+    weight: 1
+  - as_of: '2026-03-31'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 骨科醫材銷貨
+    details:
+    - 骨科醫材銷貨
+    edge: ed08135554c94
+    evidence_level: primary
+    id: org.ma-usa-solutions
+    name: M&A USA SOLUTIONS LLC
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2025-12-31'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 骨科醫材銷貨
+    details:
+    - 骨科醫材銷貨
+    edge: e5569b1c6dec5
+    evidence_level: primary
+    id: org.taipei-veterans-general-hospital
+    name: 臺北榮民總醫院
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  partners:
+  - as_of: '2026-05-24'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 日本人工髖關節股骨柄貼牌通路
+    details:
+    - 日本人工髖關節股骨柄貼牌通路
+    edge: e98be18f2d735
+    evidence_level: media
+    id: jp.6971
+    name: 京瓷Kyocera
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-01-13'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 瑞士據點展示及培訓合作
+    details:
+    - 瑞士據點展示及培訓合作
+    edge: eff1ffda8bc8f
+    evidence_level: primary
+    id: org.genolier-innovation-hub
+    name: Genolier Innovation Hub
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2026-04
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 視覺檢測技術產學合作
+    details:
+    - 視覺檢測技術產學合作
+    edge: e43b8259f120a
+    evidence_level: primary
+    id: org.national-cheng-kung-university
+    name: 國立成功大學
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2025-10
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 人工膝關節與手術機器人整合及行銷
+    details:
+    - 人工膝關節與手術機器人整合及行銷
+    edge: e7282ef936c66
+    evidence_level: primary
+    id: org.think-surgical
+    name: THINK Surgical, Inc.
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  subsidiaries:
+  - as_of: '2026-09-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 澳洲全資銷售子公司
+    details:
+    - 澳洲全資銷售子公司
+    edge: e4187e7740585
+    evidence_level: primary
+    id: org.united-orthopedic-australia
+    name: United Orthopedic (Australia) Pty Ltd
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-09-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 法國醫材銷售孫公司
+    details:
+    - 法國醫材銷售孫公司
+    edge: e5d3033b1719a
+    evidence_level: primary
+    id: org.united-orthopedic-france
+    name: United Orthopedic Corporation (France)
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-09-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 日本醫材銷售子公司
+    details:
+    - 日本醫材銷售子公司
     edge: ef63a34d92046
     evidence_level: primary
     id: org.united-orthopedic-japan
@@ -86,26 +249,40 @@ relations:
     share_basis: null
     share_pct: null
     weight: 1
-  - as_of: '2026-06-30'
+  - as_of: '2026-09-30'
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 歐洲直接子公司，從事銷售及投資
+    detail: 瑞士醫材銷售孫公司
     details:
-    - 歐洲直接子公司，從事銷售及投資
-    edge: e9ff0ee8b9b3c
+    - 瑞士醫材銷售孫公司
+    edge: ec902c8223351
     evidence_level: primary
-    id: org.uoc-europe-holding-sa
+    id: org.united-orthopedic-suisse
+    name: United Orthopedic Corporation (Suisse) SA
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-09-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 歐洲銷售及投資控股子公司
+    details:
+    - 歐洲銷售及投資控股子公司
+    edge: e56f7aed360ca
+    evidence_level: primary
+    id: org.uoc-europe-holding
     name: UOC Europe Holding SA
     ranking_basis: unranked
     share_basis: null
     share_pct: null
     weight: 1
-  - as_of: '2026-06-30'
+  - as_of: '2026-09-30'
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 美國直接銷售子公司
+    detail: 美國全資銷售子公司
     details:
-    - 美國直接銷售子公司
+    - 美國全資銷售子公司
     edge: edc54774b4f5f
     evidence_level: primary
     id: org.uoc-usa
@@ -114,14 +291,100 @@ relations:
     share_basis: null
     share_pct: null
     weight: 1
+  - as_of: '2026-09-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 醫療器械銷售及供應鏈服務子公司
+    details:
+    - 醫療器械銷售及供應鏈服務子公司
+    edge: ea9a1b08bc0f1
+    evidence_level: primary
+    id: org.xian-lianhao-technology
+    name: 西安聯昊科技有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-09-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 脊柱植入物子公司
+    details:
+    - 脊柱植入物子公司
+    edge: eb0aa95fdacf5
+    evidence_level: primary
+    id: tw.6758
+    name: 冠亞半導體股份有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  suppliers:
+  - as_of: '2025-12-31'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 向關聯企業進貨
+    details:
+    - 向關聯企業進貨
+    edge: e0bc89379ae1b
+    evidence_level: primary
+    id: org.shandong-shinva-united-orthopedic
+    name: 山東新華聯合骨科器材股份有限公司
+    ranking_basis: disclosed
+    share_basis: purchases
+    share_pct: 24.23
+    weight: 1
+  - as_of: '2025-12-31'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 陶瓷股骨頭與襯墊
+    details:
+    - 陶瓷股骨頭與襯墊
+    edge: ef7e8feebc5c3
+    evidence_level: primary
+    id: org.ceramtec-ag
+    name: CeramTec AG
+    ranking_basis: disclosed
+    share_basis: purchases
+    share_pct: 11.54
+    weight: 1
+  - as_of: '2025-12-31'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 骨科醫材採購
+    details:
+    - 骨科醫材採購
+    edge: e767c5ec44a4a
+    evidence_level: primary
+    id: org.hamagawa-industrial
+    name: Hamagawa Industrial
+    ranking_basis: disclosed
+    share_basis: purchases
+    share_pct: 7.31
+    weight: 1
+  - as_of: '2025-12-31'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 向關聯企業進貨
+    details:
+    - 向關聯企業進貨
+    edge: e18628cf7f3cd
+    evidence_level: primary
+    id: org.united-medical-instruments-china
+    name: 聯合醫療儀器有限公司
+    ranking_basis: disclosed
+    share_basis: purchases
+    share_pct: 0.77
+    weight: 1
   transactions:
   - amount: null
-    as_of: '2026-08-27'
+    as_of: '2026-09-04'
     confidence: ai_cross_checked
     counterparty_shares: []
     detail: 集團子公司增持至超過三分之一
     details:
     - 集團子公司增持至超過三分之一
+    - 可成集團透過子公司增持
     edge: efee99021de3e
     event_date: '2026-09-04'
     events:
@@ -135,89 +398,511 @@ relations:
     role: seller
     share_basis: null
     share_pct: null
+    weight: 2
+  - amount: 新臺幣2,000萬元
+    as_of: '2025-04-01'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 收購骨腫瘤冷凍治療業務資產
+    details:
+    - 收購骨腫瘤冷凍治療業務資產
+    edge: ee9c6bc19b0ca
+    event_date: '2025-03-10'
+    events:
+    - amount: 新臺幣2,000萬元
+      detail: 收購骨腫瘤冷凍治療業務資產
+      event_date: '2025-03-10'
+    evidence_level: primary
+    id: org.cryorth
+    name: 科歐思股份有限公司
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
     weight: 1
+  - amount: 瑞士法郎900,000元
+    as_of: '2026-09-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 擬轉讓歐洲子公司900股
+    details:
+    - 擬轉讓歐洲子公司900股
+    edge: eef9eda2f6971
+    event_date: '2025-08-11'
+    events:
+    - amount: 瑞士法郎900,000元
+      detail: 擬轉讓歐洲子公司900股
+      event_date: '2025-08-11'
+    evidence_level: primary
+    id: org.sf-finance-sa
+    name: SF Finance SA
+    ranking_basis: unranked
+    role: seller
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: 里拉880千元
+    as_of: 2025-06
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 土耳其銷售據點現金增資
+    details:
+    - 土耳其銷售據點現金增資
+    edge: e6b69347a7628
+    event_date: null
+    events:
+    - amount: 里拉880千元
+      detail: 土耳其銷售據點現金增資
+      event_date: null
+    evidence_level: primary
+    id: org.u2-ortho-turkiye
+    name: U2 ORTHO ORTOPEDİK ÜRÜNLER TİCARETİ ANONİM ŞİRKETİ
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: 50萬澳幣
+    as_of: '2026-09-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 2024年澳洲子公司現金增資
+    details:
+    - 2024年澳洲子公司現金增資
+    - 2026年澳洲子公司現金增資
+    edge: ec51bd1ac23d3
+    event_date: '2024-08-09'
+    events:
+    - amount: 澳幣300,000元
+      detail: 2026年澳洲子公司現金增資
+      event_date: '2025-12-18'
+    - amount: 50萬澳幣
+      detail: 2024年澳洲子公司現金增資
+      event_date: '2024-08-09'
+    evidence_level: primary
+    id: org.united-orthopedic-australia
+    name: United Orthopedic (Australia) Pty Ltd
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: 美元150萬元
+    as_of: 2024-06
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 美國子公司現金增資
+    details:
+    - 美國子公司現金增資
+    edge: ea4b073eb004d
+    event_date: null
+    events:
+    - amount: 美元150萬元
+      detail: 美國子公司現金增資
+      event_date: null
+    evidence_level: primary
+    id: org.uoc-usa
+    name: UOC USA, Inc.
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: 人民幣500萬元
+    as_of: '2025-12-31'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 投資設立手術器械採購服務公司
+    details:
+    - 投資設立手術器械採購服務公司
+    edge: e660a2d26d8ad
+    event_date: '2025-08-11'
+    events:
+    - amount: 人民幣500萬元
+      detail: 投資設立手術器械採購服務公司
+      event_date: '2025-08-11'
+    evidence_level: primary
+    id: org.xian-lianhao-technology
+    name: 西安聯昊科技有限公司
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: 新臺幣310,264,359元
+    as_of: '2026-08-26'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 可成子公司買進聯合普通股
+    details:
+    - 可成子公司買進聯合普通股
+    edge: e6094d147afde
+    event_date: '2026-08-26'
+    events:
+    - amount: 新臺幣310,264,359元
+      detail: 可成子公司買進聯合普通股
+      event_date: '2026-08-26'
+    evidence_level: primary
+    id: org.yi-chuan-investment
+    name: 益釧股份有限公司
+    ranking_basis: unranked
+    role: seller
+    share_basis: null
+    share_pct: null
+    weight: 1
+unresolved_mentions:
+- 年報主要銷貨客戶表的其餘客戶。
+- 年報主要供應商表的其餘供應商。
+- 高雄二廠新建工程的承攬方及設備供應方。
+- 義大利銷售營運據點的正式法人名稱及交易對象。
 website: https://tw.unitedorthopedic.com/
 tax_id: '22099982'
 incorporated: '1993-03-05'
 listed: '2004-09-29'
-as_of: '2026-10-20'
+as_of: '2026-12-02'
 confidence: ai_cross_checked
 has_research: true
 evidence:
-  tw.4129#e1:
+  tw.4129#E01:
+    locator: 第47頁，營業比重
+    published_date: null
+    publisher: 聯合骨科器材股份有限公司
+    quote_check: found
+    title: 聯合骨科114年度年報
+    url: https://www.unitedorthopedic.com/Developer/TW_DL/%E8%82%A1%E6%9D%B1%E6%9C%83/2026/115%E5%B9%B4%E8%82%A1%E6%9D%B1%E6%9C%83%E5%B9%B4%E5%A0%B1.pdf#page=51
+  tw.4129#E02:
     locator: 聯合骨材歷史沿革
     published_date: null
     publisher: 聯合骨科器材股份有限公司
     quote_check: found
     title: 公司簡介
     url: https://tw.unitedorthopedic.com/about-us/
-  tw.4129#e10:
-    locator: 第15頁，合併財務報表編製主體／115.6.30所持有權益百分比
-    published_date: '2026-08-13'
-    publisher: 聯合骨科器材股份有限公司
-    quote_check: found
-    title: 2026年第二季合併財務報告
-    url: https://www.unitedorthopedic.com/Developer/TW_DL/%E8%B2%A1%E5%8B%99%E8%B3%87%E8%A8%8A/2026/2026%20%E5%B9%B4%E7%AC%AC%E4%BA%8C%E5%AD%A3%E8%B2%A1%E5%8B%99%E5%A0%B1%E5%91%8A%20%28IFRS%29.pdf
-  tw.4129#e11:
-    locator: 第15頁，合併財務報表編製主體／115.6.30所持有權益百分比
-    published_date: '2026-08-13'
-    publisher: 聯合骨科器材股份有限公司
-    quote_check: found
-    title: 2026年第二季合併財務報告
-    url: https://www.unitedorthopedic.com/Developer/TW_DL/%E8%B2%A1%E5%8B%99%E8%B3%87%E8%A8%8A/2026/2026%20%E5%B9%B4%E7%AC%AC%E4%BA%8C%E5%AD%A3%E8%B2%A1%E5%8B%99%E5%A0%B1%E5%91%8A%20%28IFRS%29.pdf
-  tw.4129#e2:
-    locator: 印刷頁47，肆、營運概況／營業比重；114年度
+  tw.4129#E03:
+    locator: 產品清單
     published_date: null
     publisher: 聯合骨科器材股份有限公司
     quote_check: found
-    title: 2026年股東會年報
-    url: https://www.unitedorthopedic.com/Developer/TW_DL/%E8%82%A1%E6%9D%B1%E6%9C%83/2026/115%E5%B9%B4%E8%82%A1%E6%9D%B1%E6%9C%83%E5%B9%B4%E5%A0%B1.pdf
-  tw.4129#e3:
-    locator: 產品說明
+    title: 髖關節系統
+    url: https://tw.unitedorthopedic.com/hip/
+  tw.4129#E04:
+    locator: 產品清單
     published_date: null
     publisher: 聯合骨科器材股份有限公司
     quote_check: found
-    title: U-Motion II Cup
-    url: https://tw.unitedorthopedic.com/hip/u-motion-ii-cup
-  tw.4129#e4:
-    locator: 產品說明
+    title: 膝關節系統
+    url: https://tw.unitedorthopedic.com/knee/
+  tw.4129#E05:
+    locator: 公司簡介
+    published_date: null
+    publisher: 證券櫃檯買賣中心
+    quote_check: unreachable
+    title: 櫃買中心電子報第175期，冠亞生技
+    url: https://nweb.tpex.org.tw/tpex175/newstar_2.html
+  tw.4129#E06:
+    locator: 第47頁，公司目前之主要產品
     published_date: null
     publisher: 聯合骨科器材股份有限公司
     quote_check: found
-    title: U2 Knee
-    url: https://tw.unitedorthopedic.com/knee/u2-knee
-  tw.4129#e5:
-    locator: 印刷頁47，公司目前之主要產品
+    title: 聯合骨科114年度年報
+    url: https://www.unitedorthopedic.com/Developer/TW_DL/%E8%82%A1%E6%9D%B1%E6%9C%83/2026/115%E5%B9%B4%E8%82%A1%E6%9D%B1%E6%9C%83%E5%B9%B4%E5%A0%B1.pdf#page=51
+  tw.4129#E07:
+    locator: 第47頁，公司目前之主要產品
     published_date: null
     publisher: 聯合骨科器材股份有限公司
     quote_check: found
-    title: 2026年股東會年報
-    url: https://www.unitedorthopedic.com/Developer/TW_DL/%E8%82%A1%E6%9D%B1%E6%9C%83/2026/115%E5%B9%B4%E8%82%A1%E6%9D%B1%E6%9C%83%E5%B9%B4%E5%A0%B1.pdf
-  tw.4129#e6:
-    locator: 產品說明
+    title: 聯合骨科114年度年報
+    url: https://www.unitedorthopedic.com/Developer/TW_DL/%E8%82%A1%E6%9D%B1%E6%9C%83/2026/115%E5%B9%B4%E8%82%A1%E6%9D%B1%E6%9C%83%E5%B9%B4%E5%A0%B1.pdf#page=51
+  tw.4129#E08:
+    locator: 第49頁，產品發展趨勢
     published_date: null
     publisher: 聯合骨科器材股份有限公司
     quote_check: found
-    title: USTAR II Limb
-    url: https://tw.unitedorthopedic.com/limb-salvage/ustar-iilimb
-  tw.4129#e7:
-    locator: 產品說明
+    title: 聯合骨科114年度年報
+    url: https://www.unitedorthopedic.com/Developer/TW_DL/%E8%82%A1%E6%9D%B1%E6%9C%83/2026/115%E5%B9%B4%E8%82%A1%E6%9D%B1%E6%9C%83%E5%B9%B4%E5%A0%B1.pdf#page=53
+  tw.4129#E09:
+    locator: 總經理訪談
+    published_date: '2026-09-04'
+    publisher: MoneyDJ理財網
+    quote_check: found
+    title: 聯合攻肩關節與手術機器人專訪
+    url: https://m.moneydj.com/f1a.aspx?a=83d49edf-0a85-4e5c-80fe-42989f0a40ac
+  tw.4129#E10:
+    locator: 第56頁，主要銷貨客戶，114年欄
     published_date: null
     publisher: 聯合骨科器材股份有限公司
     quote_check: found
-    title: U2 Knee AiO
-    url: https://tw.unitedorthopedic.com/innovation/u2-knee-aio
-  tw.4129#e8:
-    locator: 第15頁，合併財務報表編製主體／115.6.30所持有權益百分比
-    published_date: '2026-08-13'
+    title: 聯合骨科114年度年報
+    url: https://www.unitedorthopedic.com/Developer/TW_DL/%E8%82%A1%E6%9D%B1%E6%9C%83/2026/115%E5%B9%B4%E8%82%A1%E6%9D%B1%E6%9C%83%E5%B9%B4%E5%A0%B1.pdf#page=60
+  tw.4129#E11:
+    locator: 第56頁，主要銷貨客戶，114年欄
+    published_date: null
     publisher: 聯合骨科器材股份有限公司
     quote_check: found
-    title: 2026年第二季合併財務報告
-    url: https://www.unitedorthopedic.com/Developer/TW_DL/%E8%B2%A1%E5%8B%99%E8%B3%87%E8%A8%8A/2026/2026%20%E5%B9%B4%E7%AC%AC%E4%BA%8C%E5%AD%A3%E8%B2%A1%E5%8B%99%E5%A0%B1%E5%91%8A%20%28IFRS%29.pdf
-  tw.4129#e9:
-    locator: 第15頁，合併財務報表編製主體／115.6.30所持有權益百分比
-    published_date: '2026-08-13'
+    title: 聯合骨科114年度年報
+    url: https://www.unitedorthopedic.com/Developer/TW_DL/%E8%82%A1%E6%9D%B1%E6%9C%83/2026/115%E5%B9%B4%E8%82%A1%E6%9D%B1%E6%9C%83%E5%B9%B4%E5%A0%B1.pdf#page=60
+  tw.4129#E12:
+    locator: 企業概要，営業內容
+    published_date: null
+    publisher: サージカルアライアンス株式会社
+    quote_check: not_found
+    title: 企業情報
+    url: https://s-a.jp/company/index.html
+  tw.4129#E13:
+    locator: 第6頁，亮點與績效
+    published_date: null
     publisher: 聯合骨科器材股份有限公司
     quote_check: found
-    title: 2026年第二季合併財務報告
-    url: https://www.unitedorthopedic.com/Developer/TW_DL/%E8%B2%A1%E5%8B%99%E8%B3%87%E8%A8%8A/2026/2026%20%E5%B9%B4%E7%AC%AC%E4%BA%8C%E5%AD%A3%E8%B2%A1%E5%8B%99%E5%A0%B1%E5%91%8A%20%28IFRS%29.pdf
+    title: 2024聯合骨材永續報告書
+    url: https://www.unitedorthopedic.com/Developer/TW_DL/%E4%BC%81%E6%A5%AD%E6%B0%B8%E7%BA%8C%E7%9B%B8%E9%97%9C/2024%20%E8%81%AF%E5%90%88%E9%AA%A8%E6%9D%90ESG_m.pdf#page=8
+  tw.4129#E14:
+    locator: 附表七之一，銷貨金額及百分比
+    published_date: null
+    publisher: 聯合骨科器材股份有限公司
+    quote_check: found
+    title: 聯合骨科114年度個體財務報告
+    url: https://www.unitedorthopedic.com/Developer/TW_DL/%E8%B2%A1%E5%8B%99%E8%B3%87%E8%A8%8A/2025/2025%20%E5%B9%B4%20IFRS%20%28%E5%80%8B%E9%AB%94%29%20%E8%B2%A1%E5%8B%99%E5%A0%B1%E5%91%8A.pdf
+  tw.4129#E15:
+    locator: 第56頁，主要銷貨客戶，115年第一季欄
+    published_date: null
+    publisher: 聯合骨科器材股份有限公司
+    quote_check: found
+    title: 聯合骨科114年度年報
+    url: https://www.unitedorthopedic.com/Developer/TW_DL/%E8%82%A1%E6%9D%B1%E6%9C%83/2026/115%E5%B9%B4%E8%82%A1%E6%9D%B1%E6%9C%83%E5%B9%B4%E5%A0%B1.pdf#page=60
+  tw.4129#E16:
+    locator: 第94頁，應收帳款淨額明細表
+    published_date: null
+    publisher: 聯合骨科器材股份有限公司
+    quote_check: found
+    title: 聯合骨科114年度個體財務報告
+    url: https://www.unitedorthopedic.com/Developer/TW_DL/%E8%B2%A1%E5%8B%99%E8%B3%87%E8%A8%8A/2025/2025%20%E5%B9%B4%20IFRS%20%28%E5%80%8B%E9%AB%94%29%20%E8%B2%A1%E5%8B%99%E5%A0%B1%E5%91%8A.pdf
+  tw.4129#E17:
+    locator: 第56頁，主要供應商，114年欄
+    published_date: null
+    publisher: 聯合骨科器材股份有限公司
+    quote_check: found
+    title: 聯合骨科114年度年報
+    url: https://www.unitedorthopedic.com/Developer/TW_DL/%E8%82%A1%E6%9D%B1%E6%9C%83/2026/115%E5%B9%B4%E8%82%A1%E6%9D%B1%E6%9C%83%E5%B9%B4%E5%A0%B1.pdf#page=60
+  tw.4129#E18:
+    locator: 董事長法說會說明
+    published_date: '2016-04-13'
+    publisher: 台灣蘋果日報，生策會轉載
+    quote_check: found
+    title: 聯合人工關節品牌代工並進，打入長庚醫院
+    url: https://ibmi.taiwan-healthcare.org/zh/news_detail.php?PageNO=1070&REFDOCID=0o5jrptqt6cbx616&REFDOCTYPID=0o4dd9ctwhtyumw0
+  tw.4129#E19:
+    locator: 第55頁，主要原料供應，Ceramic Head & Liner列
+    published_date: null
+    publisher: 聯合骨科器材股份有限公司
+    quote_check: found
+    title: 聯合骨科114年度年報
+    url: https://www.unitedorthopedic.com/Developer/TW_DL/%E8%82%A1%E6%9D%B1%E6%9C%83/2026/115%E5%B9%B4%E8%82%A1%E6%9D%B1%E6%9C%83%E5%B9%B4%E5%A0%B1.pdf#page=59
+  tw.4129#E20:
+    locator: 第56頁，主要供應商，114年欄
+    published_date: null
+    publisher: 聯合骨科器材股份有限公司
+    quote_check: found
+    title: 聯合骨科114年度年報
+    url: https://www.unitedorthopedic.com/Developer/TW_DL/%E8%82%A1%E6%9D%B1%E6%9C%83/2026/115%E5%B9%B4%E8%82%A1%E6%9D%B1%E6%9C%83%E5%B9%B4%E5%A0%B1.pdf#page=60
+  tw.4129#E21:
+    locator: 附表七之一，進貨金額及百分比，山東新華聯合及聯合醫療兩列
+    published_date: null
+    publisher: 聯合骨科器材股份有限公司
+    quote_check: found
+    title: 聯合骨科114年度個體財務報告
+    url: https://www.unitedorthopedic.com/Developer/TW_DL/%E8%B2%A1%E5%8B%99%E8%B3%87%E8%A8%8A/2025/2025%20%E5%B9%B4%20IFRS%20%28%E5%80%8B%E9%AB%94%29%20%E8%B2%A1%E5%8B%99%E5%A0%B1%E5%91%8A.pdf
+  tw.4129#E22:
+    locator: 510(k)摘要，相容膝關節植入物表
+    published_date: '2025-10-10'
+    publisher: 美國食品藥物管理局
+    quote_check: found
+    title: TMINI Miniature Robotic System，K252544
+    url: https://www.accessdata.fda.gov/cdrh_docs/pdf25/K252544.pdf
+  tw.4129#E23:
+    locator: 新聞稿內文
+    published_date: '2026-10-13'
+    publisher: Zimmer Biomet Holdings, Inc.
+    quote_check: found
+    title: Zimmer Biomet and THINK Surgical Extend Exclusive Distribution Agreement
+    url: https://investor.zimmerbiomet.com/news-and-events/news/2026/10-13-2026-123052740
+  tw.4129#E24:
+    locator: 董事長說明日本市場
+    published_date: '2025-04-29'
+    publisher: Healthcare+ B2B 全球醫療採購網
+    quote_check: found
+    title: 聯合與京瓷合作產品5月出貨
+    url: https://www.taiwan-healthcare.org/zh/news-detail?id=0svgftwoitc16bok
+  tw.4129#E25:
+    locator: 日本通路段落
+    published_date: '2026-05-24'
+    publisher: FTNN新聞網
+    quote_check: found
+    title: 聯合骨科首季營運及市場布局報導
+    url: https://www.ftnn.com.tw/news/548239
+  tw.4129#E26:
+    locator: 共同新聞稿，合作範圍
+    published_date: '2019-03-13'
+    publisher: 聯合骨科器材股份有限公司、THINK Surgical, Inc.
+    quote_check: found
+    title: THINK Surgical and United Orthopedic Corporation Announce Collaboration
+    url: https://us.unitedorthopedic.com/think-surgical-and-united-orthopedic-corporation-announce-collaboration-to-deliver-enhanced-precision-and-pursue-reproducible-outcomes-in-total-knee-replacements/
+  tw.4129#E27:
+    locator: 第60頁，重要契約，產學合作研究計畫列
+    published_date: null
+    publisher: 聯合骨科器材股份有限公司
+    quote_check: found
+    title: 聯合骨科114年度年報
+    url: https://www.unitedorthopedic.com/Developer/TW_DL/%E8%82%A1%E6%9D%B1%E6%9C%83/2026/115%E5%B9%B4%E8%82%A1%E6%9D%B1%E6%9C%83%E5%B9%B4%E5%A0%B1.pdf#page=64
+  tw.4129#E28:
+    locator: 合作公告，展示及培訓中心
+    published_date: '2026-01-13'
+    publisher: Genolier Innovation Hub
+    quote_check: unreachable
+    title: United Orthopedic Joins the Genolier Innovation Hub
+    url: https://www.genolierinnovation.com/en/news/all-articles/detail/article/united-orthopedic-rejoint-le-genolier-innovation-hub
+  tw.4129#E29:
+    locator: 第15頁，合併財務報表編製主體，前四列
+    published_date: '2026-11-12'
+    publisher: 聯合骨科器材股份有限公司
+    quote_check: found
+    title: 聯合骨科115年第三季合併財務報告
+    url: https://www.unitedorthopedic.com/Developer/TW_DL/%E8%B2%A1%E5%8B%99%E8%B3%87%E8%A8%8A/2026/2026%20%E5%B9%B4%E7%AC%AC%E4%B8%89%E5%AD%A3%E8%B2%A1%E5%8B%99%E5%A0%B1%E5%91%8A%20%28IFRS%29.pdf#page=15
+  tw.4129#E30:
+    locator: 第15頁，合併財務報表編製主體，澳洲與西安兩列
+    published_date: '2026-11-12'
+    publisher: 聯合骨科器材股份有限公司
+    quote_check: found
+    title: 聯合骨科115年第三季合併財務報告
+    url: https://www.unitedorthopedic.com/Developer/TW_DL/%E8%B2%A1%E5%8B%99%E8%B3%87%E8%A8%8A/2026/2026%20%E5%B9%B4%E7%AC%AC%E4%B8%89%E5%AD%A3%E8%B2%A1%E5%8B%99%E5%A0%B1%E5%91%8A%20%28IFRS%29.pdf#page=15
+  tw.4129#E31:
+    locator: 第93頁，附表七，瑞士孫公司列
+    published_date: '2026-11-12'
+    publisher: 聯合骨科器材股份有限公司
+    quote_check: found
+    title: 聯合骨科115年第三季合併財務報告
+    url: https://www.unitedorthopedic.com/Developer/TW_DL/%E8%B2%A1%E5%8B%99%E8%B3%87%E8%A8%8A/2026/2026%20%E5%B9%B4%E7%AC%AC%E4%B8%89%E5%AD%A3%E8%B2%A1%E5%8B%99%E5%A0%B1%E5%91%8A%20%28IFRS%29.pdf#page=93
+  tw.4129#E32:
+    locator: 第93頁，附表七，法國孫公司列
+    published_date: '2026-11-12'
+    publisher: 聯合骨科器材股份有限公司
+    quote_check: found
+    title: 聯合骨科115年第三季合併財務報告
+    url: https://www.unitedorthopedic.com/Developer/TW_DL/%E8%B2%A1%E5%8B%99%E8%B3%87%E8%A8%8A/2026/2026%20%E5%B9%B4%E7%AC%AC%E4%B8%89%E5%AD%A3%E8%B2%A1%E5%8B%99%E5%A0%B1%E5%91%8A%20%28IFRS%29.pdf#page=93
+  tw.4129#E33:
+    locator: 說明第7點第12項
+    published_date: '2025-03-10'
+    publisher: 公開資訊觀測站，MoneyDJ轉載
+    quote_check: found
+    title: 聯合董事會重要決議事項
+    url: https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=8e8e6b78-84b2-4f71-82e3-3b80d9cfdd4a
+  tw.4129#E34:
+    locator: 第64頁，附註六第27項，企業合併
+    published_date: null
+    publisher: 聯合骨科器材股份有限公司
+    quote_check: found
+    title: 聯合骨科114年度個體財務報告
+    url: https://www.unitedorthopedic.com/Developer/TW_DL/%E8%B2%A1%E5%8B%99%E8%B3%87%E8%A8%8A/2025/2025%20%E5%B9%B4%20IFRS%20%28%E5%80%8B%E9%AB%94%29%20%E8%B2%A1%E5%8B%99%E5%A0%B1%E5%91%8A.pdf
+  tw.4129#E35:
+    locator: 合併財務報表編製主體註四及附表八，西安聯昊列
+    published_date: '2026-03-13'
+    publisher: 聯合骨科器材股份有限公司
+    quote_check: found
+    title: 聯合骨科114年度合併財務報告
+    url: https://www.unitedorthopedic.com/Developer/TW_DL/%E8%B2%A1%E5%8B%99%E8%B3%87%E8%A8%8A/2025/2025%20%E5%B9%B4%20IFRS%20%28%E5%90%88%E4%BD%B5%29%20%E8%B2%A1%E5%8B%99%E5%A0%B1%E5%91%8A.pdf
+  tw.4129#E36:
+    locator: 說明第7點第3項
+    published_date: '2025-08-11'
+    publisher: 公開資訊觀測站，MoneyDJ轉載
+    quote_check: found
+    title: 聯合公告董事會重要決議事項
+    url: https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=86041931-04fd-4415-aadd-cc498fb43b02
+  tw.4129#E37:
+    locator: 說明第7點，交易條件
+    published_date: '2025-08-11'
+    publisher: 公開資訊觀測站，鉅亨網轉載
+    quote_check: found
+    title: 聯合董事會決議轉讓UOC Europe Holding SA部分股權
+    url: https://news.cnyes.com/news/id/6104645
+  tw.4129#E38:
+    locator: 第93頁，附表七，UOC Europe Holding SA期末持有欄
+    published_date: '2026-11-12'
+    publisher: 聯合骨科器材股份有限公司
+    quote_check: found
+    title: 聯合骨科115年第三季合併財務報告
+    url: https://www.unitedorthopedic.com/Developer/TW_DL/%E8%B2%A1%E5%8B%99%E8%B3%87%E8%A8%8A/2026/2026%20%E5%B9%B4%E7%AC%AC%E4%B8%89%E5%AD%A3%E8%B2%A1%E5%8B%99%E5%A0%B1%E5%91%8A%20%28IFRS%29.pdf#page=93
+  tw.4129#E39:
+    locator: 說明第3至5點
+    published_date: '2026-09-04'
+    publisher: 公開資訊觀測站，環球生技月刊轉載
+    quote_check: found
+    title: 聯合接獲可成科技通知，取得公司股權超過三分之一
+    url: https://news.gbimonthly.com/tw/invest/show.php?num=89977&range=news
+  tw.4129#E40:
+    locator: 公告主旨及說明第5點
+    published_date: '2026-08-26'
+    publisher: 公開資訊觀測站，PChome股市轉載
+    quote_check: not_found
+    title: 可成代益釧公告累計取得聯合骨科普通股
+    url: https://pchome.megatime.com.tw/m/news/cat2/20260826/9700002474202608261.html
+  tw.4129#E41:
+    locator: 動土報導首段
+    published_date: '2026-11-11'
+    publisher: 經濟日報
+    quote_check: found
+    title: 聯合骨材高雄二廠動土
+    url: https://money.udn.com/money/story/5612/9872250
+  tw.4129#E42:
+    locator: 法說會報導首段
+    published_date: '2026-11-24'
+    publisher: 經濟日報
+    quote_check: found
+    title: 聯合骨材法說會，斥資逾20億元擴建高雄二廠
+    url: https://money.udn.com/money/story/5612/9898819
+  tw.4129#E43:
+    locator: 公告主旨及說明第1至5點
+    published_date: '2026-11-12'
+    publisher: 公開資訊觀測站，MoneyDJ轉載
+    quote_check: found
+    title: 聯合代UOC Europe Holding SA公告投資設立義大利銷售營運據點
+    url: https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=ef468d0f-8b2a-4556-a2cf-1cd1e07a49c0
+  tw.4129#E44:
+    locator: 第15頁，合併財務報表編製主體註一
+    published_date: null
+    publisher: 聯合骨科器材股份有限公司
+    quote_check: found
+    title: 聯合骨科114年第一季合併財務報告
+    url: https://www.unitedorthopedic.com/Developer/TW_DL/%E8%B2%A1%E5%8B%99%E8%B3%87%E8%A8%8A/2025/2025%20%E5%B9%B4%E7%AC%AC%E4%B8%80%E5%AD%A3%E8%B2%A1%E5%8B%99%E5%A0%B1%E5%91%8A%20%28IFRS%29.pdf
+  tw.4129#E45:
+    locator: 說明第1至3點及第7點
+    published_date: '2024-08-09'
+    publisher: 公開資訊觀測站，Genet觀點轉載
+    quote_check: found
+    title: 聯合公告董事會決議增加對澳洲子公司增資案
+    url: https://www.genetinfo.com/investment/company-news/item/81694.html
+  tw.4129#E46:
+    locator: 合併財務報表編製主體註二
+    published_date: '2026-03-13'
+    publisher: 聯合骨科器材股份有限公司
+    quote_check: found
+    title: 聯合骨科114年度合併財務報告
+    url: https://www.unitedorthopedic.com/Developer/TW_DL/%E8%B2%A1%E5%8B%99%E8%B3%87%E8%A8%8A/2025/2025%20%E5%B9%B4%20IFRS%20%28%E5%90%88%E4%BD%B5%29%20%E8%B2%A1%E5%8B%99%E5%A0%B1%E5%91%8A.pdf
+  tw.4129#E47:
+    locator: 說明第1至3點及第7點
+    published_date: '2025-12-18'
+    publisher: 公開資訊觀測站，鉅亨網轉載
+    quote_check: found
+    title: 聯合公告董事會決議增加對澳洲子公司增資案
+    url: https://news.cnyes.com/news/id/6281113
+  tw.4129#E48:
+    locator: 第15頁，合併財務報表編製主體註三
+    published_date: '2026-11-12'
+    publisher: 聯合骨科器材股份有限公司
+    quote_check: found
+    title: 聯合骨科115年第三季合併財務報告
+    url: https://www.unitedorthopedic.com/Developer/TW_DL/%E8%B2%A1%E5%8B%99%E8%B3%87%E8%A8%8A/2026/2026%20%E5%B9%B4%E7%AC%AC%E4%B8%89%E5%AD%A3%E8%B2%A1%E5%8B%99%E5%A0%B1%E5%91%8A%20%28IFRS%29.pdf#page=15
+  tw.4129#E49:
+    locator: 第15頁，合併財務報表編製主體，土耳其公司及註三
+    published_date: null
+    publisher: 聯合骨科器材股份有限公司
+    quote_check: found
+    title: 聯合骨科114年第二季合併財務報告
+    url: https://www.unitedorthopedic.com/Developer/TW_DL/%E8%B2%A1%E5%8B%99%E8%B3%87%E8%A8%8A/2025/2025%20%E5%B9%B4%E7%AC%AC%E4%BA%8C%E5%AD%A3%E8%B2%A1%E5%8B%99%E5%A0%B1%E5%91%8A%20%28IFRS%29.pdf

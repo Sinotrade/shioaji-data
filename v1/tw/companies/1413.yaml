@@ -26,17 +26,45 @@ chain_stage:
   stage_name: 纖維與紗
   tier: upstream
 primary_chain_position: upstream
-summary_short: 以聚酯粒及聚酯原絲製造、銷售為主，並生產環保紗。
-summary_long: 宏洲以聚酯粒及聚酯原絲的製造、行銷為主要業務，2024年度年報揭露兩者合計營業比重為100%。官網主要產品包括聚酯粒、聚酯半延伸絲及聚酯全延伸絲，對應紡織產業鏈中的纖維與紗階段。公司亦列有BioPro生物可降解系列，產品說明指出可製成親水性聚酯纖維。2025年度營業報告書另揭露，公司購入環保酯粒生產環保紗，將回收聚酯類化纖產品與寶特瓶再利用。宜進實業為其母公司，2025年聯合法說會報導明確將宏洲列為宜進子公司。
+summary_short: 製造銷售聚酯長纖維與聚酯粒，另經營不動產租賃。
+summary_long: 宏洲製造與銷售聚酯長纖維及聚酯粒，2025年紡織部門對外收入為新台幣20.79億元，另有不動產租賃收入3,964萬元。公司向東聯化學採購乙二醇，向亞東石化採購純對苯二甲酸，多數聚酯粒供自廠抽絲，半延伸絲則銷往下游假撚廠。2026年前三季，光明絲織廠與宜新實業分別占銷貨31.74%及9.27%。機能產品包括BioPro生物可降解纖維、37.5技術纖維、石墨烯可染纖維與銅離子抗菌纖維。宜進實業是宏洲的母公司及最終控制者。
 segments:
 - evidence_ids:
-  - e2
-  id: polyester
-  name: 聚酯粒及聚酯原絲製造、行銷
-  period: '2024'
-  revenue_share_pct: 100
+  - e02
+  - e03
+  id: textiles
+  name: 紡織部門
+  period: '2025'
+  revenue_share_pct: null
+- evidence_ids:
+  - e02
+  - e12
+  id: leasing
+  name: 租賃部門
+  period: '2025'
+  revenue_share_pct: null
 relations:
   customers:
+  - as_of: '2026-09-30'
+    confidence: ai_cross_checked
+    counterparty_shares:
+    - as_of: 2026-09
+      basis: purchases
+      of: tw.4420
+      pct: 94.96
+    detail: 供聚酯加工絲廠使用的原絲
+    details:
+    - 供聚酯加工絲廠使用的原絲
+    - 聚酯原絲（POY）
+    - 廠房及工廠鄰地租賃
+    edge: e2c3b4af13ec0
+    evidence_level: primary
+    id: tw.4420
+    name: 光明
+    ranking_basis: disclosed
+    share_basis: revenue
+    share_pct: 31.74
+    weight: 2
   - as_of: 2025-12
     confidence: ai_cross_checked
     counterparty_shares:
@@ -44,13 +72,47 @@ relations:
       basis: purchases
       of: tw.1444
       pct: 11
-    detail: 聚酯粒及聚酯原絲
+    detail: 聚酯半延伸絲（POY）
     details:
+    - 聚酯半延伸絲（POY）
     - 聚酯粒及聚酯原絲
     edge: ed3d88b0d6b44
     evidence_level: primary
     id: tw.1444
     name: 力麗
+    ranking_basis: disclosed
+    share_basis: revenue
+    share_pct: 26.29
+    weight: 2
+  - as_of: '2026-09-30'
+    confidence: ai_cross_checked
+    counterparty_shares:
+    - as_of: '2026-09-30'
+      basis: purchases
+      of: tw.4440
+      pct: 32
+    detail: 供聚酯加工絲廠使用的原絲
+    details:
+    - 供聚酯加工絲廠使用的原絲
+    - 紡紗用料，曾揭露採用回收聚酯原絲
+    edge: eafcec25378b7
+    evidence_level: primary
+    id: tw.4440
+    name: 宜新實業
+    ranking_basis: disclosed
+    share_basis: revenue
+    share_pct: 9.27
+    weight: 2
+  - as_of: '2026-09-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 聚酯加工絲廠客戶
+    details:
+    - 聚酯加工絲廠客戶
+    edge: e7918200624e5
+    evidence_level: primary
+    id: org.i-jinn-industrial
+    name: 億進實業股份有限公司
     ranking_basis: unranked
     share_basis: null
     share_pct: null
@@ -101,50 +163,13 @@ relations:
     share_basis: null
     share_pct: null
     weight: 1
-  - as_of: 2026-09
-    confidence: ai_cross_checked
-    counterparty_shares:
-    - as_of: 2026-09
-      basis: purchases
-      of: tw.4420
-      pct: 94.96
-    detail: 聚酯原絲（POY）
-    details:
-    - 聚酯原絲（POY）
-    - 廠房及工廠鄰地租賃
-    edge: e2c3b4af13ec0
-    evidence_level: primary
-    id: tw.4420
-    name: 光明
-    ranking_basis: unranked
-    share_basis: null
-    share_pct: null
-    weight: 1
-  - as_of: '2026-09-30'
-    confidence: ai_cross_checked
-    counterparty_shares:
-    - as_of: '2026-09-30'
-      basis: purchases
-      of: tw.4440
-      pct: 32
-    detail: 紡紗用料，曾揭露採用回收聚酯原絲
-    details:
-    - 紡紗用料，曾揭露採用回收聚酯原絲
-    edge: eafcec25378b7
-    evidence_level: primary
-    id: tw.4440
-    name: 宜新實業
-    ranking_basis: unranked
-    share_basis: null
-    share_pct: null
-    weight: 1
   parents:
-  - as_of: '2025-12-31'
+  - as_of: '2026-06-30'
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 母公司宜進實業
+    detail: 母公司及最終控制者
     details:
-    - 母公司宜進實業
+    - 母公司及最終控制者
     - 聚酯原絲及聚酯粒子公司
     edge: ecc7d2c647d08
     evidence_level: primary
@@ -154,12 +179,42 @@ relations:
     share_basis: null
     share_pct: null
     weight: 2
-  suppliers:
-  - as_of: 2026-09
+  partners:
+  - as_of: 2026-12
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 關係人銷貨
+    detail: BioPro可降解纖維合作開發
     details:
+    - BioPro可降解纖維合作開發
+    edge: e6712053afe81
+    evidence_level: primary
+    id: org.biosphere
+    name: BioSphere
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2019-11-01'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 37.5火山紗纖維生產合作
+    details:
+    - 37.5火山紗纖維生產合作
+    edge: e143402e08a96
+    evidence_level: media
+    id: org.cocona
+    name: Cocona, Inc.
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  suppliers:
+  - as_of: '2026-09-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 關係人進貨
+    details:
+    - 關係人進貨
     - 關係人銷貨
     edge: e437f0f143643
     evidence_level: primary
@@ -168,12 +223,13 @@ relations:
     ranking_basis: unranked
     share_basis: null
     share_pct: null
-    weight: 1
+    weight: 2
   - as_of: '2026-09-30'
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 紡紗下腳料
+    detail: 關係人進貨
     details:
+    - 關係人進貨
     - 紡紗下腳料
     edge: ec6aca68292c2
     evidence_level: primary
@@ -182,61 +238,311 @@ relations:
     ranking_basis: unranked
     share_basis: null
     share_pct: null
+    weight: 2
+  - as_of: 2025-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 純對苯二甲酸（PTA）
+    details:
+    - 純對苯二甲酸（PTA）
+    edge: ea70d63b482a2
+    evidence_level: primary
+    id: org.oriental-petrochemical-taiwan
+    name: 亞東石化股份有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
     weight: 1
+  - as_of: 2025-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 乙二醇（EG）
+    details:
+    - 乙二醇（EG）
+    edge: e8321e2491713
+    evidence_level: primary
+    id: tw.1710
+    name: 東聯
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  transactions:
+  - amount: 新台幣7,806千元
+    as_of: '2026-09-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 依持股比例參與現金增資
+    details:
+    - 依持股比例參與現金增資
+    edge: eed2897eca6ca
+    event_date: null
+    events:
+    - amount: 新台幣7,806千元
+      detail: 依持股比例參與現金增資
+      event_date: null
+    evidence_level: primary
+    id: org.da-yi-international-development
+    name: 大宜國際開發股份有限公司
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+unresolved_mentions:
+- 宏洲永續報告書中未逐一列名的下游專業假撚廠、平織廠及針織廠
+- 太陽能發電設備賣方
+- 廣達電腦與台積電普通股累計買賣的交易相對人
 website: http://www.hungchou.com.tw/
 tax_id: '07220710'
 incorporated: '1968-07-30'
 listed: '1975-12-23'
-as_of: '2026-10-24'
+as_of: '2026-12-31'
 confidence: ai_cross_checked
 has_research: true
 evidence:
-  tw.1413#e10:
-    locator: 內文首段
+  tw.1413#e02:
+    locator: 第43頁，114年度應報導部門表，來自外部客戶收入列，依序為紡織部門、租賃部門、調整及銷除、合計，單位為新台幣千元
+    published_date: '2026-03-02'
+    publisher: 宏洲纖維工業股份有限公司
+    quote_check: unreachable
+    title: 宏洲纖維工業股份有限公司114年度及113年度個別財務報告
+    url: https://financialfilings.com/filings/hc-1413/annual-report/2026/33154745/
+  tw.1413#e03:
+    locator: 第13及17頁，宏洲纖維簡介及龜山廠設備與產能
     published_date: '2025-12-12'
-    publisher: 自由時報
+    publisher: 宜進實業股份有限公司、宏洲纖維工業股份有限公司、光明絲織廠股份有限公司
     quote_check: found
-    title: 宜進力抗景氣逆風 資產租金助攻營運基本盤
-    url: https://ec.ltn.com.tw/article/breakingnews/5276335
-  tw.1413#e2:
-    locator: 第74頁，所營業務之主要內容及營業比重
+    title: 2025年聯合法人說明會
+    url: https://www.hungchou.com.tw/upfile/file/61d5b6bb9b3c5a57b4e3c210936183e2ef71781d.pdf#page=13
+  tw.1413#e04:
+    locator: 第23頁，主要產品及所屬供應鏈
+    published_date: null
+    publisher: 宏洲纖維工業股份有限公司
+    quote_check: found
+    title: 2024年度企業永續報告書
+    url: https://www.hungchou.com.tw/upfile/file/bee8baffda6fc635d4659113f342c7bb62327f47.pdf#page=23
+  tw.1413#e05:
+    locator: 營運概況，主要商品的用途及產製過程
     published_date: '2025-05-06'
-    publisher: 宏洲纖維工業股份有限公司；FinancialFilings收錄
+    publisher: 宏洲纖維工業股份有限公司
     quote_check: unreachable
     title: 宏洲纖維工業股份有限公司113年度年報
-    url: https://financialfilings.com/filings/hc-1413/annual-report/2025/33244818/
-  tw.1413#e3:
-    locator: 主要產品，第1項
-    published_date: null
-    publisher: 宏洲纖維工業股份有限公司
-    quote_check: not_found
-    title: 營業項目及主要產品
-    url: https://www.hungchou.com.tw/main-products
-  tw.1413#e4:
-    locator: 主要產品，第2項
+    url: https://financialfilings.com/filings/hc-1413/annual-report/2025/33244802/
+  tw.1413#e06:
+    locator: 主要產品
     published_date: null
     publisher: 宏洲纖維工業股份有限公司
     quote_check: found
     title: 營業項目及主要產品
     url: https://www.hungchou.com.tw/main-products
-  tw.1413#e5:
-    locator: 主要產品，第3項
+  tw.1413#e07:
+    locator: 主要產品
     published_date: null
     publisher: 宏洲纖維工業股份有限公司
     quote_check: found
     title: 營業項目及主要產品
     url: https://www.hungchou.com.tw/main-products
-  tw.1413#e6:
-    locator: 產品系列清單
-    published_date: null
-    publisher: 宏洲纖維工業股份有限公司
-    quote_check: found
-    title: 產品與服務
-    url: https://www.hungchou.com.tw/products
-  tw.1413#e7:
-    locator: 產品說明
+  tw.1413#e08:
+    locator: 產品頁首段
     published_date: null
     publisher: 宏洲纖維工業股份有限公司
     quote_check: found
     title: BioPro生物可降解系列
-    url: https://www.hungchou.com.tw/products-detail/id/32/title/BioPro%E7%94%9F%E7%89%A9%E5%8F%AF%E9%99%8D%E8%A7%A3%E7%B3%BB%E5%88%97
+    url: https://www.hungchou.com.tw/products-detail/id/32/title/BioPro_Biodegradable_Yarn
+  tw.1413#e09:
+    locator: 產品說明
+    published_date: null
+    publisher: 宏洲纖維工業股份有限公司
+    quote_check: found
+    title: 37.5™系列
+    url: https://www.hungchou.com.tw/products-detail/id/33/title/37.5%E2%84%A2%E7%B3%BB%E5%88%97
+  tw.1413#e10:
+    locator: 產品應用
+    published_date: null
+    publisher: 宏洲纖維工業股份有限公司
+    quote_check: found
+    title: 石墨烯可染纖維
+    url: https://www.hungchou.com.tw/products-detail/id/35/title/%E7%9F%B3%E5%A2%A8%E7%83%AF%E5%8F%AF%E6%9F%93%E7%BA%96%E7%B6%AD
+  tw.1413#e11:
+    locator: 產品說明首段
+    published_date: null
+    publisher: 宏洲纖維工業股份有限公司
+    quote_check: found
+    title: 銅離子抗菌纖維
+    url: https://www.hungchou.com.tw/products-detail/id/34/title/%E9%8A%85%E9%9B%A2%E5%AD%90%E6%8A%97%E8%8F%8C%E7%BA%96%E7%B6%AD
+  tw.1413#e12:
+    locator: 附註七，關係人交易，租賃
+    published_date: '2025-03-05'
+    publisher: 宏洲纖維工業股份有限公司
+    quote_check: found
+    title: 宏洲纖維工業股份有限公司113年度及112年度財務報告
+    url: https://www.hungchou.com.tw/upfile/file/69976ecbd76c1e9dbdf9084b8fc1fb0f5bd0b7be.pdf#page=44
+  tw.1413#e13:
+    locator: 第79頁，主要原料之供應狀況
+    published_date: '2025-05-06'
+    publisher: 宏洲纖維工業股份有限公司
+    quote_check: found
+    title: 宏洲纖維工業股份有限公司113年度年報
+    url: https://www.hungchou.com.tw/upfile/file/2f423267b5180ef9bd58f756c7f3a4a1116be28f.pdf#page=83
+  tw.1413#e14:
+    locator: 第48頁，應付帳款明細表，東聯列
+    published_date: '2026-03-02'
+    publisher: 宏洲纖維工業股份有限公司
+    quote_check: unreachable
+    title: 宏洲纖維工業股份有限公司114年度及113年度個別財務報告
+    url: https://financialfilings.com/filings/hc-1413/annual-report/2026/33154745/
+  tw.1413#e15:
+    locator: 第48頁，應付帳款明細表，亞東列
+    published_date: '2026-03-02'
+    publisher: 宏洲纖維工業股份有限公司
+    quote_check: unreachable
+    title: 宏洲纖維工業股份有限公司114年度及113年度個別財務報告
+    url: https://financialfilings.com/filings/hc-1413/annual-report/2026/33154745/
+  tw.1413#e16:
+    locator: 第23頁，產業上中下游結構表，一階下游客戶欄
+    published_date: null
+    publisher: 宏洲纖維工業股份有限公司
+    quote_check: found
+    title: 2024年度企業永續報告書
+    url: https://www.hungchou.com.tw/upfile/file/bee8baffda6fc635d4659113f342c7bb62327f47.pdf#page=23
+  tw.1413#e17:
+    locator: 附註十三，重大交易事項，對光明絲織廠的銷貨金額及比率欄
+    published_date: '2026-11-06'
+    publisher: 宏洲纖維工業股份有限公司
+    quote_check: found
+    title: 宏洲纖維工業股份有限公司115年第三季個別財務報告
+    url: https://www.hungchou.com.tw/upfile/file/372f9af744b80f5870ae6f6c3380cfe936221c5b.pdf#page=32
+  tw.1413#e18:
+    locator: 附註十三，重大交易事項，對宜新實業的銷貨金額及比率欄
+    published_date: '2026-11-06'
+    publisher: 宏洲纖維工業股份有限公司
+    quote_check: found
+    title: 宏洲纖維工業股份有限公司115年第三季個別財務報告
+    url: https://www.hungchou.com.tw/upfile/file/372f9af744b80f5870ae6f6c3380cfe936221c5b.pdf#page=32
+  tw.1413#e19:
+    locator: 第52頁，產業上、中、下游之關聯性
+    published_date: '2025-05-23'
+    publisher: 力麗企業股份有限公司
+    quote_check: unreachable
+    title: 力麗企業股份有限公司113年度年報
+    url: https://financialfilings.com/filings/lealea-1444/annual-report/2025/33281040/
+  tw.1413#e20:
+    locator: 第80頁，最近二年度主要客戶資料，力麗113年銷貨總額比率欄
+    published_date: '2025-05-06'
+    publisher: 宏洲纖維工業股份有限公司
+    quote_check: found
+    title: 宏洲纖維工業股份有限公司113年度年報
+    url: https://www.hungchou.com.tw/upfile/file/2f423267b5180ef9bd58f756c7f3a4a1116be28f.pdf#page=84
+  tw.1413#e21:
+    locator: 附註七，與關係人間之重大交易事項，營業收入，億進實業列
+    published_date: '2026-11-06'
+    publisher: 宏洲纖維工業股份有限公司
+    quote_check: found
+    title: 宏洲纖維工業股份有限公司115年第三季個別財務報告
+    url: https://www.hungchou.com.tw/upfile/file/372f9af744b80f5870ae6f6c3380cfe936221c5b.pdf#page=28
+  tw.1413#e22:
+    locator: 附註七，母公司與最終控制者
+    published_date: null
+    publisher: 宏洲纖維工業股份有限公司
+    quote_check: found
+    title: 宏洲纖維工業股份有限公司115年第二季個別財務報告
+    url: https://www.hungchou.com.tw/upfile/file/4d023da4d74479d98dfbde72a543c597b1570b52.pdf#page=27
+  tw.1413#e23:
+    locator: 附註七，與關係人間之重大交易事項，進貨，光明絲織列
+    published_date: '2026-11-06'
+    publisher: 宏洲纖維工業股份有限公司
+    quote_check: found
+    title: 宏洲纖維工業股份有限公司115年第三季個別財務報告
+    url: https://www.hungchou.com.tw/upfile/file/372f9af744b80f5870ae6f6c3380cfe936221c5b.pdf#page=28
+  tw.1413#e24:
+    locator: 附註七，與關係人間之重大交易事項，進貨，宜新實業列
+    published_date: '2026-11-06'
+    publisher: 宏洲纖維工業股份有限公司
+    quote_check: found
+    title: 宏洲纖維工業股份有限公司115年第三季個別財務報告
+    url: https://www.hungchou.com.tw/upfile/file/372f9af744b80f5870ae6f6c3380cfe936221c5b.pdf#page=28
+  tw.1413#e25:
+    locator: 內文，宏洲機能纖維業務段
+    published_date: '2019-11-01'
+    publisher: 中央通訊社
+    quote_check: found
+    title: 宜進處分台南工廠 早盤創波段新高
+    url: https://www.cna.com.tw/news/afe/201911010040.aspx
+  tw.1413#e26:
+    locator: 致股東營業報告書，第1頁
+    published_date: null
+    publisher: 宏洲纖維工業股份有限公司
+    quote_check: found
+    title: 宏洲纖維工業股份有限公司108年度年報
+    url: https://www.hungchou.com.tw/upfile/file/af3d00c1f05872deee4e8a7a22c03e3d07b820d5.pdf
+  tw.1413#e27:
+    locator: 2025.12.01太陽能發電設備揭露
+    published_date: '2025-12-01'
+    publisher: 宏洲纖維工業股份有限公司
+    quote_check: found
+    title: 公司治理
+    url: https://www.hungchou.com.tw/corporate-governance
+  tw.1413#e28:
+    locator: 2025.12.01子公司宏洲購入太陽能設備揭露
+    published_date: '2025-12-01'
+    publisher: 宜進實業股份有限公司
+    quote_check: found
+    title: 公司治理
+    url: https://www.yijinn.com.tw/corporate-governance/lang/tw/year/
+  tw.1413#e29:
+    locator: 重大訊息第1、2、5及10項，段錄第5項
+    published_date: '2025-11-17'
+    publisher: 宏洲纖維工業股份有限公司，MoneyDJ轉載公開資訊觀測站公告
+    quote_check: found
+    title: 宏洲一年內累計取得廣達電腦普通股達實收資本額百分之二十
+    url: https://www.moneydj.com/KMDJ/news/newsviewer.aspx?a=cae9e300-b868-481b-a101-3e7deeb70616
+  tw.1413#e30:
+    locator: 重大訊息第1、2、5及8項，段錄第5項
+    published_date: '2025-12-02'
+    publisher: 宏洲纖維工業股份有限公司，MoneyDJ轉載公開資訊觀測站公告
+    quote_check: found
+    title: 宏洲累計處分廣達電腦普通股公告
+    url: https://www.moneydj.com/KMDJ/news/newsviewer.aspx?a=13c00d29-0c1b-4c89-bd3e-87c802adc53f
+  tw.1413#e31:
+    locator: 重大訊息第1、2及5項，段錄第5項
+    published_date: '2026-07-16'
+    publisher: 宏洲纖維工業股份有限公司，鉅亨網轉載重大訊息
+    quote_check: found
+    title: 宏洲一年內累計取得廣達電腦普通股達實收資本額百分之二十
+    url: https://news.cnyes.com/news/id/6536913
+  tw.1413#e32:
+    locator: 重大訊息第1、2、5及8項，段錄第5項
+    published_date: '2026-09-04'
+    publisher: 宏洲纖維工業股份有限公司，鉅亨網轉載重大訊息
+    quote_check: found
+    title: 宏洲一年內累計處分廣達電腦普通股達實收資本額百分之二十
+    url: https://news.cnyes.com/news/id/6597416
+  tw.1413#e33:
+    locator: 重大訊息第1、2、5、10及14項，段錄第5項
+    published_date: '2026-11-25'
+    publisher: 宏洲纖維工業股份有限公司，富聯網轉載公告
+    quote_check: found
+    title: 宏洲累計取得台積電普通股公告
+    url: https://ww2.money-link.com.tw/realtimenews/NewsContent.aspx?PU=1002&SN=2449749002
+  tw.1413#e34:
+    locator: 重大訊息第1、2、5、8及14項，段錄第5項
+    published_date: '2026-11-26'
+    publisher: 宏洲纖維工業股份有限公司，鉅亨網轉載重大訊息
+    quote_check: found
+    title: 宏洲一年內累計處分台灣積體電路製造普通股達實收資本額百分之二十
+    url: https://news.cnyes.com/news/id/6672946
+  tw.1413#e35:
+    locator: 附註六，採用權益法之投資
+    published_date: null
+    publisher: 宏洲纖維工業股份有限公司
+    quote_check: found
+    title: 宏洲纖維工業股份有限公司113年第二季個別財務報告
+    url: https://www.hungchou.com.tw/upfile/file/e1fad0a201d9b935522dd3a833b9a394943ad59a.pdf#page=16
+  tw.1413#e36:
+    locator: 附註十三，轉投資事業相關資訊，大宜國際開發列的期末持有資料
+    published_date: '2026-11-06'
+    publisher: 宏洲纖維工業股份有限公司
+    quote_check: unreachable
+    title: 宏洲纖維工業股份有限公司115年第三季個別財務報告
+    url: https://financialfilings.com/filings/hc-1413/interim-quarterly-report/2026/76130155/

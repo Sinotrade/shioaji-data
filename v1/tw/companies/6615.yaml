@@ -26,29 +26,24 @@ chain_stage:
   stage_name: 通路與醫療服務
   tier: downstream
 primary_chain_position: downstream
-summary_short: 主要提供孕前、產前、生殖醫學、新生兒及癌症基因檢測服務。
-summary_long: 慧智主要提供基因檢測服務，2025年年報列示該業務營業比重為100.00%。生殖醫學產品PGT-A分析胚胎細胞，評估染色體狀況；孕前帶因篩檢則評估隱性遺傳疾病帶因情形。產前NIPS PRO以母血篩檢胎兒染色體與高風險單基因疾病。新生兒檢測採次世代定序，分析疾病及藥物過敏相關基因；CGP癌症檢測分析335個基因並提供MSI、TMB、LOH資訊。公司全資持有群智基因，並持有泰國基因檢測子公司九成股權。
+summary_short: 以臨床基因檢測服務為主要營收，涵蓋母胎兒醫學、癌症與精準用藥。
+summary_long: 慧智基因以臨床基因檢測服務為本業，2025 年基因檢測銷售額為新台幣 3 億 8,563 萬 1,000 元，約占全年營收 100%。母胎兒醫學服務涵蓋胚胎著床前染色體篩檢、孕前帶因篩檢、非侵入性產前篩檢與新生兒基因篩檢。公司也提供癌症基因檢測、癌症用藥檢測及罕見疾病全外顯子定序。與 Baylor Genetics 合作的新版帶因篩檢及 NIPS PRO 已於 2026 年第三季推出。2026 年 7 月，慧智董事會通過以新台幣 4,050 萬元增持禾馨股份，持股增至 18.24%。
 segments:
 - evidence_ids:
   - e_revenue
-  id: s_gene
-  name: 基因檢測
+  id: genetic_testing
+  name: 基因檢測服務
   period: '2025'
   revenue_share_pct: 100
-- evidence_ids:
-  - e_revenue
-  id: s_other
-  name: 其他
-  period: '2025'
-  revenue_share_pct: 0
 relations:
   competitors:
-  - as_of: 2025-08
+  - as_of: 2026-12
     confidence: ai_cross_checked
     counterparty_shares: []
     detail: 胚胎著床前染色體篩檢（PGT-A）
     details:
     - 胚胎著床前染色體篩檢（PGT-A）
+    - 台灣生殖醫學 PGT-A 檢測
     edge: ef33b27431057
     evidence_level: primary
     id: tw.4160
@@ -56,42 +51,142 @@ relations:
     ranking_basis: unranked
     share_basis: null
     share_pct: null
-    weight: 1
-  subsidiaries:
-  - as_of: '2026-03-31'
+    weight: 2
+  - as_of: '2024-10-22'
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 全資檢測服務子公司
+    detail: 醫院次世代基因定序委外代檢
     details:
-    - 全資檢測服務子公司
-    edge: edd31725fe822
+    - 醫院次世代基因定序委外代檢
+    edge: e5ad775adf7f3
+    evidence_level: other
+    id: tw.6645
+    name: 金萬林-創
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  customers:
+  - as_of: '2024-12-31'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 基因檢測服務
+    details:
+    - 基因檢測服務
+    edge: eff9cac6227ff
     evidence_level: primary
-    id: org.qunzhi-genomics
+    id: org.dianthus-mfm-clinic-minquan
+    name: 禾馨民權婦幼診所
+    ranking_basis: disclosed
+    share_basis: revenue
+    share_pct: 12.86
+    weight: 1
+  - as_of: '2025-01-02'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 委託 HRD 檢測
+    details:
+    - 委託 HRD 檢測
+    edge: ed9ff424ed31f
+    evidence_level: primary
+    id: org.astrazeneca-taiwan
+    name: 臺灣阿斯特捷利康股份有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  partners:
+  - as_of: '2026-12-17'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 產前與孕前基因檢測及臨床判讀合作
+    details:
+    - 產前與孕前基因檢測及臨床判讀合作
+    edge: e1ea467a641c1
+    evidence_level: primary
+    id: org.baylor-genetics
+    name: Baylor Genetics
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2026-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 癌監控基因檢測納入保險實物給付
+    details:
+    - 癌監控基因檢測納入保險實物給付
+    edge: e27a1e3144fa5
+    evidence_level: primary
+    id: org.cathay-life
+    name: 國泰人壽保險股份有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2025-03
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: CGP 癌症基因檢測在地化合作
+    details:
+    - CGP 癌症基因檢測在地化合作
+    edge: e57a4daf938ea
+    evidence_level: primary
+    id: org.roche-diagnostics
+    name: 羅氏
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-04-05'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 非侵入性產前篩檢技術授權
+    details:
+    - 非侵入性產前篩檢技術授權
+    edge: e236e7d9e079c
+    evidence_level: primary
+    id: us.ilmn
+    name: Illumina, Inc.
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2022-02
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: HRD 檢測技術合作
+    details:
+    - HRD 檢測技術合作
+    edge: e97fef39e51fa
+    evidence_level: primary
+    id: us.soph
+    name: SOPHiA Genetics
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  subsidiaries:
+  - as_of: '2026-09-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 全資檢測子公司
+    details:
+    - 全資檢測子公司
+    edge: ea11f5011a4ca
+    evidence_level: primary
+    id: org.group-genomics
     name: 群智基因股份有限公司
     ranking_basis: unranked
     share_basis: null
     share_pct: null
     weight: 1
-  - as_of: '2026-03-31'
+  - as_of: '2026-09-30'
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 未持股但具有控制能力的合併個體
+    detail: 泰國基因檢測子公司
     details:
-    - 未持股但具有控制能力的合併個體
-    edge: e71a759fd4781
-    evidence_level: primary
-    id: org.sofiva-clinical-medical-laboratory
-    name: 慧智基因臨床醫事檢驗所
-    ranking_basis: unranked
-    share_basis: null
-    share_pct: null
-    weight: 1
-  - as_of: '2026-03-31'
-    confidence: ai_cross_checked
-    counterparty_shares: []
-    detail: 持股90%的泰國檢測服務子公司
-    details:
-    - 持股90%的泰國檢測服務子公司
+    - 泰國基因檢測子公司
     edge: e2ff78eea4aec
     evidence_level: primary
     id: org.sofiva-genomics-bangkok
@@ -100,102 +195,402 @@ relations:
     share_basis: null
     share_pct: null
     weight: 1
-  - as_of: '2026-03-31'
+  - as_of: '2026-09-30'
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 未持股但具有控制能力的合併個體
+    detail: 納入合併的臨床醫事檢驗所
     details:
-    - 未持股但具有控制能力的合併個體
-    edge: e4e7f52cbf784
+    - 納入合併的臨床醫事檢驗所
+    edge: e497d53eb3d8e
     evidence_level: primary
-    id: org.sofiva-medical-laboratory
+    id: org.sofiva-genomics-clinical-medical-laboratory
+    name: 慧智基因臨床醫事檢驗所
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-09-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 納入合併的醫事檢驗所
+    details:
+    - 納入合併的醫事檢驗所
+    edge: e0cb2d8a44d7d
+    evidence_level: primary
+    id: org.sofiva-genomics-medical-laboratory
     name: 慧智基因醫事檢驗所
     ranking_basis: unranked
     share_basis: null
     share_pct: null
     weight: 1
+  suppliers:
+  - as_of: '2025-12-31'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 檢測業務一般進貨
+    details:
+    - 檢測業務一般進貨
+    edge: ebda92d6642c9
+    evidence_level: primary
+    id: org.prisma-biotech
+    name: 瑞林生物科技股份有限公司
+    ranking_basis: disclosed
+    share_basis: purchases
+    share_pct: 36
+    weight: 1
+  - as_of: '2025-12-31'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 委外檢測服務
+    details:
+    - 委外檢測服務
+    edge: ee8158f933c58
+    evidence_level: primary
+    id: org.sofiva-genomics-medical-laboratory
+    name: 慧智基因醫事檢驗所
+    ranking_basis: disclosed
+    share_basis: purchases
+    share_pct: 20.56
+    weight: 1
+  - as_of: '2024-12-31'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 檢測業務進貨與設備採購
+    details:
+    - 檢測業務進貨與設備採購
+    edge: eab24cfd10be0
+    evidence_level: primary
+    id: org.life-technologies-taiwan
+    name: 萊富生命科技股份有限公司
+    ranking_basis: disclosed
+    share_basis: purchases
+    share_pct: 11.87
+    weight: 1
+  - as_of: '2025-12-31'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 檢測業務進貨
+    details:
+    - 檢測業務進貨
+    edge: e037e7ff91795
+    evidence_level: primary
+    id: org.zuellig-pharma-taiwan
+    name: 裕利股份有限公司
+    ranking_basis: disclosed
+    share_basis: purchases
+    share_pct: 11.34
+    weight: 1
+  - as_of: '2025-02-19'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 一般進貨採購合約
+    details:
+    - 一般進貨採購合約
+    edge: ece0cd617165b
+    evidence_level: primary
+    id: us.soph
+    name: SOPHiA Genetics
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  transactions:
+  - amount: 新台幣 4,050 萬元
+    as_of: '2026-09-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 增持禾馨股份有限公司普通股
+    details:
+    - 增持禾馨股份有限公司普通股
+    edge: e0bec5c5a4a4f
+    event_date: '2026-07-06'
+    events:
+    - amount: 新台幣 4,050 萬元
+      detail: 增持禾馨股份有限公司普通股
+      event_date: '2026-07-06'
+    evidence_level: primary
+    id: tw.7775
+    name: 禾馨股份有限公司
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+unresolved_mentions:
+- 2026 年 6 月法說新聞稿提到完成電子病歷資料交換驗證的醫學中心，未公布院…
+- 2026 年 12 月法說簡報所稱國際胚胎遺傳技術團隊，未公布名稱。
+- 2026 年第三季合併財報載有依檢測報告份數支付權利金的授權合約，該附註未列授…
 website: http://www.sofivagenomics.com.tw
 tax_id: '53710986'
 incorporated: '2012-06-15'
 listed: '2018-01-22'
-as_of: '2026-10-25'
+as_of: '2026-12-31'
 confidence: ai_cross_checked
 has_research: true
 evidence:
+  tw.6615#e_az:
+    locator: 第 127 頁，Important contracts，委託契約列
+    published_date: '2025-04-06'
+    publisher: 慧智基因股份有限公司
+    quote_check: found
+    title: Sofiva Genomics 2024 Annual Report
+    url: https://www.sofivagenomics.com.tw/Download/DownloadFile?lang=en-US&no=DW2025060004#page=131
   tw.6615#e_bangkok:
-    locator: 第14頁，列入合併財務報表之子公司；首欄持股日期2026年3月31日
-    published_date: null
+    locator: 第 13 頁，列入合併財務報表之子公司
+    published_date: '2026-11-11'
     publisher: 慧智基因股份有限公司
     quote_check: found
-    title: 慧智基因股份有限公司及子公司2026年第一季合併財務報告
-    url: https://www.sofivagenomics.com.tw/Download/DownloadFile?lang=zh-TW&no=DW2026060007
+    title: 慧智基因 2026 年第三季合併財務報告
+    url: https://www.sofivagenomics.com.tw/Download/DownloadFile?lang=zh-TW&no=DW2026120009#page=13
+  tw.6615#e_baylor:
+    locator: 正文第一段
+    published_date: '2026-07-01'
+    publisher: 慧智基因股份有限公司
+    quote_check: found
+    title: 慧智基因攜手Baylor Genetics接軌全球精準醫療
+    url: https://www.sofiva.com.tw/Article/ArticleDetail?articleNo=NW2026070001
+  tw.6615#e_baylor_launch:
+    locator: 第 11 張，產前與新生兒產品
+    published_date: '2026-12-17'
+    publisher: 慧智基因股份有限公司
+    quote_check: found
+    title: 慧智基因 2026 年 12 月 17 日法人說明會簡報
+    url: https://www.sofivagenomics.com.tw/Download/DownloadFile?lang=zh-TW&no=DW2026120001#page=11
+  tw.6615#e_cancer_drug:
+    locator: 第 16 張，自有實驗室
+    published_date: '2026-12-17'
+    publisher: 慧智基因股份有限公司
+    quote_check: found
+    title: 慧智基因 2026 年 12 月 17 日法人說明會簡報
+    url: https://www.sofivagenomics.com.tw/Download/DownloadFile?lang=zh-TW&no=DW2026120001#page=16
+  tw.6615#e_cancer_monitor:
+    locator: 第 16 張，自有實驗室
+    published_date: '2026-12-17'
+    publisher: 慧智基因股份有限公司
+    quote_check: found
+    title: 慧智基因 2026 年 12 月 17 日法人說明會簡報
+    url: https://www.sofivagenomics.com.tw/Download/DownloadFile?lang=zh-TW&no=DW2026120001#page=16
   tw.6615#e_carrier:
-    locator: 服務介紹－接軌國際
+    locator: 接軌國際 全新升級
     published_date: null
     publisher: 慧智基因股份有限公司
     quote_check: found
-    title: 慧智帶因篩檢v1.0／v2.0／v3.0
+    title: 慧智帶因篩檢 v1.0/ v2.0/ v3.0
     url: https://www.sofivagenomics.com.tw/Product/ProductIndex?productNo=PD2026070002
+  tw.6615#e_cathay:
+    locator: 合作介紹
+    published_date: null
+    publisher: 慧智基因股份有限公司
+    quote_check: found
+    title: 慧智基因癌監控基因檢測 v2.2 與國泰人壽防癌保險
+    url: https://www.sofivagenomics.com.tw/Product/ProductIndex?productNo=PD2024120002
   tw.6615#e_cgp:
-    locator: 檢測說明
+    locator: 第 1 頁，檢測規格
     published_date: null
     publisher: 慧智基因股份有限公司
-    quote_check: found
-    title: 慧智CGP癌症基因檢測
-    url: https://www.sofivagenomics.com.tw/Product/ProductIndex?productNo=PD2024080039
-  tw.6615#e_clinical_lab:
-    locator: 第14至15頁，列入合併財務報表之子公司及註3
-    published_date: null
+    quote_check: not_found
+    title: 慧智CGP癌症基因檢測 衛教單
+    url: https://www.sofivagenomics.com.tw/Download/DownloadFile?lang=zh-TW&no=DW2024080052#page=1
+  tw.6615#e_clinic_2024:
+    locator: 第 119 頁，主要銷貨客戶表 2024 年欄
+    published_date: '2025-04-06'
     publisher: 慧智基因股份有限公司
     quote_check: found
-    title: 慧智基因股份有限公司及子公司2026年第一季合併財務報告
-    url: https://www.sofivagenomics.com.tw/Download/DownloadFile?lang=zh-TW&no=DW2026060007
-  tw.6615#e_control:
-    locator: 第155頁，關係企業組織圖及兩家檢驗所共同註記
+    title: Sofiva Genomics 2024 Annual Report
+    url: https://www.sofivagenomics.com.tw/Download/DownloadFile?lang=en-US&no=DW2025060004
+  tw.6615#e_clinic_2025:
+    locator: 第 130 頁，主要銷貨客戶表 2024 年及 2025 年欄
     published_date: '2026-04-05'
     publisher: 慧智基因股份有限公司
     quote_check: found
-    title: 慧智基因股份有限公司2025年年報
-    url: https://www.sofivagenomics.com.tw/Download/DownloadFile?lang=zh-TW&no=DW2026060001
-  tw.6615#e_lab:
-    locator: 第14頁，列入合併財務報表之子公司
+    title: 慧智基因一一四年度年報
+    url: https://www.sofivagenomics.com.tw/Download/DownloadFile?lang=zh-TW&no=DW2026060001#page=134
+  tw.6615#e_clinic_service:
+    locator: 第 130 頁，主要銷貨客戶表變動說明
+    published_date: '2026-04-05'
+    publisher: 慧智基因股份有限公司
+    quote_check: found
+    title: 慧智基因一一四年度年報
+    url: https://www.sofivagenomics.com.tw/Download/DownloadFile?lang=zh-TW&no=DW2026060001#page=134
+  tw.6615#e_clinical:
+    locator: 正文第一段
+    published_date: '2026-06-17'
+    publisher: 慧智基因股份有限公司
+    quote_check: found
+    title: 慧智基因 2026 年 6 月法人說明會新聞稿
+    url: https://www.sofivagenomics.com.tw/Article/ArticleDetail?articleNo=NW2026060002
+  tw.6615#e_clinical_lab_control:
+    locator: 第 13 頁，列入合併財務報表之子公司
+    published_date: '2026-11-11'
+    publisher: 慧智基因股份有限公司
+    quote_check: found
+    title: 慧智基因 2026 年第三季合併財務報告
+    url: https://www.sofivagenomics.com.tw/Download/DownloadFile?lang=zh-TW&no=DW2026120009#page=13
+  tw.6615#e_control_basis:
+    locator: 第 14 頁，合併基礎註 3 及註 4
     published_date: null
     publisher: 慧智基因股份有限公司
     quote_check: found
-    title: 慧智基因股份有限公司及子公司2026年第一季合併財務報告
-    url: https://www.sofivagenomics.com.tw/Download/DownloadFile?lang=zh-TW&no=DW2026060007
+    title: 慧智基因 2024 年第三季合併財務報告
+    url: https://www.sofivagenomics.com.tw/Download/DownloadFile?lang=zh-TW&no=DW2024110009#page=14
+  tw.6615#e_dianthus_deal:
+    locator: 第 25 頁，採用權益法之投資，項次 3，單位為新臺幣仟元
+    published_date: '2026-11-11'
+    publisher: 慧智基因股份有限公司
+    quote_check: found
+    title: 慧智基因 2026 年第三季合併財務報告
+    url: https://www.sofivagenomics.com.tw/Download/DownloadFile?lang=zh-TW&no=DW2026120009#page=25
+  tw.6615#e_dianthus_stake:
+    locator: 第 24 頁，重大關聯企業之基本資訊
+    published_date: '2026-11-11'
+    publisher: 慧智基因股份有限公司
+    quote_check: found
+    title: 慧智基因 2026 年第三季合併財務報告
+    url: https://www.sofivagenomics.com.tw/Download/DownloadFile?lang=zh-TW&no=DW2026120009#page=24
+  tw.6615#e_gga:
+    locator: 生殖醫學科檢測項目
+    published_date: null
+    publisher: 訊聯基因數位股份有限公司
+    quote_check: found
+    title: 訊聯基因數位檢測服務
+    url: https://www.gga.asia/list_detail2.aspx?lg=tc&pageid=40
+  tw.6615#e_group:
+    locator: 第 13 頁，列入合併財務報表之子公司
+    published_date: '2026-11-11'
+    publisher: 慧智基因股份有限公司
+    quote_check: found
+    title: 慧智基因 2026 年第三季合併財務報告
+    url: https://www.sofivagenomics.com.tw/Download/DownloadFile?lang=zh-TW&no=DW2026120009#page=13
+  tw.6615#e_group_reduction:
+    locator: 第 13 頁，列入合併財務報表之子公司，註 2
+    published_date: null
+    publisher: 慧智基因股份有限公司
+    quote_check: found
+    title: 慧智基因 2024 年第三季合併財務報告
+    url: https://www.sofivagenomics.com.tw/Download/DownloadFile?lang=zh-TW&no=DW2024110009#page=13
+  tw.6615#e_illumina:
+    locator: Illumina 技術合作段落，慧智官網轉載
+    published_date: '2024-09-23'
+    publisher: 環球生技月刊
+    quote_check: found
+    title: 環球生技月刊第 119 期慧智基因專訪
+    url: https://www.sofiva.com.tw/Article/ArticleDetail?articleNo=NW2024090006
+  tw.6615#e_illumina_contract:
+    locator: 第 140 頁，重要契約
+    published_date: '2026-04-05'
+    publisher: 慧智基因股份有限公司
+    quote_check: found
+    title: 慧智基因一一四年度年報
+    url: https://www.sofivagenomics.com.tw/Download/DownloadFile?lang=zh-TW&no=DW2026060001#page=144
+  tw.6615#e_lab_control:
+    locator: 第 13 頁，列入合併財務報表之子公司
+    published_date: '2026-11-11'
+    publisher: 慧智基因股份有限公司
+    quote_check: found
+    title: 慧智基因 2026 年第三季合併財務報告
+    url: https://www.sofivagenomics.com.tw/Download/DownloadFile?lang=zh-TW&no=DW2026120009#page=13
+  tw.6615#e_lab_purchases:
+    locator: 第 130 頁，主要進貨供應商表 2025 年欄
+    published_date: '2026-04-05'
+    publisher: 慧智基因股份有限公司
+    quote_check: found
+    title: 慧智基因一一四年度年報
+    url: https://www.sofivagenomics.com.tw/Download/DownloadFile?lang=zh-TW&no=DW2026060001#page=134
+  tw.6615#e_lab_sales:
+    locator: 附表二，母子公司間業務關係及重大交易往來情形
+    published_date: '2025-08-13'
+    publisher: 慧智基因股份有限公司
+    quote_check: found
+    title: 慧智基因 2025 年第二季合併財務報告
+    url: https://www.sofiva.com.tw/Download/DownloadFile?lang=zh-TW&no=DW2025080002#page=51
+  tw.6615#e_life_equipment:
+    locator: 第 127 頁，Important contracts，設備採購契約列
+    published_date: '2025-04-06'
+    publisher: 慧智基因股份有限公司
+    quote_check: found
+    title: Sofiva Genomics 2024 Annual Report
+    url: https://www.sofivagenomics.com.tw/Download/DownloadFile?lang=en-US&no=DW2025060004#page=131
+  tw.6615#e_life_purchases:
+    locator: 第 130 頁，主要進貨供應商表 2024 年欄
+    published_date: '2026-04-05'
+    publisher: 慧智基因股份有限公司
+    quote_check: found
+    title: 慧智基因一一四年度年報
+    url: https://www.sofivagenomics.com.tw/Download/DownloadFile?lang=zh-TW&no=DW2026060001#page=134
   tw.6615#e_newborn:
     locator: 檢測說明
     published_date: null
     publisher: 慧智基因股份有限公司
     quote_check: found
-    title: 慧智新生兒基因篩檢v1.0／v2.0／v3.0
+    title: 慧智新生兒基因篩檢 v1.0/ v2.0/ v3.0
     url: https://www.sofivagenomics.com.tw/Product/ProductIndex?productNo=PD2024080008
-  tw.6615#e_nips:
-    locator: 服務介紹－PRO旗艦版
+  tw.6615#e_pgta:
+    locator: 服務介紹
     published_date: null
     publisher: 慧智基因股份有限公司
     quote_check: found
-    title: 慧智非侵產前染色體篩檢PRO（NIPS）
-    url: https://www.sofivagenomics.com.tw/Product/ProductIndex?productNo=PD2026070001
-  tw.6615#e_pgt:
-    locator: 檢測說明－胚胎健康綜合評估
-    published_date: null
-    publisher: 慧智基因股份有限公司
-    quote_check: found
-    title: 胚胎著床前染色體篩檢（PGT-A）
+    title: 胚胎著床前染色體篩檢 (PGT-A)
     url: https://www.sofivagenomics.com.tw/Product/ProductIndex?productNo=2023PD02100001
-  tw.6615#e_qunzhi:
-    locator: 第14頁，列入合併財務報表之子公司；首欄持股日期2026年3月31日
-    published_date: null
-    publisher: 慧智基因股份有限公司
-    quote_check: found
-    title: 慧智基因股份有限公司及子公司2026年第一季合併財務報告
-    url: https://www.sofivagenomics.com.tw/Download/DownloadFile?lang=zh-TW&no=DW2026060007
-  tw.6615#e_revenue:
-    locator: 第86頁，主要產品之營業比重；欄位依序為2024及2025年銷售金額、營業比重
+  tw.6615#e_prisma:
+    locator: 第 130 頁，主要進貨供應商表 2025 年欄
     published_date: '2026-04-05'
     publisher: 慧智基因股份有限公司
     quote_check: found
-    title: 慧智基因股份有限公司2025年年報
-    url: https://www.sofivagenomics.com.tw/Download/DownloadFile?lang=zh-TW&no=DW2026060001
+    title: 慧智基因一一四年度年報
+    url: https://www.sofivagenomics.com.tw/Download/DownloadFile?lang=zh-TW&no=DW2026060001#page=134
+  tw.6615#e_prisma_contract:
+    locator: 第 140 頁，重要契約
+    published_date: '2026-04-05'
+    publisher: 慧智基因股份有限公司
+    quote_check: found
+    title: 慧智基因一一四年度年報
+    url: https://www.sofivagenomics.com.tw/Download/DownloadFile?lang=zh-TW&no=DW2026060001#page=144
+  tw.6615#e_revenue:
+    locator: 第 86 頁，主要產品之營業比重
+    published_date: '2026-04-05'
+    publisher: 慧智基因股份有限公司
+    quote_check: found
+    title: 慧智基因一一四年度年報
+    url: https://www.sofivagenomics.com.tw/Download/DownloadFile?lang=zh-TW&no=DW2026060001#page=90
+  tw.6615#e_rnd:
+    locator: 生殖醫學段落
+    published_date: '2026-06-17'
+    publisher: 慧智基因股份有限公司
+    quote_check: found
+    title: 慧智基因 2026 年 6 月法人說明會新聞稿
+    url: https://www.sofivagenomics.com.tw/Article/ArticleDetail?articleNo=NW2026060002
+  tw.6615#e_roche:
+    locator: 第 1 頁，在地化檢測
+    published_date: null
+    publisher: 慧智基因股份有限公司
+    quote_check: not_found
+    title: 慧智CGP癌症基因檢測 衛教單
+    url: https://www.sofivagenomics.com.tw/Download/DownloadFile?lang=zh-TW&no=DW2024080052#page=1
+  tw.6615#e_sophia_hrd:
+    locator: 2022 年 2 月，慧智 HRD 檢測新品上市
+    published_date: null
+    publisher: 慧智基因股份有限公司
+    quote_check: found
+    title: 創立沿革
+    url: https://www.sofivagenomics.com.tw/History
+  tw.6615#e_sophia_purchase:
+    locator: 第 140 頁，重要契約
+    published_date: '2026-04-05'
+    publisher: 慧智基因股份有限公司
+    quote_check: found
+    title: 慧智基因一一四年度年報
+    url: https://www.sofivagenomics.com.tw/Download/DownloadFile?lang=zh-TW&no=DW2026060001#page=144
+  tw.6615#e_wes:
+    locator: 檢測方式
+    published_date: null
+    publisher: 慧智基因股份有限公司
+    quote_check: found
+    title: 全外顯子定序基因檢測 (WES)
+    url: https://www.sofivagenomics.com.tw/Product/ProductIndex?productNo=PD2024080028
+  tw.6615#e_zuellig:
+    locator: 第 130 頁，主要進貨供應商表 2025 年欄
+    published_date: '2026-04-05'
+    publisher: 慧智基因股份有限公司
+    quote_check: found
+    title: 慧智基因一一四年度年報
+    url: https://www.sofivagenomics.com.tw/Download/DownloadFile?lang=zh-TW&no=DW2026060001#page=134

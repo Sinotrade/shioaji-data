@@ -17,70 +17,248 @@ industry:
   l3: disp.led
   l3_name: LED 與 Micro／Mini LED
   l3_name_en: LED & Micro/Mini LED
-primary_chain_position: midstream
-summary_short: 以LED元件、低溫設備照明及商業照明產品銷售為主要收入來源。
-summary_long: 華興電子以LED元件與照明應用產品為主要業務，元件涵蓋LAMP、SMD、數位顯示器及COB等類型。2025年前三季產品別營收以LED元件最大，其次為低溫照明與商業照明，另有原物料及零件收入。低溫照明包含冰箱、冷凍櫃及展示櫃使用的LED燈；成品照明業務由子公司華能光電參與，集團產品涵蓋燈管、平板燈及泛光燈等。集團亦提供ESG節電減碳系統，結合用電監測、異常通知與照明控制，並支援跨場域管理。
+chain: chain.display
+chain_stage:
+  agreement: both
+  also:
+  - stage: panel
+    stage_name: 面板與模組
+    tier: midstream
+  reason: 最大單一營收類別為LED封裝元件，占42%，屬上游零組件；另供應液晶顯示器背光模組。
+  stage: materials
+  stage_name: 玻璃、光學膜、驅動 IC
+  tier: upstream
+primary_chain_position: upstream
+summary_short: 銷售封裝 LED 元件，以及冷凍冷藏設備和商業空間用照明模組。
+summary_long: 華興的主要收入來自 LED 元件與照明產品。2026 年前三季合併營收中，LED 元件占 42%，低溫照明占 39%，商業照明占 10%，其餘為原物料及零件。元件包括 LED 指示燈、貼片式 LED 與顯示元件，另有液晶顯示器背光模組。低溫照明以商用冷凍冷藏櫃的燈條及燈管為主，供應範圍涵蓋 Coca-Cola 與 PEPSI 的北美設備供應鏈。子公司華能光電負責照明成品研發與銷售，並提供可依使用情境調整色溫的照明。華興亦揭露 ESG 智慧減碳系統，功能包括跨據點監測、設備異常通報及排程控制。
 segments:
 - evidence_ids:
-  - e3
-  id: seg_led
-  name: LED元件
-  period: 2025-01至2025-09
-  revenue_share_pct: 41.1
+  - e03
+  - e04
+  id: led_components
+  name: LED 元件
+  period: 2026 年前三季合併
+  revenue_share_pct: 42
 - evidence_ids:
-  - e4
-  id: seg_commercial
-  name: 商業照明
-  period: 2025-01至2025-09
-  revenue_share_pct: 18.2
-- evidence_ids:
-  - e5
-  id: seg_cold
+  - e03
+  - e06
+  id: low_temperature_lighting
   name: 低溫照明
-  period: 2025-01至2025-09
-  revenue_share_pct: 24.1
+  period: 2026 年前三季合併
+  revenue_share_pct: 39
 - evidence_ids:
-  - e6
-  id: seg_other
-  name: 其他（原物料及零件）
-  period: 2025-01至2025-09
-  revenue_share_pct: 16.6
+  - e03
+  - e07
+  id: commercial_lighting
+  name: 商業照明
+  period: 2026 年前三季合併
+  revenue_share_pct: 10
+- evidence_ids:
+  - e03
+  - e10
+  id: other
+  name: 其他原物料及零件
+  period: 2026 年前三季合併
+  revenue_share_pct: 9
+main_theme: theme.ev
+themes:
+- also: []
+  stage: parts
+  theme: theme.ev
+  tier: midstream
 relations:
-  subsidiaries:
-  - as_of: '2024-09-30'
+  competitors:
+  - as_of: 2025-02
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 直接子公司；照明應用產品研發及銷售
+    detail: 發光二極體封裝與銷售
     details:
-    - 直接子公司；照明應用產品研發及銷售
-    edge: e37a8f91934cc
+    - 發光二極體封裝與銷售
+    edge: e2ecf4b4feaa8
     evidence_level: primary
-    id: org.energyled
+    id: org.weitian-technology
+    name: 葳天科技股份有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  customers:
+  - as_of: '2025-12-31'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 母公司銷貨
+    details:
+    - 母公司銷貨
+    edge: e9228cd1053c0
+    evidence_level: primary
+    id: org.vsd
+    name: VSD
+    ranking_basis: disclosed
+    share_basis: revenue
+    share_pct: 17.51
+    weight: 1
+  - as_of: '2025-12-31'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 母公司對美國子公司的銷貨
+    details:
+    - 母公司對美國子公司的銷貨
+    edge: e875f19a26709
+    evidence_level: primary
+    id: org.ledtech-electronics-us
+    name: LEDTECH ELECTRONICS CORP.
+    ranking_basis: disclosed
+    share_basis: revenue
+    share_pct: 10.49
+    weight: 1
+  - as_of: '2025-12-31'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 母公司銷貨
+    details:
+    - 母公司銷貨
+    edge: e60916a4d3878
+    evidence_level: primary
+    id: org.marktech-optoelectronics
+    name: Marktech Optoelectronics
+    ranking_basis: disclosed
+    share_basis: revenue
+    share_pct: 8
+    weight: 1
+  - as_of: '2025-12-12'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 北美冷藏設備用 LED 照明及備件
+    details:
+    - 北美冷藏設備用 LED 照明及備件
+    edge: e7c44d4bc6082
+    evidence_level: primary
+    id: org.coca-cola
+    name: Coca-Cola
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2025-12-12'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 北美商用冷凍冷藏設備照明
+    details:
+    - 北美商用冷凍冷藏設備照明
+    edge: e5c53355014d2
+    evidence_level: primary
+    id: org.pepsi
+    name: PEPSI
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  partners:
+  - as_of: 2024-11
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 低溫照明零售通路合作
+    details:
+    - 低溫照明零售通路合作
+    edge: ea08faf80e7ad
+    evidence_level: media
+    id: org.feng-sha-group
+    name: Feng Sha Group
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2024-11
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 低溫照明零售通路合作
+    details:
+    - 低溫照明零售通路合作
+    edge: e3a43989e2085
+    evidence_level: media
+    id: org.frico-class
+    name: Frico Class
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2026-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: LED 封裝與組裝合作
+    details:
+    - LED 封裝與組裝合作
+    edge: ee92c5f8be40b
+    evidence_level: primary
+    id: org.marktech-optoelectronics
+    name: Marktech Optoelectronics
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  subsidiaries:
+  - as_of: '2025-12-31'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 薩摩亞投資控股公司
+    details:
+    - 薩摩亞投資控股公司
+    edge: e1567f869a015
+    evidence_level: primary
+    id: org.energyled-samoa
+    name: ENERGYLED CORPORATION
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-12-17'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 照明成品研發與銷售
+    details:
+    - 照明成品研發與銷售
+    edge: e3e936566fdbe
+    evidence_level: primary
+    id: org.energyled-taiwan
     name: 華能光電科技股份有限公司
     ranking_basis: unranked
     share_basis: null
     share_pct: null
     weight: 1
-  - as_of: '2024-09-30'
+  - as_of: '2025-12-31'
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 美國直接子公司
+    detail: 百慕達投資控股公司
     details:
-    - 美國直接子公司
-    edge: e4bf7093aab83
+    - 百慕達投資控股公司
+    edge: ee32b95f87306
     evidence_level: primary
-    id: org.ledtech-electronics-usa
-    name: Ledtech Electronics Corp.
+    id: org.ledtech-electronics-bermuda
+    name: LEDTECH ELECTRONICS LTD.
     ranking_basis: unranked
     share_basis: null
     share_pct: null
     weight: 1
-  - as_of: '2024-09-30'
+  - as_of: '2025-12-31'
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 透過華能光電及Energyled Corporation持有的間接子公司
+    detail: 美國銷售子公司
     details:
-    - 透過華能光電及Energyled Corporation持有的間接子公司
+    - 美國銷售子公司
+    edge: e5d5d27a78655
+    evidence_level: primary
+    id: org.ledtech-electronics-us
+    name: LEDTECH ELECTRONICS CORP.
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-11-11'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 照明應用產品製造及銷售
+    details:
+    - 照明應用產品製造及銷售
     edge: ee689b496e912
     evidence_level: primary
     id: org.zhaoqing-energyled-electronics
@@ -89,12 +267,12 @@ relations:
     share_basis: null
     share_pct: null
     weight: 1
-  - as_of: '2024-09-30'
+  - as_of: '2026-11-11'
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 透過百慕達子公司持有的間接子公司
+    detail: 發光二極體及數碼管製造
     details:
-    - 透過百慕達子公司持有的間接子公司
+    - 發光二極體及數碼管製造
     edge: eadf07c4a7310
     evidence_level: primary
     id: org.zhaoqing-ledtech-electronics
@@ -103,95 +281,285 @@ relations:
     share_basis: null
     share_pct: null
     weight: 1
+  suppliers:
+  - as_of: '2025-12-31'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 集團內進貨
+    details:
+    - 集團內進貨
+    edge: ecb34b8e0ca23
+    evidence_level: primary
+    id: org.zhaoqing-ledtech-electronics
+    name: 肇慶市立得電子有限公司
+    ranking_basis: disclosed
+    share_basis: purchases
+    share_pct: 61.27
+    weight: 1
+  - as_of: '2025-12-31'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 集團內進貨
+    details:
+    - 集團內進貨
+    edge: e74398a79cc24
+    evidence_level: primary
+    id: org.energyled-taiwan
+    name: 華能光電科技股份有限公司
+    ranking_basis: disclosed
+    share_basis: purchases
+    share_pct: 27.97
+    weight: 1
+  transactions:
+  - amount: 新臺幣1,594仟元
+    as_of: '2025-12-31'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 增購既有子公司股份
+    details:
+    - 增購既有子公司股份
+    edge: eb2d471c9e21d
+    event_date: null
+    events:
+    - amount: 新臺幣1,594仟元
+      detail: 增購既有子公司股份
+      event_date: null
+    evidence_level: primary
+    id: org.energyled-taiwan
+    name: 華能光電科技股份有限公司
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+unresolved_mentions:
+- Coca-Cola 北美冷藏設備供應鏈中向華興採購的法人
+- PEPSI 北美商用製冷設備供應鏈中向華興採購的法人
+- 年報所列客戶 VSD 的法定全名
+- 年報所述晶片、支架、印刷電路板及反射蓋供應廠商
+- 2026 年法說所述已採用四通道導光模組的軌道列車客戶
 website: www.ledtech.com
 tax_id: '34168978'
 incorporated: '1977-09-06'
 listed: '2008-10-21'
-as_of: '2026-10-24'
+as_of: '2026-12-31'
 confidence: ai_cross_checked
 has_research: true
 evidence:
-  tw.6164#e10:
-    locator: 第14頁，合併概況表；華能光電主要業務為照明應用產品研發及銷售
-    published_date: '2024-11-13'
-    publisher: 華興電子工業股份有限公司
-    quote_check: unreachable
-    title: 華興電子及子公司113年第3季合併財務報告
-    url: https://www.ledtech.com.tw/wp-content/uploads/2024/11/113Q3_%E8%8F%AF%E8%88%88_%E5%90%88%E4%BD%B5%E8%B2%A1%E5%8B%99%E5%A0%B1%E5%91%8A%E6%9B%B8-1.pdf
-  tw.6164#e11:
-    locator: 第14頁，投資公司名稱與子公司名稱欄
-    published_date: '2024-11-13'
-    publisher: 華興電子工業股份有限公司
-    quote_check: unreachable
-    title: 華興電子及子公司113年第3季合併財務報告
-    url: https://www.ledtech.com.tw/wp-content/uploads/2024/11/113Q3_%E8%8F%AF%E8%88%88_%E5%90%88%E4%BD%B5%E8%B2%A1%E5%8B%99%E5%A0%B1%E5%91%8A%E6%9B%B8-1.pdf
-  tw.6164#e12:
-    locator: 第14頁，華興持有百慕達公司、百慕達公司持有立得公司之合併概況
-    published_date: '2024-11-13'
-    publisher: 華興電子工業股份有限公司
-    quote_check: unreachable
-    title: 華興電子及子公司113年第3季合併財務報告
-    url: https://www.ledtech.com.tw/wp-content/uploads/2024/11/113Q3_%E8%8F%AF%E8%88%88_%E5%90%88%E4%BD%B5%E8%B2%A1%E5%8B%99%E5%A0%B1%E5%91%8A%E6%9B%B8-1.pdf
-  tw.6164#e13:
-    locator: 第14頁，華能持有Energyled Corporation、薩摩亞公司持有立能公司之合併概況
-    published_date: '2024-11-13'
-    publisher: 華興電子工業股份有限公司
-    quote_check: unreachable
-    title: 華興電子及子公司113年第3季合併財務報告
-    url: https://www.ledtech.com.tw/wp-content/uploads/2024/11/113Q3_%E8%8F%AF%E8%88%88_%E5%90%88%E4%BD%B5%E8%B2%A1%E5%8B%99%E5%A0%B1%E5%91%8A%E6%9B%B8-1.pdf
-  tw.6164#e2:
-    locator: 第8頁，產品介紹：華興電子LED元件
-    published_date: '2025-12-12'
-    publisher: 華興電子工業股份有限公司
-    quote_check: not_found
-    title: 華興電子2025年法人說明會簡報
-    url: https://mopsov.twse.com.tw/nas/STR/616420251212M001.pdf
-  tw.6164#e3:
-    locator: 第13頁，前三季產品別營業收入；2025年LED元件236,426千元
-    published_date: '2025-12-12'
+  tw.6164#e03:
+    locator: 經營成果，前三季產品別營收貢獻比重，2026 年圓餅圖
+    published_date: '2026-12-17'
     publisher: 華興電子工業股份有限公司
     quote_check: found
-    title: 華興電子2025年法人說明會簡報
-    url: https://mopsov.twse.com.tw/nas/STR/616420251212M001.pdf
-  tw.6164#e4:
-    locator: 第13頁，前三季產品別營業收入；2025年商業照明104,877千元
-    published_date: '2025-12-12'
+    title: 2026年法人說明會
+    url: https://www.ledtech.com.tw/tw/downloadFile/062612180991959814#page=1
+  tw.6164#e04:
+    locator: 經營成果，產品類別說明，LED 元件
+    published_date: '2026-12-17'
     publisher: 華興電子工業股份有限公司
     quote_check: found
-    title: 華興電子2025年法人說明會簡報
-    url: https://mopsov.twse.com.tw/nas/STR/616420251212M001.pdf
-  tw.6164#e5:
-    locator: 第13頁，前三季產品別營業收入；2025年低溫照明138,984千元
-    published_date: '2025-12-12'
+    title: 2026年法人說明會
+    url: https://www.ledtech.com.tw/tw/downloadFile/062612180991959814#page=1
+  tw.6164#e05:
+    locator: 營運概況，台灣發光二極體產業上、中、下游生產流程
+    published_date: null
+    publisher: 華興電子工業股份有限公司
+    quote_check: unreachable
+    title: 華興電子114年度年報
+    url: https://doc.twse.com.tw/pdf/2025_6164_20260526F04_20261221_115000.pdf#page=63
+  tw.6164#e06:
+    locator: 經營成果，產品類別說明，低溫照明
+    published_date: '2026-12-17'
     publisher: 華興電子工業股份有限公司
     quote_check: found
-    title: 華興電子2025年法人說明會簡報
-    url: https://mopsov.twse.com.tw/nas/STR/616420251212M001.pdf
-  tw.6164#e6:
-    locator: 第12至13頁，其他定義為原物料及零件；2025年前三季其他收入95,354千元
-    published_date: '2025-12-12'
+    title: 2026年法人說明會
+    url: https://www.ledtech.com.tw/tw/downloadFile/062612180991959814#page=1
+  tw.6164#e07:
+    locator: 經營成果，產品類別說明，商業照明
+    published_date: '2026-12-17'
     publisher: 華興電子工業股份有限公司
     quote_check: found
-    title: 華興電子2025年法人說明會簡報
-    url: https://mopsov.twse.com.tw/nas/STR/616420251212M001.pdf
-  tw.6164#e7:
-    locator: 產品說明
+    title: 2026年法人說明會
+    url: https://www.ledtech.com.tw/tw/downloadFile/062612180991959814#page=1
+  tw.6164#e08:
+    locator: SMD LED 產品分類
     published_date: null
     publisher: 華興電子工業股份有限公司
     quote_check: found
-    title: G6E系列Vertical LED Light
-    url: https://www.ledtech.com.tw/tw/product/LEDRefrigeratorDisplayLighting/G6ESeriesVerticalLEDLight
-  tw.6164#e8:
-    locator: 第12頁，商業照明產品定義
+    title: 華興電子產品專區
+    url: https://www.ledtech.com.tw/tw/product
+  tw.6164#e09:
+    locator: 營運概況，公司目前產品項目，照明應用產品
+    published_date: null
+    publisher: 華興電子工業股份有限公司
+    quote_check: unreachable
+    title: 華興電子114年度年報
+    url: https://doc.twse.com.tw/pdf/2025_6164_20260526F04_20261221_115000.pdf#page=61
+  tw.6164#e10:
+    locator: 經營成果，產品類別說明，其他
+    published_date: '2026-12-17'
+    publisher: 華興電子工業股份有限公司
+    quote_check: found
+    title: 2026年法人說明會
+    url: https://www.ledtech.com.tw/tw/downloadFile/062612180991959814#page=1
+  tw.6164#e11:
+    locator: 第29頁，ESG節電減碳管理
     published_date: '2025-12-12'
     publisher: 華興電子工業股份有限公司
     quote_check: found
-    title: 華興電子2025年法人說明會簡報
-    url: https://mopsov.twse.com.tw/nas/STR/616420251212M001.pdf
-  tw.6164#e9:
-    locator: 第24、28至31頁，ESG節電減碳系統、跨場域管理及智慧冷凍櫃
-    published_date: '2025-12-12'
+    title: 2025年法人說明會
+    url: https://www.ledtech.com.tw/tw/downloadFile/0626112709yg273696#page=29
+  tw.6164#e12:
+    locator: 第24頁，軌道列車儀表板，現行整合技術
+    published_date: '2026-12-17'
     publisher: 華興電子工業股份有限公司
     quote_check: found
-    title: 華興電子2025年法人說明會簡報
-    url: https://mopsov.twse.com.tw/nas/STR/616420251212M001.pdf
+    title: 2026年法人說明會
+    url: https://www.ledtech.com.tw/tw/downloadFile/062612180991959814#page=24
+  tw.6164#e13:
+    locator: 首段，既有導入案例
+    published_date: '2026-12-17'
+    publisher: MoneyDJ理財網
+    quote_check: found
+    title: 華興LED元件拓新應用，瞄準伺服器/電源供應器
+    url: https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=abce5a50-bd5a-4ba5-8d75-35b0adff13a3
+  tw.6164#e14:
+    locator: 第17頁，Commercial Refrigeration manufactures 的 Coca-Cola、PEPSI 標誌及北美備件說明
+    published_date: '2025-12-12'
+    publisher: 華興電子工業股份有限公司
+    quote_check: not_found
+    title: 2025年法人說明會
+    url: https://www.ledtech.com.tw/tw/downloadFile/0626112709yg273696#page=17
+  tw.6164#e15:
+    locator: 正文，北美低溫照明供應鏈
+    published_date: '2025-12-15'
+    publisher: 鉅亨網
+    quote_check: found
+    title: 〈焦點股〉華興低溫照明揮軍歐洲 股價放量飆漲停
+    url: https://news.cnyes.com/news/id/6275151
+  tw.6164#e16:
+    locator: 印刷頁69，主要銷貨客戶，114 年度 VSD 列
+    published_date: null
+    publisher: 華興電子工業股份有限公司
+    quote_check: unreachable
+    title: 華興電子114年度年報
+    url: https://doc.twse.com.tw/pdf/2025_6164_20260526F04_20261221_115000.pdf#page=73
+  tw.6164#e17:
+    locator: 印刷頁69，主要銷貨客戶，114 年度 MARKTECH 列
+    published_date: null
+    publisher: 華興電子工業股份有限公司
+    quote_check: unreachable
+    title: 華興電子114年度年報
+    url: https://doc.twse.com.tw/pdf/2025_6164_20260526F04_20261221_115000.pdf#page=73
+  tw.6164#e18:
+    locator: 1985，LEDTECH
+    published_date: null
+    publisher: Marktech Optoelectronics
+    quote_check: found
+    title: Marktech Corporation Company Timeline
+    url: https://marktechopto.com/timeline/
+  tw.6164#e19:
+    locator: 印刷頁69，主要銷貨客戶，114 年度 LEDTECH 美國列
+    published_date: null
+    publisher: 華興電子工業股份有限公司
+    quote_check: unreachable
+    title: 華興電子114年度年報
+    url: https://doc.twse.com.tw/pdf/2025_6164_20260526F04_20261221_115000.pdf#page=73
+  tw.6164#e20:
+    locator: 印刷頁69，主要供應廠商，114 年度 LEDTECH 立得列
+    published_date: null
+    publisher: 華興電子工業股份有限公司
+    quote_check: unreachable
+    title: 華興電子114年度年報
+    url: https://doc.twse.com.tw/pdf/2025_6164_20260526F04_20261221_115000.pdf#page=73
+  tw.6164#e21:
+    locator: 印刷頁69，主要供應廠商，114 年度華能列
+    published_date: null
+    publisher: 華興電子工業股份有限公司
+    quote_check: unreachable
+    title: 華興電子114年度年報
+    url: https://doc.twse.com.tw/pdf/2025_6164_20260526F04_20261221_115000.pdf#page=73
+  tw.6164#e22:
+    locator: 印刷頁50，轉投資事業持股情形，美國及百慕達公司列
+    published_date: null
+    publisher: 華興電子工業股份有限公司
+    quote_check: unreachable
+    title: 華興電子114年度年報
+    url: https://doc.twse.com.tw/pdf/2025_6164_20260526F04_20261221_115000.pdf#page=54
+  tw.6164#e23:
+    locator: 印刷頁79，各關係企業基本資料及持股，立得列
+    published_date: null
+    publisher: 華興電子工業股份有限公司
+    quote_check: unreachable
+    title: 華興電子114年度年報
+    url: https://doc.twse.com.tw/pdf/2025_6164_20260526F04_20261221_115000.pdf#page=83
+  tw.6164#e24:
+    locator: 印刷頁50，轉投資事業持股情形，華能光電列
+    published_date: null
+    publisher: 華興電子工業股份有限公司
+    quote_check: unreachable
+    title: 華興電子114年度年報
+    url: https://doc.twse.com.tw/pdf/2025_6164_20260526F04_20261221_115000.pdf#page=54
+  tw.6164#e25:
+    locator: 正文，低溫照明通路
+    published_date: '2024-11-19'
+    publisher: MoneyDJ理財網
+    quote_check: found
+    title: 華興續增低溫照明市占，正向看待2025營運
+    url: https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=748439a4-f493-4f14-a358-50967a23689b
+  tw.6164#e26:
+    locator: 第26頁，被收購公司與已上市櫃同業之比較
+    published_date: null
+    publisher: 威邦投資股份有限公司
+    quote_check: found
+    title: 威邦投資公開收購葳天科技普通股說明書
+    url: https://www.kgi.com.tw/zh-tw/-/media/files/kgis/3_2_6_ipo/media-folder04/20250221_3714/371401.pdf#page=26
+  tw.6164#e27:
+    locator: 正文，華能光電業務
+    published_date: '2026-12-17'
+    publisher: MoneyDJ理財網
+    quote_check: found
+    title: 華興LED元件拓新應用，瞄準伺服器/電源供應器
+    url: https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=abce5a50-bd5a-4ba5-8d75-35b0adff13a3
+  tw.6164#e28:
+    locator: 印刷頁79，各關係企業基本資料，華能光電列
+    published_date: null
+    publisher: 華興電子工業股份有限公司
+    quote_check: unreachable
+    title: 華興電子114年度年報
+    url: https://doc.twse.com.tw/pdf/2025_6164_20260526F04_20261221_115000.pdf#page=83
+  tw.6164#e29:
+    locator: 第18頁，合併財務報表編製主體
+    published_date: '2025-03-12'
+    publisher: 華興電子工業股份有限公司
+    quote_check: not_found
+    title: 華興電子及子公司113年度合併財務報告
+    url: https://www.ledtech.com.tw/wp-content/uploads/2025/04/%E8%8F%AF%E8%88%88%E9%9B%BB%E5%AD%90_113%E5%B9%B4%E5%BA%A6Q4%E5%90%88%E4%BD%B5%E8%B2%A1%E5%A0%B1.pdf#page=18
+  tw.6164#e30:
+    locator: 公司治理，2026年11月11日審計委員會重大決議
+    published_date: null
+    publisher: 華興電子工業股份有限公司
+    quote_check: found
+    title: 華興電子投資人專區
+    url: https://www.ledtech.com.tw/tw/investor/detail?governance=director&investor=governance
+  tw.6164#e31:
+    locator: 印刷頁78，關係企業組織圖及分工，第7至8項
+    published_date: null
+    publisher: 華興電子工業股份有限公司
+    quote_check: unreachable
+    title: 華興電子114年度年報
+    url: https://doc.twse.com.tw/pdf/2025_6164_20260526F04_20261221_115000.pdf#page=82
+  tw.6164#e32:
+    locator: 籌資活動，取得子公司股權，2025 年第2季至第4季累計欄
+    published_date: null
+    publisher: 富聯網
+    quote_check: found
+    title: 華興6164財務報表 IFRS 累計現金流量表
+    url: https://ww2.money-link.com.tw/TWStock/StockBasic.aspx?SymId=6164&TWMId=Basic_IIAM5
+  tw.6164#e34:
+    locator: 應用領域，指示燈的主要功能
+    published_date: null
+    publisher: 華興電子工業股份有限公司
+    quote_check: found
+    title: 電動車充電樁顯示指示燈
+    url: https://www.ledtech.com.tw/tw/application/EVChargingStationIndicatorLights?category=%E5%85%A8%E9%83%A8

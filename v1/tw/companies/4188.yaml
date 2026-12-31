@@ -29,20 +29,21 @@ chain_stage:
   stage_name: 製造與代工
   tier: midstream
 primary_chain_position: midstream
-summary_short: 銷售醫療影像診斷軟體，並透過子公司經營精密醫療器材。
-summary_long: 安克合併營收涵蓋醫療診斷與精密醫療器材儀器兩部門，2025年外部收入分別為9,129千元與21,308千元。安克本身產品包括甲狀腺結節偵測軟體AmCAD-UT、睡眠呼吸中止症評估系統AmCAD-UO、乳房病灶分析軟體AmCAD-UB，以及組織背向散射分析軟體AmCAD-US。子公司聲博經營精密醫療器材及儀器研發、製造與銷售；安克持有其四成股權並納入合併報表，懷特生技新藥則為安克母公司。
+summary_short: 合併營收主要來自聲博科技的超音波探頭及分析系統，安克本身研發銷售超音波影像診斷醫材。
+summary_long: 安克生醫研發及銷售超音波影像診斷醫材。安克甲狀偵用於輔助分析甲狀腺結節，安克呼止偵用於評估阻塞型睡眠呼吸中止症風險，另有乳房超音波人工智慧方案及超音波組織成像平台。2025年合併營收以子公司聲博科技經營的精密醫療器材儀器部門為主，該部門研發、製造及銷售超音波探頭與分析系統，外部客戶收入為新臺幣2,130.8萬元，醫療診斷部門為912.9萬元。安克甲狀偵由美吾華受託銷售，安克呼止偵已導入美國史丹佛睡眠醫學中心的臨床流程。
 segments:
 - evidence_ids:
-  - e1
-  - e2
-  id: precision_medical
+  - e01
+  - e02
+  - e04
+  id: precision_medical_devices
   name: 精密醫療器材儀器
   period: '2025'
   revenue_share_pct: null
 - evidence_ids:
-  - e1
-  - e2
-  id: medical_diagnosis
+  - e01
+  - e03
+  id: medical_diagnostics
   name: 醫療診斷
   period: '2025'
   revenue_share_pct: null
@@ -54,10 +55,25 @@ relations:
     detail: 安克甲狀偵醫材供應及經銷
     details:
     - 安克甲狀偵醫材供應及經銷
+    - 關係人銷貨
     edge: e5ad695fe1b62
     evidence_level: primary
     id: tw.1731
     name: 美吾華
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 2
+  - as_of: 2024-03
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 甲狀腺超音波電腦輔助系統租賃
+    details:
+    - 甲狀腺超音波電腦輔助系統租賃
+    edge: ea8d0fee013ab
+    evidence_level: other
+    id: org.ntuh
+    name: 國立臺灣大學醫學院附設醫院
     ranking_basis: unranked
     share_basis: null
     share_pct: null
@@ -69,7 +85,7 @@ relations:
     detail: 直接控制的醫療診斷子公司
     details:
     - 直接控制的醫療診斷子公司
-    - 財報列示之母公司
+    - 具實質控制力的母公司
     edge: e8617f49f4ca8
     evidence_level: primary
     id: tw.4108
@@ -78,17 +94,131 @@ relations:
     share_basis: null
     share_pct: null
     weight: 2
-  subsidiaries:
+  partners:
+  - as_of: '2025-09-02'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 醫療影像平台API整合
+    details:
+    - 醫療影像平台API整合
+    edge: ed817560ee295
+    evidence_level: primary
+    id: org.deepc
+    name: DeepC
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2025-09-02'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 安克甲狀偵前瞻性研究
+    details:
+    - 安克甲狀偵前瞻性研究
+    edge: e202546e78ced
+    evidence_level: primary
+    id: org.einstein-hospital-israelita
+    name: 巴西愛因斯坦醫院
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2025-04-22'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 杜拜示範中心與安克呼止偵導入
+    details:
+    - 杜拜示範中心與安克呼止偵導入
+    edge: e8008bbb3dfed
+    evidence_level: media
+    id: org.glucare
+    name: GluCare
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-10-21'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 安克呼止偵臨床應用
+    details:
+    - 安克呼止偵臨床應用
+    edge: eb3a1c00c1b25
+    evidence_level: media
+    id: org.stanford-sleep-medicine-center
+    name: 美國史丹佛睡眠醫學中心
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
   - as_of: '2025-12-31'
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 持股40%且納入合併之醫療器材子公司
+    detail: 安克呼止偵牙科應用研究
     details:
-    - 持股40%且納入合併之醫療器材子公司
+    - 安克呼止偵牙科應用研究
+    edge: e66dd672a6724
+    evidence_level: primary
+    id: org.university-of-the-pacific-school-of-dentistry
+    name: 美國太平洋大學牙醫學院
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2025-12-31'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 安克甲狀偵委託銷售
+    details:
+    - 安克甲狀偵委託銷售
+    edge: e487c6efc6117
+    evidence_level: primary
+    id: tw.1731
+    name: 美吾華
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  subsidiaries:
+  - as_of: '2026-09-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 超音波探頭及分析系統研發、製造與銷售
+    details:
+    - 超音波探頭及分析系統研發、製造與銷售
     edge: efcff00d9f92c
     evidence_level: primary
     id: org.broadsound
     name: 聲博科技股份有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  suppliers:
+  - as_of: '2025-12-31'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 甲狀腺電腦輔助診斷系統技術授權
+    details:
+    - 甲狀腺電腦輔助診斷系統技術授權
+    edge: ec37f898f64d7
+    evidence_level: primary
+    id: org.ntu
+    name: 國立臺灣大學
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2024-12-31'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 2024年度關係人進貨
+    details:
+    - 2024年度關係人進貨
+    edge: ed5408d1d9d12
+    evidence_level: primary
+    id: tw.4108
+    name: 懷特
     ranking_basis: unranked
     share_basis: null
     share_pct: null
@@ -101,9 +231,13 @@ relations:
     detail: 認購安克生醫現金增資
     details:
     - 認購安克生醫現金增資
+    - 2024年現金增資普通股認購
     edge: ea88519927b6c
-    event_date: null
+    event_date: '2024-07-24'
     events:
+    - amount: 新臺幣11,988千元
+      detail: 2024年現金增資普通股認購
+      event_date: '2024-07-24'
     - amount: 新臺幣11,988仟元
       detail: 認購安克生醫現金增資
       event_date: null
@@ -114,7 +248,7 @@ relations:
     role: seller
     share_basis: null
     share_pct: null
-    weight: 1
+    weight: 2
   - amount: 新臺幣73,993千元
     as_of: '2024-07-24'
     confidence: ai_cross_checked
@@ -122,6 +256,7 @@ relations:
     detail: 認購安克生醫現金增資
     details:
     - 認購安克生醫現金增資
+    - 2024年現金增資普通股認購
     edge: e7cba2b30a119
     event_date: '2024-07-24'
     events:
@@ -135,75 +270,193 @@ relations:
     role: seller
     share_basis: null
     share_pct: null
-    weight: 1
+    weight: 2
+unresolved_mentions:
+- 2025年度年報所列A客戶，銷貨淨額占比11%，名稱未揭露
+- 年報以代號揭露的A、B、C、D、E供應商
+- 安克呼止偵的土耳其代理商
+- 採用AmCAD-UT LIVE的約旦客戶
+- 與子公司聲博科技合作開發的半導體大廠及手術機器人廠商
 website: https://www.amcad.com.tw/
 tax_id: '24316471'
 incorporated: '2008-12-26'
 listed: '2015-03-24'
-as_of: '2026-10-24'
+as_of: '2026-12-31'
 confidence: ai_cross_checked
 has_research: true
 evidence:
-  tw.4188#e1:
-    locator: 第66頁，附註十四、部門資訊，114年度外部收入表
+  tw.4188#e01:
+    locator: 第66頁，部門資訊，114年度醫療診斷、精密醫療器材儀器及集團合計
     published_date: '2026-02-24'
     publisher: 安克生醫股份有限公司
     quote_check: found
-    title: 安克生醫114年度及113年度合併財務報告
-    url: https://www.amcadbiomed.com/zh/_files/ugd/de67cc_da7362ab94214c2f832af9e280aa9ac0.pdf
-  tw.4188#e2:
-    locator: 第66頁，附註十四、部門資訊，部門業務說明
+    title: 安克生醫114年度合併財務報告
+    url: https://www.amcadbiomed.com/zh/_files/ugd/de67cc_da7362ab94214c2f832af9e280aa9ac0.pdf#page=66
+  tw.4188#e02:
+    locator: 第66頁，部門資訊，精密醫療器材儀器
     published_date: '2026-02-24'
     publisher: 安克生醫股份有限公司
     quote_check: found
-    title: 安克生醫114年度及113年度合併財務報告
-    url: https://www.amcadbiomed.com/zh/_files/ugd/de67cc_da7362ab94214c2f832af9e280aa9ac0.pdf
-  tw.4188#e3:
-    locator: 第18頁，附註四、3合併概況；表頭為子公司名稱及所持有權益百分比
+    title: 安克生醫114年度合併財務報告
+    url: https://www.amcadbiomed.com/zh/_files/ugd/de67cc_da7362ab94214c2f832af9e280aa9ac0.pdf#page=66
+  tw.4188#e03:
+    locator: 第66頁，部門資訊，醫療診斷
     published_date: '2026-02-24'
     publisher: 安克生醫股份有限公司
     quote_check: found
-    title: 安克生醫114年度及113年度合併財務報告
-    url: https://www.amcadbiomed.com/zh/_files/ugd/de67cc_da7362ab94214c2f832af9e280aa9ac0.pdf
-  tw.4188#e4:
-    locator: 第54頁，附註七、關係人名稱及關係
+    title: 安克生醫114年度合併財務報告
+    url: https://www.amcadbiomed.com/zh/_files/ugd/de67cc_da7362ab94214c2f832af9e280aa9ac0.pdf#page=66
+  tw.4188#e04:
+    locator: 第18頁，合併財務報表編製主體
     published_date: '2026-02-24'
     publisher: 安克生醫股份有限公司
     quote_check: found
-    title: 安克生醫114年度及113年度合併財務報告
-    url: https://www.amcadbiomed.com/zh/_files/ugd/de67cc_da7362ab94214c2f832af9e280aa9ac0.pdf
-  tw.4188#e5:
-    locator: Thyroid Workflow Made Simple／Automatic Nodule Detection & Contouring
+    title: 安克生醫114年度合併財務報告
+    url: https://www.amcadbiomed.com/zh/_files/ugd/de67cc_da7362ab94214c2f832af9e280aa9ac0.pdf#page=18
+  tw.4188#e05:
+    locator: 簡化甲狀腺檢查流程，立即分析
     published_date: null
-    publisher: AmCad BioMed Corporation
+    publisher: 安克生醫股份有限公司
     quote_check: found
-    title: AmCAD-UT AI-assisted Thyroid Nodule Assessment
-    url: https://www.amcadbiomed.com/amcad-ut
-  tw.4188#e6:
-    locator: How It Works／Analyze
+    title: 安克甲狀偵
+    url: https://www.amcadbiomed.com/zh/amcad-ut
+  tw.4188#e06:
+    locator: 檢測方式
     published_date: null
-    publisher: AmCad BioMed Corporation
+    publisher: 安克生醫股份有限公司
     quote_check: found
-    title: AmCAD-UO 10-minute AI-enabled Solution for OSA Assessment
-    url: https://www.amcadbiomed.com/amcad-uo
-  tw.4188#e7:
-    locator: Faster, Smarter Breast Ultrasound AI／Real-Time Lesion Flagging
+    title: 安克呼止偵
+    url: https://www.amcadbiomed.com/zh/amcad-uo
+  tw.4188#e07:
+    locator: 乳房超音波AI，即時病灶偵測
     published_date: null
-    publisher: AmCad BioMed Corporation
+    publisher: 安克生醫股份有限公司
     quote_check: found
-    title: AmCAD-UB
-    url: https://www.amcadbiomed.com/amcad-ub
-  tw.4188#e8:
-    locator: Enhanced Tissue Clarity
+    title: 安克乳安偵
+    url: https://www.amcadbiomed.com/zh/amcad-ub
+  tw.4188#e08:
+    locator: 雙模式影像顯示
     published_date: null
-    publisher: AmCad BioMed Corporation
+    publisher: 安克生醫股份有限公司
     quote_check: found
-    title: AmCAD-US
-    url: https://www.amcadbiomed.com/amcad-us
-  tw.4188#e9:
-    locator: 第69頁，附表二，聲博科技之主要營業項目與期末持股
+    title: 安克超音波組織成像平台
+    url: https://www.amcadbiomed.com/zh/amcad-us
+  tw.4188#e09:
+    locator: 多樣化臨床應用
+    published_date: null
+    publisher: 安克生醫股份有限公司
+    quote_check: found
+    title: 安克超音波組織成像平台
+    url: https://www.amcadbiomed.com/zh/amcad-us
+  tw.4188#e10:
+    locator: 第14頁，合併財務報表編製主體及控制判斷
+    published_date: '2026-11-11'
+    publisher: 懷特生技新藥股份有限公司
+    quote_check: found
+    title: 懷特生技新藥115年第三季合併財務報告
+    url: https://www.phytohealth.com.tw/uploads/images/pdf/ir-financial/26Q3_%E6%87%B7%E7%89%B9%E5%90%88%E4%BD%B5%E8%B2%A1%E5%A0%B1%28%E7%94%A8%E5%8D%B0%29.pdf#page=14
+  tw.4188#e11:
+    locator: 第14頁，合併財報編製主體，安克持股比例及控制判斷
+    published_date: '2026-11-11'
+    publisher: 懷特生技新藥股份有限公司
+    quote_check: found
+    title: 懷特生技新藥115年第三季合併財務報告
+    url: https://www.phytohealth.com.tw/uploads/images/pdf/ir-financial/26Q3_%E6%87%B7%E7%89%B9%E5%90%88%E4%BD%B5%E8%B2%A1%E5%A0%B1%28%E7%94%A8%E5%8D%B0%29.pdf#page=14
+  tw.4188#e12:
+    locator: 第50頁，關係人交易，銷貨，單位新臺幣千元
     published_date: '2026-02-24'
     publisher: 安克生醫股份有限公司
     quote_check: found
-    title: 安克生醫114年度及113年度合併財務報告
-    url: https://www.amcadbiomed.com/zh/_files/ugd/de67cc_da7362ab94214c2f832af9e280aa9ac0.pdf
+    title: 安克生醫114年度個體財務報告
+    url: https://www.amcadbiomed.com/zh/_files/ugd/de67cc_6d9564fe402d4a518e7371bf7dad80c3.pdf#page=50
+  tw.4188#e13:
+    locator: 第51頁，其他關係人交易，產品銷售合約
+    published_date: '2026-02-24'
+    publisher: 安克生醫股份有限公司
+    quote_check: found
+    title: 安克生醫114年度個體財務報告
+    url: https://www.amcadbiomed.com/zh/_files/ugd/de67cc_6d9564fe402d4a518e7371bf7dad80c3.pdf#page=51
+  tw.4188#e14:
+    locator: 第51頁，關係人交易，進貨，欄序為114年度及113年度
+    published_date: '2026-02-24'
+    publisher: 安克生醫股份有限公司
+    quote_check: found
+    title: 安克生醫114年度個體財務報告
+    url: https://www.amcadbiomed.com/zh/_files/ugd/de67cc_6d9564fe402d4a518e7371bf7dad80c3.pdf#page=51
+  tw.4188#e15:
+    locator: 第56頁，重大或有負債及未認列之合約承諾
+    published_date: '2026-02-24'
+    publisher: 安克生醫股份有限公司
+    quote_check: found
+    title: 安克生醫114年度合併財務報告
+    url: https://www.amcadbiomed.com/zh/_files/ugd/de67cc_da7362ab94214c2f832af9e280aa9ac0.pdf#page=56
+  tw.4188#e16:
+    locator: 案號TH130090，標案名稱、招標機關及得標廠商
+    published_date: null
+    publisher: 台灣政府採購與標案情報站
+    quote_check: not_found
+    title: 甲狀腺超音波電腦輔助系統租賃案 1式
+    url: https://ezbid.tw/detail/3.9.20.1/TH130090
+  tw.4188#e17:
+    locator: 近期投標紀錄，113年3月26日
+    published_date: null
+    publisher: 台灣政府採購與標案情報站
+    quote_check: found
+    title: 安克生醫股份有限公司得標紀錄
+    url: https://ezbid.tw/vendor/%E5%AE%89%E5%85%8B%E7%94%9F%E9%86%AB%E8%82%A1%E4%BB%BD%E6%9C%89%E9%99%90%E5%85%AC%E5%8F%B8
+  tw.4188#e18:
+    locator: 聯合法說會報導，史丹佛臨床合作段落
+    published_date: '2026-10-21'
+    publisher: 經濟日報
+    quote_check: found
+    title: 安克睡眠醫材在美報佳音
+    url: https://money.udn.com/money/story/11074/9829473
+  tw.4188#e19:
+    locator: 印刷頁第1頁，致股東報告書
+    published_date: null
+    publisher: 安克生醫股份有限公司
+    quote_check: found
+    title: 安克生醫114年度年報
+    url: https://06e3948a-0a2d-408d-89bf-be76fbfb13de.usrfiles.com/ugd/06e394_369bdba994bf4d1fac6c51acd2b862e6.pdf#page=5
+  tw.4188#e20:
+    locator: 內文首段，安克生醫宣布與杜拜GluCare合作
+    published_date: '2025-04-22'
+    publisher: 自由財經
+    quote_check: found
+    title: 安克生醫睡眠呼吸中止症檢測系統 打入中東市場
+    url: https://ec.ltn.com.tw/article/breakingnews/5019341
+  tw.4188#e21:
+    locator: 第37頁，與德國DeepC平台合作進展
+    published_date: '2025-09-02'
+    publisher: 安克生醫股份有限公司
+    quote_check: unreachable
+    title: 安克生醫2025年9月2日法人說明會簡報
+    url: https://www.nstock.tw/api/v2/stock-financial-report/report?type=0&url=https%3A%2F%2Fmopsov.twse.com.tw%2Fnas%2FSTR%2F418820250902M001.pdf#page=37
+  tw.4188#e22:
+    locator: 第36頁，巴西愛因斯坦醫院實證研究
+    published_date: '2025-09-02'
+    publisher: 安克生醫股份有限公司
+    quote_check: unreachable
+    title: 安克生醫2025年9月2日法人說明會簡報
+    url: https://www.nstock.tw/api/v2/stock-financial-report/report?type=0&url=https%3A%2F%2Fmopsov.twse.com.tw%2Fnas%2FSTR%2F418820250902M001.pdf#page=36
+  tw.4188#e23:
+    locator: 第53頁，對子公司所有權權益之變動
+    published_date: null
+    publisher: 懷特生技新藥股份有限公司
+    quote_check: found
+    title: 懷特生技新藥113年第三季合併財務報告
+    url: https://www.phytohealth.com.tw/uploads/images/pdf/ir-financial/%E6%87%B7%E7%89%B9_%E5%90%88%E4%BD%B5113Q3%E8%B2%A1%E5%A0%B1Final%28%E5%8F%AF%E6%90%9C%E5%B0%8B%29.pdf#page=53
+  tw.4188#e24:
+    locator: 第71頁，採用權益法之投資，安克生醫本期增加股數與金額
+    published_date: '2025-02-26'
+    publisher: 懷特生技新藥股份有限公司
+    quote_check: not_found
+    title: 懷特生技新藥113年度個體財務報告
+    url: https://www.phytohealth.com.tw/uploads/images/pdf/ir-financial/24_%E6%87%B7%E7%89%B9_%E5%80%8B%E9%AB%94%E8%B2%A1%E5%A0%B1%28%E7%94%A8%E5%8D%B0%29.pdf#page=71
+  tw.4188#e25:
+    locator: 第22頁，採用權益法之投資，安克生醫現金增資
+    published_date: '2025-11-12'
+    publisher: 美吾華股份有限公司
+    quote_check: not_found
+    title: 美吾華114年第三季合併財務報告
+    url: https://www.maywufa.com.tw/files/inventor/financial_statement/20251112044530589.pdf#page=22

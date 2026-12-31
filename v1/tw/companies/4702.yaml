@@ -17,24 +17,46 @@ industry:
   l3: chem.specialty
   l3_name: 特用化學品
   l3_name_en: Specialty Chemicals
-primary_chain_position: not_applicable
-summary_short: 以分散性染料等染整用化學品的貿易銷售取得營收。
-summary_long: 中美實主要透過染料買賣取得營業收入，2025年度染料收入為新臺幣6,897.9萬元，占全年營收100%。核心銷售項目是分散性染料，另外供應反應性染料、酸性染料及染整加工使用的助劑，並提供相關應用技術服務。公司旗下持有兩家全資子公司，分別為Loyal Pacific International Limited與Pt. Allied Industrial Indonesia。
+chain: chain.petrochem
+chain_stage:
+  agreement: both
+  also: []
+  reason: 營收全數來自染料等化學品買賣，屬紡織染整周邊材料，未見基礎原料、中間原料或塑膠纖維加工業務。
+  stage: null
+  stage_name: null
+  tier: null
+primary_chain_position: downstream
+summary_short: 以紡織染料進出口為本業，主售分散性染料，另有策略投資收益。
+summary_long: 中美實以紡織染料進出口為本業，主售供醋酸纖維、聚酯等合成纖維染色及印花的分散性染料，也銷售酸性染料、反應性染料及染整助劑。公司自2025年起暫停汽車貿易，該年合併營收為新台幣6,897.9萬元，全數來自染料。2026年前三季，染料等化學品買賣部門貢獻全部外部收入，策略投資部門的部門利益為新台幣1億7,593.9萬元。公司全資持有投資子公司Loyal Pacific International Limited，並於2025年將持有的昆山富港49%股權全數出售予晶實科技。
 segments:
 - evidence_ids:
-  - e1
-  id: seg_dyes
-  name: 染料
+  - e02
+  id: dyestuff
+  name: 染料貿易
   period: '2025'
   revenue_share_pct: 100
+- evidence_ids:
+  - e08
+  - e09
+  id: auto_trade
+  name: 汽車貿易
+  period: '2024'
+  revenue_share_pct: 54
+- evidence_ids:
+  - e05
+  - e06
+  id: strategic_investment
+  name: 策略投資
+  period: 2026Q1–Q3
+  revenue_share_pct: 0
 relations:
   subsidiaries:
-  - as_of: '2025-12-31'
+  - as_of: '2026-09-30'
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 直接持股100%的子公司
+    detail: 全資投資子公司
     details:
-    - 直接持股100%的子公司
+    - 全資投資子公司
     edge: e8623c5415db2
     evidence_level: primary
     id: org.loyal-pacific-international
@@ -43,74 +65,305 @@ relations:
     share_basis: null
     share_pct: null
     weight: 1
-  - as_of: '2025-12-31'
+  - as_of: '2026-09-30'
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 直接持股100%的子公司
+    detail: 印尼全資子公司
     details:
-    - 直接持股100%的子公司
+    - 印尼全資子公司
     edge: efe9cc8dc7d21
     evidence_level: primary
     id: org.pt-allied-industrial-indonesia
-    name: Pt. Allied Industrial Indonesia
+    name: PT. Allied Industrial Indonesia
     ranking_basis: unranked
     share_basis: null
     share_pct: null
     weight: 1
+  suppliers:
+  - as_of: '2026-03-31'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 主要進貨供應商
+    details:
+    - 主要進貨供應商
+    edge: e10e55877a971
+    evidence_level: primary
+    id: org.伊諾凱
+    name: 伊諾凱
+    ranking_basis: disclosed
+    share_basis: purchases
+    share_pct: 49.05
+    weight: 1
+  - as_of: '2026-03-31'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 主要進貨供應商
+    details:
+    - 主要進貨供應商
+    edge: ef9c1ef68c06a
+    evidence_level: primary
+    id: org.浙江璟華新
+    name: 浙江璟華新
+    ranking_basis: disclosed
+    share_basis: purchases
+    share_pct: 40.3
+    weight: 1
+  - as_of: '2025-12-31'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 主要進貨供應商
+    details:
+    - 主要進貨供應商
+    edge: e214c5f4ab08f
+    evidence_level: primary
+    id: org.杭州卓越
+    name: 杭州卓越
+    ranking_basis: disclosed
+    share_basis: purchases
+    share_pct: 12.31
+    weight: 1
+  transactions:
+  - amount: 美金202,800元
+    as_of: '2026-09-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 出售昆山富港電子貿易有限公司49%股權
+    details:
+    - 出售昆山富港電子貿易有限公司49%股權
+    edge: ee757e5c49902
+    event_date: '2025-03-07'
+    events:
+    - amount: 美金202,800元
+      detail: 出售昆山富港電子貿易有限公司49%股權
+      event_date: '2025-03-07'
+    evidence_level: primary
+    id: org.studio-a
+    name: 晶實科技股份有限公司
+    ranking_basis: unranked
+    role: seller
+    share_basis: null
+    share_pct: null
+    weight: 1
+unresolved_mentions:
+- 年報以代號列示的銷貨對象，包括2024年度G、2025年度J、M、L及2026…
+- 2024年度年報表列進貨對象DWPC的正式名稱及供貨品項。
+- 永續報告所述的國內外染整廠及歷史汽車貿易的海外採購代理商。
+- 台積電與廣達普通股買賣公告中的實際交易相對人。
 website: http://www.aicgroup.com.tw
 tax_id: '11121403'
 incorporated: '1964-01-09'
 listed: '1995-04-21'
-as_of: '2026-10-25'
+as_of: '2026-12-31'
 confidence: ai_cross_checked
 has_research: true
 evidence:
-  tw.4702#e1:
-    locator: 印刷頁46，營業比重；欄序為染料、汽車、其他、合計，金額單位為仟元
+  tw.4702#e02:
+    locator: 印刷頁46，營業比重，114年度列
     published_date: '2026-05-07'
     publisher: 中美聯合實業股份有限公司
     quote_check: found
-    title: 中美聯合實業股份有限公司一一四年度年報
-    url: https://www.aicgroup.com.tw/upload/files/20260618012439thwgz.pdf
-  tw.4702#e2:
-    locator: 關於我們
+    title: 一一四年度年報
+    url: https://www.aicgroup.com.tw/upload/files/20260618012439thwgz.pdf#page=50
+  tw.4702#e03:
+    locator: 印刷頁49，主要產品之重要用途
+    published_date: '2026-05-07'
+    publisher: 中美聯合實業股份有限公司
+    quote_check: found
+    title: 一一四年度年報
+    url: https://www.aicgroup.com.tw/upload/files/20260618012439thwgz.pdf#page=53
+  tw.4702#e04:
+    locator: 印刷頁49，產製過程
+    published_date: '2026-05-07'
+    publisher: 中美聯合實業股份有限公司
+    quote_check: found
+    title: 一一四年度年報
+    url: https://www.aicgroup.com.tw/upload/files/20260618012439thwgz.pdf#page=53
+  tw.4702#e05:
+    locator: 印刷頁46，附註十四，部門定義
+    published_date: '2026-11-06'
+    publisher: 中美聯合實業股份有限公司
+    quote_check: found
+    title: 民國115年第三季合併財務報告暨會計師核閱報告
+    url: https://www.aicgroup.com.tw/upload/files/20261127061532wowmu.pdf#page=46
+  tw.4702#e06:
+    locator: 印刷頁47，附註十四，115年前三季外部收入與部門損益
+    published_date: '2026-11-06'
+    publisher: 中美聯合實業股份有限公司
+    quote_check: found
+    title: 民國115年第三季合併財務報告暨會計師核閱報告
+    url: https://www.aicgroup.com.tw/upload/files/20261127061532wowmu.pdf#page=47
+  tw.4702#e07:
+    locator: 印刷頁27，供應商管理，產業上中下游之關聯性
     published_date: null
     publisher: 中美聯合實業股份有限公司
     quote_check: found
-    title: 中美聯合實業股份有限公司
-    url: https://www.aicgroup.com.tw/
-  tw.4702#e3:
-    locator: 第3頁，營運核心／染料貿易
+    title: 2024年永續報告書
+    url: https://aicgroup.com.tw/upload/files/202510220727324ph4d.pdf#page=28
+  tw.4702#e08:
+    locator: 印刷頁46，營業比重，113年度列
+    published_date: '2026-05-07'
+    publisher: 中美聯合實業股份有限公司
+    quote_check: found
+    title: 一一四年度年報
+    url: https://www.aicgroup.com.tw/upload/files/20260618012439thwgz.pdf#page=50
+  tw.4702#e09:
+    locator: 印刷頁1，致股東報告書
+    published_date: '2026-05-07'
+    publisher: 中美聯合實業股份有限公司
+    quote_check: found
+    title: 一一四年度年報
+    url: https://www.aicgroup.com.tw/upload/files/20260618012439thwgz.pdf#page=5
+  tw.4702#e10:
+    locator: 第3頁，營運核心
     published_date: '2026-08-31'
     publisher: 中美聯合實業股份有限公司
     quote_check: found
-    title: 中美聯合實業股份有限公司2026年法人說明會
-    url: https://www.aicgroup.com.tw/upload/files/20260831062641d1sdq.pdf
-  tw.4702#e4:
-    locator: 染料事業介紹，第2段
+    title: 2026年8月31日法人說明會簡報
+    url: https://www.aicgroup.com.tw/upload/files/20260831062641d1sdq.pdf#page=3
+  tw.4702#e11:
+    locator: 染料事業，產品品項
     published_date: null
     publisher: 中美聯合實業股份有限公司
     quote_check: found
     title: 染料事業
     url: https://www.aicgroup.com.tw/about/2
-  tw.4702#e5:
-    locator: 印刷頁41，2025年12月31日綜合持股比例，本公司投資欄
+  tw.4702#e12:
+    locator: 印刷頁49，主要產品之重要用途
     published_date: '2026-05-07'
     publisher: 中美聯合實業股份有限公司
     quote_check: found
-    title: 中美聯合實業股份有限公司一一四年度年報
-    url: https://www.aicgroup.com.tw/upload/files/20260618012439thwgz.pdf
-  tw.4702#e6:
-    locator: 印刷頁41，2025年12月31日綜合持股比例，本公司投資欄
+    title: 一一四年度年報
+    url: https://www.aicgroup.com.tw/upload/files/20260618012439thwgz.pdf#page=53
+  tw.4702#e13:
+    locator: 印刷頁49，主要產品之重要用途
     published_date: '2026-05-07'
     publisher: 中美聯合實業股份有限公司
     quote_check: found
-    title: 中美聯合實業股份有限公司一一四年度年報
-    url: https://www.aicgroup.com.tw/upload/files/20260618012439thwgz.pdf
-  tw.4702#e7:
-    locator: 第13頁，附註四（三）2；表內列出中美實直接持有的兩家子公司及各100%股權
+    title: 一一四年度年報
+    url: https://www.aicgroup.com.tw/upload/files/20260618012439thwgz.pdf#page=53
+  tw.4702#e14:
+    locator: 印刷頁27，供應商管理，汽車貿易
+    published_date: null
+    publisher: 中美聯合實業股份有限公司
+    quote_check: found
+    title: 2024年永續報告書
+    url: https://aicgroup.com.tw/upload/files/202510220727324ph4d.pdf#page=28
+  tw.4702#e15:
+    locator: 印刷頁11，主要產品與服務，汽車貿易
+    published_date: null
+    publisher: 中美聯合實業股份有限公司
+    quote_check: found
+    title: 2023年永續報告書
+    url: https://www.aicgroup.com.tw/upload/files/%E6%B0%B8%E7%BA%8C%E5%A0%B1%E5%91%8A%E6%9B%B8/%E4%B8%AD%E7%BE%8E%E8%81%AF%E5%90%882023%E5%B9%B4%E5%BA%A6%E6%B0%B8%E7%BA%8C%E5%A0%B1%E5%91%8A%E6%9B%B820240723.pdf#page=12
+  tw.4702#e16:
+    locator: 印刷頁50，主要進貨對象，114年度及115年第一季
+    published_date: '2026-05-07'
+    publisher: 中美聯合實業股份有限公司
+    quote_check: found
+    title: 一一四年度年報
+    url: https://www.aicgroup.com.tw/upload/files/20260618012439thwgz.pdf#page=54
+  tw.4702#e17:
+    locator: 印刷頁50，主要進貨對象，114年度
+    published_date: '2026-05-07'
+    publisher: 中美聯合實業股份有限公司
+    quote_check: found
+    title: 一一四年度年報
+    url: https://www.aicgroup.com.tw/upload/files/20260618012439thwgz.pdf#page=54
+  tw.4702#e18:
+    locator: 印刷頁50，主要進貨對象，115年第一季
+    published_date: '2026-05-07'
+    publisher: 中美聯合實業股份有限公司
+    quote_check: found
+    title: 一一四年度年報
+    url: https://www.aicgroup.com.tw/upload/files/20260618012439thwgz.pdf#page=54
+  tw.4702#e19:
+    locator: 附表二，Loyal Pacific International Limited列
+    published_date: '2026-11-06'
+    publisher: 中美聯合實業股份有限公司
+    quote_check: found
+    title: 民國115年第三季合併財務報告暨會計師核閱報告
+    url: https://www.aicgroup.com.tw/upload/files/20261127061532wowmu.pdf#page=52
+  tw.4702#e20:
+    locator: 附表二，Loyal Pacific International Limited投資晶實香港列
+    published_date: '2026-11-06'
+    publisher: 中美聯合實業股份有限公司
+    quote_check: found
+    title: 民國115年第三季合併財務報告暨會計師核閱報告
+    url: https://www.aicgroup.com.tw/upload/files/20261127061532wowmu.pdf#page=52
+  tw.4702#e21:
+    locator: 印刷頁13，列入合併財務報告的子公司，印尼子公司列
+    published_date: '2026-11-06'
+    publisher: 中美聯合實業股份有限公司
+    quote_check: found
+    title: 民國115年第三季合併財務報告暨會計師核閱報告
+    url: https://www.aicgroup.com.tw/upload/files/20261127061532wowmu.pdf#page=14
+  tw.4702#e22:
+    locator: 印刷頁57，最近年度轉投資獲利或虧損，印尼子公司列
+    published_date: '2026-05-07'
+    publisher: 中美聯合實業股份有限公司
+    quote_check: found
+    title: 一一四年度年報
+    url: https://www.aicgroup.com.tw/upload/files/20260618012439thwgz.pdf#page=61
+  tw.4702#e23:
+    locator: 印刷頁26，採用權益法之投資，昆山富港股權處分
     published_date: '2025-11-07'
     publisher: 中美聯合實業股份有限公司
     quote_check: found
-    title: 中美聯合實業股份有限公司及子公司114年及113年第三季合併財務報告
-    url: https://www.aicgroup.com.tw/upload/files/20251212024744rst1t.pdf
+    title: 民國114年第三季合併財務報告暨會計師核閱報告
+    url: https://www.aicgroup.com.tw/upload/files/20251212024744rst1t.pdf#page=26
+  tw.4702#e24:
+    locator: 印刷頁36，與關係人間之重大交易事項，處分金融資產表及註，買方為晶實科技
+    published_date: '2025-11-07'
+    publisher: 中美聯合實業股份有限公司
+    quote_check: found
+    title: 民國114年第三季合併財務報告暨會計師核閱報告
+    url: https://www.aicgroup.com.tw/upload/files/20251212024744rst1t.pdf#page=36
+  tw.4702#e25:
+    locator: 印刷頁24，重大關聯企業，持股比率與關係性質
+    published_date: '2026-11-06'
+    publisher: 中美聯合實業股份有限公司
+    quote_check: found
+    title: 民國115年第三季合併財務報告暨會計師核閱報告
+    url: https://www.aicgroup.com.tw/upload/files/20261127061532wowmu.pdf#page=24
+  tw.4702#e26:
+    locator: 公告主旨及說明第3項
+    published_date: '2025-03-07'
+    publisher: 中美聯合實業股份有限公司，MoneyDJ轉載重大訊息
+    quote_check: found
+    title: 公告本公司董事會決議通過台灣子公司設立案
+    url: https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=55b5f371-35d9-4070-bef9-e41298a9ac27
+  tw.4702#e27:
+    locator: 公告說明第5項
+    published_date: '2026-03-13'
+    publisher: 中美聯合實業股份有限公司，MoneyDJ轉載重大訊息
+    quote_check: found
+    title: 公告本公司董事會決議取消設立子公司案
+    url: https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=b8def776-5030-48e1-ab2a-7c98948e9788
+  tw.4702#e28:
+    locator: 公告說明第1、2、5、10項
+    published_date: '2026-07-07'
+    publisher: 中美聯合實業股份有限公司，MoneyDJ轉載重大訊息
+    quote_check: found
+    title: 中美實公告取得有價證券
+    url: https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=a1dc7af0-528a-4b25-b24d-c8568f64857e
+  tw.4702#e29:
+    locator: 公告說明第1、2、5項
+    published_date: '2026-07-07'
+    publisher: 中美聯合實業股份有限公司，鉅亨網轉載重大訊息
+    quote_check: found
+    title: 中美實公告處分有價證券
+    url: https://news.cnyes.com/news/id/6525964
+  tw.4702#e30:
+    locator: 公告說明第1、2、5項
+    published_date: '2026-07-31'
+    publisher: 中美聯合實業股份有限公司，鉅亨網轉載重大訊息
+    quote_check: found
+    title: 中美實公告處分有價證券
+    url: https://news.cnyes.com/news/id/6555117
+  tw.4702#e31:
+    locator: 公告說明第1、2、5項
+    published_date: '2026-09-07'
+    publisher: 中美聯合實業股份有限公司，MoneyDJ轉載重大訊息
+    quote_check: found
+    title: 中美實公告取得有價證券
+    url: https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=826ecfde-bfc2-43d2-818a-b1ddd3a31b0d

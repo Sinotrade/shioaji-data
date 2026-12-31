@@ -18,67 +18,686 @@ industry:
   l3_name: 被動元件
   l3_name_en: Passive Components
 primary_chain_position: midstream
-summary_short: 以客製化磁性元件為主，製造銷售變壓器、電感與線路保護元件。
-summary_long: 百徽以客製化磁性元件的設計、生產與銷售為主要業務。2025年11月法說揭露，當時超過七成銷售來自此類產品。公司製造的產品另包括變壓器、車用高信賴性磁性元件及標準型電感，並提供電感器與線路保護等電子零組件。其產品同時涵蓋客製化元件與標準型元件，業務包含磁性元件製造及電子零組件銷售。公司於2025年設立海外子公司Bullwill Global Ltd.，拓展海外組織布局。
+summary_short: 製造及銷售繞線電感、客製化磁性元件與電磁波防制元件，並代理磁芯和功率半導體。
+summary_long: 百徽生產與銷售電磁波防制、靜電與突波保護元件及繞線電感，並代理磁芯與功率半導體。2025年合併營收中，標準電子元件占54.00%，客製化磁性元件占44.55%。超薄型功率電感可用於雲端伺服器電源供應器，高功率電抗器可用於電動車充電樁。2026年第一季，對致茂電子及光寶貿易的銷貨分別占銷貨淨額34.58%及10.25%。全資子公司美福科技經營電子零組件現貨買賣，2026年納入集團的旭九貿易則代理進口清潔保養品及日用品。
 segments:
 - evidence_ids:
-  - e1
-  id: seg_magnetics
-  name: 客製化磁性元件設計與製造
-  period: 2025-11-28法說當時；未明列統計起訖期間
-  revenue_share_pct: null
+  - e02
+  id: standard_components
+  name: 標準電子元件
+  period: 2025年度合併
+  revenue_share_pct: 54
+- evidence_ids:
+  - e02
+  id: custom_magnetics
+  name: 客製化磁性元件
+  period: 2025年度合併
+  revenue_share_pct: 44.55
+- evidence_ids:
+  - e02
+  id: transformers
+  name: 變壓器
+  period: 2025年度合併
+  revenue_share_pct: 0.01
+- evidence_ids:
+  - e02
+  id: other
+  name: 其他
+  period: 2025年度合併
+  revenue_share_pct: 1.44
+main_theme: theme.ev
+themes:
+- also: []
+  stage: parts
+  theme: theme.ev
+  tier: midstream
 relations:
-  subsidiaries:
-  - as_of: '2025-11-28'
+  customers:
+  - as_of: '2026-03-31'
     confidence: ai_cross_checked
     counterparty_shares: []
-    detail: 2025年設立的海外子公司
+    detail: 銷貨，品項未揭露
     details:
-    - 2025年設立的海外子公司
-    edge: eb7331d902373
+    - 銷貨，品項未揭露
+    edge: e0a88c84c7dd9
     evidence_level: primary
-    id: org.bullwill-global
-    name: Bullwill Global Ltd.
+    id: tw.2360
+    name: 致茂
+    ranking_basis: disclosed
+    share_basis: revenue
+    share_pct: 34.58
+    weight: 1
+  - as_of: '2024-12-31'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 對緯創中山子公司銷貨
+    details:
+    - 對緯創中山子公司銷貨
+    edge: ef68c76df3add
+    evidence_level: primary
+    id: org.wistron-zhongshan
+    name: 緯創資通（中山）有限公司
+    ranking_basis: disclosed
+    share_basis: revenue
+    share_pct: 10.82
+    weight: 1
+  - as_of: '2026-03-31'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 銷貨，品項未揭露
+    details:
+    - 銷貨，品項未揭露
+    edge: e5c8c12dfa237
+    evidence_level: primary
+    id: org.光寶貿易
+    name: 光寶貿易
+    ranking_basis: disclosed
+    share_basis: revenue
+    share_pct: 10.25
+    weight: 1
+  partners:
+  - as_of: 2014-02
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 車載高信賴性電感 OEM 銷售合作
+    details:
+    - 車載高信賴性電感 OEM 銷售合作
+    edge: ece9c1d3880de
+    evidence_level: primary
+    id: org.furukawa-denshi
+    name: 古河電子株式会社
     ranking_basis: unranked
     share_basis: null
     share_pct: null
     weight: 1
+  - as_of: 2026-12
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 軸承滾子獨家代理
+    details:
+    - 軸承滾子獨家代理
+    edge: e6ea2171594d6
+    evidence_level: primary
+    id: org.kyoei-seisakusho
+    name: 株式会社共榮製作所
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-04-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 電磁波防制用磁珠及鐵芯的非獨家銷售代理
+    details:
+    - 電磁波防制用磁珠及鐵芯的非獨家銷售代理
+    edge: e83a4c1d08d7a
+    evidence_level: primary
+    id: tw.3357
+    name: 臺慶科
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: 2026-05
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 富鼎 MOSFET 銷售代理
+    details:
+    - 富鼎 MOSFET 銷售代理
+    edge: e6431780cab4b
+    evidence_level: primary
+    id: tw.8261
+    name: 富鼎
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  subsidiaries:
+  - as_of: '2026-06-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 持股51%的太陽能工程子公司
+    details:
+    - 持股51%的太陽能工程子公司
+    edge: e9f2ccb20d92d
+    evidence_level: primary
+    id: org.bullwill-energy
+    name: 百徽能源股份有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-03-31'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 薩摩亞全資貿易及投資子公司
+    details:
+    - 薩摩亞全資貿易及投資子公司
+    edge: eb7331d902373
+    evidence_level: primary
+    id: org.bullwill-global
+    name: 百徽全球有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2025-12-31'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 間接全資持有的電子元件銷售子公司
+    details:
+    - 間接全資持有的電子元件銷售子公司
+    edge: eb5a5d6dfa6b3
+    evidence_level: primary
+    id: org.dongguan-zhaokang-electronics
+    name: 東莞兆康電子有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2025-12-31'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 香港全資投資控股子公司
+    details:
+    - 香港全資投資控股子公司
+    edge: ef4ae92ae07ca
+    evidence_level: primary
+    id: org.hong-kong-bullwill-holdings
+    name: 香港百徽控股有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2025-12-31'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 間接全資持有的電子元件加工與銷售子公司
+    details:
+    - 間接全資持有的電子元件加工與銷售子公司
+    edge: e16be6e54860e
+    evidence_level: primary
+    id: org.huizhou-bullwill-electronics
+    name: 惠州百徽電子有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2025-12-31'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 間接全資持有的磁性元件加工子公司
+    details:
+    - 間接全資持有的磁性元件加工子公司
+    edge: e37455814e76d
+    evidence_level: primary
+    id: org.huizhou-junchao-electronics
+    name: 惠州君超電子有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-08-13'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 進口清潔保養品及日用品代理子公司
+    details:
+    - 進口清潔保養品及日用品代理子公司
+    edge: ea950304fc5b6
+    evidence_level: primary
+    id: org.long-harmony-enterprise
+    name: 旭九貿易有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - as_of: '2026-06-30'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 電子零組件現貨經銷子公司
+    details:
+    - 電子零組件現貨經銷子公司
+    edge: e360ee0872b6d
+    evidence_level: primary
+    id: org.trustbond-technology
+    name: 美福科技股份有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  suppliers:
+  - as_of: '2025-12-31'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 集團內磁性元件加工與供貨
+    details:
+    - 集團內磁性元件加工與供貨
+    edge: e36983fa6336f
+    evidence_level: primary
+    id: org.huizhou-junchao-electronics
+    name: 惠州君超電子有限公司
+    ranking_basis: unranked
+    share_basis: null
+    share_pct: null
+    weight: 1
+  transactions:
+  - amount: 新臺幣510千元
+    as_of: '2024-05-27'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 合資設立百徽能源
+    details:
+    - 合資設立百徽能源
+    edge: e277f8e6df97a
+    event_date: null
+    events:
+    - amount: 新臺幣510千元
+      detail: 合資設立百徽能源
+      event_date: null
+    evidence_level: primary
+    id: org.bullwill-energy
+    name: 百徽能源股份有限公司
+    ranking_basis: unranked
+    role: party
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: 美金3,000千元
+    as_of: 2025-08
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 投資設立薩摩亞全資子公司
+    details:
+    - 投資設立薩摩亞全資子公司
+    edge: e364d54b96857
+    event_date: '2025-08-06'
+    events:
+    - amount: 美金3,000千元
+      detail: 投資設立薩摩亞全資子公司
+      event_date: '2025-08-06'
+    evidence_level: primary
+    id: org.bullwill-global
+    name: 百徽全球有限公司
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: 新臺幣2,400千元
+    as_of: '2026-08-13'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 取得旭九貿易初始30%股權
+    details:
+    - 取得旭九貿易初始30%股權
+    - 後續取得旭九貿易全數出資額
+    edge: ed3f678cfae03
+    event_date: null
+    events:
+    - amount: 新臺幣2,400千元
+      detail: 取得旭九貿易初始30%股權
+      event_date: null
+    - amount: null
+      detail: 後續取得旭九貿易全數出資額
+      event_date: null
+    evidence_level: primary
+    id: org.long-harmony-enterprise
+    name: 旭九貿易有限公司
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: 新臺幣7,333千元
+    as_of: 2025-01
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 美福科技股權收購第四期
+    details:
+    - 美福科技股權收購第四期
+    - 美福科技股權收購第五期
+    edge: edf5ff24daa9e
+    event_date: null
+    events:
+    - amount: 新臺幣7,333千元
+      detail: 美福科技股權收購第四期
+      event_date: null
+    - amount: 新臺幣4,921千元
+      detail: 美福科技股權收購第五期
+      event_date: null
+    evidence_level: primary
+    id: org.trustbond-technology
+    name: 美福科技股份有限公司
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
+  - amount: null
+    as_of: '2025-06-17'
+    confidence: ai_cross_checked
+    counterparty_shares: []
+    detail: 擬透過惠州百徽投資18%股權
+    details:
+    - 擬透過惠州百徽投資18%股權
+    edge: e416e014812e1
+    event_date: null
+    events:
+    - amount: null
+      detail: 擬透過惠州百徽投資18%股權
+      event_date: null
+    evidence_level: primary
+    id: org.惠州市仟宏電子科技有限公司
+    name: 惠州市仟宏電子科技有限公司
+    ranking_basis: unranked
+    role: buyer
+    share_basis: null
+    share_pct: null
+    weight: 1
 unresolved_mentions:
-- 美福科技股份有限公司：官網列入集團組織，最新持股與控制關係仍待完整文件核對。
-- 百徽能源股份有限公司：法說列為合資公司，未取得足以確認子公司控制關係的資料。
+- 年報以「深公司」「西公司」揭露的主要進貨對象
+- 年報所稱的工業電腦、筆記型電腦、雲端伺服器、數位相機及手持式消費產品一線客戶
+- 無線網通產品的終端客戶
+- 百徽能源設立時的其他出資方
 website: http://www.bullwill.com.tw
 tax_id: '84497335'
 incorporated: '1993-12-20'
 listed: '2003-09-17'
-as_of: '2026-10-24'
+as_of: '2026-12-31'
 confidence: ai_cross_checked
 has_research: true
 evidence:
-  tw.6259#e1:
-    locator: 第4頁，銷售組成側欄
+  tw.6259#e01:
+    locator: 個體公司面，所屬產業鏈
+    published_date: null
+    publisher: 證券櫃檯買賣中心
+    quote_check: not_found
+    title: 6259 百徽所屬產業鏈
+    url: https://ic.tpex.org.tw/company_chain.php?stk_code=6259
+  tw.6259#e02:
+    locator: 第64頁，主要產品之營業比重，113及114年度欄
+    published_date: '2026-05-15'
+    publisher: 百徽股份有限公司
+    quote_check: found
+    title: 百徽114年度年報
+    url: https://www.bullwill.com.tw/controller/download.php?ID=47&cate=download3&type=shareholders_meeting#page=65
+  tw.6259#e03:
+    locator: 第66頁，產業上、中、下游之關聯性
+    published_date: '2026-05-15'
+    publisher: 百徽股份有限公司
+    quote_check: found
+    title: 百徽114年度年報
+    url: https://www.bullwill.com.tw/controller/download.php?ID=47&cate=download3&type=shareholders_meeting#page=67
+  tw.6259#e04:
+    locator: 第4頁，業務範圍前三項
     published_date: '2025-11-28'
     publisher: 百徽股份有限公司
     quote_check: found
-    title: 2025年法人說明會
-    url: https://www.bullwill.com.tw/en/controller/download.php?ID=24&cate=download&type=conference
-  tw.6259#e2:
-    locator: 公司產品製造說明
+    title: 百徽2025年法人說明會
+    url: https://www.bullwill.com.tw/controller/download.php?ID=24&cate=download&type=conference#page=4
+  tw.6259#e05:
+    locator: 第64頁，公司目前之產品及服務項目第4項
+    published_date: '2026-05-15'
+    publisher: 百徽股份有限公司
+    quote_check: found
+    title: 百徽114年度年報
+    url: https://www.bullwill.com.tw/controller/download.php?ID=47&cate=download3&type=shareholders_meeting#page=65
+  tw.6259#e06:
+    locator: 第65頁，已開發新商品，超薄型功率電感用途
+    published_date: '2026-05-15'
+    publisher: 百徽股份有限公司
+    quote_check: found
+    title: 百徽114年度年報
+    url: https://www.bullwill.com.tw/controller/download.php?ID=47&cate=download3&type=shareholders_meeting#page=66
+  tw.6259#e07:
+    locator: 第75頁，終端客戶群產品，應用清單
+    published_date: '2026-05-15'
+    publisher: 百徽股份有限公司
+    quote_check: found
+    title: 百徽114年度年報
+    url: https://www.bullwill.com.tw/controller/download.php?ID=47&cate=download3&type=shareholders_meeting#page=76
+  tw.6259#e08:
+    locator: 第65頁，已開發新商品，高效能大功率電抗器用途
+    published_date: '2026-05-15'
+    publisher: 百徽股份有限公司
+    quote_check: found
+    title: 百徽114年度年報
+    url: https://www.bullwill.com.tw/controller/download.php?ID=47&cate=download3&type=shareholders_meeting#page=66
+  tw.6259#e09:
+    locator: 第77頁，主要銷貨客戶，114年度及115年第一季欄
+    published_date: '2026-05-15'
+    publisher: 百徽股份有限公司
+    quote_check: found
+    title: 百徽114年度年報
+    url: https://www.bullwill.com.tw/controller/download.php?ID=47&cate=download3&type=shareholders_meeting#page=78
+  tw.6259#e10:
+    locator: 首頁，股票代號與公司基本資料
+    published_date: '2026-11-02'
+    publisher: 臺灣證券交易所
+    quote_check: found
+    title: 致茂電子個股基本資料
+    url: https://www.twse.com.tw/pdf/ch/2360_ch.pdf
+  tw.6259#e11:
+    locator: 第77頁，主要銷貨客戶，114年度及115年第一季欄
+    published_date: '2026-05-15'
+    publisher: 百徽股份有限公司
+    quote_check: found
+    title: 百徽114年度年報
+    url: https://www.bullwill.com.tw/controller/download.php?ID=47&cate=download3&type=shareholders_meeting#page=78
+  tw.6259#e12:
+    locator: 第77頁，主要銷貨客戶，113年度第三列
+    published_date: '2026-05-15'
+    publisher: 百徽股份有限公司
+    quote_check: found
+    title: 百徽114年度年報
+    url: https://www.bullwill.com.tw/controller/download.php?ID=47&cate=download3&type=shareholders_meeting#page=78
+  tw.6259#e13:
+    locator: 中山子公司購置設備段落
+    published_date: '2017-11-10'
+    publisher: 緯創資通股份有限公司
+    quote_check: unreachable
+    title: 緯創資通董事會通過第三季財務報表
+    url: https://www.wistron.com/ch/Newsroom/2017-11-10
+  tw.6259#e14:
+    locator: 第64頁，公司目前之產品及服務項目第5項
+    published_date: '2026-05-15'
+    publisher: 百徽股份有限公司
+    quote_check: found
+    title: 百徽114年度年報
+    url: https://www.bullwill.com.tw/controller/download.php?ID=47&cate=download3&type=shareholders_meeting#page=65
+  tw.6259#e15:
+    locator: 首頁，股票代號與公司基本資料
+    published_date: '2026-11-01'
+    publisher: 臺灣證券交易所
+    quote_check: found
+    title: 富鼎先進電子個股基本資料
+    url: https://www.twse.com.tw/pdf/ch/8261_ch.pdf
+  tw.6259#e16:
+    locator: 第82頁，重要契約，代理契約列
+    published_date: '2026-05-15'
+    publisher: 百徽股份有限公司
+    quote_check: found
+    title: 百徽114年度年報
+    url: https://www.bullwill.com.tw/controller/download.php?ID=47&cate=download3&type=shareholders_meeting#page=83
+  tw.6259#e17:
+    locator: 公告事項第一項
+    published_date: null
+    publisher: 證券櫃檯買賣中心
+    quote_check: found
+    title: 西北臺慶科技申請股票上櫃案之意見徵詢
+    url: https://www.tpex.org.tw/storage/eb_data/10911/10901017401.html
+  tw.6259#e18:
+    locator: 代理產品標題與共榮製造所介紹
     published_date: null
     publisher: 百徽股份有限公司
     quote_check: found
-    title: 關於百徽
-    url: https://www.bullwill.com.tw/company_about.php
-  tw.6259#e3:
-    locator: 產品總覽介紹
+    title: 百徽代理產品
+    url: https://www.bullwill.com.tw/products_power_components_agent.php
+  tw.6259#e19:
+    locator: 車載用高信賴性電感製品的主要合作客戶
     published_date: null
     publisher: 百徽股份有限公司
     quote_check: found
-    title: 產品資訊總覽
-    url: https://www.bullwill.com.tw/products_overview.php
-  tw.6259#e4:
-    locator: 第4頁，公司簡介，民國114年沿革
+    title: 百徽技術支援常見問題
+    url: https://www.bullwill.com.tw/support_faq.php
+  tw.6259#e20:
+    locator: 第12頁，車載用高信賴性電感型錄頁尾
+    published_date: null
+    publisher: 百徽股份有限公司
+    quote_check: not_found
+    title: Product Applications for EV/HEV
+    url: https://www.bullwill.com.tw/controller/download.php?ID=162&type=download#page=12
+  tw.6259#e21:
+    locator: 第10頁，君超廠區概況
     published_date: '2025-11-28'
     publisher: 百徽股份有限公司
     quote_check: found
-    title: 2025年法人說明會
-    url: https://www.bullwill.com.tw/en/controller/download.php?ID=24&cate=download&type=conference
+    title: 百徽2025年法人說明會
+    url: https://www.bullwill.com.tw/controller/download.php?ID=24&cate=download&type=conference#page=10
+  tw.6259#e22:
+    locator: 第55頁，附表四，編號3、交易往來對象為百徽的營業收入列
+    published_date: '2026-03-11'
+    publisher: 百徽股份有限公司
+    quote_check: not_found
+    title: 百徽114及113年度合併財務報告
+    url: https://www.bullwill.com.tw/en/controller/download.php?ID=52&cate=Q4con&type=financial_reports_downloads#page=55
+  tw.6259#e23:
+    locator: 第91頁，關係企業組織圖，與114年度年報第54頁持股表交叉核對
+    published_date: null
+    publisher: 百徽股份有限公司
+    quote_check: not_found
+    title: 百徽112年度年報
+    url: https://www.bullwill.com.tw/en/controller/download.php?ID=44&cate=download3&type=shareholders_meeting#page=91
+  tw.6259#e24:
+    locator: 第85頁，轉投資政策，惠州百徽電子列
+    published_date: '2026-05-15'
+    publisher: 百徽股份有限公司
+    quote_check: found
+    title: 百徽114年度年報
+    url: https://www.bullwill.com.tw/controller/download.php?ID=47&cate=download3&type=shareholders_meeting#page=86
+  tw.6259#e25:
+    locator: 第43頁，附表四，美福科技持股比率
+    published_date: '2026-08-12'
+    publisher: 百徽股份有限公司
+    quote_check: not_found
+    title: 百徽115年第二季合併財務報告
+    url: https://www.bullwill.com.tw/en/controller/download.php?ID=55&cate=Q2con&type=financial_reports_downloads#page=43
+  tw.6259#e26:
+    locator: 第85頁，美福科技營運說明
+    published_date: '2026-05-15'
+    publisher: 百徽股份有限公司
+    quote_check: found
+    title: 百徽114年度年報
+    url: https://www.bullwill.com.tw/controller/download.php?ID=47&cate=download3&type=shareholders_meeting#page=86
+  tw.6259#e27:
+    locator: 第9頁，百徽能源主要營業項目
+    published_date: '2025-11-28'
+    publisher: 百徽股份有限公司
+    quote_check: found
+    title: 百徽2025年法人說明會
+    url: https://www.bullwill.com.tw/controller/download.php?ID=24&cate=download&type=conference#page=9
+  tw.6259#e28:
+    locator: 合併基礎，列入合併財報之子公司，註2。115年第二季財報附表四續列51%持股
+    published_date: '2026-03-11'
+    publisher: 百徽股份有限公司
+    quote_check: found
+    title: 百徽114及113年度合併財務報告
+    url: https://www.bullwill.com.tw/en/controller/download.php?ID=52&cate=Q4con&type=financial_reports_downloads#page=12
+  tw.6259#e29:
+    locator: 2025年，海外子公司設立
+    published_date: null
+    publisher: 百徽股份有限公司
+    quote_check: found
+    title: 百徽企業沿革
+    url: https://www.bullwill.com.tw/company_history.php
+  tw.6259#e30:
+    locator: 合併財務報表之編製基礎，子公司表註1
+    published_date: null
+    publisher: 百徽股份有限公司
+    quote_check: found
+    title: 百徽115年第一季合併財務報告
+    url: https://www.bullwill.com.tw/en/controller/download.php?ID=55&cate=Q1con&type=financial_reports_downloads#page=11
+  tw.6259#e31:
+    locator: 旭九貿易有限公司
+    published_date: null
+    publisher: 百徽股份有限公司
+    quote_check: found
+    title: 百徽全球佈局
+    url: https://www.bullwill.com.tw/company_global_layout.php
+  tw.6259#e32:
+    locator: 公司基本資料與董監事資料，統編23044769，資本總額與代表法人出資額
+    published_date: null
+    publisher: 經濟部商業發展署
+    quote_check: found
+    title: 旭九貿易有限公司商工登記
+    url: https://findbiz.nat.gov.tw/fts/company/23044769
+  tw.6259#e33:
+    locator: 公司基本資料，最後核准變更日期
+    published_date: null
+    publisher: 經濟部商業發展署
+    quote_check: found
+    title: 旭九貿易有限公司商工登記
+    url: https://findbiz.nat.gov.tw/fts/company/23044769
+  tw.6259#e34:
+    locator: 第43頁，附表四，旭九貿易列，原始投資金額2,400千元及期末持股比率
+    published_date: '2026-08-12'
+    publisher: 百徽股份有限公司
+    quote_check: not_found
+    title: 百徽115年第二季合併財務報告
+    url: https://www.bullwill.com.tw/en/controller/download.php?ID=55&cate=Q2con&type=financial_reports_downloads#page=43
+  tw.6259#e35:
+    locator: 第85頁，轉投資政策，東莞兆康電子列
+    published_date: '2026-05-15'
+    publisher: 百徽股份有限公司
+    quote_check: found
+    title: 百徽114年度年報
+    url: https://www.bullwill.com.tw/controller/download.php?ID=47&cate=download3&type=shareholders_meeting#page=86
+  tw.6259#e36:
+    locator: 第56頁，附表五，百徽直接投資的首列，香港百徽控股
+    published_date: '2026-03-11'
+    publisher: 百徽股份有限公司
+    quote_check: found
+    title: 百徽114及113年度合併財務報告
+    url: https://www.bullwill.com.tw/en/controller/download.php?ID=52&cate=Q4con&type=financial_reports_downloads#page=56
+  tw.6259#e37:
+    locator: 合併基礎，列入合併財報之子公司，註1末句
+    published_date: '2026-03-11'
+    publisher: 百徽股份有限公司
+    quote_check: found
+    title: 百徽114及113年度合併財務報告
+    url: https://www.bullwill.com.tw/en/controller/download.php?ID=52&cate=Q4con&type=financial_reports_downloads#page=12
+  tw.6259#e38:
+    locator: 第10頁，公司沿革
+    published_date: null
+    publisher: 百徽股份有限公司
+    quote_check: found
+    title: 百徽112年度年報
+    url: https://www.bullwill.com.tw/controller/download.php?ID=44&cate=download3&type=shareholders_meeting#page=10
+  tw.6259#e39:
+    locator: 第27頁，序號641，統編95451623
+    published_date: null
+    publisher: 新北市政府經濟發展局
+    quote_check: found
+    title: 113年05月公司設立登記清冊
+    url: https://serv.gcis.nat.gov.tw/pub/cmpy/reportAction.do?fileName=11305NTS.pdf&method=report&reportClass=cmpy&subPath=11305#page=27
+  tw.6259#e40:
+    locator: 公告第1至6項，交易標的、決議日與投資金額
+    published_date: '2025-08-06'
+    publisher: 百徽股份有限公司，銀行證券資料庫轉載公開資訊觀測站公告
+    quote_check: unreachable
+    title: 百徽公告董事會決議通過新設投資海外子公司
+    url: https://www.1458.com.tw/newsD475852.html
+  tw.6259#e41:
+    locator: 第50頁，第十三屆第四次董事會第六案
+    published_date: '2026-05-15'
+    publisher: 百徽股份有限公司
+    quote_check: found
+    title: 百徽114年度年報
+    url: https://www.bullwill.com.tw/controller/download.php?ID=47&cate=download3&type=shareholders_meeting#page=51
+  tw.6259#e42:
+    locator: 第48至49頁，第十三屆第一次董事會第五案
+    published_date: '2026-05-15'
+    publisher: 百徽股份有限公司
+    quote_check: found
+    title: 百徽114年度年報
+    url: https://www.bullwill.com.tw/controller/download.php?ID=47&cate=download3&type=shareholders_meeting#page=50
