@@ -8,7 +8,7 @@
 | [生技醫療產業鏈](chain.biotech.md) | 產業鏈 | 163 |
 | [顯示器產業鏈](chain.display.md) | 產業鏈 | 65 |
 | [金融](chain.finance.md) | 產業鏈 | 50 |
-| [通信網路產業鏈](chain.networking.md) | 產業鏈 | 96 |
+| [通信網路產業鏈](chain.networking.md) | 產業鏈 | 95 |
 | [印刷電路板產業鏈](chain.pcb.md) | 產業鏈 | 82 |
 | [石化產業鏈](chain.petrochem.md) | 產業鏈 | 65 |
 | [半導體產業鏈](chain.semiconductor.md) | 產業鏈 | 298 |
@@ -16,14 +16,14 @@
 | [太陽能產業鏈](chain.solar.md) | 產業鏈 | 20 |
 | [鋼鐵產業鏈](chain.steel.md) | 產業鏈 | 53 |
 | [紡織產業鏈](chain.textile.md) | 產業鏈 | 73 |
-| [5G 通訊](theme.5g.md) | 題材 | 204 |
+| [5G 通訊](theme.5g.md) | 題材 | 203 |
 | [ABF 載板](theme.abf.md) | 題材 | 28 |
 | [AI 伺服器](theme.ai_server.md) | 題材 | 379 |
 | [Apple 供應鏈](theme.apple.md) | 題材 | 50 |
 | [CoWoS 先進封裝](theme.cowos.md) | 題材 | 84 |
 | [CPO 共封裝光學](theme.cpo.md) | 題材 | 86 |
 | [資料中心](theme.data_center.md) | 題材 | 271 |
-| [無人機](theme.drone.md) | 題材 | 158 |
+| [無人機](theme.drone.md) | 題材 | 157 |
 | [EUV 極紫外光微影](theme.euv.md) | 題材 | 17 |
 | [電動車](theme.ev.md) | 題材 | 355 |
 | [氮化鎵](theme.gan.md) | 題材 | 60 |
